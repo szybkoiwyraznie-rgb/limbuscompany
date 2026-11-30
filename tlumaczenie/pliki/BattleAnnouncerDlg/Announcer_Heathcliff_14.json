@@ -1,0 +1,178 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_14_1].dlg": {
+      "pl": "O! To było z głową, co? Przypomina łby, których naszykałem w czasach Syndykatu.",
+      "kr_sha256": "9a8c9228686123f827252a34eb4a9315cd33e77137938d6496a29a2635c8626d",
+      "en_sha256": "7b344499f0aecc76f0dbf3613613422451a3be9cfa4700f12696c7d95d1055df",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_14_1].dlg": {
+      "pl": "Przemoc naprawdę jest najlepszym rozwiązaniem, nieprawdaż? Opatrzcie mu tyłek!",
+      "kr_sha256": "be075bfd5fd25cbe9739a4b4a9537a709f8e7c65d8a1c7d7729615e52fdedf17",
+      "en_sha256": "60838dd0225fdbbd9718e4c5de9fd42fb4eeeab92f437223a1ecc71bcbceae5a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_advex_14_1].dlg": {
+      "pl": "Prawda. Co mówiłem? Wygrywa ten, kto stanie ostatni. Słuchajcie. Nie myślcie o tym, ile to zaboli... myślcie o tym, co zróbcie, gdy ten łobuz padnie. To dodaje sił.",
+      "kr_sha256": "7291ee7ceeb1618763ae1d02a1197d6f874477c56c79a53d39cbb36e476cc2d6",
+      "en_sha256": "61c545bb173de7637175576e02671a69c34534caf7f43238e641eef030350a6a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_14_1].dlg": {
+      "pl": "Piekielna głupota... Mówiłem, żebyście się odsunęli, co? Hej, ktoś! Przyciągnijcie uwagę wroga, aż ten podniesie się z kolan.",
+      "kr_sha256": "25c17159c4cfeb66c6c4b9d10df01e67ad89732baa98bc639591984d9642b98c",
+      "en_sha256": "6411decd3fb64f25bdd56d4e4401d25b3dae852859724b8e204c940f367df933",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_14_1].dlg": {
+      "pl": "Powodzenia z nakręcaniem zegara przy tamtym... wygląda na to, że będzie bolało. Hej, może jest sposób, by umierać w sposób mniej bolesny dla Zegarogłowego?",
+      "kr_sha256": "1a745ca2a9f9feae6258df2807eefe87d818afc21cdcdc2246d0f061c295d3a2",
+      "en_sha256": "d7907614bffe1159d79c10e6045b21f7a5b6cbcd3590059e28b87b625c01ef59",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_14_1].dlg": {
+      "pl": "O, rozpierają was kacowe pięści? Coś śmiesznego zobaczyliście?",
+      "kr_sha256": "3245d2d62c985d08188d4f36dcf4843affae55e837b1d3ec82d08133bd79c034",
+      "en_sha256": "2a3de2fc4c2cd129a14d12110745ba45be92a9bb1dd0717be8137afc168264db",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_14_1].dlg": {
+      "pl": "Czemu te wszystkie miny? No uśmiech! Co, ktoś umarł czy co?",
+      "kr_sha256": "5ff1816422d5703287ee19204e63bcf6eb3113fb94ca81948df6d3b5ca4f8787",
+      "en_sha256": "222cd7f3e51e5f986c504b3cbd81788b7171f76e9c6558a3b112e56c9ea081a5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_14_1].dlg": {
+      "pl": "Ee... To znaczy. Ee, achm. Powodzenia, stary.",
+      "kr_sha256": "2270ed2e95c69962989dc071fc69428c11ac614e87ad5f69d8e50718fa596b3a",
+      "en_sha256": "3ef457004e8fe0fe014e1f9c1917c06d26871b42b4b11727da67f626c7f98f1c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_14_2].dlg": {
+      "pl": "Idźcie tam i zróbcie wszystko, co możecie! Pewnie powalicie ich wszystkich jednym ciosem!",
+      "kr_sha256": "c2303df653d0fc4622a4850b9e86ccece224c030c7c7c1657e7a4829c653c4bb",
+      "en_sha256": "6794037a7e0e052237cb9098e60c302abb5987a9750dcea2ed9a74751c2a3960",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_14_1].dlg": {
+      "pl": "Jedna drobna wpadka i pójdziecie do spodu. Przemyślcie to porządnie, zanim ruszycie.",
+      "kr_sha256": "bb299c7f56c3d1c8176437ddf110bf4a00e53dec9e998440de1f429a02f1a536",
+      "en_sha256": "9cce516af966852d3dce30fd5e181af81165f81739a32361fc7eb9c62f87086c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_14_1].dlg": {
+      "pl": "To było... Hm. Nie zmuszajcie mnie, bym nazywał to głupotą.",
+      "kr_sha256": "6609dfe8189fb7778ad2def975762301d3b2ff0b0ba1b39420b448a333ac5d25",
+      "en_sha256": "8c9295f5ae6ec592ecfecb69cf28b598b8334821a72c3dfd4a783d25e50c4864",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_14_1].dlg": {
+      "pl": "To ee... to nie było zbyt skuteczne, co? Znaczy, nie całkiem na marne, ale... no cóż. W końcu się przebijecie.",
+      "kr_sha256": "5394c0c57ef04afad93ac2ab67f8d788b361d49dff15a173f21f6a52dad730af",
+      "en_sha256": "bdcccea5e81a4ba490f18efa209454fb23bf73ea923e6f51183021ce148fd703",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_14_1].dlg": {
+      "pl": "Hah, jaki burdel... Możecie próbować dalej, ale później, przy nakręcaniu zegara, tylko bardziej zaboli.",
+      "kr_sha256": "c83f79d5c7bad3eb551f54c9ea4abe3a7893cef7704f52c21639ec9f826f2d6d",
+      "en_sha256": "e13b900fac34fd68a95e00b491fb4da15d92794ec9af4a57f61aa5cea65f02d9",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_14_1].dlg": {
+      "pl": "Patrzcie na nich, roztrzęsieni są! Tamten wygląda na szczególnie ogłuszonego... rozsmarujcie mu łeb!",
+      "kr_sha256": "2ec7c33272cdd7680a491775fc687edd9d904ca09163dbbd1c83ce93b4e3d5d0",
+      "en_sha256": "9a60c2f73e58e08deeabead5edb4e5342546b2324435732c2ce07439e021466c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_14_1].dlg": {
+      "pl": "Niiiice~ Połamaliście mu nogę. Teraz już nie ucieknie z tej bójki!",
+      "kr_sha256": "ef6681a309ce7b1a797f4b758ac3298e7dc8c61d11f1486cc5cebce4b9533722",
+      "en_sha256": "a619877c2d5106ed01bb7dc28d3460d988a7f60fd75f108828b9ba2c80252c69",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_14_2].dlg": {
+      "pl": "Rozbiliście część, która od dawna mi się wbijała w nerwy. To nasza szansa! Chłopaki, dziewczyny! Brać ich!",
+      "kr_sha256": "fa357e90262bee592ddeb265a68dfecc0cf2983eaa51d63daf8ad46f5701feee",
+      "en_sha256": "7bf127ef4959aa5dc5324225c9cf6949130c910c127517a5cc6b81760e32f6f5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_14_1].dlg": {
+      "pl": "Czemu ten cały hałas u nich? Zły przeczucie mam...",
+      "kr_sha256": "0f56c7b4b7086f01d5950840f9886ec09688f4bb46449dfef458a60f087bcdf3",
+      "en_sha256": "7a5aa9254ce7edc7d11ad7a1fd7d822b6f6ec6a3d9f5abf462f6c3d039be8ac1",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_14_1].dlg": {
+      "pl": "Hej, oni wszyscy wyglądają, jakby ich piekło po wódce!",
+      "kr_sha256": "ae1e0d4aa7582239331d4038ff1d4ec4f8551e38c5b7892e867c4aac41dc14b5",
+      "en_sha256": "e0e1c3ccd8ce5e2f8d0ddd838e72bb45dd5f849c37bd4fef00152c844d16994b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_14_1].dlg": {
+      "pl": "Ja mam nos do takich rzeczy, co? Wyraźnie coś szykują, ale nie mam pojęcia, co. Pomnę głowami, to wasza robota.",
+      "kr_sha256": "7ba0183a44861de7c627aea946b2db554ccf1c5aa8716209aa494fde46824b02",
+      "en_sha256": "da3b9489f8085e6c44e17e7ded7330dd1965e6d4280af83cc2e5cb2b4ccf324f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_14_1].dlg": {
+      "pl": "Hej! Popatrzcie na tego gnoja! Znowu coś kombinuje... Prędko, w ukrycie!",
+      "kr_sha256": "c0a573caaf3121298ce1f75cf1cca03c1828e2a577db9311e03aa58c2c2885c6",
+      "en_sha256": "2b553cc2794215aa2ca383402841c2caedd5f3635898b58fed4f3ff56521a35a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_14_1].dlg": {
+      "pl": "Co mam powiedzieć Cathy, gdy ją w końcu zobaczę...? A, nagrywanie już się zaczęło? Achm. Nie przywykłem do tej mikrofonowej roboty... ale próbujmy.",
+      "kr_sha256": "a2eb1b59900b805f9b060cb3f2683f0cd8b1f469de92040aa58350ba7a679a3a",
+      "en_sha256": "e9e0371f04939ec20c719c1c18b97d85eb64711addb3e2c77edb0be721f9224c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_14_1].dlg": {
+      "pl": "Jeden leży. Ubijać tak dalej, a w końcu tylko my pozostaniemy na nogach. To jest dopiero porządna bitwa, co?",
+      "kr_sha256": "ec1c38ebf9500a284dbb4f6a5c973a2429834f87ec9ccf1e5f92e62d1b2248eb",
+      "en_sha256": "5fd907b57d9f51cc11a9eff599b74f2bfc8c44c992b2b5003a053bfdf4f8cc5d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_14_1].dlg": {
+      "pl": "Zrobiłeś to... całkiem sam? Naucz mnie też tego.",
+      "kr_sha256": "dba186234ef340bdd861aef20f82a238f1925df475d52ad5b11b9018e6869484",
+      "en_sha256": "5dfe4428e08b674d138a64dc226b8d1dc8e6cb340d0fa4a9a53a7292b2bc85f7",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_14_1].dlg": {
+      "pl": "Piękne...? To był dopiero cios! Rozłożyliście ich na łopatki!",
+      "kr_sha256": "5673da39e40730f22d0390afbfddb84b0eea1e60290bd3866861ff71a6e9106b",
+      "en_sha256": "178264af3813aef6d9900b6e94f95d066ccae096f9fd0bf6345e50dab6d16e9f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_14_2].dlg": {
+      "pl": "Heh, to kosztowało ich rękę i nogę... co teraz? Hej, to był piekielnie dobry cios, tak przy okazji!",
+      "kr_sha256": "87682d2b6ec02d3ae5593dbbc1daa375a6ff5ecb54d1f42494164ba1acdb09b7",
+      "en_sha256": "f6ad2ea80dd936d4f4a5ddb46d45fd1d44c5d82d51f23d2f60c0cfdfa6be4248",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_14_1].dlg": {
+      "pl": "Uwaga! Ah... to wyglądało na bolesne. Wszystko gra, stary?",
+      "kr_sha256": "8418205ab75235ee301a192a6bb003e66e9e24f9b2bdf71e9e09071f3b0fd00f",
+      "en_sha256": "2017081040069b87939a265bbaf3191e810b1e7105225f203e681920cd500c60",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_14_2].dlg": {
+      "pl": "Wypadałoby to obejrzeć, zanim znowu się rzucimy. Wiem, że mam zapędy, ale to wyglądało źle nawet w moich oczach. Chwila na oddech.",
+      "kr_sha256": "d8c995ba6afb256181d4e4f3b0651b3daefbad17b3cb5502007efca488b38efc",
+      "en_sha256": "fe6238cabea5273b3bde054a1ff573bb44c61cd208681b3cc3a636f0c6c6289f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_14_1].dlg": {
+      "pl": "Haah... To nie pierwszy taki smutny widok. Zakrwawieni, kołyszący się na krawędzi śmierci... Lecz ucieczka wyglądałaby po troszkę tchórzliwie, co?",
+      "kr_sha256": "bd9adcb9c214801e5383bb16db96454157b0eb4ba4f14693d047d8e22b592bc9",
+      "en_sha256": "e79a08d32512f6a1595b30b2e15ce3bf6a12d1a70fa7c71a0a2645656d183e00",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_14_2].dlg": {
+      "pl": "W tym tempie wszyscy polegniecie... No cóż, Zegarogłowy tu jest, by was przywracać, więc niech to was nie powstrzymuje! Naciskać, dobrze?",
+      "kr_sha256": "1e79ce6e4e1e1c876e46a0a47b141f63ecc83d2ae2b9f33bfda9a5abab1606c6",
+      "en_sha256": "268845532897edebfcb68a0e99650b0da67ac6f7814b5a7338a3b3f7be0229eb",
+      "origin": "ai"
+    }
+  }
+}

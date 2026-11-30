@@ -1,0 +1,24 @@
+get|Your problems… will be dealt with posthaste.
+lobby_morning|Faust doesn’t particularly enjoy locomotive travel. On a trip, it doesn’t always have to be the body that moves from one place to another.
+lobby_noon|It’s important to see through to the essence of things. For instance, your clock isn’t really a clock, and WARP trains don’t exactly warp.
+lobby_night|Don’t let rumors slip under your notice, Dante. Every canard starts from a crumb of truth.
+smalltalk1|To tell you the truth, Faust did not enjoy cleaning. It was the opposite, rather.
+smalltalk2|Do the ends really justify the means? Is the excruciating pain you bear really worth bringing them back?
+smalltalk3|You don’t seem to be as inquisitive of your situation as I am. Rather, have you decided to accept it, perhaps?
+smalltalk4|One day, I plan to collect every secret of the City and paint them all on a canvas. It’ll be something to appreciate.
+smalltalk5|Faust likes to travel from place to place. There is no better occupation than this in that regard.
+neglect|…They apparently disappear without notice on occasion. End of log.
+formation|Got it, let’s move.
+battleentry|Faust, commencing battle.
+battle_select|Things are rather busying at the moment.
+battle_endcommand|It will be quick work.
+battle_break|Tch!
+battle_enemy_break|Weakness noted.
+battle_kill|The job is done.
+battle_allydead|This is why I dislike trains.
+choice_success_p|Faust, mission accomplished.
+choice_fail_n|Perhaps we were too hasty?
+battle_clear|Let’s try and make it quicker next time.
+battle_clear_ex|Faust, reporting in with another flawless success.
+battle_defeat|Some personnel made rather unnecessary movements.
+gacksung|I’m starting to get a good grasp of this place.

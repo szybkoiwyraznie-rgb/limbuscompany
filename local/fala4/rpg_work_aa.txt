@@ -1,0 +1,416 @@
+16171 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>This is why the ideas of birth and death are both so terrifying and alluring at the same time. It's simply how we're made—to be human is to be tempted to play with what is taboo.</color>
+####
+16172 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>The Rouges are perpetually excreting. Birthing.</color>
+####
+16173 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>The Noirs want no part in any of that. They don't want to give birth to anything, nor do they wish to experience death.</color>
+####
+16174 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>And... Ta-da! This is what the Grand Magasin is to me:</color>
+####
+16175 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>A place where desire swells and bursts with no restraint, put on exhibit. Everything is for sale here.</color>
+####
+16176 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>Much like the little stray you've taken along.</color>
+####
+16177 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>A being born of the Grand Magasin itself... I wonder if that thing'll grow up to become a Giant like us, as the Rouges intended? Perhaps it'll find a seat where your mother used to sit?</color>
+####
+16178 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>... Well, at least the Head hasn't come kicking this place's door down yet... Which means it decided not to take issue with that kid's existence.</color>
+####
+16179 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>Why do you think that is? Is it because that thing can't exist outside Sisyphe anyway?</color>
+####
+16180 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>Say, have you ever thought about it?</color>
+####
+16181 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>Death, I mean, and the aversion to it. It's a perfectly natural response, isn't it?</color>
+####
+16182 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>That's why there are numerous requirements to satisfy before one can purchase Canned Experiences containing cruelty and violence.</color>
+####
+16183 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>Now then, some food for thought—have you ever wondered why sexuality, like death, provokes similar aversion and censorship?</color>
+####
+16184 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<color=#ebcaa2>There are many possible answers, I'm sure... But here's mine.</color>
+####
+16185 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ah, a slide~! A place for children, maybe?
+####
+16186 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Now, young Pwie... climb from this side, and—ah, be sure to stretch both of thy legs forward! And allow the declining path to carry thee...
+####
+16187 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... as I have demonstrated!!
+####
+16188 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Climb... from this side, and...
+####
+16189 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... That was fun.
+####
+16190 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Watching you have fun makes me happy, too~
+####
+16191 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+What's a slide?
+####
+16192 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It's a playground ride. You climb the ladders on one side, and <i>sliiiide</i> down the decline on the other side.
+####
+16193 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Would you like to give it a try, Pwie?
+####
+16194 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I don't like going down...
+####
+16195 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It's more fun than you might think~
+####
+16196 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Indeed, Pwie! Not once have I met a child who disliketh the slide. Prithee, give it a slide!
+####
+16197 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<We don't have much time, guys... How about we come back to it later?>
+####
+16198 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Prithee, Manager Esquire! It will only take but a moment!
+####
+16199 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<... Fine. It's just a slide, after all.>
+####
+16200 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Can I go again?
+####
+16201 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<... Why not.>
+####
+16202 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The manager has given their authorization. You may go again.
+####
+16203 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Woo.
+####
+16204 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Pwie happily bounced up the stairs to the top of the slide once again.
+####
+16205 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I wanna go again. I wanna go again.
+####
+16206 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Manager.
+####
+16207 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<... We should probably get going.>
+####
+16208 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+'Tis not to disagree with thee, Manager Esquire... Yet hast thou not seen how much joy this activity granteth the child? Just once more, and we shall carry on with haste.
+####
+16210 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Pwie runs to the top of the slide again without even asking us.
+####
+16211 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<... Uh... Guys, we <i>really</i> gotta...>
+####
+16212 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+You can ride it some more later.
+####
+16213 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Later...? When?
+####
+16215 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+In the end, we let Pwie play as much as they wanted.
+####
+16216 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Is it really that fun?
+####
+16217 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Did you... want to go on the slide too, Dante?
+####
+16218 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Are you thinking of riding the slide right now, Manager?
+####
+16219 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It's not much fun.
+####
+16220 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Found a piece of paper inside the drawer.
+####
+16221 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+[MISSING PERSON]
+####
+16222 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+[Description: Burn scar on the face, scarf, leather bag...]
+####
+16223 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+[Last Seen: Plaza Sisyphe, 1F, ■■■ Memorial Hall]
+####
+16224 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<... Burn scar?>
+####
+16225 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Someone you know?
+####
+16226 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<... Maybe. Where's Plaza Sisyphe, though?>
+####
+16227 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Meursault said nothing. He stared at the paper for a moment, seemingly lost in thought, then shook his head as if to say he didn't know.
+####
+16228 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Most of the documents are notices searching for particular customers. The one we saw earlier was the last one looking for a "person."
+####
+16229 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... I truly hope this isn't true.
+####
+16230 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Did the dice from the PA Room roll all the way down here?
+####
+16231 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Blocks assembled like a house.
+####
+16232 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Tried pushing on it, but it doesn't crumble. It's been solidly fixed.
+####
+16233 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+With the wish of returning home nestled deep within her heart, she's been laid to rest beneath a burial of flower petals next to all those who are lost.
+####
+16234 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Saw the briefest glimpse of a smile before the wall mixture slid down and buried the face behind it.
+####
+16235 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Mmhm, mmhm. Look at me, so dense and sturdy.
+####
+16236 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+My price won't ever stop going up.
+####
+16237 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Do you mind? Look away, or you'll wear me away with your gaze.
+####
+16238 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+A black sofa.
+####
+16239 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It's a slide. Is the fun part going down... or climbing back up after?
+####
+16240 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Handbag... -looking things are sitting still in silent, bated breath.
+####
+16241 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Clearly, much more care has gone into making these than the other ones on display.
+####
+16242 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Don't be shy! Witness the perfection that is my awakened children.
+####
+16243 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+How dare you filthy plebeians lay your hands on me!
+####
+16244 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I should never have considered you as allies.
+####
+16245 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Please don't do that. What did I ever do to you?
+####
+16246 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I just want to go home...
+####
+16247 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Everyone makes mistakes. I'll consider this as one...
+####
+16248 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Are you trying to destroy me? Please, stop this.
+####
+16249 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Oh no! My L2 vertebra!
+####
+16250 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Arrgh! You're breaking all of my joints!
+####
+16251 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Dude. I'll be <i>kewl~</i> this time, so don't do it again.
+####
+16252 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Be <i>kewl</i>, my dudes... No one's gonna buy me if you make a rip in my curtains.
+####
+16253 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ach! You just hit my sensitive spot!
+####
+16254 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ow! Don't hit me if you're not even gonna buy me!
+####
+16255 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+*yawn* Oww... it hurts... But ugh... It's trying to stop you is such a bother...
+####
+16256 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Are you trying to put me to sleep again?
+####
+16257 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Owie!
+Owie!
+####
+16258 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It hurts!
+It hurts!
+####
+16259 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ah, please stop...
+####
+16260 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I SAID STOP, YOU GODDAMN SHITBIRDS!
+####
+16261 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Unsightly, ugly fools... What do you think you're doing?!
+####
+16262 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I have to... make my 70th masterpiece... But... all that I've made are... failures...
+####
+16263 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+So busy filling the cracks on the wall, they don't even turn around to look at us.
+####
+16264 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Wait, stop! I-is there something you want from me? Just tell me what you want...!
+####
+16265 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+But... I've only just now faced the Voice...
+####
+16266 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<We need to tread only over the flower petals. Strangely enough, flower doesn't seem to bloom from under them.>
+####
+16267 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+That addresseth one issue indeed, alas... there were many other troubles along the way...
+####
+16268 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The paths are winding and confounding indeed, yet an even greater trouble is the Abnormality's cowardice...! To flit away like that at every opportunity!
+####
+16269 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hmm~ The arena was pretty complicated, yes, but it wasn't all that expansive, right? Considering the size of the Abnormality, there are only so many places it could go...
+####
+16270 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<No, it was pretty expansive... Ah, well. Let's try this again.>
+####
+16271 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Fie... To be defeated by such craven foes who attack from the cover of shadows...
+####
+16272 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<Ambushed by furnishings, huh...>
+####
+16273 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+We'll have to be careful to not attract too many drawers' attention.
+####
+16274 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<Meursault, you have to talk to the furnishings while you and the furnishing are both in the light.>
+####
+16275 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Yes, Manager.
+####
+16276 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+A rather healthy-looking pot of plant. Some of its leaves has been plucked out.
+####
+16277 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+.....
+####
+16278 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+These old, tattered pairs of shoes won't take us anywhere.
+####
+16279 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+There are papers on the table. One of them catches my eye.
+####
+16280 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+I don't know what to make of that.
+####
+16281 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+I'll commit that to memory and revisit it later. Right now, making our way upstairs is our priority.
+####
+16282 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+[Last Seen: Courthouse Sisyphe, Hall ■, Grand Auditorium]
+####
+16283 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+<... This has to be describing Dubois, right?>
+####
+16284 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+... Courthouse Sisyphe is an ancient form of the Sisyphe System.
+####
+16285 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+Unlike the things of eld, Dubois assumed a form that is generally accepted as human. If the individual this paper is describing truly is Dubois, I... fail to understand how this is possible.
+####
+16286 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+<This might've just been a coincidence, but...>
+####
+16287 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+<... Meursault, can experiences remain even when the memories of them have eroded away?>
+####
+16288 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+... I believe so, Manager.
+####
+16289 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+Don't think looking at it again will suddenly light the spark of inspiration in my head.
+####
+16290 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+A slide. It's so old and rusted that it might crumble if we tried to ride it.
+####
+16291 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+A chaotic jumble of remnants. Le Noir branded clothes... furnishings...
+####
+16292 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+Can't even tell if this is made from leather or fabric.
+####
+16293 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+A pile of broken furnishings. All that time, and no one's purchased a single one of them.
+####
+16294 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+Busily inspecting the fissure.
+####
+16295 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+The black couch... Le Néant falls still again under the shadows, awaiting.
+####
+16296 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+The black couch—or what it looked like at first, at least—speaks to us.
+####
+16297 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+Hm... The sunshine is indeed a warm and kind being... but it does not lead, nor does it promise us a tomorrow.
+####
+16298 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+The sunshine is no different from any other natural phenomenon. The sunshine is as much a sunshine as rain is rain.
+####
+16299 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+The Voice of Le Néant, on the other hand... has promised me a tomorrow.
+####
+16300 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+<... Le Néant.>
+####
+16301 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+If you are weary, feel free to rest your feet awhile. Though I can't promise it'll be too comfortable.
+####
+16302 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+<No thanks.>
+####
+16303 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+No thank you.
+####
+16304 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+Then farewell. I look forward to your deconstruction of this department store.
+####
+16305 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+Couch?
+####
+16306 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+... And here I was, surprised to see customers in the Furniture Hall again... I see that you are strangers.
+####
+16307 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+What happened to the other furnishings?
+####
+16308 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+They all met a predictable end. Concerned solely about making themselves more expensive, they failed to consider who, in their right mind, would purchase them.
+####
+16309 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+They refused to lower their standards even after the Rouges have stripped them of anything even remotely valuable, and... well, the results lay plainly before you.
+####
+16310 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+<... So you're the last survivor?>
+####

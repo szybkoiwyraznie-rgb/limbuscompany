@@ -1,0 +1,24 @@
+get|Hm… You can place new assignments on the left— Ah, you called for me.
+lobby_morning|…Is it… morning? C’est étrange. I do not remember clocking out.
+lobby_noon|Allow me… to nap for a moment. You can… have your lunch first…
+lobby_night|My evenings are mostly occupied with outdoor assignments. Ah, I had my rest earlier today, so it’s fine.
+smalltalk1|I have taken care of the task you told me. I currently have assignments from four people, so if you have another request to make… It will have to wait until I’m done with these.
+smalltalk2|It has… been quite some time since I clocked out last. However, I cannot leave while the work I’ve been entrusted with isn’t done.
+smalltalk3|You’re… curious about this drink, I see. No, it’s not my preference. It simply is the only method I have to relieve exhaustion quickly.
+smalltalk4|You’ll… do some of my work for me? I do not understand. These assignments are my responsibility. There is no need to share my burden.
+smalltalk5|The workload wasn’t always this heavy. When others left their work to me, I simply proved capable of handling it.
+neglect|…… (He’s snoring softly)
+formation|I see you need me.
+battleentry|Engaging in external assignment.
+battle_select|I presume you have a request.
+battle_endcommand|Entendu, will do.
+battle_break|Gasp.
+battle_enemy_break|The assignment is steadily approaching completion.
+battle_kill|One has been taken care of.
+battle_dead|Ah… Allow me… to rest for a moment…
+choice_success_p|It appears I… will be able to leave work on time.
+choice_fail_n|That has confirmed that I… will have overtime.
+battle_clear|Assignment complete. I’ll be returning to the office.
+battle_clear_ex|Assignment complete. …You mean that I can go home today. Entendu. Ouf…
+battle_defeat|Things… have gotten complicated.
+gacksung|Hm. You’re giving me a raise. Entendu. Pardon me then, as I have tasks to take care of…

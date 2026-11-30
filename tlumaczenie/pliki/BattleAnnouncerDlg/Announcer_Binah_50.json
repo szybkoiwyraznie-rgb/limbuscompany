@@ -1,0 +1,196 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_50_1].dlg": {
+      "pl": "„Wygląda na to, że pragnienie zrozumienia tamtej wizji pojęliście w pewnym stopniu.",
+      "kr_sha256": "a077704bf74528a4462a042c9d52c1eed767f6647cfdbd5cd03a3cada9e1636c",
+      "en_sha256": "63032bfd9e3b7bb023a0647cde1bbf377a5d750221741e706be65706685cf984",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_50_1].dlg": {
+      "pl": "„W tak krótką chwilę zdążyliście się tym wprawnie władać.",
+      "kr_sha256": "5638b5289f518b41022d4a7444fefd5fbd5d924dafb102aa45a4ceb24bbdc1e3",
+      "en_sha256": "c36bdd56e47e892efa755da3da2cc3b993b39bad7029b539c9ab26efdaa71357",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_adv_50_1].dlg": {
+      "pl": "„Wytrwałość zachowaliście nawet w postaci więźnia — tyle mogę stwierdzić. Jednakże... wciąż nie przysługuje wam prawo spoglądania ku dnu tego źródła. Wróćcie, gdy zdołacie patrzeć wprost w drogę, od której uchylacie wzroku.",
+      "kr_sha256": "40dca16602122882bebeeaec883aad2890cf0d9f15dcbf0cd2acb4b0c3ee281c",
+      "en_sha256": "ca0be9ef1e0fcaa4d65987b08926e3f6c5bb9109e62840d05f6cc1a5f2640d49",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_advex_50_1].dlg": {
+      "pl": "„Nawet gdybyście zdołali przerwać ten cykl, byłoby to zajście kompletnie jałowe. Połamane Skrzydła rozwiną się na nowo, a ten krótkotrwały opór wkrótce zostanie zapomniany.",
+      "kr_sha256": "080b450339a9483baaa80f5c4bc3a09984f43d187da91620ca5fdd059bbf5bf0",
+      "en_sha256": "79f7a1828564c73e0612cd81e0e58139a4802da6e95af25e7736d6b90e9359e6",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_50_1].dlg": {
+      "pl": "„Ich granica się rozpadła. Z takiej ruiny powrotu nie będzie łatwo.",
+      "kr_sha256": "9af6d031ab68b31774aeb34606882f54abb464f22f0b49bdf16f2c3c9864a35f",
+      "en_sha256": "d668f5e320cbd11bb9337a4ce3f01c93e0b6271bfa26f97bee4c48669ee61d0c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_50_1].dlg": {
+      "pl": "„Życie, które skończyło się za wcześnie... stanie się jednym z licznych grobowców tego miejsca.",
+      "kr_sha256": "aad51712dba793a22be701c3ea89cc209c1cf0f2c0e5b2b26b099d05c3238ba0",
+      "en_sha256": "f3e9d6eb39cb8ebf59e031323b65cf2857adc8c120c554d2b9dc74f3f535d92a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_50_1].dlg": {
+      "pl": "„Widzę, że otrzymaliście podarunek. Strzeżcie się jednak. Niech nie splami i nie wyblaknie waszych własnych barw.",
+      "kr_sha256": "2877a74f03cb7a83878c5a76243f671da90704d5d0982a3b14fba25583d62276",
+      "en_sha256": "3d0e1aac12bee824f2e19066a9049c35eac647eadea0ec976c7f3f51966bb5ce",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_50_1].dlg": {
+      "pl": "„Nie zapominaj. Wciąż, każdy z nas, spoczywa na dnie rozpaczy.",
+      "kr_sha256": "61352f02e6ceb1a1d8fc2d43604b5d6c0856ed5f48e68149d732364ad778fcbd",
+      "en_sha256": "c3f847d2e7f988a7f31c6f887e5f2120034ecb6c84501a7c40bbe2998443bae1",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_battle_defeat_50_1].dlg": {
+      "pl": "„Ach, cisza — najlepsza z towarzyszek. Nikogo nie ma... Tak. Po ostatnim oddechu zostaje już tylko taka cisza.",
+      "kr_sha256": "f62a16eb0a17c68e074b3ef073bef06cf48c42b742c460bb56323df91eb1ed68",
+      "en_sha256": "f291a0d2888386a4f9cb649ce6f1721032db5beb42ff3f783111ca82ebe57358",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_battle_win_50_1].dlg": {
+      "pl": "„Udowodniliście się. Będę przypatrywać się wam moimi oczyma.",
+      "kr_sha256": "118c6203a556bff748f503a52e8f866bdec4634ba2df676dfbf22eae4e3ed746",
+      "en_sha256": "126e80c616275a88558f24ae4c077a80e4802144a2313339cac745a44b4c89ba",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_50_1].dlg": {
+      "pl": "„To ziemia niczyja. Miejsce milczenia. Większość pracowników, którzy tu przybywają i się zatrzymują, traci zmysły i przyjmuje zapomnienie. Minęło naprawdę dużo czasu, odkąd rozmawiałam z kimś jak należy.",
+      "kr_sha256": "2f70a90d4c726ff81deab6248e5c60ccceb3ec5e56b83171a40cf16c1c775cb5",
+      "en_sha256": "108afdf71e0a9294298163c6a3bd292094ea6ab1d5621c65bfc03d5b93d76069",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_50_2].dlg": {
+      "pl": "„Przez bezsensowne pustki lat strzegę ich trumien, ofiarując konsekracje tym, którym nawet zaświaty nie są dane. To jedna z nielicznych rzeczy, które tu czynię.",
+      "kr_sha256": "acdd86e9392041600c338b34abd8ff894e367b93e17bdad93edfebcab1a587d2",
+      "en_sha256": "8d8c703bcac90fdb5daf7f3e4c085eeaeed9660c3314ea19ee25e4eed6809cf2",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_50_1].dlg": {
+      "pl": "„Muszę patrzeć na to wszystko aż do końca. Nie wolno mi odwrócić głowy od tego, choćby było ponad siły, ani zamknąć oczu.",
+      "kr_sha256": "a68539e1389b5559a6ae0a9f63eb958b7d3bc68a3e0c120982e3cafe3df9aec3",
+      "en_sha256": "c819a8546f17d67e96baa4a883eb451a5697e1ec5c616df18243c868e1691183",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_50_1].dlg": {
+      "pl": "„Posługiwać się E.G.O to jedynie naśladować to, co pożyczone. Jak widać... *chichot*",
+      "kr_sha256": "0c9ce59dffaf7f92734e6e6cecba36ec045b0266dbdc3ef0fa1f45162cc5d5c9",
+      "en_sha256": "928a5dab205480f8ae618c3b8ec88b20a5132ae1eb5ae462022789162af70f2d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_50_1].dlg": {
+      "pl": "„Nie dziwi, że nie znacie tego E.G.O. Nigdy przecież nie mieliście go we własnych dłoniach.",
+      "kr_sha256": "94aafc87800d8b51a99bde8076ded2f87e690367d7f75bf70be8900c6d5434df",
+      "en_sha256": "868351c27987646ff57c2c1fe7998785d5085155fade870ee4f37f8a2bcb3c2d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_50_1].dlg": {
+      "pl": "„Chcę jak najszybciej zobaczyć, jak pojmiesz to bolesne jarzmo i popadniesz w rozpacz. Pragnę widzieć, jak klękasz i rezygnujesz przed mocą losu. Zatem rozpaczaj powoli i poddawaj się swemu fatum. Odpieraj, dopóki się da... aż w końcu pęknięcie cię złamie.",
+      "kr_sha256": "4b2ca278df5cd5e239d1bf41b0a9246bc496c5ff2616c122ffd799112dc55409",
+      "en_sha256": "099bd8f1a24ab0d516dd8a4e53e80d72dcc7df2a31b6a0beccb6710f8ff5323d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_50_1].dlg": {
+      "pl": "„Nawet w takim stanie, z czasem, naprawi się z powrotem. Taka to natura Anomalii.",
+      "kr_sha256": "c4c3efd2e910fbe54a16856171f79d105166fc13aefafa666f79e29a8f742a45",
+      "en_sha256": "72565e81f924018710f3e6c97b367ed10002ed2402221a44424dfe474e8d7e1f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_50_1].dlg": {
+      "pl": "„Dobrze. Gdy coś przecinać przychodzi, trzeba ciąć mocnym pociągnięciem.",
+      "kr_sha256": "ce8f05f29cef0f709c4dd1a9cac866e85c50d6162c997044fb88f381a6cd32a2",
+      "en_sha256": "873ab579b050bbb2b1c64190d6fbdfd490b8b6968bdabbc6a4063876cadbd9a5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_50_2].dlg": {
+      "pl": "„*chichot* Została ci jeszcze butelka wina ku uczcie ku czci?",
+      "kr_sha256": "504ee9b3305397acd1d4fce8f175f9ecbb6f4431adaf7eeb293ab83d697db655",
+      "en_sha256": "e76d63476486ddbe7d3b405a9a7187d80461ef79e477b5ea9c75f4be1d2e807b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_50_1].dlg": {
+      "pl": "„Wyszła z jednostki izolacyjnej. Może po prostu było jej w niej za ciasno?",
+      "kr_sha256": "b9feb06bd1e10ab93642559c8b9862d1fe330dcaf96c66086f7ff853f87c9b7c",
+      "en_sha256": "b1869f675ae5dc6b2252880cdbbd5d4a50127762873195b1daf364753f3d9d41",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_50_1].dlg": {
+      "pl": "„Na szczęście reagują na Tłumienie Qliphoth. Będziemy mogli je uśpić.",
+      "kr_sha256": "94ef93a93a3c9def685635f4ae677201b85d49dbc154bc50feeee421df64e81b",
+      "en_sha256": "03e00fdd5c03040e86ae4c395765bd76baf866a319542a11dd5f5ef1afb0a7bf",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_50_1].dlg": {
+      "pl": "„Nauczyliście się już zapewne, że w każdym człowieku śpi inny świat, odmienny tak bardzo, jak ludzie różnią się między sobą.\\nJaka rzeka teraz popłynie, jaki świat się objawi? *chichot* Obserwowanie tego zapowiada się ciekawie.",
+      "kr_sha256": "e3cc9caf2370c2a692666df700bc191fa2ffc9bbb2b1985e7743fb76ef5ccfd0",
+      "en_sha256": "1df5e3a586367f7bdb181ca3440b1da749b858511b6dd93913ce4ea9e5d0b455",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_50_1].dlg": {
+      "pl": "„Jakie to uczucie — stanąć przed potężną, kipiącą falą bez jej pomocy? Odeprzyj ją teraz samodzielnie, na własnych nogach, o własnej sile.",
+      "kr_sha256": "20897430bb95509ceab4177c7ddd7bedd7235664878bddb47cb72332987d4a28",
+      "en_sha256": "8d6d30bcc42604317d1701fde9160f753e540390711b641d53bda6f13537d6b0",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_50_1].dlg": {
+      "pl": "„Nie pytajcie o moje imię. „Binah” nie jest imieniem osoby. To smutne miano miejsca, gdzie spoczywa wiele grobów.\\nJestem tylko tym, kto czerpie wodę. Czego chciecie, żebym dziś nabrała, skoro tu przybyliście?",
+      "kr_sha256": "ae4d156fb8000ca0eb0172caf4b67fbe7a4d4911e8a5c102000523746e15dc7b",
+      "en_sha256": "cd02bac474836e6d0965643c63853851973c863b63acf4c6aeefca4ccd6fbf9e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_50_1].dlg": {
+      "pl": "„Nie trwaj zbyt długo, pochłonięta żarłem zgładzenia wrogów. Nie trać celu z oczu: Anomalie są po to, by je wykorzystywać.",
+      "kr_sha256": "8b04675ee8ef1463c8c8c4a0d2ca023abfb573714cc8ae0aa80a769e6dbd0265",
+      "en_sha256": "c2e99ce45a48fd87bfabb2e2590bd9e88a6ec5b18c1a1e052aeffbf417893afd",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_50_1].dlg": {
+      "pl": "„Za każdym razem, gdy widzę taką szalejącą zdziczałość, nie mogę powstrzymać podziwu dla potencjału E.G.O.",
+      "kr_sha256": "ea55c3d09de8e81d72ce636bf63dee8d8bb7d093dffc0100f9cf64070824f82e",
+      "en_sha256": "3e55531644125733a12ccfa2fe9f7b96cd35fba811feedbf6cb4344027ed5eb2",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_50_1].dlg": {
+      "pl": "„Doskonale.",
+      "kr_sha256": "855b20172045678db4d8bbcf344be6d4a4f7d3b19afaec47330bf0f62e8efce1",
+      "en_sha256": "cccd2e909950ad5905d7c68ed4c241b48c54593d2fbcc63a9ec4e5d16cf0a780",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_50_2].dlg": {
+      "pl": "„Im słabszy umysł i ja, tym bardziej pragnie schronić się w łusze cudzego ja... A jednak była to niezejle zabawna parada.",
+      "kr_sha256": "4e202d717d815448fc0f536a7d3e1077354642b757af3ea5b2fc308d065bb695",
+      "en_sha256": "e47e687d9bc4587585d14f9dc053c724d2450538ed1e462b9910cc14c3675f99",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_50_1].dlg": {
+      "pl": "„Wina twojej niedojrzałości.",
+      "kr_sha256": "1777e961d39ba21a6fc617179bc9f5ef01a2e479756530c12f01d230d51825fe",
+      "en_sha256": "214b42368c234edb4b6af332d85e6e945031b8a5019e20e1f0f239ec831f3ba6",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_50_2].dlg": {
+      "pl": "„Choć to widowisko boli przy frontalnym spojrzeniu, i tak nic cię to nie obchodziło, nieprawdaż? Skasowanie pamięci i ucieczka tak, jakby nic się nie stało — to twój odwieczny Talent.",
+      "kr_sha256": "3ec66386f1628b30ba373e316366a52ec3a1bfc9f4d50bec5177c585b1a35016",
+      "en_sha256": "a0770005b6afaf6fab7aca59d3901fca302885050e483faf35648faad616f64b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_50_1].dlg": {
+      "pl": "„Wciąż zamknięty w tej ciasnej izbie, obsesyjnie przywiązany do nieosiągalnego ideału? To się nie zmieniło.",
+      "kr_sha256": "8f7b252f91a3aa7f6eff402fc7d70beffaf7623202347bb27bc50c81ba13e403",
+      "en_sha256": "49281ac4952085e59817bffabe8e53e2484d9bb631021d23d71f924ac08b8ac1",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_50_2].dlg": {
+      "pl": "„Wierzgaj i walcz, na ile siły pozwolą. Znajdywanie sprzecznej nadziei w tej mizerii to przecież twój Talent, nieprawdaż?",
+      "kr_sha256": "337dee7293712a936bfb639d1ca8e5e57229e5922969823deb63e2a7a36fdf12",
+      "en_sha256": "9f54cc066651e2994022b523ab7d6af46deabdc8e96e2608b5b22046c2af437f",
+      "origin": "ai"
+    }
+  }
+}

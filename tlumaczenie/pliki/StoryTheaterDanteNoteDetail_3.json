@@ -1,0 +1,99 @@
+{
+  "entries": {
+    "dataList[id=DanteNoteDetail_45].desc": {
+      "pl": "- Gniazdo w Dystrykcie 23.\n- W samym W Corp. jeszcze nie byłem, ale z rozmów z powiązanymi Tożsamościami wyłowiłem strzępy informacji.\nW Corp. prowadzi chyba usługę, która w jedną stronę teleportuje na dowolny peron połączony środkiem transportu zwanym pociągiem Warp.\nBilety na pociąg Warp są podobno bardzo drogie, a bilety pierwszej klasy wręcz absurdalnie.\n- …To czy nie można po prostu pojechać samochodem?",
+      "kr_sha256": "e00079ca59a0e04d44fcda0bc0ad01f372b7379dc26b381a122e68d4570dee65",
+      "en_sha256": "a09189761152e84b6ba634a05878ce290bf4a46b859726f18d4025fd1653b23f"
+    },
+    "dataList[id=DanteNoteDetail_46].desc": {
+      "pl": "- Proces synchronizowania Tożsamości z naszym światem za pomocą zebranych nici.\n- Podobno chodzi o dopasowanie Tożsamości, możliwości przyniesionej z innego świata, do obecnego Grzesznika. (Czyżby nić wiązała nasz świat z tamtym?)\nNawet jeśli świeżo wydobytą Tożsamość od razu nałoży się na Grzesznika, ten nie przejmuje chyba wiedzy ani umiejętności bojowych, które Tożsamość miała w świecie, z którego ją wydobyto.\nDlatego synchronizuje się ją nicią, co chyba podnosi skuteczność Tożsamości.",
+      "kr_sha256": "0ab25899152b89a88e2571ba33ed28ecb56d4ebaa2dab6fe05491ed401c66101",
+      "en_sha256": "071796e7b9e87dde1608358eac633f3ad5e8b847ca384f6af0b7254e33f2f9e8"
+    },
+    "dataList[id=DanteNoteDetail_47].desc": {
+      "pl": "- Podobnie jak synchronizacja: proces wzmacniania E.G.O Grzeszników za pomocą nici.\n…Tylko czemu to się nazywa interpretacją, a nie synchronizacją E.G.O?",
+      "kr_sha256": "0aa25a38cd2879a9b0d0cb75eee21cad49188c9a73bb503bbf12faf5669cc5a5",
+      "en_sha256": "6c5e60c64fae72188d9c57d93e23552d94ace54b86106106d72de3d36aeec073"
+    },
+    "dataList[id=DanteNoteDetail_48].desc": {
+      "pl": "- Gniazdo w Dystrykcie 18.\n- Z opowieści Grzeszników związanych z R Corp. wynika, że to Skrzydło trochę różni się od tych, o których dotąd słyszałem i które widziałem.\nSkrzydła na ogół dzięki Osobliwościom oferują różne wygody, które uprzyjemniają życie, a R Corp. zajmuje się raczej usługami zbrojnymi, czymś w rodzaju najemnictwa.\n- R Corp. jest groźnym Skrzydłem podobno z powodu jakości swoich usług wojskowych.\nOutis dodała, że w walce liczy się liczebność, ale też doświadczenie bojowe i nastawienie, czyli silna psychika.\nPod tym względem bojownicy R Corp. (żołnierze? pracownicy?) są podobno nie tylko liczni, ale każdy z nich to maszyna do zabijania, której nic w walce nie wytrąci z równowagi.\nGregor wtrącił, że już to, że żołnierze nie tracą ducha walki, nie uciekają z linii frontu i nie wpadają w panikę, jest czymś niezwykłym.\nMoże mają tam jakąś salę do symulacji wojennych?",
+      "kr_sha256": "3fa2a821ea8f7bf63217f7f34173803775491aba30d2f59e09c0e095d7098a0f",
+      "en_sha256": "498abe6a11f9ae49b7a612d44f08ca138626c6743ae08b25d409d5ec04d68061"
+    },
+    "dataList[id=DanteNoteDetail_49].desc": {
+      "pl": "- Zapytałem, czy stan synchronizacji MAX widoczny w PDA, gdy zużyje się na Tożsamość wszystkie nici, to już koniec.\nCiekawiło mnie, czy wtedy Grzesznik naprawdę staje się taki sam jak ten z tamtego świata.\n- Teoretycznie podobno tak.\nGdyby Tożsamość wydobyta z określonego momentu w swoim świecie zebrała więcej doświadczenia (na przykład dalej szlifowała umiejętności bojowe), mogłaby powstać nowa możliwość, a z nią dalsza synchronizacja.\nTyle że Tożsamość zostaje chyba utrwalona w momencie, z którego ją wydobyto. Nowe umiejętności czy zdolności chyba w niej nie rozkwitną.",
+      "kr_sha256": "62953e63927eab1fa82346f57a0b0bbc2daabf3a5753499ca2dc4ac6d036246c",
+      "en_sha256": "e7e1c1027bbdca109d595e08ecca1c59016618d034950037b5d28417d579fda1"
+    },
+    "dataList[id=DanteNoteDetail_50].desc": {
+      "pl": "- Kiedy Grzesznik (albo Grzesznik w nałożonej Tożsamości) przedrze tak zwany bilet szkoleniowy Tożsamości, wpływają w niego podobno jakieś doświadczenia.\nDzięki nim może stać się silniejszy niż Tożsamość w świecie, z którego ją wydobyto. (Tak przynajmniej jest w teorii, mówi Faust).\n- Rozumiem, że rośnie biegłość w walce, ale czemu rośnie też siła fizyczna, na przykład wytrzymałość?",
+      "kr_sha256": "399f6da1265e7b8e38cd6a47d295ad1f8718b4890367f922d579e20f5c95f705",
+      "en_sha256": "124bd5420dfb119283488ee706a82b728f6250a2444ba068832718bed96d1885"
+    },
+    "dataList[id=DanteNoteDetail_51].desc": {
+      "pl": "- Od Faust i Yi Sanga usłyszałem niejasne, ale na swój sposób sensowne wyjaśnienia.\nPrzy wzmocnieniu biletami wzmacnia się samą Tożsamość: jej ramę, szkielet.\n- Jeśli dobrze to zebrać, przy wzmacnianiu rośnie chyba tylko siła ciała.\nWzmacnianie odbywa się podobno na modłę świata, z którego daną Tożsamość wydobyto.\n- Do tego, gdy wzmacnia się Tożsamość, która używa protez, twardnieje chyba na przykład materiał, z którego są zrobione.\n- Tak czy inaczej, silniejsze staje się chyba tylko ciało, nie duch.",
+      "kr_sha256": "ea4c3dc2750f6c81c6e454fcd56ace184a0d2c24b95d9192864eeb2d4697812a",
+      "en_sha256": "34c80d495ef186c087a67a5b4aff8dbf593fc3af26bb7365ddd3470024aee716"
+    },
+    "dataList[id=DanteNoteDetail_52].desc": {
+      "pl": "- Zapisuję, czego jeszcze się dowiedziałem.\n- Z pociągu Warp korzysta się podobno dlatego, że samochodem wprawdzie da się dojechać wszędzie, ale to zbyt skomplikowane.\nW sumie, kiedy przypomnę sobie choćby procedury wjazdu do Gniazda K Corp., to była potworna mordęga.\n- Z dalszej rozmowy wyszło, że bardziej niż o formalności chodzi o to, że drogi nie są sensownie połączone.\nWiją się i plączą tak, że przejazd samochodem przez Zaułki do innego obszaru Miasta trwa absurdalnie długo.\n- Nawet jeśli w linii prostej jest blisko, drogi, którymi naprawdę da się dojechać, są potwornie zagmatwane.\nMiędzy Gniazdami są podobno szerokie, przelotowe drogi zwane autostradami, ale i korzystanie z nich wiąże się z różnymi warunkami i opłatami.",
+      "kr_sha256": "8393304de8f6458ae009495d36a6a0589c1bb121b9cc54f60fe5459485474a9d",
+      "en_sha256": "145e7abaf360a6c72dfb5f7366da552ba26d25d05199e65c00df801de39c53a4"
+    },
+    "dataList[id=DanteNoteDetail_53].desc": {
+      "pl": "- E.G.O, którego używają Grzesznicy, to, podobnie jak Tożsamości, możliwość wydobyta z jądra jakiejś Anomalii dla pasującego do niej Grzesznika.\nAle żeby w pełni korzystać z E.G.O, trzeba Anomalię zrozumieć i zinterpretować, stąd nazwa: interpretacja.\n- Im dalej posuwa się interpretacja, tym pełniej rozumie się wewnętrzny obraz Anomalii, z której wywodzi się E.G.O, a dzięki temu rośnie jego siła i skuteczność.\n- E.G.O to chyba przejaw jakiejś siły duchowej.\nNic dziwnego, że interpretacja Anomalii i E.G.O jest taka ważna.",
+      "kr_sha256": "c19d14b978218141bc967b78ef6d21e68d97f23cf66be52fe41d625bdb187868",
+      "en_sha256": "3e38c80260622c3df93e13fa967bce7743bd6f2af6fc210f22ca5ab9a938c107"
+    },
+    "dataList[id=DanteNoteDetail_54].desc": {
+      "pl": "- Zapytałem, czy nie da się wzmocnić Tożsamości powyżej poziomu 30, który widać w PDA.\n- Ta wartość wiąże się podobno ze Złotymi Gałęziami, które zbieramy. Do tego usłyszałem, że dalszego wzmacniania Tożsamości bym nie wytrzymał.\n Czyli z czasem będzie można je wzmocnić bardziej niż teraz?\n- …I właściwie, skoro wzmacnia się samo ciało, to co to ma wspólnego ze szkoleniem? Czemu to się nazywa biletem szkoleniowym? Czy szkolenie nie odbywa się przez synchronizację?",
+      "kr_sha256": "0309ec86017cbad76bc74c00ea53160ae79a327ebbfa13fab954ee7246eac849",
+      "en_sha256": "e1402767e8ca7583e6f54da6f309f560f13eecb6c766604436fa0b9645414fd4"
+    },
+    "dataList[id=DanteNoteDetail_55].desc": {
+      "pl": "- W rozmowie z Grzesznikami w Tożsamościach z W Corp. dowiedziałem się czegoś wstrząsającego.\nWprost mi tego nie powiedziano… ale pociąg Warp jedzie w rzeczywistości raptem kilka minut, za to pasażerowie odczuwają ten czas jako potwornie długi, więc zwykle tracą rozum, a ich ciała przybierają groteskowe kształty.\nI za każdym razem trzeba to wszystko fizycznie uprzątnąć.\n…Całe szczęście, że jeździmy autobusem.\n- To tylko domysły z tego, co usłyszałem od Tożsamości Grzeszników, więc nie powiem o tym pozostałym; zapisuję to tylko tutaj.",
+      "kr_sha256": "598f901a3aeaf6e59a334d81a456095261547ef8c02e2874a75273d83c13f2ba",
+      "en_sha256": "17cc3b807559886239b272d21dd24e12d3a0613da144242848e02ab7cc4eca55"
+    },
+    "dataList[id=DanteNoteDetail_56].desc": {
+      "pl": "- Z rozmów z Tożsamościami z R Corp. wynika, że jest tam 4. Stado, podzielone na Zespół Królików, Zespół Reniferów i Zespół Nosorożców.\n- Zespół Królików to podobno wszechstronni bojownicy do różnych operacji.\n- Zespołowi Reniferów po jakimś zabiegu wyrosło na głowie poroże, którym zamieniają siłę umysłu w fizyczne uderzenie.\nDlatego podobno ciągle łupie ich w głowie.\n- Zespołu Nosorożców nie spotkałem, ale z tego, co zebrałem, specjalizuje się chyba w rozwalaniu wszystkiego dookoła.",
+      "kr_sha256": "db9a1692222726b3474f8ad0c46340a4306dc01c3f5ae5089f9e19dbea03f0bd",
+      "en_sha256": "765c7f0f65c5e8ddebe59fac5c3ab6c65d2edf4d5e61ffa72af9c43f12f475c7"
+    },
+    "dataList[id=DanteNoteDetail_57].desc": {
+      "pl": "- Zapytałem, czy skoro czas płynie dalej, w świecie, z którego wydobyto Tożsamość, dzieją się też kolejne wydarzenia.\n- W odpowiedzi usłyszałem, że dokładnie nie wiadomo i że to nieważne.\nLimbus Company chodzi tylko o siłę bojową Grzeszników, więc to, co stanie się z tamtym światem albo z Tożsamością po dalszej synchronizacji, chyba nikogo nie obchodzi.",
+      "kr_sha256": "4bb0c8e5c392f183a1cd58087ab0b4b5f4bf64aa407159ccaa61e6057c119029",
+      "en_sha256": "8fc6e2f18f8cd9de24a9471140c99e3a22609247e8260f00739172c707980a16"
+    },
+    "dataList[id=DanteNoteDetail_58].desc": {
+      "pl": "- O ile w synchronizacji nić łączy ludzi z różnych światów, o tyle nić używana w interpretacji przypomina raczej drut, którym rozsupłuje się jądro Anomalii.\n- Według Faust interpretację też chyba będzie można posunąć dalej niż teraz.\nPodobnie jak przy synchronizacji i wzmacnianiu Tożsamości: gdy zbierzemy więcej Złotych Gałęzi, możliwa będzie podobno dokładniejsza interpretacja.",
+      "kr_sha256": "d55f220e1e66b8deb1b63aa7c86c63f04aeca5f0ba37f473079053305b9fd014",
+      "en_sha256": "772ea815c74af9afe42be74682edefdff06e3516ea52f701195482165943b99a"
+    },
+    "dataList[id=DanteNoteDetail_59].desc": {
+      "pl": "- Przynajmniej E.G.O, którego używają nasi Grzesznicy, działa chyba tak, że przyswajają sobie emocje czy jaźń Anomalii, która jest jego nośnikiem, i używają ich jak własnych.\nSam tego nie doświadczyłem, ale…\n- Według ich relacji przypomina to uczucie, kiedy cudze poglądy nas poruszą albo kiedy wcielamy je we własne życie.",
+      "kr_sha256": "c7f547c8b156515284ea647dea73c49f569c8ba8f3f6bc279a319c03829c6fe9",
+      "en_sha256": "f0d2740474078abd71eb17e63b06ba932795f71636bdb615b9221c0ffa1168e8"
+    },
+    "dataList[id=DanteNoteDetail_60].desc": {
+      "pl": "- Ich cechą jest chyba też to, że trudno je wyjaśnić logiką czy fizyką klasyczną; człowiek tylko się zastanawia: jak to w ogóle działa?\nFaust mówi, że w moim obecnym stanie nie ma potrzeby na siłę tego rozumieć, ale…\nMięso, które z chlupotem odrasta na uciętej ręce, i szczęście, które rośnie od przyklejenia naklejki, to chyba nie są zjawiska, nad którymi można przejść do porządku dziennego.\n- …Chwila, to moja głowa też jest Osobliwością?",
+      "kr_sha256": "67cab732028715015aff848441250c46aa6feee45a42fbc73435c8878f7c2d1c",
+      "en_sha256": "06cfd51d8805cbc810c9b090cd6aa7bfae55279311d4c458c54518c8b0752cb9"
+    },
+    "dataList[id=DanteNoteDetail_61].desc": {
+      "pl": "- Grzesznicy, zbliżając się do tego przedmiotu, czują chyba dziwną siłę, coś jak zawroty głowy.\nNazywa się to też rezonansem; może działa to podobnie jak bóle głowy, które czułem.\n- Gdy już odzyskamy Złotą Gałąź, Vergilius chyba wzywa ludzi z innego działu, którzy się nią zajmują.\nKiedy zapytałem, powiedział tylko: “Idzie do centrali”.",
+      "kr_sha256": "2146ce7de00a319d7d34da28af37f8d9d0c9ddd9022a691efe4db391c7f0d7ae",
+      "en_sha256": "383ae73506975c26e16b04c4a618c567a4081547022ae1887b3e88a936cc9a92"
+    },
+    "dataList[id=DanteNoteDetail_62].desc": {
+      "pl": "- …Tyle że kto zamiast dać się poruszyć, całkiem zatraci się w tej jaźni, tego nośnik potrafi skorodować.\nPrzez to Grzesznicy już kilka razy zginęli…\nA mnie bolało jak cholera.",
+      "kr_sha256": "131ce7ac7ec3a7de73ef31bcb2de4e85f278b8defeab25592240d1105cc7fb1d",
+      "en_sha256": "4578ced1164621562c02f9062fc4d7ccab44de8042cbdad6c0a8f199c1ce9b92"
+    },
+    "dataList[id=DanteNoteDetail_63].desc": {
+      "pl": "- W dawnym L Corp. Anomalie dzielono podobno na pięć klas.\nYuri mówiła, że kiedyś w L Corp. klasy przyznawano według wydajności pozyskiwania energii.\nLimbus Company chyba dzieli je według tych samych klas.",
+      "kr_sha256": "5ca968e2c1498fed030b337f33bb3452ba16d733f9494c28102f747c44007fa5",
+      "en_sha256": "23b9df2de9d8a074fd14b1747c35245f39e7d1657dab57c19061fde802c53629"
+    }
+  }
+}

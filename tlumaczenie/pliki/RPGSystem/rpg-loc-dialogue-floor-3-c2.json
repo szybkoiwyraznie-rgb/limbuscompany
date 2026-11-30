@@ -1,0 +1,286 @@
+{
+  "entries": {
+    "dataList[key=D3503].texts[#0].text": {
+      "pl": "Nożyczki Alterationist. Choć ostrza stępiły, zdaje się gotowa ściąć niemal cokolwiek.",
+      "kr_sha256": "86533232cab8dce8da91f40a0c111220a359e59111cd1522a8a73801a0926cbf",
+      "en_sha256": "8acf1e008c60a36f43daa3a04fe143f727ad649d4bada3714c777f66448ec0ef",
+      "origin": "ai"
+    },
+    "dataList[key=D3504].texts[#0].text": {
+      "pl": "Dekoracja pozbawiona swej skóry.",
+      "kr_sha256": "2011f000414b5acee561ad7657b9944d862fc7f79badacdbf8b4597195aee23f",
+      "en_sha256": "b83fbb5a8fad47cfa56b787bbaa9a6cd8baefb18c5e4c5f2b4bc39d246e72c72",
+      "origin": "ai"
+    },
+    "dataList[key=D3505].texts[#0].text": {
+      "pl": "Kanapa jest cicha.",
+      "kr_sha256": "a83e9cea3e8a0efaf279b8e98dd33b28e1eb9058174f755a4ddb2e6e392f576a",
+      "en_sha256": "47aff1011dd8c379a6f5acfe5d975a0ff408cd8636210b99d3a0bb59d79fa006",
+      "origin": "ai"
+    },
+    "dataList[key=D3506].texts[#0].text": {
+      "pl": "Martwe ptaki i taśmy walają się po ziemi.",
+      "kr_sha256": "ad83f6c0936bf6c95f8c0f9029dffed0b2870dad6115c0ef66c057bafa73e8f1",
+      "en_sha256": "ab4fb034ac8042680839d207e537310dfb1195d544d865a57d7cb2cc4c3fedba",
+      "origin": "ai"
+    },
+    "dataList[key=D3516].texts[#0].text": {
+      "pl": "Zwalony filar, choć nie zdaje się to być dzieło czasu. Ktoś umyślnie powalił go na ziemię.",
+      "kr_sha256": "3150a7db1bc73b6e0ee10d2669af9cbb2d75c800fa609485cea18a9ea09d1a66",
+      "en_sha256": "670b930bb0ed9160d97d6c8bec0b6fd96c08b0cbaa44ff2e4eee1fd2302a9165",
+      "origin": "ai"
+    },
+    "dataList[key=D3517].texts[#0].text": {
+      "pl": "Większość skóry została oderwana. Niektóre mają na sobie to, co zdaje się być śladami zębów.",
+      "kr_sha256": "912af46930847ef60a308e5fb4305ff8f5404b37f5599ceeb980d692c150c6e9",
+      "en_sha256": "b72fc25fa0cc0d3bfe3ab1b0785f05841ae4d5b234f9435ca96598c228b93a82",
+      "origin": "ai"
+    },
+    "dataList[key=D3520].texts[#0].text": {
+      "pl": "Ubrania wewnątrz ekspozycji są wciąż dobrze zachowane.",
+      "kr_sha256": "d3687eac24d42d9c94be53a0b95502221cf34728c78f6beded32c3bcabe028ac",
+      "en_sha256": "1f42fe6c799a62fb235805ad4b29c34c4b0b3bd955e796763519ad912cb76104",
+      "origin": "ai"
+    },
+    "dataList[key=D3521].texts[#0].text": {
+      "pl": "Pełno tu gał—<i>rzeczy</i>, które kiedyś były gałkami ocznymi. Śmierdzi zjełczałe—nie da się użyć tych.",
+      "kr_sha256": "860d20e37542cba0c6358b4b2158550e481e6c59a0f5817a989e4567c474c33a",
+      "en_sha256": "063d66e7378adc4be7c681044b17a5f6e89acdf1f5ebeed5073c6b907cf19b55",
+      "origin": "ai"
+    },
+    "dataList[key=D3525].texts[#0].text": {
+      "pl": "Zwalony filar. Ma tylko wysokość pasa... Powinno być całkiem łatwo go przeskoczyć.",
+      "kr_sha256": "83f7d858de25dd52e55e42d8cb0de163f1fb041d33eeb6fa31cd0ca2d3900fd7",
+      "en_sha256": "4b691974b6b054f2bf72cad771d2ec17b16a60c99d6b6857702694f1849fcff3",
+      "origin": "ai"
+    },
+    "dataList[key=D3525].texts[#1].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D3525].texts[#1].text": {
+      "pl": "<Meursault, czy nie możemy po prostu przeskoczyć tej rzeczy?>",
+      "kr_sha256": "eefc3df7ef28eafd7e8d3686831d4883638aefa856852d09722f3514ad654118",
+      "en_sha256": "78828db73f3a49463dd882d2b579fdeb03e1a221934883dcec7a5b7dfea5d3e4",
+      "origin": "ai"
+    },
+    "dataList[key=D3525].texts[#2].speaker": {
+      "pl": "Meursault",
+      "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
+      "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[key=D3525].texts[#2].text": {
+      "pl": "... Uczynię próbę.",
+      "kr_sha256": "fc4c08c462d3bf96175b7fa42593efe30c18ed70174e08f23f2b121f5cd8db5e",
+      "en_sha256": "12bee33c9eb3a16986d86db8617934aa18eae84ca03514fba463ef461c11d65a",
+      "origin": "ai"
+    },
+    "dataList[key=D3525].texts[#3].text": {
+      "pl": "Meursault cofnął się kilka stóp od filaru, rozciągnął ramiona i nogi, następnie podjął próbę skoku z rozbiegu...",
+      "kr_sha256": "c8e4a8b351a2f9076249ad3f21c5a4b99c486cae2a15e96d43c4cb0193e648f8",
+      "en_sha256": "81b19b68d8b6d6849e14dd11abf4b81eb467baf0e71dc229e52c64f52dbc1001",
+      "origin": "ai"
+    },
+    "dataList[key=D3525].texts[#4].text": {
+      "pl": "... ale natychmiast spadł płasko na ziemię, jakby coś postradało go w połowie lotu.",
+      "kr_sha256": "09527017674eff125f533a9e61e4014433f5bcfb1febce4a765c2d8556d2e68e",
+      "en_sha256": "fa6c1d5cfb8072aedc55179123fc2bc4280592941fa81ad6d0d7bd1922f1849f",
+      "origin": "ai"
+    },
+    "dataList[key=D3525].texts[#5].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D3525].texts[#5].text": {
+      "pl": "<... Przepraszam.>",
+      "kr_sha256": "8fcccce177b1536b2b9254418c765428016116c3c676c476f5199b8239971ae1",
+      "en_sha256": "031215e1bd1e0e5a00e8789f48bffe7148ef05ff0b8ac5356b962e0bbfabdd90",
+      "origin": "ai"
+    },
+    "dataList[key=D3525].texts[#6].text": {
+      "pl": "Meursault otrzepał się i wstał, najwyraźniej nietknięty.",
+      "kr_sha256": "673fe16ca01af9ea727b60c9f5ba31627e7d2c7bd323ea9e82a6cb55d057cafe",
+      "en_sha256": "2c79476006fdf094b3afb3a9a075acc40adbd2032c8e1a7325a6af31d935af3f",
+      "origin": "ai"
+    },
+    "dataList[key=D3526].texts[#0].text": {
+      "pl": "Zwalony filar wysokości pasa. Nawet Meursault nie zdołał go przeskoczyć.",
+      "kr_sha256": "45a678526bce99f7d262e59f6e9cf3fac23fe4a6794bae63b0c8e054c9dc47cc",
+      "en_sha256": "1c18f415a78345a5edcc5f78f7edc97499598b3aa655f26e7a92a4441d63c4b5",
+      "origin": "ai"
+    },
+    "dataList[key=D3527].texts[#0].text": {
+      "pl": "Pod zwalonym podium leży Certyfikat Autentyczności Le Noir.",
+      "kr_sha256": "285f3aecd6fb8efc6efebc979f0ddb0fa6528c77413584e722d145c6f0cd4d4a",
+      "en_sha256": "d76ca1f3cc3d1d51eca8038e85f7b1f3fb0f3bf41b49773b55876418b41fe27d",
+      "origin": "ai"
+    },
+    "dataList[key=D3527].texts[#1].text": {
+      "pl": "[Drogi Kierowniku Piętra 3F.]",
+      "kr_sha256": "97490fdfa177b03657c0286d64cc5d95b1b2ec27fced6cd0c6e54732916f0cbe",
+      "en_sha256": "629d393ad6a0cadc30529c031dbfc12c90ee53c7cd479d803ea26ab56efdab2e",
+      "origin": "ai"
+    },
+    "dataList[key=D3527].texts[#2].text": {
+      "pl": "[W niepokojących czasach jak te, w których nasz Głos zamilkł z przyczyn, których nie wolno nam ujawnić, my z Le Noir rozpaczliwie potrzebujemy twojej transmisji.]",
+      "kr_sha256": "48eca8a5fc884426e4c3c6310b09beb37a0254692080301bf579619a4ef7b3e5",
+      "en_sha256": "f47a23e42df046c398d6ab939ca6e4b8a10c7bfdabf74f756493f912c3f9270e",
+      "origin": "ai"
+    },
+    "dataList[key=D3527].texts[#3].text": {
+      "pl": "[Błagamy cię, odwiedź Le Noir, nim nawet sama idea trendów nie stała się przestarzała.]",
+      "kr_sha256": "f629717c620b0151d4f949f7097663314cd405cc874945898a213c4d31ae65a8",
+      "en_sha256": "617a3acaba745f64770145487fbae5a10c5560c2ea74e601c00b7092350fa3c7",
+      "origin": "ai"
+    },
+    "dataList[key=D3527].texts[#4].speaker": {
+      "pl": "Sinclair",
+      "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
+      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
+      "origin": "ai"
+    },
+    "dataList[key=D3527].texts[#4].text": {
+      "pl": "... Cóż, podium jest puste. Może Le Noir zdołało skutecznie zrekrutować ją?",
+      "kr_sha256": "931dd414350de21554a32cb5357c6275d010637c817a5aaba4337b8dabb317b6",
+      "en_sha256": "72416449a6773bc41c7bd5ea70f9c0238d7a0af32a53fba5474b39292759fed5",
+      "origin": "ai"
+    },
+    "dataList[key=D3527].texts[#5].speaker": {
+      "pl": "Outis",
+      "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
+      "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
+      "origin": "ai"
+    },
+    "dataList[key=D3527].texts[#5].text": {
+      "pl": "Albo Rouge. Nie ma dowodów sugerujących, że opowiedziała się po którejkolwiek stronie. Nie przeoczaj możliwości, że została ukarana za odmowę wyboru strony.",
+      "kr_sha256": "0a7e96ac20948dd9f77c7972f43da12f2bfb1f733820bbf2f6c9e649fb4f9320",
+      "en_sha256": "d005e8979e399f2852ca8606e8209a02238e69ea3e551e5ca03b6c300caf6d2e",
+      "origin": "ai"
+    },
+    "dataList[key=D3527].texts[#6].speaker": {
+      "pl": "Outis",
+      "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
+      "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
+      "origin": "ai"
+    },
+    "dataList[key=D3527].texts[#6].text": {
+      "pl": "Lecz sądzę, że musiałaby zdecydować, gdzie leży jej wierność. Nie ma czegoś takiego jak prawdziwa neutralność do końca.",
+      "kr_sha256": "1a7ae20af111609cb9f921d46ec59a01a8e172c0b64117965c7a4218f63661c6",
+      "en_sha256": "12d968ec5078965c340300df8659650196738e63395490dc266a4b1c725b5452",
+      "origin": "ai"
+    },
+    "dataList[key=D3528].texts[#0].text": {
+      "pl": "Certyfikat Autentyczności Le Noir. Obok niego jest następny, potem następny. Musieli wysłać kilka.",
+      "kr_sha256": "7ba1c045ca4ef22baac36b34f49d8f405dbc5e74f38ecb773d11eec2f1b9e664",
+      "en_sha256": "048fe2d2bdb6dfedaa72a39d0c47aad8f544678ce0a865d65daaf2fea02fa16f",
+      "origin": "ai"
+    },
+    "dataList[key=D3529].texts[#0].text": {
+      "pl": "Ktoś zniszczył ten wentylator w akcie celowego wandalizmu. Gruba warstwa kurzu w nim została usunięta.",
+      "kr_sha256": "6c29e640ca8411f1da670ddac4e0e148a0bda276acd139a15d022e097298458e",
+      "en_sha256": "c40f3867432997e70f60a48a18429ab62ebfef0fc5df78950a874c85db323ec4",
+      "origin": "ai"
+    },
+    "dataList[key=D3530].texts[#0].text": {
+      "pl": "Wentylator się obraca. Powietrze wokół nas czuje się odrobinę mniej zastałe.",
+      "kr_sha256": "c338f4214f651974f60940122b8340d90b3d139aec824b88b3ed3520d2fd3bcf",
+      "en_sha256": "cb423f56d83769a3b73140374b2d72e4be0e8b8c91bb153ddbc8ccc4bf8967af",
+      "origin": "ai"
+    },
+    "dataList[key=D3536].texts[#0].text": {
+      "pl": "Rury, które niegdyś przekazywały dźwięki, leżą splątane jak nitki.",
+      "kr_sha256": "31b426d8ab81686872387ba5108159fb4c7352a124f065306ea160dc91df7a3f",
+      "en_sha256": "f9ec020c3e450b3479ec55173bf2f4a67581ea28416aade2b366886cde639aac",
+      "origin": "ai"
+    },
+    "dataList[key=D3539].texts[#0].text": {
+      "pl": "Stara kość. Nikt zdaje się nie grał nią przez wiele, wiele sezonów.",
+      "kr_sha256": "3a035b9c42f7ccadbe2f33a505c81e123889f28a2a5b36479ad4fde57be588ea",
+      "en_sha256": "b5be54e6484ef074513a0e7927f85eebaddb225fa88a6fab0fe913f56b60d4e5",
+      "origin": "ai"
+    },
+    "dataList[key=D3543].texts[#0].text": {
+      "pl": "Stos szczątków i resztek ze wszelkich rzeczy. Głównie ubrań Le Kaki, którzy po prostu płynęli jak boje z prądem trendów mody.",
+      "kr_sha256": "19c68baa8ee0020369c98ac52d698456802c766766351a600598582dffce29d8",
+      "en_sha256": "ff6f7f0692391b6eecdc80f82b3a264fff1bc58c942821affb8bdf992110b2d9",
+      "origin": "ai"
+    },
+    "dataList[key=D3544].texts[#0].text": {
+      "pl": "Przed zepsutą rurą jest stos taśm. Po przeszukaniu go przez chwilę, ten sam Głos, który niegdyś mówił w sklepach Le Noir, gra przez moment, rozciągając się i ciągnąc... aż zamiera.",
+      "kr_sha256": "4338972a8df33ffa17e1ea753610f0c1358e2ddebda38f8c0e239e4aac139dcb",
+      "en_sha256": "7f87669befb20af4c88cabc74413b43773de09fadc9dc1c44a449d33ac15a479",
+      "origin": "ai"
+    },
+    "dataList[key=D3550].texts[#0].text": {
+      "pl": "Z rury dobiega niemal niepostrzegalne drganie. Po nachyleniu się blisko otworu drganie jaśnieje i zamienia się w głos.",
+      "kr_sha256": "93332c91efdbd1179d3df83692eac9b3baf96071eec0ee8ccb35bccb4a2db221",
+      "en_sha256": "2768fc1a61cddc782b7ea6f490d5b5f78330669cbcd38ebd654a4e8108603911",
+      "origin": "ai"
+    },
+    "dataList[key=D3550].texts[#1].text": {
+      "pl": "[Dooo... Jako rozkaaaaz... rozkaaaaazy...]",
+      "kr_sha256": "d0d18f6d5791844c375959b2e1bb24afe7989673a5fa6c156df65ade82940459",
+      "en_sha256": "8b2e0f28d8af830a1df1fae04bdad73de4ca42cd6f0bb007c90b52022339e4c7",
+      "origin": "ai"
+    },
+    "dataList[key=D3550].texts[#2].text": {
+      "pl": "[Paaamiętaaaajjjjj.... bóóóóóóól...]",
+      "kr_sha256": "e89d19e652875f3d5f2bd83e04077e72f70408daad4502cef2c74c8112464dd2",
+      "en_sha256": "3060fdfd7f9ec1d0a488febde75b76b075b92123a484f61d57f9195c1fb55fb4",
+      "origin": "ai"
+    },
+    "dataList[key=D3551].texts[#0].text": {
+      "pl": "Starożytny głos pozostaje uwięziony w cyklu, przybity na miejscu, niezdolny odejść.",
+      "kr_sha256": "28da94ce904fa9f48b01a85918f4b8aff657b25db2a17a026141f0eb00b012c9",
+      "en_sha256": "4f145040b4c80a5e9ec7ed5645c70aa405c5efdf312216636403f796989dddd8",
+      "origin": "ai"
+    },
+    "dataList[key=D3555].texts[#0].text": {
+      "pl": "Na pierwszy rzut oka wygląda na całość, lecz bliższe zbadanie ujawnia, że wszelkie części, które były łatane Złotą Żywicą, zostały rozdarte.",
+      "kr_sha256": "741b16b4128e08ac378fdcd511ca45d277801a2c7a663dca9c63d6b865b31f0a",
+      "en_sha256": "53a0f85aa1c242082caba1342295cd9cf61e01d7a771e2cd96f6f29694f7e459",
+      "origin": "ai"
+    },
+    "dataList[key=D3557].texts[#0].text": {
+      "pl": "Odłamki kości i kleksy ciała widać między pęknięciami.",
+      "kr_sha256": "6d4f68c43b4d8d3bb87d084b8d691a40dc2ad0b6b357e8916e2671ee8557c43c",
+      "en_sha256": "96653df008279db7b32cee6ce2453c3cd1ef3ac845e12bff8a4aef1335e024a6",
+      "origin": "ai"
+    },
+    "dataList[key=D3560].texts[#0].text": {
+      "pl": "Odzież przykryta grubą warstwą kurzu, ani jednej złotej nitki nie widać.",
+      "kr_sha256": "770230309acc6cd04026214dc0dc9c36fb99840b92645e11efc51d67e4e57322",
+      "en_sha256": "b174b0e4f8a0b13d9211df519789dd2aec683992202797b0efb44507ed8c6711",
+      "origin": "ai"
+    },
+    "dataList[key=D3563].texts[#0].text": {
+      "pl": "Mannequiny należące do Le Noir. Czy to Mannequin Grand Magasin, czy mannequin świata zewnętrznego?\\nJuż to nie ma znaczenia.",
+      "kr_sha256": "f31ec041e9f7390d237230ad40ab051200755609154ede9848f38e156b2b6396",
+      "en_sha256": "4c883b6164ba56e40348d2098a05065e7fa8f88ebf2d7972aa5a5013030f9b56",
+      "origin": "ai"
+    },
+    "dataList[key=D3572].texts[#0].text": {
+      "pl": "Gdy i złoty odcień, i rouge-karmazyn zwietrzały, pozostaje niskiej jakości łatka skóry.",
+      "kr_sha256": "66e9d8d7c493cb194a5ff462f848d4af8bcb3c988eb6d4ada251fe0e0b5ba884",
+      "en_sha256": "d2b55450e0c617388069f4450b9b050668fa1c74f12703253522e05ec017002c",
+      "origin": "ai"
+    },
+    "dataList[key=D3581].texts[#0].text": {
+      "pl": "Szpule nici są wciąż dobrze pielęgnowane.",
+      "kr_sha256": "b38acbc953d65a6bfa6adba99d22ff984b1fae565fb76030fe4eda3fdf20cc02",
+      "en_sha256": "a4cbfe9dfae92b0f71232c1f8cf46a8628b7c5e67603599a55d28bf180f2b182",
+      "origin": "ai"
+    },
+    "dataList[key=D3582].texts[#0].text": {
+      "pl": "Stępiona para nożyczek. Pożądanie, by ciach-ciach, niemal zniknęło.",
+      "kr_sha256": "1a9b7f7adf704a15803072b00e934b910b013b15344ec1e552a08c31c56a1384",
+      "en_sha256": "c3782089acf14c844f03d5000323876c19f9764cc3fe43bb21d4ccd90f81a5b3",
+      "origin": "ai"
+    }
+  }
+}

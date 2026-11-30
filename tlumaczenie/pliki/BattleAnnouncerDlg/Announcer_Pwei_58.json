@@ -1,0 +1,196 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_58_1].dlg": {
+      "pl": "Ta, co śpiewała mi kiedyś... mówiła, że ubrania z dobrej skóry wydają przyjemny dźwięk, gdy się w nich rusza... Chyba miała rację.",
+      "kr_sha256": "bbf2f7fc83bd430dc746e6aa6a7c5a5291aadbc8824434e72932cedc69988a9e",
+      "en_sha256": "5d78ee519571693fca8c8c75d518b6817af45b1edf3e66b36b100ce0d23e68ac",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_58_1].dlg": {
+      "pl": "To wydawało przyjemny dźwięk, jak przecięcie czysto przez mięso...",
+      "kr_sha256": "975a2938dddd728376502e68e081335f8e6b5e0c5546b863376bd23454e4ff13",
+      "en_sha256": "a60ce44d10c92f11a51ed8f372ca36f6629ce32406a253c9f8c561679f00d7b5",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_adv_58_1].dlg": {
+      "pl": "Oni krwawią wokoło... a wy z wygodną miną tniecie ich na mniejsze kawałki...\\n... Oh, to jest to, co znaczy «remont»?",
+      "kr_sha256": "b8bafc0aa064a182a4e153675face1e6d7832f0a4c27c8e38e12b15d12da3a8c",
+      "en_sha256": "860f9e93f66a65f9182fa13e38d3db39e49babba4308a427bc36a8030c1e43db",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_advex_58_1].dlg": {
+      "pl": "Whoa. Naprawdę się tego nie spodziewałam... Wow... Wy obcy jesteście naprawdę silni.",
+      "kr_sha256": "3e3ba84eee6035e6e53ce47067710cbd91539551251d9a85c9c9013b55d124ea",
+      "en_sha256": "83aedafc04fa9c7bc1f1c8c60ec3d42480a33e3d7a1a045f9e7e6a8b464d23bf",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_58_1].dlg": {
+      "pl": "Czemu się nie ruszacie? Mm... Nogi was bolą?\\n... Dobrze. Nie lubię czekać, ale... Poczekam na was.",
+      "kr_sha256": "0c2f2a9fab377ccd952068ab29bbc46189a479216fd018a1f913d1ff8242ac14",
+      "en_sha256": "eb59429f9c3d69726498f2b3c0ed8a59099ef43c116bdf4fd32ada3f9aad504b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_58_1].dlg": {
+      "pl": "Ah, przestali się ruszać. Mm... Ale też już nie cierpią. Na pewno spotkamy się z powrotem w Źródle wkrótce.",
+      "kr_sha256": "dcad0809f3040dd849b055d6a8b6a83cce54b299290604a67cfe340cd68de6e4",
+      "en_sha256": "610d5b225c2675eae097d9d833dd1ca2909525110ccb2235397d4ac05227f86c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_58_1].dlg": {
+      "pl": "... Skoro mieliście przekąski, czemu nie podzieliliście się ze mną?",
+      "kr_sha256": "ea72c9f5f3991431e3ea5adf9b305107c612dfb26dd26644843f2099411f17df",
+      "en_sha256": "81a7254557ecc554a9b649407604d10f1c8a1d80403129fdaef679e82a3a474c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_58_1].dlg": {
+      "pl": "Wszyscy jesteście w złym humorze... Jesteście głodni? Hmm, nie mam czym się podzielić...\\n... Teraz i ja jestem głodna.",
+      "kr_sha256": "fe8251b6cb968c38482ca646e93f1ee32534e0a7e6024cfe13dd59c1a69feb39",
+      "en_sha256": "f48c7200307ec5664c443d0e7fd3817a05f3c1a5af4ceb95991910b854651742",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_battle_defeat_58_1].dlg": {
+      "pl": "... Nie martwcie się. Wstaniecie ponownie.",
+      "kr_sha256": "e13486f21b41ed909c6d60911f4ec426dc221d046fc6078dc4db20e2db8a1f0e",
+      "en_sha256": "e329f48c147be7deb3d73f725c7d4f0b5dc880e7a2d71db1bff0c769ac1c6c58",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_battle_win_58_1].dlg": {
+      "pl": "Koniec. Można się wspinać dalej. ... Zostaniecie ze mną także tam na górze, prawda?",
+      "kr_sha256": "79b10d9e40b99ac7e974f23de1c65ea140474237b35c1801bf1c061d37f0aced",
+      "en_sha256": "7603d745b3bf27160930888244deffdea57b83f263e73fde90196078b9083d85",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_58_1].dlg": {
+      "pl": "... Ah, teraz mam gadać w mikrofon? ... Ale czemu? ... Kibicować im? Dobrze. Hura, da się...!",
+      "kr_sha256": "73f6869af1d1f24e512f5fb25fbbbef8fbd6f13e89fcb737e73169f5219c939b",
+      "en_sha256": "76d7059864cf8e5fce4f126c2c6a2a5d02c5c5cce6a3ccd07a95cef7d9d83fb6",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_58_2].dlg": {
+      "pl": "Zawsze jestem tak... głodna... Ale wszystko to znika, gdy was oglądam. Czemu tak się dzieje?",
+      "kr_sha256": "477a94a67f4d0d18408aa7aeaf8d94f4e086fe0ccc5b244fa0e0afe503df8b1e",
+      "en_sha256": "c3585f793f02ab28c88ed2d9312c4650532ce61d421bb94c3e227ad70c0da78b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_58_1].dlg": {
+      "pl": "Chyba... Wszystko skończy się wkrótce. A gdy się skończy... Martwię się, że zostanę sama...\\nChcę, by wszyscy zostali ze mną po końcu.",
+      "kr_sha256": "2edd671cf71408c3b0b8562e210e8e1d8bb60a2c0edcb9b63d45e561d7ead13c",
+      "en_sha256": "5c2e4d2442dfeb99b94fcfd8637d0b3aa857cac5249ee503efb57410e36ca0b3",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_58_1].dlg": {
+      "pl": "To wydało niepokojący dźwięk, jak wywieranie zbyt wielkiego nacisku na skórę... Nie lubię tego.",
+      "kr_sha256": "125e117f50e3a7e6b21f65086fcc9c4a5aac9dc88ce06b40346293d4ee77f081",
+      "en_sha256": "b1bf18b4a567e881c2a0189c0dac0ff77abfd8ba68939bae1cb152ffa1297de4",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_58_1].dlg": {
+      "pl": "... Nie wiem, czy mnie widzicie, ale trzymam ręce do góry. Chcę zadać jeszcze jedno pytanie... Czemu to zrobiliście?",
+      "kr_sha256": "348a19ca3b0fae5cd09942aecd423e8f5486efac56272b1a78dce5147a7ea117",
+      "en_sha256": "1e1c0b41f6d144b541b5a183fe9434bada31f565a9b7334ba0f19f38c3fa3f84",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_58_1].dlg": {
+      "pl": "... Po jednym, powoli, padają i przestają się ruszać. Gdy tak stanie się z każdym... Zostanę zupełnie sama?",
+      "kr_sha256": "ed736d0301424f703d75c2124097fb632d9c34a10644b8870b5d47387812e1cd",
+      "en_sha256": "78eb83c0f751ec4ad356c7798ef011cdea7dbd7aeca8453d263ace1826544d52",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_58_1].dlg": {
+      "pl": "Wszyscy się chwieją... Czy im... boli?",
+      "kr_sha256": "c51a27ae6874eb3ecb2fdb6465840d601c7c532d22d9e892165b2538755f7380",
+      "en_sha256": "d8398bb7b13a13a014a50f0b14bc160e3cf580b03aef7d3b0a779514dd05c9f2",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_58_1].dlg": {
+      "pl": "Ah, coś odpadło. Czy to zostało... «ugotowane»? Jak Wriggley?",
+      "kr_sha256": "ba2dea717a5970f62f52a741865dde02bcaf87a25d232da80adda0934cfffe0f",
+      "en_sha256": "d11ada03b91600696001916fa814ea2acaeb972a68081b29205b4ca113d3b613",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_58_2].dlg": {
+      "pl": "To nie jest... jedzenie? Czemu nikt tego nie je? Jeśli nikt tego nie chce... To ja to zjem.",
+      "kr_sha256": "b137af0cfbb3dedc8b412a6579c63632bdb8fbd1ec99ca9010df2d6af9db9f41",
+      "en_sha256": "4894d8c9a83d76a151ffd39be3af281e600f322ad850621d3d84bd9a398d85df",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_58_1].dlg": {
+      "pl": "Wyglądają pełni energii, jakby właśnie zjedli całą stertę czegoś. Dziwne, nie widziałam, by cokolwiek włożyli do ust...\\n... Czy istnieje inny sposób spożywania niż jedzenie?",
+      "kr_sha256": "cf20d3709dbd300b993a229ef77b969eab3bf5863e6452e70aba4399cb8dbd78",
+      "en_sha256": "ec1872a10266a5d376fac515c94dfc1a4acc5597610cc25cf8dfad472ca33a49",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_58_1].dlg": {
+      "pl": "Wyglądają głodni... Słabiutko-choro, chwiejnie-wibrująco... Teraz i ja jestem głodna.",
+      "kr_sha256": "d7b8e4f522c00a4fdd23f6e159477d6662709e0b102474c4ae5133586b09c669",
+      "en_sha256": "4a68bc39801b4d181a4be5fefff838a505625f23a8c868464f6153f6904972e4",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_58_1].dlg": {
+      "pl": "Ah, to znam. To «gra», prawda? W której sterta ludzi ustala reguły i bawi się razem. Chcę grać, chcę grać.",
+      "kr_sha256": "6cfabedd3c5c2fb74f5eaaa2698059f8b6e9bc0b4e6c5a6e9ad508a176a4951c",
+      "en_sha256": "c226697e034f165cb1b6d40a10380ac16608cbf1fff280501049166ed0f914ae",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_58_1].dlg": {
+      "pl": "... Pluszczą i rosną jak wysokie fale... Coś zaraz wybuchnie. ... Chyba powinniście się odsunąć?",
+      "kr_sha256": "b63bb592d0cb21740212d45129775f699c66bb5dd0ca28f2dc2de8359e01adc3",
+      "en_sha256": "64665c1eed2fb0105c0942fc9917f9ee713e75d0e402a3c57f2dee93133547b4",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_58_1].dlg": {
+      "pl": "*tap* *tap* Co to jest? ... Mmkay. Ja muszę być Głosem, prawda? Nazywam się... Pwie. Chyba jestem Pwie. Słyszycie mój głos?",
+      "kr_sha256": "8fc608ce94c3544ae735fb18b1904b1739e59a6c8de609da5ea168918bfb9ad9",
+      "en_sha256": "28cc96ad78fb9f83299d0f0372b8d1f5aae2b94d87a3fb04c97627e0ccbdc9ed",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_58_1].dlg": {
+      "pl": "Nie mogą się ruszać, gdy są martwi...? Ale czemu...? Nie, nie. Wstaną ponownie... Nie chcę, by tak się skończyło.",
+      "kr_sha256": "3faa7cc1b8c8c47c6a52d22b5ffca9274bd91506446e7c0ecfd006a9e7b54afa",
+      "en_sha256": "cdf601ea92fc62e59a69cd37c321f4547969aa93ea477107dc50b16a4936b494",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_58_1].dlg": {
+      "pl": "Wszystko padło... jak zmywanie naczynia i przechodzenie do następnego. ... To wasz sposób robienia rzeczy, co?",
+      "kr_sha256": "36de956e6ed8d92cf19be0a76fbf2b590fa3b3896aaa744f45e6ed2719c60454",
+      "en_sha256": "fcebd58576d755cd55015d60489e9abc71ec4aabc9a4c5617cc170cb1ce9167d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_58_1].dlg": {
+      "pl": "Idźcie dalej naprzód, dokładnie tak. Ja muszę się wspinać dalej.",
+      "kr_sha256": "994a8b72ba6693bfcabffaaa292b668285adfc44799f0bd2136169ad2f026b39",
+      "en_sha256": "b7824d5066d4cf111c594e15bba3d6ca5a6e2ea2edcec8d081eadcf5baa7f535",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_58_2].dlg": {
+      "pl": "Wszyscy oni... zgasli jak zachodzące słońce, prawda? Ale... musiało się to stać. Gdyby nie zgasli... to wy zamiast nich.",
+      "kr_sha256": "22dfc039beba1568920d3e575d366c8059b7138b6e29c66f8abe2993349941f1",
+      "en_sha256": "ce56977d89680de41033a5e873ff56b2fac878de94a5480462cbcdc99f1fd311",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_58_1].dlg": {
+      "pl": "To wygląda... boleśnie. Ból to nic dobrego.",
+      "kr_sha256": "ee2d16f1babbe3029e312e27fdbb2691019790fe04fb71d7bd4b2f186e1dd43e",
+      "en_sha256": "674b364829869a01570f12b5d19d82d30bd47592022c01c7486653d52ad4bbdb",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_58_2].dlg": {
+      "pl": "Nie chcę, byście się skrzywdzili. Wy obcy nie podążacie za moim Głosem, lecz... <i>słuchacie</i> mnie. Więc proszę, nie róbcie sobie krzywdy.",
+      "kr_sha256": "d9fe992702967ffa70aa90f48bbf563fa3adfa8f4279cff067b6bfd7d8ae7910",
+      "en_sha256": "75be782b3afccf079ad4b5b3053279fe6cc360e77a9cef15fc1a2ec44c2c3724",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_58_1].dlg": {
+      "pl": "Obcy, wasze ubrania robią się coraz bardziej czerwone... Jak ubrania Rouge'ów. ... Czy stajecie się moimi naśladowcami?",
+      "kr_sha256": "a0f5bbac943d3e8424fe4fc924ea33e0a8bed99ece4007662e1b9b553c3087fd",
+      "en_sha256": "029ee94b959aff0be4b02b8bd5b3910a49b4e86e591d4ee409b6621241f64c55",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_58_2].dlg": {
+      "pl": "Czy... wzdychacie? Ale przecież wzdycha się, gdy— Ohh... Jesteście wszyscy zmęczeni...",
+      "kr_sha256": "d53232df678a8f09a2b5614bdd418c173eb09af191ac81e72b8423d5b8b0ec1f",
+      "en_sha256": "b9ce2410f0af3dc81efed02e877778f2c1a34321bb3831cf2abe00cad35d6380",
+      "origin": "ai"
+    }
+  }
+}

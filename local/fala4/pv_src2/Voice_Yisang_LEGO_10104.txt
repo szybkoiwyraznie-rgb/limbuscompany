@@ -1,0 +1,24 @@
+get|Welcome. Now what does your heart say... about what you see of my heart?
+lobby_morning|Keep the door ajar. The sunbeam... is warm for once.
+lobby_noon|I wonder if you have dined. Let's see... How about potatoes? They are quite fitting as luncheon. ...Worry not, for they have not sprouted.
+lobby_night|I am not quite used to the night... It's thanks to the dark that prevents me from seeing further than my nose. Thinking of my new colleagues who have perished... this solitude brings me fear that I will soon be consumed by another.
+smalltalk1|You wish to hear my thoughts on that man in K Corp. He is no longer a companion or anyone worth mentioning; he is no more than a worm with wretched ideas, humiliating technology with... nay, there is no need to sully my tongue.
+smalltalk2|...Does it sometimes occur to you when you see a remarkable thing that you want to share the wonderment with others? That you would like anyone to experience the same moment when you first saw it.
+smalltalk3|I have seen chickens fight. The smaller one was always being pecked on its head. We have been similar until now... but will that last? It will come to light soon enough.
+smalltalk4|It makes a pungent smell, does it not? It strikes your senses so intensely, you might almost fall to the ground... Such a deep and fragrant scent, it is.
+smalltalk5|Pray, for what reason do you stare so intently into my face? I see... Were you enraptured for a moment?
+neglect|RIght, then. Go back to tending to your business if you insist. After all, nothing matters more to us than our goals.
+formation|Press me not. I'll be on my way when I need to.
+battleentry|...To the innocent times.
+battle_select|Did you call me?
+battle_endcommand|Let's make it bloom.
+battle_break|Ahh... Dear.
+battle_enemy_break|So did they bloom.
+battle_kill|They will not be tormenting anyone any longer.
+battle_dead|When... the time comes... I would have to wilt...
+choice_success_p|Thank you for showing me such a moment.
+choice_fail_n|...Let's cover this moment with dirt, shall we.
+battle_clear|The bud has risen. Effort has borne fruit.
+battle_clear_ex|So it has bloomed... I would like to capture this moment somewhere.
+battle_defeat|We were simply in fortune's favor until now... It was only the land we tilled that was fertile...
+gacksung|Now... Behold. These flowers are in full glory. Once all these flowers have been stained red... that shall be when 'I' bloom as well.

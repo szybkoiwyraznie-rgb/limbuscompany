@@ -1,0 +1,310 @@
+{
+  "entries": {
+    "dataList[id=836602].desc": {
+      "pl": "Wygląda na to, że oprócz podstawowych funkcji Regeneratora możemy przywrócić jeden z dezaktywowanych systemów Zespołu Bezpieczeństwa.\\n\\nKtóry system reaktywujemy?",
+      "kr_sha256": "ed2ec2ffa596b8fb5db2d912ab13faa438ee1df8fcb695e8b780ff121cc266be",
+      "en_sha256": "d13cbd7ef79d6a8ede745653f42d765f1006d22bd60ea609874970dfc58fe989",
+      "origin": "ai"
+    },
+    "dataList[id=836602].options[#0].message": {
+      "pl": "Regenerator Mk2",
+      "kr_sha256": "af300d1223ffad7a6d2883d5839c165fa5d7395f09cd8c57239f96ed555d04b7",
+      "en_sha256": "e5e14f295e2aba8afb11f6dd22901404f2581c6ff7b57f0df757ed6f290ade72",
+      "origin": "ai"
+    },
+    "dataList[id=836602].options[#0].messageDesc": {
+      "pl": "Wybierz, by uleczyć PŻ wszystkich sojuszników.",
+      "kr_sha256": "2892f913fb53516e074feb9e74f0c3d8408ed293c0e0b03e21d2e77d72cc77d9",
+      "en_sha256": "da64e29f96cbebe42794150dcc344f1d235a72827091cda0ee62e76f75c507d1",
+      "origin": "ai"
+    },
+    "dataList[id=836602].options[#0].result[#0]": {
+      "pl": "Regenerator Mk2 został reaktywowany.\\n\\nCzuję, jak ciała Grzeszników szybko się odbudowują.\\n\\nZmęczenie i drobne rany również wkrótce całkowicie zniknęły.",
+      "kr_sha256": "972fe3e3252ef08b2b3876fa97c518e897e2435cf18ce3078db0f134b83d7df4",
+      "en_sha256": "64ac71a9f46d325774dcf413c96afac5bcd278b6ed6b236666fcdc0fcf3264f9",
+      "origin": "ai"
+    },
+    "dataList[id=836602].options[#1].message": {
+      "pl": "Mental Corruption Neutralizing Gas",
+      "kr_sha256": "9d568bc3b223ed4dfb4be4d2044faaf1e7bb4dc976f5a036f73b1589c669e2a3",
+      "en_sha256": "6c1c59df3edcfc4acd11a9c0984a9d9fea5c1f739e73706d72655ef53f0b608d",
+      "origin": "ai"
+    },
+    "dataList[id=836602].options[#1].messageDesc": {
+      "pl": "Wybierz, by uleczyć Poczytalność wszystkich sojuszników.",
+      "kr_sha256": "8c1b945a5e82f980d26571fc7a6721fd64751e23277600056143195a710d51c4",
+      "en_sha256": "d78316a35fbe679258180156913e88469a862a937f9bb9f5247edb95b1c99201",
+      "origin": "ai"
+    },
+    "dataList[id=836602].options[#1].result[#0]": {
+      "pl": "Mental Corruption Neutralizing Gas został aktywowany.\\n\\nGrzesznicy wszyscy wyglądają na zauważalnie swobodniejszych, jakby im się oczyściły głowy.\\n\\nJesteśmy teraz wszyscy gotowi stoczyć następną bitwę.",
+      "kr_sha256": "9157e396811732a57c877913b6109e74d1e1ef3559ab940d6d8d98bdcbdb1de0",
+      "en_sha256": "684000a7124456553d8e182fb415d2e621d3e2680ce10f277988ce70019c2f21",
+      "origin": "ai"
+    },
+    "dataList[id=971032].desc": {
+      "pl": "Napotykaliśmy jednostkę izolacyjną, gdy przemierzaliśmy korytarz. Jej drzwi sypią iskry piorunów.\\n\\nChyba generator się zepsuł; drzwi odmawiają zamknięcia. Ale nie wygląda na to, by jakaś Anomalia w środku uciekła.\\n\\nJak byśmy nie próbowali przyjrzeć się wnętrzu, wszechogarniająca ciemność jednostki izolacyjnej utrudnia rozpoznanie, co się w niej dzieje.\\n\\nPajęczyny zwisające z sufitu i podejrzanie czarny jak smoła podłóg były jednak dość dziwne dla oka.",
+      "kr_sha256": "3d911403ae9f3792ecc523f4be503b66fd5c9c199bd2e968850ab768f7cdce57",
+      "en_sha256": "963e874025efacdd283f958cc520ec9a13040a907f73fa098af951a9f0d2a790",
+      "origin": "ai"
+    },
+    "dataList[id=971032].name": {
+      "pl": "Education & Machine Console",
+      "kr_sha256": "513454c3ef6e2fab56b601d025bb3b5d041c27a88c851ca8e6a12e602958de87",
+      "en_sha256": "879ea7285c74b7cc77257750c2384f3f745d22d82159ac987d567277f30d0981",
+      "origin": "ai"
+    },
+    "dataList[id=971032].options[#0].message": {
+      "pl": "Wpatrujemy się w pajęczyny.",
+      "kr_sha256": "307b6fbcd8723f7a4ef30c580ccea0c2e42638378438041faa94493aaac82dc2",
+      "en_sha256": "e2328c5dcaf974d4cb7390c4869e7dd6d82edfbe4f10f2b4dfd7feae6f4ceff7",
+      "origin": "ai"
+    },
+    "dataList[id=971032].options[#0].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O Krwawienia",
+      "kr_sha256": "7f4c2560457b7dd838cde4219379ad3b472ca133b5a2882ed4fe2b2d780df571",
+      "en_sha256": "c03a40e23bd73db3c45fadb266504367d45a9569fcaa18df181f6f00a01eb7a8",
+      "origin": "ai"
+    },
+    "dataList[id=971032].options[#0].result[#0]": {
+      "pl": "Przeglądając pajęczyny, dostrzegamy... małe pająki pełzające między nimi.\\n\\nI że nie są to zwykłe pajęczyny.\\n\\nCiemność pochłonęła podłogę — rozświetla się, czerwone oczy świecą i biolą.\\n\\nMałe pająki spostrzegają generator i zaczynają tkać swoje sieci.\\n\\nKilka z nich przykleja się do Grzeszników, powoli pełząc po ich ciałach.",
+      "kr_sha256": "fc17cc09edf0bf1a7504ec11028f67f07de717132dc8da1d619fa96de5c8688b",
+      "en_sha256": "bb9ec922a3a0659dbff3eb07a85e79d4aeb5eb3f44b58bade1820e5e565fabd1",
+      "origin": "ai"
+    },
+    "dataList[id=971032].options[#1].message": {
+      "pl": "Sprawdzamy generator.",
+      "kr_sha256": "46ac8b872f0b23ed7269a1ad4c9caf88d6e85349b2a26404e1feeb0327fd0a39",
+      "en_sha256": "fbe3f0e353bb750885152a49cb02e718ed0511ae91e95a478c6b7f55f0255eb7",
+      "origin": "ai"
+    },
+    "dataList[id=971032].options[#1].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O Charge",
+      "kr_sha256": "8b474a998ab9b0cad442f2437d9bf10e9f84c3b00295b27741357f36f6056099",
+      "en_sha256": "79df51c7b108500eccca1247f833600e179c845fe2c2ceed2a8d0853719b5f72",
+      "origin": "ai"
+    },
+    "dataList[id=971032].options[#1].result[#0]": {
+      "pl": "Na szczęście nie mija wiele czasu, nim zostaje zidentyfikowana zepsuta część.\\n\\nOstrożnie wyjmujemy zepsutą część...\\n\\n... i nagle generator przestaje sypać iskry, a drzwi jednostki izolacyjnej zatraskują się w mgnieniu oka.",
+      "kr_sha256": "5165e6f1a8e6adb49eb023c4ad765683b34942452a6bdabf1fa87b0a42f7a3da",
+      "en_sha256": "45702336dbf0737c1840f3f12e41a97e95a75a399c32a44821da9eff367b6bef",
+      "origin": "ai"
+    },
+    "dataList[id=971032].options[#2].message": {
+      "pl": "Sprawdzamy generator, nie zrywając wzroku z pajęczyn.",
+      "kr_sha256": "ac9473ee36a0b95b99a1797ff590b6d2f499d5fc3f90bb6704dc78423267c6b1",
+      "en_sha256": "725a4351fd37b29d630b1b2dfebcf60ab94c7e4c52d55fc8905a538cc6f78800",
+      "origin": "ai"
+    },
+    "dataList[id=971032].options[#2].messageDesc": {
+      "pl": "Test z Przewagą Zazdrości i Żądzy. Sukces daje podarki E.G.O Krwawienia i Charge.",
+      "kr_sha256": "dab79b2baa6b10f016fdaf808c7999e0bf50239e99b1bba4ffebde753fd2a5cd",
+      "en_sha256": "4988ad7816c576b10dba17e677960ba7343ad585b9c2da4ae421074f8d8da6e9",
+      "origin": "ai"
+    },
+    "dataList[id=971033].desc": {
+      "pl": "Każdy zakątek tego pokoju wypełnia szmaragdowe światło.\\n\\nKtoś rozlał na stole Enkephalin — na tyle, że powoli kapie na podłogę.\\n\\n'Wykonawczy Kierowniku, znaleźliśmy tu Enkephalin.'\\n\\n'Hm. Zdobycie ich z pewnością okaże się pomocne dla naszych dążeń.'\\n\\n'T.T.G.G.C.C?'\\n\\n'\"Cóż, weź tę szklaną gazówkę, kapisce?\" ... mówi...'",
+      "kr_sha256": "bb8d4202bd386ca9edcbd4d3a92814e25a6e752923387e6080e11da6ca44476e",
+      "en_sha256": "f36fd28827b02021395ba59d72a72e89704986fb070cf9135972606010159867",
+      "origin": "ai"
+    },
+    "dataList[id=971033].name": {
+      "pl": "Zespół Bezpieczeństwa",
+      "kr_sha256": "700d0211fded9ad7abd643a3363a5129e62ff2231a72652dcdfd3992979baf1c",
+      "en_sha256": "d989a2b82e212a216cbee5447696ce037f68b8e82ca5fc017ba9555a57bdbcbc",
+      "origin": "ai"
+    },
+    "dataList[id=971033].options[#0].message": {
+      "pl": "Zbieramy wylaną Enkephalin.",
+      "kr_sha256": "f4479c2e830f26e0ff5af688109a05bdb65d91765f4131d7b9dab70de3774baf",
+      "en_sha256": "dbffc98b5b09693b9185c8b020cb14fe0d2f63215b5d570e5f60c4a7d1837c11",
+      "origin": "ai"
+    },
+    "dataList[id=971033].options[#0].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O Tonienia",
+      "kr_sha256": "929c78290550e7359530ad0e84a86c462c755a4d5c8de835e97053faf68a9df2",
+      "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2",
+      "origin": "ai"
+    },
+    "dataList[id=971033].options[#0].result[#0]": {
+      "pl": "'Gaz o nieznanym działaniu to straszna strategia! Uważam, że zostawmy gaz i zabierzmy tylko Enkephalin.'\\n\\n'Hmph, bredzisz o czymś, o czym nie masz pojęcia.'\\n\\n'Nie widzisz skrzywionego piękna, które wytryska z niepokojącego pojemnika z gazem?'\\n\\n'Nie, siostro. Nie widzę. To tylko ty.'\\n\\n'To, um... Nie będzie wówczas Enkephalin także zanieczyszczona czy coś?'\\n\\n'Enkephalin nie jest materiałem, który tak łatwo daje się splamić.'\\n\\nGrzesznicy wkrótce dzielą się jakby na dwie frakcje i zaczynają się spierać.\\n\\nKilka minut później znaleźliśmy się, pędząc przez korytarz z pudełkiem Enkephalin w rękach.",
+      "kr_sha256": "7ee0825d0be1e5b090a06b6fa0a09fcce088f2b226620c0d53c7bda524813012",
+      "en_sha256": "b5873b38e9619ffadde300272a4165cc09a650caaa00d0caa5a4dead0a934817",
+      "origin": "ai"
+    },
+    "dataList[id=971033].options[#1].message": {
+      "pl": "Bierzemy butlę z gazem.",
+      "kr_sha256": "58f5b78d216c6d90f7ddd8ad770583001457858d7b6a0a741663c2690af507b6",
+      "en_sha256": "66c6b0524a0e49d5131881a25b6023a71f3e14f4087cae19cd089cffbfdcb577",
+      "origin": "ai"
+    },
+    "dataList[id=971033].options[#1].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O Tonienia",
+      "kr_sha256": "929c78290550e7359530ad0e84a86c462c755a4d5c8de835e97053faf68a9df2",
+      "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2",
+      "origin": "ai"
+    },
+    "dataList[id=971033].options[#1].result[#0]": {
+      "pl": "'Gaz o nieznanym działaniu to straszna strategia! Uważam, że zostawmy gaz i zabierzmy tylko Enkephalin.'\\n\\n'Hmph, bredzisz o czymś, o czym nie masz pojęcia.'\\n\\n'Nie widzisz skrzywionego piękna, które wytryska z niepokojącego pojemnika z gazem?'\\n\\n'Zamiłowanie budzi we mnie mętna lewitacja oparów.'\\n\\n'Ooo, zaiste! Lecz... jak zamierzacie dźwigać nieuchwytny gaz!?'\\n\\n'Patrzcie, tu jest przycisk do ekstrakcji gazu do przenośnej butli z gazem~'\\n\\nGrzesznicy wkrótce dzielą się jakby na dwie frakcje i zaczynają się spierać.\\n\\nKilka minut później znaleźliśmy się, pędząc przez korytarz z butlą z gazem w rękach.",
+      "kr_sha256": "92a8ba7affdb155b319b8f25cdfe7650c2801fb34c261e046cebcc4a246461af",
+      "en_sha256": "2ba35a7bd5147e41a0cbf6ad925c191a6c9b9f5bc8065634c00b023f5bdd150b",
+      "origin": "ai"
+    },
+    "dataList[id=971033].options[#2].message": {
+      "pl": "Bierzemy oba",
+      "kr_sha256": "0194564a935bd5022b959e1d7c1c0168051928364e345cfbf715b58c277bcc2b",
+      "en_sha256": "32cab206fa81b7ec372a6664fb862f27d190698467a75dade0f60907f9f06aa4",
+      "origin": "ai"
+    },
+    "dataList[id=971033].options[#2].messageDesc": {
+      "pl": "Test z Przewagą Żądzy i Lenistwa — 2 podarki E.G.O Tonienia (porażka rozpoczyna Spotkanie bojowe)",
+      "kr_sha256": "6f772fd8a743ee47e4bcba2780d74976689d48dbb24954a628ec532db76f33ba",
+      "en_sha256": "738c66e8bad3638e83fd56347b27d784aed255a74c58a5abfde6763425d9ec21",
+      "origin": "ai"
+    },
+    "dataList[id=971034].desc": {
+      "pl": "'Promień światła prześwituje przez szkło i uchylone drzwi.\\n\\nZa szkłem dostrzegamy dziwaczną czaszkę...\\n\\nLecącą czaszkę związaną cierniami do krzyża, otoczoną okrągłym światłem.\\n\\nPuste oczodoły czaszki gapią się prosto w nas.\\n\\n'Ta Anomalia nosi miano \"Jeden Grzech i Setki Dobrych Uczynków\".\\n\\n'Oczywiście, nie jest to ta sama istota, która niegdyś rezydowała w L Corp.'\\n\\n'Bezdenna głębia kryje się w oczodołach jego oczu; przeszywa nas.'",
+      "kr_sha256": "7c593e53db026f922b9318456fadf79ebb2e74b6ce487c3db66ea36c6b5835e6",
+      "en_sha256": "6db23e13e3d2fa57e8e1f5ba309f0c5bae3a0ae948ce906cc9a5d964d211b2c5",
+      "origin": "ai"
+    },
+    "dataList[id=971034].name": {
+      "pl": "Podarki E.G.O od Jeden Grzech i Setki Dobrych Uczynków",
+      "kr_sha256": "0ac631fd4f64d5ce289f64db7f9595b9ef6a7a2b39f094dd45b9b93997aaafbe",
+      "en_sha256": "36fa8af12b495d0ef0b05de2e98f88d73649f3dc80cb83a2f16f2dbddf286bbe",
+      "origin": "ai"
+    },
+    "dataList[id=971034].options[#0].message": {
+      "pl": "Modlimy się przed \"Jeden Grzech i Setki Dobrych Uczynków\".",
+      "kr_sha256": "56024950286b5185f83a62aff0d4fc861a1989c5b6391c8e1953e6c3f9f50680",
+      "en_sha256": "0ae80170c60e46b8fce3fde52a97a723f42b396f117f6378478af95ba8c1511b",
+      "origin": "ai"
+    },
+    "dataList[id=971034].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Lenistwa i Smutku. Sukces daje podarunek E.G.O bez atrybutu.",
+      "kr_sha256": "af68226ff5b0d782ea93d4202940b33d4ecf3b85568ff55f9e67fda5bb59ed3c",
+      "en_sha256": "84d96fccc6e01d4572fbc16284de2351910db5e12785c1f8c632b3cb04b94746",
+      "origin": "ai"
+    },
+    "dataList[id=971034].options[#1].message": {
+      "pl": "Zagadujemy do \"Jeden Grzech i Setki Dobrych Uczynków\".",
+      "kr_sha256": "5f1292e91273f4fb9cc9ad45dfee72302f90a0dd0001ffdfa544dad1ba283a4f",
+      "en_sha256": "e873a46b36751ec9c4992b5dcee36dc7bbfaaf6c85a40ff18690b5ae3c415390",
+      "origin": "ai"
+    },
+    "dataList[id=971034].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Lenistwa i Smutku. Sukces daje podarunek E.G.O bez atrybutu.",
+      "kr_sha256": "af68226ff5b0d782ea93d4202940b33d4ecf3b85568ff55f9e67fda5bb59ed3c",
+      "en_sha256": "84d96fccc6e01d4572fbc16284de2351910db5e12785c1f8c632b3cb04b94746",
+      "origin": "ai"
+    },
+    "dataList[id=971035].desc": {
+      "pl": "Gdy podnosimy wzrok w oschłym korytarzu, pełno jest białych motyli.\\n\\nChoć dały się uchylić skrzydłom, motyle nie potrafią odlecieć w żadne miejsce, błąkając się w korytarzu.\\n\\nGdy nasze kroki docierają do miejsca, gdzie zdają się zatrzymywać dłużej, przez przezroczyste szkło dostrzegamy wielką trumnę.\\n\\nWydaje się zbyt wielka dla jednej osoby, lecz znowu nieprawdopodobnie mała dla wielu.\\n\\n'Samotna trumna leży'\\n\\n'Eee, trumna...? Mam złe przeczucie. Chyba nie powinnyśmy jej dotykać, co?'\\n\\n'Byłoby bezpieczniej jej nie dotykać... ale może w środku jest coś, co mogłoby nam pomóc?",
+      "kr_sha256": "e366abeb06f9d9d0fab521dff39d1b627ecaa8eb9d39db6cabef2c0f5063091e",
+      "en_sha256": "02cc56e5b75cbf940ffdd37bca276561c091fa4d61d2beda067ac31d4ec0a83c",
+      "origin": "ai"
+    },
+    "dataList[id=971035].name": {
+      "pl": "PŻ, Poczytalność albo podarunek Cost",
+      "kr_sha256": "04cb30ad84de9fa0b86c01bce33e767a02d6f5179ca4b66ba804011ce3d25113",
+      "en_sha256": "5c587977ab27e640cc45d238e9e0f824b3f46ec819ab5a5bb2eab7fd3e1ec395",
+      "origin": "ai"
+    },
+    "dataList[id=971035].options[#0].message": {
+      "pl": "Mówimy, by nie ruszać trumny i iść dalej.",
+      "kr_sha256": "099d29f02a3a79d40df48a2754980d067acbd5ae13eba64c76f0c763a4eba085",
+      "en_sha256": "0343a27d40628456dff1b3c53beecc1eab95f726f52b1e98adbbaf4805bb6c24",
+      "origin": "ai"
+    },
+    "dataList[id=971035].options[#0].result[#0]": {
+      "pl": "Uroczyście złożyliśmy hołd trumnie za drzwiami, po czym odeszliśmy.\\n\\nMotyle bez domu tańczą, fruwając ku nam na ośrnym, zimnym wietrze.\\n\\nNie da się wiedzieć, czy to ich bezwstydne cierpienie, czy machnięcia skrzydeł w hołdzie.\\n\\nCicho przypatrując się motylom, wspominam: że coś wróciło w całości dokąd przyszło.",
+      "kr_sha256": "344212b96912b5e61477b85dc8d77a74f9e52071038cbea47c67e6e6ac25369b",
+      "en_sha256": "753a2df80650d7c683d841d412427cf17c95036bdb979d30c07890996a32707b",
+      "origin": "ai"
+    },
+    "dataList[id=971035].options[#1].message": {
+      "pl": "Mówimy, by zajrzeć do trumny.",
+      "kr_sha256": "9e1f1af9fdb8eedf3b4d442788b287e70d703c9bfd1421e491a931d0c3d7a789",
+      "en_sha256": "068c4fc21540cf3157c684e5b66a9069c4fa05bb4502cc98b6c8e58fe1825a7d",
+      "origin": "ai"
+    },
+    "dataList[id=971035].options[#1].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O Tonienia",
+      "kr_sha256": "929c78290550e7359530ad0e84a86c462c755a4d5c8de835e97053faf68a9df2",
+      "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2",
+      "origin": "ai"
+    },
+    "dataList[id=971035].options[#1].result[#0]": {
+      "pl": "Wewnątrz trumny zimny trup motyla spoczywa milcząco, cicho, po prostu cicho.\\n\\nBiałe motyle, które tak desperacko miotały drobnymi skrzydłami w wierze, że na końcu musi być coś, zniknęły; gone, niezauważone przez nikogo.\\n\\nCo leży za peryferiami śmierci, pyta ktoś. Prawda jest taka: nic, nic w ogóle.",
+      "kr_sha256": "996868aabc8fb8af77ba8233d376543b13e16adc7208985c811771f3448e6e4b",
+      "en_sha256": "7b07ddabba19c2ced6b028c5462b3a11a5f6ae1cb3acf25fc27333e741a0e32b",
+      "origin": "ai"
+    },
+    "dataList[id=971036].desc": {
+      "pl": "Fabryka jasno oświetlona czerwonymi i zielonymi lampami.\\n\\nWśród chaotycznego zgiełku maszyn i brzęczących narzędzi...\\n\\n... małe gnomy czmykają zajętym ruchem między liniami montażowymi.\\n\\n'Ruchy szybciej-um!!'\\n\\n'Na taśmę-um!!'\\n\\n'Pakować-um!!'",
+      "kr_sha256": "18675babc1f9351fa1d439c512d79b119032dae24b60e0b18efaede39268786a",
+      "en_sha256": "d5b796557f4d5b1d578cf13ce7938b6626ea73193dd7569c78205d17ed8adbfb",
+      "origin": "ai"
+    },
+    "dataList[id=971036].name": {
+      "pl": "Cud w Dystrykcie 20 — Trudne Zdarzenie 1",
+      "kr_sha256": "b8105222f8d44c86d2f610bbc0e5390c20f166ebdd26f72c4579b5416f068b65",
+      "en_sha256": "81e1008a70dfd9f668f2f25439ffc323278b6e57893e8f2fb693aa7ad7ebbbdd",
+      "origin": "ai"
+    },
+    "dataList[id=971036].options[#0].message": {
+      "pl": "Podchodzimy bliżej.",
+      "kr_sha256": "84a68ab667bfa5314154444ec7bbab26d0bcde6592eb9edfb86e579c622a3e27",
+      "en_sha256": "3e3a341a814af7442c8a28abc43eeacedad22c39e219354242c283bad85bd15d",
+      "origin": "ai"
+    },
+    "dataList[id=971036].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Lenistwa i Ochłoty — podarunek E.G.O bez atrybutu.",
+      "kr_sha256": "6b6618e77f7e6e11b43abfd7ae3f5b69178c0460f1be6dcde6f6e0a7c72b1467",
+      "en_sha256": "4b5165ce7b7c7aeecb2624056abcfcdbe1d4131b871fb015c2b1a5f211703ab4",
+      "origin": "ai"
+    },
+    "dataList[id=971036].options[#0].result[#0]": {
+      "pl": "Pełno tu wszelakich fascynujących podarunków.\\n\\nMoże przejrzawszy je, zdołamy znaleźć coś, co okaże się pomocne.",
+      "kr_sha256": "5efdb5f0fba9d7eabdc48d394912b32dda641eb4367a79b7f060afc43f9b7f23",
+      "en_sha256": "2451330ec58d0c45d37aeded91990f14e0098c5c0a2f529f98c2fe825e42c5ba",
+      "origin": "ai"
+    },
+    "dataList[id=971036].options[#1].message": {
+      "pl": "Mijamy ją.",
+      "kr_sha256": "c870311d5512d32aa962c3b0066e5bfda5b83ccb7ab982c10d6cdce2491e0167",
+      "en_sha256": "bd62d718cc465ec1cf29de3b1e8581da07a84c071638a4b63945f8ddf17cebae",
+      "origin": "ai"
+    },
+    "dataList[id=971037].desc": {
+      "pl": "Stare, skrzypiące łóżko spoczywa dostojnie w samym środku pokoju.\\n\\nWokół gęsto ustawione są lampiony i świeczniki.\\n\\nNiektóre wypalone na sucho, ich pozostałości popielate i zimne, zostawiając tylko ciemne przypalenia jako testament starych płomieni...\\n\\nLecz inne wciąż płoną, ich ciepłe płomienie gorliwie podążają w dół knotów.\\n\\nLecz złowrogie, ciemne cienie czające się przy nogach łóżka, tuż obok zsuwającej się pościeli, wciąż nie ustępują.\\n\\nDziwne drganie wstrząsa podłogą.\\n\\nI wkrótce słyszę odgłos czegoś ciągniętego po podłodze, wraz z poczuciem zimnego, chłodnego spojrzenia wpatrującego się w moją stronę...\\n\\nCo mogłoby leżeć pod tym łóżkiem?",
+      "kr_sha256": "7e0bd94bcb5755642efb0b18b2f70b1ac834452e1fe4f9a7154814c85717cd7c",
+      "en_sha256": "85f2905ebe952fdee72293aafdfb38bfe26f01e7ea9a57dc08352ff08e7cd65f",
+      "origin": "ai"
+    },
+    "dataList[id=971037].name": {
+      "pl": "Cud w Dystrykcie 20 — Trudne Zdarzenie 2",
+      "kr_sha256": "6a047ff7d4eb07470362171f5a537cfacf5a35b7b360ee5280b5d837c4773cde",
+      "en_sha256": "6dc90863fa84efb2764155fcbad1d20b1c99eab74e72ab19b99fd6bdeb8024e5",
+      "origin": "ai"
+    },
+    "dataList[id=971037].options[#0].message": {
+      "pl": "Podchodzimy do łóżka.",
+      "kr_sha256": "ad640cf60ede21a834b3cbe5046f822ae18c665f5cda89ea8aed9464e188b756",
+      "en_sha256": "ccaddaecd490383ad964e851d2ebd070ec82c85fec75e5f2824de79488fba1fb",
+      "origin": "ai"
+    },
+    "dataList[id=971037].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Lenistwa i Ochłoty — podarunek E.G.O Drgania.",
+      "kr_sha256": "fffb16a6aeb875e94431240374eeb477632b235f4176e5fd8439ababb29d0299",
+      "en_sha256": "220893d4c9aaf8826afd47c00125224b3bbea2d3b37d9ecbc387f172cd8703ba",
+      "origin": "ai"
+    },
+    "dataList[id=971037].options[#1].message": {
+      "pl": "Nie podchodzimy do łóżka.",
+      "kr_sha256": "b810f8f00a776bdeb1b302c9b79a01fb9898118691f3b832baec7761d1f46016",
+      "en_sha256": "336b16347ff3ae03753d33d0af2ad0f0e4d4bcedc6b661e25523041736611056",
+      "origin": "ai"
+    }
+  }
+}

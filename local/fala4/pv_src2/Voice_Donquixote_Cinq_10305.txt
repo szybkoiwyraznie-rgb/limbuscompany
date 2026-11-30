@@ -1,0 +1,24 @@
+get|Aha! Art thou my partner in duel?!
+lobby_morning|Good morrow! Hmhm, another bright day indeed. Let's see, mayhaps I shall go on a merry stroll?
+lobby_noon|Hm... Midday certainly brings out the crowd. Aha! See yonder! A brawl, perhaps?!
+lobby_night|Hast thou supped yet? I have found thee a nice restaurant nearabouts! Their dinner menu features a rather delicious soufflé. Wilt thou accompany me?
+smalltalk1|I mustn't dally! The city abounds with conflict, and many seek those that would take up arms in their place!
+smalltalk2|Strolling through the streets and taking mine own mind off things is an important part of my profession!
+smalltalk3|To throw down my gauntlet is a dignified and honorable declaration of mine intent to duel! 'Tis an indispensable part of a duel's etiquette.
+smalltalk4|Prithee, I cannot help but be perplexed… Wherefore do those struck by my gauntlet turn red with fury? What causeth them to fume, I wonder…? Perhaps their hearts are simply not fit for an honorable duel.
+smalltalk5|The station of a Director is no different from that of mine associates! In truth, I do not call them my subordinates, even. I have but a meager merit in experience, no more. Besides, perchance we may have a newcomer who surpasses my skill in combat!
+neglect|(Hums)
+formation|Aha, a dueling request!
+battleentry|Perchance a narrow alleyway shall be to my benefit...
+battle_select|'Tis ill-advised to speak to me whilst I fight a duel.
+battle_endcommand|Allez!
+battle_break|Tsk...
+battle_enemy_break|Dost thou surrender?
+battle_kill|'Twas a duel most amusing!
+battle_dead|Aah... 'Twas... a shameful display...
+choice_success_p|Poetry in motion!
+choice_fail_n|Ahh, this was... I beg forgiveness.
+battle_clear|A fervorous duel! You lot were no slouches, yet... Hm, I eagerly await your next challenge.
+battle_clear_ex|Wonderful! You were surpassed by my skill, though only by a little.
+battle_defeat|Ugh... How disgraceful...!
+gacksung|Aha! To be recognized is to be bestowed with honor! I thank thee!

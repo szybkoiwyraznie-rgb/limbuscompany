@@ -1,0 +1,514 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Dziś",
+      "kr_sha256": "77d25b815bea9e75c627529ab763fd0af7a1ffb0939aa5db183583c5ed15c641",
+      "en_sha256": "2b065c7c9ce466e5ebcad757987d5d660ee4c9ea708bc62c43444b53334738ba",
+      "origin": "ai"
+    },
+    "dataList[id=10].content": {
+      "pl": "„Hej babciu, co słychać?”",
+      "kr_sha256": "7804506520d4066c4e5308a6c54fb8e15f21419939a6562641812a42a27c42f2",
+      "en_sha256": "f2874e1fb2314fcd471c0074fb0c4a250e8ea178f46aec7242f4c8f11a8d2f22",
+      "origin": "ai"
+    },
+    "dataList[id=11].content": {
+      "pl": "Lala lalu lula",
+      "kr_sha256": "ce4f84bc5edcee160148d070aeaca8d4611a361746fa456fe3335255e603217b",
+      "en_sha256": "ce4f84bc5edcee160148d070aeaca8d4611a361746fa456fe3335255e603217b",
+      "origin": "ai"
+    },
+    "dataList[id=12].content": {
+      "pl": "Tututu…",
+      "kr_sha256": "30370509156651f0f6ec3563508d42b33d40e3c27e4807613e985757614c1d1c",
+      "en_sha256": "30370509156651f0f6ec3563508d42b33d40e3c27e4807613e985757614c1d1c",
+      "origin": "ai"
+    },
+    "dataList[id=13].content": {
+      "pl": "„Miej się, pa pa”",
+      "kr_sha256": "9c25a9786984f3affb3132496e9b4454f31b232c9cd4dc3987c2fca44d9d5aac",
+      "en_sha256": "293a065335268c4738c24423d375f17c3d3dbfec81391aafda2e5dee4d93ea81",
+      "origin": "ai"
+    },
+    "dataList[id=14].content": {
+      "pl": "Kiedyś myślałam, że to się nie opłaca",
+      "kr_sha256": "170c7fa02c5d7aa41b3881b3bb20c4b974655937e824cd1cd33014e5e48d5413",
+      "en_sha256": "be5b2ce62a65bd9a0f7e89b8b01ea095c898a738ddfb9e8661beb8a0b6288d46",
+      "origin": "ai"
+    },
+    "dataList[id=15].content": {
+      "pl": "Że trzeba to tylko przetrzymać",
+      "kr_sha256": "905042b12389d4b6f6fea04c84dd3f78a45bb36d1411a3899f0d94976f11bc0f",
+      "en_sha256": "4939f9c8750ac000d3927b4ce2419d20205c94cfddd02ddf7ba80c49dc8979f2",
+      "origin": "ai"
+    },
+    "dataList[id=16].content": {
+      "pl": "Patrz, jak stawiam kroki",
+      "kr_sha256": "0631806b2b4d11d35cf7a45d1662650609297b6f138560163fe0fc47ab7e8d30",
+      "en_sha256": "2e54eaddd1a2fdae53c01e229f7f5bd0a652e634ca75c12d5eb27394259bc581",
+      "origin": "ai"
+    },
+    "dataList[id=17].content": {
+      "pl": "(Lalulula lalulula hun)",
+      "kr_sha256": "676df5f6060bd87f67698b80408ad89b49a088ce311e313d41a894a28634066f",
+      "en_sha256": "676df5f6060bd87f67698b80408ad89b49a088ce311e313d41a894a28634066f",
+      "origin": "ai"
+    },
+    "dataList[id=18].content": {
+      "pl": "Moja podróż może być krótka i słodka",
+      "kr_sha256": "1c9be7acfa35b4b52c522dce92e75bb42315b576771c1fc61999810111ce89c8",
+      "en_sha256": "93f0beba2b94180e9c550226ae9603074e6d42b1420946333a585d2153a689ef",
+      "origin": "ai"
+    },
+    "dataList[id=19].content": {
+      "pl": "(Lululu krótka i słodka)",
+      "kr_sha256": "bdcaa3ad86bc4978d0737707db91eb70a898c9fc1cf64a23b5d8685379a8e4d3",
+      "en_sha256": "1ed77e98de7bf90a9e5ded9bb6004fb5c23de9be88c3a581f3efdccfd6f5db65",
+      "origin": "ai"
+    },
+    "dataList[id=1].content": {
+      "pl": "Jutro,",
+      "kr_sha256": "119c99007b028994832bff0c67c80f52d840f8ab791cfbe54e4ea6437f76586c",
+      "en_sha256": "7f171f57fe61f8afdec9c580b4e601ea9b6c7a37c7dda5596954e0efa89ab462",
+      "origin": "ai"
+    },
+    "dataList[id=20].content": {
+      "pl": "Łagodność prowadzi mnie",
+      "kr_sha256": "d49b8484c1d98d9e45be96d8f5d99e400e4bfa9051984b4e2156e390b155f21c",
+      "en_sha256": "d8c6842bec6f7c18ba8671f07420b9992bff50c01b8479b588144f76e6dbdf8b",
+      "origin": "ai"
+    },
+    "dataList[id=21].content": {
+      "pl": "(Lalulula lalulula hun)",
+      "kr_sha256": "676df5f6060bd87f67698b80408ad89b49a088ce311e313d41a894a28634066f",
+      "en_sha256": "676df5f6060bd87f67698b80408ad89b49a088ce311e313d41a894a28634066f",
+      "origin": "ai"
+    },
+    "dataList[id=22].content": {
+      "pl": "(Bez omijania, bez omijania)",
+      "kr_sha256": "c7e27f48e4a2ba67a8dcc94536febe9c085e062ab1bbbbaed88d30bb60a00bd5",
+      "en_sha256": "50fea144a3945be87374ac41216853dd4f56e5bd02422892036d0bab183605f5",
+      "origin": "ai"
+    },
+    "dataList[id=23].content": {
+      "pl": "Nie zapominajmy",
+      "kr_sha256": "0ff86b5ab1e3def7a00629cfa4b2ad49186e17d5f5bc59ce1777ad95cd7bb6ab",
+      "en_sha256": "adb2478a3d0d95b567ba4816e0829289d6a17092968baa7043f769311f20a119",
+      "origin": "ai"
+    },
+    "dataList[id=24].content": {
+      "pl": "(Lalulula lalulula hun)",
+      "kr_sha256": "676df5f6060bd87f67698b80408ad89b49a088ce311e313d41a894a28634066f",
+      "en_sha256": "676df5f6060bd87f67698b80408ad89b49a088ce311e313d41a894a28634066f",
+      "origin": "ai"
+    },
+    "dataList[id=25].content": {
+      "pl": "Zaproszono nas na przyjęcie trwające całe życie",
+      "kr_sha256": "03f6d48ab79379073a2c59368e7ecfec88205bad265d65a096726478ca01ce4f",
+      "en_sha256": "dd4da35c59ae93868bb94ad771b7d11be11e0b7db0a547328b8cf3f25cef19b4",
+      "origin": "ai"
+    },
+    "dataList[id=26].content": {
+      "pl": "(Lululu przyjęcie na całe życie)",
+      "kr_sha256": "a39a676baa25ece0962fce0a472bd06672603065792c78ad67b96342c7f46874",
+      "en_sha256": "c5126e184f9602f3fb7a0125cefae7b0cb626ab1e5a13ad464bc2ce4f8867f2c",
+      "origin": "ai"
+    },
+    "dataList[id=27].content": {
+      "pl": "Nie wypada zasiadać zbyt długo",
+      "kr_sha256": "6ea954dc1cc65527b18eed77f4f92a70c3e710a21baa7d42439bbfbbee1b95d2",
+      "en_sha256": "c6d2a2d11dff1b98e33ff9256e471a62fa7af87e338bec4cd44fa0753255a88e",
+      "origin": "ai"
+    },
+    "dataList[id=28].content": {
+      "pl": "(Lalulula lalulula hun)",
+      "kr_sha256": "676df5f6060bd87f67698b80408ad89b49a088ce311e313d41a894a28634066f",
+      "en_sha256": "676df5f6060bd87f67698b80408ad89b49a088ce311e313d41a894a28634066f",
+      "origin": "ai"
+    },
+    "dataList[id=29].content": {
+      "pl": "(Złe maniery, złe maniery)",
+      "kr_sha256": "9c39f84a37133c087d91cc7b1efed6dc250e4732349be0bc87e7d1dfc91499fe",
+      "en_sha256": "8ee7beba60716b775f32b8ae12e33e86a197297788561ace2b9f3b5af35ce09a",
+      "origin": "ai"
+    },
+    "dataList[id=2].content": {
+      "pl": "Podniecona każdy dzień",
+      "kr_sha256": "5ecf498df87e28af9013c0b3689574f33d79366b22bf2bdd5fef3cc48211991a",
+      "en_sha256": "3fdb2b4113d564c0e3839c7cd81abfd2de4df3aecfcc1bff82fc989ad102c1b4",
+      "origin": "ai"
+    },
+    "dataList[id=30].content": {
+      "pl": "Kiedy przyszliśmy na świat",
+      "kr_sha256": "3bac65820d763f24b298515063d5d401b8f79e81afb324eb225f840caf7bd462",
+      "en_sha256": "9a4c42a4704079cff6e4eff3b4826e9dc3d076cda9d25c57a4ccfed9cee6e805",
+      "origin": "ai"
+    },
+    "dataList[id=31].content": {
+      "pl": "Nasze natury były dobre",
+      "kr_sha256": "6b29f0c248d273856d48858e94ed725808f3ec77cc947c8e5a74499c9332025f",
+      "en_sha256": "27cea94433b3b8ba2943d4d5728a9fc4b15f36a1059329dfd9f15938bc0ddba8",
+      "origin": "ai"
+    },
+    "dataList[id=32].content": {
+      "pl": "Choć nasze natury były podobne",
+      "kr_sha256": "35e4b906935c0f7a7b80f36545c7e9cd6efd5a6db000e1ecd58ce4378f14c1ff",
+      "en_sha256": "c9f021ee0087946430a07fff435bb5423452ea5ae84ba2581989987ba29fdbdc",
+      "origin": "ai"
+    },
+    "dataList[id=33].content": {
+      "pl": "Nasze nawyki uczyniły nas różnymi",
+      "kr_sha256": "53bcc52b7ac91f95b915aa189c656bd51e56c0f41ff1b005924188dd0e63cc98",
+      "en_sha256": "868a3d982c44ae46cd283fc7f18b39c45bb39c53e813dc898be83df31a36fca8",
+      "origin": "ai"
+    },
+    "dataList[id=34].content": {
+      "pl": "Wszystko dobrze",
+      "kr_sha256": "db585874cabc5ce89a9a72e3cdb0a3c6c5d238c6c7d78c721e63aa3941e540e1",
+      "en_sha256": "702e385157d62777792cf1e66b47dac6f7cdca3d213c7e503dc056b0ffe48443",
+      "origin": "ai"
+    },
+    "dataList[id=35].content": {
+      "pl": "Mou man tai",
+      "kr_sha256": "192acf55b22c3bcbadc2d5c84de734151a2e46331cc6bd52135013db0c506beb",
+      "en_sha256": "192acf55b22c3bcbadc2d5c84de734151a2e46331cc6bd52135013db0c506beb",
+      "origin": "ai"
+    },
+    "dataList[id=36].content": {
+      "pl": "Nastała pora",
+      "kr_sha256": "d54d4f520b5ac5f2cce1f2fd3077155b89794749a4c2891b5f59fc4e73a152f1",
+      "en_sha256": "1048a797ea1cc84843faf8244c54ed8df6b0009d71c20e045761b720210e70a7",
+      "origin": "ai"
+    },
+    "dataList[id=37].content": {
+      "pl": "Takie już życie",
+      "kr_sha256": "1e7c9cdc91c3f3c59413910462094c8fca2eea67aedfd94e88d6447cded307e8",
+      "en_sha256": "d386b1e1f422ba2acaf102c7607708263e6062aba9406321132d53c9e6edc1c2",
+      "origin": "ai"
+    },
+    "dataList[id=38].content": {
+      "pl": "TIAN TIAN",
+      "kr_sha256": "589cb93964999f9652bcebcee72d7a6a022e05690b5350181f3580572aa05991",
+      "en_sha256": "589cb93964999f9652bcebcee72d7a6a022e05690b5350181f3580572aa05991",
+      "origin": "ai"
+    },
+    "dataList[id=39].content": {
+      "pl": "„Hej babciu! Kilka dni temu wydarzyło się coś naprawdę ciekawego! Opowiem ci wszystko”",
+      "kr_sha256": "a631645305380de001c73101eda075385d56c0839a3f601f5311faa062e8114f",
+      "en_sha256": "4ccf2b839d2e57a0aa9756ef1f916e000ce1be1fb580726c195760f6fd01ddf2",
+      "origin": "ai"
+    },
+    "dataList[id=3].content": {
+      "pl": "Nie potrzebuję wieczności",
+      "kr_sha256": "907d64c69174c7b4d0bd05fc77673d718c252467533c93a1e67e780d4ac631c1",
+      "en_sha256": "dbde0b0cd2a522439668d185c844f9490e05c7066dc70bc7747802a00142c1c8",
+      "origin": "ai"
+    },
+    "dataList[id=40].content": {
+      "pl": "TIAN TIAN",
+      "kr_sha256": "589cb93964999f9652bcebcee72d7a6a022e05690b5350181f3580572aa05991",
+      "en_sha256": "589cb93964999f9652bcebcee72d7a6a022e05690b5350181f3580572aa05991",
+      "origin": "ai"
+    },
+    "dataList[id=41].content": {
+      "pl": "„Pa, babciu! Ale pewnie już nigdy się nie zobaczymy. Ha ha, no nie?”",
+      "kr_sha256": "60be96c77f106203775b8b221600e045da7bc03431c9ff911ac11e7f8b114b8c",
+      "en_sha256": "337fa4e044905304f6b348b3e753076e317f2e1e94aa4c7101e7108af158cd23",
+      "origin": "ai"
+    },
+    "dataList[id=42].content": {
+      "pl": "Dziś",
+      "kr_sha256": "77d25b815bea9e75c627529ab763fd0af7a1ffb0939aa5db183583c5ed15c641",
+      "en_sha256": "2b065c7c9ce466e5ebcad757987d5d660ee4c9ea708bc62c43444b53334738ba",
+      "origin": "ai"
+    },
+    "dataList[id=43].content": {
+      "pl": "Jutro",
+      "kr_sha256": "c0031c39bd970dd5ee4bc58379c04739d401f245fc1b70ace100582d2c5ae096",
+      "en_sha256": "456a73bbcefb1defc5933f29b894f75f3f9c3692c720f4334a24900680ab385e",
+      "origin": "ai"
+    },
+    "dataList[id=44].content": {
+      "pl": "Podniecona każdy dzień",
+      "kr_sha256": "5ecf498df87e28af9013c0b3689574f33d79366b22bf2bdd5fef3cc48211991a",
+      "en_sha256": "3fdb2b4113d564c0e3839c7cd81abfd2de4df3aecfcc1bff82fc989ad102c1b4",
+      "origin": "ai"
+    },
+    "dataList[id=45].content": {
+      "pl": "Nie potrzebuję wieczności",
+      "kr_sha256": "907d64c69174c7b4d0bd05fc77673d718c252467533c93a1e67e780d4ac631c1",
+      "en_sha256": "dbde0b0cd2a522439668d185c844f9490e05c7066dc70bc7747802a00142c1c8",
+      "origin": "ai"
+    },
+    "dataList[id=46].content": {
+      "pl": "Pochmurny dzień",
+      "kr_sha256": "4da2566f8cb73ebd82b7fe313bd783903da2172d2dcc7e2ae49305bbe6a8ff42",
+      "en_sha256": "970ed6e721c74cde4a36b4006406b5dc3d10ffdb406c300b07d07ff0c19299ea",
+      "origin": "ai"
+    },
+    "dataList[id=47].content": {
+      "pl": "Słoneczny dzień",
+      "kr_sha256": "45e5bb39f2b63230dd9369bf45a192dc438a2c8d1f3fe015195e9954e70e005e",
+      "en_sha256": "51a0415c45b95900e2e55deb5a3c56b69c90c4325ef489fe9736d5eeb2f15d2d",
+      "origin": "ai"
+    },
+    "dataList[id=48].content": {
+      "pl": "Bez względu na to, który dzień",
+      "kr_sha256": "c92bfd48255743b75e645e1d23d81feebd2b426535ec55f0c334d34a092b7d84",
+      "en_sha256": "204ff6b265564175469ddef28afcaf39fc45a935c0b6d355ccfc9948fc4992cc",
+      "origin": "ai"
+    },
+    "dataList[id=49].content": {
+      "pl": "Dobre wibracje są nieograniczone",
+      "kr_sha256": "b170a4f4461ccd1ed2f7b60fb9c263fdefd90acb8b9630c8eba007d7786c21ed",
+      "en_sha256": "10ffbe3c291940b05136f23f7315eb27acb762a88ad8a916c502206a3c1eb482",
+      "origin": "ai"
+    },
+    "dataList[id=4].content": {
+      "pl": "Pochmurny dzień",
+      "kr_sha256": "4da2566f8cb73ebd82b7fe313bd783903da2172d2dcc7e2ae49305bbe6a8ff42",
+      "en_sha256": "970ed6e721c74cde4a36b4006406b5dc3d10ffdb406c300b07d07ff0c19299ea",
+      "origin": "ai"
+    },
+    "dataList[id=50].content": {
+      "pl": "Nie będę udawać, że mnie to nie obchodzi",
+      "kr_sha256": "58e817fe0a82c0f7c414376d2fbd61c977eb4f1e8bfa854f73b2497d32587bb8",
+      "en_sha256": "843d2d460e64038ecabe2150319a51174a986a4f7bdf5ebe3837ca38456cd861",
+      "origin": "ai"
+    },
+    "dataList[id=51].content": {
+      "pl": "(nieograniczone)",
+      "kr_sha256": "ec6e6253fc6089357df41a3d6f66fc633a55627ca86ce38e267dc10f83cd1282",
+      "en_sha256": "df25531f5458a206bc28f241f8847491da614425a36defff9a214f4179dfc913",
+      "origin": "ai"
+    },
+    "dataList[id=52].content": {
+      "pl": "Przyjmij ciężar, jaki niesie każdy moment",
+      "kr_sha256": "67dfe8edfacb57c3d2beb9c7d199cac55b956de20e0a452f66c77d6135ae46f8",
+      "en_sha256": "4d1b27c9295316726540e0afd70ff07abf36c0ab702d0c32b997777c946ee10e",
+      "origin": "ai"
+    },
+    "dataList[id=53].content": {
+      "pl": "(nieograniczone)",
+      "kr_sha256": "ec6e6253fc6089357df41a3d6f66fc633a55627ca86ce38e267dc10f83cd1282",
+      "en_sha256": "df25531f5458a206bc28f241f8847491da614425a36defff9a214f4179dfc913",
+      "origin": "ai"
+    },
+    "dataList[id=54].content": {
+      "pl": "Świeże powietrze krystaliczne, woda tak czysta",
+      "kr_sha256": "e6f19303fec2b7c01deb976e801ae11151336127e9791bd0f80b4c1feddefc4a",
+      "en_sha256": "9117c394b39bfb765c697da4a104471df7535bd2bdca61c58ee0abeba2e1c68d",
+      "origin": "ai"
+    },
+    "dataList[id=55].content": {
+      "pl": "(nieograniczone)",
+      "kr_sha256": "ec6e6253fc6089357df41a3d6f66fc633a55627ca86ce38e267dc10f83cd1282",
+      "en_sha256": "df25531f5458a206bc28f241f8847491da614425a36defff9a214f4179dfc913",
+      "origin": "ai"
+    },
+    "dataList[id=56].content": {
+      "pl": "Gąsienice śnią; motyle się boją",
+      "kr_sha256": "6f3642dceedb0db7112620acbebb4f3352f6550854968a061e54fc272799c326",
+      "en_sha256": "72742f7e790ad06643856ee26e7492c0cdff3f71a5fd2195079dbee7f3b7817a",
+      "origin": "ai"
+    },
+    "dataList[id=57].content": {
+      "pl": "(wieczność)",
+      "kr_sha256": "d08606e5931c7454f16f30eaa0eb3867787dee6d2eaf0df207fa89466213da7c",
+      "en_sha256": "31b06739997f49b6cb18cad93f463c84731365b491069163ac8f3e0d9fed131e",
+      "origin": "ai"
+    },
+    "dataList[id=58].content": {
+      "pl": "I co z tego, że możemy ścigać się z kołami śmierci?",
+      "kr_sha256": "e594cec179835922d6f00765d5620ffa8326739bb9dadf38f0a75baeab811952",
+      "en_sha256": "d011dca9f1750d7a6d685094b4747a9251079e5476cc2ba7ae28d43542798431",
+      "origin": "ai"
+    },
+    "dataList[id=59].content": {
+      "pl": "Jeśli wciąż biegniemy, nie zdążymy podziwiać krajobrazów",
+      "kr_sha256": "3e2337deeed3fd849c95ab337de929cf7d4fa129192debafea368ad38588f3e3",
+      "en_sha256": "5d43545699e6532f1bc02f64e7a1ecf2208f8ab6e10cf15f5ccdf3a0f75a74b2",
+      "origin": "ai"
+    },
+    "dataList[id=5].content": {
+      "pl": "Słoneczny dzień",
+      "kr_sha256": "45e5bb39f2b63230dd9369bf45a192dc438a2c8d1f3fe015195e9954e70e005e",
+      "en_sha256": "51a0415c45b95900e2e55deb5a3c56b69c90c4325ef489fe9736d5eeb2f15d2d",
+      "origin": "ai"
+    },
+    "dataList[id=60].content": {
+      "pl": "Mam nadzieję, że przez mój celownik",
+      "kr_sha256": "b7abe980108e4ee8d93d7a2dd6e303cf09d5ec4a88737c6328469a0a0f3e88d3",
+      "en_sha256": "542b5f9c8b98f9e2b4ba1c95b1cf960434192be66e479db91cff54130cdfb313",
+      "origin": "ai"
+    },
+    "dataList[id=61].content": {
+      "pl": "znajdziesz inną odpowiedź",
+      "kr_sha256": "50b8207222feebf040d5d4b7793764d88e789a237e1b874d2a9e4bcb4ef805df",
+      "en_sha256": "1085cbf44e3f4cd377c86a22228b8d04e9ee1a5de911be782d3360d2f573e109",
+      "origin": "ai"
+    },
+    "dataList[id=62].content": {
+      "pl": "Studnia w moim sercu przelewa się miłością",
+      "kr_sha256": "46a398f219ea1f1427710db07957de7d77adb35fa8f4d1e27cd8791f71a50277",
+      "en_sha256": "a883ea9cfa7188ad6db28521e1df2c43db9163b4478648e52b1939fa6a2107f9",
+      "origin": "ai"
+    },
+    "dataList[id=63].content": {
+      "pl": "Patrz, jak stawiam kroki",
+      "kr_sha256": "0631806b2b4d11d35cf7a45d1662650609297b6f138560163fe0fc47ab7e8d30",
+      "en_sha256": "2e54eaddd1a2fdae53c01e229f7f5bd0a652e634ca75c12d5eb27394259bc581",
+      "origin": "ai"
+    },
+    "dataList[id=64].content": {
+      "pl": "(Lalulula lalulula hun)",
+      "kr_sha256": "676df5f6060bd87f67698b80408ad89b49a088ce311e313d41a894a28634066f",
+      "en_sha256": "676df5f6060bd87f67698b80408ad89b49a088ce311e313d41a894a28634066f",
+      "origin": "ai"
+    },
+    "dataList[id=65].content": {
+      "pl": "Moja podróż może być krótka i słodka",
+      "kr_sha256": "1c9be7acfa35b4b52c522dce92e75bb42315b576771c1fc61999810111ce89c8",
+      "en_sha256": "93f0beba2b94180e9c550226ae9603074e6d42b1420946333a585d2153a689ef",
+      "origin": "ai"
+    },
+    "dataList[id=66].content": {
+      "pl": "(Lululu krótka i słodka)",
+      "kr_sha256": "bdcaa3ad86bc4978d0737707db91eb70a898c9fc1cf64a23b5d8685379a8e4d3",
+      "en_sha256": "1ed77e98de7bf90a9e5ded9bb6004fb5c23de9be88c3a581f3efdccfd6f5db65",
+      "origin": "ai"
+    },
+    "dataList[id=67].content": {
+      "pl": "Łagodność prowadzi mnie",
+      "kr_sha256": "d49b8484c1d98d9e45be96d8f5d99e400e4bfa9051984b4e2156e390b155f21c",
+      "en_sha256": "d8c6842bec6f7c18ba8671f07420b9992bff50c01b8479b588144f76e6dbdf8b",
+      "origin": "ai"
+    },
+    "dataList[id=68].content": {
+      "pl": "(Lalulula lalulula hun)",
+      "kr_sha256": "676df5f6060bd87f67698b80408ad89b49a088ce311e313d41a894a28634066f",
+      "en_sha256": "676df5f6060bd87f67698b80408ad89b49a088ce311e313d41a894a28634066f",
+      "origin": "ai"
+    },
+    "dataList[id=69].content": {
+      "pl": "(Bez omijania, bez omijania)",
+      "kr_sha256": "c7e27f48e4a2ba67a8dcc94536febe9c085e062ab1bbbbaed88d30bb60a00bd5",
+      "en_sha256": "50fea144a3945be87374ac41216853dd4f56e5bd02422892036d0bab183605f5",
+      "origin": "ai"
+    },
+    "dataList[id=6].content": {
+      "pl": "Bez względu na to, który dzień",
+      "kr_sha256": "c92bfd48255743b75e645e1d23d81feebd2b426535ec55f0c334d34a092b7d84",
+      "en_sha256": "204ff6b265564175469ddef28afcaf39fc45a935c0b6d355ccfc9948fc4992cc",
+      "origin": "ai"
+    },
+    "dataList[id=70].content": {
+      "pl": "Kiedyś będę martwa",
+      "kr_sha256": "98719e2e2a342370c593ed482e7de3cf9415b6f9e918dc23a369c51865b11317",
+      "en_sha256": "06faad482b112a090dc94b9d48c921de41e5bdbad8602322d5e3047a140f576a",
+      "origin": "ai"
+    },
+    "dataList[id=71].content": {
+      "pl": "(Lalulula lalulula hun)",
+      "kr_sha256": "676df5f6060bd87f67698b80408ad89b49a088ce311e313d41a894a28634066f",
+      "en_sha256": "676df5f6060bd87f67698b80408ad89b49a088ce311e313d41a894a28634066f",
+      "origin": "ai"
+    },
+    "dataList[id=72].content": {
+      "pl": "Nie zazdrość mi wiecznego spoczynku",
+      "kr_sha256": "a3344b2af18973e5eb58ab87aabbed0c7945728488eee69dbf70f5f61207914f",
+      "en_sha256": "0ecc5d6bd55cd0324526771015d1d3b3b64b5c83b846163e6a090daf44f51a63",
+      "origin": "ai"
+    },
+    "dataList[id=73].content": {
+      "pl": "(Lululu wiecznego spoczynku)",
+      "kr_sha256": "14621d872658a87c80c5ff0e7390874ea9495a7c083f02423e5cd53980c5aaf2",
+      "en_sha256": "b67b8005628c9f6c669539dda748763b0a8e3495863a192ade962353a05c22e4",
+      "origin": "ai"
+    },
+    "dataList[id=74].content": {
+      "pl": "Z uśmiechem na twarzy",
+      "kr_sha256": "9f1a7d57f8efe4b023bd9a83df398e88a5af75d6f845ddef1bcdd1b282413150",
+      "en_sha256": "37e54376808a25898562b42183aedf0e6d8ba819b0e216f9da50b9f92e72b28e",
+      "origin": "ai"
+    },
+    "dataList[id=75].content": {
+      "pl": "(Lalulula lalulula hun)",
+      "kr_sha256": "676df5f6060bd87f67698b80408ad89b49a088ce311e313d41a894a28634066f",
+      "en_sha256": "676df5f6060bd87f67698b80408ad89b49a088ce311e313d41a894a28634066f",
+      "origin": "ai"
+    },
+    "dataList[id=76].content": {
+      "pl": "(Spokojnie, spokojnie)",
+      "kr_sha256": "3f35ab84020d88985820d1fa61c85c4ff3d0df7d88d97d6cc9dcb722c91c3f07",
+      "en_sha256": "5475f9a76f79861d5ccdd13fb43ea05c80b2871285b504b594969285482233df",
+      "origin": "ai"
+    },
+    "dataList[id=77].content": {
+      "pl": "Kiedy przyszliśmy na świat",
+      "kr_sha256": "3bac65820d763f24b298515063d5d401b8f79e81afb324eb225f840caf7bd462",
+      "en_sha256": "9a4c42a4704079cff6e4eff3b4826e9dc3d076cda9d25c57a4ccfed9cee6e805",
+      "origin": "ai"
+    },
+    "dataList[id=78].content": {
+      "pl": "Nasze natury były dobre",
+      "kr_sha256": "6b29f0c248d273856d48858e94ed725808f3ec77cc947c8e5a74499c9332025f",
+      "en_sha256": "27cea94433b3b8ba2943d4d5728a9fc4b15f36a1059329dfd9f15938bc0ddba8",
+      "origin": "ai"
+    },
+    "dataList[id=79].content": {
+      "pl": "Choć nasze natury były podobne",
+      "kr_sha256": "df2c394653412689e338610fd682bd0bcbc0fb70f130e4c0fa7138cd1fc40d42",
+      "en_sha256": "c9f021ee0087946430a07fff435bb5423452ea5ae84ba2581989987ba29fdbdc",
+      "origin": "ai"
+    },
+    "dataList[id=7].content": {
+      "pl": "Dobre wibracje są nieograniczone",
+      "kr_sha256": "e8a8331d7eed782d649d765b25286db11e45bc480db9b1295a625bc76d6bb8be",
+      "en_sha256": "10ffbe3c291940b05136f23f7315eb27acb762a88ad8a916c502206a3c1eb482",
+      "origin": "ai"
+    },
+    "dataList[id=80].content": {
+      "pl": "Nasze nawyki uczyniły nas różnymi",
+      "kr_sha256": "53bcc52b7ac91f95b915aa189c656bd51e56c0f41ff1b005924188dd0e63cc98",
+      "en_sha256": "868a3d982c44ae46cd283fc7f18b39c45bb39c53e813dc898be83df31a36fca8",
+      "origin": "ai"
+    },
+    "dataList[id=81].content": {
+      "pl": "Wszystko dobrze",
+      "kr_sha256": "db585874cabc5ce89a9a72e3cdb0a3c6c5d238c6c7d78c721e63aa3941e540e1",
+      "en_sha256": "702e385157d62777792cf1e66b47dac6f7cdca3d213c7e503dc056b0ffe48443",
+      "origin": "ai"
+    },
+    "dataList[id=82].content": {
+      "pl": "Mou man tai",
+      "kr_sha256": "192acf55b22c3bcbadc2d5c84de734151a2e46331cc6bd52135013db0c506beb",
+      "en_sha256": "192acf55b22c3bcbadc2d5c84de734151a2e46331cc6bd52135013db0c506beb",
+      "origin": "ai"
+    },
+    "dataList[id=83].content": {
+      "pl": "Nastała pora",
+      "kr_sha256": "d54d4f520b5ac5f2cce1f2fd3077155b89794749a4c2891b5f59fc4e73a152f1",
+      "en_sha256": "1048a797ea1cc84843faf8244c54ed8df6b0009d71c20e045761b720210e70a7",
+      "origin": "ai"
+    },
+    "dataList[id=84].content": {
+      "pl": "Takie już życie",
+      "kr_sha256": "1e7c9cdc91c3f3c59413910462094c8fca2eea67aedfd94e88d6447cded307e8",
+      "en_sha256": "d386b1e1f422ba2acaf102c7607708263e6062aba9406321132d53c9e6edc1c2",
+      "origin": "ai"
+    },
+    "dataList[id=8].content": {
+      "pl": "Lala lalu lula",
+      "kr_sha256": "ce4f84bc5edcee160148d070aeaca8d4611a361746fa456fe3335255e603217b",
+      "en_sha256": "ce4f84bc5edcee160148d070aeaca8d4611a361746fa456fe3335255e603217b",
+      "origin": "ai"
+    },
+    "dataList[id=9].content": {
+      "pl": "Tututu…",
+      "kr_sha256": "30370509156651f0f6ec3563508d42b33d40e3c27e4807613e985757614c1d1c",
+      "en_sha256": "30370509156651f0f6ec3563508d42b33d40e3c27e4807613e985757614c1d1c",
+      "origin": "ai"
+    }
+  }
+}

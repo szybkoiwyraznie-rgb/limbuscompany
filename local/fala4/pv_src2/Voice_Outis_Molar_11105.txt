@@ -1,0 +1,24 @@
+get|Ah... What is it? Slowly, I've got a hell of a hangover.
+lobby_morning|Ugh... Damn hangovers... Ah, a contract? I'm sorry, but please go talk to the other— Hurk.
+lobby_noon|Phew, I'm finally starting to feel a bit better. I think I'll skip wine this lunch.
+lobby_night|Ah, I'm meeting someone for dinner tonight, so if you'll excuse me... ... Am I going out for drinks again? Well, it's not like I have a choice in the matter! It's for a meeting with a very important client, I'll have you know.
+smalltalk1|Sometimes, what you need is a daring decision.
+smalltalk2|Keep your friends close. You never know when or where they'll come in handy. ... I'm too materialistic? Don't be so obtuse. I'm not talking about money... exclusively.
+smalltalk3|Haah... I'm already nervous. We're going to have to take the WARP train for this contract, but every time I ride one of those things I feel like I'm about to hurl. Ugh, it's not because I'm drunk!
+smalltalk4|I can be pretty crafty when it comes to fighting. Now, observe. Instead of going in straight for an attack, create an opening through a parry first!... Before taking them out.
+smalltalk5|These scuffles were around every corner when I lived in the Backstreets. That's why, if it's not anything too challenging, I'd rather leave it to the other two... But things don't always work out the way I want them to, do they?
+neglect|Water... I need some water...
+formation|Ah... Heading out?
+battleentry|W—wait up, slow down a sec...
+battle_select|What, something wrong?
+battle_endcommand|Let's get this party started.
+battle_break|Tsk.
+battle_enemy_break|Ah~ Did I hit ya too hard?
+battle_kill|Phew! Hmph, you could’ve tried dodging that.
+battle_dead|Suppose... I went in too deep... without a good backup... That was foolish... of me.
+choice_success_p|Huh? That's it...?
+choice_fail_n|Dammit... Should've sobered up first.
+battle_clear|I wasn't even trying that hard. Not bad though, huh?
+battle_clear_ex|Another tale to share with my drinking buddies. Huhu, excellent.
+battle_defeat|No... way...! Haah, was it my fault...?
+gacksung|Do I really need to get involved in this...? But since you're asking nicely, sure.

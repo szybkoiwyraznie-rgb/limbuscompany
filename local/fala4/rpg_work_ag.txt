@@ -1,0 +1,406 @@
+17011 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Bravo! Can I get a "compliments to the chef"?
+####
+17012 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Here's hoping we can finally get to the "off with your head" stage the next time we meet!
+####
+17013 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+We left the table to ascend to the sixth floor, with Kromer waving us off as enthusiastically as ever.
+####
+17014 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+*hums* All right~ Here we are! You've all waited <i>so</i> patiently.
+####
+17015 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+That goes for me, too, by the way. You've got no idea how long the wait was for me. I was <i>this</i> close to losing my mind.
+####
+17016 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+I had no mouth to dine, but even if I could, eating was the last thing on my mind.
+####
+17017 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Meursault, however, neatly picked up his spoon.
+####
+17018 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+There is a veritable feast laid out atop the broken dining table. It looks climbable.
+####
+17019 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+A neatly arranged assortment of dishes on a dining table, waiting for their master to come.
+####
+17020 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Pwie.
+####
+17021 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Buffet... <i>Pwie</i> stopped moving forward because of the memories they shared with us.
+####
+17022 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+And yet, we've decided to move on, despite the memories shared with Pwie.
+####
+17023 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+If Meursault had spoken the truth, if Meursault hadn't lied to Pwie as they lay dying... I wonder if Pwie still would have felt no regret over choosing to stop.
+####
+17024 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+... Perhaps Pwie chose to stop not because of their memories with us, but...
+####
+17025 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+... the anticipation that they might be able to experience those memories again.
+####
+17026 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+Take a seat, ma puce.
+####
+17027 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+You've not gotten a chance to rest your feet since entering here, have you?
+####
+17028 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+Welcome, ma puce... and strangers who came from the Fount.
+####
+17029 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+You don't need to climb so hard anymore—this <i>is</i> the final floor of the Grand Magasin. In other words... the "rooftop."
+####
+17030 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+A corner of my mind had always harbored a bit of curiosity for what Mother did in that chilly room.
+####
+17031 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+As she had always warned me not to enter, however, I never indulged that particular curiosity.
+####
+17032 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+I never miss a watering and regularly apply the Experience Fertilizer. But the leaves wither and fall anyway.
+####
+17033 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+Empty Canned Experiences lie strewn about.
+####
+17034 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+I feel a small sense of relief in that disorder. There is nothing quite like it in the experiences sealed inside those cans.
+####
+17035 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+Even with the curtains drawn back, only faint rays of light shine through.
+####
+17036 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+Still, I have to close them again before Mother comes out.
+####
+17037 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+She does not want so much as a sliver of light getting in.
+####
+17038 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+The coat I bought Mother with my first paycheck.
+####
+17039 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+It was identical to what she always wore. Even so, my gift made her happy.
+####
+17040 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+... No. That was merely my subjective perception. She only gave me a faint smile. She never said that it made her happy.
+####
+17041 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+The chains that beheld the gaze.
+####
+17042 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+You're not even going to hesitate to strike me? It's just my avatar, but... that makes me sad.
+####
+17043 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+... I am sorry.
+####
+17044 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+But that door... is now open. My gaze keeps gravitating toward the narrow gap.
+####
+17045 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+What was it about this room that brought her comfort?
+####
+17046 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+Had something happened to her?
+####
+17047 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+My thoughts grow louder and louder, but the dark living room around me remains perfectly still. Not a whisper of a draft to disturb that silence.
+####
+17048 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+I needed certainty. Something that would put that unease to rest.
+####
+17049 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+The light inside is painfully bright. My brow tightens against it, and my vision blurs.
+####
+17050 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+All I can make out is an empty, brightly lit room and Mother's faint silhouette.
+####
+17051 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+Little by little, my eyes adapt to the light. Mother's indistinct silhouette comes into focus.
+
+####
+17052 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+She does not stir. There is no rising or falling of the blur that is her form.
+####
+17053 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+A faint tension creeps up my back. Before long, it becomes concern, then fear, and eventually settles into unease.
+####
+17054 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+Mother was... lying on the floor.
+####
+17055 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+She was not eating from any Canned Experience, nor was she praying to anything...
+####
+17056 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+All this time, she had remained perfectly still in that bright room,
+####
+17058 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+<i>AAAAAHHHHH!</i>
+####
+17059 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+staring at the door the entire time.
+####
+17060 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+That day, I noticed that the door to Mother's room had been left slightly ajar.
+####
+17061 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+You've come this far, and now you're trying to run away?
+####
+17062 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+It's futile, ma puce. You know this.
+####
+17063 | RPGSystem/rpg-loc-dialogue-floor-7-c2.json
+... Is this your idea of a joke? Overwrought jokes are never that funny, you know. Why don't you quit messing around and take a seat?
+####
+17064 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+A descending escalator. There's no point in taking this—it'll just stop at a random point and not let us through.
+####
+17066 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+*gulp* *gulp* *glhhrrrk*
+####
+17068 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+5 hour rule, man... It's still food... Finders keepers...
+####
+17069 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+*glhhrrrk* *glhhrrrk*
+####
+17070 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+A desiccated slab of meat, closer to jerky than anything else.
+####
+17071 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+A cut of rib eye, the marbling blooming like a flower... quite literally.
+####
+17072 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+What blooms there is the rot. Is it even edible?
+####
+17073 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+The "common sense" outside the department store does not apply here. That cut of meat is but another article of clothing here, and considering that Pwie is a product of the Grand Magasin... it is unlikely to cause any issues.
+####
+17074 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+I'm done. Don't wanna eat more.
+####
+17075 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+*sigh* Fine, guess you're right. There's no rule saying Pwie should eat the same things that we do, but...
+####
+17076 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+For a moment, Gregor gave a conflicted look toward the spoiled piece of meat... then turned away.
+####
+17077 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Can I eat this?
+####
+17078 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+No way, kid.
+####
+17079 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Why? Why not?
+####
+17080 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Well, I mean... just look at it, it's spoiled. It'll give you the rumblies.
+####
+17081 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... We can't eat what's spoiled? Is rumblies... bad?
+####
+17082 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Oh, uh... Well, that's...
+####
+17083 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... You may eat it.
+####
+17084 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+With Meursault's permission, Pwie takes a big bite out of the meat.
+####
+17085 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+H-hold on! I get this isn't the most normal place, Meursault, but you can't just tell that kid to eat a rotten piece of—
+####
+17086 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Its juice has frozen and turned blue. It <i>is</i> meat juice, right...?
+####
+17087 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+The door is blocked. Pressing an ear against it reveals a jumble of noises beyond—voices, footsteps, and more.
+####
+17088 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+What are they all doing in there? All huddled in a group...
+####
+17089 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<Huddled in a group...? Who?>
+####
+17090 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+The Manager asks whether you can see through the blocked door.
+####
+17091 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Blocked door...? It's not blocked, though...
+####
+17092 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+It is likely that we and Pwie are looking at different things.
+####
+17093 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Pwie hovered in front of the door for a while, then their curiosity seemingly sated—or simply dwindled—turned around and began looking elsewhere.
+####
+17094 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Several residents have their heads plunged into the fountain.
+####
+17095 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+They are guzzling soda with their faces submerged, right up to the brink of drowning. Some have already gone completely still.
+####
+17096 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+The Meat Soda is ready. I doubt I could bring myself to try it even if I were the subject of the Symbolic who could interact with it better than Meursault.
+####
+17097 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+A pristine white table. Various cuts of meat and hides lie arranged across it.
+####
+17098 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... I make these benches, and no one sits on 'em anyway.
+####
+17099 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Except for Head Chef—no, what she's doing doesn't even count as cooking.
+####
+17100 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+I'd much rather smash this whole business to pieces. Yeah, that's much sweeter to my ears.
+####
+17101 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+He's muttering to himself as he slams the cleaver down on chunk after chunk of meat. ... Probably not the best time to chat him up.
+####
+17102 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+There's a ticket laid atop the drawing of a ladder.
+####
+17103 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+[A ticket alone cannot take you anywhere.]
+####
+17104 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+[It is mererly a promise to bring you somewhere.]
+####
+17105 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+[Thus, those who know their destinations nail the ladder down as a ticket.]
+####
+17106 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<Who do you suppose left this here?>
+####
+17107 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Perhaps a stranger struggling to make use of the escalator all... no, that doesn't seem very probable. This is most likely nothing more than Giant mischief.
+####
+17108 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<You mean people like Jeanne... or the Chaplain... left this here?>
+####
+17109 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... Or Mother. Or one of the current Giants' predecessors, perhaps.
+####
+17110 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+There's a compass laid atop the drawing of a ladder.
+####
+17111 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<... Is it just me, or did that sound just like what Bamboo-hatted Kim would say?>
+####
+17112 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Everybody wants to go home, but they still gotta hold that in and leave home...
+####
+17113 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+As Meursault continued to answer Pwie's stream of questions about "home," Faust quietly approached me from the side.
+####
+17114 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... There is something about "going home." Though the note may have been written from a Giant's point of view... it may also imply that there is, in fact, a way out of here.
+####
+17115 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<... Sure hope so. This time, we'll succeed.>
+####
+17116 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+[I'm quite fond of compasses. It abides by the absolute rule of cardinal directions—north, east, south, and west... Beautiful.]
+####
+17117 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+[One may harbor certain doubts in their hearts, yes: are these rules the "right" rules? Does the compass work according to the rules? ... Indeed, all valid concerns.]
+####
+17118 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+[But the point of a compass is to guide you when you're lost. You get the idea.]
+####
+17119 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+[All good? Very well. I'll be clocking out now.]
+####
+17120 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+What's "clocking out"?
+####
+17121 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+It means to wrap up a day's work and return home.
+####
+17122 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... You have to leave home to work?
+####
+17123 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Well... some works can be done from home. But for most people, "work" means leaving home.
+####
+17124 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Then... I think work kinda sucks.
+####
+17125 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+The door opens onto an empty space drowned in darkness.
+####
+17126 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Last time, entering this door led us to the Fount.
+####
+17127 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... So dark. Don't go in there.
+####
+17128 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+100% agreed.
+####
+17129 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Uh... We're not going in there, are we, Manager Bud?
+####
+17130 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Considering what happened when we tried this entrance before the Liquidation... it would be common sense not to try it again.
+####
+17131 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+But the Grand Magasin this time has changed in some significant ways since our last visit.
+####
+17132 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Besides... it didn't make much sense to make judgments based on "common sense" in here.
+####
+17133 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Maybe... it'll be different this time?
+####
+17134 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Neatly folded stacks of fabric, most likely woven from B2F, are piled here.
+####
+17135 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+These'll probably stay down here until the... Porters bring them upstairs when enough seasons pass.
+####
+17136 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+They appear occupied with arranging the fabric.
+####
+17138 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Oh. You have brought a most precious thing indeed.
+####
+17139 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+May your descent be untroubled, Strangers.
+####
+17141 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Should've brought another pair of hands...
+####
+17142 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Who the hell are you people?
+####
+17143 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<Are you waiting for something here?>
+####
+17144 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+We are curious as to what you are awaiting here.
+####
+17145 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Need to strip the Hides from B3 and haul 'em back. Don't know why, but supplies haven't been coming through lately—
+####
+17146 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+...! Wait. Shh... I can hear the Voice again!
+####
+17147 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+The Rouge porter shoved past us, pressed themself against the wall, and broke into a blissful grin.
+####
+17148 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+They are pressed against the wall with a blissful grin.
+####
+17149 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+A desiccated slab of meat. It gives off a cold, fishy odor.
+####
+17150 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+A house resembling an ordinary private residence. No one responds when we knock.
+####

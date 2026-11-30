@@ -1,0 +1,28 @@
+{
+  "entries": {
+    "dataList[key=DC4001].text": {
+      "pl": "Zamurować ją w ścianie.",
+      "kr_sha256": "9de7e4007020b880d9e4392be13a224ee89f00a52dd873c6ae60af3f0e738a50",
+      "en_sha256": "bbfa13ede738e715b2bdce005d289b6c5b4830a24e5e565a0cdaf2b9e9cbf77b",
+      "origin": "ai"
+    },
+    "dataList[key=DC4002].text": {
+      "pl": "Pozbyć się jej.",
+      "kr_sha256": "01082d0f2f4ff33d43904bcf1d9146c95e0abce806103b54a44ed12ea9bc63ad",
+      "en_sha256": "be6e906f408660b152ee8e07931d0a1da234f4836cda9f712a53d09c7c18ffde",
+      "origin": "ai"
+    },
+    "dataList[key=DC4003].text": {
+      "pl": "Wejść.",
+      "kr_sha256": "4a9d78e98059fa6c27120adba1742dcf9871f3e096833bf14908881254d4123f",
+      "en_sha256": "37b6f46e473ce8362a457b7328acc62305b2c8afeb758a986b6275645f5209ad",
+      "origin": "ai"
+    },
+    "dataList[key=DC4004].text": {
+      "pl": "Nie wchodzić.",
+      "kr_sha256": "2738a52a0610efaad9afdb1dab67b0eaed8eec3d048ed4c82d0ae8364ec482a8",
+      "en_sha256": "189a25bfd361c2efa8b8ac29f1e0c4ad83e20fd0519e46c2dc2920e8831116d1",
+      "origin": "ai"
+    }
+  }
+}

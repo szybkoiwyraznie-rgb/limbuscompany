@@ -1,0 +1,411 @@
+13231 | rpg-loc-dialogue-floor-1-b.json
+According to Meursault, this object has been assigned the symbolic function of denying passage. So, we can't cross it.
+####
+13232 | rpg-loc-dialogue-floor-1-b.json
+... That was... mm.
+####
+13233 | rpg-loc-dialogue-floor-1-b.json
+That was made possible due to the particulars of that situation, in which I and a Giant were both gazing at the same symbol.
+####
+13234 | rpg-loc-dialogue-floor-1-b.json
+What are ya two having so much fun gossipin' about?
+####
+13235 | rpg-loc-dialogue-floor-1-b.json
+<Ah, just discussing ways to get around this thing. Turns out there isn't—let's just take the roundabout route.>
+####
+13236 | rpg-loc-dialogue-floor-1-b.json
+Wait, then...
+####
+13237 | rpg-loc-dialogue-floor-1-b.json
+<This is <i>not</i> a barrier. It's just two rods connected with a rope, which means I can leap over this. It's safe to leap over this. We are not bound by these rules anyway...>
+####
+13238 | rpg-loc-dialogue-floor-1-b.json
+<RAAAAAAAH!>
+####
+13239 | rpg-loc-dialogue-floor-1-b.json
+Wh-huh? Dante, ya okay?
+####
+13240 | rpg-loc-dialogue-floor-1-b.json
+Did you trip trying to jump over that rope barrier?
+####
+13241 | rpg-loc-dialogue-floor-1-b.json
+<I-I thought I could leap over it if I defined it as something else...>
+####
+13242 | rpg-loc-dialogue-floor-1-b.json
+... Surface level self-deception cannot truly redefine a symbolic element, Manager.
+####
+13243 | rpg-loc-dialogue-floor-1-b.json
+Symbols are things nailed solidly into the deepest parts of consciousness. One must commit to a significant time investment should they wish to redefine the symbol... or be born with the "aptitude" to do so.
+####
+13244 | rpg-loc-dialogue-floor-1-b.json
+<Ugh... Okay, then what about you? Can't you do what you did back at the escalator room?>
+####
+13245 | rpg-loc-dialogue-floor-1-b.json
+A display shelf full of unidentifiable objects.
+####
+13246 | rpg-loc-dialogue-floor-1-b.json
+Heat lamp for dermal perm.
+####
+13247 | rpg-loc-dialogue-floor-1-b.json
+Just a chair. We could take a quick breather here, but there's no reason to do that.
+####
+13248 | rpg-loc-dialogue-floor-1-b.json
+Needle-thin bones jut like thorns from folds of sagging flesh.
+####
+13249 | rpg-loc-dialogue-floor-1-b.json
+Among the ordinary clothes hang grotesque pieces.
+####
+13250 | rpg-loc-dialogue-floor-1-b.json
+I recognize some of those shirts and pants from the basement floors.
+####
+13251 | rpg-loc-dialogue-floor-1-b.json
+So this is... a "Mannequin?"
+####
+13253 | rpg-loc-dialogue-floor-1-b.json
+Like earlier, when you so confidently stated without proof that these people won't be able to perceive us without Meursault... Ah, well. We'll have time to talk about this later.
+####
+13255 | rpg-loc-dialogue-floor-1-b.json
+No way... The trend changed again?
+####
+13256 | rpg-loc-dialogue-floor-1-b.json
+What's in fashion now? I didn't hear the announcement.
+####
+13257 | rpg-loc-dialogue-floor-1-b.json
+More importantly, how can you be walking around in hideous clothes like those? Aren't you even ashamed of yourselves? That couldn't possibly be the current trend!
+####
+13258 | rpg-loc-dialogue-floor-1-b.json
+Stripes will return one day! Fashion always comes back around!
+####
+13259 | rpg-loc-dialogue-floor-1-b.json
+<Yeah. I think. Oh, also—only Meursault seems to be able to fight in here, so you can put your mace down.>
+####
+13260 | rpg-loc-dialogue-floor-1-b.json
+Only Meur? How's that?
+####
+13261 | rpg-loc-dialogue-floor-1-b.json
+Of the worlds that comprise the Grand Magasin Sisyphe are "the Symbolic" and "the Shadow."
+####
+13262 | rpg-loc-dialogue-floor-1-b.json
+Only I am permitted to directly interact with items and entities within the Symbolic. Though one may be able to exert a marginally extended level of control as long as they are in my close proximity, it will not be sufficient enough to engage these enemies in battle.
+####
+13263 | rpg-loc-dialogue-floor-1-b.json
+Are ya sayin'... we can't participate in any battles that take place in here?
+####
+13264 | rpg-loc-dialogue-floor-1-b.json
+It is possible in the Shadowed.
+####
+13265 | rpg-loc-dialogue-floor-1-b.json
+O~kay! That kinda doesn't mean anything to me, so thanks for nothing...? Guess we'll have to find out as we go.
+####
+13266 | rpg-loc-dialogue-floor-1-b.json
+*sigh* Let's do that. Sitting here and questioning every little nonsensical thing we find in this place won't get us anywhere.
+####
+13267 | rpg-loc-dialogue-floor-1-b.json
+... Weird. Meursault's just being Meursault, but it's not like Dante to be so calm and collected in a situation like this...
+####
+13268 | rpg-loc-dialogue-floor-1-b.json
+Kergh... You dress in such repulsive rags... yet you call <i>me</i> outdated...?
+####
+13269 | rpg-loc-dialogue-floor-1-b.json
+Next time... I'll make it. I'll be the one... to make it to the runway...
+####
+13270 | rpg-loc-dialogue-floor-1-b.json
+The corpse of a Rouge. Blood has pooled under her skin, making her face appear red and swollen.
+####
+13271 | rpg-loc-dialogue-floor-1-b.json
+This corpse is not so different from the others we've seen. Blood-slick eyeballs—scavenged from somewhere—lie scattered around it.
+####
+13272 | rpg-loc-dialogue-floor-1-b.json
+A small nail stands out among the vials and containers of various makeup products.
+####
+13273 | rpg-loc-dialogue-floor-1-b.json
+Meursault took the small nail.
+####
+13274 | rpg-loc-dialogue-floor-1-b.json
+"Coverage That Never Fades! Feel the Refreshing Lymph of Freshly Shed Skin! Instant Sellout!"
+####
+13275 | rpg-loc-dialogue-floor-1-b.json
+... Still seems unnecessary to inspect the product itself.
+####
+13276 | rpg-loc-dialogue-floor-1-b.json
+Don't bother talking to me you're not going to lend me anything...
+####
+13277 | rpg-loc-dialogue-floor-1-b.json
+I think I understand what this installation was trying to depict.
+####
+13278 | rpg-loc-dialogue-floor-1-b.json
+A handbag, or a pair of gloves... Made from customers.
+####
+13279 | rpg-loc-dialogue-floor-1-b.json
+An installation of mediocre craftsmanship. Doesn't look like it knows whether it wants to be a handbag or a pair of gloves.
+####
+13280 | rpg-loc-dialogue-floor-1-b.json
+The garment's drooping folds quiver faintly. It's not a very enticing sight.
+####
+13281 | rpg-loc-dialogue-floor-1-b.json
+Mannequins stand on display.
+####
+13282 | rpg-loc-dialogue-floor-1-b.json
+<... Meursault, can you get those things to look away?>
+####
+13283 | rpg-loc-dialogue-floor-1-b.json
+Yes, Manager.
+####
+13284 | rpg-loc-dialogue-floor-1-b.json
+Meursault punched the Mannequin in the face, rotating its head toward the wall. He repeated that process several more times against the other ones.
+####
+13285 | rpg-loc-dialogue-floor-1-b.json
+And we're suddenly letting off steam against random Mannequins because...?
+####
+13286 | rpg-loc-dialogue-floor-1-b.json
+<Don't worry about it.>
+####
+13287 | rpg-loc-dialogue-floor-1-b.json
+This corpse is not so different from the others we've seen. Blood-slick eyeballs—apparently scavenged from the bodies that fell—lie scattered around it.
+####
+13288 | rpg-loc-dialogue-floor-1-b.json
+The open magazine contains an article about dermal perms, a special procedure apparently offered only on the first floor.
+####
+13289 | rpg-loc-dialogue-floor-1-b.json
+Dubois lies dead.
+####
+13290 | rpg-loc-dialogue-floor-1-b.json
+Your instruction has been carried out, Manager.
+####
+13291 | rpg-loc-dialogue-floor-1-b.json
+... I'll be honest. Killing someone who's been nothing but nice to us doesn't sit right with me.
+####
+13292 | rpg-loc-dialogue-floor-1-b.json
+... We need money if we're going upstairs.
+####
+13293 | rpg-loc-dialogue-floor-1-b.json
+This was one way to get it... Unless we plan on squatting here selling clothes—or spending the whole day rummaging through corpses like the people outside.
+####
+13294 | rpg-loc-dialogue-floor-1-b.json
+Well, I'm not trying to guilt Dante for making that decision. They must've had something in mind when they ordered Meursault to do that.
+####
+13295 | rpg-loc-dialogue-floor-1-b.json
+<…….>
+####
+13296 | rpg-loc-dialogue-floor-1-b.json
+An attire fashioned into the shape of a bird. Could also be a customer who's been put in storage.
+####
+13297 | rpg-loc-dialogue-floor-1-b.json
+The placard reads "TRENDING NOW," but I haven't come across a single customer wearing this hat.
+####
+13298 | rpg-loc-dialogue-floor-1-b.json
+Black garments hang beneath the spotlights.
+####
+13299 | rpg-loc-dialogue-floor-1-b.json
+Mannequins stand on display. With their heads rotated to face the wall, they can't look at us anymore.
+####
+13300 | rpg-loc-dialogue-floor-1-b.json
+A department-store directory. Damage has obscured much of it, but this department store definitely goes higher than the fourth floor.
+####
+13301 | rpg-loc-dialogue-floor-1-b.json
+... Hey, what's up with this map? Looks a bit weird to me...
+####
+13302 | rpg-loc-dialogue-floor-1-b.json
+<Since the space we're inhabiting is more of a mental construct than a physical one, I wouldn't be surprised if its size is many times greater than its appearance might suggest.>
+####
+13303 | rpg-loc-dialogue-floor-1-b.json
+Makes sense, this place is supposed to hold... 300 million people, after all.
+####
+13304 | rpg-loc-dialogue-floor-1-b.json
+Oh, does it say which floor has the Golden Bough?
+####
+13305 | rpg-loc-dialogue-floor-1-b.json
+Why would anyone put that in the direc—Hm. I suppose that's not so implausible in here, lemme take a closer look.
+####
+13306 | rpg-loc-dialogue-floor-1-b.json
+Darn. I don't see it.
+####
+13307 | rpg-loc-dialogue-floor-1-b.json
+A department-store directory. The floors go higher than 4F... and that's where we must go.
+####
+13308 | rpg-loc-dialogue-floor-1-b.json
+In elegant script: "The season's boldest avant-garde collection from Le Rouge! If its message fails to move you, you're not ready for its magnificence!"
+####
+13309 | rpg-loc-dialogue-floor-1-b.json
+An unidentified object sits on display, red cloth and flesh snarled together beyond distinction.
+####
+13310 | rpg-loc-dialogue-floor-1-b.json
+An upside-down Mannequin juts its feet toward the ceiling.
+####
+13311 | rpg-loc-dialogue-floor-1-b.json
+An upside-down Mannequin that displays its upper body, lower body, head, and feet all at once. The entire outfit does fit neatly into view.
+####
+13312 | rpg-loc-dialogue-floor-1-b.json
+A wall patched over with Golden Hide.
+####
+13313 | rpg-loc-dialogue-floor-1-b.json
+The presence is faint, but something about it feels like the Golden Bough.
+####
+13314 | rpg-loc-dialogue-floor-1-b.json
+<color=#E1B643>.......</color>
+####
+13315 | rpg-loc-dialogue-floor-1-b.json
+A soft and warm peal of laughter brushes past the fingertips laid against the wall.
+####
+13316 | rpg-loc-dialogue-floor-1-b.json
+A pale light, reminiscent of the Golden Bough, glimmers beneath its surface.
+####
+13317 | rpg-loc-dialogue-floor-1-b.json
+<... I figured it would hurt... but I didn't expect it to swallow you whole.>
+####
+13318 | rpg-loc-dialogue-floor-1-b.json
+<You good, Meursault?>
+####
+13319 | rpg-loc-dialogue-floor-1-b.json
+There is no issue.
+####
+13320 | rpg-loc-dialogue-floor-1-b.json
+*sigh* Well, that's a lesson learned. When it trembles, take it as a warning that it's winding up to charge.
+####
+13321 | rpg-loc-dialogue-floor-1-b.json
+That thing can really <i>zoom</i>, huh? Like, all the way from the other end of the room... How the heck are you supposed to dodge that...?
+####
+13322 | rpg-loc-dialogue-floor-1-b.json
+<Just gotta... get good, I guess?>
+####
+13323 | rpg-loc-dialogue-floor-1-b.json
+What's all that?
+####
+13324 | rpg-loc-dialogue-floor-1-b.json
+... I think that's enough, Meur. Let's move on.
+####
+13325 | rpg-loc-dialogue-floor-1-b.json
+Let's, uh... put those back into the pile.
+####
+13326 | rpg-loc-dialogue-floor-1-b.json
+<... Let's do that.>
+####
+13327 | rpg-loc-dialogue-floor-1-b.json
+Clothes that have fallen out of fashion due to the passing of the trend seasons.
+####
+13328 | rpg-loc-dialogue-floor-1-b.json
+They're tucked away in such an out-of-the-way corner. It almost seems like someone was trying to h— Wh-what are you doing?
+####
+13329 | rpg-loc-dialogue-floor-1-b.json
+Rummaging through the pile for its contents.
+####
+13330 | rpg-loc-dialogue-floor-1-b.json
+<... Are there anything of note other than eyeballs?>
+####
+13331 | rpg-loc-dialogue-floor-1-b.json
+Few scraps of leather with something written on them.
+####
+13332 | rpg-loc-dialogue-floor-1-b.json
+What do they say?
+####
+13333 | rpg-loc-dialogue-floor-1-b.json
+... "The era of fluorescent plaid trend will be upon us soon, I know it."
+####
+13334 | rpg-loc-dialogue-floor-1-b.json
+"When that time comes, I'll take these clothes and rise to the runway, and—"
+####
+13335 | rpg-loc-dialogue-floor-1-b.json
+Something is concealed within a fissure in the wall.
+####
+13336 | rpg-loc-dialogue-floor-1-b.json
+Meursault picked up the Out-of-style Rouge Clothing.
+####
+13337 | rpg-loc-dialogue-floor-1-b.json
+All the scents are starting to blend together.
+####
+13338 | rpg-loc-dialogue-floor-1-b.json
+A familiar fragrance hangs in the air of the perfume section.
+####
+13339 | rpg-loc-dialogue-floor-1-b.json
+There's something strange and peculiar about the smell. ... It's starting to register more as a stench.
+####
+13340 | rpg-loc-dialogue-floor-1-b.json
+A bittersweet fragrance lingers in the air.
+####
+13341 | rpg-loc-dialogue-floor-1-b.json
+The merchandise here is different from what was on the displays along the way.
+####
+13342 | rpg-loc-dialogue-floor-1-b.json
+Outfits favored by the Kakis are piled up here. Someone probably stashed them here.
+####
+13343 | rpg-loc-dialogue-floor-1-b.json
+Clothes have been heaped haphazardly in the corner.
+####
+13344 | rpg-loc-dialogue-floor-1-b.json
+The shelves are packed with clothes woven from skin and flesh.
+####
+13345 | rpg-loc-dialogue-floor-1-b.json
+The sign reads, "BLOWOUT SALE". None of it seems worth spending eyeballs on.
+####
+13346 | rpg-loc-dialogue-floor-1-b.json
+It says [Origami CollectioN ° 92, 1 of 5].
+####
+13347 | rpg-loc-dialogue-floor-1-b.json
+An exhibit shaped like a tangle of intertwined limbs.
+####
+13348 | rpg-loc-dialogue-floor-1-b.json
+The entire outfit fits neatly into view.
+####
+13349 | rpg-loc-dialogue-floor-1-b.json
+You're supposed to show the Mannequins to the exit, not me!
+####
+13350 | rpg-loc-dialogue-floor-1-b.json
+Cut it out! It hurts!
+####
+13351 | rpg-loc-dialogue-floor-1-b.json
+Oww...! That was an accident, right?
+####
+13352 | rpg-loc-dialogue-floor-1-b.json
+Did I offend you or something? Please, I'm sorry. Don't hurt me!
+####
+13353 | rpg-loc-dialogue-floor-1-b.json
+...! Are you customers, or blasphemers?!
+####
+13354 | rpg-loc-dialogue-floor-1-b.json
+Are you here to kill me and scrape the Golden Resin from my flesh?!
+####
+13355 | rpg-loc-dialogue-floor-1-b.json
+What is the issue? Do you not find my label to your liking?
+####
+13356 | rpg-loc-dialogue-floor-1-b.json
+Dyeing clothing with blood? That's a rather outmoded fashion to pursue, isn't it? How tacky.
+####
+13357 | rpg-loc-dialogue-floor-1-b.json
+<... Damn, it got us while we were distracted.>
+####
+13358 | rpg-loc-dialogue-floor-1-b.json
+It was pretty slow, though. And not even that strong.
+####
+13359 | rpg-loc-dialogue-floor-1-b.json
+Let's try. I don't think Meursault'll have a hard time fighting it unless he lets his guard down.
+####
+13361 | rpg-loc-dialogue-floor-1-b.json
+<I already <i>know</i> its patterns...>
+####
+13362 | rpg-loc-dialogue-floor-1-b.json
+<... Sorry. My instructions were late. Are you okay, Meursault?>
+####
+13363 | rpg-loc-dialogue-floor-1-b.json
+That thing can really <i>zoom</i>, huh? Like, all the way from the other end... How the heck are you supposed to dodge that...?
+####
+13364 | rpg-loc-dialogue-floor-1-b.json
+<When you hear the sound, just move left or right perpendicular to its origin.>
+####
+13365 | rpg-loc-dialogue-floor-1-b.json
+<Shouldn't be too hard to avoid them, then. Or we could also just kill it before it has a chance to move.>
+####
+13366 | rpg-loc-dialogue-floor-1-c1.json
+For the third time, I watch that woman approaching us the same way she did last time.
+####
+13367 | rpg-loc-dialogue-floor-1-c1.json
+Oh, wowie!
+####
+13368 | rpg-loc-dialogue-floor-1-c1.json
+What, finally willing to guide me to the restroom?
+####
+13369 | rpg-loc-dialogue-floor-1-c1.json
+<... Cue Kromer.>
+####
+13370 | rpg-loc-dialogue-floor-1-c1.json
+Is there something you're looking for, Dante? We can start looking for Meursault now. There's no need to—
+####

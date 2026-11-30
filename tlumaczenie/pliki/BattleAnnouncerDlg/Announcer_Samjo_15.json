@@ -1,0 +1,178 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_15_1].dlg": {
+      "pl": "Dość skuteczny atak. Widzę, że moje rozkazy zostały perfekcyjnie wykonane.",
+      "kr_sha256": "0a4feea4882c954bf9fa956422371433eea5d1cb385668c501d96a28ea4dc8bb",
+      "en_sha256": "8770eff76cecd56872b4d085e2e580e5f6e2f4abdcc687b0af658b254a4e7b90",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_15_1].dlg": {
+      "pl": "Imponujące uderzenie. Chyba tak czułoby się home-run, gdybym był baseballistą wielkiego Miasta.",
+      "kr_sha256": "e6e0fe3f872cca3176061cbd006c794df11200fd9e87bd8bfc15bbb960a4f089",
+      "en_sha256": "306a1048ba129eccc47a731b2656686e62fd8a3a7c7e2b84b0ab6e2b603fca01",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_adv_15_1].dlg": {
+      "pl": "Pracownicy są w korzystnych warunkach. Oh, Dyrektor Dongrang właśnie powiedział nam, że zabierze nas wszystkich na elegancką kolację firmową, jeśli wygramy tę bitwę. Będzie prime wołowina importowana prosto z S Corp.",
+      "kr_sha256": "8352020364c2095000cc7c77cd63b01acff80412eec8dd07143e74e85b14407b",
+      "en_sha256": "c4e09054ad747f50db85aaa7c339c9efa5e739fa0075849718bddfaacfabfa23",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_15_1].dlg": {
+      "pl": "Uwaga. Niektórzy pracownicy wyglądają dość rozczochrani. Oh, przy okazji, jestem całkiem gotów zaoferować 30% zniżki na naszą kolekcję ampulek regeneracyjnych.",
+      "kr_sha256": "059a102bfde10f609b31a794545725f3b7c348a1067c582d6268f9d73198b6a1",
+      "en_sha256": "7a6e7571b0688c02fa1c4d3b990e855236df16072ac3cf4b5432fc6ab0d70e68",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_15_1].dlg": {
+      "pl": "Raczej nieprzyzwoite. Pracownik jest całkowicie martwy. Zgodnie z polityką naszej firmy będziemy holdować dwugodzinną minutę ciszy dla zmarłego.",
+      "kr_sha256": "86e5cd240cc365efaf992974f0efefb4c1cd68ff3c86a907b3b80dfbfdbd7658",
+      "en_sha256": "3467560d4c691caa3e4bbe01bc0a111ed1a68c53444441a214252f10778039ab",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_15_1].dlg": {
+      "pl": "Jesteście teraz wszyscy pod wpływem pozytywnego efektu. Cóż, nie z mojej sprawy, ale... proszę i tak korzystać.",
+      "kr_sha256": "4657aa6485ea928b1510cc244bd5d99227fe56cfa4f2abd6d3027bcb2df4b2ae",
+      "en_sha256": "f72428cf71bc515bd25cf85132ee734a754b8785ab942b10cf80be1f7d1b5d42",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_15_1].dlg": {
+      "pl": "Jesteście teraz wszyscy pod wpływem negatywnego efektu. Trzymajcie gardę, albo przygotujcie się na wymordowanie.",
+      "kr_sha256": "57611de7f6b35484d18cdc654155ca33abbcb700f48e7fc40d266665825c5689",
+      "en_sha256": "d1841ccd901463a6ff5c2ccc1a4b9ba1f10e18a93a652ecb9e4086e2e9042840",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_15_1].dlg": {
+      "pl": "Jak doskonale wiecie, nie jestem zbyt zdatny do zapewniania wsparcia emocjonalnego. Prędkie rozwiązanie zawsze jest preferowane nad słodkimi, ale pustymi słowami współczucia, prawda?",
+      "kr_sha256": "1c9d8d46fbb447c11468d306c0f68acb47bb8ba00c5bb5b049aaae3ca7f5b167",
+      "en_sha256": "67c2536e810a4fd4648826c673f7b2a6f3ad85596c6ad3491684fdbaaa6413ff",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_15_2].dlg": {
+      "pl": "Kupiłem po drodze trochę placków otuchy na rozkaz Dyrektora Dongranga, ale przypuszczam, że nie jesteście w żadnym stanie, by je konsumować. Proszę cieszyć się nimi zastępczo przeze mnie. (nom)",
+      "kr_sha256": "dba63e0f249f2c7b8eb5b3fd033422c04016eec0e7026acebd9b1a9544596c99",
+      "en_sha256": "92e0097ba25d6027de5f72c64b4b3fa55601acda572da3e4fb74ce78a2709873",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_15_1].dlg": {
+      "pl": "Tak, jeden z waszych sojuszników (dźwięki żucia) prawie umarł. (więcej dźwięków żucia). Mm... Placek o smaku pieprz chili sałata curry ma zdecydowanie najlepszy profil smakowy.",
+      "kr_sha256": "3eb91b61a4d90150d68bfec7bc3484cfc8af86770acc6624a32205a6c55fb267",
+      "en_sha256": "de53b012a40212729c6e390c7b5554db2a2900adc8b5853bf4fdf0731b9d9371",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_15_1].dlg": {
+      "pl": "Pozwólcie się odparować. Wasz atak był całkowicie nieskuteczny. Najwyraźniej tak się dzieje, gdy odwrócę wzrok choćby na sekundę...",
+      "kr_sha256": "f65a160fe4873f858999921a22b8d58d635862200cc8609d82eaef75c20ea598",
+      "en_sha256": "66210114346810a7d3fb8d1789a98270db0d8f76d061982217ec265ca23d0612",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_15_1].dlg": {
+      "pl": "Tamten atak nie odpowiadał typowi ataku, na który wróg jest słaby. Gdybym musiał dokonać porównania, porównałbym waszą strategię do skoku na głowę do niewyobrażalnie głębokiego basenu.",
+      "kr_sha256": "9d6d7a9d15ca84f417924cdb8555bf1b718d64cf63ebc0314292a42ad2603b0b",
+      "en_sha256": "b779077940fe3350bebb0bf518f9d8e4dae97fde1883ceca6d2f90e6a64dcc35",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_15_1].dlg": {
+      "pl": "Wróg ma przewagę... ale nie ma potrzeby martwić się. Pokażę wam, jak udało mi się zdobyć nam nagrodę Departamentu Miesiąca.",
+      "kr_sha256": "8afd65e21a0df5536c5a680a68e3a4f368ca661b04e6e7778649e2352b30be58",
+      "en_sha256": "686b5620c21d4e6ab3f2f180f880959173b3229a8d84bee487e2de82d4ac9c04",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_15_1].dlg": {
+      "pl": "Jest tam niepewnie chwiejący się wróg. Możecie łatwo powalić ich szybkim stuknięciem w czoło.",
+      "kr_sha256": "759276b33c319e99ed629cae91e83f2ece3c14c453c64edb4d1f793cebe2415f",
+      "en_sha256": "3f5fc1b510fc724d0a53460d24c51a8f6fcb37494e035d9c4b2deccb2084b883",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_15_1].dlg": {
+      "pl": "Rozbiliście część. Powiedziałbym, że wróg jest teraz jak smażony kurczak bez udka. Trudno o coś gorszego, prawda?",
+      "kr_sha256": "6f64a2415c906bbc8db5af83580d411d1af66363d59e0f02023ca845a6be2128",
+      "en_sha256": "5e5ad5e23be9ece8f677cd27a8c8854328d6403c5d03ef22a82a4029b0c27568",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_15_2].dlg": {
+      "pl": "Jeden z waszych wrogów ma rozbite części. Skierujcie tam ataki.",
+      "kr_sha256": "f98a4ffd4629cff09d6230042c17a7b3ce67435f78216feb592f22d1564db373",
+      "en_sha256": "ff69594037affccba14ed9804abce479727c2728609254ee233164d700c9ad4b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_15_1].dlg": {
+      "pl": "Coś wzmacnia wroga. Ale pamiętajcie: w każdej grozie czeka okazja do znalezienia. To cytat, którym przeszedłem przez przeglądy dokumentów 43 różnych spółek.",
+      "kr_sha256": "3ccea693c9e00cd3347e2c094f691b9d70bb04e665f4f4c38273d339b28f322d",
+      "en_sha256": "5edd3b11156c02461a1956e892bc3ad15abc4b6e3bb53c8d390c5cfdf250dde1",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_15_1].dlg": {
+      "pl": "Wróg jest w niekorzystnej sytuacji. To doskonała pora, by zadać im cios w plecy.",
+      "kr_sha256": "d144b9c5ec7000783d548ae3012c9fd1d66a20178db23ad265101560331e1cc2",
+      "en_sha256": "13035041f1369443e056e4fdd3fc57a239aae6e26249977ab9a6a54e8771d0ef",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_15_1].dlg": {
+      "pl": "Wrogowie próbują osobliwej taktyki. Osobiście nie znoszę takich dwulicowych metod. Walka musi być uczciwa i rzetelna, nieprawdaż?",
+      "kr_sha256": "feba493cd57d0a48647c6b0ccc8b74b7c8fd40ec1f828223e4f8d73b27482cc1",
+      "en_sha256": "2d4a631ca4550b8f65e436fb77dcc90b9a45b98324e27c3fe874fb65daec39f0",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_15_1].dlg": {
+      "pl": "Wróg szykuje się, by rzucić nam curveball. Czemu nie przygotować pracowników, by zmienili to w home-run?",
+      "kr_sha256": "ea1e706e9f1a14cdffc4a858a152a5eecd8faa5a05ca3753ce9d817677be3a68",
+      "en_sha256": "39967f5edb7580750c798cae848554d360fba6b5da7e6036d56df8dc9b12b0d7",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_15_1].dlg": {
+      "pl": "Cała przyjemność. Samjo z Centrum Badawczego Departamentu Rozwoju Zasobów Żywnościowych. Zostałem oddelegowany, by pomóc w misji ekscyzyjnej K Corp. Mam nadzieję, że moja audiowizualna asysta okaże się pomocna.",
+      "kr_sha256": "bb24b27c808afe2ec0c0347930b8ab249a8b754b62c1b2cb666283412425b1c2",
+      "en_sha256": "2b87ded1e36225d4311bb14aa6c5d19cc9aee46fed10f1099cd937d5b593448a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_15_1].dlg": {
+      "pl": "Wróg zneutralizowany. Żal, że Dyrektor Dongrang tego nie zobaczył... Zawsze naśmiewał się ze mnie, że nie mam talentu do walki.",
+      "kr_sha256": "9f7633eeda35525f525c3cfcb092d2399f6c0f3f9b2f063fab95d5a5b27235bb",
+      "en_sha256": "cc1bf3ba593cecce09d8b704cd523c626cf7ad2fe4a3ace0ede4f4d1909f2ad0",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_15_1].dlg": {
+      "pl": "Jeden z pracowników wykazał się znakomitą performansją. Chociaż 85% tego występu można przypisać mojej asyście. To nie chwalenie się; to statystyczny wniosek oparty na faktach.",
+      "kr_sha256": "e709d2ce3c15f83bde84044f32569076a596ba74a1698b34965da6edcbdf4b2e",
+      "en_sha256": "ab1595443f6d64e05859e961663270ac421ef476f85ca62cbaee5abe2f7acd66",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_15_1].dlg": {
+      "pl": "Wróg ciężko ranny. Jasne, że obecność kompetentnej osoby przy mikrofonie pomaga performansowi waszego zespołu. Oh, nie trzeba mi dziękować.",
+      "kr_sha256": "24fca6255143d97bfbafca62376c5aef66495c46c5ce64c768770f6ac39f1454",
+      "en_sha256": "270978b98581d34ae29372f07d8c52620f29eff7dcee614883ca0b697fde5e96",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_15_2].dlg": {
+      "pl": "Dobrze. Tym samym tempem. Trofeum Departamentu Roku jest prawie nasze; wyżsi będą przyglądać się mnie.",
+      "kr_sha256": "bd34c565a0d07a6a59347dded1b7a1f00e214709c4381cff1cc8fa5665bd1aab",
+      "en_sha256": "240a3160bec919f0b17a4a0c542f9ddaaed5ae73232e061ba30483f4201365b1",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_15_1].dlg": {
+      "pl": "Kilku pracowników jest rannych. Czemu nie rozdac im po trochę suplementów odżywczych po tej bitwie?",
+      "kr_sha256": "37a70878bddd5c1916b52d41e5573df7001ff3468e7137bd2065a07ca9c30d91",
+      "en_sha256": "4ee4199131ee84e3ea01698584ff7e09fb67b715fb1c532ae83213f20605d793",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_15_2].dlg": {
+      "pl": "Pracownik jest... pod sporym stresem. Oto prędka metoda podniesienia morale: powiedzcie im, że nagrodzicie ich darmowym PTO, skoro tylko skończy się ta walka. Działa za każdym razem.",
+      "kr_sha256": "bc15294721d1cb4894c2a79427c5108dc802797f0385b1f74f68b28b8d40357f",
+      "en_sha256": "f01aed4ae6d959a0d0b7f9db6dda9993a4850f156bc8de108d517ba9e45fd6e7",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_15_1].dlg": {
+      "pl": "Pytanie. Widzę, że wasi pracownicy są w stanie krytycznym. Czy zamierzacie wstrzyknąć im ampulek regeneracyjnych?",
+      "kr_sha256": "6c1302c33e6f17b35c88edcfb4a15844eabe5e38a9e8f262b8b66fcff42e2337",
+      "en_sha256": "6c3c69668cb203eae3ad4a99f2adf7a54fb5581001596639c38ef8b1ebbaf9c1",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_15_2].dlg": {
+      "pl": "Czas przyjrzeć się bliżej własnym pracownikom. Wszyscy wyglądają odrobinę ogłuszeni, prawda?",
+      "kr_sha256": "9a02679cb69fba108a6c3345bbdef18021cbd5a03d9123bfdef097f5f985dfbc",
+      "en_sha256": "6971e2ad969cbd1cd822baf6b3289b15f0b69e9de586e0bff16d9a5dba3c659b",
+      "origin": "ai"
+    }
+  }
+}

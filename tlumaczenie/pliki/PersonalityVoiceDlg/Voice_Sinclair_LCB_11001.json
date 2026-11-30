@@ -1,0 +1,234 @@
+{
+  "entries": {
+    "dataList[id=battle_allydead_11001_1].desc": {
+      "pl": "Śmierć sojusznika",
+      "kr_sha256": "799f5b4441c724a22ba095d2d03a9467f2ec24c625c3f7e78b1ec6922d00f72a",
+      "en_sha256": "eebaab5b4f511d3e29fd9ffa54b4dd988c5b1b4fe5284777db47909464c4d2a5"
+    },
+    "dataList[id=battle_allydead_11001_1].dlg": {
+      "pl": "Czy mnie też to czeka…?",
+      "kr_sha256": "c78f4623e5795bde39806ee8a19a228709f163346a46c4d237e573b7b85a9196",
+      "en_sha256": "ab680142be9d87539739e16c1760e019a72e78748e7c43494f8de9a71cc85ad9"
+    },
+    "dataList[id=battle_break_11001_1].desc": {
+      "pl": "Przełamanie",
+      "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
+      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
+    },
+    "dataList[id=battle_break_11001_1].dlg": {
+      "pl": "Ngh…!",
+      "kr_sha256": "fe45a08bb8cffbc190d519f97e1ecc40d9a52ed0273fc84f7ef56aa778025e8b",
+      "en_sha256": "c1ba54b494818c93cd1376298623b02a90766076b387664b1b76cf07c93a865a"
+    },
+    "dataList[id=battle_clear_11001_1].desc": {
+      "pl": "Zwycięstwo",
+      "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
+      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_11001_1].dlg": {
+      "pl": "Ee… Udało nam się? Co za ulga.",
+      "kr_sha256": "332ccd384240bad730565f0b6a2a914a6d18d448856982bd84f8f0200e15d9b2",
+      "en_sha256": "af71fbba6f764ebcd574f1af4aab575c4c3886f3ac244c9b2f2ef19d505cdbb3"
+    },
+    "dataList[id=battle_clear_ex_11001_1].desc": {
+      "pl": "Zwycięstwo EX CLEAR",
+      "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
+      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
+    },
+    "dataList[id=battle_clear_ex_11001_1].dlg": {
+      "pl": "To chyba nie moja zasługa. Ale dziękuję za pochwałę, Kierowniku. Przez chwilę przypomniała mi się mama.",
+      "kr_sha256": "4e778b6b4cdaaa780ddcacc2b46ad0663190fa7914b5a8e76d1dd9bd374f708c",
+      "en_sha256": "eccac8ec13255749920fd22975b881d284c6a29b891b700508fbfd2ea3a971d6"
+    },
+    "dataList[id=battle_defeat_11001_1].desc": {
+      "pl": "Porażka",
+      "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
+      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
+    },
+    "dataList[id=battle_defeat_11001_1].dlg": {
+      "pl": "Przepraszam. Powinienem był się bardziej postarać… Chyba wciąż jeszcze dużo mi brakuje.",
+      "kr_sha256": "d3a34b57d1eeda0ca37168e0651d25968a606ac11384e2c19a02fdf06228d1d3",
+      "en_sha256": "c16e994b8fe96c03e53a129a2bf6dd7158c1f9b290c1f98a79c7409781645a44"
+    },
+    "dataList[id=battle_endcommand_11001_1].desc": {
+      "pl": "Rozpoczęcie ataku",
+      "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
+      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_11001_1].dlg": {
+      "pl": "Spróbuję…!",
+      "kr_sha256": "b3f2e007ca581e2d72bfc77700ba71f6d2c23a722d171403c36cf51d576e8036",
+      "en_sha256": "30a5402ad3d6bf9fba2bd1f9ad48ac76d12d9e84c5050564e56ac13d9a60b751"
+    },
+    "dataList[id=battle_enemy_break_11001_1].desc": {
+      "pl": "Przełamanie wroga",
+      "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
+      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
+    },
+    "dataList[id=battle_enemy_break_11001_1].dlg": {
+      "pl": "Udało mi się, prawda…?",
+      "kr_sha256": "21bb56ebaa05d81c46df94f6f7f09e3fba2eaa599e885cb30f186cea60ec130c",
+      "en_sha256": "2c613a38c152ff25996a43cf41b7a4c914c6b789e2777dad64587b56913328e1"
+    },
+    "dataList[id=battle_kill_11001_1].desc": {
+      "pl": "Pokonanie wroga",
+      "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
+      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_11001_1].dlg": {
+      "pl": "Udało się!",
+      "kr_sha256": "bd58397c328402c37c1c0a7a2c5317194067ec81dda4bc7f2f7ad01fadefeb36",
+      "en_sha256": "fa3d79fa481acd172b42cbeafa7672395bfb46a672cb36d3f668d3fff53dc8b4"
+    },
+    "dataList[id=battle_select_11001_1].desc": {
+      "pl": "Wybór w walce",
+      "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
+      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
+    },
+    "dataList[id=battle_select_11001_1].dlg": {
+      "pl": "Czy ja coś źle zrobiłem…?",
+      "kr_sha256": "47d3b07e41fa20e9cca038b3982d5a1d723100d8e67f04c97cb69c05ae711487",
+      "en_sha256": "dc5cb6b319f93858527c1e4f8d614dad89797dd506a372de7c31314834e6001c"
+    },
+    "dataList[id=battleentry_11001_1].desc": {
+      "pl": "Wejście na etap",
+      "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
+      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_11001_1].dlg": {
+      "pl": "Tak chyba będzie najlepiej…?",
+      "kr_sha256": "c0457bd1be5ef06ac30e4dc48f35bc3c90905fd26c4492379abc54a81d75fe3f",
+      "en_sha256": "6112444d99aebe56e4ec628d11c33df84a22f22ab71c1ff2af9496c25ed3730f"
+    },
+    "dataList[id=choice_fail_n_11001_1].desc": {
+      "pl": "Nieudana próba",
+      "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
+      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
+    },
+    "dataList[id=choice_fail_n_11001_1].dlg": {
+      "pl": "To wszystko moja wina…",
+      "kr_sha256": "84d4115a516807535be1ab6a024bf566658cedf0553f2fbf42f5d9366f9f95a7",
+      "en_sha256": "805feb39f4627b57a72e8ba7f0a7412f2b8480f9a7fe79c97809c715bd726841"
+    },
+    "dataList[id=choice_success_p_11001_1].desc": {
+      "pl": "Udana próba",
+      "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
+      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_11001_1].dlg": {
+      "pl": "Całe szczęście. Że się udało…",
+      "kr_sha256": "45a633605dfcd11476e1da8a6eb96dfee3ece0d124bc55dd98643cef41b5fa4e",
+      "en_sha256": "e7553b617cace563c20f0f6cae9bda72a7ba6d8588f753acaba9dfacd7aa27da"
+    },
+    "dataList[id=formation_11001_1].desc": {
+      "pl": "Wybór do składu",
+      "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
+      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
+    },
+    "dataList[id=formation_11001_1].dlg": {
+      "pl": "Ee… Ja? Hm… Postaram się, jak tylko mogę…",
+      "kr_sha256": "a230f8628841386bf5cb84911e949b07de09126600c06b98eb6fd052eb6d63b3",
+      "en_sha256": "028d6425bfd3317a0868399511018343f2bc328d533635ce1c4e282282318311"
+    },
+    "dataList[id=get_11001_1].desc": {
+      "pl": "Pozyskanie Tożsamości",
+      "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
+      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
+    },
+    "dataList[id=get_11001_1].dlg": {
+      "pl": "Jestem Sinclair… Emil Sinclair. Ach, mój numer to, hm… jedenaście.",
+      "kr_sha256": "5ba3453dad4f516efb3031f5c375426f4228fe054869e5a989b5f5e405b65793",
+      "en_sha256": "c6bf2ce05c76b8e561d860fce3598fdd12198d7a154f2447ce4a497f14470118"
+    },
+    "dataList[id=lobby_morning_11001_1].desc": {
+      "pl": "Poranne powitanie",
+      "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
+      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_11001_1].dlg": {
+      "pl": "Dzień dobry! Dobrze pan spał… Ach, Kierownik w ogóle może spać… prawda?",
+      "kr_sha256": "6a1075bba364e76202096a7912b4f24bb246ae7da4bf12a72018d41e4c51e93a",
+      "en_sha256": "46bbb92a41c7015a9b57423073e62ae2f89e5e20c7562532993c4ce20c2398ea"
+    },
+    "dataList[id=lobby_night_11001_1].desc": {
+      "pl": "Wieczorne powitanie",
+      "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
+      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
+    },
+    "dataList[id=lobby_night_11001_1].dlg": {
+      "pl": "Jak minął panu dzień? Ja… chyba nie potrafiłem się dziś porządnie skupić.",
+      "kr_sha256": "43aac056cc7130b67e6d3ab3634a6759f3c4d629ed1cc2c543e3804f316da0af",
+      "en_sha256": "edb48d64a50b81fd4c66cd8b5a9646892236cff2bd8b7b4e698e6ceb85fb5ada"
+    },
+    "dataList[id=lobby_noon_11001_1].desc": {
+      "pl": "Popołudniowe powitanie",
+      "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
+      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_11001_1].dlg": {
+      "pl": "O tej porze dnia czuję się najspokojniej. Powodzenia po południu, Kierowniku.",
+      "kr_sha256": "11619b3d534d441d0b1e71b7883ccfb2177f130e29fe5c18a9f22ba2275cc1fd",
+      "en_sha256": "63d3eebc3418cf51ff9b4af8f4d26b9e4195aa7425dbea1585a81cb4f0e872ee"
+    },
+    "dataList[id=neglect_11001_1].desc": {
+      "pl": "Bezczynność",
+      "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
+      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
+    },
+    "dataList[id=neglect_11001_1].dlg": {
+      "pl": "Kierowniku…? Gdzie pan poszedł? Jest pan zajęty?",
+      "kr_sha256": "b9f81c86164c1a2e6c4e9bfaf21163cf201aa1142101f11c1d8a3a3662253f9b",
+      "en_sha256": "69d74985db07bcfd0e931570a96ebb6048a47dd3d8854d553d8a55937e49ac10"
+    },
+    "dataList[id=smalltalk_11001_1].desc": {
+      "pl": "Rozmowa 1",
+      "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
+      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_11001_1].dlg": {
+      "pl": "Kiedyś nawet bym sobie tego nie wyobraził… Ach, to znaczy, nie chodzi o to, że nie lubię tego, co teraz robię… Po prostu to dziwne.",
+      "kr_sha256": "f6d609751c002ae4aa56fbc832fa6e72f30b92f410c26cc17b34a2f3c1ea22a7",
+      "en_sha256": "bb80465367b2b7f04324d03ae2fc4fe6eb22d467a6d0e5fffbcb34a8137dd24d"
+    },
+    "dataList[id=smalltalk_11001_2].desc": {
+      "pl": "Rozmowa 2",
+      "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
+      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
+    },
+    "dataList[id=smalltalk_11001_2].dlg": {
+      "pl": "Pan jest chyba niesamowity, Kierowniku… Ja wciąż nie mogę przywyknąć i ciągle się gubię, a pan, mimo utraty pamięci, sprawnie nami dowodzi.",
+      "kr_sha256": "24c4b69008aaeca9e6314fbb37a129f0a281620465081ed3020e87d1f0e85605",
+      "en_sha256": "bf021840159eab3da992271de2192060f42a130ac4273e70b073c9611c3c3781"
+    },
+    "dataList[id=smalltalk_11001_3].desc": {
+      "pl": "Rozmowa 3",
+      "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
+      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_11001_3].dlg": {
+      "pl": "Niech pan spojrzy. Pani Rodion dała mi przekąski. Będę je jadł po troszeczku. He, he.",
+      "kr_sha256": "30755eddf77bc4bf62cf7b8d2fc3bf380bce5207998120be6c2a4ec79b344e1a",
+      "en_sha256": "14f57005f46c8d165f0bc15b11fccc1a063f8ab378af605cde6af3fde6359d16"
+    },
+    "dataList[id=smalltalk_11001_4].desc": {
+      "pl": "Rozmowa 4",
+      "kr_sha256": "27344d8d63ea86c436db6377e925ce4c933aa44f6afca74fef03076d44e234d3",
+      "en_sha256": "1f879fc10170f4454b3df26578a1f4e9e76bf1c87d03f4c0e6b17ae0273c3578"
+    },
+    "dataList[id=smalltalk_11001_4].dlg": {
+      "pl": "Panie Dante… z taką głową naprawdę… nic panu nie jest? Świat… wciąż wygląda normalnie?",
+      "kr_sha256": "1947fb34e90e0e1f640bd62e52f5bb06127fc2b84f738315ad8bea08491388cd",
+      "en_sha256": "9942218548330f59d3336a31027678e8d294e7987f7f9b44233e5c4b21c5e952"
+    },
+    "dataList[id=smalltalk_11001_5].desc": {
+      "pl": "Rozmowa 5",
+      "kr_sha256": "8cceaa68ecbf96d515ec7caa920b184dc29cac458ccd138615f510ed3561195f",
+      "en_sha256": "e3548f53ab4f5a2b2ec0b47de69b38e95dbda1e032ada6dc1c8ef0da1f5ce7d2"
+    },
+    "dataList[id=smalltalk_11001_5].dlg": {
+      "pl": "Panie Dante, skoro nie ma pan wspomnień, to pewnie nie ma pan też czego żałować? Może to nieuprzejme, ale… zazdroszczę panu. Może pan patrzeć wyłącznie na teraźniejszość.",
+      "kr_sha256": "2afa2c51e84f43d817e5b8f2a2b477a5984efb124ccc392e6e1156003dba93a0",
+      "en_sha256": "913bd0f742efb5b0fe7ee7cd5cfb9364084ef1206b2fe87743e646fb4e695b22"
+    }
+  }
+}

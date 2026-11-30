@@ -1,0 +1,442 @@
+{
+  "entries": {
+    "dataList[id=1050101].behaveDesc": {
+      "pl": "…Nie wiadomo, co się tam wydarzy, więc lepiej, żeby poszedł Grzesznik, który boi się mniej.",
+      "kr_sha256": "8a4f78fbc3b7f8228b7018daaf1b7e9518a10f0e344055d2a78bcbaa4fc08e59",
+      "en_sha256": "47c4910fcf1d1dec5bfa73f890d71a5192f517a5293dd04cb5acdeb065bbe15b",
+      "origin": "ai"
+    },
+    "dataList[id=1050101].eventDesc": {
+      "pl": "„Jasne, że trzeba.\"\\nSkoro tylko postanowiliśmy sprawdzić dno łodzi, od rufy odbiło się potężne wstrząśnięcie.\\n„Syreny! Coś wspina się od spodu…\"\\n„Jeśli ktoś wyjdzie i zrzuci je, zanim wejdą na pokład, zminimalizujemy straty.\"\\nLedwie to padło, dwóch Grzeszników zerwało się z miejsc i podeszło do mnie.\\n„Ja pójdę, Menedżerze!\"\\n„Nie. Ja lepiej nadam się do tego.\"\\nDwóch Grzeszników zaczęło przekomarzać się, kto rozwiąże sprawę skuteczniej.",
+      "kr_sha256": "9c4b4aff329b12c32b4165cf47f7d48fbef9c43991a1ceb44d3219471076bb85",
+      "en_sha256": "8da40d1d6b4e62afe1c9ad3bef0c4e13b8ca9dfe37a5d481c8371aba1fab42f4",
+      "origin": "ai"
+    },
+    "dataList[id=1050101].failureDesc[#0]": {
+      "pl": "[{0}] zamarł, gdy jego spojrzenie spotkało się ze spojrzeniem Syreny wspinającej się z wody.\\n„…….\"\\nA może zachwiało nim coś innego niż oczy.\\n„Czemu stoisz?!\"\\n„Za chwilę wlecą stadami!\"\\n…Najpierw trzeba rozprawić się z tymi, które już się wdrapały.\\nPowód dowiemy się później.",
+      "kr_sha256": "1585397b73680efc51247d24c688483fa6bc983ded5af2fdf87a0d9baa0f38e3",
+      "en_sha256": "934c5bb5e479affe0ff80c2ad2b24f18589ced8fac10ccce799666e533abe0c2",
+      "origin": "ai"
+    },
+    "dataList[id=1050101].successDesc[#0]": {
+      "pl": "[{0}] z trudem odbił Syrenę próbującą wspiąć się z wód.",
+      "kr_sha256": "e5dea1dc7f32860d66b4e0debef0da46ae649e5be83c406d303fdc43ceb72dfc",
+      "en_sha256": "e725ff4a322a0e53a47e81112aa536723e1c3b89a7d0da27797d2a8e1c868d65",
+      "origin": "ai"
+    },
+    "dataList[id=1050101].successDesc[#1]": {
+      "pl": "[{0}] w sekundzie po mojej decyzji rzucił się pędem i roztrzaskał głowę Syrenie, która dopiero co przekradała się na łódź.\\n„Nie można marnować czasu na takie syreny.\"\\nZa mówiącym Grzesznikiem odpadło coś o znajomym kształcie.\\n„…….\"\\nTo odznaka pracownika LCCB… taka sama, jaką miał Pilot.\\n…Ciężko mi na sercu, ale trzeba iść dalej.",
+      "kr_sha256": "902812cc569a99bd95f3a750ad27fae54b144ebc7e015f0e0fed8b1e30a5663d",
+      "en_sha256": "672dba838612c3ab04334363a21b532b43f0af3e399067f6267e0f7e6b15299a",
+      "origin": "ai"
+    },
+    "dataList[id=1050101].title": {
+      "pl": "Sprawdzić dno łodzi",
+      "kr_sha256": "545e76d1d6a0fb3c5916a5a11c8cfbe9e1a8dc0a4861a35b999ea9d87905abce",
+      "en_sha256": "8e0b7a69b078d19164ecf2dd277381f1e3606e3dafb2b66f2ebbfcb72673478b",
+      "origin": "ai"
+    },
+    "dataList[id=1050201].behaveDesc": {
+      "pl": "Chyba ktoś będzie musiał dalej trzymać kierunek. Tym razem też w ten sam sposób?",
+      "kr_sha256": "0621ca38f5681bf61452850fa2645549bb8e2b465afcb74801dd05e6ac7437dd",
+      "en_sha256": "97f5d69e5328b48ed65e77db57cb3359982cb1027bfaa777f5bc631c8b8c1282",
+      "origin": "ai"
+    },
+    "dataList[id=1050201].eventDesc": {
+      "pl": "„Jeszcze. Wyjście. Daleko.\"",
+      "kr_sha256": "264a468ed5087fe034bed0d6e80765dcf4fccb4be879d78699c4cc9d608e17fb",
+      "en_sha256": "3a1c0d18c565fd93b911041fd422fcfc7827ddb67420ab29cafe674078891020",
+      "origin": "ai"
+    },
+    "dataList[id=1050201].failureDesc[#0]": {
+      "pl": "„…Czy idzie się tędy tylko prosto?\"\\n„A-acz! Chyba właśnie mijałem inną drogę i przegapiłem…\"\\n[{0}], jak się zdaje, kiepsko orientował się w trasie i nie zdołał szybko przekazać kierunku…\\n„Czat, do walki…!\"\\nWynik był oczywisty.",
+      "kr_sha256": "23c68c3adaa94177c9763cfa604e71de5182d361047d8637f1a8d879e3eccf79",
+      "en_sha256": "460f2b9541d94c67bc37940332890f9c7123c7298d3fb2106bb3bb49a6ef49b7",
+      "origin": "ai"
+    },
+    "dataList[id=1050201].successDesc[#0]": {
+      "pl": "„Tutaj prosto!\"\\n„…Teraz! Ster ostro w prawo!\"\\nDzięki jasnym wskazówkom [{0}] sprawnie płynęliśmy kanałem.\\n„…Coś te ataki nie mają końca.\"\\nAle Syreny wciąż się wspinają, a końca kanału nie widać.",
+      "kr_sha256": "6a6b863fb627e1737767d3494b9dec4f99fd88eab309bc03571e4f56c757221b",
+      "en_sha256": "e3a69d80ec706bfeaab0c76bb0b2a842c769d85c986b520db31c62e2227b1f79",
+      "origin": "ai"
+    },
+    "dataList[id=1050201].successDesc[#1]": {
+      "pl": "„Tutaj prosto!\"\\n„…Teraz! Ster ostro w prawo!\"\\nDzięki jasnym wskazówkom [{0}] sprawnie płynęliśmy kanałem.\\n„…Dawno, nieprawdaż? Takiego czegoś.\"\\n„Bywało. Starbuck przy sterze. Ty i ja, krzyczący do Starbucka…\"\\n„Tak…\"\\n„…Coś te ataki nie mają końca.\"\\nAle Syreny wciąż się wspinają, a końca kanału nie widać.",
+      "kr_sha256": "c7908cab10a4620571f183c8b8bd23c3d457e48620f38652e5cfe8e114309104",
+      "en_sha256": "8d7576204114f378143ac779a494ec88f69605af1ff5e6211713b0bc46a13b49",
+      "origin": "ai"
+    },
+    "dataList[id=1050201].title": {
+      "pl": "W prawo czy w lewo",
+      "kr_sha256": "bacb83da64fb2b2c8df14e83fb7f63b079d8d7d980da9d833a2d851997cf9f14",
+      "en_sha256": "03e4d6dda2e98ea15e0da64dc1bacae9d981c23a3279c602c8a07609d2b2ee3c",
+      "origin": "ai"
+    },
+    "dataList[id=1050202].behaveDesc": {
+      "pl": "Do samego końca trzeba będzie dobrze wskazywać kierunek.",
+      "kr_sha256": "a975f0c07fcea15224476bb2a9d33807092fd590893482cf22fbf87186c086fd",
+      "en_sha256": "57fe1017286c5a1dcb96b5fd17b5e404676de15f03e4a5d3825ae3841ba7c035",
+      "origin": "ai"
+    },
+    "dataList[id=1050202].eventDesc": {
+      "pl": "„Finał. Zaraz. Wyjdziemy. Do następnej przestrzeni.\"\\nWydaje się, że wyjście jest naprawdę blisko.",
+      "kr_sha256": "e6330fc5dd5758e32d037a1742049faa22b5512888ba88bc4dd56ec75750be0a",
+      "en_sha256": "a957c948a3d8486618ce6f452678d4d265b44195fbeecdd1f75a842dff20967f",
+      "origin": "ai"
+    },
+    "dataList[id=1050202].failureDesc[#0]": {
+      "pl": "„…? A! Wodospad…?! T-to znaczy…\"\\n„Hę, heee… n-nie widzę dobrze przed sobą…\"\\n[{0}] chyba robił, co mógł, ale chyba z wyczerpania nie potrafił podawać skutecznych wskazówek.\\n„Ugh… już prawie widać koniec…!\"\\nCzyż do samego końca nie pozostaje nam nic innego, jak przygotować się do walki.",
+      "kr_sha256": "27973bfed59265bdaa02d748f9a67a2efc9f807968af283c5ac6b6e6a052a1ba",
+      "en_sha256": "369974b073a473306ea8a5827c9aec552555f94c52d42574743802b63242dc75",
+      "origin": "ai"
+    },
+    "dataList[id=1050202].successDesc[#0]": {
+      "pl": "„Robi się szerzej… O! Wodospad! Trzymać przy powierzchni!\"\\n„Uff… o! Znowu skały! Trzymać lewą… i ostro w prawo!\"\\nDzięki pewnym wskazówkom [{0}] prześlizgnęliśmy się obok wszystkich nacierających Syren i wydostaliśmy się z kanału.",
+      "kr_sha256": "53e8ffb874c758a37c9352fa210a691343514bda49ea31a8b13303b2920620c3",
+      "en_sha256": "dccb7893cc0fee29a4e326e008fec636cd1cde5d929d48ec25ed1d4df3a5f90a",
+      "origin": "ai"
+    },
+    "dataList[id=1050202].successDesc[#1]": {
+      "pl": "„Robi się szerzej… O! Wodospad! Trzymać przy powierzchni!\"\\n„Uff… o! Znowu skały! Trzymać lewą… i ostro w prawo!\"\\nDzięki pewnym wskazówkom [{0}] prześlizgnęliśmy się obok wszystkich nacierających Syren i wydostaliśmy się z kanału.\\n„…Dawno, nieprawdaż? Takiego czegoś.\"\\n„Bywało. Starbuck przy sterze. Ty i ja, krzyczący do Starbucka…\"\\n„Tak…\"\\nPo łodzi wsiąkła krew i olej Syren, których przebyliśmy po drodze.\\n„Przydadzą się. Te. Do beczki.\"\\nGdy przelewałem do beczki olej rozlewający się po pokładzie, łódź sama dryfowała do następnej przestrzeni.",
+      "kr_sha256": "3357dcffc4e29544c02cda4802b0a981e069f86049682f812eed959f069a8581",
+      "en_sha256": "5c8844274ddf1bdde0a3300b580084bcab1fa1f4dfa6f52e5e94468746e7bda7",
+      "origin": "ai"
+    },
+    "dataList[id=1050202].title": {
+      "pl": "W prawo czy w lewo",
+      "kr_sha256": "bacb83da64fb2b2c8df14e83fb7f63b079d8d7d980da9d833a2d851997cf9f14",
+      "en_sha256": "03e4d6dda2e98ea15e0da64dc1bacae9d981c23a3279c602c8a07609d2b2ee3c",
+      "origin": "ai"
+    },
+    "dataList[id=10502].behaveDesc": {
+      "pl": "Który Grzesznik będzie odpowiedni?",
+      "kr_sha256": "e76f63072f61f518f637e23c1d8a1c1a24202d58848509ba03e7b455bf3c0081",
+      "en_sha256": "58dfe54b1a59c5ad50bd8549f88e74dd4cb12ea25d38755a3f789a291c79f3f7",
+      "origin": "ai"
+    },
+    "dataList[id=10502].eventDesc": {
+      "pl": "Weszliśmy chyba w ciasny kanał.\\n„…Menedżerze.\"\\nPod powierzchnią widać Syreny.\\nSyreny przyklejone do ścian także wpatrują się w nas.\\n„Trudno tu. Sterować. Pilnować. Kierunku. Naraz. Trudno.\"\\nChyba ktoś będzie musiał wybrać drogę i pomóc w nawigacji.",
+      "kr_sha256": "c71f646d4a069da3b56b4442075625905ae42b1cb7f4134e38b8156b59500e56",
+      "en_sha256": "ce7ea32fb0707fd03c7ab50c389332c60154f11248b45d551a5b20fbb41ab4b0",
+      "origin": "ai"
+    },
+    "dataList[id=10502].failureDesc[#0]": {
+      "pl": "„W pra— nie, w lewo! Chyba lewa jest wolna…\"\\n„…Są trzy drogi. E… to znaczy…\"\\n[{0}], jak się zdaje, słabo orientował się w trasie i nie zdążył przekazać kierunku…\"\\n„Czat, do walki…!\"\\nWynik był oczywisty.",
+      "kr_sha256": "0b0bfeaebc86ee7c1521ba9ef1b9155e18516e98e5d740a2e843c46b64836a34",
+      "en_sha256": "6fb8e1897f96d11903a566a36fdcb9116a3f018a4b50f4e555420833da5d4e05",
+      "origin": "ai"
+    },
+    "dataList[id=10502].successDesc[#0]": {
+      "pl": "„W lewo!\"\\n„…Trójdroże? O, wolne na godzinie drugiej!\"\\nDzięki jasnym wskazówkom [{0}] sprawnie płynęliśmy kanałem.\\n„…Coś te ataki nie mają końca.\"\\nAle Syreny wciąż się wspinają, a końca kanału nie widać.",
+      "kr_sha256": "8a728bcf5570783f37c124cf599900965ccba0cedf2428f5668936e8e3538eb5",
+      "en_sha256": "9037603949064dcfdf5ef0ed3ba0d5654c9bf9fe70e7a4c5a25633e874f8b176",
+      "origin": "ai"
+    },
+    "dataList[id=10502].successDesc[#1]": {
+      "pl": "„W lewo!\"\\n„…Trójdroże? O, wolne na godzinie drugiej!\"\\nDzięki jasnym wskazówkom [{0}] sprawnie płynęliśmy kanałem.\\n„…Dawno, nieprawdaż? Takiego czegoś.\"\\n„Bywało. Starbuck przy sterze. Ty i ja, krzyczący do Starbucka…\"\\n„Tak…\"\\n„…Coś te ataki nie mają końca.\"\\nAle Syreny wciąż się wspinają, a końca kanału nie widać.",
+      "kr_sha256": "94cf7479775347db1524278ecfa90310f956165add5556eaee44650e305d3e8b",
+      "en_sha256": "8fdc63d91f411f13c5098a090bcb8e12dfef6927ca1f465218d9447683fcd26c",
+      "origin": "ai"
+    },
+    "dataList[id=10502].title": {
+      "pl": "W prawo czy w lewo",
+      "kr_sha256": "bacb83da64fb2b2c8df14e83fb7f63b079d8d7d980da9d833a2d851997cf9f14",
+      "en_sha256": "efebdc594c7062abfbf030ec86b423b02d232b1ac0c59496baf7e7a9afbfda92",
+      "origin": "ai"
+    },
+    "dataList[id=10503].behaveDesc": {
+      "pl": "Którego Grzesznika wystawić na czoło, by zrzucać Syreny?",
+      "kr_sha256": "fe47ac43d3872f9061ee3d6d482e9dcfd163d856281c3046cf023e8abdfcd316",
+      "en_sha256": "c4822ab78359efcde51328ecd150c2340de4aae551e4332eca469c80b717c74c",
+      "origin": "ai"
+    },
+    "dataList[id=10503].eventDesc": {
+      "pl": "Po pokonaniu Anomalii płynęliśmy przez chwilę bez przeszkód, gdy…\\n„Ściana…\"\\n…przed nami stanęła ściana o potężnej grubości.\\n„Za ścianą. Tętnica. Jest.\"\\n„Otwiera. Zamyka. Okno. Krótkie. Jeśli Syrena chwyci. Przetnie. Na dwoje.\"\\nGdy tylko skończyła mówić, ściana nagle otworzyła się z potężnym wstrząsem.\\n„Zrzucać. Syreny. Jeśli zwolnimy. Połowa.\"\\nJakby wyczuły drgania, Syreny, które dotąd czekały cicho, rzuciły się na naszą łódź.",
+      "kr_sha256": "272d5f9875699c1c928dc611d07c06f30c943d70f0c7300eb1323d1b22ffeffd",
+      "en_sha256": "be6bad8231fe1c460f272974ef532050f1114bd7d23d119befc22ce73cd15ed7",
+      "origin": "ai"
+    },
+    "dataList[id=10503].failureDesc[#0]": {
+      "pl": "[{0}] wysuwa się na czoło i strzasa Syreny z łodzi.\\nAle…\\n„Chyba jest ich więcej, niż myśleliśmy…?\"\\n„Hej! Pomóż mu!\"\\n„Agh, m-moment…!\"\\nGrzesznicy, czując powagę sytuacji, rzucili się na Syreny, splątawszy się wzajemnie.\\nDzięki temu zdołaliśmy jakoś przegonić Syreny i wydostać się, zanim szczelina się zamknie, ale…\\n„Haa…\"\\nWszyscy są wyczerpani, a niektórzy chyba odnieśli niespodziewane rany.\\n…Nie zostaje nic innego, niż płynąć dalej do Tętnicy.",
+      "kr_sha256": "ac48ec3a587d69ee2fb69f13f417a00aa672cf9b452586fb5db943d2943b8d02",
+      "en_sha256": "ae61bbc90c22a62ee94283e3431c10f28918e209b0a3c6af725b91e627b5fc68",
+      "origin": "ai"
+    },
+    "dataList[id=10503].successDesc[#0]": {
+      "pl": "[{0}] wysuwa się na czoło i strzasa Syreny z łodzi.\\n„Wystarczy, tyle.\"\\n„Dobrze, że przeszliśmy cało…\"\\n„Uff, ta ściana drga. Zaraz się zatrzaśnie…\"\\nZanim zdążono dokończyć, ledwie rufa naszej łodzi minęła ścianę, ta z hukiem się zatrzaskała.\\n…Płyńmy dalej w stronę Tętnicy.",
+      "kr_sha256": "3b2cf9633528fce0ff7d047a505f3bbc32dc4c21e12e46de2d51f95688a639ef",
+      "en_sha256": "ef9aa0b64c8fc3a1f4ef55616dfcaf216ad7a49f80613506af9122037d251df0",
+      "origin": "ai"
+    },
+    "dataList[id=10503].successDesc[#1]": {
+      "pl": "[{0}] wysuwa się na czoło i strzasa Syreny z łodzi.\\n„Wystarczy, tyle.\"\\n„Dobrze, że przeszliśmy cało…\"\\n„Nie można tracić czujności. Skupcie się.\"\\n„Uff, ta ściana drga. Zaraz się zatrzaśnie…\"\\nZanim zdążono dokończyć, ledwie rufa naszej łodzi minęła ścianę, ta z hukiem się zatrzaskała.\\n…Płyńmy dalej w stronę Tętnicy.",
+      "kr_sha256": "0ebfc8b337af2c4bb229a38c39212a300c6a98ce869b08469665289f3c9cc61a",
+      "en_sha256": "3c498a04c472839c09dc3da595f1b38b80c5a94cd6e33b7f0dae8e74e744731e",
+      "origin": "ai"
+    },
+    "dataList[id=10503].title": {
+      "pl": "W stronę Tętnicy",
+      "kr_sha256": "61690c753d8be2c5617a9d9099d34b89e3d5a04c9cb1afa3678c192d1b6b4147",
+      "en_sha256": "4a779ee024c08308f51efc11ecb58b6ab5f6b8ef2bef0a76dee9f3911b5ae75f",
+      "origin": "ai"
+    },
+    "dataList[id=1050401].behaveDesc": {
+      "pl": "Czy jest… ktoś, kto zetnie ją jednym ruchem?",
+      "kr_sha256": "622822b8c74eaa937ade73b5c1ab3c11b2d1f44015895287672084e2c2cc955e",
+      "en_sha256": "367ed37de3aef2bbe4fe79eafcb22da03e10814d02edb1fbd458d6ce8154b1fb",
+      "origin": "ai"
+    },
+    "dataList[id=1050401].eventDesc": {
+      "pl": "„Grubsza, niż myślałem…\"\\nI zgodnie z tym słowem — nie przypomina miękkiej i cienkiej Tętnicy, którą można sobie wyobrazić.\\nJedno cięcie będzie trudne, a jeśli stracimy tu zbyt wiele czasu, ciężko będzie zdążyć na umówioną zbiórkę.",
+      "kr_sha256": "26b41369c67167c30a1d025fcd0b74fbab8b09bcb669cffef505c33fd3d5cff8",
+      "en_sha256": "e1e0aa3a6fc798607d743abe3050224dc8873dd3c53abca3c495fc6870eaf89f",
+      "origin": "ai"
+    },
+    "dataList[id=1050401].failureDesc[#0]": {
+      "pl": "[{0}] uderzył w Tętnicę z całej siły, ale…\\n„Tylko rysa…\"\\nTętnica nawet nie drgnęła.\\n„A czasu coraz mniej…\"\\nSkonsternowany [{0}] zaczął uderzać w Tętnicę raz za raz, tak gwałtownie, że mogło się to wydawać przesadą.\\n…Na szczęście zdołaliśmy przeciąć Tętnicę szybciej, niż myślałem, ale [{0}] wygląda na porządnie zmęczonego.\\n„Wylewa się przerażającą siłą.\"\\nZaledwie zdążyłem pomyśleć, że krew bucha strumieniem, gdy ciasno zatkana droga powoli zaczęła się otwierać.\\n…Płyńmy do Serca.",
+      "kr_sha256": "93ba7382f0e705e2bb62074adc843985ce20a9b4c49ff1d8f4d6322902cea4f5",
+      "en_sha256": "d37a3dd3f9588d4dcf75d23159d6a365da44d8d09e9655ada870b5bf250e5188",
+      "origin": "ai"
+    },
+    "dataList[id=1050401].successDesc[#0]": {
+      "pl": "[{0}] wyrównał oddech i skupił się…\\n„Ooo!\"\\ni jednym cięciem rozciął Tętnicę na dobre.\\n„Wylewa się przerażającą siłą.\"\\nZaledwie zdążyłem pomyśleć, że krew bucha strumieniem, gdy ciasno zatkana droga powoli zaczęła się otwierać.\\n…Płyńmy do Serca.",
+      "kr_sha256": "aa06260eae38d155235643aacac924e1a20d6f6a6428eb9caca104e40c325f3a",
+      "en_sha256": "9c348ef4ef31f6532f4c31916335f5ba1e83e5b609a182781cc66f9dba77537d",
+      "origin": "ai"
+    },
+    "dataList[id=1050401].title": {
+      "pl": "Tętnica Moby Dicka",
+      "kr_sha256": "366d5fdb326cacd8a2ebeb0567fbe325d5bf2e58f900573c152db9f29201c5a4",
+      "en_sha256": "62005638b719ce38b76061d1f97a60d15af480160cdb108424a8664f8e3123c6",
+      "origin": "ai"
+    },
+    "dataList[id=1050501].behaveDesc": {
+      "pl": "Kto z Grzeszników potrafi dobrze opanować siłę uderzenia?",
+      "kr_sha256": "c63d6b96b775c710636c224c5007f6e7dbbd607a815fdd05117f26e648a6eba7",
+      "en_sha256": "16181f6d060453e7a192f4424f9d57aae172be2de1f49a6f70c4fff876d0ab8b",
+      "origin": "ai"
+    },
+    "dataList[id=1050501].eventDesc": {
+      "pl": "Stanęliśmy przed skrzynią z godłem Piratów z Podwójnym Haczykiem.\\n„Wygląda na zabezpieczoną zamkiem.\"\\n„Zardzewiała… rozłożenie jej wygląda na kłopot.\"\\n„W takich chwilach najlepiej po prostu ją rozbić!\"\\n…Ale sama skrzynia wygląda kruchawo — gdy źle dozujemy siłę, możemy rozbić także zawartość.",
+      "kr_sha256": "af091a111f1cfd41296c493e4248c968f301fc58e8c1693e9788ce21a9a10ca3",
+      "en_sha256": "3e3c583714e017d1cf2e4f5ec79557ff66c58108170ef4a56bd01d1991d4b7c8",
+      "origin": "ai"
+    },
+    "dataList[id=1050501].failureDesc[#0]": {
+      "pl": "„Ojej…\"\\nCzy to dlatego, że siła poszła za daleko, czy że nawet nie próbował dozować…\\nSkrzynia roztrzaskała się okrutnie, a to, co w niej leżało, zniekształciło się nie do poznania.\\nNie zostaje nic innego, niż obejrzeć inne skrzynie…",
+      "kr_sha256": "aa0610eb035957ca9ba0914810e6f65fd73b178e8d4466539eadda0b291f387b",
+      "en_sha256": "6f33243bd46dc7760d973ad136bb49b254b00f1fe7e6d3bdce1273c6cf4b0cd1",
+      "origin": "ai"
+    },
+    "dataList[id=1050501].successDesc[#0]": {
+      "pl": "[{0}] obejrzał skrzynię z każdej strony, po czym jednym powściągniętym uderzeniem rozbił tylko jej wieko.\\nW środku znalazł się zardzewiały haczyk, brudno opleciony białą błoną i krwią — chyba służył do łapania i zabijania Syren.\\nNie wiem, do czego może się to przydać… ale nie zaszkodzi zabrać.\\nObejrzymy też pozostałe skrzynie.",
+      "kr_sha256": "ef76b1b46971d4beacf4cc953c8962f149336111ce503b2595c262243e4b03d2",
+      "en_sha256": "64249867bf1ab56bcf4263565fd6d67ce403193f0631aa911eb3c2e4338ef47f",
+      "origin": "ai"
+    },
+    "dataList[id=1050501].title": {
+      "pl": "Skrzynia z Zaopatrzeniem 1",
+      "kr_sha256": "da00d9563dc86be55e7164efcf7919baa80ec2a9dcb99d0946f879e638ac768a",
+      "en_sha256": "6370ca00de4b3b2224b6f9fd6ffe71ceec846c7eb3c70a91640fbcea680354fe",
+      "origin": "ai"
+    },
+    "dataList[id=1050502].behaveDesc": {
+      "pl": "Który Grzesznik nada się najbardziej?",
+      "kr_sha256": "89a8b7a7a7ca870a5252817b7d5a5d88067c240a54dd678f7fe7729c123d8137",
+      "en_sha256": "f1e5fb35c0f64dcdd2010b1655cd9d8e87045b33d291b13aab84369aee2957b4",
+      "origin": "ai"
+    },
+    "dataList[id=1050502].eventDesc": {
+      "pl": "Ta skrzynia ma na sobie godło LCCB.\\nNie wygląda na coś, co da się po prostu rozbić.\\n„Wygląda na wyrafinowany elektroniczny zamek.\"\\n„Nie wygląda, żeby dało się go otworzyć ot tak…\"\\n„Chyba coś mi świta…\"\\nA tak przy okazji — Grzesznik, który używał Tożsamości LCCB, może mieć jakiś trop.",
+      "kr_sha256": "f90c06baaa1d285934c0893d69250f0e0042efebfb7fb8c5dab4e0c1ade25a1f",
+      "en_sha256": "a3ab5a0e230c96105005ba68e4e85ea7f1901872261cf6284debb19b4d2501cd",
+      "origin": "ai"
+    },
+    "dataList[id=1050502].failureDesc[#0]": {
+      "pl": "[{0}] pokręcił się przy zamku, ale ten nie zareagował.\\n„Hm…\"\\nPo kilku próbach skrzynia całkiem się zablokowała.\\n„Cóż, bywa.\"\\nSzkoda, ale nie wygląda na skrzynię, którą da się rozbić. Trzeba ją porzucić.\\nNie ma już skrzyń wartych oględzin, więc ruszyliśmy do następnej przestrzeni.",
+      "kr_sha256": "740a80cb16476b7b7da97bf1e8362faa6d1345c450dfde08f9223d0fc3cc9314",
+      "en_sha256": "f0280cd061ff48549c5d8b52cce045773ff4f706575c1f3b18ba95d1acde6766",
+      "origin": "ai"
+    },
+    "dataList[id=1050502].successDesc[#0]": {
+      "pl": "„Chyba tak to szło…\"\\n[{0}] odblokował zamek i otworzył skrzynię.\\n„Wygląda na magazynek.\"\\nI rzeczywiście — w środku leżał magazynek pełen amunicji.\\nZatrzymanie go na pewno się gdzieś przyda.\\nNie ma już skrzyń wartych oględzin, więc ruszyliśmy do następnej przestrzeni.",
+      "kr_sha256": "8ba4785db1d79db41d7e3ad14cfd74708727fb2217cda515aedeb347babf7c7f",
+      "en_sha256": "54fd27e4c96ae28b8f3f9658d6517f587a11613df426f809ca927bababe46eb5",
+      "origin": "ai"
+    },
+    "dataList[id=1050502].successDesc[#1]": {
+      "pl": "[{0}] odblokował zamek i otworzył skrzynię.\\n„Wygląda na magazynek.\"\\nI rzeczywiście — w środku leżał magazynek pełen amunicji.\\nZatrzymanie go na pewno się gdzieś przyda.\\nNie ma już skrzyń wartych oględzin, więc ruszyliśmy do następnej przestrzeni.",
+      "kr_sha256": "ac55b1f32cbcd3db8e81286cb41ee1272451b2baf9eea895684de3416e49a7d9",
+      "en_sha256": "5bcf81f8c648c325767c0d0fc734060fd1ec1387aa3034f905414ec397af209e",
+      "origin": "ai"
+    },
+    "dataList[id=1050502].title": {
+      "pl": "Skrzynia z Zaopatrzeniem 2",
+      "kr_sha256": "f3ee8af3b7c50a32177504305e6da3534cf19c74e0e024804f7fe90c1e840e10",
+      "en_sha256": "5e334ab47ceac4e781b5f6ab5649a72ca8fe8deddaef2d9616e9afe8acc19768",
+      "origin": "ai"
+    },
+    "dataList[id=810001].behaveDesc": {
+      "pl": "Który Grzesznik odczyta te zapiski?",
+      "kr_sha256": "f0e926089ea9424569071f8e51ceaaa4836987889cb78e02dafab65448d9050e",
+      "en_sha256": "ddc97d568af74eb747b604194153e732f8940737d510a9785d5333f4ce7937b3",
+      "origin": "ai"
+    },
+    "dataList[id=810001].eventDesc": {
+      "pl": "Koniec tych linii, kreślonych płonącym piórem, na pewno nie nastąpi.\\nA jednak trzeba pisać dalej.\\nBo nowe jutro przelewa się bez końca.",
+      "kr_sha256": "cc9644d4ab79c05ded43a0bb1c296981a1ccb6870fb62b2e3e020f083c15fce8",
+      "en_sha256": "a4a2d88b9e479259f7f5b24d5ea490ebbffd33d9bac8401292df6ad2507cf498",
+      "origin": "ai"
+    },
+    "dataList[id=810001].failureDesc[#0]": {
+      "pl": "Czy nie dało się zagłusić wszystkich płomieni?\\nW niezręcznej ciszy [{0}] przyjrzał się zapisanym słowom.\\n@#$!@%!!@%!@%!@%\\nWrażenie zaprzeczenia i trwogi wpełzło po całym ciele Grzesznika.\\nOdruchowy krok w tył zdaje się rzeczą zbyt naturalną.\\nCzy to odruchowe odrzucenie było błędem?\\nKsięga Proroctw, pełna zapisanych słów, potoczyła się po podłodze.\\nLeżała na ziemi, rozwinięta na pokaz przed wszystkimi…\\nI każdy z Grzeszników zdaje się otrząsnąć z niewysłowionego wstrząsu.",
+      "kr_sha256": "724f8b39e4193d8807ace15fa2360cbfbfaa3c0b69e3273fa31584a915630f63",
+      "en_sha256": "c68032969219cdae67e080bc678a09bbe87761c02ec889dad33f970309690de7",
+      "origin": "ai"
+    },
+    "dataList[id=810001].prevDesc": {
+      "pl": "Kreśli słowa, a końca brak.",
+      "kr_sha256": "aac3eea041173c4ff3a1825aaacab9a47ecac878e41d71b3110a019591e9ff1c",
+      "en_sha256": "a29209dfcfdf2bd82c55231b1d5313bea857c1721445b0d85c873821f26f7d3e",
+      "origin": "ai"
+    },
+    "dataList[id=810001].successDesc[#0]": {
+      "pl": "[{0}] zagłusił płonące płomienie i przyjrzał się zapisanym słowom.\\n@#$!@%!!@%!@%!@%\\nGrzesznik nie rozumiał ani słowa… ale wkrótce poczuł, że nie ma takiej potrzeby.\\n[{0}] przyjął te zapiski, jakby po prostu popłynęły do niego.\\nGłowa ściskała się boleśnie, ale broń w dłoni zdawała się napełniać mocą.\\nA gdy podniósł wzrok — jeden z łbów tamtej rzeczy wpatrywał się w niego.",
+      "kr_sha256": "19afe24f313e06d07dc9654fd82153b007efbff2a15a6e66fc47f9f9f4b49ab3",
+      "en_sha256": "648ddaf07bb7b2e22b4245c95cc13466a0814a778ccb320911c2f6323c1b119a",
+      "origin": "ai"
+    },
+    "dataList[id=810001].title": {
+      "pl": "Skin Prophet",
+      "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
+      "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
+      "origin": "ai"
+    },
+    "dataList[id=810101].behaveDesc": {
+      "pl": "Który Grzesznik pozbawi je znaczenia?",
+      "kr_sha256": "02e3d6996626d28700548ab1c1ceb0cf942cc4c55cd2583be1679c62c2ca2838",
+      "en_sha256": "a7855a5f804c97fda096254fb894ad5cba6d19630310485610619c4a2bc64c48",
+      "origin": "ai"
+    },
+    "dataList[id=810101].eventDesc": {
+      "pl": "Gdy przyjrzeć się bliżej, to chyba rzecz jak klejnot.\\nPo długim, długim czekaniu…\\nw końcu się narodził w gnójbie, który to wypluwa i ponownie połyka przy każdym ruchu.\\nJeśli więc odbiorę mu klejnot, może straci sens istnienia i runie.",
+      "kr_sha256": "138863840709b65a02cd6470c30dc3e51c368410c3a31c59fdbb6e2bd30c9acc",
+      "en_sha256": "68dc863c645575393ac4e996c378f76727fe7a8acb275ed62db423acf79044fb",
+      "origin": "ai"
+    },
+    "dataList[id=810101].failureDesc[#0]": {
+      "pl": "[{0}] wyciąga rękę ku białemu światłu.\\nLepka zielona zgniłość wspina się po ręce, żarzący ból, tarzające się larwy — ciało i duch Grzesznika chwieją się coraz bardziej.\\n…Szukanie czegokolwiek w tej makabrycznej zawiesinie na pewno nie należy do łatwych.\\nZ [{0}] było podobnie.\\nCierpliwość ma gdzieś swoją granicę i w końcu musiał wyrwać rękę niczego nie wskorałszy.\\nAni ono, ani [{0}]. Nie zostanie po tym nic prócz ran.",
+      "kr_sha256": "c2b5259073740b39e68c900d07fb9a2dc99d1700e5f033ac8941854b3065cb01",
+      "en_sha256": "564f27ca718b97c2b20b3cc7742cca165947e3d6c4c288a1a67bc0df8e451a68",
+      "origin": "ai"
+    },
+    "dataList[id=810101].prevDesc": {
+      "pl": "Co to właściwie lśni w tym kipiącym gnójbie?",
+      "kr_sha256": "173f7f9b7b3bcba26ab1bdf512cec3e6a66506ea264324cbc29de43c572ec3ad",
+      "en_sha256": "e87fcc0ba912dbc0d024408e67503f40eb75feb5ab4a5e525152652d7789f6e2",
+      "origin": "ai"
+    },
+    "dataList[id=810101].successDesc[#0]": {
+      "pl": "[{0}] wyciąga rękę ku białemu światłu.\\nLepka zielona zgniłość wspina się po ręce, żarzący ból, tarzające się larwy — ciało i duch Grzesznika chwieją się coraz bardziej.\\nAle mimo tej okropności [{0}] wydobył klejnot i podniósł go.\\n!!!\\nKrótko rozbrzmiał niezrozumiały ryk.\\nCo prawda zaraz wytworzył sobie w paszczy coś nowego…\\nAle to na pewno nie to samo, co poprzednio.",
+      "kr_sha256": "aba448dbc47701377766d980c35fa1c1f55710d557af28dbdc4b8a9cccdb4e08",
+      "en_sha256": "24d7956857d70bee3f41d30ea0b36abe5a8c2f182081478336e298573eb1c3bd",
+      "origin": "ai"
+    },
+    "dataList[id=810101].title": {
+      "pl": "Ambling Pearl",
+      "kr_sha256": "1a86c81bb57c016cc6c123814ddde49be3db56b5d1da8ca1b06df7643a47154d",
+      "en_sha256": "0e65a532c2cef06d90e58f284c6154aa456d6771d475e60f2aea5eb7fc67adb7",
+      "origin": "ai"
+    },
+    "dataList[id=810201].behaveDesc": {
+      "pl": "Który Grzesznik zdoła dopłynąć do wraku?",
+      "kr_sha256": "34e38b18641a04a49f771a0935ddcd7c5c85a54590ec0a04b079449024db61c1",
+      "en_sha256": "15621fe4e56486ec0feba8b7ee74f9e3d1092b944c885f2a0e90c53b4d12683b",
+      "origin": "ai"
+    },
+    "dataList[id=810201].eventDesc": {
+      "pl": "To chyba coś, co dryfowało tu z daleka.\\nSkąd i jak wpłynęło i utknęło w tym miejscu?\\nMinęło już tyle czasu, że sam wrak mógł o tym zapomnieć.\\nByłoby dobrze, gdyby tylko dzięki temu zagubionemu przedmiotowi dało się powstrzymać atak tej Anomalii.",
+      "kr_sha256": "5074a0891e55571b2f4932028fbf104526f41a15b92dc46728df1e6e5108c83d",
+      "en_sha256": "7d871ada1f3c79bb3e73e5c926fd5c8a00fef3213892ecb6f3046ba5c74b8587",
+      "origin": "ai"
+    },
+    "dataList[id=810201].failureDesc[#0]": {
+      "pl": "[{0}] wreszcie dopłynął do wraku.\\nMoże to też zasługa pozostałych Grzeszników, którzy z całych sił ściągali na siebie wzrok Anomalii.\\n[{0}] ujął wrak i szarpał go tu i tam, po czym raz machnął bronią.\\n…Ale na falującej wodzie bronią trudno władać.\\nWrak był dość twardy, a nawet broń zeszła po nim ukośnie…\\nNie dało się nic innego, niż wydać wielki, głuchy odgłos.\\nI nie trzeba było długo czekać, aż przyciągnięta tym dźwiękiem Anomalia obróciła się ku [{0}] i ruszyła szarżę.",
+      "kr_sha256": "1cfda6e9b72cd9fdd4ba9a864f985a565f4e5be3730c77482b7e6a596cef34de",
+      "en_sha256": "613a2b31ba6c5c57bf21ec550df0f7acdf3210ffbaaa8ed0e667e676e992a673",
+      "origin": "ai"
+    },
+    "dataList[id=810201].prevDesc": {
+      "pl": "Wśród kołyszących się fal coś się miga.",
+      "kr_sha256": "6edb3222aadaca4c6c401ea76a2e719d2b824a178b403c26ae2c105f52df0aca",
+      "en_sha256": "8f6efd0427c4ce4739a9bd753d1ed7f1ac9693f8868030812d00b27d53df86d6",
+      "origin": "ai"
+    },
+    "dataList[id=810201].successDesc[#0]": {
+      "pl": "[{0}] wreszcie dopłynął do wraku.\\nMoże to też zasługa pozostałych Grzeszników, którzy z całych sił ściągali na siebie wzrok Anomalii.\\n[{0}] ujął wrak i szarpał go tu i tam, po czym raz machnął bronią.\\nTeraz sterczą na nim tu i tam ostre, kłujące krawędzie.\\nJeśli coś wpadnie na ten wrak… nabije się na nie i nie popłynie dalej.",
+      "kr_sha256": "d6a3da5c758cbfd5d19c9618eb3aaf622fc0d1b7f836e25eb38e65bbbdbe02d3",
+      "en_sha256": "1834889b884d67774e56e6d646a5f318dd6aefb628c5305e38a9f61e23965c19",
+      "origin": "ai"
+    },
+    "dataList[id=810201].title": {
+      "pl": "Dream-Devouring Siltcurrent",
+      "kr_sha256": "35d15affa2313737956cb7bcb4281e5bd2839ccc2f2d61d7996ae7ebd858a104",
+      "en_sha256": "04356d67cf95999c37bba59122986c26ba4a60c0073e0c05b64c9334d7abb3b7",
+      "origin": "ai"
+    },
+    "dataList[id=810602].behaveDesc": {
+      "pl": "Czy zdoła pokonać przeszłość?",
+      "kr_sha256": "c442817d5e68fa9772d6c8be77aa6733bc4dbc0f618f5f2dba90f04b7bf276fc",
+      "en_sha256": "f043cac0cea71284415a03c9ae50a7182be033ac89609c7438279a17df8573e7",
+      "origin": "ai"
+    },
+    "dataList[id=810602].eventDesc": {
+      "pl": "Można by tak rzec.\\nAle… czy ostatecznie nie najważniejsze jest to, co ona sama o tym sądzi?\\n„…….\"\\nJej oddech jest spochopniały. Rozmyśla.\\nCzym zakończą się jej rozterki? Jaki wniosek wyciągnie?",
+      "kr_sha256": "eabdf7ec0695d9e671545a58a8bca787633bf71be38ad0fcc80b36543161d18b",
+      "en_sha256": "b7df25590c28e4b60272b040b8b73d2ea7dfba53a3c0f4c1f6f33458109ef0b6",
+      "origin": "ai"
+    },
+    "dataList[id=810602].failureDesc[#0]": {
+      "pl": "„…….\"\\nNa pytanie Menedżera odpowiedzią jest tylko bezkresna cisza.\\nCzy nie dokończyła rozmyślań? A może uznała, że te słowa są złe?\\nRzeczywiście… na to chyba jeszcze za wcześnie.\\nBy wyciągnąć wniosek.",
+      "kr_sha256": "87c81cfe2bb832cb571a5ab9933ed4184ea01cba296392217e4a53ea9326b102",
+      "en_sha256": "290003c94e87ecacddea086af0387249320ec2ea317c936ccc7981ff8d5574ab",
+      "origin": "ai"
+    },
+    "dataList[id=810602].successDesc[#0]": {
+      "pl": "„…Ach!\"\\nCiężkawo, ale jakby chcąc strząsnąć rozproszenia… Ishmael zamachała ręką.\\n„Wciąż ten bełkot… Zaraz ci tę gębę porwę!\"\\n„Dobrze. Rób to.\"\\n„Cóż cię powstrzymuje? Jesteś zbyt słaba, by to zrobić? …Hahaha!\"\\nNa wyzwisko Kapitanowej Ishmael rzuciła się z oczami wpadającymi w szał nienawiści.\\nChyba nie wywalczyła wniosku… ale przez moment gniew potrafi zastąpić myślenie, nieprawdaż?",
+      "kr_sha256": "120eff48683483e7fd2451f1a7410a7d8ce50729cf8441d59eca14c6ee3cf3ea",
+      "en_sha256": "d83f8d90bc015fd8077e88099e15678c3bc3932709e77cbf06c73b945442b56c",
+      "origin": "ai"
+    },
+    "dataList[id=810602].title": {
+      "pl": "Ahab 2",
+      "kr_sha256": "b67a7a1dc8d634092b43a6cc4675dd2fab089728805a1cda47b64bfd9ab6121b",
+      "en_sha256": "ff1ae8d7b7a81bb0ddbc60b56c48dc5d0c105c9b626bd737b73d6e9c473bd258",
+      "origin": "ai"
+    },
+    "dataList[id=810603].behaveDesc": {
+      "pl": "Wstrzymanie werdyktu na chwilę…\\n…nie jest złym pomysłem.",
+      "kr_sha256": "c0e2a4f7b7811dd4aeed4c8843d2e9aa4672e1f70f79b81cda38b3e210f1243e",
+      "en_sha256": "3457498e07a0ed12668ad9d16757012d9790e8a9793b1dbc244654b7b003f913",
+      "origin": "ai"
+    },
+    "dataList[id=810603].eventDesc": {
+      "pl": "„<Ishmael.>\"\\n„<To jeszcze nie koniec.>\"\\n„<Za wcześnie, by wyciągać wniosek. Nic jeszcze się nie skończyło.>\"\\n„<A ten wniosek… nikt ci go nie wręczy.>\"\\n„<Ani ja. Ani Ahab.>\"\\n„<Gdy będziesz w stanie myśleć sama, znajdziesz i ten wniosek.>\"\\n„…….\"\\nIshmael nie odpowiada. Zamiast tego zaciska chwyt na broni.",
+      "kr_sha256": "bd16217eda7d662ee4a065ed528076ce20271a1029729859baa4f3a25a9df837",
+      "en_sha256": "7df6d49671ffd38015e04ee3fa926fbc50df9641f81199952c94a1527b7ed4ff",
+      "origin": "ai"
+    },
+    "dataList[id=810603].successDesc[#0]": {
+      "pl": "„…Ach!\"\\nCiężkawo, ale jakby chcąc strząsnąć rozproszenia… Ishmael zamachała ręką.\\n„Wciąż ten bełkot… Zaraz ci tę gębę porwę!\"\\n„Dobrze. Rób to.\"\\n„Cóż cię powstrzymuje? Jesteś zbyt słaba, by to zrobić? …Hahaha!\"\\nNa wyzwisko Kapitanowej Ishmael rzuciła się z oczami wpadającymi w szał nienawiści.\\nChyba nie wywalczyła wniosku… ale przez moment gniew potrafi zastąpić myślenie, nieprawdaż?",
+      "kr_sha256": "120eff48683483e7fd2451f1a7410a7d8ce50729cf8441d59eca14c6ee3cf3ea",
+      "en_sha256": "d83f8d90bc015fd8077e88099e15678c3bc3932709e77cbf06c73b945442b56c",
+      "origin": "ai"
+    },
+    "dataList[id=810603].title": {
+      "pl": "Ahab 3",
+      "kr_sha256": "f220d0e7f4568dfb3b45c071d3f0965eaeec15cafdec357685dfc1ac49a4d95c",
+      "en_sha256": "17d7b9ae1ce342fdda654789c5f083722ac016fa1709b14b6a3f2a354d251db9",
+      "origin": "ai"
+    }
+  }
+}

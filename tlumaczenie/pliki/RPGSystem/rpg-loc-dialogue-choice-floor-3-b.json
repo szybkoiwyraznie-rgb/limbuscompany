@@ -1,0 +1,28 @@
+{
+  "entries": {
+    "dataList[key=DC3208].text": {
+      "pl": "Przeciąć.",
+      "kr_sha256": "7c2849b9116b53b0540ee348276f186a395bf2ca02fa2f326b1a76f7002231b2",
+      "en_sha256": "03ec4084d79296b809d726abd65de7426c4ba6e6307620aa5049478042b1ba27",
+      "origin": "ai"
+    },
+    "dataList[key=DC3209].text": {
+      "pl": "Przejść obok.",
+      "kr_sha256": "e10cadcb39c78d822dff1bb1923bbe217ccc069505e4c3c63289359b97431325",
+      "en_sha256": "bd62d718cc465ec1cf29de3b1e8581da07a84c071638a4b63945f8ddf17cebae",
+      "origin": "ai"
+    },
+    "dataList[key=DC39161].text": {
+      "pl": "Wziąć.",
+      "kr_sha256": "c784833962b0d1ed80d18cf389cab6ddb951af953fdca40d649be65293d4a404",
+      "en_sha256": "ee32b371f2b98aaff573fed6105d2e2e2cabaec60aff4db86d20ec05b7d10931",
+      "origin": "ai"
+    },
+    "dataList[key=DC39162].text": {
+      "pl": "Nie brać.",
+      "kr_sha256": "1eb366d1c809e9f3b4e4315d0d0d9e3568d1a18a723910670ca95f5603a07216",
+      "en_sha256": "b1fd084a8e982d478b439b4aa37d01bc584153db9dd22d71cc5814a5e35456fa",
+      "origin": "ai"
+    }
+  }
+}

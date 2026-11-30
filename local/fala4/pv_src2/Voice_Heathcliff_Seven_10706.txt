@@ -1,0 +1,24 @@
+get|All evidence points to the conclusion that this case was... Agh, bloody hell, I almost had it! Wait a moment.
+lobby_morning|Don't disturb me this morning. I'm trying to wrap my head around this case, and I don't want any disruptions.
+lobby_noon|Tea...? Well, it's midday, so I wouldn't mind a cuppa, but... Haah, it's a bit awkward to go there at the moment. I'm long overdue for the conclusion of this case, and I don't want the cafeteria lass givin' me the glares over the counter.
+lobby_night|I'm not here because I want to be here. It's just... I can't get a wink of sleep before this case is wrapped up. Otherwise, it'll nag at the back of my mind all night.
+smalltalk1|Don't call me a profiler or some other grand title. I'm doing nothing fancy... I just make conjectures based on junk I find here and there.
+smalltalk2|Haah... Can't say I'm absolutely certain, but look at his records. I reckon this wanker's already got a target on his back. Uh, did I just—no, no. I didn't just refer to our client as 'this wanker'. Shut up, I didn't.
+smalltalk3|Tsk. You know what's harder than drawing conclusions about a case? Writing the follow—up report. If only some bloke could organize my thoughts into a neat report as I narrate them.
+smalltalk4|I think we're pretty good at this shi—I mean, post—contract management. I can also confirm if my predictions were right... Besides, I get to smash some heads. I got pretty invested in the case over the course of this investigation, you know.
+smalltalk5|Of course, taking care of these idiots is a much easier job. I don't even need to use my brain. Well... not that I dislike case analyses. That's got its own charms.
+neglect|So... that's how it— Haah, would you look at that.
+formation|A post—contract management, is it?
+battleentry|Let's go solve this case, yeah?
+battle_select|Huh? What. It's not him? No way.
+battle_endcommand|Is it you?!
+battle_break|Kah...
+battle_enemy_break|Reeling, are you?
+battle_kill|Right, so that one's taken care of.
+battle_dead|Ah... That's... odd. That deviates... from the patterns.
+choice_success_p|Hmph, I knew it.
+choice_fail_n|It's not? No way. But my hunch...
+battle_clear|I was right on the money in the end, weren't I? I'm no nitwit, I'll have you know!
+battle_clear_ex|And that's as far as my intuition will carry me. I'm not wrong again... am I?
+battle_defeat|Bloody hell, I didn't expect things to go cock-up in the post—contract management... This isn't at all how I thought it'd go.
+gacksung|Ah. Uh—huh. Hold that thought. I'm starting to connect the dots. ...Ahh, so that's how that happened... Right. We'll chat later. Uh—huh, cheers.

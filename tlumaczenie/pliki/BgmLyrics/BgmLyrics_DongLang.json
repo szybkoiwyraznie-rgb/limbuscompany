@@ -1,0 +1,220 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Lataj, połamane skrzydła",
+      "kr_sha256": "4c54d527ee7d53bb8c560946d0cde1a4cef06ff38735f21128ff07843427e113",
+      "en_sha256": "fc94996ae934998f85fb533f8d29f6297e4919a028ec768dd3813d79429d5b8d",
+      "origin": "ai"
+    },
+    "dataList[id=10].content": {
+      "pl": "Że nadal pamiętam nadzieję",
+      "kr_sha256": "23c04b747966e62883b92c3475aaa20c9e8023e6e7bc8f0eb0f48a956cea4bb5",
+      "en_sha256": "e1dbcb4b0468c6f400138b69dc57e120cf07c1cbfbc11623e69179c6bc1729d9",
+      "origin": "ai"
+    },
+    "dataList[id=11].content": {
+      "pl": "Mmm",
+      "kr_sha256": "f117e431b7709ad44c3e1eda489e6e856a1cdcf4489e6ab3336fa2b8729fc572",
+      "en_sha256": "14919e85ffaea98846b9f0cb2afcd2f654e7c219d5e029027d09d33c56c7f256",
+      "origin": "ai"
+    },
+    "dataList[id=12].content": {
+      "pl": "Robisz to, co kochasz",
+      "kr_sha256": "082ac60dcf785018a02b3c806c9c5a7f7c404d1354d2cf6cd30a4bb259a68417",
+      "en_sha256": "e8107b9ce3ee779473cf21af9dc2b6d02556584321d2478d2c71abb84bfb934a",
+      "origin": "ai"
+    },
+    "dataList[id=13].content": {
+      "pl": "Czy to nie dość? Czy to nie dość?",
+      "kr_sha256": "f6d55e91a54d42d6afc81655ecea49178e2cbdd378ef2a2953e541a23adeec9a",
+      "en_sha256": "172392d5b2a3e40a92a0ee4cade721c2e290f7741464dfa9c7c1089ef7b6c3c4",
+      "origin": "ai"
+    },
+    "dataList[id=14].content": {
+      "pl": "Geniusz, doskonała robota",
+      "kr_sha256": "8659443cd280e440a47029bada8863095ff286a7ae03cba1a79cd85d86337443",
+      "en_sha256": "14ad5436cf6e06dd303dc3ccf8091f77c62fe85326e52e534e117cec6de3af57",
+      "origin": "ai"
+    },
+    "dataList[id=15].content": {
+      "pl": "Czy to nie dość? Czy to nie dość?",
+      "kr_sha256": "f6d55e91a54d42d6afc81655ecea49178e2cbdd378ef2a2953e541a23adeec9a",
+      "en_sha256": "cce0fd427d9bb4866d380dfae0a75f9d7101b68902f917b0bb2c4c8262d86060",
+      "origin": "ai"
+    },
+    "dataList[id=16].content": {
+      "pl": "Znów i znów",
+      "kr_sha256": "14c09c1f65f0693fbd842cfd0b6771c7fc5f148253dd9606010de2fd4298fa97",
+      "en_sha256": "36e7fcc58bdb44552d00f08c160a072fdb0bd86309922249b5bcf06c73c4311d",
+      "origin": "ai"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ty zamknąłeś mnie, zamknąłem mnie sam",
+      "kr_sha256": "2b1ad952571d13ed79e91eacd2f73f019bec5082ff99e72f8e746ddb89041ed8",
+      "en_sha256": "7f962ff2b4ac11a26f8f4d36bd42970566f7053bf6f94af6267eca6825bbc340",
+      "origin": "ai"
+    },
+    "dataList[id=18].content": {
+      "pl": "Przybieliśmy mnie do ziemi",
+      "kr_sha256": "e3ee5c408ae8dd12e25172c5dceaabe624c333e53657809aa7f7b13e4933bb6f",
+      "en_sha256": "721dc80f0ed6c5c0649964e876261cf0b64aba757a51829b07b04c05daaa9c5c",
+      "origin": "ai"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ziemia dała mi ciepło",
+      "kr_sha256": "1c7872270eac851070e9319401c8b7bf58c16cccaed2524ad99a9e310cd33e84",
+      "en_sha256": "ac18e8c7d89edb72bdf257dbb59e4cdbe970e9be3d37067870d9fa4931d66b36",
+      "origin": "ai"
+    },
+    "dataList[id=1].content": {
+      "pl": "Wiem, że wciąż jesteś ze mną",
+      "kr_sha256": "bca164ebb722c8c41bf81b95ee2ea8f80730d724eb8c17e53eb51dd4bd3d605d",
+      "en_sha256": "78686f50cd99a0cb16d966c5a9df28ed8fc189dc2f6899f16a64f42a0963cf70",
+      "origin": "ai"
+    },
+    "dataList[id=20].content": {
+      "pl": "Umrzyj, proszę, małe sny",
+      "kr_sha256": "9379e94239b89d5259105ff1e531a4c43f15c70761e3851c0c81f7b1a5a0fd57",
+      "en_sha256": "0affdba0374956ea6ac53057fe2cde3b81830cb88800d92ec1e439e428131659",
+      "origin": "ai"
+    },
+    "dataList[id=21].content": {
+      "pl": "Zabij we mnie kamelie",
+      "kr_sha256": "a3177f672a32d86b3e46682852cdba0a50113609ed8e124bd3bc2827e3057828",
+      "en_sha256": "c9a0d7b920c6a9f6b87d489446f017bedcd961aa864899b13676c9004cc598c7",
+      "origin": "ai"
+    },
+    "dataList[id=22].content": {
+      "pl": "Czy łatwiej nie byłoby się poddać?",
+      "kr_sha256": "22cbd2372625c19be577dfa70064d851189647805623730b688a5cbf4b44f1a5",
+      "en_sha256": "efca242423f784512fd3ae84ce9d752257ffa79ed1843959325d4f8aba3244db",
+      "origin": "ai"
+    },
+    "dataList[id=23].content": {
+      "pl": "Czemu te dłonie gonią sny poza moim zasięgiem?",
+      "kr_sha256": "b38574a5f48e1de6b68eb8358fbf1280ac4b77e71fd8677ec9e588d1f22b9cb6",
+      "en_sha256": "f61401da9bdb549e380f34d2bccb80bcc1a5cc5ede7c4ee99266f4f5907625cb",
+      "origin": "ai"
+    },
+    "dataList[id=24].content": {
+      "pl": "Czy moje pragnienie normalności",
+      "kr_sha256": "d9029173f684fb77ef11a86afe608a9b1f2c4e0a1bfcf89f15c0d3326d674f11",
+      "en_sha256": "973037c5c99f4dd0de4a7323b215350723e3e18ecbbbdcb0d62eb0ac6f771edf",
+      "origin": "ai"
+    },
+    "dataList[id=25].content": {
+      "pl": "Lataj, doskonałe skrzydła",
+      "kr_sha256": "2df170fb326f22cd62acb55aa9e6af7892256876c40b7703fd35b3e49d1f738d",
+      "en_sha256": "b2bb9ee32697a1bf2bcafe615cc6951ac8f53b16e4abf778f830161cb63e62df",
+      "origin": "ai"
+    },
+    "dataList[id=26].content": {
+      "pl": "(Żegnaj, żegnaj, żegnaj",
+      "kr_sha256": "e3ab15143595ddae09d6ed83bd3dcdee93e409ad1ecdb59afc5352e0a00843f3",
+      "en_sha256": "8e4ed8778565b5d6e43c34712a4aa3f9d219843561409b62338707acbadd4e6d",
+      "origin": "ai"
+    },
+    "dataList[id=27].content": {
+      "pl": "Gdzie się kryłeś?",
+      "kr_sha256": "46a7f15f58c33e97cce11cf8cffa5e16e9b8c4e4f1ac968533b8a160b75fcb83",
+      "en_sha256": "766c3066ee44b094c56546fc0492d418d385871c5c2b27d6cdc78280eb86f0e6",
+      "origin": "ai"
+    },
+    "dataList[id=28].content": {
+      "pl": "(Żegnaj, żegnaj, żegnaj)",
+      "kr_sha256": "e3ab15143595ddae09d6ed83bd3dcdee93e409ad1ecdb59afc5352e0a00843f3",
+      "en_sha256": "70483eb4bd3b3886f345f7f9716d0f26a692aec4ec81abae79dcfa1e2b68bce8",
+      "origin": "ai"
+    },
+    "dataList[id=29].content": {
+      "pl": "Zaprowadź mnie do umysłu, który nas ruszył",
+      "kr_sha256": "2542f0c1defc0b85f474b9368b47fec5a7efd95468b2d6fcb05d8d71b8d9ea8f",
+      "en_sha256": "e20649c0f35aa668c7cb048fcb051a379cd534aec18279375dce01ed8743587c",
+      "origin": "ai"
+    },
+    "dataList[id=2].content": {
+      "pl": "Potrzebuję ledwie potrącenia, by ruszyć",
+      "kr_sha256": "57333b7a2f17502c6b7d35bd419bb265da92451c14748f08c0f3f28f0d95e322",
+      "en_sha256": "b0e3b89c37d2ebc414bea80fe62482fd6696d615e913c59f52e8cfc8573ea3dc",
+      "origin": "ai"
+    },
+    "dataList[id=30].content": {
+      "pl": "Lataj, doskonałe skrzydła",
+      "kr_sha256": "2df170fb326f22cd62acb55aa9e6af7892256876c40b7703fd35b3e49d1f738d",
+      "en_sha256": "b2bb9ee32697a1bf2bcafe615cc6951ac8f53b16e4abf778f830161cb63e62df",
+      "origin": "ai"
+    },
+    "dataList[id=31].content": {
+      "pl": "(Żegnaj, żegnaj, żegnaj)",
+      "kr_sha256": "e3ab15143595ddae09d6ed83bd3dcdee93e409ad1ecdb59afc5352e0a00843f3",
+      "en_sha256": "70483eb4bd3b3886f345f7f9716d0f26a692aec4ec81abae79dcfa1e2b68bce8",
+      "origin": "ai"
+    },
+    "dataList[id=32].content": {
+      "pl": "Pokaż im, kim mogę być",
+      "kr_sha256": "ddb16b5575455917573e2d46b261a5285cae4180049c74eaee31b0a62a99cca6",
+      "en_sha256": "f1e474c68f3560f8a1cc47785bf00803ead09a25cb77a772a9dec66ccf0da42e",
+      "origin": "ai"
+    },
+    "dataList[id=33].content": {
+      "pl": "(Żegnaj, żegnaj, żegnaj)",
+      "kr_sha256": "e3ab15143595ddae09d6ed83bd3dcdee93e409ad1ecdb59afc5352e0a00843f3",
+      "en_sha256": "70483eb4bd3b3886f345f7f9716d0f26a692aec4ec81abae79dcfa1e2b68bce8",
+      "origin": "ai"
+    },
+    "dataList[id=34].content": {
+      "pl": "Po raz ostatni, jeśli zechcesz",
+      "kr_sha256": "5e550d68e1504f0c64ee0b6f3bda6b37014b5c794895dcda1cd186df289b3b42",
+      "en_sha256": "5da6e2787a11059f1cb1d16acdc2797e00068005c2eadf7c157aeb62bd7439f2",
+      "origin": "ai"
+    },
+    "dataList[id=35].content": {
+      "pl": "TO WSZYSTKO",
+      "kr_sha256": "ac5269b6476765d814bb1f09609c5b3968d46a35d438e49166cdb47e82e95e2a",
+      "en_sha256": "b0a45195245fa81f0bf6b19219b7d722acca483e22a28a72c68ffe9d68e3b1a0",
+      "origin": "ai"
+    },
+    "dataList[id=3].content": {
+      "pl": "Lataj, połamane skrzydła",
+      "kr_sha256": "4c54d527ee7d53bb8c560946d0cde1a4cef06ff38735f21128ff07843427e113",
+      "en_sha256": "fc94996ae934998f85fb533f8d29f6297e4919a028ec768dd3813d79429d5b8d",
+      "origin": "ai"
+    },
+    "dataList[id=4].content": {
+      "pl": "Do miejsca, gdzie wolność",
+      "kr_sha256": "8c9f07a531bc8003aa6346afffb3dbaa4b4f6fd29f9bf4067983a2c205bdd34b",
+      "en_sha256": "b3e6b5697364d93912843ee2bb775ee7e0fc588e7d5f88ed56d1a8b797c071e5",
+      "origin": "ai"
+    },
+    "dataList[id=5].content": {
+      "pl": "Bliżej naszych",
+      "kr_sha256": "5217d367dc71415b6d7063e833df070ea94a814799313385137fe1034f6ffd62",
+      "en_sha256": "c5aabae6e3ceef6d0a1d6df6740b93aa6f482c806865a7276f522a9c4aae80cf",
+      "origin": "ai"
+    },
+    "dataList[id=6].content": {
+      "pl": "Zalane łzami oczy",
+      "kr_sha256": "5133d3c39cb16bbae4d7496313dd0ccbb4e32eca2641fadce0424be27f14d520",
+      "en_sha256": "2f05f2d199a2db7fac7b6d880089abfd69eb5dfca62de1398104772f404882a0",
+      "origin": "ai"
+    },
+    "dataList[id=7].content": {
+      "pl": "Kiedyś łagodna dusza",
+      "kr_sha256": "8c49243be71e85d1e9d14b7cd649b3d2c8885446f99d16880909f03e62fc0dca",
+      "en_sha256": "5a028b870620972da1e206a3e5ba16a4e03125ce90ea3ecf2bffe09d08b75084",
+      "origin": "ai"
+    },
+    "dataList[id=8].content": {
+      "pl": "Patrzyłem, jak gniłeś",
+      "kr_sha256": "c5388ba7b6f6013471822655c3b21157f0c5faa31aa789657f4367a1adad99d9",
+      "en_sha256": "765e1fe44802ebb830ee7b7b8794d928d3caf0945706a9866f1efb629f7d5821",
+      "origin": "ai"
+    },
+    "dataList[id=9].content": {
+      "pl": "Zwierciadło mówi",
+      "kr_sha256": "20e26de8faeddeacc8feec07d84a934421c00cbe3619aa49c4907cfa02767e7f",
+      "en_sha256": "5ef9ac8a65bf41a7e20a502dda40026bf87f4d24e33a406ecc3c9a3e403a0e25",
+      "origin": "ai"
+    }
+  }
+}

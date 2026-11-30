@@ -1,0 +1,24 @@
+get|Got some good meat for me…?
+lobby_morning|Shop’s not open in the morn. …It’s when I bag ingredients.
+lobby_noon|Ryōshū’s in the back of the shop. …Y’don’t wanna poke your head in there. Might be you that’s minced on the board, you dig?
+lobby_night|…Don’t loiter in the front at this hour. Almost thought you to be a potential ingredient…
+smalltalk1|Fresh ones are hard to find…
+smalltalk2|Really now, you haven’t tried our pies…? Customers can’t get enough of ‘em… Haha.
+smalltalk3|I should keep the cigs outta my mouth when I’m cooking…? There’s no spice like it to add a zing, so what’re you on about…?
+smalltalk4|Pasty hand pies… I sure miss ‘em. Just doesn’t taste the same if it’s not made from our usual suppliers’ produce…
+smalltalk5|Gotta know when to compromise, too… Girl’s too stubborn about her “art of delicacy”, always blaming the ingredients.
+neglect|Mmgh… Mechanical arm’s sore again… What happened to my old arm, you ask? Well, whaddya think? Just where could a fresh and juicy limb go around these parts?
+formation|Off to search for a new provider, are we?
+battleentry|Hope there’s fresh finds.
+battle_select|Yeesh, ya startled me! I almost swung at you.
+battle_endcommand|Time to slice ‘n dice!
+battle_break|Uh…
+battle_enemy_break|A cut goes here~ A chop goes there~
+battle_kill|Whew! All diced up~
+battle_dead|Ah… Shoot…
+choice_success_p|This one, right?
+choice_fail_n|Mmh… Was that part spoiled?
+battle_clear|Not a bad haul by any means.
+battle_clear_ex|Phew… Was that a bit too much? This’ll take a while to lug back…
+battle_defeat|Ugh… Bet it was bad meat anyway.
+gacksung|Me…? Ha, guess you do know who the real chef is here, huh…?

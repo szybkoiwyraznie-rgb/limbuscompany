@@ -1,0 +1,422 @@
+14631 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Hm, fascinating. Why don't we bring this along, Executive Manager? It doesn't belong to anyone anymore.
+####
+14632 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Sure.>
+####
+14633 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+It says [Origami CollectioN° 92, 3 of 5. Someone's fall sublimated into superpositioned time.]
+####
+14634 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+[Origami CollectioN ° 92, 4 of 5.]
+####
+14635 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+[Origami CollectioN ° 92, 2 of 5.]
+####
+14636 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<I think we saw the "1 of 5" of the series on the first floor.>
+####
+14637 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Oh, right...! I remember learning about how some prints and sculptures are made with creating multiple identical copies in mind, only giving a different number to each "iteration" to distinguish them.
+####
+14638 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+And even though each piece is pretty much indistinguishable from one another, their value might vary depending on the number they're given.
+####
+14639 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Then... the one on the first floor must be the first copy.
+####
+14640 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Most unremarkable rabble would've walked past it without a second thought... What impeccable perception you have! I expected no less of our Executive Manager!
+####
+14641 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+It says [Off-Season / Prêt-à-porter].
+Still on sale.
+####
+14642 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Huh, these clothes are more expensive than the others.
+####
+14643 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+That is because the display you are looking at is for this season's Prêt-à-porter items.
+####
+14644 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Prêt-à-por...ter?
+####
+14645 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Prêt-à-porter. It refers to made-to-stock, ready-to-wear items; those of higher quality and prestige, in particular.
+####
+14646 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<These don't look so expensive anymore...>
+####
+14647 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+This couch is disturbingly shiny. No need to try slumping down on it.
+####
+14648 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... Don't feel like dredging through the gaps anymore. Decided to move on past it.
+####
+14649 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>... Still a busy bee, huh?</color>
+####
+14650 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>Pff... Do you really have to try so hard for loose change? Aren't you rich enough to ignore a handful of eyeballs?</color>
+####
+14651 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<... I can always afford to be richer, can't I?>
+####
+14652 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The manager replies that they can always afford to be richer.
+####
+14653 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Took some eyeballs lodged deep inside.
+####
+14654 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Huh, look at the tags. These clothes are cheaper than the others.
+####
+14655 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Cloth straps wrapped around the figure make a faint straining noise.
+####
+14656 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... Did it just smile? Probably just seeing things...
+####
+14657 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+This might look like a straitjacket, but it's not.
+It's a formal suit.
+####
+14658 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Can they even see out of this thing?
+####
+14659 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Wait, the expression changed... A nameless terror crawls up my spine.
+####
+14660 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Just looks stuffy now.
+####
+14661 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+This outfit is called [La Première Superposition].
+Must be pretty popular among the Noirs.
+####
+14662 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Something's breathing from behind the fabric. Uncomfortable.
+####
+14663 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The Noirs at the checkout counter are wearing something similar to this outfit.
+####
+14664 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+[La Troisieme Superposition. 
+A fascinating blend of cape, frock coat, and jacket in a all-in-one integration. Highest prestige in this Season's collection.
+Please visit the reception desk for pricing and reservations.]
+####
+14665 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Maybe we can afford it now...?
+####
+14666 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+[Prêt-à-porter. Contains 150% of the Golden Yarn compared to the Last Season's!]
+####
+14667 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Upon closer inspection, I notice that it contains only 0.00015% of the so-called "Golden Yarn." Doesn't seem anywhere near significant enough to warrant putting that on the advertisement.
+####
+14668 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Doesn't this mean that the last season's products had only 0.0001% Golden Yarn...?
+####
+14669 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... I'm willing to bet that Whale chips from U Corp. have more Whale in them than this has Golden Yarn.
+####
+14670 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+A display case full of glasses. Not sure how I'd go about wearing them, however.
+####
+14671 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... These <i>are</i> glasses, right...? The label above the display does say "glasses"...
+####
+14672 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+On display are pairs of glasses and sunglasses. Some of these'll look good on Gregor.
+####
+14673 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Bizarrely normal-looking pairs of glasses and sunglasses that look out of place here. Surprisingly mundane, almost.
+####
+14674 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+A combination of a stool and a drawer... A strawer. Looks like it fails at being either, though.
+####
+14675 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+A combination of a stool and a drawer... A strawer. Found a handful of eyeballs in its drawer that somebody forgot.
+####
+14676 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+A combination of a stool and a drawer... A strawer. Found a handful of eyeballs in its drawer that somebody forgot... <i>not.</i> A clock can hope, though.
+####
+14677 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+A [Prêt-à-porter] display rack.
+####
+14678 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+When too much has become tangled together, the only choice is to sever them.
+####
+14679 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Outis once told me that it's a communication switchboard.
+####
+14680 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+It says [Origami CollectioN° 92, 2 of 5. Someone's fall sublimated into superpositioned time.]
+####
+14682 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The fuck're you lookin' at! Get lost, fuckwit!
+####
+14683 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<... I see. This couch came from the Furniture Hall.>
+####
+14684 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<At least this room is well-lit.>
+####
+14685 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+It doesn't twinkle or dance anymore.
+####
+14686 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+A slough of flesh is splayed on the ground. Looks like a popped balloon.
+####
+14687 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+One has become two. The one who has become two stirs no longer.
+####
+14688 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Another shop, another boring, insipid dress made from flesh.
+####
+14689 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+[Differential of Falling Series 2: "Siegel"
+This installation was inspired by a Mannequin's fall through the Grand Magasin. The imagery evokes the falling continuity of time.]
+####
+14690 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Looking at it probably won't advance my understanding of it. ... Not that there's any need to.
+####
+14691 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+[Differential of Falling Series 3: "Stockmann"
+This installation was inspired by a Mannequin's fall through the Grand Magasin. The imagery evokes the falling continuity of time.
+Sculpted in a smaller size relative to the Series 1 installation.]
+####
+14692 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+A necklace that appears to be made of metal is on display.
+####
+14693 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+A cash register. There doesn't seem to be anything left inside.
+####
+14694 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+An unadorned mannequin torso.
+####
+14695 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+A T-shirt dyed in a unique pattern. Haven't encountered a single Rouge who's wearing this.
+####
+14696 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+[Le Président 67' Signature Collection.
+An encapsulation of Le Rouge's unique choice of material and bygone heritages, this exceptional blending has established a unique yet fitting identity for itself in the age of change. - Please enquire a customer representative for more information on its price.]
+####
+14697 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+W-wait, isn't this just straight-up thievery?
+####
+14698 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+A more accurate designation for this strategy would be "field requisition tactics."
+####
+14699 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>I don't know, this strategy probably falls under the designation we call "larceny" here.</color>
+####
+14700 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... *cough*
+####
+14701 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Wait, we're not allowed to take eyeballs from cash registers? What about all those Mannequins we kill—I mean, "helped to the exit"?>
+####
+14702 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>Fuhu, you mean "criminal damage to property"?</color>
+####
+14703 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<It doesn't matter inside this department store anyway, Sinclair. Take those eyeballs, Meursault.>
+####
+14704 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>Hah. You're no fun at all.</color>
+####
+14705 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#ebcaa2>Just decided to ignore me now 'cuz you can't understand how jokes work, huh?</color>
+####
+14706 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Took the eyeballs.
+####
+14707 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Don't need these <i>that</i> badly.
+####
+14708 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+There isn't anything left.
+####
+14709 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+It's a cash register. Reaching into its drawer to see if there's anything left... yields some eyeballs that were rolling around in its corner.
+####
+14710 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Not a bad get, Executive Manager. Take it—it should do us good to find and keep as many of these as we can.
+####
+14711 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Hm... Sure.>
+####
+14712 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+There's a caption below that says the following: [Treated and coated with fresh-melted fat tissue from a living subject. Touch it and feel the glassy, enamelistic surface.]
+####
+14713 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Obtained some eyeballs that fell through the cracks in the couch.
+####
+14714 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The price tag says "Sarcopenic Weight"
+####
+14715 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The label calls it [Seasonal Apparel]. Not that "seasons" mean anything.
+####
+14716 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The Floor Manager speaks no more.
+####
+14717 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Doooooo nooooot...! Griiiiieeeeve...!!!
+####
+14718 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+A neonate vooooooooice shaaaaallllll...
+####
+14719 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The corpse of a Noir. Even the fabric they took such pride in couldn't save them from this fate.
+####
+14720 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Still looks like a lump of dough.
+####
+14721 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+[68' Signature Collection. An unequivocal rejection of the revivalist philosophy that underlined the 67' Collection, and a consummation of the deconstructive quality that is quintessentially Rouge.]
+####
+14722 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Doesn't look so plush now.
+####
+14723 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+[Differential of Falling Series 1: "Cynthia"
+This installation depicts the fall of Cynthia, the first Mannequin to fall in the Grand Magasin. The only large-scale installation in the series, it sets itself apart from the rest of the series by being the only piece to depict the precise moment her fall began in painstaking detail.]
+####
+14724 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Huh, now that I'm looking at it... this place has "installations," that aren't necessarily products.>
+####
+14725 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Do you think the Ring... has any presence here?>
+####
+14726 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Not all artistic endeavors are associated with the Ring's activities.
+####
+14727 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Still, these remind me of the things we saw back at the Ring Nursefather's gallery.
+####
+14729 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Maybe there's a note explaining what all this means. Assuming that the note survived...>
+####
+14730 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+There indeed seem to be other "Differential of Falling" series in this area...
+####
+14731 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Well, they went out of their way to call it "Series 1," so it seems reasonable to assume that there's a "Series 2." Let's keep an eye out for it in case they have anything that might come in handy.>
+####
+14732 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The label says [Off-Season Items].
+####
+14733 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Articles of clothing adorned with what appear to be bones.
+####
+14734 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+["Les Oiseaux" Experimental Collection.]
+The caption below reads that it was inspired by a bird. It is plastered from top to bottom with a thick coating of feathers—where did they even get the feathers?
+####
+14735 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+There's a heavy curtain draped over this door. Can't seem to enter.
+####
+14736 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+A gargantuan arm separated from somebody. Or something.
+####
+14737 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+A brimmed hat that one might dare call "average."
+####
+14738 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+A sundry of colorful threads line this wall.
+####
+14739 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The edge is very sharp. Almost like a scythe's edge rather than a scissor blade's.
+####
+14740 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+A rusty pair of scissors. These haven't been used in a while.
+####
+14741 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The other side is hidden behind a thick layer of fabric. There's something twinkling there.
+####
+14742 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The other side is hidden behind a thick layer of fabric. Uncovered the fabric, but this time, there isn't anything behind.
+####
+14743 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Meeting still underway!
+####
+14744 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The meeting must go on, they said!
+####
+14745 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Ooh... Voice...! Help me... Must I suffer death now, when you have finally come to grace me?!
+####
+14746 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The other side is hidden behind a thick layer of fabric.
+####
+14748 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+It's done. You may take this Golden Fabric and its brilliance with you.
+####
+14749 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Easily ripped the spine off the Rouge who'd stopped moving.
+####
+14750 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Damn, thought we dodged that.>
+####
+14751 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+That enemy presents difficulties on multiple fronts... Its speed is one thing, but it has the uncanny ability to swerve at the last minute to follow Meursault's attempt to evade.
+####
+14752 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+I recommend using the environmental obstacles or employing more unpredictable evasive maneuvers.
+####
+14753 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<... Of course. Let's try this again.>
+####
+14754 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Can't get a good grasp on when it'll explode...>
+####
+14755 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+We'll have to move away as soon as it begins to tremble.
+####
+14756 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Try to stay more alert next time.
+####
+14757 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+It will be done.
+####
+14758 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+It is quite fast for its size.
+####
+14759 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+How should Meursault dodge its charge...? Maybe there's a way to perfectly time a block, but I don't think that'll be easy.
+####
+14760 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+While it may seem as though there is no room to properly evade its charge, there were small indents at both ends of the room—perhaps you could hide there?
+####
+14761 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Oh, right. I don't think it can reach that far.>
+####
+14762 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+As for the rest of the battle strategy... A more deliberate approach will be effective, Executive Manager. Take your time fending off the onslaught of Mobiles and slowly wear down the primary foe.
+####
+14763 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... Tsk. I know it's your "turn," but this must still be incredibly taxing.
+####
+14764 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Once we return, I'll be sure to assign the cleaning duties to the ones lounging around in the restroom.
+####
+14765 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+So... hold on just a little longer.
+####
+14766 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+I will.
+####
+14767 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... That thing ripped him in half the moment they came into contact.
+####
+14768 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+We may have to wait until their "meeting" is adjourned, Executive Manager.
+####
+14769 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Honestly, those agendas didn't really seem all that important...
+####
+14770 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Either way, let's steer clear of that thing until we find a way around it.>
+####

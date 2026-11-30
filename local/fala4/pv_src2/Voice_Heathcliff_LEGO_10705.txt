@@ -1,0 +1,24 @@
+get|...Go away. Don't bother poking at me.
+lobby_morning|I can't tell what time it is if the sun doesn't get in... Oi, is it morning now?
+lobby_noon|When I wake up after falling asleep in these clothes... I find myself in garbage-filled alleyways like here. It's a place that's just like me.
+lobby_night|You'd better sleep early. If it gets too late... it sometimes becomes too cold to fall asleep.
+smalltalk1|Don't loiter before my eyes like that, you're being a nuisance... I can beat you down with this old umbrella.
+smalltalk2|...Name? Didn't give one. It might leave my side whenever. ...Don't give me that glance.
+smalltalk3|Plenty of dark corners in the Backstreets... This one lets me relax the most. No one walks by, and no one gives me attention.
+smalltalk4|Don't act all cocky. I'll destroy every technology in the world with my hands. ...If you get in my way, I'll stab you then and there.
+smalltalk5|Umbrellas are handy... I'm not expecting anything from you. Just… go on and try it. I’ll show you how much it hurts to have ragged broken ribs from a dumped umbrella jammed in you.
+neglect|Hmph. Done playing around with me?
+formation|...For a free world.
+battleentry|I'll crush 'em alright.
+battle_select|...What?
+battle_endcommand|I'll beat you to a pulp.
+battle_break|Dammit!
+battle_enemy_break|Haha, look at 'em slip.
+battle_kill|All messed up, eh.
+battle_dead|Not yet... I've still got things to do...
+choice_success_p|Well, it was simple, eh?
+choice_fail_n|I didn't do that on purpose. You know that, right?
+battle_clear|For the abandoned...
+battle_clear_ex|Haah~ I tried a bit harder.
+battle_defeat|Tch... Failed again. You gonna throw me away?
+gacksung|Go on and pretend to be nice all you want... I'll stay wary and suspicious of you until all technology is liberated.

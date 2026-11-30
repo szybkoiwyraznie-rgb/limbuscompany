@@ -1,0 +1,24 @@
+get|I’m here to split things apart. Be it people, flowing water, drifting clouds, or a beating heart.
+lobby_morning|My day starts at night~ In other words… Don’t wake me up at this hour.
+lobby_noon|‘Sup, Dante! What’d you have for lunch? Better not’ve had a better meal than mine.
+lobby_night|Earned a hefty sum of protection fees today~ Now where will I spend this? Heehee.
+smalltalk1|My sword is terribly sharp. Pretty darn rash, too. I’m saying it miiiight just fail to hear your orders once in a blue moon. Not me, my sword. Fuhu.
+smalltalk2|Heyo~ That kid just won’t stop pestering me, y’know? Says I’m being too vicious with the way I fight or whatevs… It’s not my fault my foes are too soft for my sharp sword. Whew, what a nuisance.
+smalltalk3|Just letting you know~ I’ll be leaving this place whenever I get bored. Don’t you even think about stopping me~
+smalltalk4|I like the Backstreets~ It’s the right level of grimy—a perfectly humble backdrop for letting my swank swordry shine.
+smalltalk5|Way too many stingy folks in the world. Keeping all that money in a vault is going against the whole point of currency. …So let’s help that stockpiled cash find its true purpose.
+neglect|Mmm~ Keepin’ me waiting is gonna be a tad bit pricey. Think you can pay out?
+formation|Time to pay up~
+battleentry|So, Dante, who do I cut down this time?
+battle_select|My, I don’t like to be bothered when I’m working~
+battle_endcommand|I like some substance in my victims~
+battle_break|Hngh…
+battle_enemy_break|You’re not too soft, huh?
+battle_kill|Turned out mushy.
+battle_allydead|Yeesh. Don’t try to convince anyone that you’re a tough one~
+choice_success_p|Never failed this kind of job!
+choice_fail_n|Nyeh~ This one’s a flub.
+battle_clear|That was a pretty crude job. Don’t you have something more fun?
+battle_clear_ex|See, there’s nothing I can’t cut.
+battle_defeat|Things just don’t work out sometimes~ It’s not my sword’s fault.
+gacksung|Ain’t gonna make a wick of difference doing a street dweller like me extra favors. It’s not like I’m here to stay… But still, I guess it’s nice to get something.

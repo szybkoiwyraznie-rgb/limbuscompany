@@ -1,0 +1,244 @@
+{
+  "entries": {
+    "dataList[id=battle_allydead_10703_1].desc": {
+      "pl": "Śmierć sojusznika",
+      "kr_sha256": "799f5b4441c724a22ba095d2d03a9467f2ec24c625c3f7e78b1ec6922d00f72a",
+      "en_sha256": "eebaab5b4f511d3e29fd9ffa54b4dd988c5b1b4fe5284777db47909464c4d2a5"
+    },
+    "dataList[id=battle_allydead_10703_1].dlg": {
+      "pl": "Co, samotnie ci było, że już kipnąłeś?",
+      "kr_sha256": "c4ce7704d727ea764321df207d99eaee817e98b5d025882170951094d41dff7a",
+      "en_sha256": "41cbaf9e1fb0f67bbb6932dbfd9226b6bf86dbd06e74fb7962a712672a97dde1"
+    },
+    "dataList[id=battle_break_10703_1].desc": {
+      "pl": "Przełamanie",
+      "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
+      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
+    },
+    "dataList[id=battle_break_10703_1].dlg": {
+      "pl": "Ha…!",
+      "kr_sha256": "e3a018843a8eb847561a8d7d70f4a79a84eaa50460244519545a02c3c1ffee26",
+      "en_sha256": "67fa47c9cb3951cb83fd559ff4fa28bd04ca453bbb619ab53adaf47925e87786"
+    },
+    "dataList[id=battle_clear_10703_1].desc": {
+      "pl": "Zwycięstwo",
+      "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
+      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10703_1].dlg": {
+      "pl": "I jak? Piekielnie silny i niewiarygodnie szybki, co?",
+      "kr_sha256": "de862d3dc6f14326cdb7d53634ab81a453796fcf87ad41639fd695bc674fb5cd",
+      "en_sha256": "d2c7dcd8dafc9bc600215906e32ebdfc3cbe441b38bc74eee7373048d721631f"
+    },
+    "dataList[id=battle_clear_ex_10703_1].desc": {
+      "pl": "Zwycięstwo EX CLEAR",
+      "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
+      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
+    },
+    "dataList[id=battle_clear_ex_10703_1].dlg": {
+      "pl": "Mięśnie aż mi skaczą z radości. Nie ma kogo jeszcze załatwić? Ja się dopiero rozkręcam!",
+      "kr_sha256": "5f2e08b0dbf067e5e7a7ae218869c1dd87ec1649788db8618e3c3f84a72a07ea",
+      "en_sha256": "f5e6ea279521464435c1af26af45a1a8b5b134b5f975758e3bdcd99e5f094b77"
+    },
+    "dataList[id=battle_defeat_10703_1].desc": {
+      "pl": "Porażka",
+      "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
+      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
+    },
+    "dataList[id=battle_defeat_10703_1].dlg": {
+      "pl": "Nie ma czasu na odpoczynek. Wracamy od razu!",
+      "kr_sha256": "f3526310d673aaa417bf4eab7c329a62d78ba4be82721af2d89b2bea3570201c",
+      "en_sha256": "ab599c250878acead6eedc6b606c633fc49283ab6a957278622e43ef1cc0f105"
+    },
+    "dataList[id=battle_endcommand_10703_1].desc": {
+      "pl": "Rozpoczęcie ataku",
+      "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
+      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10703_1].dlg": {
+      "pl": "Hop!",
+      "kr_sha256": "876896a6f8b6dab4b18b2e90cca341196f5e84a29af0f32c68dc9ce9e5523e23",
+      "en_sha256": "af4240f97b1237496ab813faa0ad5db3d5f4854ef91b4a01b50e3fd9f6c6c5bd"
+    },
+    "dataList[id=battle_enemy_break_10703_1].desc": {
+      "pl": "Przełamanie wroga",
+      "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
+      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
+    },
+    "dataList[id=battle_enemy_break_10703_1].dlg": {
+      "pl": "Pobrykaj no jeszcze!",
+      "kr_sha256": "f45bcf52e23e007305f687163a501ca42b2afdd0521fadc078b50ee37634b626",
+      "en_sha256": "051c41d92f57d0d8f7fc8abd20f15617f5228f8e1c07ec93496325a57710f4fd"
+    },
+    "dataList[id=battle_kill_10703_1].desc": {
+      "pl": "Pokonanie wroga",
+      "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
+      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10703_1].dlg": {
+      "pl": "Uff, jest co pogryźć.",
+      "kr_sha256": "7bc39e1c9c0b585cf59f8b7a64781bf3b8323d780c9491788436296162c6eca7",
+      "en_sha256": "44f9a3d86cdc8aec19e19cd20ecea396c6094909cf40e5e4339f7e0a6f4dcfbc"
+    },
+    "dataList[id=battle_select_10703_1].desc": {
+      "pl": "Wybór w walce",
+      "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
+      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
+    },
+    "dataList[id=battle_select_10703_1].dlg": {
+      "pl": "Wpadłeś na jakiś ognisty plan?",
+      "kr_sha256": "62721a4707bb08444a4da23e251006b7cbb4e0ed098cb320a029ffc79c0c053d",
+      "en_sha256": "0bbf4cc8d310fd0a1e99ae94e50c23d49880cb34197257d2d2f4c21c54fe0eec"
+    },
+    "dataList[id=battleentry_10703_1].desc": {
+      "pl": "Wejście na etap",
+      "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
+      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10703_1].dlg": {
+      "pl": "Widzę świeżą trawkę!",
+      "kr_sha256": "12061297dc940d845106372462d5bcaa81806e8c744b34fdd5a25978cf3331ab",
+      "en_sha256": "f2111a1d7dfb87c5e3aeeb0002f19acd06b6ea84e7203316b7df94c0f1b57573"
+    },
+    "dataList[id=choice_fail_n_10703_1].desc": {
+      "pl": "Nieudana próba",
+      "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
+      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
+    },
+    "dataList[id=choice_fail_n_10703_1].dlg": {
+      "pl": "Zrobiłem, co kazali. Skargi kieruj na górę.",
+      "kr_sha256": "62845cff9a4a8d63d206db4a6d10453d3decae799cb75f5810cb57d25c6fc072",
+      "en_sha256": "f2f30a5277d331501d3f4fb6061c56508fb8d8b7512dca0c13a4a5b2b6dd73c3"
+    },
+    "dataList[id=choice_success_p_10703_1].desc": {
+      "pl": "Udana próba",
+      "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
+      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10703_1].dlg": {
+      "pl": "Łatwizna, jak schrupać sałatę.",
+      "kr_sha256": "f4b4c27fc267014746fa44ef6e2898923441675458c8b2338ecb2cf76e72b4cb",
+      "en_sha256": "b58e8314b25e49c44e2d12f6c191de19fc632e73d7c85e11a37758c0f4c91496"
+    },
+    "dataList[id=formation_10703_1].desc": {
+      "pl": "Wybór do składu",
+      "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
+      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
+    },
+    "dataList[id=formation_10703_1].dlg": {
+      "pl": "Dobra, czas skubać trawkę.",
+      "kr_sha256": "d5bbebcc02b35a8e556e1c2da45176f88ad40f605b4a93b143f7da9006e1d885",
+      "en_sha256": "e59261ac3aee23f5e7cd69b0a6963b94f57efbe835aab7f109c0d1345fc79144"
+    },
+    "dataList[id=gacksung_10703_1].desc": {
+      "pl": "Synchronizacja",
+      "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
+      "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10703_1].dlg": {
+      "pl": "No, tak trzeba było od razu!",
+      "kr_sha256": "d87a04d5916a5ab340dd8f88d7b7be48b45062672a5800ce66db7ee2f76b9e83",
+      "en_sha256": "09fd9892e084e2ddec91c12cb20d969e1389008e6b64c305e955d495b2d45dcd"
+    },
+    "dataList[id=get_10703_1].desc": {
+      "pl": "Pozyskanie Tożsamości",
+      "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
+      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
+    },
+    "dataList[id=get_10703_1].dlg": {
+      "pl": "Kicu-kicu, hop, hop, hop… Oto i królik. Żeby wszystko rozwalić!",
+      "kr_sha256": "f8ade381c20b6848dfc04c0b72919ec0b57b24534c813d3eaac5324ebfd05548",
+      "en_sha256": "71e07b820610f8ee951427940686db2587de4175cdaae03f227539d0dbec709a"
+    },
+    "dataList[id=lobby_morning_10703_1].desc": {
+      "pl": "Poranne powitanie",
+      "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
+      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10703_1].dlg": {
+      "pl": "Co? Nie widziałeś jeszcze królika, co o świcie myje pyszczek?",
+      "kr_sha256": "88fbe6e96919d34828e6562175cef5e31c67ff369be382978ea657492df37835",
+      "en_sha256": "6e6cb0d527dd683a59066e7f282d000e67db66b3eb4fd6102127ade5e4672329"
+    },
+    "dataList[id=lobby_night_10703_1].desc": {
+      "pl": "Wieczorne powitanie",
+      "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
+      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
+    },
+    "dataList[id=lobby_night_10703_1].dlg": {
+      "pl": "Może nie wyglądam, ale jestem nocnym zwierzęciem. Ciemność tylko mnie nakręca.",
+      "kr_sha256": "89034c85991ea986c0a1453c4f0a555d06151ed52a064361079face3805755e1",
+      "en_sha256": "84f539d68945d27f77b9584125a10a94d1b21edaf4ed44b55e3996cb08f18a66"
+    },
+    "dataList[id=lobby_noon_10703_1].desc": {
+      "pl": "Popołudniowe powitanie",
+      "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
+      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10703_1].dlg": {
+      "pl": "Nie ma jakiejś porządnej akcji? Takiej, że na samą myśl krew szybciej krąży, a oczy robią się czerwone… Czegoś z ogniem.",
+      "kr_sha256": "7ce7a9fbe35c59f4de9499cb046f1985aad97ba446e5157fbd64aa08c50404c1",
+      "en_sha256": "073a64ec54d30e8f342f400263a3e9d77dcddf72b52d385889d5448a4004ff0b"
+    },
+    "dataList[id=neglect_10703_1].desc": {
+      "pl": "Bezczynność",
+      "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
+      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
+    },
+    "dataList[id=neglect_10703_1].dlg": {
+      "pl": "Wiesz co? Królik ma też dobry słuch.",
+      "kr_sha256": "3869092f1cc36a3a9623d1ad415abca9d1dd291975cef8f5d5cc23f7a32064c3",
+      "en_sha256": "8c5ce040799ee3e1a6f211a941da5af3db435ebc66aa5d7d56bd2b00f02e41dc"
+    },
+    "dataList[id=smalltalk_10703_1].desc": {
+      "pl": "Rozmowa 1",
+      "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
+      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10703_1].dlg": {
+      "pl": "Ej! Zamiast siedzieć i strzępić język po próżnicy, wyślij mnie lepiej na następną misję.",
+      "kr_sha256": "a80ac2a4b9c6fe2c0b5c94706222836419d9a02fb68c23a72ca0ecdd0748d987",
+      "en_sha256": "ac4941e0731d3095692a55ab341d2a5002f559ebf2b53b7cd0f559961cd56f00"
+    },
+    "dataList[id=smalltalk_10703_2].desc": {
+      "pl": "Rozmowa 2",
+      "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
+      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
+    },
+    "dataList[id=smalltalk_10703_2].dlg": {
+      "pl": "Jestem królikiem. Gdzie jest trawa, tam idę i wyżeram wszystko do gołej ziemi.",
+      "kr_sha256": "c323cdb5be514bc9ba8fe4b1bd09da7807c516aa9fdb7d9852bf13eae3881328",
+      "en_sha256": "7b568a05c4ce161454af1fa4f2f03adb74f332aeccf9e717f682fe470ba93727"
+    },
+    "dataList[id=smalltalk_10703_3].desc": {
+      "pl": "Rozmowa 3",
+      "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
+      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10703_3].dlg": {
+      "pl": "Kto mówi, że króliki są słabe? Widziałeś kiedyś, co się dzieje, jak trafisz na stado zgłodniałych królików?",
+      "kr_sha256": "dee35ff6b066a9a225a7c5c514212adafb69e433dbb6450868339e98a5774177",
+      "en_sha256": "194daeb81d3cddf3fe2c60362cb1887711045e3cf19b60022b3ea5bee92d652d"
+    },
+    "dataList[id=smalltalk_10703_4].desc": {
+      "pl": "Rozmowa po synchronizacji 1",
+      "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
+      "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
+    },
+    "dataList[id=smalltalk_10703_4].dlg": {
+      "pl": "Jakbym w walce przyłożył i tobie, kolego, nie miej za bardzo żalu. Taka królicza natura.",
+      "kr_sha256": "670fc0a0a233f8a4deb049eeed1f7d0bad2562475d95348c139487f9abc53fc3",
+      "en_sha256": "e1f855659458771196c26275e777b602bd1dd381f289b575b65343cf6533a465"
+    },
+    "dataList[id=smalltalk_10703_5].desc": {
+      "pl": "Rozmowa po synchronizacji 2",
+      "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
+      "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10703_5].dlg": {
+      "pl": "Ten twój zegarowy łeb chyba się do czegoś nada. Nie chcesz dołączyć do Zespołu Królików i pokicać ze mną?",
+      "kr_sha256": "ce6ea0c06aa661e815767760ce45b2b9082e67057ccaa7d84e13269c0e99845e",
+      "en_sha256": "f3c89c0f5891d99f36f2f6373d39e85187e42c3839d86d786508d852b169849e"
+    }
+  }
+}

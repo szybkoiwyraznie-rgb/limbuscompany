@@ -1,0 +1,420 @@
+16311 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+The Manager would like to know if you are the sole survivor.
+####
+16312 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+Oh yes, because I've chosen my buyer. And have had much to discuss with the sunshine, too.
+####
+16313 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+She has very high hopes for you, dear strangers.
+####
+16314 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+"She"... as in the sunshine? Are you talking about Miss Carmen?
+####
+16315 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+An expensive handbag, but it is empty inside.
+####
+16316 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+The worth of a bag does not determine the value of what lies within, it seems.
+####
+16317 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+<Renée...>
+####
+16318 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+... What the sunshine whispered to me was entirely congruent to what I wanted, Manager.
+####
+16319 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+<Then... what makes it so irritating?>
+####
+16320 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+Meursault fell silent, sinking deeper into thought as if he could no longer bring himself to continue.
+####
+16321 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+Almost as though something had frightened him.
+####
+16322 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+Are you heading to 5F?
+####
+16323 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+Yes. We need to climb higher.
+####
+16324 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+5F... is where the Rouges have made themselves at home. That's where they are devouring the department store... bit by bit.
+####
+16325 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+I do hope you'll make it past them... and find your way to the higher floors.
+####
+16326 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+Ah... you've already made it this far.
+####
+16327 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+It seems it won't be long before we can enjoy a little sunbathing.
+####
+16328 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+<Carmen—I mean, the sunshine... what exactly does it want?>
+####
+16329 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+We wish to know... what the sunshine wants.
+####
+16330 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+What a strange thing to ask. The sunshine... only wants what <i>we</i> want.
+####
+16331 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+Even when the sunlight disagrees with us, so long as our wish, our emotion is sincere... it comes to want what we want.
+####
+16332 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+<If that's the case, Meursault...>
+####
+16333 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+Meursault had said that the sunshine was chatty. Irritatingly so.
+####
+16334 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+Usually, those are the sort of words people use when something doesn't sit right with what they think...
+####
+16335 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+Soon, we will all return to our homes—save for the Crimson God.
+####
+16336 | RPGSystem/rpg-loc-dialogue-floor-4-c2.json
+We owe everything to you, strangers.
+####
+16337 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#515aee>Here... Kindness and valor will shine...</color>
+####
+16338 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Very well, young Hong Lu! Thou hast bestowed upon me a relaxation technique most wondrous indeed.
+####
+16339 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<... <i>What</i> relaxation technique?>
+####
+16340 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Still, I'm glad it was at least a well-appointed restroom.
+####
+16341 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Even though the ethereally mysterious lady never spoke to the rest of us the whole time.
+####
+16342 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Verily! 'Twas quite admirable, her reticence! I, for one, could never have contained myself...
+####
+16343 | RPGSystem/rpg-loc-dialogue-floor-4.json
+To hold back the words that yearn to be spoken, to still the body that desires to fidget, is to invite a horrible itchiness to plague the pits of my belly and the tips of my toes!
+####
+16344 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Fuhu, I've just the cure for that. When you need to stay still, just close your eyes and... think of something you really like. You'll feel your breathing slow down as your mind finds peace.
+####
+16345 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Close my eyes and... think of something I really like...
+####
+16346 | RPGSystem/rpg-loc-dialogue-floor-4.json
+...! The Grass Maiden! I conjure in my mind the Grass Maiden's newest ultimate move...!
+####
+16347 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Ah, how graceful she is! How fiercely beautiful the roundhouse kick pirouettes...! Ooh... should fortune permit, I shall demonstrate a recreation of her magnificence before ye!
+####
+16348 | RPGSystem/rpg-loc-dialogue-floor-4.json
+And so you will, once we get back to the restroom. Fuhu...
+####
+16349 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Do you like it? Rocinante must be happy to find so many friends here.
+####
+16350 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Alas! Harbor no fear, dearest Rocinante... For I am not so vain a horsemaster that I would abandon a loyal steed such as thee for the first new mount that seizeth mine eye.
+####
+16351 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Nay, not at all... I would never...
+####
+16352 | RPGSystem/rpg-loc-dialogue-floor-4.json
+So this is how emancipating it feels, to be... deprived of legs...
+####
+16353 | RPGSystem/rpg-loc-dialogue-floor-4.json
+I have indeed failed you, honorable One-leg. I couldn't carry out that simple duty on account of my stupidity and idleness.
+####
+16354 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Verily, I must wonder: how <i>doth</i> such rumor spread, when travel betwixt each floor is restricted for most inhabitants of the Grand Magasin?
+####
+16355 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Little birds aren't bound by height, it seems.
+####
+16356 | RPGSystem/rpg-loc-dialogue-floor-4.json
+... Then the rumor was true.
+####
+16357 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Even if we collapse, we will never again awaken on B1 as we always did...
+####
+16358 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Each time I woke anew on B1, I endured in the hope that this life—this one—might be the one where I am granted the honor of joining the One-legs.
+####
+16359 | RPGSystem/rpg-loc-dialogue-floor-4.json
+But there's no "next time" anymore... is there?
+####
+16360 | RPGSystem/rpg-loc-dialogue-floor-4.json
+If there is no next time... I'll never brave losing my legs. Not without the ability to reawaken and start over from the first floor.
+####
+16361 | RPGSystem/rpg-loc-dialogue-floor-4.json
+I will remain arrested by these appendages. A wretched, worthless Four-legs, left to crawl through the Grand Magasin for all eternity.
+####
+16362 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Pray, do not demean thyself so! Whether thy legs number four or one, what concern is it to thee? 'Tis of no import—
+####
+16363 | RPGSystem/rpg-loc-dialogue-floor-4.json
+You'd never understand... You're not the one stuck forever in the Footwear Hall.
+####
+16364 | RPGSystem/rpg-loc-dialogue-floor-4.json
+In the sartorial arts, a shoe is an article of clothing wrought to meet the ground and spare the body from the impurities of dirt. The fewer the feet that touch the ground, the nobler the being—and the more exalted the purpose of the lone shoe.
+####
+16365 | RPGSystem/rpg-loc-dialogue-floor-4.json
+I've a request. If you will grant me that mercy.
+####
+16366 | RPGSystem/rpg-loc-dialogue-floor-4.json
+I am wretched and worthless... And now... only one way remains... by which I may cease to be a Four-legs.
+####
+16367 | RPGSystem/rpg-loc-dialogue-floor-4.json
+You can collapse me, can't you? You're all strong and prestigious enough to move between floors.
+####
+16368 | RPGSystem/rpg-loc-dialogue-floor-4.json
+When you do... cut off my legs... These useless... hideous legs...
+####
+16369 | RPGSystem/rpg-loc-dialogue-floor-4.json
+... Thine wish is to be free of all four appendages?
+####
+16370 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Yes. All of my legs.
+####
+16371 | RPGSystem/rpg-loc-dialogue-floor-4.json
+But—
+####
+16372 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Instead of waiting to hear our reply, the Four-legs lunged at us... with an approximation of a contented smile on his face.
+####
+16373 | RPGSystem/rpg-loc-dialogue-floor-4.json
+—and once we have become worthy, the shoes shall transfigure us.
+####
+16374 | RPGSystem/rpg-loc-dialogue-floor-4.json
+You must all be quite new to this floor, if you're still asking questions like that.
+####
+16375 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>No matter how much they'd lost, no matter how far they'd fallen, the inhabitants of the Grand Magasin could always begin anew from rock bottom.</color>
+####
+16376 | RPGSystem/rpg-loc-dialogue-floor-4.json
+I do not recall asking for your help.
+####
+16377 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>The... vacancy left behind by your mother changed the Grand Magasin in more ways than one.</color>
+####
+16378 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>One, the fractures that appeared on its walls. It plunged the Grand Magasin and its inhabitants into chaos and confusion.</color>
+####
+16379 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>So, we procured this "Golden Bough" and planted it in the very same seat where she used to work. A stopgap, if you will. The position of a Giant that shoulders Sisyphe's weight requires a very particular set of specifications, and we didn't know when the next candidate would appear.</color>
+####
+16380 | RPGSystem/rpg-loc-dialogue-floor-4.json
+The Golden Bough...!
+####
+16381 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<She must be talking about the events that occurred outside the Grand Magasin.>
+####
+16382 | RPGSystem/rpg-loc-dialogue-floor-4.json
+And that's what caused the so-called "Golden Resin" to appear and fill the fractures...
+####
+16383 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>Correct.</color>
+####
+16384 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>Some called that mending gold a "hide," while it was "resin" to others. Regardless of the disagreements over its proper denomination, however, the Voice began speaking to everyone from within its golden light.</color>
+####
+16385 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>Ever since that whisper filled this place... the Noirs succumbed to fear, while the Rouges began sniffing out opportunity.</color>
+####
+16386 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>Equal opportunity for everyone, no matter how lowly their status is, or how badly they'd failed.</color>
+####
+16387 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>Two...</color>
+####
+16388 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>Death became final. Those who died in the Grand Magasin Sisyphe could no longer come back to life.</color>
+####
+16389 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>This puts N Corp. in a rather unenviable position, as the irreversibility of death means that their stock of raw ingredients for Canned Experience production will inevitably run out unless they're replenished "manually."</color>
+####
+16390 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>Which is exactly what they've been doing by passing the Sisyphe Penalty with ever greater frequency.</color>
+####
+16391 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>Meanwhile, we three remaining Giants are forced to strain ourselves all the harder to keep this place aloft.</color>
+####
+16392 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>And maybe that's where you can come in, ma puce. You have just the required set of skills to fill your mother's vacancy, don't you?</color>
+####
+16393 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>I've always wondered why you never bothered to tell them that right off the bat. You've always known that you have what it takes to become a Giant.</color>
+####
+16394 | RPGSystem/rpg-loc-dialogue-floor-4.json
+... There was no reason to tell them that. My aptitude for the position had no bearing on the fact that I did kill Mother.
+####
+16395 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>... Not anymore, though.</color>
+####
+16396 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>And that's all thanks to you, Meursault.</color>
+####
+16397 | RPGSystem/rpg-loc-dialogue-floor-4.json
+You are blaming me for my mother's death.
+####
+16398 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>Of course I am. Who else would I blame but her murderer?</color>
+####
+16399 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>We Giants each play an indispensable role as the pillars that uphold Sisyphe. And your mother was one of us.</color>
+####
+16400 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>I don't suppose this warrants repeating, ma puce, but N Corp. was determined to give you the Sisyphe Penalty right away. You <i>do</i> know the lengths I went to stop that... don't you?</color>
+####
+16401 | RPGSystem/rpg-loc-dialogue-floor-4.json
+I do. I remember everything.
+####
+16402 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>But did you thank me? No. You don't seem all that grateful now, either.</color>
+####
+16403 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>Well, in light of what has happened since then, you might want to reconsider that stance.</color>
+####
+16404 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<color=#ebcaa2>Unless you're starting to find life in the Grand Magasin increasingly attractive, that is.</color>
+####
+16405 | RPGSystem/rpg-loc-dialogue-floor-4.json
+With that, Jeanne fell silent once again.
+####
+16406 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Hoh... Would not the liberation of incarcerated N Corp. residents be within reach, then?! 'Twould be a most fortuitous outcome!
+####
+16407 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Let's... get ourselves out of the Grand Magasin first, <i>then</i> think about the consequences.>
+####
+16408 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Now that we know for sure that the Golden Bough isn't inside the Grand Magasin, we can leave this place, pluck it out, and find out.>
+####
+16409 | RPGSystem/rpg-loc-dialogue-floor-4.json
+And you—insolent strangers. You dare flout the rules of this domain with such impunity?
+####
+16410 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<This is somehow becoming our fault...>
+####
+16411 | RPGSystem/rpg-loc-dialogue-floor-4.json
+I have no shoes to sell to strangers such as yourselves. Nor do I recall ever permitting your presence in this hall.
+####
+16412 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Refuse to remove yourselves from the premises, and... I will displace you all <i>personally</i>.
+####
+16413 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<I don't like where this is going... Let's show her the Authenticity Certificate we received downstairs before things get out of control.>
+####
+16414 | RPGSystem/rpg-loc-dialogue-floor-4.json
+The Noirs on the third floor gave us this.
+####
+16415 | RPGSystem/rpg-loc-dialogue-floor-4.json
+... Le Noir Authenticity Certificate...
+####
+16416 | RPGSystem/rpg-loc-dialogue-floor-4.json
+See, we had this policy of turning every Rouge we encountered into an insole. Their avarice makes them exceptionally tough—few materials provide a shoe with stronger padding, you see.
+####
+16417 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Every time we caught one of them, they had the same thing to say to us.
+####
+16418 | RPGSystem/rpg-loc-dialogue-floor-4.json
+That a new Voice shall soon come to whisper in their ears, and that its first utterance would usher in an age of ruin eternal.
+####
+16419 | RPGSystem/rpg-loc-dialogue-floor-4.json
+We never took them seriously, of course, but what you have recounted lends some merit to their words. After all, they've lost their guiding Voice—cornered animals will stoop to anything, you know.
+####
+16420 | RPGSystem/rpg-loc-dialogue-floor-4.json
+The present conundrum is, however... that we do not know where in the Grand Magasin they could be scheming.
+####
+16421 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Wait, I've only made a brief stop there, but when we visited the second floor...>
+####
+16422 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<... they said they were undergoing... "renovations." And there were bodies of Le Noir employees behind them.>
+####
+16423 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Yes, there was indeed a massacre underway on the second floor.
+####
+16424 | RPGSystem/rpg-loc-dialogue-floor-4.json
+That's where the Luxury Hall is located. So they've made a nest of that place, did they? All in service of their preposterous plan of birthing a new Voice...
+####
+16425 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Two-legs. Would you say that you are allies of Le Noir?
+####
+16426 | RPGSystem/rpg-loc-dialogue-floor-4.json
+... As a One-leg, I normally don't deal with customers of your... bipedal standing. But it is true that no average Two-legs carries an Authenticity Certificate as you do...
+####
+16427 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<That's... how it turned out, I guess?>
+####
+16428 | RPGSystem/rpg-loc-dialogue-floor-4.json
+They're saying "yes"~
+####
+16429 | RPGSystem/rpg-loc-dialogue-floor-4.json
+You're all able to move between floors without obstruction... strangers such as yourselves should make for perfect messengers for us Noirs.
+####
+16430 | RPGSystem/rpg-loc-dialogue-floor-4.json
+... Very well, then. We'll let you purchase shoes from our shop.
+####
+16431 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Under one condition, however.
+####
+16432 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Should you come across any information that may be of assistance to the Noirs, you come to us right away.
+####
+16433 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Pray, what sort of intelligence wouldst thou deem to be of assistance?
+####
+16434 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Let me give you some pointers, though it may be but an old tale from quite a few seasons ago. The Kakis who make their home in the Furniture Hall stole a few items from us Noirs.
+####
+16435 | RPGSystem/rpg-loc-dialogue-floor-4.json
+We didn't bother pursuing them, as those items had already passed out of fashion by then. However... among the items they thieved was an artifact said to be a most precious weapon—it's said that all fabric is as delicate as gauze before its might.
+####
+16436 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Ooh, a legendary artifact the likes of which are heard only from tales of heroics...
+####
+16437 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Very well, I'll make an exception just this once.
+####
+16438 | RPGSystem/rpg-loc-dialogue-floor-4.json
+If such a weapon does exist, I'm sure it will be of great assistance to us in our war against the Rouges. The fabric used to create the Rouges' clothes—made from an unholy amalgamation of the Golden Resin and all kinds of hedonistic desires—is rather difficult for us to tear apart.
+####
+16439 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<Okay, then. Let's hand it over... if we ever do come across it.>
+####
+16440 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<With that done, why don't we look around for more stuff on this floor?>
+####
+16441 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<First, let's explain what happened on the third floor.>
+####
+16442 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Meursault brought the One-leg up to speed with the events of the third floor.
+####
+16443 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Ooho... What a thrilling adventure thou hast had, Manager Esquire!
+####
+16444 | RPGSystem/rpg-loc-dialogue-floor-4.json
+The Rouges, bereft of their Voice, hmm?
+####
+16445 | RPGSystem/rpg-loc-dialogue-floor-4.json
+I doubted that rumor at first, but... this may as well be a confirmation.
+####
+16446 | RPGSystem/rpg-loc-dialogue-floor-4.json
+No wonder they've been sneaking between the floors. They're clearly scheming something untoward... Everything clicks.
+####
+16447 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Scheming?
+####
+16448 | RPGSystem/rpg-loc-dialogue-floor-4.json
+<This hall is especially quiet....>
+####
+16449 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Verily, 'tis a hall most spacious yet tranquil!
+####
+16450 | RPGSystem/rpg-loc-dialogue-floor-4.json
+Yes, like most furniture and home decor shops.
+####

@@ -1,0 +1,430 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<style=\"den\">Może to było wtedy</style>",
+      "kr_sha256": "c1131e2849c38660ca4826ec94050a8c9587864aa0084ee1308719cec0708699",
+      "en_sha256": "ca59e80e7da4700499edc99ae3545487ba5e7a4d1ec9ecd8ad6e9bff09f82147",
+      "origin": "ai"
+    },
+    "dataList[id=10].content": {
+      "pl": "<style=\"den\"><size=20>Studnia</size></style>",
+      "kr_sha256": "966eb8ce0b73a954d0994fe7b37ead2a3682ec156ccb7fd425479a64e1013a6c",
+      "en_sha256": "bbd5eba067e4b34707e60a2bd9060b3f2e9ffdc2864c1435189e66863793d281",
+      "origin": "ai"
+    },
+    "dataList[id=11].content": {
+      "pl": "<style=\"den\"><size=20>Kamień</size></style>",
+      "kr_sha256": "fb221485b4831f55d16d585dcfd6cc9039bb9e31c3555f3e260481b402eb5254",
+      "en_sha256": "25fe8d27f094f5f5e358517accac94b5aab7ab9d4284c72931c4a13a759ddb29",
+      "origin": "ai"
+    },
+    "dataList[id=12].content": {
+      "pl": "<style=\"den\">Mnożąca się <size=20>żądza</size></style>",
+      "kr_sha256": "6481624596ddecc384491be5c868ef15d80c61abcc0f1a0190d2a47917b75a39",
+      "en_sha256": "9bc289da6e9c89541c3918752715df724046040234ac9d0e112b7836bebbd038",
+      "origin": "ai"
+    },
+    "dataList[id=13].content": {
+      "pl": "<style=\"den\">Owoc</style>",
+      "kr_sha256": "ce9a0c1db41ce15df3fd37adabd632469a1c05d93a98a9765199b4b247584f50",
+      "en_sha256": "222f794873794ab1512776e77966106b267277af6ae3dd09192aa88e364ff1df",
+      "origin": "ai"
+    },
+    "dataList[id=14].content": {
+      "pl": "<style=\"den\"><size=20>Grzech</size></style>",
+      "kr_sha256": "8a69016d2cc964f020bf3d7bb2940748ed8538754469cb63521cd90dee0f8baf",
+      "en_sha256": "7bde448e5071ae5215ee154e26aa7f4ba052002daffa5201d567f6694d5a5a0f",
+      "origin": "ai"
+    },
+    "dataList[id=15].content": {
+      "pl": "<style=\"den\">Święta matka</style>",
+      "kr_sha256": "db92c3d1a8c2f8beda1e477980dd30008332e351592f7de327fa46b9480dcf80",
+      "en_sha256": "c3958cab9c78c1844d6abadb917a4d88f5b596490c9371fd38c5cf94bc82ea6f",
+      "origin": "ai"
+    },
+    "dataList[id=16].content": {
+      "pl": "<style=\"den\">Jestem zakażona, <size=20>jestem zakażona</size></style>",
+      "kr_sha256": "02adedc96237289105d628306dcd373b9637bca795a02725ce15735d1b4746f0",
+      "en_sha256": "677f50cc9fbf8b805bd4c012743091580a9c50433ad750a4e82fee600fee571b",
+      "origin": "ai"
+    },
+    "dataList[id=17].content": {
+      "pl": "<style=\"den\">Najechałeś i <size=20>stworzyłeś mnie na nowo</size></style>",
+      "kr_sha256": "952d4cf04c54424e55b2bee193fe97bbd665c9fe32d913df28ecdd4704d75087",
+      "en_sha256": "69365fcf5fc97f82affdd61d5f603b3bf1dc0706e9281a0d6defd3071baa79ce",
+      "origin": "ai"
+    },
+    "dataList[id=18].content": {
+      "pl": "<style=\"den\">Przekroczywszy moje <size=20>ciało</size></style>",
+      "kr_sha256": "75c107c388698477f618ed328d5f4b28b573e3fb668956077ce5049e462a6941",
+      "en_sha256": "463f3a22135a2a3d4a044beeaa2bb363e156d459fb33ec0a7bf85e38063db734",
+      "origin": "ai"
+    },
+    "dataList[id=19].content": {
+      "pl": "<style=\"den\">Znalazłszy <size=20>słoneczne</size> miejsce</style>",
+      "kr_sha256": "63a586fb02428e4e349cbb2a70d9b518b8f0c8017847eaed85e9b2b748e6e8cd",
+      "en_sha256": "a7b74772bc8935acfb52a4591a6e437075cba82e84b88ce45a7abd6123ae5bd5",
+      "origin": "ai"
+    },
+    "dataList[id=1].content": {
+      "pl": "<style=\"den\">Wybrałam trwać w upadku</style>",
+      "kr_sha256": "64e5cad07d2b5d16ddab2b16d6f132a836a803c83793dbc95a856904f95c3619",
+      "en_sha256": "d8630c082ccc4c4adea2a210d22f8cfe18345968f0f3353c234f916b51e42a0b",
+      "origin": "ai"
+    },
+    "dataList[id=20].content": {
+      "pl": "<style=\"den\">Zwinięta w <size=20>kulkę</size></style>",
+      "kr_sha256": "ac66105aef444ad07aa94fc0c9748553adfaf5990245d35fdb4f557ca1ee6134",
+      "en_sha256": "8eb3ba9a5d9f34977b0ff135dedab2ad99989d031734870affc9cf7c6ecb82af",
+      "origin": "ai"
+    },
+    "dataList[id=21].content": {
+      "pl": "<style=\"den\">Prząc <size=20>jedwab</size></style>",
+      "kr_sha256": "44ff0808241aed2aa1d21692593cfd48464b0dfd3ea0d373252e27bc19fe597d",
+      "en_sha256": "11f5750f2c411a0b5fdaee98a49fba4ef24efbb79b09b54443292e97cae5d7e3",
+      "origin": "ai"
+    },
+    "dataList[id=22].content": {
+      "pl": "<style=\"den\">Od mojej <size=20>głowy</size> do <size=20>stóp</size></style>",
+      "kr_sha256": "f0b5141ab2c51e83364604d4c3c1e02cfd9729c3d559005c598cd0255623a447",
+      "en_sha256": "acd2550b4969d0773cbfa0241a9cd7db48fc2e431943e2283ad09194b975c87b",
+      "origin": "ai"
+    },
+    "dataList[id=23].content": {
+      "pl": "<style=\"den\">W ciepłym <size=20>kokonie</size>, śniłam, <size=20>by być</size> taką jak <size=20>ty</size></style>",
+      "kr_sha256": "7685fe9f0f4f8b9a4f4b92c2d56204977606ccdff913897aa79355e8b25640ba",
+      "en_sha256": "296f523e8df56be19bbe3b1adf1924e9b97abd59790350323bb9bca9e9d48d65",
+      "origin": "ai"
+    },
+    "dataList[id=24].content": {
+      "pl": "<style=\"den\">Choć wiem, że cofnąć się nie da</style>",
+      "kr_sha256": "3aa6f471751d4fd0621b348406dbecc274c38a0f4aefdf6a788482f14733af87",
+      "en_sha256": "415c548e282f60b63cd0901c39a912f304ab0c3cfec203f237c8f09523952cee",
+      "origin": "ai"
+    },
+    "dataList[id=25].content": {
+      "pl": "<style=\"den\">Co mi jeszcze pozostało do stracenia?</style>",
+      "kr_sha256": "eda7823591f992b053a7c93a951c95220ea7dfc38a02a1c5bc4e7b2ffa6dfd07",
+      "en_sha256": "afa9a031161ce5bb30f10600cec05a4ca50b4006177677fba8a4f8c7d05fc59e",
+      "origin": "ai"
+    },
+    "dataList[id=26].content": {
+      "pl": "<style=\"den\"><size=20>Rozpad</size></style>",
+      "kr_sha256": "0854f2c04151857ce64acac8c685093576327675d833d5aa0a2997fa127f8127",
+      "en_sha256": "c4d1e8cd8da11209368930818d9cfa889131caf5c5a0a4fe46c8bd1338ec5bbb",
+      "origin": "ai"
+    },
+    "dataList[id=27].content": {
+      "pl": "<style=\"den\"><size=20>Niebo</size></style>",
+      "kr_sha256": "1bc1d94ee7f3bee520901f9d8d7df8dee1a3f1ca7f07533ea2f251a3bbfa9cf6",
+      "en_sha256": "9f097a764a222039bcd9dc0e76d05dc7c711d43f7f9070fa106f099f2e02f98a",
+      "origin": "ai"
+    },
+    "dataList[id=28].content": {
+      "pl": "<style=\"den\"><size=20>Ziemia</size></style>",
+      "kr_sha256": "5bbc378289caf12118f237cd652c4692bccc131f1875fa83359e35c11f51a735",
+      "en_sha256": "cfc7faa47658ce8fae244c7cbf9c2dc0c99c829434345a13cbc6915a73bc2dfa",
+      "origin": "ai"
+    },
+    "dataList[id=29].content": {
+      "pl": "<style=\"den\">Wpadłam w <size=20>szczelinę</size></style>",
+      "kr_sha256": "485c1eaa5e7b63bc77016930665d4bd91304b44362f0c2ce3e109034358f27f6",
+      "en_sha256": "1a66d9de84507ad4480d2880093efe74976d7950b5219dccf0d2cffe378f56cd",
+      "origin": "ai"
+    },
+    "dataList[id=2].content": {
+      "pl": "<style=\"den\"><size=20>Światła</size></style>",
+      "kr_sha256": "91804d9270b33b527022a2065863468c9a0a69d224e35e34060e3ebc0233f244",
+      "en_sha256": "5254f72682fb7649331144fa24a5887a1a9183b3f1ce037ca992a988d115180b",
+      "origin": "ai"
+    },
+    "dataList[id=30].content": {
+      "pl": "<style=\"den\"><size=20>Narodziny</size></style>",
+      "kr_sha256": "3887aa8c8d6ed7c840a1e0573289ee7304ef52b86642434bcd323b6d68dda78a",
+      "en_sha256": "58c4c20bda0eaa7e735d690c0e1100962ae0a473581c38485c13b8d835a4bd03",
+      "origin": "ai"
+    },
+    "dataList[id=31].content": {
+      "pl": "<style=\"den\"><size=20>Jajo</size></style>",
+      "kr_sha256": "3dcd06496f78877b5564a5ed22d9428b60733f88f63be4f619f662f71deffa17",
+      "en_sha256": "e0f567c1b1846a3c4c905832205f12bae95e8f25b9749308faa336768e9b4784",
+      "origin": "ai"
+    },
+    "dataList[id=32].content": {
+      "pl": "<style=\"den\">Świeżo rozerwana <size=20>błona</size></style>",
+      "kr_sha256": "2836d0cc0290b8a3d2fd50ccdd435656232f3e05928c25ffeeac12b36557f652",
+      "en_sha256": "064462eb0e2ba9891feda9a221441b6088ccc4ce16f0f6357bf644cafa78f2e4",
+      "origin": "ai"
+    },
+    "dataList[id=33].content": {
+      "pl": "<style=\"den\"><size=20>Komórka</size></style>",
+      "kr_sha256": "3f378bffb3c257082117161ecc0fd658372c08d87cf856a588db774cd93411a1",
+      "en_sha256": "172e4dba220a85d07a82ea21a0366a7bbc2b5b801889184cafba90ca75879ea5",
+      "origin": "ai"
+    },
+    "dataList[id=34].content": {
+      "pl": "<style=\"den\"><size=20>Zgnilizna</size></style>",
+      "kr_sha256": "66fb241bf6c84cdee33b81d7940a8ffa14a87463fee7ebff75d1b9d305901779",
+      "en_sha256": "d37de762c5a33b795b4e0c5353f3a4083a70a357e2e100d9391ab3e1f16dc8b7",
+      "origin": "ai"
+    },
+    "dataList[id=35].content": {
+      "pl": "<style=\"den\">Twarz powracająca do <size=20>popiołu</size></style>",
+      "kr_sha256": "dba923699fa0a297c2132c3b1744c5c1f7ca7ce3c74f82c81027f38871b4b5f9",
+      "en_sha256": "5ec030194fb3c64ea3250ed698b12b3ca3572a0d121306d0078c84b7498592c3",
+      "origin": "ai"
+    },
+    "dataList[id=36].content": {
+      "pl": "<style=\"den\"><size=20>Sztuka</size></style>",
+      "kr_sha256": "9b911e18274871f19450b26f0f0a7dd78c5be3bfe954e0c05bea169a866e9176",
+      "en_sha256": "0cca42a64b56a75d34e8e1df8325752fae09d8a0b3758db63c636495b65609ac",
+      "origin": "ai"
+    },
+    "dataList[id=37].content": {
+      "pl": "<style=\"den\"><size=20>Rana</size></style>",
+      "kr_sha256": "f059907124b635169a50dbe1364e9bc9ae5d651fbbc3d95f64aae73f9b8eb8c1",
+      "en_sha256": "ece48a8f3eea42fb4b7112035b27fb85c415479aa4646ec1d378503368a521b9",
+      "origin": "ai"
+    },
+    "dataList[id=38].content": {
+      "pl": "<style=\"den\">Świadome <size=20>płótno</size></style>",
+      "kr_sha256": "c3821a7fd64a42705e3e768b8a76bf07035ceefc9eb509842c1ee793cc2fb598",
+      "en_sha256": "f1311d6fe80c0b847c60471b9dfedfded445f4d14113b39b5253a6fbb4a0bb3d",
+      "origin": "ai"
+    },
+    "dataList[id=39].content": {
+      "pl": "<style=\"den\">Rozbijając rozbijając rozbijając skorupę</style>",
+      "kr_sha256": "5572f31ef01417a05ab2c8ff41a1ffbb94fe1c760019bbdbc1be72322eda23d5",
+      "en_sha256": "4bfd66d18bdce964c92c0664df6c1ea409cc7e7b630b9e3eb69a716b6c224568",
+      "origin": "ai"
+    },
+    "dataList[id=3].content": {
+      "pl": "<style=\"den\"><size=20>Gwiazda</size></style>",
+      "kr_sha256": "fc2cc73da9893afee1c6f50645f16313821442231b4e941b5f880a872e102af2",
+      "en_sha256": "bc2e021d8819a3c8c0d73837f72aa14983edf8f6af5993140861a5f73d40284c",
+      "origin": "ai"
+    },
+    "dataList[id=40].content": {
+      "pl": "<style=\"den\">Wybij się, oh, rozbij ją teraz</style>",
+      "kr_sha256": "4c8e8a924860a28f2f1b92438f2afeecb840b24414c3d03d39bc743328d3e5ae",
+      "en_sha256": "893073da7201b0c4b3daaf8295e5b12a9d274bcfbd5e6077b5818ea6dc3ebc11",
+      "origin": "ai"
+    },
+    "dataList[id=41].content": {
+      "pl": "<style=\"den\">Pokaż jak, pokaż jak</style>",
+      "kr_sha256": "0d232e973319bfb015e1452706e546df6d2c61b359cd0c3720bb4cef7f92de89",
+      "en_sha256": "6d79d07cb2d9dfc415b645f0d61bc6c26de8e34e3a0a268990dd26ada728b53a",
+      "origin": "ai"
+    },
+    "dataList[id=42].content": {
+      "pl": "<style=\"den\">Posłuchaj, moje połamane dziecko</style>",
+      "kr_sha256": "8476a73ae95235b2f47e6da66261b6becb30e96f343e3bee32f66b9c13370983",
+      "en_sha256": "e7a63e416fec8803cd57577c8c3d2f67c7b7601dcbd72a84b65e56ca1d2da811",
+      "origin": "ai"
+    },
+    "dataList[id=43].content": {
+      "pl": "<style=\"den\">Opłakujmy</style>",
+      "kr_sha256": "6f36c307f82742e03a4ca90d0c94b055ae8ecf3313e3d279f51cea0324b70e9e",
+      "en_sha256": "056bba362c23ba558edeb6140e86026906c12046f6533ac5d68b826ecb2049e0",
+      "origin": "ai"
+    },
+    "dataList[id=44].content": {
+      "pl": "<style=\"den\">Opłakujmy</style>",
+      "kr_sha256": "c45c69c8e77f75b9e4054a0e52fb3b7caf97986da480461f809892710b2b92fb",
+      "en_sha256": "056bba362c23ba558edeb6140e86026906c12046f6533ac5d68b826ecb2049e0",
+      "origin": "ai"
+    },
+    "dataList[id=45].content": {
+      "pl": "<style=\"den\"><size=20>Życie</size>, <size=20>śmierć</size>, <size=20>dobre</size>, <size=20>złe</size></style>",
+      "kr_sha256": "0edde7812da69e5830dae78138924f79c76cb13a816cf665adabeb93de6006c1",
+      "en_sha256": "4afb2b2e9731f713a47d78cde77833fa803fc407ce68b19d0dce1ffeae4d8b32",
+      "origin": "ai"
+    },
+    "dataList[id=46].content": {
+      "pl": "<style=\"den\">Nieskończoną <size=20>klątwę</size>, którą rzucamy</style>",
+      "kr_sha256": "2d0246941ad16d3d53ce39d48126b805b2a51310d65a683affe2a38bde865468",
+      "en_sha256": "cb7e71063ab976d54b842431abd2b184f9e485498ba9bd91062e1bcef29acfaa",
+      "origin": "ai"
+    },
+    "dataList[id=47].content": {
+      "pl": "<style=\"den\"><size=20>Kontroluj</size>, kontroluj, <size=20>kontroluj</size>, wypuść</style>",
+      "kr_sha256": "1dd6f678e9e1466f25c01611ad3a2a2f2808abf1c50f0f0879119b6071186116",
+      "en_sha256": "bc6cdea201933d910a16fa7f1b59d1a74da595f14caa13ff710fcd4d1d745d23",
+      "origin": "ai"
+    },
+    "dataList[id=48].content": {
+      "pl": "<style=\"den\">Kontroluj, <size=20>zdradź</size>, kontroluj, <size=20>puść</size></style>",
+      "kr_sha256": "0664475c6cc92064b40225136ad8ab3260e7c407f72338b0d61e195cf26997b0",
+      "en_sha256": "343c73c8a23752ade15455c224f5331ad803f9cf657803261df2be30d093a426",
+      "origin": "ai"
+    },
+    "dataList[id=49].content": {
+      "pl": "<style=\"den\"><size=20>Ukryj, Odsłoń, Nierzeczywiste, Ponadrealne</size></style>",
+      "kr_sha256": "58c9b58f34ca621b6070989d90c7b3aae9c88c043f063535066e0bef76ad36c4",
+      "en_sha256": "9278f5dbc501d2abdc3840f2c1da7cb27817b74ad150aa05582250c71c9f7fa4",
+      "origin": "ai"
+    },
+    "dataList[id=4].content": {
+      "pl": "<style=\"den\"><size=20>Głos</size></style>",
+      "kr_sha256": "61cbdc8fa0cc51cb8b2e0663f217c4b986d97debbf0f026c2ea9fb26535f684c",
+      "en_sha256": "e89d3b662fd03240af4e0962050e3a811267bb46ca2e9368df773ff2b331824c",
+      "origin": "ai"
+    },
+    "dataList[id=50].content": {
+      "pl": "<style=\"den\"><size=20>Przyzwij, Przywołaj, Rozkoduj, Przeładuj</size></style>",
+      "kr_sha256": "da3df7c93c968e54dc13df3e8be1539ffe5cd91307543caea82befcacd3b8d04",
+      "en_sha256": "5d5c7503c79c7a9455d11fc53c8ba6ac98db7294c16d58b00d4bbe6dabe2f280",
+      "origin": "ai"
+    },
+    "dataList[id=51].content": {
+      "pl": "<style=\"den\">Opłakujmy</style>",
+      "kr_sha256": "6f36c307f82742e03a4ca90d0c94b055ae8ecf3313e3d279f51cea0324b70e9e",
+      "en_sha256": "056bba362c23ba558edeb6140e86026906c12046f6533ac5d68b826ecb2049e0",
+      "origin": "ai"
+    },
+    "dataList[id=52].content": {
+      "pl": "<style=\"den\"><size=20>Opłakujmy</size></style>",
+      "kr_sha256": "0d8fc0452b88b863035ded8d2d7876a9b66546ec564233279a9914a8dab78e76",
+      "en_sha256": "a2304fea19f35b7e40e411077a3c20dc0a62e342930377f6497f099767035239",
+      "origin": "ai"
+    },
+    "dataList[id=53].content": {
+      "pl": "<style=\"den\"><size=20>Przeszłość</size>, której dano żyć tylko w niedokończonej <size=20>świętej ziemi</size></style>",
+      "kr_sha256": "72b6315a2f8e5bdecd2f2511e457b481a34b0d2b14e2cbb41d58e78e8b98582b",
+      "en_sha256": "a97058882f38b57ad56f44408cbe37232195f5b79b66a8c038585728c0da4114",
+      "origin": "ai"
+    },
+    "dataList[id=54].content": {
+      "pl": "<style=\"den\">Niebiańska</style>",
+      "kr_sha256": "d4b218d5beeb1bf681466b1d52ca8a3f7f06b852ae1ea35563577640f3a6a1e2",
+      "en_sha256": "281e21f951f6b4e2cdc58d3074ef5dae82caef47b115940afd2406d89e99684d",
+      "origin": "ai"
+    },
+    "dataList[id=55].content": {
+      "pl": "<style=\"den\">Ayiah</style>",
+      "kr_sha256": "e85750f2344d0197e657e59b8ead97f3888df00c870e6643ac092c24d6e2f1ed",
+      "en_sha256": "39f64de9151e14d509dd5d764b848b33cfdd8c0d86edebf252bc95ff9d214242",
+      "origin": "ai"
+    },
+    "dataList[id=56].content": {
+      "pl": "<style=\"den\">Jesteśmy astralne</style>",
+      "kr_sha256": "dba102c347849dbd5575869a1d9fbf776f72cc5d9db9619fa2aeb01190e845a4",
+      "en_sha256": "f16b81a1996d8892aab808ca01aea5137d6fe20215632e82a527b01d7203ae84",
+      "origin": "ai"
+    },
+    "dataList[id=57].content": {
+      "pl": "<style=\"den\">Ayiou</style>",
+      "kr_sha256": "bab9b677342263c4049db7c4f09cf44727e177608f5f2c30bcf98ddb735a50b4",
+      "en_sha256": "71662086fb50c0ea9e1c6b60eb94bb68396518fad891629bbe8a6e40a6959519",
+      "origin": "ai"
+    },
+    "dataList[id=58].content": {
+      "pl": "<style=\"den\">Odrodziłam się</style>",
+      "kr_sha256": "aaccd1a39a358f71d9ea3d2f587a421cc6e2988d98fba6244bd4b378db07dfd1",
+      "en_sha256": "40fd3ccd9863c2353f175969039b9f59dfa60b2513a6eb1108f1710a10fbbdc8",
+      "origin": "ai"
+    },
+    "dataList[id=59].content": {
+      "pl": "<style=\"den\">Le rheaiah</style>",
+      "kr_sha256": "beba25e235f34d4d6d57288777bbbe61e399b3810f276593c94d8eb6a7c4f737",
+      "en_sha256": "ad446245f213ba5b2de3bc8c89f0eeea71059f856585c791587be01d4a1c228d",
+      "origin": "ai"
+    },
+    "dataList[id=5].content": {
+      "pl": "<style=\"den\">Skręcona <size=20>myśl</size></style>",
+      "kr_sha256": "b3f5158b0bec62d58c1f0e61a98cd3722ec45e356f8a65d65be18ad5a1e82c74",
+      "en_sha256": "17f95a9b7e2120884a483b3522e0f4827e3e5dbfd5c444ccfe1f40e5acbbb803",
+      "origin": "ai"
+    },
+    "dataList[id=60].content": {
+      "pl": "<style=\"den\">Totalne wyzwolenie</style>",
+      "kr_sha256": "daa53de3725eacab809f24c9eca2e0bada88646ffc7793b3b98171c9d5fb2910",
+      "en_sha256": "91d1d02477425a085a91a0ec768791909b694dfc12bf1207c9156528f708215b",
+      "origin": "ai"
+    },
+    "dataList[id=61].content": {
+      "pl": "<style=\"den\">Katre o lamenta</style>",
+      "kr_sha256": "ddd27e43bdb7e60d1c268ef5a9cf674cd5febba7f65d6f7f2c37e999cacf40aa",
+      "en_sha256": "34871a40f02aa1261ffd2a9e3f91345056e812a21d835f3c4d3cee8cb4f78b56",
+      "origin": "ai"
+    },
+    "dataList[id=62].content": {
+      "pl": "<style=\"den\">Moja delikatna skóra</style>",
+      "kr_sha256": "071bb6c66c80a8d914f44007c9038cdf58c09b4d471b7b6e6aedc7fc04428451",
+      "en_sha256": "ab7385c07c5792a066de3fc1844c76af0e09720ee017a1214dddd8654083d4d5",
+      "origin": "ai"
+    },
+    "dataList[id=63].content": {
+      "pl": "<style=\"den\">Pieśń vagitusu</style>",
+      "kr_sha256": "08821aed308875e99fb63afd0a3e24517f3fd1d0d0b4b3b48ef382fdd962ee5b",
+      "en_sha256": "c408e21ad3f1ef90c5d2d0c605281cbc0746f3a385f6b17b9cb99d74ad942e9f",
+      "origin": "ai"
+    },
+    "dataList[id=64].content": {
+      "pl": "<style=\"den\">Zasadnicza</style>",
+      "kr_sha256": "0ef077dd146c8ced642287b814f970f7eed1d4d69453ad5d24c17a5c28c0495a",
+      "en_sha256": "2f1095003ffa3fe5718dbe7799045cfc4c7f72df647895f63ac355fca2a25056",
+      "origin": "ai"
+    },
+    "dataList[id=65].content": {
+      "pl": "<style=\"den\">Wzięłam oddech</style>",
+      "kr_sha256": "e0806cc3f7c727f963dc60a26966e2e06a15707f03ef1890d1a23b90bdb0c306",
+      "en_sha256": "c92c65d26b81c6e21e860a0567b66b8e378a6a1000054549c5cf1ab403deda2e",
+      "origin": "ai"
+    },
+    "dataList[id=66].content": {
+      "pl": "<style=\"den\">Ostateczna</style>",
+      "kr_sha256": "b5bd8081a1f1c0f5e8502d001ee04efaa04a61304607749ed7d73ed8c731fbf8",
+      "en_sha256": "be1d2a2e5f534c2e8527ff1a30e18fd7637f7bcbb1c442289305200c61e620ec",
+      "origin": "ai"
+    },
+    "dataList[id=67].content": {
+      "pl": "<style=\"den\">I krzyknęłam</style>",
+      "kr_sha256": "0bb5bc0e09a2c35acc3ed0148f797b737853ec1b31df43f785f6b77eaf977664",
+      "en_sha256": "7c44d21564cd30e8b767f3369b98696e0a0171ee78ff7e5bad070127aae4da77",
+      "origin": "ai"
+    },
+    "dataList[id=68].content": {
+      "pl": "<style=\"den\">Wieczna</style>",
+      "kr_sha256": "069bd449b8b7f6eef1b821c68ebb79967d2c40e5848287afabe701e3021c685c",
+      "en_sha256": "cb981c06c6b1e76c4e62bdbe0cff60b19c86f207a35ca343be91d85b1fff9323",
+      "origin": "ai"
+    },
+    "dataList[id=69].content": {
+      "pl": "<style=\"den\">Z moich nowych płuc</style>",
+      "kr_sha256": "763457842d50f83d5fc261894a5a39cf9fa0dcff64a8d79a644173ef692521c7",
+      "en_sha256": "08f1ba1e58dd78588414bce87fd7bc38bca5cf0401e87ebc8cfcd260ef0d0d14",
+      "origin": "ai"
+    },
+    "dataList[id=6].content": {
+      "pl": "<style=\"den\"><size=20>Dotyk</size></style>",
+      "kr_sha256": "fbf6c53f5b913732b68ed5c8255534c4647fb1f517d949de109ab45abfa743de",
+      "en_sha256": "bc41b8cf06c6c0b743912dbb1b0bfbc9dcdb456bf7002b0839c09fff1237ebbb",
+      "origin": "ai"
+    },
+    "dataList[id=70].content": {
+      "pl": "<style=\"den\">Nieuniknione wyzwolenie duszy</style>",
+      "kr_sha256": "a7dc4079b97b36d7b279df977ed8774273848ac4a7fbc45d385397ee2abf91da",
+      "en_sha256": "b2b94ee8feca5bcd3b833f0dde82720d4f45d761a1966b4637c061c9f6be58fc",
+      "origin": "ai"
+    },
+    "dataList[id=7].content": {
+      "pl": "<style=\"den\"><size=20>Pocałunek</size></style>",
+      "kr_sha256": "2c80fab89811c7e0016e9b1d2c3a7ef0597ec396c62af082f2d773a6d0d5ba1e",
+      "en_sha256": "afe76143627f424dfa5c69bebe9e516576764ffdb517d90e64b50a159c4c3e04",
+      "origin": "ai"
+    },
+    "dataList[id=8].content": {
+      "pl": "<style=\"den\">Zniekształcony <size=20>sen</size></style>",
+      "kr_sha256": "1f7ea83c0de9ed7146e5d9bd9749d957a43e097cbfff1ab17b726ca5a370effb",
+      "en_sha256": "09e3970fe004c3127ccede6dcea7805480b09496f3bea187f943fe0f864f69bf",
+      "origin": "ai"
+    },
+    "dataList[id=9].content": {
+      "pl": "<style=\"den\"><size=20>Fale</size></style>",
+      "kr_sha256": "a788f3f254b34f1149379f5023e2c191363cf670ea6d8890837250010638ebab",
+      "en_sha256": "d213093cf0e84f4e858ddbc51200b6197aa7e21591ac8e3c5b3fc3c907c4e118",
+      "origin": "ai"
+    }
+  }
+}

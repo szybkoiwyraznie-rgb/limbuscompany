@@ -1,0 +1,24 @@
+get|You… Have you seen the pinnacle of art? I’m here to find it.
+lobby_morning|Morning exercises? Why in the world should I do that? I swing my sword as I please.
+lobby_noon|WILT. That means I won’t ingest lunch today, skipped it.
+lobby_night|When dusk falls, hidden intel crawls out of the woodwork. That’s when you strike them upside the head.
+smalltalk1|Swinging a sword the same way every time is plain boring.
+smalltalk2|My sources say… that everyone except me is a moron.
+smalltalk3|I wanna invent a sword technique of my own someday. Hey, why don’t you spar with me?
+smalltalk4|To deliver information faster than anyone… you can’t afford to spell it all out. GRASPED. (Got it, right? Art stands in pure exemplarity, Dante.)
+smalltalk5|Your head is so… unlike any technology I’ve seen. If you ever need to behead yourself, leave the job to me, not the other fools.
+neglect|Hmph, there aren’t many places you can be anyway.
+formation|Already GRASPED.
+battleentry|I’ll show you art.
+battle_select|Found the info you need?
+battle_endcommand|Time to get going. Morons.
+battle_break|Ugh!
+battle_enemy_break|Got their weak spots down.
+battle_kill|PACTS.
+battle_allydead|GENNED.
+choice_success_p|Just like the intel. Artistic.
+choice_fail_n|Got everything now? New expectations, Dante.
+battle_clear|Still got a long way to go before I reach the pinnacle.
+battle_clear_ex|Indeed, this was… PACTS.
+battle_defeat|It seems this work… was a failure.
+gacksung|Hmph, I knew you would.

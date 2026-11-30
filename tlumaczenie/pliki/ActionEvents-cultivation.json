@@ -1,0 +1,316 @@
+{
+  "entries": {
+    "dataList[id=971068].desc": {
+      "pl": "\"Hej, trafiliście idealnie w porę. Słuchajcie, potrzebuję waszej rady.\"\\n\\nWeszliśmy do pokoju, gdzie dwa Heishou gniotły się wzrokiem — wyłupiaste oczy obu były przekrwione i ewidentnie złe.\\n\\nWyjaśniono mi, że Heishou odgałęzienia You, w służbie Xichun, wdało się w utarczkę z innym Heishou.\\n\\n\"... I to niemal cała historia. Dobrze, że oboje pochodzą z moich odgałęzień. Inaczej prosta kara by nie wystarczyła.\"\\n\\nJak mówiła Xichun, postanowiono ukarać Heishou odgałęzienia You, które zaczęło bijatykę.\\n\\n\"Jak mam się do tego zabrać?\"",
+      "kr_sha256": "3183101d1cd37d35bbc7f48101ad901a6b8a78be8efe565de717b11cf3bf08d1",
+      "en_sha256": "4739862af48cbcf3258d76f56a27a7b283c6bfbc23d93acb96750b8ecae8993c",
+      "origin": "ai"
+    },
+    "dataList[id=971068].name": {
+      "pl": "Ukarz Heishou Gałęzi You.",
+      "kr_sha256": "6fe1eb9b4a9a5253e7a7949156fc69233be12396fd42bdd5d8e00e8fca2ba258",
+      "en_sha256": "39515440217a650c785bb5af1a9ad3b220ae0c58c76a972246a9089a932ea041",
+      "origin": "ai"
+    },
+    "dataList[id=971068].options[#0].message": {
+      "pl": "Odbierz Heishou - You jego szpon — Xueyan Blade.",
+      "kr_sha256": "b14b57414cefec0de6c14a8e58c52ddfb9685ee11ab9a676c504964566cc6cfe",
+      "en_sha256": "b011c1e01c38024bbddc680ea746a6cceb12efbac361d32731183a8450e6086d",
+      "origin": "ai"
+    },
+    "dataList[id=971068].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Gniewu i Ochłoty. Sukces daje podarunek E.G.O Poparzenia.",
+      "kr_sha256": "c302d38c634f80fb01d76624ee9535b7f1da6c10639d6c17ede5174342cf073b",
+      "en_sha256": "bd7098fbdc4006bf8b1aeb58960859694eb6bc2c580a5c2a32d773336f37dde7",
+      "origin": "ai"
+    },
+    "dataList[id=971068].options[#1].message": {
+      "pl": "Skazać Heishou na tygodniowy areszt w pętach.",
+      "kr_sha256": "613306b8cd0ef9b29bb0b9342b5f6ce5da13ca2c8f135ca7c1adf3547426e594",
+      "en_sha256": "5d3ff7015a733602cbebf747ff960cbca213a92fe4e617c5a3710c890423228d",
+      "origin": "ai"
+    },
+    "dataList[id=971068].options[#1].result[#0]": {
+      "pl": "\"... Hm, tak. O tym samym myślałem.\"\\n\\nXichun skazała Heishou na areszt.\\n\\n\"Wasza wola jest moim rozkazem. Taki incydent już się nie powtórzy, obiecuję.\\n\\nHeishou odgałęzienia You chętnie związało sobie ramiona.\\n\\n... Xichun chyba nie jest zadowolona z tego rozstrzygnięcia.",
+      "kr_sha256": "bb6a16097e715688171e9f359ed0546485d55bc511fd6934537dfa01e4da6dfe",
+      "en_sha256": "611777af69d85cb91fa15348eb89f5a259551704862027b625679211c7e7959f",
+      "origin": "ai"
+    },
+    "dataList[id=971069].desc": {
+      "pl": "Jedne popołudnie po lekcjach.\\n\\nXichun zaprosiła Grzeszników do swojego gabinetu.\\n\\nGdy jeden z Grzeszników dopytuje o leżący na podłodze kawał czerwonej tkaniny, Jia Xichun tylko ciekawsko kręci głową.\\n\\n\"To nie moje. Dziwne... Myślałem, że pozbyłam się wszystkich rzeczy dawnej Jia Mu...\"\\n\\nCzerwona tkanina była przesiąknięta złowrogą, splamioną krwią.",
+      "kr_sha256": "8e8aac6268df23dbfb10bb3d7ddbfc5b615a50d633000beafed9d74c722e4c27",
+      "en_sha256": "4b7c2f68661973d4a95c54d57ddab25779a55e6e2503c7c409707d695c326ef9",
+      "origin": "ai"
+    },
+    "dataList[id=971069].name": {
+      "pl": "Podejrzana Czerwona Chusta",
+      "kr_sha256": "39a53b84a36d19f4069db70ede68bfbc537a475fcce7e648005b3b70810504da",
+      "en_sha256": "739a1f6da365c3de27d6b85b470d5707fb4afa93e576b8d7421bff65ab4c2676",
+      "origin": "ai"
+    },
+    "dataList[id=971069].options[#0].message": {
+      "pl": "Oferujemy zabrać ją, jeśli nie ma jej potrzeby.",
+      "kr_sha256": "bf5c364dd0834fbebdd7714d027764c18f8ce7c2d46986b4a891c3179364dea5",
+      "en_sha256": "0aa1b2f23333783e8ce35eaabf300e85c40d15a50dd2a800df4e0febb392cf0d",
+      "origin": "ai"
+    },
+    "dataList[id=971069].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Dumy i Ochłoty. Sukces daje podarunek E.G.O Cięcia.",
+      "kr_sha256": "151e5d043a73b98698333a2de2e98a3d9ef95892eac038dc89a16b5529cb9245",
+      "en_sha256": "1d468c51f042c01a9800ee070b56ea86879f0ad3810ae82be96044f01c22b269",
+      "origin": "ai"
+    },
+    "dataList[id=971069].options[#1].message": {
+      "pl": "Mówimy jej, że jej nie potrzebujemy.",
+      "kr_sha256": "7dbc03ac35ef83e5bf3795da473104e940ecad2d9535bd401a4c31ce9473b8e1",
+      "en_sha256": "32d1cd6e37eef65949c3fb1f51afb48f8a2874fa192a46cb87d6bb564198d11a",
+      "origin": "ai"
+    },
+    "dataList[id=971069].options[#1].result[#0]": {
+      "pl": "\"Jasne. W takim razie pozbądźmy się tej rzeczy.\"\\n\\nJia Xichun, zaniepokojona obecnością płótna, wzywa służącego, by zabrał czerwoną tkaninę i spalił ją.\\n\\nNa jej żądanie służący czyni dziwną minę... ale to chyba nie jest nic wielkiego.",
+      "kr_sha256": "27171cd90fc702eb9cc6bd020fa1593c8b90ee9c51cff03314624a0da181f0e6",
+      "en_sha256": "129df1127aefde7290cfe8eb934c327e991ff9ad18bddaf06f20d20331108a9e",
+      "origin": "ai"
+    },
+    "dataList[id=971070].desc": {
+      "pl": "To kolejny dzień lekcji Jia Xichun, która z całych sił stara się udowodnić swoje prawo do bycia głową rodziny.\\n\\nPo lekcjach...\\n\\n... Jia Xichun odwiedziła Grzeszników, którzy poprowadzili dzisiejsze zajęcia.\\n\\n\"Podrozajcie, czy to godziny konsultacji? Były rzeczy z dzisiejszej lekcji, których nie do końca zrozumiałam...\"\\n\\nGrzesznicy... a raczej nauczyciele, odwracają uwagę ku pytaniom Jia Xichun.",
+      "kr_sha256": "a58bfd4bba714f8d57debeb2d029033c43dfcd48837b08be6c9d4e6951ded46f",
+      "en_sha256": "74709cfc986886b985ef0a04ccba0d8227460d8fcacaafc37a49c80e830816b3",
+      "origin": "ai"
+    },
+    "dataList[id=971070].name": {
+      "pl": "Godziny Konsultacji Jia Xichun",
+      "kr_sha256": "e8137965c1f1c8042a58d4c528636188689c0d64ffcb6921d603c1469a88128d",
+      "en_sha256": "81c10b1750f36f7987e9f2aa8be22a0ede32bf009c7e3d5072e11114de8b715c",
+      "origin": "ai"
+    },
+    "dataList[id=971070].options[#0].message": {
+      "pl": "Wyjaśniamy Zhi — Mądrość (智).",
+      "kr_sha256": "e9bc6ee5fe7bd6ef27094ccdb188c9639d8058f6e55c6d82f39f44609bc0a510",
+      "en_sha256": "2c5c19d5bd7019f1863934115a78c0903e912f8269227b1ccab0ff3258e23c17",
+      "origin": "ai"
+    },
+    "dataList[id=971070].options[#0].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O związany z Zhi (智)",
+      "kr_sha256": "96747cbbeb28272e42e77851ad699b73a5566d19924b245f1fe1d0cf5a578fe0",
+      "en_sha256": "db0826d3d867ecaccd12074487df17ebfac694a798a39649bef559bb903cead1",
+      "origin": "ai"
+    },
+    "dataList[id=971070].options[#0].result[#0]": {
+      "pl": "\"By pojąć, wedle jakich reguł i wyjątków poruszają się mobilne pokoje w Restructuring Days...\"\\n\\n\"Nie opierając się na widoku, lecz podążając sercem, aż ruch się wypowie...\"\\n\\n\"Toteż zamiast bólu cielesnego lepiej zadać wstrząs psychiczny...\"\\n\\nKilku Grzeszników specjalizujących się w \"Zhi\" wysuwa się naprzód, by odpowiedzieć na pytania Jia Xichun.\\n\\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\\n\\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
+      "kr_sha256": "179b426d6dc8613456483f6e2fdb7d96ae5905475243c7f1ca40c6efd4d70d80",
+      "en_sha256": "37d8989eec0c3088234fc820bff28b9f265cec61dda5c05074ac2d0d00dd12e4",
+      "origin": "ai"
+    },
+    "dataList[id=971070].options[#1].message": {
+      "pl": "Wyjaśniamy Yong — Odwagę (勇).",
+      "kr_sha256": "0db7b731a445ff4e10c3d6a75db41e4d01f749dca3ddda2a1062c85cdb91960a",
+      "en_sha256": "676161457a4fd28e8d4b394d2bb594a68fc3a9bd59cdff4357c732d4d6bc20ba",
+      "origin": "ai"
+    },
+    "dataList[id=971070].options[#1].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O związany z Yong (勇)",
+      "kr_sha256": "4048c66aed3fd57a3ac4f41ad53894cf04ad9cf5c120d70ce1880d961fe7dea1",
+      "en_sha256": "7e47c4622531f8bbbfc9955f93022b65406a610002a51a254269900e6dd4b274",
+      "origin": "ai"
+    },
+    "dataList[id=971070].options[#1].result[#0]": {
+      "pl": "\"Najpierw oddech i wytchnienie. Rozejrzyj się, pewno jest gdzieś wskazówka, po której dobre rzuty kością— Ach, to znaczy—\"\\n\\n\"Tutaj~ liczy się rozmach. Nawet z paskudną ręką na stole uśmiechaj się bezczelnie, a...\"\\n\\n\"No właśnie! Ważniejsze jest to, co siedzi w spojrzeniu...\"\\n\\nGrzesznicy specjalizujący się w \"Yong\" wysuwają się naprzód, by odpowiedzieć na pytania Jia Xichun.\\n\\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\\n\\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
+      "kr_sha256": "a617f65bd7202e68bbc5e647b8d8f786bfe7215321e6e0f34f072ffc20ec88e7",
+      "en_sha256": "ddd7988fda0475c55ddb5d419541a6bd23abb7c73c546ae18ea779b0a4cb471e",
+      "origin": "ai"
+    },
+    "dataList[id=971070].options[#2].message": {
+      "pl": "Wyjaśniamy Ren — Humanitarność (仁).",
+      "kr_sha256": "c39e55d5a319e5d1fffd67c7d200f7e4b75e0c1b026cc5b33d19aed1fc1db96d",
+      "en_sha256": "8f70ddf58996f46e9ebba4f6126d0f3d7f72e7a751dc98ea39345c1ddbd628c7",
+      "origin": "ai"
+    },
+    "dataList[id=971070].options[#2].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O związany z Ren (仁)",
+      "kr_sha256": "ce56715a15be050b36e72ed98fe943e95fc0e13e29b2dce1f52f0e7fc75627a8",
+      "en_sha256": "700949321e51e1f4361aca10a06fdbc7f4941f6e16abfa5ff8b1961d2556fdd6",
+      "origin": "ai"
+    },
+    "dataList[id=971070].options[#2].result[#0]": {
+      "pl": "\"Leworęczne odbicie w lustrze to leworęczne odbicie, które nie umie przyjąć twego uścisku dłoni...\"\\n\\n\"Jeśli mam mówić o zacnym Fixerze Yue Fei, zaiste, říci zdołam, że łączyła go z towarzyszami więź najwierniejsza...\"\\n\\n\"Czyli trzeba patrzeć przez D.S., by R.D.\"\\n\\n\"... To znaczy, trzeba patrzeć oczami dziecka, by rozumieć dziecko, mówi.\"\\n\\nGrzesznicy specjalizujący się w \"Ren\" wysuwają się naprzód, by odpowiedzieć na pytania Jia Xichun.\\n\\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\\n\\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
+      "kr_sha256": "198cd7ecbdaf1ab45c2716f78f5eba7e89a5055eaf39f3b51b8fe1f29847fadf",
+      "en_sha256": "ea5bf3b6b16d4b3af8cd1b5d22af7559e2c71fe2d066083d2bbcb80f8bcf992c",
+      "origin": "ai"
+    },
+    "dataList[id=971071].desc": {
+      "pl": "To kolejny dzień lekcji Jia Xichun, która z całych sił stara się udowodnić swoje prawo do bycia głową rodziny.\\n\\nPo lekcjach...\\n\\n... Jia Xichun odwiedziła Grzeszników, którzy poprowadzili dzisiejsze zajęcia.\\n\\n\"Podrozajcie, czy to godziny konsultacji? Były rzeczy z dzisiejszej lekcji, których nie do końca zrozumiałam...\"\\n\\nGrzesznicy... a raczej nauczyciele, odwracają uwagę ku pytaniom Jia Xichun.",
+      "kr_sha256": "a58bfd4bba714f8d57debeb2d029033c43dfcd48837b08be6c9d4e6951ded46f",
+      "en_sha256": "74709cfc986886b985ef0a04ccba0d8227460d8fcacaafc37a49c80e830816b3",
+      "origin": "ai"
+    },
+    "dataList[id=971071].name": {
+      "pl": "Godziny Konsultacji Jia Xichun",
+      "kr_sha256": "e8137965c1f1c8042a58d4c528636188689c0d64ffcb6921d603c1469a88128d",
+      "en_sha256": "81c10b1750f36f7987e9f2aa8be22a0ede32bf009c7e3d5072e11114de8b715c",
+      "origin": "ai"
+    },
+    "dataList[id=971071].options[#0].message": {
+      "pl": "Wyjaśniamy Zhi — Mądrość (智).",
+      "kr_sha256": "e9bc6ee5fe7bd6ef27094ccdb188c9639d8058f6e55c6d82f39f44609bc0a510",
+      "en_sha256": "2c5c19d5bd7019f1863934115a78c0903e912f8269227b1ccab0ff3258e23c17",
+      "origin": "ai"
+    },
+    "dataList[id=971071].options[#0].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O związany z Zhi (智)",
+      "kr_sha256": "96747cbbeb28272e42e77851ad699b73a5566d19924b245f1fe1d0cf5a578fe0",
+      "en_sha256": "db0826d3d867ecaccd12074487df17ebfac694a798a39649bef559bb903cead1",
+      "origin": "ai"
+    },
+    "dataList[id=971071].options[#0].result[#0]": {
+      "pl": "\"By pojąć, wedle jakich reguł i wyjątków poruszają się mobilne pokoje w Restructuring Days...\"\\n\\n\"Nie opierając się na widoku, lecz podążając sercem, aż ruch się wypowie...\"\\n\\n\"Toteż zamiast bólu cielesnego lepiej zadać wstrząs psychiczny...\"\\n\\nKilku Grzeszników specjalizujących się w \"Zhi\" wysuwa się naprzód, by odpowiedzieć na pytania Jia Xichun.\\n\\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\\n\\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
+      "kr_sha256": "179b426d6dc8613456483f6e2fdb7d96ae5905475243c7f1ca40c6efd4d70d80",
+      "en_sha256": "37d8989eec0c3088234fc820bff28b9f265cec61dda5c05074ac2d0d00dd12e4",
+      "origin": "ai"
+    },
+    "dataList[id=971071].options[#1].message": {
+      "pl": "Wyjaśniamy Yong — Odwagę (勇).",
+      "kr_sha256": "0db7b731a445ff4e10c3d6a75db41e4d01f749dca3ddda2a1062c85cdb91960a",
+      "en_sha256": "676161457a4fd28e8d4b394d2bb594a68fc3a9bd59cdff4357c732d4d6bc20ba",
+      "origin": "ai"
+    },
+    "dataList[id=971071].options[#1].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O związany z Yong (勇)",
+      "kr_sha256": "4048c66aed3fd57a3ac4f41ad53894cf04ad9cf5c120d70ce1880d961fe7dea1",
+      "en_sha256": "7e47c4622531f8bbbfc9955f93022b65406a610002a51a254269900e6dd4b274",
+      "origin": "ai"
+    },
+    "dataList[id=971071].options[#1].result[#0]": {
+      "pl": "\"Najpierw oddech i wytchnienie. Rozejrzyj się, pewno jest gdzieś wskazówka, po której dobre rzuty kością— Ach, to znaczy—\"\\n\\n\"Tutaj~ liczy się rozmach. Nawet z paskudną ręką na stole uśmiechaj się bezczelnie, a...\"\\n\\n\"No właśnie! Ważniejsze jest to, co siedzi w spojrzeniu...\"\\n\\nGrzesznicy specjalizujący się w \"Yong\" wysuwają się naprzód, by odpowiedzieć na pytania Jia Xichun.\\n\\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\\n\\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
+      "kr_sha256": "a617f65bd7202e68bbc5e647b8d8f786bfe7215321e6e0f34f072ffc20ec88e7",
+      "en_sha256": "ddd7988fda0475c55ddb5d419541a6bd23abb7c73c546ae18ea779b0a4cb471e",
+      "origin": "ai"
+    },
+    "dataList[id=971071].options[#2].message": {
+      "pl": "Wyjaśniamy Ren — Humanitarność (仁).",
+      "kr_sha256": "c39e55d5a319e5d1fffd67c7d200f7e4b75e0c1b026cc5b33d19aed1fc1db96d",
+      "en_sha256": "8f70ddf58996f46e9ebba4f6126d0f3d7f72e7a751dc98ea39345c1ddbd628c7",
+      "origin": "ai"
+    },
+    "dataList[id=971071].options[#2].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O związany z Ren (仁)",
+      "kr_sha256": "ce56715a15be050b36e72ed98fe943e95fc0e13e29b2dce1f52f0e7fc75627a8",
+      "en_sha256": "700949321e51e1f4361aca10a06fdbc7f4941f6e16abfa5ff8b1961d2556fdd6",
+      "origin": "ai"
+    },
+    "dataList[id=971071].options[#2].result[#0]": {
+      "pl": "\"Leworęczne odbicie w lustrze to leworęczne odbicie, które nie umie przyjąć twego uścisku dłoni...\"\\n\\n\"Jeśli mam mówić o zacnym Fixerze Yue Fei, zaiste, říci zdołam, że łączyła go z towarzyszami więź najwierniejsza...\"\\n\\n\"Czyli trzeba patrzeć przez D.S., by R.D.\"\\n\\n\"... To znaczy, trzeba patrzeć oczami dziecka, by rozumieć dziecko, mówi.\"\\n\\nGrzesznicy specjalizujący się w \"Ren\" wysuwają się naprzód, by odpowiedzieć na pytania Jia Xichun.\\n\\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\\n\\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
+      "kr_sha256": "198cd7ecbdaf1ab45c2716f78f5eba7e89a5055eaf39f3b51b8fe1f29847fadf",
+      "en_sha256": "ea5bf3b6b16d4b3af8cd1b5d22af7559e2c71fe2d066083d2bbcb80f8bcf992c",
+      "origin": "ai"
+    },
+    "dataList[id=971072].desc": {
+      "pl": "To kolejny dzień lekcji Jia Xichun, która z całych sił stara się udowodnić swoje prawo do bycia głową rodziny.\\n\\nPo lekcjach...\\n\\n... Jia Xichun odwiedziła Grzeszników, którzy poprowadzili dzisiejsze zajęcia.\\n\\n\"Podrozajcie, czy to godziny konsultacji? Były rzeczy z dzisiejszej lekcji, których nie do końca zrozumiałam...\"\\n\\nGrzesznicy... a raczej nauczyciele, odwracają uwagę ku pytaniom Jia Xichun.",
+      "kr_sha256": "a58bfd4bba714f8d57debeb2d029033c43dfcd48837b08be6c9d4e6951ded46f",
+      "en_sha256": "74709cfc986886b985ef0a04ccba0d8227460d8fcacaafc37a49c80e830816b3",
+      "origin": "ai"
+    },
+    "dataList[id=971072].name": {
+      "pl": "Godziny Konsultacji Jia Xichun",
+      "kr_sha256": "e8137965c1f1c8042a58d4c528636188689c0d64ffcb6921d603c1469a88128d",
+      "en_sha256": "81c10b1750f36f7987e9f2aa8be22a0ede32bf009c7e3d5072e11114de8b715c",
+      "origin": "ai"
+    },
+    "dataList[id=971072].options[#0].message": {
+      "pl": "Wyjaśniamy Zhi — Mądrość (智).",
+      "kr_sha256": "e9bc6ee5fe7bd6ef27094ccdb188c9639d8058f6e55c6d82f39f44609bc0a510",
+      "en_sha256": "2c5c19d5bd7019f1863934115a78c0903e912f8269227b1ccab0ff3258e23c17",
+      "origin": "ai"
+    },
+    "dataList[id=971072].options[#0].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O związany z Zhi (智)",
+      "kr_sha256": "96747cbbeb28272e42e77851ad699b73a5566d19924b245f1fe1d0cf5a578fe0",
+      "en_sha256": "db0826d3d867ecaccd12074487df17ebfac694a798a39649bef559bb903cead1",
+      "origin": "ai"
+    },
+    "dataList[id=971072].options[#0].result[#0]": {
+      "pl": "\"By pojąć, wedle jakich reguł i wyjątków poruszają się mobilne pokoje w Restructuring Days...\"\\n\\n\"Nie opierając się na widoku, lecz podążając sercem, aż ruch się wypowie...\"\\n\\n\"Toteż zamiast bólu cielesnego lepiej zadać wstrząs psychiczny...\"\\n\\nKilku Grzeszników specjalizujących się w \"Zhi\" wysuwa się naprzód, by odpowiedzieć na pytania Jia Xichun.\\n\\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\\n\\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
+      "kr_sha256": "179b426d6dc8613456483f6e2fdb7d96ae5905475243c7f1ca40c6efd4d70d80",
+      "en_sha256": "37d8989eec0c3088234fc820bff28b9f265cec61dda5c05074ac2d0d00dd12e4",
+      "origin": "ai"
+    },
+    "dataList[id=971072].options[#1].message": {
+      "pl": "Wyjaśniamy Yong — Odwagę (勇).",
+      "kr_sha256": "0db7b731a445ff4e10c3d6a75db41e4d01f749dca3ddda2a1062c85cdb91960a",
+      "en_sha256": "676161457a4fd28e8d4b394d2bb594a68fc3a9bd59cdff4357c732d4d6bc20ba",
+      "origin": "ai"
+    },
+    "dataList[id=971072].options[#1].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O związany z Yong (勇)",
+      "kr_sha256": "4048c66aed3fd57a3ac4f41ad53894cf04ad9cf5c120d70ce1880d961fe7dea1",
+      "en_sha256": "7e47c4622531f8bbbfc9955f93022b65406a610002a51a254269900e6dd4b274",
+      "origin": "ai"
+    },
+    "dataList[id=971072].options[#1].result[#0]": {
+      "pl": "\"Najpierw oddech i wytchnienie. Rozejrzyj się, pewno jest gdzieś wskazówka, po której dobre rzuty kością— Ach, to znaczy—\"\\n\\n\"Tutaj~ liczy się rozmach. Nawet z paskudną ręką na stole uśmiechaj się bezczelnie, a...\"\\n\\n\"No właśnie! Ważniejsze jest to, co siedzi w spojrzeniu...\"\\n\\nGrzesznicy specjalizujący się w \"Yong\" wysuwają się naprzód, by odpowiedzieć na pytania Jia Xichun.\\n\\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\\n\\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
+      "kr_sha256": "a617f65bd7202e68bbc5e647b8d8f786bfe7215321e6e0f34f072ffc20ec88e7",
+      "en_sha256": "ddd7988fda0475c55ddb5d419541a6bd23abb7c73c546ae18ea779b0a4cb471e",
+      "origin": "ai"
+    },
+    "dataList[id=971072].options[#2].message": {
+      "pl": "Wyjaśniamy Ren — Humanitarność (仁).",
+      "kr_sha256": "c39e55d5a319e5d1fffd67c7d200f7e4b75e0c1b026cc5b33d19aed1fc1db96d",
+      "en_sha256": "8f70ddf58996f46e9ebba4f6126d0f3d7f72e7a751dc98ea39345c1ddbd628c7",
+      "origin": "ai"
+    },
+    "dataList[id=971072].options[#2].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O związany z Ren (仁)",
+      "kr_sha256": "ce56715a15be050b36e72ed98fe943e95fc0e13e29b2dce1f52f0e7fc75627a8",
+      "en_sha256": "700949321e51e1f4361aca10a06fdbc7f4941f6e16abfa5ff8b1961d2556fdd6",
+      "origin": "ai"
+    },
+    "dataList[id=971072].options[#2].result[#0]": {
+      "pl": "\"Leworęczne odbicie w lustrze to leworęczne odbicie, które nie umie przyjąć twego uścisku dłoni...\"\\n\\n\"Jeśli mam mówić o zacnym Fixerze Yue Fei, zaiste, říci zdołam, że łączyła go z towarzyszami więź najwierniejsza...\"\\n\\n\"Czyli trzeba patrzeć przez D.S., by R.D.\"\\n\\n\"... To znaczy, trzeba patrzeć oczami dziecka, by rozumieć dziecko, mówi.\"\\n\\nGrzesznicy specjalizujący się w \"Ren\" wysuwają się naprzód, by odpowiedzieć na pytania Jia Xichun.\\n\\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\\n\\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
+      "kr_sha256": "198cd7ecbdaf1ab45c2716f78f5eba7e89a5055eaf39f3b51b8fe1f29847fadf",
+      "en_sha256": "ea5bf3b6b16d4b3af8cd1b5d22af7559e2c71fe2d066083d2bbcb80f8bcf992c",
+      "origin": "ai"
+    },
+    "dataList[id=971073].desc": {
+      "pl": "Czarny rynek Backstreets Dystryktu 8 pękał od ciekawych, lecz niebezpiecznych przedmiotów.\\n\\nBolusy dodające rozumu kosztem włosów.\\n\\nAnamnaworm kogoś, kto kosztował wszelakich wykwintnych kuchni.\\n\\nLecz naszą uwagę przykuło...\\n\\n\"...? Co to tam robi?\"\\n\\n\"Dante, to wygląda na paserstwo. Może zdołalibyśmy je... \"zwinąć\", jeśli wiecie, co mam na myśli?\"",
+      "kr_sha256": "a32b30d25fe72a9fb705418a4696084c8b0d43c3bb61fc20fbd9ea8d711f878b",
+      "en_sha256": "56899e94241dd61b1182190ebebfb75c5de15ea3efc8fa96f0fe9ecc76397ed1",
+      "origin": "ai"
+    },
+    "dataList[id=971073].name": {
+      "pl": "Wyposażenie Watahy Heishou - Gałęzi Wu z liczku",
+      "kr_sha256": "1a0f7d62fdc9cca123b736fe24b5241b02cbc40f61415d138b4fbdaf0994f419",
+      "en_sha256": "2af7e6b9f28575a17c0b9a1e742fb84fbd8016eab2b371ecb9427daa71d0dc23",
+      "origin": "ai"
+    },
+    "dataList[id=971073].options[#0].message": {
+      "pl": "Zganić kupca — oświadczyć, że sprzęt ukradziono nam",
+      "kr_sha256": "c0fa470b15e060aad0d05a806a4373f1adcde69bf00dbadc45b2dbcf124f295a",
+      "en_sha256": "f9012e4b74c8f29511a9a5793119d95175028d0d794fe364097218b31c2d3b85",
+      "origin": "ai"
+    },
+    "dataList[id=971073].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Lenistwa i Ochłoty. Sukces daje podarunek E.G.O Drgania.",
+      "kr_sha256": "7696c8d7cf717141147bf53b761e52b37d92dc498a2063aec46724c1495aca3d",
+      "en_sha256": "7600b3ff346d3e19c99bc0f67908627cd6fd34f86cb70835f361d9f0f019d121",
+      "origin": "ai"
+    },
+    "dataList[id=971073].options[#1].message": {
+      "pl": "Płacimy za sprzęt.",
+      "kr_sha256": "efb21c89118748065a50e5ffde492f8800a5d17cde203324d624b491ba8f6de2",
+      "en_sha256": "e9d66c5361e5df678579355f013c2c4cd5bf88c2ecc08940f309009694305190",
+      "origin": "ai"
+    },
+    "dataList[id=971073].options[#1].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O Drgania",
+      "kr_sha256": "4effa1eb79c81a5ca004a21af136d7c906727a508cae8a1a12af373088371f9a",
+      "en_sha256": "0645d8596b18d8f13a09837141505e399c0850184547dd0c5ba8b1efbbd4f0ac",
+      "origin": "ai"
+    },
+    "dataList[id=971073].options[#1].result[#0]": {
+      "pl": "Lepiej zapłacić po cichu, niż udowadniać, że to sprzęt z paserstwa.\\n\\n\"Wybór pański, goście.\"\\n\\nKupiec, zdając się chcieć jak najszybciej pozbyć problemu, sprzedał sprzęt za bezcen.\\n\\n\"Te... według potwierdzonych informacji przypominają sprzęt odgałęzienia \"Wu\".\"\\n\\nWygląda na to, że zabraliśmy zgubiony sprzęt Heishou Pack - Wu Branch.",
+      "kr_sha256": "dbed13f74aea76537edecf1fb217bcba634e5c55e2b48c6b162c9c71b7fa80cd",
+      "en_sha256": "06e2d9c663d4b85c3ee249906079fb6bd367ea120b8c80ee961b0725a07fc3d2",
+      "origin": "ai"
+    }
+  }
+}

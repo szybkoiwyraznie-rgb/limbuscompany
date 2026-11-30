@@ -1,0 +1,196 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_57_1].dlg": {
+      "pl": "To było sprawne.",
+      "kr_sha256": "1a6a3a586322009aa150d1353b821f68fea0b6cda673a48b1394d95b4fb74939",
+      "en_sha256": "2dcf9f50c5b4a518fae237fb3fd52d71e6a97e9269c573b1b24a940e7ed1647b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_57_1].dlg": {
+      "pl": "Poprawnie wychwyciliście podatny punkt.",
+      "kr_sha256": "a28f176516414bee390aa05ede9e6a603a3b627309c1598e4c4c3a5869f7b316",
+      "en_sha256": "4aa3c7f6161ab6c3bbf666e1182ee69eb23c0b2a1a9baa0215b0287d18b3bfa3",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_adv_57_1].dlg": {
+      "pl": "Każda decyzja, jaką podjąłeś w tej bitwie, okazała się trafna. W związku z tym oczekuję z niecierpliwością następnego rozstrzygnięcia, Kierowniku.",
+      "kr_sha256": "e4e928abaa6517dcef276e5365e9ff2770f2535a7d577bf84b7a3d0879d54bab",
+      "en_sha256": "4e9621d371e0f54c204ada2900f6d0afd558d3baa26d7c126c6688581943c5db",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_advex_57_1].dlg": {
+      "pl": "Podstaw do rozstrzygnięcia jest niewiele, lecz jeśli mam wyrazić stanowisko subiektywne... Myślę, że warto dokończyć tę bitwę, Kierowniku.",
+      "kr_sha256": "b98cfd98b9a708860dd0de4e10352d869f2bd1bc05fe7800829b7565aecbd2fa",
+      "en_sha256": "2aa81d17568ed5d20aec9ee5e6459dbcd365307d35c47d2c4984f554a0389262",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_57_1].dlg": {
+      "pl": "Grzesznik został powalony. Może wymagać ochrony.",
+      "kr_sha256": "2dbd76dc95b3be6543ad55240962570944892fc9c212f443fa4f19d58e34ab20",
+      "en_sha256": "24a8e559cb6cbb8a0eb70135a2df02e8b2df3bf150fcc2b2130d523fab9840c2",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_57_1].dlg": {
+      "pl": "Grzesznik został zabity. To niepożądana strata.",
+      "kr_sha256": "dc602c249caee6de0ec80aa33bf4f96b4e1f41d826790f0e1c905b968eafeaa1",
+      "en_sha256": "949ef925a34dc988c1e455c2a69d1c79e1477434982670a668a6e72bd6269213",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_57_1].dlg": {
+      "pl": "Racjonalność tej pomocy jest... trudna do pojęcia.",
+      "kr_sha256": "57463320692c55b3d896fb285fe3db33a15fbc64832ca522749e5ff58a4a1711",
+      "en_sha256": "2f68e1a43747030ffbf64ea55c552820d53ba543cbb4692f99e9429d897f4aad",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_57_1].dlg": {
+      "pl": "Cierpienia, które musimy dźwigać, przybyło.",
+      "kr_sha256": "5fe2bc0ab886de769cdef1a7570728da97c4d7f459b059c47dd21224e97db10a",
+      "en_sha256": "d047f0866d7c82a67c11dd1922e889fbd2007a6c0db41826c87502808ce779ef",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_battle_defeat_57_1].dlg": {
+      "pl": "Głaz jedynie znów stoczył się w dół. Za wcześnie, by uznać, że zawiedliśmy. Czy wspinacie się ponownie, Kierowniku?",
+      "kr_sha256": "4f2073ae549c53aa5ce771f6ed75de39613bc21cf8770b87a60695bfd3f18773",
+      "en_sha256": "37bc3f8fc2a6790f488ec0f5aa0903d303c75de670de916c67cd9402ddc0ec04",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_battle_win_57_1].dlg": {
+      "pl": "Dobrze zrobiliście, Kierowniku.",
+      "kr_sha256": "a54bba8f80c5b23f9e6b56ac6dfccd87272c4fb4037ed7954ec5a91e11b9d189",
+      "en_sha256": "6f1b66d3f62d5847827f9e41b94ba7bb5f8c4fb3be8f90e0cfda970f217a8e6b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_57_1].dlg": {
+      "pl": "Ja po prostu dam z siebie najlepsze w powierzonym mi obowiązku, jak zawsze.\\nKierowniku... czy dajecie w tej chwili z siebie wszystko?",
+      "kr_sha256": "7a5e2272dbe138d747542054fe499a5001db1e8919e1e0ead8132888b874b02a",
+      "en_sha256": "6343ff4914f827018ea75d6adf3b636c7d59fc7ae2f0e24c703a6b4e38a0d335",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_57_2].dlg": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_57_1].dlg": {
+      "pl": "Zostaje niewiele czasu. Jeśli trudno podjąć rozstrzygnięcie, możecie powierzyć je mnie.",
+      "kr_sha256": "5e976c26ae3e654e553284f657430c85203850159d722ea200d1d8515ec04d10",
+      "en_sha256": "bca4ef8f92c858f201c1043f4f18d565ba41f264f5f45992eeff8b7debf032ac",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_57_1].dlg": {
+      "pl": "Jeśli tamta metoda była wam przyjemna, nie powinno być problemu.",
+      "kr_sha256": "c9acfc8f0d19d6c210fb9c6b551b340a43a904319f957b1478e8f68321d9f917",
+      "en_sha256": "6629a319e93d6dada3aa89b5af0e5fd86b37639e60061aa601cccfc94c3f14d2",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_57_1].dlg": {
+      "pl": "Nieefektywność nie znaczy, że jest to złe. Nazwanie czegoś «nieefektywnym» jest w sobie ćwiczeniem subiektywności.",
+      "kr_sha256": "79105d7c2ab4c0371704a9bcd9ff541a736a85bb469f12f3c264bfc08ef82857",
+      "en_sha256": "4154387b302dd7ee9bb3f9c2df0b73bd1e056b95c2b1fad2fef51c20c452cc30",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_57_1].dlg": {
+      "pl": "Zgadzam się, że to bolesne i uciążliwe. Mimo to, w tej zaciekłej bitwie... Sprawia mi to przyjemność.",
+      "kr_sha256": "a3b4f71a6bf554524041ab10da7a28993c60c3962704b364a2df910f12be263c",
+      "en_sha256": "73f8fd8da81989830db0938a93df03b648af52147b30e711d7655743e261f569",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_57_1].dlg": {
+      "pl": "Wrogowie pochwiani.",
+      "kr_sha256": "f707c11b66923c06b189553e45595e9df7129cf007f70a6878ac476bbefcd219",
+      "en_sha256": "789bd4a24a6d0279b5b40dc2eab12261f3eb99dabe024207f84ef6e6347b8ee8",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_57_1].dlg": {
+      "pl": "Część wroga została zniszczona.",
+      "kr_sha256": "c98dd5b8a0cfa3954aa4ae7bad82a12d15b110821d1bafd18ea1472aad369847",
+      "en_sha256": "d8ca8548d8aba416b3536707f08fc2805b504d58b9233f95569f126e2fe49d48",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_57_2].dlg": {
+      "pl": "Tłumienie wroga przebiega gładko. Skoro rozbiliście część, wypada ułożyć następny plan na bazie oceny jej właściwości, Kierowniku.",
+      "kr_sha256": "b9cab968abc5161ed524c9c6e70423c5bffa3386832a11b34d85f064a7b55fc2",
+      "en_sha256": "34b83e43e71ae435be7835fc0caae13a7a5ff7f041e73a75c2caec65d3a62a83",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_57_1].dlg": {
+      "pl": "Świat nigdy ani razu nie wymknął się nierozumności. Teraźniejszość nie będzie inna.",
+      "kr_sha256": "fb0438fbc1e0bea43ef1a84804319fffa97f6c6cb7e3fe8a9e5d0fef4593cd2c",
+      "en_sha256": "d739a590c3ef422a90cde454849128cc5e356d4a6120640cbb4971c6264fa617",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_57_1].dlg": {
+      "pl": "Chyba oszaleli.",
+      "kr_sha256": "fb16fb9f445fd3d0c41f7f7bd0f8774ba73245e79deb886defc5b91009095752",
+      "en_sha256": "7d09aee14d700d118a8175b6042c465ae71e0040caed86ff3d51b0b1d52b617c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_57_1].dlg": {
+      "pl": "Choć sytuacja leży poza naszym doświadczeniem i pamięcią, jeśli pogrążycie się w teraźniejszości, będziecie w stanie ją pojąć.",
+      "kr_sha256": "47d7cf2a8e5edd8810f55ccf92c0c6189f2b0ec78df20ecef8805016838b7b8b",
+      "en_sha256": "08f0f7201ae7c199238255bbd55a6bf864e54f7c8ea08d92473da2cc8696ec4b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_57_1].dlg": {
+      "pl": "2 drgania z podłogi po lewej. 31 spojrzeń omiata nasze podatne punkty.\\nKierowniku, skoncentrowany szturm nadciąga.",
+      "kr_sha256": "e958951db159c247e593c1524fbab9c36fbe4e1bb710fc8f36e7a352fca72ab6",
+      "en_sha256": "7c8503cdd0d5513236720158b512a29b8de8584ae9f23e739b6566734f076b80",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_57_1].dlg": {
+      "pl": "Grzesznik #5, Meursault. Rozpoczynam nagrywanie. Odrębny rozkaz nie został wydany, lecz zawsze chciałem spróbować, gdy nadejdzie moja kolej.",
+      "kr_sha256": "1b7a0a6dd6dbf587ae16ae2680728f961be4a26db6fa30bbf5d46389f83e0205",
+      "en_sha256": "4e6ca4960b82c7cd63cd3cde59a252a13bded98ccfcec88b73704c80ed5aa6f2",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_57_1].dlg": {
+      "pl": "Wróg został zlikwidowany.",
+      "kr_sha256": "bc1faee962c8427bba61fb94fdc79ef669fadb0f2726e2fcf94b93bbcdb7cf9f",
+      "en_sha256": "326ee2b00dc1eab2854971ef4d181fda90370b5efda3f4569c340c95c0a837a3",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_57_1].dlg": {
+      "pl": "Grzesznik zlikwidował wielu wrogów.",
+      "kr_sha256": "d66b4af1e63e5afa4b58bc180b17e7afe13f4d0b976a31453bb5dd4a8d0cfc58",
+      "en_sha256": "b02e50e24bb9333fdec6df9ee41d103810ea8a7842d1b0883c87d9a40d9d7691",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_57_1].dlg": {
+      "pl": "Zadano obrażenia krytyczne.",
+      "kr_sha256": "107bf7893dcce9aaafc4795c5626543e175cf1ff3254ab20be25c1cffef2b1a4",
+      "en_sha256": "216d582d4d7ae2a9765cd8712dde56690d9a966aae50190b7a47eb6aaf6b161d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_57_2].dlg": {
+      "pl": "... Wrogowie wciąż zachowują wolę walki.",
+      "kr_sha256": "b3664bedf80a6003c7fb1b4f3804a144e697e2443ca5ff87591e418b9c57b427",
+      "en_sha256": "07754c43572133ddb74e2fbea105580e2e1a76680ce99a6756937153c44242e8",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_57_1].dlg": {
+      "pl": "Niestety, Kierowniku, kilku Grzeszników zostało rannych.",
+      "kr_sha256": "338c6b3b976b30ece82cf9d1a0d1f564a198ff0ef847a02218f97bb2f3065db6",
+      "en_sha256": "a47d54254bf1d23fe2e72a0c149a44f16212ad7b899b7b42c0598a212bdb16db",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_57_2].dlg": {
+      "pl": "Oceniwszy to doświadczenie, uważam, że nasza ogólna strategia wymaga rewizji... Co myślicie, Kierowniku?",
+      "kr_sha256": "b39a8a661907716ef01bf1bb716d14e0ff933e74094cde1e892cdce072c88e5c",
+      "en_sha256": "eafd6281fdd49a5ce1ebfc9709e4df0daa46008041fae8533b3810c427d6ba93",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_57_1].dlg": {
+      "pl": "Teraz należałoby przewinąć zegar, Kierowniku.",
+      "kr_sha256": "4e1ac87b36c83913bd651e9a04d0bb9e094fe1bad6ddd5ebc69d637a5aa63412",
+      "en_sha256": "07b131960846d483010f16463f4307db34ad7c6c51b4e36e48162b4a09a88d45",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_57_2].dlg": {
+      "pl": "Jeśli jesteście zbyt wyczerpani, by przewinąć zegar, rekomenduję przerwanie dowodzenia, wycofanie się i odpoczynek.",
+      "kr_sha256": "16b8609763ae6ae7d332e2d35a1a5fa921b75bef4c0746086498acb2a2b4233a",
+      "en_sha256": "6145ac03572cf28742ed9db345530f92d4893f1abb56fe2fc9edb3a4e98ff80c",
+      "origin": "ai"
+    }
+  }
+}

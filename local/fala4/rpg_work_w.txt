@@ -1,0 +1,418 @@
+15611 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Guess what? I'm a totally <i>kewl~</i> Furnishing, too. Yoink! Didn't even need to think.
+####
+15612 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<Didn't even hesitate, huh...>
+####
+15613 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+With that done, why don'tcha dudes be totally <i>kewl~</i> too and buy me?
+####
+15614 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I'll give ya a discount of 300 eyeballs if you're <i>kewl~</i> about it, how's that, my dudes?
+####
+15615 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I ask thee, in a manner most <i>kewl~</i>—what be thy price, with that most generous discount?
+####
+15616 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It makes me a totes reasonable 3,600 eyeballs. Far out, huh? Oops, or am I lowballing myself?
+####
+15617 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Silence descended around us as we all struggled to come to terms with that ridiculous asking price.
+####
+15619 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Really? This is all that's left inside the Closet?
+####
+15620 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+S-see if I care! I bet someone way, way richer than you'll splurge for me soon!
+####
+15621 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+But you're still pretty unremarkable.
+####
+15622 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Why don't you just give it back to the owner? Not like it'll change anything.
+####
+15623 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... No way! You can't just take back a gift!
+####
+15624 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hmm... Kinda disappointing, guys.
+####
+15625 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Why didn't you come to me first before anyone else?
+####
+15626 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+We weren't avoiding you, if that's what you're saying. We just happened to visit everyone here in the order they caught our eye...
+####
+15627 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+*scoff* Are you implying that I'm not as eye-catching as the others?
+####
+15628 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hmph! I know I'm on the somewhat petite side in this Hall, but there's no need to be so rude.
+####
+15629 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Forget it, I'm taking this.
+####
+15630 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+And don't think you'll be getting a good-bye <i>OR</i> a thank-you discount from me!
+####
+15631 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+That's too bad, then. We won't be able to afford you without a discount.
+####
+15633 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Thank you... Thank you ever so much for bringing me such a precious item.
+####
+15634 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Tsk. That's a stupid fucking policy, isn't it?
+####
+15635 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Why is the couch so mad?
+####
+15636 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It's not like it's doing us a favor. We're the ones giving, aren't we?
+####
+15637 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Because that couch thinks that they are entitled to our generosity.
+####
+15638 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Those who feel entitled... tend to forget that they ought to be grateful instead.
+####
+15639 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I hope this isn't an imposition, but... Oh, every garment you brought me is simply beautiful... I'll go with this one.
+####
+15640 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+And this one...
+####
+15641 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Aaaaand this one.
+####
+15642 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+One item per customer.
+####
+15643 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Ah, really?
+####
+15644 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Oh... I'm sorry, I must've gotten ahead of myself. The sunshine's been so warm lately, I feel like I'm floating.
+####
+15645 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+But don't you think it's rather heartless of you to throw me <i>one</i> miserable scrap of sacking and expect me to go over the rainbow?
+####
+15646 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It's our policy.
+####
+15648 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Me this one!
+This one!
+####
+15649 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Alas, we have not with us such a grand sum of—
+####
+15650 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+What a bum!
+What a bum!
+####
+15651 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+How cruel of thee...!
+####
+15652 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Don't take it too personally, Don Quixote. We <i>are</i> a bit strapped for eyeballs at the moment.
+####
+15653 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Are we bums?
+####
+15654 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Fiiiieee... It burneth mine heart to be subjected to such derision... Young Pwie, I promise thee—though we may be ocularly disenfranchised, thou shan't grow up in an impoverished childhood...!
+####
+15655 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<Really tugs at your heartstrings, huh...>
+####
+15657 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Wow!
+Wow!
+####
+15658 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Thankies!
+Thankies!
+####
+15659 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<Glad this is still easy, at least.>
+####
+15660 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Wanna buy me?
+Buy me!
+####
+15661 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+9,900 eyeballs! A steal!
+A steal!
+####
+15662 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Thine offer is the most exorbitant price we have heretofore encountered!
+####
+15663 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Yep, yep!
+Yep, yep!
+####
+15664 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Cuz I'm awesome!
+I'm awesome!
+####
+15665 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hey, man. That coat looks pretty heavy. Why don't you try hanging it from me?
+####
+15666 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+(No response. Couldn't be bothered, it seems.)
+####
+15667 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Do ya mind, my dudes? It's finally my turn to sunbathe, and you're blocking the light.
+####
+15668 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+How do you like this bright red cushion I've got? Put me in any room, and I'll fill it with just the appropriate kind of vitality any classy home needs!
+####
+15669 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+My body is quite cushy. Feel free to take a seat before you go. Hmm... You must be quite tempted to sit on me right about now.
+####
+15670 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Do you even know what the word <i>Vanitas</i> means? Go away, uneducated fools have no business purchasing me.
+####
+15671 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+One day I'll get a <i>kewl~</i> customer who's down for a <i>kewl~</i> deal.
+####
+15672 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I'll be worth at least 5,000 Eyeballs now! But for you, I'm available for... an exclusive price of <i>9,000</i> Eyeballs. Hmph!
+####
+15673 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Oh, excuse me...
+####
+15674 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Are you really having trouble understanding what "Get lost, fuckwit" means?
+####
+15675 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<Some of them don't seem to want to talk to us... if they're even capable of speech.>
+####
+15676 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<Right... Then the light must be affecting the Furnishings somehow. Let's head down to the Furniture Hall and try again.>
+####
+15677 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+As much as I'd like to give them the clothes, there isn't much we can do if their first reaction when we try to talk to them is to attack us... I wonder what other options we have?
+####
+15678 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hmmmmmmmmm... Quite the pickle indeed... Aha! Perchance, we need only initiate conversation with them as many times as it takes for them to return the favor?!
+####
+15679 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<But Meursault's going to have to go through a gruesome death every time we talk to the wrong Furnishing...>
+####
+15680 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I'faith...
+####
+15681 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hmm... Ah, right. I think Furnishings in the brighter parts of the hall were more willing to lend us their ear, even if they were a little curt.
+####
+15682 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I wonder if the light put them in a good mood~?
+####
+15683 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<The brighter parts?>
+####
+15684 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Aha! Indeed, I too heard the quibble of voices when walking under the sunshine, which were entirely absent while we were in shadows...
+####
+15685 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Every Furnishing with which communication was possible was exposed to light.
+####
+15686 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... We need a heart shard. I request that you hand yours over to us.
+####
+15687 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+W-what is the meaning of this? A-and... ye were all mobile, all along?!
+####
+15688 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<But we were more generous about it than we were last time... Was that not enough?!>
+####
+15689 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+*yawn* Tried to get some shut-eye... but the sunshine kept me up.
+####
+15690 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I'm going to need more than one article of clothing if I want someone to buy me before the sunshine grows even warmer.
+####
+15691 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Bet that closet's hiding even <i>kewl~</i>er goodies inside.
+####
+15692 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I bet they've got some luxury stuff hidden inside that you uncultured swines couldn't even recognize.
+####
+15693 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I hope this isn't an imposition, but would you mind giving me everything you have?
+####
+15694 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Want all of it!
+All of it!
+####
+15695 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+W-wait, what—?!
+####
+15696 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Move, move! Me first pick! Me first pick!!
+####
+15697 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Excuse me.
+####
+15698 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Thus—
+####
+15699 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Not fairly.
+####
+15700 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Wasn't fair. Curtain didn't get as many pieces.
+####
+15701 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Wh-whatever seemeth to be the problem, young Pwie? 
+####
+15702 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+No, no... Kid's got a point. I never got as many as the rest of you did. This isn't very far out, my dudes. Everyone's supposed to get the same amount.
+####
+15703 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+*yawn* Guess it's not so fair when someone has more than others.
+####
+15704 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Oh? Hello, Mister Lamp. When did you...?
+####
+15705 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+You can get out of my way if you have no further business with the closet.
+####
+15706 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+What brazen sabotage... Looking to snatch away my potential customers, eh? I won't take it sitting down!
+####
+15707 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<... What a pack of vultures.>
+####
+15708 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+H-halt! Canst thou not see, that the Closet has naught left to give?! Cease this robbery this instant! Cease!
+####
+15709 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The Furnishings backed off a little at Don Quixote's urgent intervention,
+####
+15710 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+but they continued to circle the fallen Happy Closet, greedily eyeing for an opportunity to snatch up more adornments that may or may not be there.
+####
+15711 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+All of the Closet's possessions hath already been distributed fairly amongst thee.
+####
+15712 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The Happy Closet opens up without a word.
+####
+15713 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hmm... Fond of questions with no easy answers, art thou not? The one we "follow" at present is Manager Esquire, yet...
+####
+15714 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+You don't follow me, but you still wanna bring me to higher floors.
+####
+15715 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+What do you want?
+####
+15716 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+We pursue the enactment of justice! If there be downtrodden and troubled souls, we seek to assist them with nary a concern for how their woes came to be!
+####
+15717 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Strangers... You say a lotta complicated stuff.
+####
+15718 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+With all that said, you still don't follow me.
+####
+15719 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Oh, stop it with your pearl-clutching.
+####
+15720 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<Not that I expected them to be any different, but they don't hesitate to open up, even for a request like this...>
+####
+15721 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hm... Though the necessity of it leaves us no other option... it must be said that this leaves a discomforting rot in one corner of my chest.
+####
+15722 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+To lose one's heart is to lose one's life... And life is of greater import than even the preciously limited colección such as this...
+####
+15723 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+If you were in the same situation, would you willingly give up your collection of badges to help the people in need?
+####
+15724 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Mmm... If it be in service of helping the troubled, then I shall fain part with my entire colección—!
+####
+15725 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+—eeeeeeeehhhhhhhhh, though, mayhap thou wilt be merciful and spare the limited edition <b>Red Mist</b> commemorative badge? 'Twould leave me with naught but sorrow were I to be deprived of even that...
+####
+15726 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+What's a badge?
+####
+15727 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+They are remembrances bearing commemorative emblems of great Fixers; I wear them so that they may forever live on in mine heart.
+####
+15728 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Fixers...? Is that the Voice you follow?
+####
+15729 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... As we reel from the sudden turn of events, the Furnishings shove us aside and descend upon the motionless Happy Closet like a flock of carrion birds.
+####
+15730 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Their body remains unfurled even as they are knocked down to the ground.
+####
+15731 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+*yawn*... Shame, Rocking Chair sold for 2,100 eyeballs. Would've been me had they not been wearing that newfangled scarf. Now they'll get to sleep forever—must be so, so very nice...
+####
+15732 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Keep dreaming, you greedy thing. You took the most clothes out of Happy Closet, you know?
+####
+15733 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hope there's a cow-print shin somewhere in there... That'd be pretty <i>kewl~</i> ya know?
+####
+15734 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+You bitch, that lower lip you just took is pretty much a set with the philtrum I chose!
+####
+15735 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Leave the eyebrows!
+Leave the eyebrows!
+####
+15736 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+(There's no movement. Only remnants of the pillaging remain.)
+####
+15737 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+(Between the remnants of broken furniture, a red, congealed lump can be seen.)
+####
+15738 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hmm...? What's this...?
+####
+15739 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<The... heart.>
+####
+15740 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... This one didn't want to take anything.
+####
+15741 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+So why did this happen to them?
+####
+15742 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Their greed was their undoing.
+####
+15743 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... truly given away everything, haven't they?
+####
+15744 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Don Quixote's sullen gaze lingered on what was left of the Happy Closet. She unpinned a Fixer badge hidden in her jacket and placed it gently on the floor, next to the Closet's remains.
+####
+15745 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Seeing that, Pwie also took a moment to briefly contemplate what remained of the Closet...
+####
+15746 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... and after having come to a decision, carefully placed the red handkerchief from the third floor on top of the remains.
+####
+15747 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Let's go.
+####
+15748 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Did you... point out the discrepancy to get them to fight each other?
+####
+15749 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Yeah. I thought...
+####
+15750 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... if I pointed it out, they'd start going at each other's throats.
+####

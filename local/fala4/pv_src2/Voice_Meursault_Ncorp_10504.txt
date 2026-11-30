@@ -1,0 +1,24 @@
+get|Here is the hammer of the One Who Grips.
+lobby_morning|The time is ripe to discipline the body. I suggest that you participate in the gathering as well to help cleanse your mind.
+lobby_noon|I did not anticipate encountering you at this hour. If you have any woes regarding your work, please don’t hesitate to inform me.
+lobby_night|I suggest you retire to bed early so that you may preserve your strength. As for myself… there is a matter that needs me to be gripped.
+smalltalk1|It is one’s highest honor to aid the One Who Grips. I still have not forgotten the moment I was appointed as such.
+smalltalk2|So you are curious about this nail. This one is used to manufacture N Corp’s canned experiences. As for its use… You would do well to see where it’s used yourself.
+smalltalk3|This mask has been bestowed upon me by the One Who Grips. The one I wore in the past could no longer conceal the tubes carrying lifefluid.
+smalltalk4|…It seems that there is someone recently holding the attention of the One Who Grips. It involves something about the potential to serve as a Nail. I would like to know how you determine who to appoint. Please share your wisdom.
+smalltalk5|I am but a Hammer, serving a single Nail. Although the One Who Grips insists that I teach that disciple, a seed with the bearings of a Nail… Nay. If the One Who Grips instructs, then I am to follow.
+neglect|The hammer always waits in place, ready to be gripped.
+formation|I am here.
+battleentry|They shan’t rest beneath the earth.
+battle_select|I heed your words.
+battle_endcommand|You shall repent.
+battle_break|Such feeble faith.
+battle_enemy_break|A worthless resistance.
+battle_kill|The heretic has been purged.
+battle_dead|The hammer… shall pursue you to the end…
+choice_success_p|For the One Who Grips had ordered me to succeed.
+choice_fail_n|It was the fault of my inability.
+battle_clear|If the One Who Grips is satisfied, that is enough for me.
+battle_clear_ex|I devote this superb victory to the One Who Grips.
+battle_defeat|It is all… the fault of my weakness…
+gacksung|Though I believe myself to be ever too puny to deserve such recognition, I will accept if you insist.

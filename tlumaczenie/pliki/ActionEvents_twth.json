@@ -1,0 +1,184 @@
+{
+  "entries": {
+    "dataList[id=971104].desc": {
+      "pl": "Badacze LCE busy w ruchu, każdy z rozmaitymi rzeczami odzyskanymi z Domu Pajęczyn w dłoniach.\\n\\nRozpoznawszy coś z tej góry, stanęliśmy osłupiali nad przedmiotem—aż w końcu jeden z badaczy postanowił do nas zagadać.\\n\\n„Oh, to próbki wzięte z Korytarza, który wyglądał jak galeria Ringu. Skończyliśmy z analizą składników, więc śmiało je weźcie, jeżeli potrzebujecie.”\\n\\nCo robimy?",
+      "kr_sha256": "6f9b453c94e380204866cd5ebf85fd7a0a7ac2ba65403e74faaac2fc63f59885",
+      "en_sha256": "884e3b2e0cb137804929072660f7ea1d8934ed09d3762cc028af56ac9e5f2bd3",
+      "origin": "ai"
+    },
+    "dataList[id=971104].name": {
+      "pl": "LCE Odzyskuje Dzieła Ringu",
+      "kr_sha256": "0df6bfe0465042ef9682561ad8f697063b8b9e415a8105ba62743e0ba651f001",
+      "en_sha256": "ca88b077af24b3ea3a73b224f5f8e26ace53ebf385a0a621d760c236b8c4e987",
+      "origin": "ai"
+    },
+    "dataList[id=971104].options[#0].message": {
+      "pl": "Bierzemy coś uczynionego z kości i muskulatury.",
+      "kr_sha256": "3a3833a086bc1be5d09b661017c557681bca44d367e9604186c18279aae4e83f",
+      "en_sha256": "e17c46d10a1df149a6d352632213b5c8798be320ec9f08995f7a8473fffbfc48",
+      "origin": "ai"
+    },
+    "dataList[id=971104].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Żądzy i Zazdrości. Sukces daje podarunek E.G.O Charge.",
+      "kr_sha256": "bfc3dad4a2a3381584b80d90ef7d274f2dd3bc2e71cda534f5762d292a912029",
+      "en_sha256": "e6bc6b1d1d722a73d6a3ad7ef296916dffec83707b0712adce4a963af049e2be",
+      "origin": "ai"
+    },
+    "dataList[id=971104].options[#1].message": {
+      "pl": "Bierzemy coś uczynionego z mięsa i skóry zwierzęcej.",
+      "kr_sha256": "209985923339a8f1e8fefa02fb6f89e13bcbab9ca7dae9018647cf9d77909602",
+      "en_sha256": "e499af984a2e1e90c5ed505f1e5975f3a23eb465199249c07028cbcfe9a7552c",
+      "origin": "ai"
+    },
+    "dataList[id=971104].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Żądzy i Smutku. Sukces daje podarunek E.G.O Tonienia.",
+      "kr_sha256": "42ff5ed4b81a6c6c0822493d256e605b169e44edfd89c273b34324316334c2fb",
+      "en_sha256": "7674ecb674468f3f55474cc99af5afada3ff43bfddccd179cae184669e8cb43e",
+      "origin": "ai"
+    },
+    "dataList[id=971104].options[#2].message": {
+      "pl": "Zawracamy.",
+      "kr_sha256": "2022612b09c5583149e76c6ff0b3fb269b84f1819e039484017551f5942022d2",
+      "en_sha256": "a52756dd6fc79a08c613b4c437fab2d21dcd9fa437de7a39c48928f36f2161b7",
+      "origin": "ai"
+    },
+    "dataList[id=971104].options[#2].messageDesc": {
+      "pl": "Brak specjalnego efektu",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=971104].options[#2].result[#0]": {
+      "pl": "Któżby w ogóle pomyślał o braniu tych kup mięsa i futra?",
+      "kr_sha256": "11cf2fa8579e8622bbb19a4e68ac7bc32c9c33b582be3a2704e8e3cf8444ef29",
+      "en_sha256": "d26a62fe5d43cd0961abe29fdd1bfe1a2521047989344669d13e8c1ae01315e5",
+      "origin": "ai"
+    },
+    "dataList[id=971105].desc": {
+      "pl": "Łagodna, uspokajająca muzyka grająca z nieznanego źródła łaskocze nasze uszy.\\n\\nPodążywszy za dźwiękiem, natrafiliśmy na przestrzeń zawierającą wiele dzieł sztuki.\\n\\nZaczęliśmy ostrożnie się rozglądać, uświadamiając sobie, że pewnie wkroczyliśmy do jednej z galerii Ringu... i natrafiliśmy na podest dla dzieła—z tym że nie było na nim żadnej sztuki.\\n\\nBył na tyle mały, by unieść go jedną ręką, więc nie byłoby zbyt wielkiego kłopotu zabrać go ze sobą.\\n\\nBierzemy?",
+      "kr_sha256": "4c46fde9d64ffa733f8426d2de956401b475001d24db2288dee2e77282a56fae",
+      "en_sha256": "31e89ea47edf9f230a6cf206a3d42891cb667bae940f5c8501143c0ebd7b7b37",
+      "origin": "ai"
+    },
+    "dataList[id=971105].name": {
+      "pl": "Galeria szkoły Fauwistów The Ring",
+      "kr_sha256": "799c0b89867de50d6f8bcde960da534a50af894d9cf9fe631a5b1d98a28df5db",
+      "en_sha256": "1c5630ba011d66131e4ce8d5bea9e41cc3d8b250a681f556ceb8ec49b864eedd",
+      "origin": "ai"
+    },
+    "dataList[id=971105].options[#0].message": {
+      "pl": "Bierzemy go.",
+      "kr_sha256": "f7ead210cf5048092abf976c0216528fea766f910851c8bf175cf12cfcb34aec",
+      "en_sha256": "ee32b371f2b98aaff573fed6105d2e2e2cabaec60aff4db86d20ec05b7d10931",
+      "origin": "ai"
+    },
+    "dataList[id=971105].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Żądzy. Sukces daje podarunek E.G.O Krwawienia.",
+      "kr_sha256": "34d320b0e20faab50092c4e7af15d6d4861020814691a4e655c9200872c6323f",
+      "en_sha256": "cccfc896645e8187a07a2e6ce426395e7f567f735559f8e1ea982f5b2a3afdeb",
+      "origin": "ai"
+    },
+    "dataList[id=971105].options[#1].message": {
+      "pl": "Zostawiamy to.",
+      "kr_sha256": "e031a869334ae160daf921397507d40878b1055711ad8b94e6c746551d7b45af",
+      "en_sha256": "c7cc6b64ada2c34f5537d90d0a56bc58f3bc34e74d275c7ed8d1080ff56da570",
+      "origin": "ai"
+    },
+    "dataList[id=971105].options[#1].messageDesc": {
+      "pl": "Brak specjalnego efektu",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=971105].options[#1].result[#0]": {
+      "pl": "Zdaje się, że nie ma dla niego żadnego natychmiastowego użytku. Nie ma potrzeby zwalniać się tym dociskaczem do papieru.\\n\\nPostanowiliśmy zostawić podest za sobą.",
+      "kr_sha256": "85472bef03b4cff2f5a50b10188e9b22adcc8794f705879b4abe5db463c451af",
+      "en_sha256": "526fb27b0b48f341e1092258f6c177379c5f3dd4d414010815265b0e1e56edaa",
+      "origin": "ai"
+    },
+    "dataList[id=971106].desc": {
+      "pl": "Eksplorujemy halę wypełnioną bezkończeniami ciągnącymi się gablotami. Sufit jest tak wysoki, że nie możemy nawet zobaczyć, gdzie się kończy.\\n\\nNajpierw próbowałem liczyć, ile pudełek z zabawkami minęliśmy, ale rychło zgubiłem rachubę...\\n\\n„Co to jest?”\\n\\n... i natrafiliśmy na model stawowej dłoni, stojącej dumnie w samotnej chwale.\\n\\nPalce są zgięte w pięść, jakby chciały coś uchwycić między nimi—pięściak.\\n\\nMoże zdołamy znaleźć dla tego użytek, jeżeli zdołamy uwolnić go z pięści?",
+      "kr_sha256": "8a991abacf9dc63d9aa7a2f4b782518552f81f5dbfaeaa8cbcd97c0e265d0f7d",
+      "en_sha256": "cd655c2e0819166c9432bcfa4b2a5b6b14b5734f26d0037cd3b1d415acefd028",
+      "origin": "ai"
+    },
+    "dataList[id=971106].name": {
+      "pl": "Cichy korytarz Middle",
+      "kr_sha256": "9c9567240c1f33056ebd701ada8657c400f2e4c44c6ff9d777e0d936c7b63a64",
+      "en_sha256": "f7cc664e9aa8b4e5fc92ef816abf83e1637f5b12256c309aa12234bd07082bdc",
+      "origin": "ai"
+    },
+    "dataList[id=971106].options[#0].message": {
+      "pl": "Bierzemy go.",
+      "kr_sha256": "f7ead210cf5048092abf976c0216528fea766f910851c8bf175cf12cfcb34aec",
+      "en_sha256": "ee32b371f2b98aaff573fed6105d2e2e2cabaec60aff4db86d20ec05b7d10931",
+      "origin": "ai"
+    },
+    "dataList[id=971106].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Zazdrości. Sukces daje podarunek E.G.O Obuchowych.",
+      "kr_sha256": "f5fd7e1242f6eae6f9122097dbcf559146be67ea6939a996270f0f3f827c5dc0",
+      "en_sha256": "e2ffe07c3a4278ddd450ea159cc6a481698aa77eaa2057b7cbb9677696f7a790",
+      "origin": "ai"
+    },
+    "dataList[id=971106].options[#1].message": {
+      "pl": "Zostawiamy go.",
+      "kr_sha256": "2a857db7d56ae04475ca01c7e7ccb5a563a8ab6154f924ba5c4a033170605160",
+      "en_sha256": "c7cc6b64ada2c34f5537d90d0a56bc58f3bc34e74d275c7ed8d1080ff56da570",
+      "origin": "ai"
+    },
+    "dataList[id=971106].options[#1].messageDesc": {
+      "pl": "Brak specjalnego efektu",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=971106].options[#1].result[#0]": {
+      "pl": "Niepewni, do czego moglibyśmy użyć tego, wszakże...\\n\\nCoś w tym, jak samotnie siedział poza pudełkami z zabawkami, też wydało mi się dość podejrzane. Postanowiliśmy zostawić go tam.",
+      "kr_sha256": "34f4396d441d659a0a03e35e361e3bc62503f66942201358b5ffb2292a8598f7",
+      "en_sha256": "6293a451bfaa020b877b109abebf994ffe08c179e7597601171b3369899812ed",
+      "origin": "ai"
+    },
+    "dataList[id=971107].desc": {
+      "pl": "Łagodna, uspokajająca muzyka grająca z nieznanego źródła łaskocze nasze uszy.\\n\\nPodążywszy za dźwiękiem, natrafiliśmy na przestrzeń zawierającą wiele dzieł sztuki.\\n\\nZaczęliśmy ostrożnie się rozglądać, uświadamiając sobie, że pewnie wkroczyliśmy do jednej z galerii Ringu... i natrafiliśmy na podest dla dzieła—z tym że nie było na nim żadnej sztuki.\\n\\nBył na tyle mały, by unieść go jedną ręką, więc nie byłoby zbyt wielkiego kłopotu zabrać go ze sobą.\\n\\nBierzemy?",
+      "kr_sha256": "4c46fde9d64ffa733f8426d2de956401b475001d24db2288dee2e77282a56fae",
+      "en_sha256": "31e89ea47edf9f230a6cf206a3d42891cb667bae940f5c8501143c0ebd7b7b37",
+      "origin": "ai"
+    },
+    "dataList[id=971107].name": {
+      "pl": "Galeria szkoły Fauwistów The Ring",
+      "kr_sha256": "799c0b89867de50d6f8bcde960da534a50af894d9cf9fe631a5b1d98a28df5db",
+      "en_sha256": "1c5630ba011d66131e4ce8d5bea9e41cc3d8b250a681f556ceb8ec49b864eedd",
+      "origin": "ai"
+    },
+    "dataList[id=971107].options[#0].message": {
+      "pl": "Bierzemy go.",
+      "kr_sha256": "f7ead210cf5048092abf976c0216528fea766f910851c8bf175cf12cfcb34aec",
+      "en_sha256": "ee32b371f2b98aaff573fed6105d2e2e2cabaec60aff4db86d20ec05b7d10931",
+      "origin": "ai"
+    },
+    "dataList[id=971107].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Żądzy. Sukces daje podarunek E.G.O Krwawienia.",
+      "kr_sha256": "34d320b0e20faab50092c4e7af15d6d4861020814691a4e655c9200872c6323f",
+      "en_sha256": "cccfc896645e8187a07a2e6ce426395e7f567f735559f8e1ea982f5b2a3afdeb",
+      "origin": "ai"
+    },
+    "dataList[id=971107].options[#1].message": {
+      "pl": "Zostawiamy to.",
+      "kr_sha256": "e031a869334ae160daf921397507d40878b1055711ad8b94e6c746551d7b45af",
+      "en_sha256": "c7cc6b64ada2c34f5537d90d0a56bc58f3bc34e74d275c7ed8d1080ff56da570",
+      "origin": "ai"
+    },
+    "dataList[id=971107].options[#1].messageDesc": {
+      "pl": "Brak specjalnego efektu",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=971107].options[#1].result[#0]": {
+      "pl": "Zdaje się, że nie ma dla niego żadnego natychmiastowego użytku. Nie ma potrzeby zwalniać się tym dociskaczem do papieru.\\n\\nPostanowiliśmy zostawić podest za sobą.",
+      "kr_sha256": "85472bef03b4cff2f5a50b10188e9b22adcc8794f705879b4abe5db463c451af",
+      "en_sha256": "526fb27b0b48f341e1092258f6c177379c5f3dd4d414010815265b0e1e56edaa",
+      "origin": "ai"
+    }
+  }
+}

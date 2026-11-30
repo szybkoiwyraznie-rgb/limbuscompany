@@ -1,0 +1,24 @@
+get|Haah... Please hold that laughter. Does it look like I wore this because I liked it?
+lobby_morning|It's morning, and I already feel like ass... Oh, sorry, did you hear that? But... it really is true.
+lobby_noon|You know, this sticky thing tastes awful. How do I know...? I couldn't be bothered to take it off during lunchtime, and... let's stop here.
+lobby_night|Upsides, you ask... Check this out. The wings glow. Don't have to turn on the lights at night. I guess that's the one upside it has.
+smalltalk1|Weirdly enough... while it drags my mood down to the bottom of the barrel, it's not actually as heavy as it looks.
+smalltalk2|Ahah! ...L-Leave me alone, please... Haah, I keep laughing like drunkards ever since I put this on. It sucks.
+smalltalk3|...How many times do you have to ask? I can't fly. I mean, look how small these wings are, and... Haah, forget it.
+smalltalk4|Mmm... A glass of fairy wine... What makes me keep saying this stuff? Manager! You know the answer, right?!
+smalltalk5|I still don't know why I have to use this thing... but, it does get more familiar as I keep using it. No! I am NOT talking about this jelly-like thing, I specifically mean the weapon!
+neglect|Haah... I don't even feel like sitting, this thing sticks to chairs if I try...
+formation|Let's go free some technology. I'm not too used to this, so... I might be a bit slow.
+battleentry|Ugh... It's gooey.
+battle_select|Not in the mood, please make it short.
+battle_endcommand|Here I go!
+battle_break|Bwegh...
+battle_enemy_break|A toast! ...I mean, a clean hit, right?
+battle_kill|Knocked out by the booze.
+battle_dead|Bah... You had to keep being sticky... to the bitter end...
+choice_success_p|Observing with gluey tenacity paid off.
+choice_fail_n|Ugh, it's this thing's fault for getting in the way.
+battle_clear|Phew. That's dealt with somehow. ...This will help free more technologies, right?
+battle_clear_ex|Ahah! Now that that's done, let's drink some fairy... Oh, there I go again with the twaddle... Let's get back.
+battle_defeat|Damn it... We've failed to liberate. Nothing is working out.
+gacksung|Oh, joy... I get recognition for this nonsense... Not sure how I should feel about it.

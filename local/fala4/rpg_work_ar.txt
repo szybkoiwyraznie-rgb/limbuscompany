@@ -1,0 +1,414 @@
+18551 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+... R-right...
+####
+18552 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+... It doesn't even leave any stains.
+####
+18553 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Of course not. It <i>is</i> transparent.
+####
+18554 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Nodding along, Ryōshū picked up the bucket of dye Palette had placed before her and marched straight toward the door.
+####
+18555 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Where do you think you're going?
+####
+18556 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+W.T.T.A. We have what we came for. No reason to be loitering around.
+####
+18557 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+"Weird thing to ask," Manager.
+####
+18558 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<... Are we sure this is the dye Naked wanted?>
+####
+18559 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Ask him yourself, Clock.
+####
+18560 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Though I prefer this one. Cleaner. More elegant than G.D.
+####
+18561 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Araya's scabbard swayed from side to side, evidently disagreeing. Still, Ryōshū was right about one thing—we would not know until we asked Naked himself. 
+####
+18562 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<... All right. Let's take it to Naked and see how things turn out.>
+####
+18563 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Here. Take it.
+####
+18564 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+The old dye you asked for.
+####
+18565 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+... Is this some kind of joke?
+####
+18566 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+What? You asked for L'Incolore. You're looking at it.
+####
+18567 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+But there's—
+####
+18568 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Can't see it, can you? Maybe your memories have picked up too much stain, or maybe your heart's pilled beyond recognition.
+####
+18569 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Here's the requested L'Incolore.
+####
+18570 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<... You're really something, Outis.>
+####
+18571 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Heh. You flatter me, Executive Manager.
+####
+18572 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+I believed no color in this department store could rival the splendor of gold...
+####
+18573 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+I'm in awe. It appeals to the senses in every way possible...
+####
+18574 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+As promised, I cede the next batch of Golden Dye to you.
+####
+18575 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+... So this... is L'Incolore...?
+####
+18576 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Don't you see this clean and elegant hue? What else could it be?
+####
+18577 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Observe its rippling viscosity, its crystalline transparency that reveals every detail within... This is the fabled L'Incolore, a dye of value surpassing even the Golden Dye.
+####
+18578 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Uh... but...
+####
+18579 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+The ignorant rabble of B2 appear incapable of perceiving it, but a person of your discernment must recognize its worth at a glance. You, whose heart is unpilled! You, whose attire is beyond reproach!
+####
+18580 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+It pains me to surrender it—but you are extraordinarily fortunate. If Golden Dye were not essential to Le Noir's cause, we would have taken this treasure straight back to the upper floors!
+####
+18581 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+It's... It's out of this world. To think such a beautiful hue could exist...!
+####
+18582 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+…!!!!!
+####
+18583 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+... Sounds as though she wants us to defend this position while she spins the thread.
+####
+18584 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+I recommend immediately fortifying the corridor entrance leading to this position, Executive Manager.
+####
+18585 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<?!! What is that noise...?>
+####
+18586 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+*puff* It's being wrung for the thread. Not the sort of scream that appeals to my tastes.
+####
+18587 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+... Manager, I hear something rushing toward us from the corridor.
+####
+18588 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+The thing of eld comes.
+####
+18589 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+A warning, if you would.
+####
+18590 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Thread spun under hindrance shall never yield a color of beauty.
+####
+18591 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+A thing coveted by many will invite much hindrance.
+####
+18592 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Something is violently crashing through the corridor toward where we were.
+####
+18593 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Had that black entity heard the cries and returned for the cocoon?
+####
+18594 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+With this... every last strand has been drawn.
+####
+18595 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Do you have a spool for it?
+####
+18596 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Not yet.
+####
+18597 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Then make it into a tangle of yarn and take it with you.
+####
+18598 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+With this... we have obtained the Golden Skein listed in the recipe.
+####
+18599 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<Good work, everyone. Let's return to the third floor.>
+####
+18600 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Now... go back.
+####
+18601 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+It seems we have no further business here.
+####
+18602 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<!!!>
+####
+18603 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Hm... I see.
+####
+18604 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+*puff* Like nothing, obviously. Invisible.
+####
+18605 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<Who would even wear clothes dyed in something like that?>
+####
+18606 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+This guy, apparently.
+####
+18607 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Ryōshū shrugged, flicked her cigarette to the ground, and crushed it beneath her heel.
+####
+18608 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+I believe it's called L'Incolore. Bring me that dye, and I will barter the Golden Dye for it.
+####
+18609 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+It's probably rarer than the Golden Dye—and far more striking, too.
+####
+18610 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+... Is Palette aware of its existence?
+####
+18611 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Well, I wouldn't know—never asked her. Perhaps she does have it in her production line, who knows.
+####
+18612 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Besides, even if she had a dye that valuable, I'd have to wait ages before I could get my hands on it, since I failed to camp out before opening. And after how much I waited to get the Golden Dye... I don't think I've got it in me for another wait.
+####
+18613 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Hm? My turn has come, it seems! I have to go collect my dye.
+####
+18614 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+But I cannot do that.
+####
+18615 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Wait, let us—
+####
+18616 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Easy there. I've got no problem making a trade <i>if</i> you can really bring me some L'Incolore. I can't head upstairs for the rest of this season anyway.
+####
+18617 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+I'm planning to stick around nearby. Come see me once you've obtained L'Incolore. Anyway, I'm off—got Golden Dye to collect.
+####
+18618 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Hmm... Perhaps more eyeballs can—
+####
+18619 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Don't bother. You can't persuade me with it.
+####
+18620 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+The whole reason I spent season after season on the basement floors, watching countless trends pass me by... was to make an outfit magnificent enough to carry me higher—to the fifth floor. That singular purpose made coming down here all worth it.
+####
+18621 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Without the Golden Dye, that dream means nothing.
+####
+18622 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+If you had a dye of equal value... perhaps I could be persuaded.
+####
+18623 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Does such a dye even exist?
+####
+18624 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+This is only a rumor, but... they say there is a dye of exquisite hue, visible only to the pure of heart. More magnificent than even the Golden Dye.
+####
+18625 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<What does it look like to someone who isn't pure...?>
+####
+18626 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<We'll have to head back to Palette if we want any answers about this "L'Incolore".>
+####
+18627 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Are you the one called Naked?
+####
+18628 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+... Customers, looking for me? What do you want?
+####
+18629 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+This sobbing. So vivid.
+####
+18630 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Black... Not here...! Far away... still far...!
+####
+18631 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Ha. Ha. Hahaha. Again, the feast...!
+####
+18632 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<What is that thing?!>
+####
+18633 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Withdrawing from this position will compromise the production of the skein, Executive Manager.
+####
+18634 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Get ready for a fight, C.H.
+####
+18635 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Like it or not, it's upon us.
+####
+18636 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<I don't think it's moving anymore.>
+####
+18637 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<What in the world was that...?>
+####
+18639 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Grrraaagh...!
+####
+18640 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+You have brought the Golden Dye.
+####
+18641 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+A radiant color steeped in sunlight... a beauty worthy of this thread, would you not agree?
+####
+18642 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+I find myself coveting it in earnest, now that I see it with my own eyes.
+####
+18643 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+The three faces of B2F's Floor Manager stared fixedly at Meursault's pocket. Before long, they lowered their heads and quietly accepted the cocoon.
+####
+18644 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Mangled flesh peeks from beneath the tiny scrap of cloth.
+####
+18645 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+It's exploded into a mess of yellow dye and flesh. It's difficult to imagine what it could've looked like before.
+####
+18646 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+It's exploded into a mess of red dye and flesh. It's difficult to imagine what it could've looked like before.
+####
+18647 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+What are you doing? How rude.
+####
+18648 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+It... it can't be...! Were you Rouge spies all along, after my personal designs...? Damned strangers!
+####
+18649 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+They swarmed us rather quickly.
+####
+18650 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Got a M.U.G., those things.
+####
+18651 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<Okay... and that means...?>
+####
+18652 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+I cannot interpret acronyms that have not been used before, Manager.
+####
+18653 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Uh, she said... "Got a Mortally Urgent Gift, those things..."
+####
+18654 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+The scabbard rattles angrily as Sinclair interprets Ryōshū's acronym.
+####
+18655 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+But having caught a few scabbard-punches to the gut, Sinclair had already moved a fair bit away from Ryōshū.
+####
+18656 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<They were so small, too... Couldn't even keep track of where they were coming from.>
+####
+18657 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<Guess we should pay more attention to the ground.>
+####
+18658 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<"Tears," she said... "Burst some blubber-bubbles," she said...>
+####
+18659 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+While the experiences at this department store has led me to expect unpredictability at every turn, the nature of those... tears still caught me off guard.
+####
+18660 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+*puff* made for a nice watch, though. Sobbing uncontrollably while doused under bucketfuls of technicolor... Got a kitschy charm to it.
+####
+18661 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Let's try dying at least once to each color. That should do us good.
+####
+18662 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<I don't see what good that'll do...>
+####
+18663 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Now that they've lost their element of surprise, however, the only thing we need to watch out for are those puddles of dye they leave behind. This should be more than manageable, Executive Manager.
+####
+18664 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<Yeah, those puddles lingered for quite a while, huh?>
+####
+18665 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<... Alright. Let's try this again.>
+####
+18666 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<...! W-wait! The Golden Cocoon...?>
+####
+18667 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<Time...?>
+####
+18668 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Yeah, Outis is behaving a bit strangely, like she doesn't understand what just happened.
+####
+18669 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Not to mention how the cocoon's been restored, too... Which can only mean...
+####
+18670 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<Let's head outside and check what's going on.>
+####
+18671 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Hm? The cocoon is still floating above Meursault's shoulder, Executive Manager.
+####
+18672 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<Phew... What a relief. I thought it'd been devoured with him.>
+####
+18673 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Devoured? What do you—
+####
+18674 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+It was devoured. But the cocoon still remains above my shoulder.
+####
+18675 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<So the cocoon came back, too... Is that because it's now linked to Meursault somehow?>
+####
+18676 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+*puff* T.M.
+####
+18677 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+That acronym has been used to convey "Timepiece, Move," Manager.
+####
+18678 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<O-okay, where do you want me to move?>
+####
+18679 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Tsk. I meant "time manipulated."
+####
+18680 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Agh... So that's what those Needlekin do.
+####
+18681 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<We're going to have to continue taking down the Needlekin, too.>
+####
+18682 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<Well... let's hurry back before that monster devours the Cocoon.>
+####
+18683 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+We must prepare ourselves for the worst-case-scenario—it is possible that the Monster's already gotten its hands on the cocoon.
+####
+18684 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+That is the Floor Manager's room. It will not find it an easy place to enter.
+####
+18685 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<Hm... That's true. There were other customers waiting in line, too.>
+####
+18686 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+<Still, no reason to sit around and risk the worst. Let's head back to that corridor.>
+####
+18688 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+Quiety-quiet... You... need needles? Will you be quiety-quiet if you get to buy needles?
+####
+18689 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+I've got some things I have no use for. I'll let you purchase those from me, as a special favor.
+####
+18690 | RPGSystem/rpg-loc-dialogue-floor-b2.json
+I'm busy, so choose quickly. And don't get any funny ideas.
+####

@@ -1,0 +1,24 @@
+get|You called me? Ow, my tongue's burning... Right, how can I help?
+lobby_morning|As often as we get physical... we still have paperwork to take care of in the morning. There are meetings, too.
+lobby_noon|Alright~ Let's go eat something first. You aren't gonna follow along if it's beef noodles again? I mean, what other place around here serves meals that good?
+lobby_night|Haah... Maybe I should wear sunglasses for night training. All the flickering flames are hard on my eyes.
+smalltalk1|This venue? Sure, I go often. I'm a regular.
+smalltalk2|This clothing's embroidery was made with moonlight stones. I heard higher sections get more of these fancyworks.
+smalltalk3|We look like we get along fine? Well... I see how you get that impression. We gather up and rub shoulders with each other pretty much all the time, after all. Hmph, and yet they won't join me to dine nearly as often.
+smalltalk4|Liu Association offers opportunities to learn all kinds of martial arts and techniques, Bajiquan was my personal favorite.
+smalltalk5|Ah... You wanna know how we deal with sharp weapons? Heh, this jacket isn't easily penetrated by the likes of them. The fabric used by my coworkers in higher sections can stop even more, I think?
+neglect|Hmm... Should I look up... what to eat next?
+formation|I'm with you.
+battleentry|I'll take the front.
+battle_select|Keep your distance. You'll get yourself hurt.
+battle_endcommand|I'll end this in a moment.
+battle_break|Kgh...
+battle_enemy_break|That's one...
+battle_kill|Down the gutter!
+battle_dead|Agh... I could... really use... a bowl of beef... noodles.
+choice_success_p|This is no trouble at all.
+choice_fail_n|Tch... I've failed.
+battle_clear|This... wasn't too bad, don't you think?
+battle_clear_ex|Whew~ That was a job well done. Wanna have some beef noodles on the way back?
+battle_defeat|I'll need... more experience and training, it seems...
+gacksung|...I see. I'll get busier, won't I. Well, I'll be training myself to prepare for it.

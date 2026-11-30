@@ -1,0 +1,24 @@
+get|I know of the ways to cut through a heart with elegance and eccentricity.
+lobby_morning|It’s time again for a banquet of swordplay.
+lobby_noon|Be wary of those with plenty of laughs and smiles to show. A sharp edge lurks beneath that deceptive expression.
+lobby_night|I do not enjoy the moonlight much. All it does is shed a gleam on what should be left unlit.
+smalltalk1|These scars? They are healed up now. Rather than that… shouldn’t you be asking what became of those who left them on me?
+smalltalk2|The sharpest blade has no meaning if it lies unused.
+smalltalk3|Are you curious of my past? Such things… have all been cut off long ago.
+smalltalk4|To tell you a secret, I can slay a foe with both my eyes and ears closed. …I was in jest. Dante, you truly are credulous.
+smalltalk5|Until now, a clock was nothing more than a useless thing to me. Yours, however, has such a peculiar charm to it, Dante.
+neglect|You’re rather cold, turning away the moment a conversation dies down.
+formation|It’s time to raise a deluge of blood.
+battleentry|Are you in need of this blade?
+battle_select|The sword is still sharp.
+battle_endcommand|I shall carve the sin unto you.
+battle_break|Hmh…
+battle_enemy_break|It’s bloodshed.
+battle_kill|A consequence of the scars.
+battle_allydead|This will leave a scar not.
+choice_success_p|Scars signify experience.
+choice_fail_n|It would seem that I dug a grave.
+battle_clear|I am relieved to see that they know to comply.
+battle_clear_ex|I shred them to pieces. My mind is now clearer than ever.
+battle_defeat|My sword has cut its fair share. Nothing stops me from accepting this result.
+gacksung|I shall stay by your side until my sword breaks.

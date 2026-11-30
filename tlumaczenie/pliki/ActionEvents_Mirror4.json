@@ -1,0 +1,556 @@
+{
+  "entries": {
+    "dataList[id=971001].desc": {
+      "pl": "Dostrzegamy tych, którzy zagradzają drogę.\\nSiedzą przy stole, wrzeszcząc na siebie.\\n\"Spójrz na ten soczysty kawałek! Gęsty sok ściekający po włóknach wybornego mięsa... To jest to, czym jest kurczak!\"\\n\"Nie. Ten kawałek ma czysty smak, bez ani grama tłuszczu brudzącego język. To jest ten prawdziwy.\"\\nObie osoby odwracają się naraz ku tobie.\\n\"Ty tam! Powiedz nam, który jest lepszy!\"",
+      "kr_sha256": "6e4362b68fdd3b78d3d78778dd90569c7bfb2f337b1278ae918ff4bcf9f55847",
+      "en_sha256": "ec1f85c9277825ff7490b1a411b40af3f612437e843371ee65fc24ee4795ef69",
+      "origin": "ai"
+    },
+    "dataList[id=971001].name": {
+      "pl": "Spór o Kurczaka",
+      "kr_sha256": "33849de1a82213f8fb364362855799b38d0c9e0cd54f2d517e6a4a4825fd729f",
+      "en_sha256": "e47015674ba80f20ff2139ff8736a69d986c39a0b4756ebd626b14751ae36bad",
+      "origin": "ai"
+    },
+    "dataList[id=971001].options[#0].message": {
+      "pl": "Kurczak to kurczak.",
+      "kr_sha256": "84e162e6a9f6af600be89df8f0e76a059169a3361e6a597d81bae7af4759dfe3",
+      "en_sha256": "85c26afdbec8eb03c0f41d982b6ddd4a87c988cd48ff390555ae95ca4fe6da80",
+      "origin": "ai"
+    },
+    "dataList[id=971001].options[#0].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O Poparzenia i podarunek E.G.O Rupture",
+      "kr_sha256": "8ed07902b14035919e744d756d145944061b70d3a992376f2028d5ad6e5a1567",
+      "en_sha256": "4165d2e74f39c56126be8adf46fa708551828da2da5ea59ad27f2491da4f0ee5",
+      "origin": "ai"
+    },
+    "dataList[id=971001].options[#0].result[#0]": {
+      "pl": "\"To jest... prawda.\"\\n\"Niezaprzeczalny argument.\"\\nOpuscili wskazujące dłonie i uspokoili się.\\n\"Głupio było o to walczyć, co.\"\\n\"Prawda... Jedną prawdą jest to, że kurczak zawsze ma rację.\"\\nPo gorącym uścisku dłoni oboje wręczyli wam kubeł kurczaka.\\n\"Mądry smakosz taki jak ty zasługuje na oba kawałki. Prosimy, weź to, nalegamy.\"",
+      "kr_sha256": "ed598dc264f53418ffe2800cec11e54b867eb2221bd1c8f95ed07c6d2fa003ec",
+      "en_sha256": "28a00fa0d6db184fa0c163c45d6b324c9d963ccae688db38cf3ad98bbbb0e1c6",
+      "origin": "ai"
+    },
+    "dataList[id=971001].options[#1].message": {
+      "pl": "To muszą być udko-udka, soczyste i gęste.",
+      "kr_sha256": "182c78cc73b788506b4d29010e4c9e399731ffc79b5c76469ef544cb6d770e05",
+      "en_sha256": "57656fcc6f054d29856135ebf7c782aa48cf5dde102b3fee74486378d22f60c2",
+      "origin": "ai"
+    },
+    "dataList[id=971001].options[#1].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O Poparzenia",
+      "kr_sha256": "eada4a008aca084de3d0f6e4c7bae91dc4ce12730bbd9cb4bdb8f7b92de23ef8",
+      "en_sha256": "67944ba04fed3a4be0f7137ebb302e5d831c7dd035f156eee84936279be7c33e",
+      "origin": "ai"
+    },
+    "dataList[id=971001].options[#1].result[#0]": {
+      "pl": "\"No proszę! Udko jest lepsze!\"\\n\"Nie znasz się na dobrym smaku.\"\\nTrzymający pierś kurczaka westchnął z niedowierzaniem.\\n\"Ey! Oto nagroda. Zasługujesz na własne udko.\"\\nZadowolony, ten z udkiem wręczył ci inne z kubełka.\\n\"Liczę na ciebie, że utrzymasz tę nogę w górze!\"\\nNie wiedząc, co to za zlecenie, opuściłeś stół z udkiem.",
+      "kr_sha256": "d707d0ba39b5ae1ae954f64f6c9fd7cd865cf3c416a959f9e193c0f95fad6e37",
+      "en_sha256": "c6a8194769ee2f305a04082b0d8d75934037567c3109270d3a1be51a8c283256",
+      "origin": "ai"
+    },
+    "dataList[id=971001].options[#2].message": {
+      "pl": "To pierś, rzecz jasna — nieskalana i krystaliczna.",
+      "kr_sha256": "bee80552f1714cd3882c2522a53cbecd6a122ecf8c4bec8ade38b8d88c2fd9ae",
+      "en_sha256": "bf480a79087b3ad7dd222a26ecf9ec98895f4a4961d8fdc5de7944e729723da1",
+      "origin": "ai"
+    },
+    "dataList[id=971001].options[#2].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O Rupture",
+      "kr_sha256": "f5c59265df5dc26a4fdd08bfd075b1fc966aa83364d38535fe7d33f4d4fb032c",
+      "en_sha256": "6c87a01caa273e0217f0f7aeeaff3bb784e12ce5b845027d2f4adf1d0852cabc",
+      "origin": "ai"
+    },
+    "dataList[id=971001].options[#2].result[#0]": {
+      "pl": "\"Nie ma mowy! Zrezygnujesz z tej uczty soczystości...?\"\\n\"To nie sok, to tłuszcz. Pierś jest zdrowa, lekka, przychodzi w obfitych porcjach i łatwo się ją je — to oczywisty, rozsądny wybór.\"\\nTrzymający kawałek piersi kurczaka przyjemnie skwitował.\\n\"Proszę, nagroda dla ciebie. Weź tę pierś.\"\\nZ kubełka wyjęto niemały kawałek.\\n\"Powodzenia z przyrostami. Trzymam kciuki za zdrowie.\"\\nNie wiedząc, co masz przyrastać, opuściłeś stół z piersią kurczaka.",
+      "kr_sha256": "c28efb9b8609183c0cc5699ff9fab402432981d397b7a52eaa25bb0403211174",
+      "en_sha256": "e607ca8dbc23104a412c4a1abe86c5573a4a64b88695cac3bec69c59b7412881",
+      "origin": "ai"
+    },
+    "dataList[id=971003].desc": {
+      "pl": "Jaśniejący reflektor oświetla część gwarliwego rejonu.\\nWygląda na to, że kurczaki uczestniczą w... balu.\\n\"To tango.\"\\nWpatrując się w ich ruchy — czy to taniec, czy zapas — dostrzegasz, jak z jednego z nich wycieka sos.\\nSam chyba się o tym nie dowiaduje...",
+      "kr_sha256": "1c2a006e330e909b17eebbcd3947fca414c7ff47514ed584dba61b7ce9a876e6",
+      "en_sha256": "473f26b2fe49dc335d06f1ef44429e6cc4f63bd0547ebbfc28ee3c56dc637c3d",
+      "origin": "ai"
+    },
+    "dataList[id=971003].name": {
+      "pl": "Tango Kurzej Namiętności",
+      "kr_sha256": "e0dbda643c5f3a5b74b4eb39d4425abef7d79233f2364f83ff4135fa49070072",
+      "en_sha256": "9eac86dbb7b764ce4cdb0a5a925f6c594f695dcb9b6aece52cce88da868ae026",
+      "origin": "ai"
+    },
+    "dataList[id=971003].options[#0].message": {
+      "pl": "Powiedzmy mu prawdę.",
+      "kr_sha256": "71acfc263c0b955f6af5ee7da2679c2927959bd20a481a7e8ba1a41b2c5c5291",
+      "en_sha256": "295542e6306df43363bf3a0510675cb9afe8043d8b81f047a47030e83423e613",
+      "origin": "ai"
+    },
+    "dataList[id=971003].options[#0].messageDesc": {
+      "pl": "Zdobądź podarunek E.G.O Krwawienia zależnie od następnego wyboru",
+      "kr_sha256": "666f2bcd9d01fa986c3dd1aec341d7b9460d1f52eef8a91985737e1d766994fa",
+      "en_sha256": "b0825f826091c5a593669003323926834b31aaae2d85e39204843d059acff7ad",
+      "origin": "ai"
+    },
+    "dataList[id=971003].options[#0].result[#0]": {
+      "pl": "\"Baczcie!!!!! Z twego ciała wycieka sos!!!!!!\"\\n\"Nie krzycz tak głośno, głupku...\"\\nPowiadomiony o wycieku kurczak prędko przemaszerował skrzydłami po swoim grzbiecie — raczej po tym, co uchodzi za jego grzbiet.\\nNiestety, węzeł na jego szwach poluzował się.\\n\"Kieegh, kiiierg…\"\\nCzy chodzi o to, że sam nie zdoła? Zbliżając się ze smugą kapającego sosu, trzymał w dłoniach — raczej skrzydłach — nić i igłę.\\nChce, byśmy zaszyły jego grzbiet?",
+      "kr_sha256": "e96d9507972c6f375278e128a413abb0b070f1c833e12cf2386b097e883f21d8",
+      "en_sha256": "65ab42964056028f10db7e0efaefe6ef24f3006b9bc40cea9f4524bdd5cd205f",
+      "origin": "ai"
+    },
+    "dataList[id=971003].options[#1].message": {
+      "pl": "Nie widzieliśmy nic.",
+      "kr_sha256": "84735db9fd8a712f60eaf3b428aebe73ae14e9dbf9601c5d709e04e671a5b0f2",
+      "en_sha256": "c48a4352823fd2950c4fa0f9138d37a704990c08be595269f4dea38a7ca47c76",
+      "origin": "ai"
+    },
+    "dataList[id=971003].options[#1].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O bez atrybutu",
+      "kr_sha256": "370bd929df0443b477c27b42f610ab1d35178d747569adc2c6b27ee653b03fac",
+      "en_sha256": "08c043cbd10017d118d2a839cbb59bf13ac60964893a2b0ee93f66c1e8b4c802",
+      "origin": "ai"
+    },
+    "dataList[id=971003].options[#1].result[#0]": {
+      "pl": "\"Nie powiedzieć mu?\"\\n\"Yeah, lecz~ Wygląda całkiem szczęśliwie teraz, nie? Co tam szkodzi posiedzieć i popatrzeć jeszcze chwilę, co?\"\\n\"Co będzie, gdy straci cały sos?\"\\n\"Może stanie po prostu słabo doprawionym kurczakiem.\"\\nZ czasem wyciek ustał.\\n\"Kiehg!\"\\nChyba zauważył, że stał się lżejszy? Nagle zaprezentował skomplikowany ruch techniczny.\\n\"Zdumiewające.\"\\nKurczaki wokół przerwały swoje tańce i zapatrzyły się na jego występ. Wkrótce podszedł do wykonawcy, wydając głosy przypominające wiwaty.\\nWyszły z reflektora, podrzucając tego wybitnego w górę i w dół w celebracji.\\nTo, co zostało... to tylko rozlany sos.",
+      "kr_sha256": "0cb8743203966244fce8bc5b95f3056570656056bbf571b772a059d6bfd9bea4",
+      "en_sha256": "af4d00c27f54142f67c7b48b65e615371b7cda9bf80336bae523fff789688136",
+      "origin": "ai"
+    },
+    "dataList[id=971003].options[#2].message": {
+      "pl": "Zauważalnie dajemy wskazówki.",
+      "kr_sha256": "cc2d59e26348c1a1bff54d75b30d855e665162380a90d4d3d959035f0abff899",
+      "en_sha256": "bb5c2e4b73b5510a9e74d2058d438f5dd81624be68477f12d96d108040d0dadd",
+      "origin": "ai"
+    },
+    "dataList[id=971003].options[#2].messageDesc": {
+      "pl": "Wybierz, by mieć 50% szansy na podarunek E.G.O bez atrybutu.",
+      "kr_sha256": "a9e7c3a1dea12d6c0f0f6749955c20f8cf86ccbd538db1a743d49abc5d1e5043",
+      "en_sha256": "79e2440d79e852bef8a37b9945395590eb2193fd1acab0e7b05804b8fa1968de",
+      "origin": "ai"
+    },
+    "dataList[id=971003].options[#2].result[#0]": {
+      "pl": "\"Mm-mmm~ Ale czuję coś pysznego! Ciekawe, skąd ten zapach się ta~czy?!\"\\n\"... Widocznie głupotą byłoby oczekiwać bardziej wiarygodnej gry aktorskiej.\"\\nGłos Grzesznika sprawił, że kurczaki natychmiast przerwały swój żarliwy taniec.\\nObmacykując sobie nawzajem grzbiety, wkrótce znalazły epicentrum wycieku.\\n\"Kieh, kierg.\"\\n\"Giiegh.\"\\nBez paniki przyniosły nić i igłę, by zaszyć jego grzbiet — raczej to, co uchodzi za grzbiet.\\nIch biegłość była nieskalana.\\nGdy szycie się skończyło, zniknęły w mroku.\\nTo, co zostało, to tylko nić i igła, których użyły.",
+      "kr_sha256": "e8d00af0b4fc7c59bd2e74f87b0b9b4da12cdb0a18c9c77069afec72916a5821",
+      "en_sha256": "ece6f9d834099fbe0ad25fc52e5ba59b5aae42916cb18bf4f56635caa8770031",
+      "origin": "ai"
+    },
+    "dataList[id=97101202].desc": {
+      "pl": "„Dziękujemy, wielkie dzięki...”\\n\\nMieszkańcy, oswobodzeni od groźby Kurokumo Clan, po kolei kłaniają się i dziękują nam.\\n\\n„Lecz... Nie wyglądacie na miejscowych.”\\n\\n„Jeśli nie przeszkadza to naszemu pytaniu... kimże jesteście?”",
+      "kr_sha256": "0b0500640df7847a588006d8dbb0077fab425480d0385d877e39e981e82f2963",
+      "en_sha256": "67a86e750fdcb6baa4165605329b4dc34454d98825f688e5907f1e4eba097923",
+      "origin": "ai"
+    },
+    "dataList[id=97101202].name": {
+      "pl": "Czarna Księga — wybór #2",
+      "kr_sha256": "a4a4d216a5bc0262aa9761051eee58c3b47bff705afa35489a0d3a6a1d31ab97",
+      "en_sha256": "889d0a9b94309d3cf22878bf148d0e728882b269ca383d288ce5dc9d9312ed61",
+      "origin": "ai"
+    },
+    "dataList[id=97101202].options[#0].message": {
+      "pl": "Mówimy, że po prostu przechodzimy obok.",
+      "kr_sha256": "1c4cfee1d365bf620c5c29dbbb449749d04c4bb7bc3db5b8537918c13ccd87f2",
+      "en_sha256": "9b5478cfbe6623a31cf73ca6518230b2e1308f07210f46ccd65839dbb9e94d48",
+      "origin": "ai"
+    },
+    "dataList[id=97101202].options[#0].result[#0]": {
+      "pl": "„Eee...?”\\n\\nMieszkańcy wyglądają na zdezorientowanych.\\n\\n„Po prostu... „przechodzi pan obok” z taką gromadą ludzi za sobą?”\\n\\nMoże powinienem był się bardziej zastanowić, zanim odpowiem...\\n\\n„Po co pan nam pomaga, skoro nie ma nic do czynienia z Kurokumo Clan...?”\\n\\nSpojrzeli na siebie, wyraźnie zdezorientowani.\\n\\n„N-niemniej dziękujemy.”\\n\\n„U-udanych dalszych przechadzek!”\\n\\nPo tych słowach pośpiesznie oddalili się z miejsca.",
+      "kr_sha256": "786030d54e313193b5588c464071341cb626304e487baa88bdce5399364c64c8",
+      "en_sha256": "c712671eda9ece04a98dee7a9244616332ab5f33239c1f4717456127093c69ba",
+      "origin": "ai"
+    },
+    "dataList[id=97101202].options[#1].message": {
+      "pl": "Mówimy, że jesteśmy z Blade Lineage.",
+      "kr_sha256": "d3c709be107646c095276014bebe46591cea8c430e2da8c1457b1b59d26289de",
+      "en_sha256": "edb2ef524570b956a612665bfebf90f84e8302928f4a454f84dd00164b40806e",
+      "origin": "ai"
+    },
+    "dataList[id=97101202].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Dumy. Sukces daje podarunek E.G.O bez atrybutu.",
+      "kr_sha256": "3313e883f6f773199ef279a1437496010973f71f1bf9c89d654e6863c6e5d2e1",
+      "en_sha256": "7dca11d6dc7d95e5b5d70f8e36b56d65a0d7d43657282250b10a4b1cef182198",
+      "origin": "ai"
+    },
+    "dataList[id=971012].desc": {
+      "pl": "„To teren Kurokumo Clan od tej pory.”\\n\\n„Trudno wam zrozumieć, że za korzystanie z naszej drogi trzeba płacić myto? Co?”\\n\\nLudzie w szatach Kurokumo Clan zasłaniają drogę nieuzbrojonym mieszkańcom, strasząc ich.\\n\\n„... Widocznie ta wymówka wystarczyła im, by dotlić i nasz teren.”\\n\\nAeng-du nie ukrywa swojej oburzenia. Zgrzyta zębami.\\n\\nCo z nimi zrobimy?",
+      "kr_sha256": "ffafe2bce120c8e7bd6ae076dbb21ab6b1129c3a73bd1f2fe410c2a0cdece153",
+      "en_sha256": "365bf6406d38263105eab529507ec5a923bbdff06def78533ecde8e2cecf454e",
+      "origin": "ai"
+    },
+    "dataList[id=971012].name": {
+      "pl": "Czarna Księga — wybór",
+      "kr_sha256": "ce431cb48daf5f561e1b6d440757af2d5efe200f2987ccc0b7e0c3e5670c02ec",
+      "en_sha256": "3f78da3de06eaaed93506902143c3b2f469d484aba9ff22595e951a2ad4b960b",
+      "origin": "ai"
+    },
+    "dataList[id=971012].options[#0].message": {
+      "pl": "Ratujemy mieszkańców.",
+      "kr_sha256": "eb6475e2bb39127fef88697d69f5dee589a0b82696366513b1dd3fc1221bd59a",
+      "en_sha256": "1c9678755975cbcb73b1e5b2addd89686c3e01004b8e22b05873b8c637dbe20d",
+      "origin": "ai"
+    },
+    "dataList[id=971012].options[#0].messageDesc": {
+      "pl": "Podarunek E.G.O bez atrybutu zależnie od wyniku następnego wyboru",
+      "kr_sha256": "1536513bacc40a7be8bacf3ef995078dfd96f1c0e5c834ca5f287b2417e4f87f",
+      "en_sha256": "7c5f641db8a12c3edbdd5455d687f22770aa96ef6b3727e7b63b3f9907911f96",
+      "origin": "ai"
+    },
+    "dataList[id=971012].options[#1].message": {
+      "pl": "Przymykamy oko.",
+      "kr_sha256": "ece1093dc4e6d63244b9a9373e6635ec6a5339b35555c6c7f2154ddd24506cdd",
+      "en_sha256": "69569c0243700fa7d56215e550b2633629652ce4bdf21c0d6678feeda40f7693",
+      "origin": "ai"
+    },
+    "dataList[id=971012].options[#1].result[#0]": {
+      "pl": "„Kolejny dzień, kolejny napad w Mieście.”\\n\\nJeden z Grzeszników wzdycha z westchnieniem.\\n\\n„……”\\n\\nAeng-du stoi z błagalnym spojrzeniem, byśmy coś zrobili, ale w końcu nie wychodzi naprzód.\\n\\nJeśli mamy przetrwać nadchodzące zmagania i zmierzyć się z Bamboo-hatted Kim, który czeka na końcu tej ścieżki...\\n\\n... lepiej unikać walk ponad potrzebę.\\n\\nZ niezłym posmakiem w ustach omijamy zajście.",
+      "kr_sha256": "4114c9741d04ccf69244ac8c2ed77e6805c52b0a22231bc72a033bba57ecf491",
+      "en_sha256": "23a601fefd0c800228d6e7bbd1b91eda4b17837189d79f05dab9e7cb269f6115",
+      "origin": "ai"
+    },
+    "dataList[id=971013].desc": {
+      "pl": "„To chyba karczma...”\\n\\nBar czy oberża tętni życiem, goście wesoło szturchają się słowami. Wszyscy zdają się w świetnym humorze.\\n\\nTrójka wśród gapiów przekomarza się wyjątkowo ostrygiście, wskazując sobie palcami.\\n\\n„Nie, NIE! Nie rozumiem, czego tu w ogóle się spierać! Klinga to oręż stworzony do cięcia, i «słusznie» posługiwać się nią, ciąć nią.”\\n\\n„Nie znasz się! Dźgnąć jeden punkt z całej siły, a przeciwnik padnie na pewno!”\\n\\n„... Oboje się mylicie. Z niedbałych cięć i pchnięć przeciwnik co najwyżej się wkurzy. I tak podniesie się na nogi!”\\n\\n„Złać mu czaszkę tępym końcem — jelec albo pochwa — i powalić na dobre! Odbierać mu przytomność, by się nie podniósł!”\\n\\nTrójka zdawała się toczyć poważny wywód, więc stanęliśmy posłuchać sporu...\\n\\nNagle odwrócili się w naszą stronę i zawołali nas.\\n\\n„Wy tam! Z daleka widać, że umiecie obchodzić się z orężem!”\\n\\n„Odpowiedzcie. Co jest najskuteczniejszym cięciem mieczem!”\\n\\n„Naturalnie cięcie najsprawniej posługuje się klingą?”\\n\\nCo na to odpowiedzieć?",
+      "kr_sha256": "8af5d1db61809b406c7c78c04020da08076a2806f2d6608961b5438f75e16648",
+      "en_sha256": "024481ec58ac1b3084e62c0cb55bc9e3b56278011cb70c44b6361b11b4801fd9",
+      "origin": "ai"
+    },
+    "dataList[id=971013].name": {
+      "pl": "Zardzewiały Jelec — wybór",
+      "kr_sha256": "e4da300ae06e87819fe713c3f4750313f86c8bf9c6ad1da5648d8f7c960ff4c4",
+      "en_sha256": "36208ab275e755e90f33647f28e8c2973470d336a916cc2929e468c0aba5fc3f",
+      "origin": "ai"
+    },
+    "dataList[id=971013].options[#0].message": {
+      "pl": "Zgadza się. Cięcie to właściwa droga dla klingi.",
+      "kr_sha256": "789ff03e24263f0e16ee5992c3455689f0ba31ddb86c2c88082687cf3dbdac83",
+      "en_sha256": "16ec0f8c8faabc0ffcbf017dcbed74d7e647ff2c02d79142f8b1a3c03254ad37",
+      "origin": "ai"
+    },
+    "dataList[id=971013].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Żądzy i Dumy. Sukces daje podarunek E.G.O Cięcia.",
+      "kr_sha256": "4da6171465793845748dd3eb5f0f9abc5e93d217984966a2979a623970065c69",
+      "en_sha256": "c0aacc49a91b57b3ff4b388bb5a54b1138dc49e29aff4c3a2a0f471aae7cb426",
+      "origin": "ai"
+    },
+    "dataList[id=971013].options[#1].message": {
+      "pl": "Nieprawda. Cięcie, Kłucie i Obuchowe — każde ma swoje zastosowanie.",
+      "kr_sha256": "82d1e9a4a384534ac5dff8823b42c4906b5a8b24e49d68494124335f6a6d3e23",
+      "en_sha256": "cb4cd0ab0649e73bfd5b8f10e4687a3d73c1498e45bbe3e9582b7800359d75c7",
+      "origin": "ai"
+    },
+    "dataList[id=971013].options[#1].result[#0]": {
+      "pl": "„Hm.”\\n\\nTrójka nagle robi się dobitnie skrępowana.\\n\\n„To właściwa odpowiedź, nieprawdaż?”\\n\\n„To z pewnością podręcznikowa odpowiedź.”\\n\\n„Nie tak, byśmy nie znali właściwej odpowiedzi...”\\n\\nOdsączają po kolei połyk z powściągliwością w kubkach.\\n\\n„A co, myślisz, że siadamy tu i gadamy o orężu jak generałowie szykujący się do wojny?”\\n\\n„To po prostu wesoły temat do kłótni przy trunkach. Cóż za sposób na zabicie nastroju tak nudną odpowiedzią...”\\n\\n„Bah, dość. Droga wolna, skoro tak!”\\n\\nOdwrócili się do nas plecami i wrócili do picia, najwyraźniej tracąc zainteresowanie...",
+      "kr_sha256": "babfd6567eed0a94e45850a5ee17e23914f500862c8e6641c04243ccc6a16234",
+      "en_sha256": "f833dc949e50b61d7148d86bb0368c780ec4c9cf4e26a02cadc9bcc019465aa9",
+      "origin": "ai"
+    },
+    "dataList[id=971014].desc": {
+      "pl": "„Coś tu dziwnego... ta mgła...”\\n\\nNie wiadomo od kiedy, ale gęsta warstwa mgły opadła wokół nas.\\n\\n„Słyszałem opowieść o takiej nocnej przechadzce. W niej nieuważny wędrowiec bezmyślnie błądzi w gęstniejącą mgłę i staje przed czymś spoza tego świata—”\\n\\n„AAARGH! Przestań, przestań!”\\n\\nKiedy Grzesznicy zaczęli głośno przekomarzać się ze sobą, dostrzegłem, że w pełzającym rzedzie coś mglanego stoi nam na drodze.\\n\\n„Czy ono... tańczy?”\\n\\nTajemnicze coś, ubrane na biało, tanecznie wirowało przed nami z wielką klingą w dłoni.\\n\\nGdy spotkało moim wzrokiem... znaczy, gdy mi się tak zdawało...\\n\\n... W mej dłoni niepostrzeżenie wylądowała klinga w starej pochwce.\\n\\nCo mam z nią zrobić?",
+      "kr_sha256": "625f2c91c14056eed1688bf4d2f074bf234f86acc2eaa0bd7546a977b7aee49e",
+      "en_sha256": "745d65f79d84da7cef055bcd8d26f1c13a116497a9110c785f123a33817698fc",
+      "origin": "ai"
+    },
+    "dataList[id=971014].name": {
+      "pl": "Połamana i Złamana Klinga — wybór",
+      "kr_sha256": "0dfe4cbd981671c40d2886d27f7f8d01faf3762d9c987da45e9d1b76506ab7d1",
+      "en_sha256": "07f8e19d1e074b205f7a5b506a36452037f1bc398e9c803478a9c96a15d5b6a8",
+      "origin": "ai"
+    },
+    "dataList[id=971014].options[#0].message": {
+      "pl": "Przyjmę postawę, jak do dobycia miecza.",
+      "kr_sha256": "5421bbf963b171f30375740b668bd0f2cdb9994053b2264a20b0ef32e955afd4",
+      "en_sha256": "08c1c459aa5c2909683fbcb6aecd9e3a5edfc0758f48bc8e17ed4c5a57973df2",
+      "origin": "ai"
+    },
+    "dataList[id=971014].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Żądzy i Smutku. Sukces daje podarunek E.G.O Krwawienia.",
+      "kr_sha256": "ba824824e7549f5a24f3fe4fd86c708cf5534cdbffe479dfbc6645b0fad419c7",
+      "en_sha256": "b1370182279fbf3e016ef3c0f34ddbc2ed181a2da94c28b668d00db123aa7ef7",
+      "origin": "ai"
+    },
+    "dataList[id=971014].options[#1].message": {
+      "pl": "Wyjmę klingę z pochwy i opuszczę ją przy boku.",
+      "kr_sha256": "d098e1c3e577ed6b2c664d43e124c59775af307ba021bf438ad6cf759bfcf8de",
+      "en_sha256": "0542683b00cb3798eeff3927c4f184054abc45d678b683509e64b4b8ea59f4fa",
+      "origin": "ai"
+    },
+    "dataList[id=971014].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Dumy i Gniewu. Sukces daje podarunek E.G.O Poise.",
+      "kr_sha256": "b9cf9a3935bbe4ca008adc79b3c8df8b472527b463d350e24b77e8310bc24fd5",
+      "en_sha256": "443a7471c6f5c7d1372f1c21c5881505747e2dbb6a691d7f44206091d014a6fb",
+      "origin": "ai"
+    },
+    "dataList[id=971014].options[#2].message": {
+      "pl": "Zostawmy klingę, uciekajmy.",
+      "kr_sha256": "62849421f0a30a093ad333edc515eb2d30bb70a54973a53dc9c05fb5d59dba6b",
+      "en_sha256": "b40ee795d49ecb530048d1750766ea183a3d8d7d875874013bd121bc06f60021",
+      "origin": "ai"
+    },
+    "dataList[id=971014].options[#2].result[#0]": {
+      "pl": "To nie jest Zniekształcenie, z którym mamy się uporać, a firma nie nakazała z nim walczyć.\\n\\nZ nieznanym zawsze lepiej unikać walki, jeśli nie jest konieczna.\\n\\nRzuciłem klingę na ziemię i oddaliłem się z Grzesznikami w inne miejsce.\\n\\n... Chichot płaczliwy zdawał się iść za mną przez całą drogę.",
+      "kr_sha256": "22e3935a4eb067da7e465eea7b895f760d9221367b1a39c814dc0236dde7e7e3",
+      "en_sha256": "5dd4d2b638d9ce7d4306f23419fb1303c27aa72a195aa7702579f5e4ab5daca3",
+      "origin": "ai"
+    },
+    "dataList[id=971016].desc": {
+      "pl": "Wzdłuż kamiennej płoty dobiegają głosy dwóch wędrowców. Oboje noszą przy boku klingi.\\n\\n„Żal mi tu ludzi...”\\n\\n„Cóż, decyzja Skrzydła jest dla jego piór ostateczna. Mało mogą zrobić.”\\n\\nUbiór jednego z nich wyraźnie odstaje — może to nie stąd.\\n\\n„Jednak to, że pozwolili Kurokumo Clan wejść tak głęboko, to już przesada.”\\n\\n„Skrzydło zajęte jest innym: furkotaniem skrzydeł. Reszta staje się nieistotna.”\\n\\nBrzmi jak rozmowa o obecnym S Corp.\\n\\n„Kolejni obcy. Jak wygodnie.”\\n\\nPara zatrzymuje się i odwraca do nas twarze.\\n\\n„Kurokumo Clan... nie. Nie nosicie ich szat. Nie wyglądacie też na chłopów łaknących zysku w chaosie Zaułków...”\\n\\n„No cóż. Co wy, obcy, sądzicie o obecnym klimacie?”\\n\\nCo na to odpowiedzieć?",
+      "kr_sha256": "3c8c7d647b204cf953308d28c57c787d0226da907e18e200f243f21b481d2b42",
+      "en_sha256": "6fb46f3c0450f5ae7a145c5e5c003f6f954e8d6e94ce603017da2197f4974f8e",
+      "origin": "ai"
+    },
+    "dataList[id=971016].name": {
+      "pl": "Czerwony Kit — wybór",
+      "kr_sha256": "7dad6a60dec66c11903e734c7688beeb125c9448fc310da88bd51ed849904a21",
+      "en_sha256": "96a492d80f33d77297bf8767a56065ef82bcb935485645e8bd3343c9f16c5405",
+      "origin": "ai"
+    },
+    "dataList[id=971016].options[#0].message": {
+      "pl": "To Miasto. Tak właśnie kończą się drobne rybki wciągnięte w wielkie konflikty.",
+      "kr_sha256": "20feefd48e52d327346048f3a85af1b65feb58d1f13c49375f3039ea74fcfd61",
+      "en_sha256": "ebc8f040cc78408c3585689798d7d10bdcc719bd8e4c2aadaf8ee0727b541677",
+      "origin": "ai"
+    },
+    "dataList[id=971016].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Smutku i Dumy. Sukces daje podarunek E.G.O Cięcia.",
+      "kr_sha256": "24d7371d0a223bc661ff4d10cbfda69fc0308c15877a3a59213d321e34e55609",
+      "en_sha256": "7a1d26e9b7d2665a22c4c4e32af4f4368d8dea1d62d73c51b32ec24afb4c1b22",
+      "origin": "ai"
+    },
+    "dataList[id=971016].options[#1].message": {
+      "pl": "Nie mam zdania w tej sprawie. Szkoda jednak, że tak jest.",
+      "kr_sha256": "bdb1d05663387e008c91c56fecafccc6c27ef9cdfd7c805596e45c7ae886c79d",
+      "en_sha256": "0204894ae1ff6b41fda42de7adaf2bf6ad1e967775c2bc423ecfac261278772b",
+      "origin": "ai"
+    },
+    "dataList[id=971016].options[#1].result[#0]": {
+      "pl": "„Szkoda, mówisz...”\\n\\nMężczyzna z klingą krzyżuje ramiona i głęboko wzdycha.\\n\\n„No dobrze, można i tak patrzeć. Myśli powinny pozostać wolne, to pewne.”\\n\\n„Jednak jeśli nie masz zdania, miej świadomość, że litość może być w sobie grzechem.”\\n\\nPara odchodzi. Oboje mają ponurą minę.",
+      "kr_sha256": "d34f7c45bc5ad7323b0f00068851b196f19a140ea8854a6abdc5e603020ceef2",
+      "en_sha256": "775694f65811681a935776000736cc4c6b951a67390d274d4beaa7e7487b838a",
+      "origin": "ai"
+    },
+    "dataList[id=971017].desc": {
+      "pl": "Migoczące błękitne litery unoszą się przed tobą.\\n\\nUkład tych podobnych słów tak się plącze, że trudno pojąć, co chcą powiedzieć.\\n\\nPowiedzieć, że to, co słuszne, jest słuszne, a to, co złe, jest złe, nie jest słuszne,\\n\\nlecz nie znaczy to, że powiedzieć, iż to, co złe, jest słuszne, a to, co słuszne, jest złe, jest złe.\\n\\nPowiedzieć, że to, co złe, jest słuszne, a to, co słuszne, jest złe, nie jest złe,\\n\\na powiedzieć, że to, co słuszne, jest słuszne, a to, co złe, jest złe, znaczy w istocie, że to złe jest słuszne.\\n\\n... Czy chce mojej oceny tych słów?\\n\\nO czym ono w ogóle mówi?",
+      "kr_sha256": "42c1409eff39d3292f74019584ac3a198e441d3d13ed76d7b640dbcadcc1a594",
+      "en_sha256": "61345a9ad8d36e9fbe58d03375c5c982208542e4f000b2582e40de26f5c8dfce",
+      "origin": "ai"
+    },
+    "dataList[id=971017].name": {
+      "pl": "Słomkowy Kapelusz i Poza — wybór",
+      "kr_sha256": "e6e02ff0c0e117d4ad8092d5501ced58684e4bbfbfe5abd58b7879ba92cfae2f",
+      "en_sha256": "f1f36743e4a92db46b3b52e2e1ae87a54d6e0c841b872c53447097ba7974e17c",
+      "origin": "ai"
+    },
+    "dataList[id=971017].options[#0].message": {
+      "pl": "Co jest «słuszne», a co «złe»... czy naprawdę aż tak ważne, by to rozstrzygać? Mówimy, że ważna jest rzecz inna.",
+      "kr_sha256": "7329c4e41374d0bfb331d788a6e945a5f39bada73261e742b881ffb57626dd2e",
+      "en_sha256": "b253e74faf4761f51a61154b1e865b4b0e7e341b1489d9849075de0b9d7acc86",
+      "origin": "ai"
+    },
+    "dataList[id=971017].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Żądzy i Dumy. Sukces daje podarunek E.G.O Poise.",
+      "kr_sha256": "6076e0fbeb98780f4f327f1a51037a7e9a9f04fa962e7e55b9314cbc970b1c75",
+      "en_sha256": "29777f4acc8e8571c15ff0e6d7eab39b1beaf9ab424139ca75af79ac525438ae",
+      "origin": "ai"
+    },
+    "dataList[id=971017].options[#1].message": {
+      "pl": "Mimo to trzeba mówić, że to, co słuszne, jest słuszne.",
+      "kr_sha256": "4b9d1b46c8f2552d2f4f7967cd38d191983874ae86b8a576e106dc48c5a7f8f9",
+      "en_sha256": "3b16ace42c894f1b901e1b77d6c1c2927e802a46b917431fad6df780053e46dc",
+      "origin": "ai"
+    },
+    "dataList[id=971017].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Smutku i Dumy. Sukces daje podarunek E.G.O Cięcia.",
+      "kr_sha256": "24d7371d0a223bc661ff4d10cbfda69fc0308c15877a3a59213d321e34e55609",
+      "en_sha256": "7a1d26e9b7d2665a22c4c4e32af4f4368d8dea1d62d73c51b32ec24afb4c1b22",
+      "origin": "ai"
+    },
+    "dataList[id=971021].desc": {
+      "pl": "Kolejny ruchliwy, ruchliwy zakład zegarkowy.\\n\\n„!@#$!#$#!$@#$!$#@$.”\\n\\nMężczyzna w błyszczących sznurowych butach i schludnym garniturze, widać właściciel fabryki, wrzeszczy na pracowników w poplamionych, zaolejonych kombinezonach.\\n\\nCoś przyciąga jego wzrok, przez co mruży oczy na jednego z pracowników i krzyczy z gniewu.\\n\\nPracownik, zajęty już swoją robotą, gubi się i próbuje coś powiedzieć, lecz jest tak spowolniony, że i na otwarcie ust potrzebuje mu wieków.\\n\\nWłaściciel, umierający z frustracji, wyciąga magnetofon, by odtworzyć własny głos, lecz porozumiewać się nie udaje.\\n\\n„Sprawdziłem właśnie kamerę. Spałeś przez dwie pełne godziny! Masz coś na swoją obronę?”\\n\\n„F… … … a… … …”\\n\\n„… … b… … … r… … …”\\n\\n„No mów szybciej, człowieku!”\\n\\nMoże gdzieś obok jest coś, co rozplącze tę sytuację?",
+      "kr_sha256": "af87746317285bbe0e6b94120b166b18020e84c9bfbf435ed9404642f7ad0905",
+      "en_sha256": "7999fce93fe35acd2c380d89a232e6a673a120cf900722287633bb0a748c0f2c",
+      "origin": "ai"
+    },
+    "dataList[id=971021].name": {
+      "pl": "Robotnik Fabryki",
+      "kr_sha256": "67aaa5a40fef339ca3794784acd765a2a6502266d413df17cef142223f18e9ae",
+      "en_sha256": "bd1550c850cfa1024ac9b66fd1b2c81cd856ebf2884e3002b7d52fa7c239735b",
+      "origin": "ai"
+    },
+    "dataList[id=971021].options[#0].message": {
+      "pl": "Rozglądamy się po fabryce.",
+      "kr_sha256": "3f557ad6246d2f5abd7edda28077072ea6a82edc102dd62e54d6d325161c22c8",
+      "en_sha256": "82c0d67982a39d146916bd5c81bb82fe4a3a288bdfaf0c86dc464ba8f6fc5cda",
+      "origin": "ai"
+    },
+    "dataList[id=971021].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Ochłoty i Dumy. Sukces daje podarunek E.G.O Drgania.",
+      "kr_sha256": "b4da15fc02fbdd39cc4fa445ba526d5003af66d344b7a4ace3981f073d028b43",
+      "en_sha256": "3db1c27762855d618c62fe6e32fe0ca402235eac97f7d85be9656a4d0999152c",
+      "origin": "ai"
+    },
+    "dataList[id=971021].options[#1].message": {
+      "pl": "Przyglądamy się bacznie właścicielowi fabryki i pracownikowi.",
+      "kr_sha256": "5a8f952b2996ab7e0910c07118139d8a042405498dc043279de5c248fb3aa2b1",
+      "en_sha256": "d23c853dff765d91931fe665bd7aba9eba64ffba835ff42a5cfe02a26e5b271f",
+      "origin": "ai"
+    },
+    "dataList[id=971021].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Smutku i Lenistwa. Sukces daje podarunek E.G.O Drgania.",
+      "kr_sha256": "df710bf8055a42da3d060926c18fac27f38a6eea90c790d40c0de6216e5597c8",
+      "en_sha256": "7b4332a8ef264091ace49398c866fcfaa7c5266781b584deb46488960b2664cc",
+      "origin": "ai"
+    },
+    "dataList[id=971022].desc": {
+      "pl": "Losowa ulica T Corp. Pracownik Poboru ściąga podatek od kogoś.\\n\\n„Czyżby płatność w czasie, czy w gotówce?”\\n\\n„No właśnie powiadamiamy, że podatek czasowy zapłaciliśmy już w pełni! I jeszcze trzysta milionów Ahn...”\\n\\n„Zapisy mówią, że urósł wam zobowiązanie z dodatkowego podatku czasowego z tytułu podatku od darowizny.”\\n\\n„No proszę. To dlatego, że oddałem swój czas dzieciom z Zaułków?”\\n\\n„Oddałem im tylko trzysta godzin, więc jak to się ma przekształcić w trzysta milionów Ahn podatku?! To nie ma sensu!”\\n\\n„Obliczenia podatkowe T Corp. są zawsze wyjątkowo dokładne.”\\n\\nPoborca Czasu kuwa do obywatela, by go unieszkodliwić.",
+      "kr_sha256": "0b09d1da275d22d1e63b37d1425c97537c6b184921702d6fc93fcc92d1b49639",
+      "en_sha256": "c2cb6407d46c4e2912e6410a4fbfd71529adb03eea64347785725871c7e6d06c",
+      "origin": "ai"
+    },
+    "dataList[id=971022].name": {
+      "pl": "Pobór Podatków T Corp.",
+      "kr_sha256": "d14b257d6787c2cf3ae8beefc178f06617a863f23bc281ed5eb53e6201aa2c15",
+      "en_sha256": "5d4003d0fb72a5bc96c86a689f2f2da4686ab13c71a0a4fff59637c8d03e7359",
+      "origin": "ai"
+    },
+    "dataList[id=971022].options[#0].message": {
+      "pl": "Zagadujemy.",
+      "kr_sha256": "2f0e7acd40093b23c372c297604ef05bf508e6afc6f8e6d29eeafadbcb0c1101",
+      "en_sha256": "a37b050de90dbe7dfe82dd7c330af97b50fe10068906ba819cccaa68a39f9a01",
+      "origin": "ai"
+    },
+    "dataList[id=971022].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Smutku i Lenistwa. Sukces daje podarunek E.G.O bez atrybutu.",
+      "kr_sha256": "122ea8cc8366bc110f7ac392f4aa132db767ea227d4537c94982899284a50319",
+      "en_sha256": "5002b2726f6c392d0884fbcb8886dbe266e018146741b8e3619d3f4bf8e2e7c6",
+      "origin": "ai"
+    },
+    "dataList[id=971022].options[#1].message": {
+      "pl": "Omijamy.",
+      "kr_sha256": "2a37ff8b65f5006b1deb3be506677177a1c113fc68ae975065061af7539aaed7",
+      "en_sha256": "5bd87b0e14d9eebf01f6882ec3cfab0cc1aa6704944aee691abfda059fe97526",
+      "origin": "ai"
+    },
+    "dataList[id=971022].options[#1].result[#0]": {
+      "pl": "Wygląda na to, że będzie się musiał jakoś bronić w Biurze Poboru.\\n\\nNie tak, by twoja interwencja cokolwiek zmieniła.\\n\\n... Nagle zdajesz sobie sprawę, że to właśnie takie myśli uczyniły z T Corp. to miejsce. Odwracasz się gwałtownie i próbujesz interweniować...\\n\\n... Lecz Poborca Czasu zdążył już wydrzeć czas obywatelowi, spowalniając go do pełzania.",
+      "kr_sha256": "3879ed25604cab094d7df371c4489c5fb557b0d8ae30e90998a4c06e9a8cd00a",
+      "en_sha256": "e8a1922b527212c0b924baf859b52be01721a4446c33ac0f331b3caa30cbddb4",
+      "origin": "ai"
+    },
+    "dataList[id=971023].desc": {
+      "pl": "Ludzie każdego stanu, z różną liczbą godzin do dyspozycji w ciągu dnia, mówią i poruszają się w różnym tempie.\\n\\nDźwięk tej dziwnej nierówności napełnia ulicę niespójnością.\\n\\nW tym chaosie dwoje ludzi przykuwa twoją uwagę.\\n\\nBogato wyglądający młodzieniec, mimo oczywistego dostatku czasu, szybko rusza w stronę ulic...\\n\\n... a biednie wyglądający starzec, mimo oczywistego niedostatku czasu, powoli wchodzi do zaułka z pogodną miną.\\n\\nKogo śledzić?",
+      "kr_sha256": "8d7417b81a51d734e732c07c0be4e150df332226ac458a4299804426428ffdc8",
+      "en_sha256": "0c934c4a164cfcfa686834ae2cf2014b051fafc565aed0a4140d5cabbb4b86b6",
+      "origin": "ai"
+    },
+    "dataList[id=971023].name": {
+      "pl": "Ulice T Corp.",
+      "kr_sha256": "af7017f865ccfaeeb5d94f2318f5fef29efa69d19edd1c83c25074d7025bcdab",
+      "en_sha256": "69503b53f140784e28cec3b22d75823f71d61e1ab04bddcc33638fd4b271f44c",
+      "origin": "ai"
+    },
+    "dataList[id=971023].options[#0].message": {
+      "pl": "Śledzimy młodzieńca.",
+      "kr_sha256": "9b638544416a15871e52e8f74a59aa0372a86a7f94af9113e6af93b9af89f128",
+      "en_sha256": "e590eb96270d8e7d5610949ceb7b59a03a8d7405f5fbdf41db4e62918867cdf7",
+      "origin": "ai"
+    },
+    "dataList[id=971023].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Dumy i Ochłoty. Sukces daje podarunek E.G.O Drgania.",
+      "kr_sha256": "944c17c350332253db767bda0bd26afd2ce02440907e6171ba3aa2d7d9d4137f",
+      "en_sha256": "684c758764d56262753c09b150772513a2de3d20561dd007d8b22df23d23e0ee",
+      "origin": "ai"
+    },
+    "dataList[id=971023].options[#1].message": {
+      "pl": "Śledzimy starca.",
+      "kr_sha256": "94cdb3603a2aa797815a91136a208013991885a5bb50bc0565b8a0f13137c052",
+      "en_sha256": "7242797ab060b75496cb530ef70567bfbda3fbafe64998b531d15a12210c2a6c",
+      "origin": "ai"
+    },
+    "dataList[id=971023].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Lenistwa i Żądzy. Sukces daje podarunek E.G.O Drgania.",
+      "kr_sha256": "27afa40c566eb0f9953bb0ed23dc82d0d3937cc52d6eefad2f12945b1f4bd208",
+      "en_sha256": "2594b2cf5d84ead6e4d35b09b329f8947f3fc32948e4fdb68c53472fb1fef01d",
+      "origin": "ai"
+    },
+    "dataList[id=971023].options[#2].message": {
+      "pl": "Nie śledzimy nikogo.",
+      "kr_sha256": "7b987063dd181378a11f191400373a0c545184e0af247df67e4122d41a1a760b",
+      "en_sha256": "ecde4b8840fd104defb1e4d123cdf2bfdb76644eec26619005f2a6ac49c2e27f",
+      "origin": "ai"
+    },
+    "dataList[id=971023].options[#2].result[#0]": {
+      "pl": "Oni po prostu zajmują się swoimi sprawami, spędzając swój czas po swojemu.\\n\\nCzemu ich ścigać? My też wydamy nasz czas po swojemu.\\n\\nRozmyślając o nierówności czasu, szliście dalej ulicą.",
+      "kr_sha256": "52fe5ad7d8e72b14098539da16e93e0ec8c00d6b88442fd0b0d73b1f95874837",
+      "en_sha256": "60a3b43c53a28820c25fea84285c548a9a7dc82c3487f33052981f721573c96c",
+      "origin": "ai"
+    },
+    "dataList[id=971024].desc": {
+      "pl": "Tajna kryjówka Yurodiviye. Yurodivy z zapałem recytuje teksty, które przekazał im Święty.\\n\\n„Staliśmy się niczym więcej niż trybikami w maszynie, która istnieje wyłącznie dla przemysłowców, burżuazji i Skrzydeł.”\\n\\n„Cóż innego, jakie inne ludzkie więzi pozostały między Obywatelami poza wąskim własnym interesem i bezdusznymi więzami tworzonymi przez kapitał?\\n\\n„Wobec tego odrzucimy zimny, pozbawiony uczuć metal, który nazywamy monetą; zamiast tego wymieniać się będziemy ciepłem, którego wzajemnie potrzebujemy!”\\n\\n„Dla mających prawa Gniazd są tarczami chroniącymi ich przywileje; dla nieposiadających są natomiast łańcuchami, które nas kują!”\\n\\n„Więc wzniecimy się przeciw prawom Gniazda! Pokażemy im gniew nieposiadających!”\\n\\n„Yurodiviye nie ma do stracenia nic prócz naszych łańcuchów; a do zdobycia — świat, w którym nikt nie zna głodu!”\\n\\nYurodivy nagle wskazuje w naszą stronę.\\n\\nWygląda na to, że będziemy musieli coś odpowiedzieć.",
+      "kr_sha256": "e09cd9ba3c198f887dad7498f6fdcc78778c7d9c89117b8f61a9eae71af062c1",
+      "en_sha256": "99a57e2dea8e249e9b7c14772b89ce9bdee5e039ca471623dcfbe87bed68fd0c",
+      "origin": "ai"
+    },
+    "dataList[id=971024].name": {
+      "pl": "Tajna kryjówka Jurodiwych",
+      "kr_sha256": "cbbd5c1ab235cb72e490d696f173d1baee8cb4ffe936027dc4d7bf6de197f6b9",
+      "en_sha256": "5301c1405bc833be78f546853a33dfd2922031ddb3807193c19424bfab6123fd",
+      "origin": "ai"
+    },
+    "dataList[id=971024].options[#0].message": {
+      "pl": "Y-Yurodiviye Miasta, zjednoczcie się!",
+      "kr_sha256": "3f7876fcbe089875d39a841a3facd1d645199b35f2f2c146a763a49334ee0bdd",
+      "en_sha256": "6bc8f60039e76ac14420d932b8f8f10839b820c924a74c2994834e77ecf5429e",
+      "origin": "ai"
+    },
+    "dataList[id=971024].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Gniewu, Zazdrości i Ochłoty. Sukces daje podarunek E.G.O Drgania.",
+      "kr_sha256": "af8709f76ef13420432f7b587d961591292326f2829232090ae8ecd9ffd71309",
+      "en_sha256": "302b4527a987a74872b38ae23e2b621a184b0d742ce6d0556b91f3e286caafdf",
+      "origin": "ai"
+    },
+    "dataList[id=971024].options[#1].message": {
+      "pl": "Ładna myśl, ale nie ma szans, by zadziałała.",
+      "kr_sha256": "d7ebe4c8c0e98df7ada6d9f4cea589506374669219489acdcb09244d16455816",
+      "en_sha256": "b5f9c4ae29820549ca86c7e06e04849a7cb5dd94d8289f5bb56bc2b1c980c70b",
+      "origin": "ai"
+    },
+    "dataList[id=971024].options[#1].result[#0]": {
+      "pl": "Ledwie Grzesznik kończy, w pokoju natychmiast robi się zimno i cicho.\\n\\nYurodivy wyglądający na przywódcę wskazuje na drzwi i daje znak, byście wyszli.\\n\\nOpuszczacie miejsce, zanim coś się stanie.",
+      "kr_sha256": "0e494c4806c3a1d542e2658549a5be0f5c136926c3c5c912686b0d04a71fe4db",
+      "en_sha256": "21ace796d7bab845acb27970028b11118c20fc6562e8a1a7783c999091a25b4f",
+      "origin": "ai"
+    },
+    "dataList[id=971025].desc": {
+      "pl": "Widzisz ofiarę Time Rippera.\\n\\nNie sposób jej nawet dotknąć przez zjawisko superpozycji przemieszczenia czasoprzestrzennego.\\n\\nCzy da się jakoś pomóc?",
+      "kr_sha256": "141d8f13b10d46b8d5a17db5cf347389efa6e2fa04990250137c75767778d7d6",
+      "en_sha256": "99a9e4f7068b4f02d0e7c41d00629201f23eacea04c3920a0b71de86b953e049",
+      "origin": "ai"
+    },
+    "dataList[id=971025].name": {
+      "pl": "Scena Zabójstwa Czasu",
+      "kr_sha256": "566219a2cb051e12a799879f800e38daf2b4231f4f5f843435378a8125b40b19",
+      "en_sha256": "d71c533f1b014d8cda04adbc3221497ce928aad8b529bb655a0bc031e952643f",
+      "origin": "ai"
+    },
+    "dataList[id=971025].options[#0].message": {
+      "pl": "Próbujemy pomóc.",
+      "kr_sha256": "8105e00e3fef76818ab6a0df35f4c9939ad0677a941ec5974dee63c366f4cbdc",
+      "en_sha256": "4c46c271dc9e0795e18be0473ec14eea2d19f06a2d94192f5f145825f59e06d0",
+      "origin": "ai"
+    },
+    "dataList[id=971025].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Lenistwa, Ochłoty i Dumy. Sukces daje podarunek E.G.O bez atrybutu.",
+      "kr_sha256": "8f3bc708529efe2941c5e4a60292a2dd0be8586fe1fe8fbd99d706f875a9db60",
+      "en_sha256": "2b56b7b2c0e50202612035eb430587447234cadb3622d6238c5446ac7aa8a8d1",
+      "origin": "ai"
+    },
+    "dataList[id=971025].options[#1].message": {
+      "pl": "Ignorujemy i ruszamy dalej.",
+      "kr_sha256": "910496dc298a31f95eba1ae6239ce9e375b13a79d7a664c166daed21f89f397a",
+      "en_sha256": "a62c54612b9ce51bffac10a9c43fd49fee3c3de2c5be64cf4fc6514d8e1e6f62",
+      "origin": "ai"
+    },
+    "dataList[id=971025].options[#1].result[#0]": {
+      "pl": "Trzeba ruszyć w pogoń za Time Ripperem.\\n\\nNie ma czasu do stracenia.",
+      "kr_sha256": "21ec9e96338b6dae890d20a9facbb7c5d941df18d304646386496cd0d769d372",
+      "en_sha256": "e0836b7ef93354a7ff7f3b88175d82c82c4f79f141d968e4d6c88f042f4d4bb2",
+      "origin": "ai"
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "entries": {
+    "dataList[id=battle_allydead_10301_1].desc": {
+      "pl": "Śmierć sojusznika",
+      "kr_sha256": "799f5b4441c724a22ba095d2d03a9467f2ec24c625c3f7e78b1ec6922d00f72a",
+      "en_sha256": "eebaab5b4f511d3e29fd9ffa54b4dd988c5b1b4fe5284777db47909464c4d2a5"
+    },
+    "dataList[id=battle_allydead_10301_1].dlg": {
+      "pl": "Mości Kierowniku, wiem, że to trudne, lecz liczę na ciebie!",
+      "kr_sha256": "1c1b3e1702faea881b7f440a9730bf3b677640a3a8ebe5cd0b9201f731679f93",
+      "en_sha256": "478ad7ce353f97ae414cded6804ef3e68c19bbe232e7753366750ad5b5621d01"
+    },
+    "dataList[id=battle_break_10301_1].desc": {
+      "pl": "Przełamanie",
+      "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
+      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
+    },
+    "dataList[id=battle_break_10301_1].dlg": {
+      "pl": "Ach!",
+      "kr_sha256": "f705db93f260936a1f3d19db2ca67af1e89b46a838da3844ef71e38d842a38fa",
+      "en_sha256": "07e4d767dfe1cc6fd3795144a7ad59244035ebd5e5260a31d5fc111d4f06f98c"
+    },
+    "dataList[id=battle_clear_10301_1].desc": {
+      "pl": "Zwycięstwo",
+      "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
+      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10301_1].dlg": {
+      "pl": "Hm, hm! Sprawiedliwość zawsze zwycięża!",
+      "kr_sha256": "feabe578ab6c5b9f6ed995b5e7fc5fbc1f4531b2628139d56ca3d7e8d15dd0d8",
+      "en_sha256": "6cf040d65815226d44dbead360b1194ef806ccd1abea8e4b4ea57cc94d927530"
+    },
+    "dataList[id=battle_clear_ex_10301_1].desc": {
+      "pl": "Zwycięstwo EX CLEAR",
+      "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
+      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
+    },
+    "dataList[id=battle_clear_ex_10301_1].dlg": {
+      "pl": "Wiedziałam, że mam w sobie zadatki na wielką Fikserkę!!!! Mua, ha, ha, ha!!!!",
+      "kr_sha256": "7cf7f9e1cb539fd2c691f9567923ae71a4d4d670a5f1a4ef8206deef6cd3cbfa",
+      "en_sha256": "bfd67fea489b731c31eea5ecc3b65d2577622670b58bd09a93007dc74fd188df"
+    },
+    "dataList[id=battle_defeat_10301_1].desc": {
+      "pl": "Porażka",
+      "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
+      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
+    },
+    "dataList[id=battle_defeat_10301_1].dlg": {
+      "pl": "Kch… Zapłacą… za to… zapłacą…",
+      "kr_sha256": "689a1dc99f1dad54ac1d2fbd4eff98c5667ebe866a90791c5ec8ddee84b33b63",
+      "en_sha256": "c4f1d5c8ac17bc180855e9fda2f4d85e88f6455d858dc3e866a32f54ab835da8"
+    },
+    "dataList[id=battle_endcommand_10301_1].desc": {
+      "pl": "Rozpoczęcie ataku",
+      "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
+      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10301_1].dlg": {
+      "pl": "Do boju!",
+      "kr_sha256": "f45f0d75b690ec003bc7fe88281faa3e37698da020467a62ad62ff4a3516cdc4",
+      "en_sha256": "6c1da32890dfe788a94ab873d40db9ceb93a040d4334af4c040d2403f6c19d7a"
+    },
+    "dataList[id=battle_enemy_break_10301_1].desc": {
+      "pl": "Przełamanie wroga",
+      "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
+      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
+    },
+    "dataList[id=battle_enemy_break_10301_1].dlg": {
+      "pl": "Stało się, jako przewidziałam!",
+      "kr_sha256": "db90d4e77101847e8a25c5cd27f53e177e3562e7e80c70e20211f6883f87b002",
+      "en_sha256": "f37b1b7249d3b234960778afe9baaebd20d147af97e077293cac4768aaca3244"
+    },
+    "dataList[id=battle_kill_10301_1].desc": {
+      "pl": "Pokonanie wroga",
+      "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
+      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10301_1].dlg": {
+      "pl": "Zwycięstwo!",
+      "kr_sha256": "b67056137fe06545abe58e5428b2d25081a57b5e5caf056f943198cd9bb1cab1",
+      "en_sha256": "56dab9ce199921cdf6b3321e96c67ef050e50b5396c6c8e1415160a1e0e2e1c6"
+    },
+    "dataList[id=battle_select_10301_1].desc": {
+      "pl": "Wybór w walce",
+      "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
+      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
+    },
+    "dataList[id=battle_select_10301_1].dlg": {
+      "pl": "Patrzyłeś na mnie!",
+      "kr_sha256": "7aa90d46c548cdb90314b7c53753e6e8a81940a132f2e40b1532e2e289686c25",
+      "en_sha256": "03a4e1751c4adfef2db304ba3bc27e19313314e274870aea4dd8910a051d6970"
+    },
+    "dataList[id=battleentry_10301_1].desc": {
+      "pl": "Wejście na etap",
+      "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
+      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10301_1].dlg": {
+      "pl": "Czyżby na mnie kolej?!",
+      "kr_sha256": "9972c462c33cc327278b57ac151b175ed4f97dedcc699305bb8cf29b2c1b3891",
+      "en_sha256": "a5c7bf0ce7146109b451dcf88d356d3543518827cc9603b8961f85df6710e70a"
+    },
+    "dataList[id=choice_fail_n_10301_1].desc": {
+      "pl": "Nieudana próba",
+      "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
+      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
+    },
+    "dataList[id=choice_fail_n_10301_1].dlg": {
+      "pl": "Prawdziwy bohater pokonuje przeciwności. Spróbujmy znowu następnym razem!",
+      "kr_sha256": "bb64d5745632f10d528337a404d4c87d999ffa86025610880a8e9b83cf7f218c",
+      "en_sha256": "233a6b6a65d064312ee5cd382c6821ec1b4e4534794356b9e86ea4443987b6d5"
+    },
+    "dataList[id=choice_success_p_10301_1].desc": {
+      "pl": "Udana próba",
+      "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
+      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10301_1].dlg": {
+      "pl": "Nie będę się pysznić! Wszak historia i tak to zapisze!",
+      "kr_sha256": "8039aa5c83ae849581a9690bfd7a815602ebc40e1dd48f4040b6433963aa06b4",
+      "en_sha256": "a90bbe586f0e688a40c4b0c006a9b3b669ab049c4829d795c929c6dd43de2d79"
+    },
+    "dataList[id=formation_10301_1].desc": {
+      "pl": "Wybór do składu",
+      "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
+      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
+    },
+    "dataList[id=formation_10301_1].dlg": {
+      "pl": "Naprzód, Rosynancie!",
+      "kr_sha256": "a39484b41026b0091d0156e78b5561f0d4eec89d28bcaddd45b49cb4303bbad0",
+      "en_sha256": "ab61d9b2ff5d6127663bbb873f73b3127c36a2d2e0a8cd2bd55c6e7045a2a9a2"
+    },
+    "dataList[id=get_10301_1].desc": {
+      "pl": "Pozyskanie Tożsamości",
+      "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
+      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
+    },
+    "dataList[id=get_10301_1].dlg": {
+      "pl": "Czyżby nadeszła moja kolej? Jam jest Don Quixote!",
+      "kr_sha256": "f259e1d5598677437ea1c23cf4dd803802c5ecab659eb9323dd7e0b563fd49b6",
+      "en_sha256": "08d1bda07ce6c05275a877441e4125bdb0a7ed2da015d0f673c171656ae32cd9"
+    },
+    "dataList[id=lobby_morning_10301_1].desc": {
+      "pl": "Poranne powitanie",
+      "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
+      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10301_1].dlg": {
+      "pl": "Aaach… Mości Kierowniku, zaiste z ciebie ranny ptaszek. Jakże ci się oczy otwierają o tej godzinie…?",
+      "kr_sha256": "4144020c97212e57a6282c4c04d2bc1d2c453cbbc9af9ca53eab1e9626c76a97",
+      "en_sha256": "f48527ef467c75fa47a3dab957ef651350fb6709c2f40c5dea73a6cbe505cd04"
+    },
+    "dataList[id=lobby_night_10301_1].desc": {
+      "pl": "Wieczorne powitanie",
+      "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
+      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
+    },
+    "dataList[id=lobby_night_10301_1].dlg": {
+      "pl": "Gwiazdy świecą dziś jasno. Widzisz je, Mości Kierowniku?",
+      "kr_sha256": "fa5ddfbfe0bc8a7fce0845dea9b7c1d0b70e60647515453e8190907748f3294e",
+      "en_sha256": "c9eae9d45601dfc56f969a1221525c89b8c595861c2d41acf66d75823bd7d2b7"
+    },
+    "dataList[id=lobby_noon_10301_1].desc": {
+      "pl": "Popołudniowe powitanie",
+      "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
+      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10301_1].dlg": {
+      "pl": "Cóż zamierzasz zjeść na obiad? Panna Rodia ponoć wyszukała wyborną gospodę, przeto nie mogę się doczekać!",
+      "kr_sha256": "baf6cfffedd10f0b9bd44c70bca85f23de39916272e0f7c2816c758e4c2ae131",
+      "en_sha256": "a00662fc09d9ff009a63d776021dbe17bd8221c456f55f2a9a10606c77a9f2e8"
+    },
+    "dataList[id=neglect_10301_1].desc": {
+      "pl": "Bezczynność",
+      "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
+      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
+    },
+    "dataList[id=neglect_10301_1].dlg": {
+      "pl": "Mości Kierowniku!!!!! Gdzieżeś mnie porzucił!!!!!!!!!!!",
+      "kr_sha256": "ba72ed055107dd5b948a65af82f5251698c384f1b503b12d3b6df0c77609135c",
+      "en_sha256": "f3930a9e38e1cd744532cc2bb24307050d4a5c300f64d927798c127d04628c37"
+    },
+    "dataList[id=smalltalk_10301_1].desc": {
+      "pl": "Rozmowa 1",
+      "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
+      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10301_1].dlg": {
+      "pl": "Mości Kierowniku, zechcesz rzucić okiem? Oto moje skarby, hi, hi… Edycje limitowane, z niemałym trudem zdobyte!",
+      "kr_sha256": "5ad9370af6514d597f4fcdca444f2ec9555ab4af823f7c9139132116acd05f75",
+      "en_sha256": "284da64e74e7e361c8bfdb6ee3c13e33a66e1fbf352ab6016e5d0a8e568ae978"
+    },
+    "dataList[id=smalltalk_10301_2].desc": {
+      "pl": "Rozmowa 2",
+      "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
+      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
+    },
+    "dataList[id=smalltalk_10301_2].dlg": {
+      "pl": "Spójrz jeno na tych Fikserów, co wciąż gnają ku sprawiedliwości świata! Azaliż nie lśnią olśniewająco?",
+      "kr_sha256": "a4f086003c9d18c60d262f70c56ef92f3ade8fcf0b5f87c4326beced94807a63",
+      "en_sha256": "85a2885f5614ba59bfea50e5ad6eded3e7912c2cca8af5a0c4b35ecaa23c1a05"
+    },
+    "dataList[id=smalltalk_10301_3].desc": {
+      "pl": "Rozmowa 3",
+      "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
+      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10301_3].dlg": {
+      "pl": "Mości Kierowniku, któż jest twoim ulubionym Fikserem? Dam ci przypinkę, abyś nosił ją na piersi, co ty na to?",
+      "kr_sha256": "736febb4a534fb0487fc63141d1eeafd1b762e99710c142a2408e99e08c6de68",
+      "en_sha256": "841152075b5d6c4501432e1341d46c25643c7d988140fd2d8c96c7ef4adc4bd6"
+    }
+  }
+}

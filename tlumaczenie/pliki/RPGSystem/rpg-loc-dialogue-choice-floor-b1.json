@@ -1,0 +1,82 @@
+{
+  "entries": {
+    "dataList[key=DC-1019].text": {
+      "pl": "But",
+      "kr_sha256": "514d3c6f08937125aef85997c45154491886aa597c1ec3d5ff29b7cf52233cb6",
+      "en_sha256": "c7b74ef28d7f7f049ad3c30a5ee0fa9050f7414f0c4d022eba99c5b6d3c2f857",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1020].text": {
+      "pl": "Wzgórze",
+      "kr_sha256": "ddef881d90afab872b8f3feaa437dfe15a6bc9be4b7fdacb0f0e5ef55185e960",
+      "en_sha256": "21f5358c1fd3b713a0b8d13634c18d381383d67b2ab0f04c1282cd283c49d82d",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1021].text": {
+      "pl": "Drabina",
+      "kr_sha256": "aa97a66f77a37aaaecb501f608770d51974e41084f55643df9223d72965456e0",
+      "en_sha256": "df0663641d3ef583bb62c3224436d3aa97453f9c2d02e4b5a9137bf3d4332c32",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1061].text": {
+      "pl": "Wejść.",
+      "kr_sha256": "0a175a5d5674fafd9b3265a6a7bbb0f89f364a84ffd05aa364a8ab55937d4a0a",
+      "en_sha256": "37b6f46e473ce8362a457b7328acc62305b2c8afeb758a986b6275645f5209ad",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1062].text": {
+      "pl": "Nie wchodzić.",
+      "kr_sha256": "66dbc4f55e588ef15a788c5a25f84486096e932103c06bb3e298de74132ad02b",
+      "en_sha256": "189a25bfd361c2efa8b8ac29f1e0c4ad83e20fd0519e46c2dc2920e8831116d1",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1063].text": {
+      "pl": "Wejść.",
+      "kr_sha256": "0a175a5d5674fafd9b3265a6a7bbb0f89f364a84ffd05aa364a8ab55937d4a0a",
+      "en_sha256": "37b6f46e473ce8362a457b7328acc62305b2c8afeb758a986b6275645f5209ad",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1064].text": {
+      "pl": "Nie wchodzić.",
+      "kr_sha256": "66dbc4f55e588ef15a788c5a25f84486096e932103c06bb3e298de74132ad02b",
+      "en_sha256": "189a25bfd361c2efa8b8ac29f1e0c4ad83e20fd0519e46c2dc2920e8831116d1",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1065].text": {
+      "pl": "Wejść.",
+      "kr_sha256": "0a175a5d5674fafd9b3265a6a7bbb0f89f364a84ffd05aa364a8ab55937d4a0a",
+      "en_sha256": "37b6f46e473ce8362a457b7328acc62305b2c8afeb758a986b6275645f5209ad",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1066].text": {
+      "pl": "Nie wchodzić.",
+      "kr_sha256": "66dbc4f55e588ef15a788c5a25f84486096e932103c06bb3e298de74132ad02b",
+      "en_sha256": "189a25bfd361c2efa8b8ac29f1e0c4ad83e20fd0519e46c2dc2920e8831116d1",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1067].text": {
+      "pl": "Wejść.",
+      "kr_sha256": "0a175a5d5674fafd9b3265a6a7bbb0f89f364a84ffd05aa364a8ab55937d4a0a",
+      "en_sha256": "37b6f46e473ce8362a457b7328acc62305b2c8afeb758a986b6275645f5209ad",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1068].text": {
+      "pl": "Nie wchodzić.",
+      "kr_sha256": "66dbc4f55e588ef15a788c5a25f84486096e932103c06bb3e298de74132ad02b",
+      "en_sha256": "189a25bfd361c2efa8b8ac29f1e0c4ad83e20fd0519e46c2dc2920e8831116d1",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1069].text": {
+      "pl": "Wyjść.",
+      "kr_sha256": "ade102bfb2ec24b487fb7f5e46e8f4da8b55d51877c8b6611fdbb9865028ca4b",
+      "en_sha256": "d62d5a38472fbd70949a25fbec720f106c83099c1f302f6c6179f69c57cf0795",
+      "origin": "ai"
+    },
+    "dataList[key=DC-1070].text": {
+      "pl": "Nie wychodzić.",
+      "kr_sha256": "1a1fabb128f11e04ded8003df01ad3d3a825513c6bdf587e7ba2e3ba636c8a34",
+      "en_sha256": "6bf2a067b4d46e7fda30b275440f09771037b587cf803ba44a00d2864196731e",
+      "origin": "ai"
+    }
+  }
+}

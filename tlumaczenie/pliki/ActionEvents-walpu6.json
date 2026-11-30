@@ -1,0 +1,172 @@
+{
+  "entries": {
+    "dataList[id=971060].desc": {
+      "pl": "To Anomalia rozpaczy, która przeszła przez powtarzający się cykl wiary i zdrady, zostawiając tylko emocję wyrażaną czarnymi łzami.\\n\\nBohaterka, niegdyś ogłaszająca się rycerzem i obrończynią sprawiedliwości, jest dziś nie do znalezienia.\\n\\nTyle rzeczy, które kiedyś wydawały się niezmiennymi, się zmieniło, a jej niegdyś niezłomna duma leży wyblakła i zerodowana.\\n\\nOczodoł, nieustanne źródło łez, jest teraz skrzywiony na czarno; tylko ciemny, wypalony ślad łzy spoczywa pod nim od dawna.",
+      "kr_sha256": "b60eed5e97f8016794ce065ea7ce21bc5dcac9876c8ed800be874b9f5857e00f",
+      "en_sha256": "c2550128c5782513bd4e8550a5dd2cc7cb7b020a393372c6135ef5b058cfce0e",
+      "origin": "ai"
+    },
+    "dataList[id=971060].name": {
+      "pl": "Rycerz Rozpaczy — Jednostka Izolacyjna",
+      "kr_sha256": "64397b19bdb691759a25e842b93f91d94ebe9756e019421e541bc7620f690455",
+      "en_sha256": "af46fbdc722fab331a68a66d010227135d9e4a6843c1379a4980eea0a6c43a12",
+      "origin": "ai"
+    },
+    "dataList[id=971060].options[#0].message": {
+      "pl": "Wszystko, prędzej czy później, zmienia się.",
+      "kr_sha256": "f61a789d6b4086e3664f944fbb9482df6a7748a9bb6ce3db16e5482e528b0417",
+      "en_sha256": "a7b17610eb104a6c93f41eea3dd64bea1e5c4b44ecc2daf1a2c29acaf75ef3ea",
+      "origin": "ai"
+    },
+    "dataList[id=971060].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Smutku, Dumy i Zazdrości — podarunek E.G.O Tonienia.",
+      "kr_sha256": "4c9563618dfc6cd8de43edc5debaf86dd166deff843b612ace3b4b666479bfc4",
+      "en_sha256": "af9581629876ce5221c1b3becbb7666aa613187bdbd2c21c45075e784e7da705",
+      "origin": "ai"
+    },
+    "dataList[id=971060].options[#1].message": {
+      "pl": "Ja też czegoś nie zdołałem ochronić.",
+      "kr_sha256": "f6f29f1e94ebe52d1475bf9ca9a8d438d5df5ed3378f3be1b324b4ea1d35936c",
+      "en_sha256": "64d9d576a10d6ddbc60d368fa1fd773196839840a0ef107e76ac9ea230865cf3",
+      "origin": "ai"
+    },
+    "dataList[id=971060].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Smutku, Dumy i Zazdrości — podarunek E.G.O.",
+      "kr_sha256": "59c034a33c76747d8c5e47a850e6278756eaf444ae26bd1a2d526f7a3e86f344",
+      "en_sha256": "a64414f190bdfa6b5dc9e2317f4fccafe6766674ef1d4849462949481ca7f464",
+      "origin": "ai"
+    },
+    "dataList[id=971061].desc": {
+      "pl": "Drzwi jednostki izolacyjnej były szeroko otwarte.\\n\\nWewnątrz jednostki była dziewczyna, szepcząca, mamrocząca do siebie, zwinięta na ziemi w smutku.\\n\\n\"Na świecie jest dobro i zło.\"\\n\\n\"Gdzie jest światło, jest i ciemność. Nie może być tylko jedno albo drugie.\"\\n\\n\"Ja jestem dobra, więc one są złe.\"\\n\\n\"Jestem wybrana.\"\\n\\n\"Czy jestem niepotrzebna?\"\\n\\n\"Nienawidzę... pokoju...?\"\\n\\nNiepokój. Przymus. Obsesja. Wyczerpanie.\\n\\nCiemna energia promieniuje wokół niej, jakby materializacja tych właśnie słów.",
+      "kr_sha256": "18ab9afd1fc6f0dce9deb403c040954ec75d93979d5db76a9e8c63118777b647",
+      "en_sha256": "e4cad18ce025b67c0162ca55045122bca1b281e6c780dc12bd7587f0b00517dc",
+      "origin": "ai"
+    },
+    "dataList[id=971061].name": {
+      "pl": "Królowa Nienawiści — Jednostka Izolacyjna",
+      "kr_sha256": "36e853c857f43f185f37ccaa41db116bac5aa6ce2672ba0c5783c4ed138fb229",
+      "en_sha256": "c41ed6e3afa6aabd5e4c395f58afae410bbc1dc6189fe506834d83865a0ee0d7",
+      "origin": "ai"
+    },
+    "dataList[id=971061].options[#0].message": {
+      "pl": "Nie żyjemy w świecie podzielonym tylko na dobro i zło.",
+      "kr_sha256": "035f41608cb486a06f9a390e00d4e0b4e1be5ae9428ba480e03f154809629695",
+      "en_sha256": "b92a67c6a8f4132c89641c9fd0e6772983f41019c3a6d962c295963f3143d89b",
+      "origin": "ai"
+    },
+    "dataList[id=971061].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Gniewu, Dumy i Zazdrości — podarunek E.G.O Charge.",
+      "kr_sha256": "64a46090dd8162d1c388f519bd8875ef81016605d32fe8af10ae3873909fb1fb",
+      "en_sha256": "b6630728def9034937eed1c2976265b9e7f0fb076da6c1e03488d269300f70ea",
+      "origin": "ai"
+    },
+    "dataList[id=971061].options[#1].message": {
+      "pl": "A co, jeśli położyłabyś kres pokojowi?",
+      "kr_sha256": "fa78dd1a8fa912af7c99680c4a3934bc86329eecad02a37e3cc0b0bb79dcef71",
+      "en_sha256": "769054b739dab40ce33bdce9ef87614515586f3d104a89e2395b3c6d9cdf4829",
+      "origin": "ai"
+    },
+    "dataList[id=971061].options[#1].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O Charge",
+      "kr_sha256": "8b474a998ab9b0cad442f2437d9bf10e9f84c3b00295b27741357f36f6056099",
+      "en_sha256": "79df51c7b108500eccca1247f833600e179c845fe2c2ceed2a8d0853719b5f72",
+      "origin": "ai"
+    },
+    "dataList[id=971061].options[#1].result[#0]": {
+      "pl": "\"... No, tak.\"\\n\\nDrganie nagle się zatrzymuje. Dziewczyna zdaje się dojść do wniosku.\\n\\n\"Jeśli nie będzie pokoju, mogę istnieć znów.\"\\n\\nPowoli unosi się w powietrze, po czym azurowe włócznie pojawiają się znikąd i przebijają ją na wskroś.\\n\\nWkrótce z wnętrza, jakby wykluwając się z jajka, wyłania się niepokojąca, wężowa istota, która błyskawicznie wpełza na zewnątrz Jednostki Izolacyjnej.",
+      "kr_sha256": "8a84125e1c96e13c5108ce0a5364d30e6fd2cf177119e4c2e5e08b5e24c68a05",
+      "en_sha256": "3738adc556ed4bc04cb07b4493302e13fc947a17bd891c279e8afa804dfbe895",
+      "origin": "ai"
+    },
+    "dataList[id=971062].desc": {
+      "pl": "Na biurku pracownika Central Command Team leży raport.\\n\\n<Raport Posprzedażowy Usługi Badawczej DAY ■■, ■■ ■■>\\n\\nRaport był częściowo ocenzurowany, ale zdawał się mówić o nowo opracowanej tarczy nabojowej.\\n\\n'Trauma Shield może chronić użytkownika przed psychologicznymi szkodami z zewnętrznych źródeł przez ■■ ■■, lub ■■■.'\\n\\n'Jeśli potrzebna jest tarcza nabojowa ■■, zwróć się do Kierownika albo ■■■ o pomoc.'\\n\\nObok mocno zredagowanego raportu stoi pudełko oznaczone 'Trauma Shield sample & manual'.",
+      "kr_sha256": "1c63dfd91603c5447498afd47eecbb7bc3be02de973c6dc98bea3e28b052d315",
+      "en_sha256": "ae444502e711fd69bd07b95c054a8d951d4c175d371e29ae84a0c13aca4fe6be",
+      "origin": "ai"
+    },
+    "dataList[id=971062].name": {
+      "pl": "Lobotomy Corporation Central Command",
+      "kr_sha256": "2d3a3de22fb642876fd59c014a74e0cbb660860f9d89567d12fe6cd86d5ff4fb",
+      "en_sha256": "77cf51c3b953b1edb3a1bafc12aa6c616f6f6d60a2d4cdf5c2d428e1aa9e0fe1",
+      "origin": "ai"
+    },
+    "dataList[id=971062].options[#0].message": {
+      "pl": "Bierzemy.",
+      "kr_sha256": "38899d60d36b7cb0da9d6a40c44788efc8ba1614ca657c24d3e8c707669fb94b",
+      "en_sha256": "ee32b371f2b98aaff573fed6105d2e2e2cabaec60aff4db86d20ec05b7d10931",
+      "origin": "ai"
+    },
+    "dataList[id=971062].options[#0].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O bez atrybutu",
+      "kr_sha256": "370bd929df0443b477c27b42f610ab1d35178d747569adc2c6b27ee653b03fac",
+      "en_sha256": "08c043cbd10017d118d2a839cbb59bf13ac60964893a2b0ee93f66c1e8b4c802",
+      "origin": "ai"
+    },
+    "dataList[id=971062].options[#0].result[#0]": {
+      "pl": "\"Pamiętasz ostatnio w tym... Zespole Szkoleniowym? To wygląda trochę podobnie do ampułki... która wtedy w mnie trafiła.\"\\n\\n\"Zdaje się, że nazwa jest inna, choć cel — ochrona celu — zdaje się wspólny.\"\\n\\nJak mówią Grzesznicy, jeśli to naprawdę działa pozytywnie, to na pewno okaże się przydatne.\\n\\nZabraliśmy próbkę.",
+      "kr_sha256": "e458b318fab751e1b474cd9bb1fd89cb887c662c34cdb1f29256d01f702adec3",
+      "en_sha256": "c07001a2b22cf7f2d7362c58fadd0dfccc247cb41526773f68545bd159710bea",
+      "origin": "ai"
+    },
+    "dataList[id=971062].options[#1].message": {
+      "pl": "Zostawiamy.",
+      "kr_sha256": "fa862ea5e9c0ad129c6d68e169e50ff5fe01a37e04e97a850b0f3a7f21e8d58f",
+      "en_sha256": "c7cc6b64ada2c34f5537d90d0a56bc58f3bc34e74d275c7ed8d1080ff56da570",
+      "origin": "ai"
+    },
+    "dataList[id=971062].options[#1].result[#0]": {
+      "pl": "Lepiej nie mieszać się z czymś, czego dość nie rozumiemy. Co jeśli stanie się coś nieoczekiwanego?\\n\\nPostanowiliśmy zostawić to w spokoju.",
+      "kr_sha256": "79dc8a65575f75202eb6c883523624ece351124727ccedb634a5d162c37d9574",
+      "en_sha256": "07c872f638b9d7e0ab7e25efed652ac69268a0b95260b77cab7cf41718cf2716",
+      "origin": "ai"
+    },
+    "dataList[id=971063].desc": {
+      "pl": "Jesteśmy w pomieszczeniu magazynowym Lobotomy Corporation.\\n\\nWśród wraków zepsutej maszyny pomieszane są kawałki wyglądające jak mięso.\\n\\n\"Co... to jest? Dlaczego to leży w magazynie?\"\\n\\n\"Faust wyjaśnia, że to pozostałość poprzedniej iteracji Sephirah, zutylizowana przy wymianie.\"\\n\\n\"... Czyli zwłoki?\"\\n\\n\"Niezupłanie. Resetowane są tylko wspomnienia; przy wymianie odtwarzana jest identyczna wersja Sephirah z momentu jej początkowej produkcji.\"\\n\\n\"Zdaje się niemal tak samo, jak my jesteśmy cofani.\"\\n\\n\"E, trochę jak my, co?\"\\n\\nZrobiło się odrobinę niezręcznie.\\n\\nCo mogę powiedzieć jako kierownik, by poprawić humor?",
+      "kr_sha256": "342048a434a9ec4f0b77ba2b0e94bac4a62224fa83fdcf1de447a36b8a3e6f52",
+      "en_sha256": "5bad4481ae0602f1356b6ca37c7c3ac2a7c456475c9687382b32e9503a12dd9a",
+      "origin": "ai"
+    },
+    "dataList[id=971063].name": {
+      "pl": "Lobotomy Corporation Storage",
+      "kr_sha256": "965182a71405ceb8b9edfa1c3fbd2d4df6ba3220be31dfd0a8ca0102a27bebd1",
+      "en_sha256": "83134b97bfc38318c7f0cb021dd33360fee9e440fcdf424786ac3d34305f65d0",
+      "origin": "ai"
+    },
+    "dataList[id=971063].options[#0].message": {
+      "pl": "Będzie dobrze. Jak zawsze.",
+      "kr_sha256": "fbf6b623cde02cd06b8af3c42151bd19ef1ae81df95b22750c9e6c7ac8ce9a8d",
+      "en_sha256": "56aa7716057c46989c3404b9aaf5ea33264f0dc03e02397af6f455e6a301b6a3",
+      "origin": "ai"
+    },
+    "dataList[id=971063].options[#0].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O bez atrybutu",
+      "kr_sha256": "370bd929df0443b477c27b42f610ab1d35178d747569adc2c6b27ee653b03fac",
+      "en_sha256": "08c043cbd10017d118d2a839cbb59bf13ac60964893a2b0ee93f66c1e8b4c802",
+      "origin": "ai"
+    },
+    "dataList[id=971063].options[#0].result[#0]": {
+      "pl": "\"Bardzo pozytywne nastawienie~\"\\n\\n\"Ooo~ Dante, czy to czuję coś na kształt pewności siebie?\"\\n\\nWbrew moim obawom, to zdołało błyskawicznie podnieść ducha zespołu.",
+      "kr_sha256": "a533e092e9f4dcbcdab5e18acced585164c3c930aa2d289e94cdf02139140ac2",
+      "en_sha256": "3c595f1d13bada47b64eb387fd2f14f5299c2f76f0fce2a16ae3114a4d2d157f",
+      "origin": "ai"
+    },
+    "dataList[id=971063].options[#1].message": {
+      "pl": "Może się nie udać. Jak zawsze.",
+      "kr_sha256": "9d25c8181a75ed2c0dc82a3e6ac57a80fa2cb13354bb631f6fa37a4192939076",
+      "en_sha256": "d0926197a58b19085f11046698be8efa861aef14b1bcbe3ebfb1556b29d65062",
+      "origin": "ai"
+    },
+    "dataList[id=971063].options[#1].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O bez atrybutu",
+      "kr_sha256": "370bd929df0443b477c27b42f610ab1d35178d747569adc2c6b27ee653b03fac",
+      "en_sha256": "08c043cbd10017d118d2a839cbb59bf13ac60964893a2b0ee93f66c1e8b4c802",
+      "origin": "ai"
+    },
+    "dataList[id=971063].options[#1].result[#0]": {
+      "pl": "\"Toż to... pewnie trzeba to powiedzieć w takim momencie...?\"\\n\\n\"Głupcze, czy nie pojmujesz, że to ledwie demonstracja wybornego, wykwintnego humoru Wykonawczego Kierownika — doskonałego lekarstwa na ten skrępowany milczący ciężar?\"\\n\\n\"Co...?\"\\n\\nWbrew moim obawom, to zdołało błyskawicznie podnieść ducha zespołu.",
+      "kr_sha256": "ad19d988e37a2268258ea446899d019a9a454bdf29e29114fd973f7b6faca01b",
+      "en_sha256": "313cc3f0cd2c623c35d168bf51660390913e34abdaae0e866297d95c989f8c17",
+      "origin": "ai"
+    }
+  }
+}

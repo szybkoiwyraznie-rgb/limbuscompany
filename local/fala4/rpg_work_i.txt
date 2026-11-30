@@ -1,0 +1,411 @@
+13651 | RPGSystem/rpg-loc-dialogue-floor-1.json
+And you...? What did you do to receive the Penalty?
+####
+13652 | RPGSystem/rpg-loc-dialogue-floor-1.json
+There's this product my friends and I cooked up.
+####
+13653 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... I assume this "product" was illegal to manufacture in N Corp.
+####
+13654 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I'll be keeping an eye out for any staircases or elevators leading up!
+####
+13655 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<... Pretty hectic, huh...>
+####
+13656 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<color=#515aee>Let me... lay my hands on you awhile.</color>
+####
+13657 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<color=#515aee>Every voyage... requires some touch... before it begins.</color>
+####
+13658 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Is that... normal?>
+####
+13659 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Vendors of Le Noir establishments are not compelled to initiate provider-client engagement.
+####
+13660 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Welp, then let's not bother 'em and move on? Sounds like a win-win.
+####
+13661 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Okay... So what's that got to do with us?>
+####
+13662 | RPGSystem/rpg-loc-dialogue-floor-1.json
+It is likely due to the guiding tenets of the Le Noir faction.
+####
+13663 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I was informed that they consider the eternal preservation of this department store to be their appointed mission.
+####
+13664 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<color=#7d7d7d>Yet even today, ye do naught as the hideous and the wicked ceaselessly tear out the Golden from its walls and take its aureate light for themselves. How long will ye forgive your own craven spirits and feebly accept the end of days?</color>
+####
+13665 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I see among our clientele... those who gladly bask in the tarnished glow of sacrilege.
+####
+13666 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Me? What? Why?!>
+####
+13667 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Come to think of it, almost everything on display in this department store is clothing. Wonder what their production line looks like.>
+####
+13668 | RPGSystem/rpg-loc-dialogue-floor-1.json
+You did not. There is no discharge date for the Sisyphe Penalty, and those who enter remain permanently. Its population is theoretically on an infinite upward trend.
+####
+13669 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Grand Magasin Sisyphe offers various opportunities to procure a sundry of material and attachments, Manager.
+####
+13670 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Well... Outside, I think they get the mats from domesticated animals or plants...
+####
+13671 | RPGSystem/rpg-loc-dialogue-floor-1.json
+That, or use synthetic fiber for weaving.
+####
+13672 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Though the label upon each material differ from those of the outside,
+####
+13673 | RPGSystem/rpg-loc-dialogue-floor-1.json
+the basic manufacturing principles remain the same: butcher the source and use the raw material for production.
+####
+13674 | RPGSystem/rpg-loc-dialogue-floor-1.json
+The "raw material" being...?
+####
+13675 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Being the clientele. This means they purchase and wear clothing, but may also become clothing themselves.
+####
+13676 | RPGSystem/rpg-loc-dialogue-floor-1.json
+W-wait... Lower your weapons, please...
+####
+13677 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Does this have anything to do with the Golden Boughs?>
+####
+13678 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... I think he's talking about these... patches.
+####
+13679 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Rodya pointed at one of the walls sparsely covered in patches of faded resin.
+####
+13680 | RPGSystem/rpg-loc-dialogue-floor-1.json
+The time was nine arboreal Seasons ago—when the Age of Ruin descended upon Grand Magasin Sisyphe in the form of cataclysmic cracks forming upon its walls.
+####
+13681 | RPGSystem/rpg-loc-dialogue-floor-1.json
+And another thing—pray, be constantly vigilant beyond this point, for you will be entering the territory of the Rouges. The vulgar, heathen fiends cannot even drape a bolt of fabric properly, so they rend our Golden Resin and stitch it back together in whatever blasphemous shape that pleases them...
+####
+13682 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... The Rouges... All right. Will keep that in mind.
+####
+13683 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Then... only then... shall my mind be opened to the true "Voice," beyond the broadcast.
+####
+13684 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Those are some pretty bizarre things they're selling here... Do all shops here have such a weird inventory?>
+####
+13685 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Hang on. It's the only kind of currency they'll accept around here. We should set our priorities right before we splash cash like—
+####
+13686 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Don't worry, Ishmael. We can't afford it anyway.>
+####
+13687 | RPGSystem/rpg-loc-dialogue-floor-1.json
+We can't?
+####
+13688 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Unlike the Casualwear Hall, everything here has the same sort of look.>
+####
+13689 | RPGSystem/rpg-loc-dialogue-floor-1.json
+These garments do not submit to passing trends.
+####
+13690 | RPGSystem/rpg-loc-dialogue-floor-1.json
+The collections sold by Contemporary labels of Le Noir and Le Rouge each maintain a deliberate visual consistency, according to the aesthetic doctrine of their respective factions.
+####
+13691 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<But if they keep making the same kinds of clothes... won't fashion leave them behind? Trends change every 5 minutes in this place.>
+####
+13692 | RPGSystem/rpg-loc-dialogue-floor-1.json
+That is—
+####
+13693 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Is there a particular silhouette you're after? If you like, I can select a line from my collection that will articulate your physique to perfection.
+####
+13694 | RPGSystem/rpg-loc-dialogue-floor-1.json
+But I assure you, the quality standards and the classique air of my designs are not so far behind those of Luxury brands...
+####
+13695 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... they used their teeth to line each and every one of their items with exactly 76 tooth marks along the necklines and hems. Whatever it was that the customers saw, the general reception claimed it cast a "deconstructive silhouette," and practically emptied their shelves.
+####
+13696 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I deserve to be recognized as a Luxury house, too. A couture label of my own! But just what must I do to—
+####
+13697 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Would you mind grabbing me a needle from the Exhibiting Mannequins?
+####
+13698 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Huh... Guess I'm pretty "hip" here, as they say?>
+####
+13699 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Congrats, I guess...
+####
+13700 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I couldn't help but notice that she was hungrily licking her lips throughout the rant.
+####
+13701 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Welcome, dear customers—
+####
+13702 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<No freebies after all, huh.>
+####
+13703 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Look at me, wasting my time chattering away when the deadline for the next collection is fast approaching... Excuse me while I finish embossing the shoulder seam...
+####
+13704 | RPGSystem/rpg-loc-dialogue-floor-1.json
+She took the massive needle from us, raised it to her eye level... then began rapidly stabbing her own skin with it.
+####
+13705 | RPGSystem/rpg-loc-dialogue-floor-1.json
+It's just something that's struck me all of a sudden. Does my brand need strong heritage to enter the world of high fashion? No. Technical perfection? Clearly not. Rare, high-grade materials? Not at all...
+####
+13706 | RPGSystem/rpg-loc-dialogue-floor-1.json
+But I've been so obsessed with meeting those arbitrary conditions that I've trapped myself in this glorified glass jar of a lobby.
+####
+13707 | RPGSystem/rpg-loc-dialogue-floor-1.json
+The corpse pile that fell in the center of the floor appears to have burst and splattered all the way over here.
+####
+13708 | RPGSystem/rpg-loc-dialogue-floor-1.json
+For now, the way forward is blocked.
+####
+13709 | RPGSystem/rpg-loc-dialogue-floor-1.json
+What a... bizarre assortment of products.
+####
+13710 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Wait, it's running now that you're here! You must've found a way to unlock your way onto the upper floor!
+####
+13711 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Well, we did a lil' shopping... some grunt work... some more grunt work...
+####
+13712 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<This place... looks like some kind of store...>
+####
+13713 | RPGSystem/rpg-loc-dialogue-floor-1.json
+What exactly are they selling here? No, actually, why's anything being sold here in the first place?
+####
+13714 | RPGSystem/rpg-loc-dialogue-floor-1.json
+It looks well over a foot long. At that size... it's more like a harpoon head.
+####
+13715 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Huh. Then maybe this Mannequin got juiced up by the Golden Bough too?
+####
+13716 | RPGSystem/rpg-loc-dialogue-floor-1.json
+The escalator now appears operational, Manager.
+####
+13717 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Well, we made it back, at least...>
+####
+13718 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<He doesn't look to be injured or in any immediate danger... Let's start by finding a carpeted room with clothes on display.>
+####
+13719 | RPGSystem/rpg-loc-dialogue-floor-1.json
+If anything is visible, I propose we use those details to locate the site where he is being detained.
+####
+13720 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Oh, right. You could do that, couldn't you, Manager Bud? If you can spot anything from his end, that oughta narrow the search down and make things easier for us.
+####
+13721 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Hmm... I don't know if it'll work from here, but I'll give it a try.>
+####
+13722 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<I think I see... uh, a carpeted floor? Yeah, that's carpet... and there are strips of fabric up ahead... Clothes, probably. Looks like they've got them on display. Meursault's standing absolutely still.>
+####
+13723 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<He doesn't seem to be tied up or anything... Huh? There's someone beside him...>
+####
+13724 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Tch. Not much time has passed since the execution, and he already allows himself to be taken captive. An uncharacteristic display of incompetence coming from him—<i>and</i> on multiple fronts.
+####
+13725 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Huh... Carpet, and clothes on display... Well, it's more than we had to go on before, at least.
+####
+13726 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<It looks like an ordinary belt barrier. I should be able to step right over it... But the second I try, it feels impossible.>
+####
+13727 | RPGSystem/rpg-loc-dialogue-floor-1.json
+That is because we are currently in the Symbolic.
+####
+13728 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Physically, the object consists only of two metal posts joined by a retractable belt. However, it has been assigned the symbolic function of denying passage.
+####
+13729 | RPGSystem/rpg-loc-dialogue-floor-1.json
+That function is absolute as far as its symbolic meaning is concerned. It cannot be crossed within this realm, Manager.
+####
+13730 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<And what's this?>
+####
+13731 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Looks like a salon heat lamp. I've seen a few before.
+####
+13732 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I remember spending hours sitting under one, trying to straighten my hair. It... didn't work, obviously.
+####
+13733 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I'm really tempted to sit and rest my legs here. But... saving Meursault is the priority. Time is of the essence.
+####
+13734 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Among the ordinary clothes hang grotesque pieces unlike anything from the outside world.
+####
+13735 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Both this thing and what we saw earlier... they feel a lot like the things we call Distortions. What do you think, Dante?
+####
+13736 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<They do... I think they really are Distortions.>
+####
+13737 | RPGSystem/rpg-loc-dialogue-floor-1.json
+More importantly, how can you be walking around in hideous clothes like those? Aren't you even ashamed of yourselves? That couldn't possibly be the current trend!
+####
+13738 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Next time... I'll make it. I'll be the one... to make it to the runway...
+####
+13739 | RPGSystem/rpg-loc-dialogue-floor-1.json
+The corpse of a Rouge. Blood pours from the holes in the face as her head hangs limply forward.
+####
+13740 | RPGSystem/rpg-loc-dialogue-floor-1.json
+The label reads: "Coverage That Never Fades! Feel the Refreshing Lymph of Freshly Shed Skin! Instant Sellout!"
+####
+13741 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... It seems unnecessary to inspect the product itself.
+####
+13742 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<... What even is this?>
+####
+13743 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I think it's... moving. Like twitching... And it's got those creepy knots tangled all over...
+####
+13744 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Let's not look too closely.
+####
+13745 | RPGSystem/rpg-loc-dialogue-floor-1.json
+An unidentified display piece. ... Let's not look too closely.
+####
+13746 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Ugh... Its eyes are followin' us whenever we move.
+####
+13747 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Those ones gave us a once-over, then turned their heads away.
+####
+13748 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Their expressions suggested that the sight of us exceeded their tolerance for the visually objectionable.
+####
+13749 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Wow. That's kind of hurtful...>
+####
+13751 | RPGSystem/rpg-loc-dialogue-floor-1.json
+An attire fashioned into the shape of a bird. How is anyone supposed to put this on?
+####
+13752 | RPGSystem/rpg-loc-dialogue-floor-1.json
+A hat is displayed beneath a placard reading, "TRENDING NOW."
+####
+13753 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Stop staring at me, I said!
+####
+13754 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Mannequins stand on display. These do not have the most inviting gazes for a staring contest.
+####
+13755 | RPGSystem/rpg-loc-dialogue-floor-1.json
+What looks like a department-store directory is glued on a drink vending machine. Damage has obscured most of the lettering.
+####
+13756 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... Hey, what's up with this map? Looks a bit weird to me...
+####
+13757 | RPGSystem/rpg-loc-dialogue-floor-1.json
+You're right... According to the diagram, the department store should be far larger and more complicated than what we've seen.
+####
+13758 | RPGSystem/rpg-loc-dialogue-floor-1.json
+The map is unlikely to be erroneous. This department store occupies an immense spatial domain; the locations accessible to our perception likely constitute only a minute fraction of the whole.
+####
+13759 | RPGSystem/rpg-loc-dialogue-floor-1.json
+And this place is supposed to hold... 300 million people, huh?
+####
+13760 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Why would anyone put that in the directory?
+####
+13761 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Hey, you never know...
+####
+13762 | RPGSystem/rpg-loc-dialogue-floor-1.json
+An upside-down Mannequin juts out from the floor. Is it meant to model trousers? Socks?
+####
+13763 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Why would they display it in such a... contorted pose?>
+####
+13764 | RPGSystem/rpg-loc-dialogue-floor-1.json
+To present the upper and lower body, including the head and feet, simultaneously in the customer's field of vision.
+####
+13765 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... But why? Just keep it standing upright, and people'll just look up and down to check it out.
+####
+13767 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Why go through the effort, Ishy? This way, the whole outfit fits neatly into view~
+####
+13768 | RPGSystem/rpg-loc-dialogue-floor-1.json
+... That's what you were about to say, right, Meur?
+####
+13770 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Ishmael slowly nodded as if she had finally accepted that this place operated on a common sense all its own.
+####
+13771 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Ooh, another eyeball!
+####
+13772 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Whoa, you were a blur. You've got fast hands, huh.
+####
+13773 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<It's fast, but it didn't seem like it could change its direction midway.>
+####
+13774 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Maybe you can exploit that property to avoid collision.>
+####
+13775 | RPGSystem/rpg-loc-dialogue-floor-1.json
+The sign reads, "BLOWOUT SALE".
+####
+13776 | RPGSystem/rpg-loc-dialogue-floor-1.json
+It says [Origami CollectioN ° 92, 1 of 5].
+####
+13777 | RPGSystem/rpg-loc-dialogue-floor-1.json
+I can see something twinkling there, but this probably isn't the right time to worry about that.
+####
+13778 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Hm? How did you come back so soon?
+####
+13779 | RPGSystem/rpg-loc-dialogue-floor-1.json
+No, I think somethin' went wrong here~ Right, Meur?
+####
+13780 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<... "Hill" was probably the wrong choice, then. Let's go back to B1 and try the escalator again.>
+####
+13781 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<Damn it... That one needle makes that much of a difference?!>
+####
+13782 | RPGSystem/rpg-loc-dialogue-floor-1.json
+The needle embedeed in it emitted a faint golden glow. It is likely that is the element that strengthens it.
+####
+13783 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Hmm... Then our only option is to buy clothes that can help... or exercise more caution when fighting it.
+####
+13784 | RPGSystem/rpg-loc-dialogue-floor-1.json
+Agreed.
+####
+13785 | RPGSystem/rpg-loc-dialogue-floor-1.json
+You got this, Meur~
+####
+13786 | RPGSystem/rpg-loc-dialogue-floor-1.json
+<... Didn't expect it to jump all the way to the head.>
+####
+13787 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+I'd been holding back on sharing the details of the loop with the Sinners, as doing so before I even understood how it worked might only plunge them into further uncertainty.
+####
+13788 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+But now that we're this far in, maybe they could provide further insight if I kept them in the loop about... the loop.
+####
+13789 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+Just as I was about to entertain that thought, a distant voice, breaking through an unfathomable stretch, cut through into my head.
+####
+13790 | RPGSystem/rpg-loc-dialogue-floor-2-b.json
+<color=#515aee>You mustn't...</color>
+####

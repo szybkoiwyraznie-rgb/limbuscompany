@@ -1,0 +1,28 @@
+{
+  "entries": {
+    "dataList[key=DC11].text": {
+      "pl": "Czy możesz nam jeszcze raz powiedzieć, gdzie jesteśmy?",
+      "kr_sha256": "3088b4f522dc457e31513e1a7b95f187126287aaa0a18bd839f2c8c186725b4a",
+      "en_sha256": "56d1424e4ba8f9789d77a6997ebb95d6eb8494313d2d2a50194eec723bc7d7a4",
+      "origin": "ai"
+    },
+    "dataList[key=DC12].text": {
+      "pl": "Jaka jest twoja relacja z Demianem?",
+      "kr_sha256": "902fed94540ef9b15b63237812b49a8ea02d2eaca71aea706f7b52c51237074a",
+      "en_sha256": "c48d2a879d757a061b8d88d050e9d385a5b06b8160f2fa903e50324c44fbea26",
+      "origin": "ai"
+    },
+    "dataList[key=DC13].text": {
+      "pl": "Co ty właściwie jesteś za istota?",
+      "kr_sha256": "4c6f502cc6b8d2f910b069b5b0cb4783781613de2972b4aa9f4fadafafde4ca7",
+      "en_sha256": "5fe899b05889e3019de5b7dab42d83576dd01d7ea2e15ee81646623251e8ae4e",
+      "origin": "ai"
+    },
+    "dataList[key=DC14].text": {
+      "pl": "Pogadamy sobie później.",
+      "kr_sha256": "9e5cbeac78a2841613f51c0ea9a67e38953c449610245da645f87650123fbe5e",
+      "en_sha256": "b261de5c29bd2a7a37cc2723d52ed5541620a86f68dd0c7f75ebf139d130644a",
+      "origin": "ai"
+    }
+  }
+}

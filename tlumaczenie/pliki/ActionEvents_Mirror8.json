@@ -1,0 +1,268 @@
+{
+  "entries": {
+    "dataList[id=971115].desc": {
+      "pl": "„Psia jucha! Moda znów się zmieniła!”\\n\\nSprzedawca Rouge przegląda listę, szarpiąc ubrania z wieszaków i miotając je na podłogę jedno po drugim.\\n\\n„Fluorescentowa kratka ledwie wyszła. Teraz grochówki? Hah!”\\n\\nWygląda, że te ubrania już im nic nie dadzą... Może odbierzemy je im z rąk?",
+      "kr_sha256": "2b76a8542d14d26b5d5b040561657597215c011367a60620a89aceb0b851bdb0",
+      "en_sha256": "0be11c5092044f1973b8ef9b1caf3ea4f3b248ac11c5dbafe13851fe8eec490f",
+      "origin": "ai"
+    },
+    "dataList[id=971115].name": {
+      "pl": "Le Rouge Sala Odzieży Codziennej, 1F",
+      "kr_sha256": "88920873b33b2674308dfef9c69a08c90e0d5db1df9f2a8a5d8b552589e98460",
+      "en_sha256": "2ea3ef6623ee72dc2f4e4817ed541bfce0c2c2958239bbb8e6ad4d90e223bc1f",
+      "origin": "ai"
+    },
+    "dataList[id=971115].options[#0].message": {
+      "pl": "Pytamy, czy możemy wziąć ubrania, które wyszły z mody.",
+      "kr_sha256": "8a349023f62a2780300c81848eb27c0798188a9ee8c1dcf953e8311f97335a5a",
+      "en_sha256": "7b12445678cadfdd056f71bab13e27f876627974b692878e80eac213982387fc",
+      "origin": "ai"
+    },
+    "dataList[id=971115].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Żądzy i Ochłoty. Sukces daje podarunek E.G.O bez atrybutu (porażka rozpoczyna Spotkanie bojowe)",
+      "kr_sha256": "f9c01b3ebbd8a056fec881efd805f2feb3c21252833d54be313035f4f38a346e",
+      "en_sha256": "bb9f896a2bbd981d64d6b5c9c6386ac79abb08250b16416bb8e9c235a1a4386b",
+      "origin": "ai"
+    },
+    "dataList[id=971115].options[#1].message": {
+      "pl": "Ignorujemy ich.",
+      "kr_sha256": "910496dc298a31f95eba1ae6239ce9e375b13a79d7a664c166daed21f89f397a",
+      "en_sha256": "003d041cefcaa4d2a964f85b0bff2a47614dbafa3cfeac70f3ceef730fc3ba2f",
+      "origin": "ai"
+    },
+    "dataList[id=971115].options[#1].messageDesc": {
+      "pl": "Brak specjalnego efektu",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=971115].options[#1].result[#0]": {
+      "pl": "Śmieszne. Skoro wiemy już, że wyszły z mody, ubrania, które przed chwilą wyglądały doskonale, nagle wydają się odrobinę kiczowate.\\n\\nRaczej nie warto ich brać.",
+      "kr_sha256": "f7cd74fb223b753efdbf3ef651bbadb3c8a86a39235614f95f3a39012e0cc970",
+      "en_sha256": "cf9b3d8577c230670361623c9e4a0b5adb6b19071fe0a8c3257d1158fccd270a",
+      "origin": "ai"
+    },
+    "dataList[id=971116].desc": {
+      "pl": "„Podejdźcie skosztować tego sezonu Meat Soda, słyszycie?”\\n\\nSous Chef zatrzymuje nas obok fontanny bulgoczącej sodą.\\n\\n„Camemblack Łuszczak... świeża larwa, nawet rybacki fotel... *cmok* Wporównałem w to wszelkiej maści rzadkoryzkie składniki, słyszycie?”\\n\\n„Pierwszy raz? To tylko 3 gałki oczne za kubek, słyszycie? To szalona wartość, słyszycie? Specjalna zniżka, słyszycie? Niepowtarzalna okazja, słyszycie?”\\n\\nIstotnie taniej, niż można było oczekiwać... Spróbujemy?",
+      "kr_sha256": "b110e577db94f6a7edf6c984784f10ecbfd50ab2d70396c88bc96b1b1fcfca18",
+      "en_sha256": "4996d39fec371c7742bcfb46796edc2190bd7984eb9f2b881fc252a4c22626d6",
+      "origin": "ai"
+    },
+    "dataList[id=971116].name": {
+      "pl": "Sous Chef",
+      "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
+      "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
+      "origin": "ai"
+    },
+    "dataList[id=971116].options[#0].message": {
+      "pl": "Prosimy o kubek sody.",
+      "kr_sha256": "2861037c5cfadf81ae68fc1df1013c1d3c6d79113276c83cb9d5b3be108cf795",
+      "en_sha256": "be8831d63d5044d85c411b50473bb4f249a2ef34b6cbf18be9888ddcf4939524",
+      "origin": "ai"
+    },
+    "dataList[id=971116].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Żądzy i Ochłoty. Sukces daje podarunek E.G.O bez atrybutu",
+      "kr_sha256": "e663033003e0c276f37338e6a330349535124c1fd287db52d28067090b2bb540",
+      "en_sha256": "2c1e4681eba0ec6802d5a34b99bd592474433864f2ff42a3c48ab21c5aa5e22a",
+      "origin": "ai"
+    },
+    "dataList[id=971116].options[#1].message": {
+      "pl": "Mimo to wygląda to trochę... na niestrawne.",
+      "kr_sha256": "89924f7c48e660d97909703b3e2b378f786c380d8198cf239e4d89ad02d739d1",
+      "en_sha256": "1f9635f17216a480bc7d936a9d3d6daec13e251841d5bf0b9f8cbbf52eac0b30",
+      "origin": "ai"
+    },
+    "dataList[id=971116].options[#1].messageDesc": {
+      "pl": "Wszyscy sojusznicy tracą PŻ",
+      "kr_sha256": "0f6e7d0f4f7fd5728a41bc4157a55a791f7c359c7451bfd7668f515645f56c37",
+      "en_sha256": "8a152afd388b81323a08568a8a2d5097f62a72db9824eec159289bc11c1877ac",
+      "origin": "ai"
+    },
+    "dataList[id=971116].options[#1].result[#0]": {
+      "pl": "„Nie możecie tak po prostu odrzucić Meat Soda, którą tak ciężko przygotowałam, słyszycie?!”\\n\\nSous Chef chwyta parę grubych siekaczy w obie dłonie i zaczyna dziko wymachiwać.\\n\\n„Wygląda na to, że trzeba będzie wlewać smaki w was, słyszycie? Będziecie moim kolejnym składnikiem, słyszycie?!”\\n\\nDajemy nogę, lecz nie było ucieczki od tego drobnego wiru ostrzy siekaczy bez skaleczeń.",
+      "kr_sha256": "f2c8f2655a86024350c519c9d6abe4ee6e4f44eb6799c8b339508547bbffde20",
+      "en_sha256": "9daefbafdaa784b0f4b774d0275eaa3a4a3ea7789f5b0e220c593a167d498052",
+      "origin": "ai"
+    },
+    "dataList[id=971117].desc": {
+      "pl": "„Zainteresowani nowościami tego sezonu?”\\n\\nGdy przeglądaliśmy Maison du Noir, podszedł do nas cały szereg sprzedawców owiniętych od stóp do głów w czarną tkaninę.\\n\\n„Macie oko do jakości. Ten tu—równowaga osnowy i wątku jest wytworna.”\\n\\n„Gęsty splot, a jednak ani śladu sztywności. Pięknie podkreśla miękkość tkaniny.”\\n\\n„32 ściegów na cal. Moglibyście się toczyć po podłogach podziemi i nadal nie przetrzeć. Ta wytrzymałość utkana jest w duchu naszego sygnaturowego stylu.”\\n\\n„Te prymitywne gluty ciała, które Le Rouge zszywają, nie mogą się nawet porównać z tym arcydziełem.”\\n\\n„No i? Kupujecie?”",
+      "kr_sha256": "c421d13f0d9d6443c6b6d08103d2b26a2c4f0604e363df3ef98050845f3a593d",
+      "en_sha256": "f89bf0e0f3fb7285b86df2e988160066c8e8b1fa1ba4615f235c142ad8a1d466",
+      "origin": "ai"
+    },
+    "dataList[id=971117].name": {
+      "pl": "Le Noir, 3. piętro",
+      "kr_sha256": "e8d493d4ec9dd4468ff67a7a4727694e40d65a2b832a4df3ad7cc4b0a5ffb214",
+      "en_sha256": "522f0e4c2c762a87fa76ad0ba7068ce039bb69ab0d5dd71c738313f06c4eb518",
+      "origin": "ai"
+    },
+    "dataList[id=971117].options[#0].message": {
+      "pl": "Próbujemy się targować, apelując do estetyki Le Noir, mimo pustego portfela z gałek ocznych.",
+      "kr_sha256": "af640fbb5fd80c86378bb2fe624616ffc90cda7a2e1b956538e674490ccce224",
+      "en_sha256": "8bbccd520d4dc670a24977ef126b8ed623c47b67e4dc5a97403a4d36b8994bff",
+      "origin": "ai"
+    },
+    "dataList[id=971117].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Lenistwa i Zazdrości. Sukces daje podarunek E.G.O Drgania",
+      "kr_sha256": "d83fcaf82528aeb638d11d29b91cada526418bd19520737678bdc5dfd34a673a",
+      "en_sha256": "339bf0d3e942694928109233a95eae5f103a3956da386dbc5d6a4f3b0e0bead1",
+      "origin": "ai"
+    },
+    "dataList[id=971117].options[#1].message": {
+      "pl": "Mówimy, że nie mamy gałek ocznych.",
+      "kr_sha256": "d9e2509862b075ece933db2332d813c2bceab2dda45981ca008dfc05e6794998",
+      "en_sha256": "1a945c5d70ab18995d64d08cd846705a98e93c7460fe55fdb6f4c8016611cd39",
+      "origin": "ai"
+    },
+    "dataList[id=971117].options[#1].messageDesc": {
+      "pl": "Wszyscy sojusznicy tracą Poczytalność",
+      "kr_sha256": "ef14f276f11b6249c9ee20be66a57729811a5261ba3be161c618be82e6dcaee1",
+      "en_sha256": "aaa0858256282e992f0baea97c326711db09b4d59513380ba85da5d63172d6b6",
+      "origin": "ai"
+    },
+    "dataList[id=971117].options[#1].result[#0]": {
+      "pl": "„Hm... nie macie gałek ocznych?”\\n\\nSprzedawca Le Noir zaledwie mruga okiem na monety, które mu podajemy.\\n\\n„Co to, zabawa w dom? Jakaś dziecięca zabawka, którą uważacie za godną noszenia przy sobie?”\\n\\n„Wyraźnie nie jesteście taką klientelą, jakiej Maison du Noir powinno usługiwać.”\\n\\n„Zmarnowaliście już dość mojego czasu. Wyjście jest tam.”",
+      "kr_sha256": "2ba9e50e98ad3176d1a2867fafb6512d9ad25e2c2428eafc31e61e3bd2761c34",
+      "en_sha256": "1f5e0484de841cd2ff3feaf25b9f15193dbbf66f9169ed0b01358b019fb4a5ca",
+      "origin": "ai"
+    },
+    "dataList[id=971117].options[#2].message": {
+      "pl": "Wybór Boutique du Rouge wygląda jednak na bardziej stylowy...?",
+      "kr_sha256": "7503a6c9aa4f69a2b1cf6588a34dfd597fcdbd1a24e299304c10c15e9fc4512b",
+      "en_sha256": "7766d8c8c9465cbc4f1b6377c9709361157c70f30b726fb1ffac45689a5fba8c",
+      "origin": "ai"
+    },
+    "dataList[id=971117].options[#2].messageDesc": {
+      "pl": "Test z Przewagą Żądzy i Ochłoty. Sukces daje podarunek E.G.O Drgania",
+      "kr_sha256": "7a19df1a7a9dd7d450e317d2c29fa68df9db1c70823d5012916db1d9bbaf32cd",
+      "en_sha256": "1601e5b7a37ca37a2231a22779e54dcd11bdd13c59c4c04dbd8e3feb576c043c",
+      "origin": "ai"
+    },
+    "dataList[id=971118].desc": {
+      "pl": "Wchodząc do sali butów Le Noir, zastajemy Jedną Nogę, która obdziera Cztery Nogi.\\n\\n„Wulgarna, podła istota. Wulgarny stukot twoich odnóży o podłogę wzbudza we mnie mdłości. Najgorsze jest to, jak odrażająco blisko siebie stąpają.”\\n\\n„Bądź litościwa... Jedna Nogo...”\\n\\n„Cisza. Targanie tych bezużytecznych nóg już było dosyć. Teraz jeszcze zasysasz moje uszy bezużytecznymi słowami, obrzydliwa rzeczy.”\\n\\n„……”\\n\\n„Tym razem bez wymówek? Hah! Wolę wynająć te nędzne Le Rouge obok. Zły los, ale wciąż lepsi od twojego gatunku.”\\n\\n„Choć mają razem tyle samo nóg ocierających się o podłogę, zrobią dwie tyle roboty niż ty!”\\n\\nCztery Nogi drżą z lęku pod nieustanną zniewagą...\\n\\n„T-takie okrutne traktowanie, iście...”\\n\\n„Kurczę blade, aż mnie pieje od samego słuchania tego...”\\n\\n... To robi się ciężkie do oglądania...\\n\\nCo zrobimy?”",
+      "kr_sha256": "529af0a2a700ce004394471ae314e8052f637e20f864a43d3d585b63c4894213",
+      "en_sha256": "97e8fa9d9de865f46479c22b46cc564f124c79858dc8a960c4c5f2e5e65685ce",
+      "origin": "ai"
+    },
+    "dataList[id=971118].name": {
+      "pl": "Jednonoga, Czteronóg",
+      "kr_sha256": "cea136e61002173f825f6b2b17da43a78674a69bc51e6548c2b26e61280bc91e",
+      "en_sha256": "d0e28034995e7ff97a7f5694d328225739d90fca42a839dbe6be7994a65f68ef",
+      "origin": "ai"
+    },
+    "dataList[id=971118].options[#0].message": {
+      "pl": "Stajemy w obronie Czterech Nóg.",
+      "kr_sha256": "a54249d58009e1c3321eea81c86dfdf452c7b07763660f0dd687b5f1d01d84d3",
+      "en_sha256": "e42f6c8792d2d52a0e43a6c82e7000ac4e4c1dc564892c4691295a702cf936ad",
+      "origin": "ai"
+    },
+    "dataList[id=971118].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Lenistwa i Zazdrości. Sukces daje podarunek E.G.O bez atrybutu",
+      "kr_sha256": "5bb46253005538a014c9e1fb824722c86440bad704b57b5870ae8b23e3f96029",
+      "en_sha256": "ec0cf5fbf65f3496af3993bf8cb02819bd876ab8a64f29ffdc08ad9144002599",
+      "origin": "ai"
+    },
+    "dataList[id=971118].options[#1].message": {
+      "pl": "Ignorujemy sytuację i ruszamy dalej.",
+      "kr_sha256": "2c4372c2686174ce96f9b8614357f70da375214809653447e7e5d77a0d793fbd",
+      "en_sha256": "19114e5537f2bb57727f145852620bc25a6cfc3599147c892e7bc9a08b4dd22f",
+      "origin": "ai"
+    },
+    "dataList[id=971118].options[#1].messageDesc": {
+      "pl": "Brak specjalnego efektu",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=971118].options[#1].result[#0]": {
+      "pl": "Wciągnięcie się pewnie przytrzyma nas tu na dobrą chwilę.\\n\\nPrzeskakujemy obok, nie budząc uwagi ani jednej z nich.\\n\\nNawet gdy wychodzimy, karconienie Jednej Nogi nie daje znaków końca.",
+      "kr_sha256": "eff77df3f250b4f80d2a6dfcd634805f23c3d53d61e3c590f1c631ea8f6c1ba6",
+      "en_sha256": "5ffdacbd127fa7bb3739b42fcdfd40e005315db45c2ce49cb59e10c90bc92a3f",
+      "origin": "ai"
+    },
+    "dataList[id=971119].desc": {
+      "pl": "Fluorescentowe barwniki wszelkich barw spływają do kadzi wokół pokoju.\\n\\nPomiędzy nimi Palette miotłą podłogę swą puchatą czupryną, przeglądając nogi Putty pod każdym kątem.\\n\\n„W stawach kolanowych zaległy ci osady barwnika. To musiało być naprawdę niewygodne, Siostro.”\\n\\n„……”\\n\\n„Nawet nie da się tego zeskrobać... Już wsiąkło w szczeliny i zastygło. Chyba trzeba będzie wymienić całość.”\\n\\n„Hej, wy tam. Macie minutę?”\\n\\n„Moglibyście przynieść siostrze nową nogę ze składowiska z tyłu? Chętnie bym poszła sama, ale jestem w połowie barwienia. Nie mogę zostawić tego bez opieki.”",
+      "kr_sha256": "9837bac298160eadd87a2a36dff4cb17ff58c871788687bbfbfdcadb11e7821b",
+      "en_sha256": "9d991de8f6f3a04f66c9c7690a5ba38ddf539e5e0357d5f9ea9af4fa9467e1e3",
+      "origin": "ai"
+    },
+    "dataList[id=971119].name": {
+      "pl": "Paleta i Kit",
+      "kr_sha256": "bb18cd1ca92269a43a682bd40ee3e7be738efa5de35b9d2db6f999d6360dc028",
+      "en_sha256": "e6877e250ca97f040c11921f103b5c0e04d6cf352286b31dbafe0c3000f007ee",
+      "origin": "ai"
+    },
+    "dataList[id=971119].options[#0].message": {
+      "pl": "Oferujemy pójść po nią.",
+      "kr_sha256": "68787a35fc326abf5b52fe366d08184bb263afc84ae7e15bd007863ccc8fe4ae",
+      "en_sha256": "525512a61ef0c4c40e4a2e554bf7b94b076022e050103f5c9eab36a5616fb777",
+      "origin": "ai"
+    },
+    "dataList[id=971119].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Zazdrości. Sukces daje podarunek E.G.O Charge (porażka rozpoczyna Spotkanie bojowe)",
+      "kr_sha256": "fe5e5b675ea81a7f70d93a9bfb2acfad654b8fcaaf18981449afbe3f002da9d6",
+      "en_sha256": "cda2108dfcd55ef7314fb85c6ad53dba3a9ac480b442adc2227746912783d7fb",
+      "origin": "ai"
+    },
+    "dataList[id=971119].options[#1].message": {
+      "pl": "Mówimy, że my też jesteśmy zajęci.",
+      "kr_sha256": "74fa9475ef1694bde5a973fa79954018701548eb83d7efff9cc8be24de50b2d4",
+      "en_sha256": "d8051585d24e7db668284d7d3fa0be78840c32b76d8ec0029d165538d58ca2f4",
+      "origin": "ai"
+    },
+    "dataList[id=971119].options[#1].messageDesc": {
+      "pl": "Brak specjalnego efektu",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=971119].options[#1].result[#0]": {
+      "pl": "„... No tak. Chyba mało tu klientów z czasem w nadmiarze, by pomagać komuś innemu.”\\n\\n„Putty, Siostro, pójdziemy ją wymienić razem, skończywszy tę partię.”\\n\\n„……”\\n\\nZostawiamy obie za sobą, słabe skrzypienie stawów Putty dudni w korytarzu.",
+      "kr_sha256": "de02e346ed3f6974e4434e8c028d344231efa43b53de22e876e068bddaebca07",
+      "en_sha256": "ee11dda56c33c078ffa403e23291f57ff92fbe8ef0da8a901cb5c3034340775e",
+      "origin": "ai"
+    },
+    "dataList[id=971120].desc": {
+      "pl": "„Szwy na ramionach zwisają odrobinę za nisko... brzegi rękawów o piędź za krótkie. Mnogo roboty z tym. Więc, co chcielibyście przerab—Aha. Przychodzicie po <i>cięcie-cięcie.</i>”\\n\\nAlterationist podnosi wzrok od tkaniny, którą tnie pośrodku pokoju.\\n\\n„Chcecie pożyczyć nożyce, by coś odciąć?”\\n\\n„Hm... W takim razie w zamian, czy mogłabym rozciąć i pogrzebać chwilę w jednej z waszych głów?”",
+      "kr_sha256": "d75aa596f7c2323491d1d3a329bbfd15373176c6ed0beb6007e21862efa66c80",
+      "en_sha256": "168fd72704e4a60b0ea7a47f46d04a9898d88c5524284fac985a44255fc5d33d",
+      "origin": "ai"
+    },
+    "dataList[id=971120].name": {
+      "pl": "Annette",
+      "kr_sha256": "c1c8a50d5b614f6213007cb60f5b3354babe92dcdf37e88041e93a26f596b8d4",
+      "en_sha256": "71f3f49d0db0721de059756793707d2a4e5dfc492b9c7115cd73b60cfeadcd01",
+      "origin": "ai"
+    },
+    "dataList[id=971120].options[#0].message": {
+      "pl": "Zgadzamy się.",
+      "kr_sha256": "aa60789854604ef8728d3ffb10569e2d83f2392a0fb5ceae00dd9ff7ec0ee69d",
+      "en_sha256": "f02ae116e4c5a651e903479246e04215856a31a4e7f43d7f657140fc15cc49a3",
+      "origin": "ai"
+    },
+    "dataList[id=971120].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Zazdrości. Sukces daje podarunek E.G.O Charge.",
+      "kr_sha256": "91f3823d9de566d88e83a1a929955e0b1039bf882489fc3cc056cdd3eeffda22",
+      "en_sha256": "ec92be422807cc6914be5c46eca12634c118dcdfe4747fe0b655f120e43d34fa",
+      "origin": "ai"
+    },
+    "dataList[id=971120].options[#1].message": {
+      "pl": "Odmawiamy.",
+      "kr_sha256": "74e57466045f2325801170746f05561e43ba78de7ae78c02e9cdb4e66bc55918",
+      "en_sha256": "f78d9bb769de02f1c309398d6ed3b061d7859760f168244c7a9b9e0d19d82e0b",
+      "origin": "ai"
+    },
+    "dataList[id=971120].options[#1].messageDesc": {
+      "pl": "Brak specjalnego efektu",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=971120].options[#1].result[#0]": {
+      "pl": "„Szkoda. W takim razie nie mogę ich oddać.”\\n\\nAlterationist natychmiast wraca do swojej roboty. Raczej nie zamierza nam już odpowiadać.",
+      "kr_sha256": "12993de6372f464c7e1d32220a6ad12e470970970d6ef3e59784a88385a38b8a",
+      "en_sha256": "304f013a1981346104f57a564138e710a261a2e416128298ab1ec5c8f1aaa4c8",
+      "origin": "ai"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "entries": {
+    "dataList[key=DC-2022A].text": {
+      "pl": "Extract",
+      "kr_sha256": "ebcb59b40ec02dc1d0b260109f45bdd4f2fdec4551aedbfb591fc10184c04d1a",
+      "en_sha256": "c15301c0e6470e212900d9ac191be58d753a8aab44a51720610ed916886da522",
+      "origin": "ai"
+    },
+    "dataList[key=DC-2022B].text": {
+      "pl": "Prząść",
+      "kr_sha256": "4add216168e3fe0d796d823eeafe4bbd31e78929d29ff0b827c03dc17e1e8458",
+      "en_sha256": "b9e96ae52a7b7115022a979b3151221b0e6e9ce0c219933b2d84b29a7f47ecc7",
+      "origin": "ai"
+    },
+    "dataList[key=DC-2022C].text": {
+      "pl": "Barwić",
+      "kr_sha256": "9ea29c460c3fc8a315a806ff851bce0bbfb5f9971241e67e81cebe1eb58f5e88",
+      "en_sha256": "5930c048f31bad10da285d8e03e93e385dd4f0f93468695dfccc43d34da00c41",
+      "origin": "ai"
+    },
+    "dataList[key=DC-2022D].text": {
+      "pl": "Klikac na oślep",
+      "kr_sha256": "69343cda507ebe3c167327b4fc034edacceda0c01fb0cdc5e924a937cbeef117",
+      "en_sha256": "b44b95611564fc8a11456124ace2668bdae3334e1439933508b9466a82b8ae93",
+      "origin": "ai"
+    },
+    "dataList[key=DC-2244A].text": {
+      "pl": "Nie mamy nic do dania.",
+      "kr_sha256": "dfd25b9d0ef2b23ca1e384395dd6e6a0331931300789797c63d811d034e87089",
+      "en_sha256": "fce14fd1c90093444fd8ee58ba6863cec38647d6ad0494cd60419ad97cb2f5a7",
+      "origin": "ai"
+    },
+    "dataList[key=DC-2244B].text": {
+      "pl": "Damy ci nożyczki.",
+      "kr_sha256": "7d8de7d1b2409d4a74add4a4070f30fad466616f08207156a1043357bc9033da",
+      "en_sha256": "c5672368fe64731f3923bded5a2b17961cfc170d73df203b01627f72f9055707",
+      "origin": "ai"
+    },
+    "dataList[key=DC-2244C].text": {
+      "pl": "Damy ci masę gałek ocznych.",
+      "kr_sha256": "57be9e598d4bca02db4d489519fc7aa60b8df9c8d73279e841be2c91977695b5",
+      "en_sha256": "6a88926b3fded8ca5edb4bf2db840425d48332673bdc85d5c7d9ba7fae203397",
+      "origin": "ai"
+    }
+  }
+}

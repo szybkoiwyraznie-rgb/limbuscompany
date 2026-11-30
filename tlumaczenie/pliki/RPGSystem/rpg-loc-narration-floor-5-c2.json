@@ -1,0 +1,868 @@
+{
+  "entries": {
+    "dataList[key=NAR_SISYP_ARRIVE].texts[#0].speaker": {
+      "pl": "Carmen",
+      "kr_sha256": "fd7743ffaa5a22d7f2e004846cd4ed3c6d3f4894b35f3457565b8c8a4493d6b4",
+      "en_sha256": "6984772da8d911e2c09d42e72b3c5f32c18f3b660685dcdb6995c231be26e196",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_ARRIVE].texts[#0].text": {
+      "pl": "<color=#e1b643>W końcu go osiągnąłeś. Szczyt wzgórza.</color>",
+      "kr_sha256": "da00358aef4aa90b125a970ee712b0865f8804867af58c58d2125b96895446fb",
+      "en_sha256": "0b41b70bca985c1460f60e7502288f1d08882aaeefff66938677441d7b111808",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_ARRIVE].texts[#1].speaker": {
+      "pl": "Carmen",
+      "kr_sha256": "fd7743ffaa5a22d7f2e004846cd4ed3c6d3f4894b35f3457565b8c8a4493d6b4",
+      "en_sha256": "6984772da8d911e2c09d42e72b3c5f32c18f3b660685dcdb6995c231be26e196",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_ARRIVE].texts[#1].text": {
+      "pl": "<color=#e1b643>Możesz już puścić.</color>",
+      "kr_sha256": "24fc5cc93c6af5a54dd1f8c46a73ef35f23b6cc3dbbff2d952287c6babb04edb",
+      "en_sha256": "c020e40c915759fc92ca39e5116d0864812a61c33dddc0a8828078e412456e4d",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_ARRIVE].texts[#2].speaker": {
+      "pl": "Carmen",
+      "kr_sha256": "fd7743ffaa5a22d7f2e004846cd4ed3c6d3f4894b35f3457565b8c8a4493d6b4",
+      "en_sha256": "6984772da8d911e2c09d42e72b3c5f32c18f3b660685dcdb6995c231be26e196",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_ARRIVE].texts[#2].text": {
+      "pl": "<color=#e1b643>Głaz stoczy się z powrotem. Lecz... to nie jest to, co się liczy, prawda?</color>",
+      "kr_sha256": "61ad086209ba3b48d7a6dcec633398b8730d2c5a6047f305cdafdd3461bac063",
+      "en_sha256": "1b0463554be2788433aee8daf7fd840b4f40e2094940c9edf35f2449f70fba17",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_ARRIVE].texts[#3].speaker": {
+      "pl": "Carmen",
+      "kr_sha256": "fd7743ffaa5a22d7f2e004846cd4ed3c6d3f4894b35f3457565b8c8a4493d6b4",
+      "en_sha256": "6984772da8d911e2c09d42e72b3c5f32c18f3b660685dcdb6995c231be26e196",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_ARRIVE].texts[#3].text": {
+      "pl": "<color=#e1b643>Teraz chodź zobaczyć to dziecko. Chodź zobaczyć Grand Magasin... Chodź zobaczyć <i>mnie</i>.</color>",
+      "kr_sha256": "09a6000150abdcf6437ab01244494a2eeb5762f0aab367c0ef2886b92dcbb806",
+      "en_sha256": "35a8787eed996dfead5fb1a0a3816ca850aa7df09be82b9be4b3e0986d7a4cdd",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_ARRIVE].texts[#4].speaker": {
+      "pl": "Carmen",
+      "kr_sha256": "fd7743ffaa5a22d7f2e004846cd4ed3c6d3f4894b35f3457565b8c8a4493d6b4",
+      "en_sha256": "6984772da8d911e2c09d42e72b3c5f32c18f3b660685dcdb6995c231be26e196",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_ARRIVE].texts[#4].text": {
+      "pl": "<color=#e1b643>Głaz stoczy się z powrotem, lecz to jest w porządku.</color>",
+      "kr_sha256": "fd6f7213641bc7d4992345dac17eaa19fb9a280ce43970e3176eeb86576d3a86",
+      "en_sha256": "d13ae2bc3eebb5d801efd8acc4d6e76211e80e8ebb9f7cd9797f13b7930e84b2",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FALL_1].texts[#0].speaker": {
+      "pl": "Matka",
+      "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
+      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FALL_1].texts[#0].text": {
+      "pl": "<color=#cf0000>Rozpoczynanie po raz pierwszy i powracanie do punktu startu to całkiem różne rzeczy, Meursault.</color>",
+      "kr_sha256": "4556c4e84e06b8fe7e1da3e198940aa4895ec5c40a09945123f3a5f5220a5a40",
+      "en_sha256": "6c6765474d7baba9ab60cbbb40cad38b93ed60ed6d3e376c23c379d2b623e6a2",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FALL_1].texts[#1].speaker": {
+      "pl": "Matka",
+      "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
+      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FALL_1].texts[#1].text": {
+      "pl": "<color=#cf0000>Pierwsze razy są zawsze takie same—nie masz nic do stracenia, bo nie zdajesz sobie sprawy, co jest w grze. Lecz drugi raz od nowa, a potem następny... Wiesz, jak wysoko musisz znów pchnąć głaz.</color>",
+      "kr_sha256": "ac43c67994474a6434e58d2652ae28c233c791d0cd4f3581096415c8c7ef518a",
+      "en_sha256": "7659bcb5f4941abc16b748532d3509f5d38b9442647252ef23db7288c8e345a2",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FALL_2].texts[#0].speaker": {
+      "pl": "Kromer",
+      "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FALL_2].texts[#0].text": {
+      "pl": "<color=#ffe066>Pff... Ups, nie śmiałam się z ciebie!</color>",
+      "kr_sha256": "2fa2a24966329aaaef197627e8d97c71aafc6924ffa31f0bca45f918c3974018",
+      "en_sha256": "a70b32943bddf23ab811551ae520973d8075036011e68aad9a7b87ca31fc18db",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FALL_2].texts[#1].speaker": {
+      "pl": "Kromer",
+      "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FALL_2].texts[#1].text": {
+      "pl": "<color=#ffe066>Albo może spodziewałeś się, że zaoferuję ci jakiś banał?</color>",
+      "kr_sha256": "afd39e4d90038a6340bdafde33d7a6f25f8532190fe18fb439f134c817cea06a",
+      "en_sha256": "7447cb95d512bb3279e94c85373777b5417433b9549a97edd8cae74dfeee6bdc",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FALL_2].texts[#2].speaker": {
+      "pl": "Kromer",
+      "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FALL_2].texts[#2].text": {
+      "pl": "<color=#ffe066>Faktycznie, oto co myślę. Czasem porażka to po prostu porażka. Nie każda klęska niesie ze sobą lekcję.</color>",
+      "kr_sha256": "46aa4080cfd93623a8b9f39810ddfc7a125b386f3a7691cf1e82f2c3381c7dca",
+      "en_sha256": "2d646be5424d76122d3ba9efa5b39456278ff5c7d71e80004ad0545ad23e5962",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FALL_3].texts[#0].speaker": {
+      "pl": "The Chaplain",
+      "kr_sha256": "2ec5f43408d90211d6d371691a1a12f0a13b7380e398f9fb49f36abed28ac1bc",
+      "en_sha256": "69b6002ecbfce75194784e89fa02bed7f375e2c647b1987378fe9552811b86eb",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FALL_3].texts[#0].text": {
+      "pl": "<color=#7d7d7d>Czy gniewa cię to? Po to jest więzienie.</color>",
+      "kr_sha256": "978e31cfc526b45fc7fa64042b6ac08f2319d1e2aa1d285d584f4e4d78e7055b",
+      "en_sha256": "e3df627602bb4f6d3e95abeec2582464ebdbe90e30369e4780257e715f2c1d64",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FALL_3].texts[#1].speaker": {
+      "pl": "The Chaplain",
+      "kr_sha256": "2ec5f43408d90211d6d371691a1a12f0a13b7380e398f9fb49f36abed28ac1bc",
+      "en_sha256": "69b6002ecbfce75194784e89fa02bed7f375e2c647b1987378fe9552811b86eb",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FALL_3].texts[#1].text": {
+      "pl": "<color=#7d7d7d>Pchnąć wciąż, wiedząc, że stoczy się z powrotem... Wierzyć, że tym razem dosięgniesz końca, tylko by tę pewność rozbito na kawałki. To jest twa kara.</color>",
+      "kr_sha256": "612b5fe9c6a8e39990d7560d8e65c02bc3d31f650f607bbdf9749758ed3306d1",
+      "en_sha256": "4288e94de91a8f06ab899c38092ea226eb1a751a41b201a78595319ea4784c8c",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FALL_3].texts[#2].speaker": {
+      "pl": "The Chaplain",
+      "kr_sha256": "2ec5f43408d90211d6d371691a1a12f0a13b7380e398f9fb49f36abed28ac1bc",
+      "en_sha256": "69b6002ecbfce75194784e89fa02bed7f375e2c647b1987378fe9552811b86eb",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FALL_3].texts[#2].text": {
+      "pl": "<color=#7d7d7d>Ta jest droga pokuty. Droga cierpienia... ułożona, by ukarać cię, Grzeszniku.</color>",
+      "kr_sha256": "b091f72abf011952cead368041f4ba5dbcf67235c510cfe25771a780eabdb657",
+      "en_sha256": "b229a23fc02354bef8364e2a19a392f6de21918e7590d683b3489f1ab8661f0c",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FINALE].texts[#0].speaker": {
+      "pl": "Carmen",
+      "kr_sha256": "fd7743ffaa5a22d7f2e004846cd4ed3c6d3f4894b35f3457565b8c8a4493d6b4",
+      "en_sha256": "6984772da8d911e2c09d42e72b3c5f32c18f3b660685dcdb6995c231be26e196",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FINALE].texts[#0].text": {
+      "pl": "<color=#e1b643>Chodź teraz mnie zobaczyć.</color>",
+      "kr_sha256": "7249c98cc3778a8b6aee759fbf730afb2066f676c62f9d150c1cfa4ac15437d1",
+      "en_sha256": "1427c9c31642f42a72b3074e8aca2e811363957c4986ebe1a99651e9ab94b9ea",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FINALE].texts[#1].speaker": {
+      "pl": "Jeanne",
+      "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
+      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FINALE].texts[#1].text": {
+      "pl": "<color=#ebcaa2>Chodź teraz mnie zobaczyć.</color>",
+      "kr_sha256": "7249c98cc3778a8b6aee759fbf730afb2066f676c62f9d150c1cfa4ac15437d1",
+      "en_sha256": "215ca7e544ff6ffa8acf1621e8bf930128db7e10517497dfbeea0c9c7a228b30",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FINALE].texts[#2].speaker": {
+      "pl": "The Chaplain",
+      "kr_sha256": "2ec5f43408d90211d6d371691a1a12f0a13b7380e398f9fb49f36abed28ac1bc",
+      "en_sha256": "69b6002ecbfce75194784e89fa02bed7f375e2c647b1987378fe9552811b86eb",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FINALE].texts[#2].text": {
+      "pl": "<color=#7d7d7d>Chodź teraz mnie zobaczyć.</color>",
+      "kr_sha256": "7249c98cc3778a8b6aee759fbf730afb2066f676c62f9d150c1cfa4ac15437d1",
+      "en_sha256": "3bf8e6fbb2495f6d975bdf2ea08c2113a9027c5fa8e6b371a76b1cb42a6f4640",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FINALE].texts[#3].speaker": {
+      "pl": "Kromer",
+      "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FINALE].texts[#3].text": {
+      "pl": "<color=#ffe066>Chodź teraz mnie zobaczyć.</color>",
+      "kr_sha256": "7249c98cc3778a8b6aee759fbf730afb2066f676c62f9d150c1cfa4ac15437d1",
+      "en_sha256": "ba5471a8d7baa24b0f37bc5b7a1dc748e1714dbf1ddab3b0a38b631348c85733",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FINALE].texts[#4].speaker": {
+      "pl": "Matka",
+      "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
+      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_FINALE].texts[#4].text": {
+      "pl": "<color=#cf0000>Chodź teraz mnie zobaczyć.</color>",
+      "kr_sha256": "7249c98cc3778a8b6aee759fbf730afb2066f676c62f9d150c1cfa4ac15437d1",
+      "en_sha256": "3020c4597323e9e6b920aa65ed0341b40735744ee1cbc9e3b00f54ca1ff3cbc3",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_HOKMA].texts[#0].text": {
+      "pl": "Powinno ci być wolno być tym, kim jesteś.\\nNiezwiązanym przez nikogo ani nic.",
+      "kr_sha256": "17a6ceee3fd4feb06b141fbda27b6254edc4ce2f90836be847d1c1d7322f4577",
+      "en_sha256": "f6ac3cb428fdbc51f5218c1411049bd6b069077c1b48a06226e7d647f746302a",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_HOKMA].texts[#1].text": {
+      "pl": "Jest rzeka, która płynie na samym dnie świata.",
+      "kr_sha256": "a83b2654dcbe6bd533d50773114b5b0a4b6c6d7fb734add305000bc37a73b34a",
+      "en_sha256": "d0ed5f076537fd6e63265d3357114208db708b3384b184aca30a2549e188a7c5",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_HOKMA].texts[#2].text": {
+      "pl": "Jako istoty urodzone jako ludzie, nie zdołamy nie ulegać wpływowi snu ludzkości, który rzeka współdzieli.\\nNie będę temu zaprzeczać. To tylko część bycia człowiekiem.",
+      "kr_sha256": "8792fc29a87799deb2432ae4c74e3c13d328327e9c8a8d2ea22522be979c334a",
+      "en_sha256": "8f1fa366b27bec4ebcea027db354fdf71e647e2f2e7754c6e3c45945e997d666",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_HOKMA].texts[#3].text": {
+      "pl": "Lecz „kultura”—nabyta i nienaturalna, rzeczy określane przez innych... nie powinna definiować kształtu.",
+      "kr_sha256": "c2e8ccd081009f676db8fc68f145bbb07f4ecdbe3262937b5fb8edb1970e71b4",
+      "en_sha256": "5b7f7ea504f02ef10e9ad7fb82201bcfd999f268630240d02bc5379179746954",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_HOKMA].texts[#4].text": {
+      "pl": "Chcę, byś był w pełni sobą, choćby przez moment. Szczerze mówiąc, chcę, by sama ludzkość zdołała tego doświadczyć.",
+      "kr_sha256": "6e3c0fb0d871a72d0ad9ba192e386f52d18d168a9e9e03396d7cab063e9a72c4",
+      "en_sha256": "20de4ac573975c4edbd60cf0d6ec1f3d11b584a2c3c86ba5e23b0e3fb4ca7101",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_HOKMA].texts[#5].text": {
+      "pl": "Chcę dać tę sposobność, udzielić siły, by to osiągnąć.",
+      "kr_sha256": "4fc5c13b16aaaf282bceac3ffd1a0d3e2bd9ad8043c7244046cdd5048c3ad80f",
+      "en_sha256": "191e1f2f428841f9799c65025dfa3f96813bcbf62815f789c3af596a40c50c57",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_HOKMA].texts[#6].text": {
+      "pl": "Po latach za latach trudu i rozmyślań, mój młodszy osiągnął pewne oświecenie—a jego filozofia uformowała się z czasem tak, że odbiega od mojej.",
+      "kr_sha256": "0e1d50c8649107185c57b09a096ab42cecc6e05e19949052a5fa99f6f38a4776",
+      "en_sha256": "e31a6f7b9712a722f951ad6967bcb3210257a0b6df81641a6ce5ca441344d902",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_HOKMA].texts[#7].text": {
+      "pl": "Ayin ma wartości, w które kiedyś wierzyłam i które starałam się przekazać światu, a teraz stara się dać ludziom... „narzędzia”. Ubrania.",
+      "kr_sha256": "1029c92c08b9b3242460ce73b84fc3b5007476477523e6cbad9d0a708924bd5e",
+      "en_sha256": "7e15d2b76495e2014526cf440399cfb6fd00876beeada97c67e366f73dc30ee6",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_HOKMA].texts[#8].text": {
+      "pl": "Lecz moja odpowiedź pozostaje ta sama.",
+      "kr_sha256": "7b61446275f6a68dc60ab26da3b8564ab23d552f921990f8ecdc6e44b8af03af",
+      "en_sha256": "bf0a778287024aa8b05fabb47a6b56378c852c8383204ce59f117f44335a9134",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_HOKMA].texts[#9].text": {
+      "pl": "„Ty” musi mieć wolno pozostać w pełni sobą.\\nNie skrępowane przez nic.",
+      "kr_sha256": "0fe28d488aaadee1e2e985c3bffd613464dd8a33e4c6841247cf9b5fc507ef1f",
+      "en_sha256": "536bc06539f21b7bdd632f09399d1b374b3f0f809e24e5bdcc7da3c35b1162ed",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#0].speaker": {
+      "pl": "Jeanne",
+      "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
+      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#0].text": {
+      "pl": "<color=#ebcaa2>Dziękuję, że tak chętnie dołączyłeś do tej podróży.</color>",
+      "kr_sha256": "c080e20ba24b0b5b8ace9d5f20a475e94709643c168d393f5b8c0f8598f4323c",
+      "en_sha256": "2b00f260b50d51c2391750a29f355f7f695da4725656c60b30b872abcb20fc78",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#10].speaker": {
+      "pl": "Kromer",
+      "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#10].text": {
+      "pl": "<color=#ffe066>Modelki. Stąpające po wybiegu.</color>",
+      "kr_sha256": "e6002e780a08b5d38194486a6df3da566a0d2236ea576dd6c7ece928fe1bf102",
+      "en_sha256": "d1744b8e13ead68f6cd31cf950f6295a96104575b4ba31b2be84b1824c613342",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#11].speaker": {
+      "pl": "Kromer",
+      "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#11].text": {
+      "pl": "<color=#ffe066>Idą do końca, obracają się... i idą z powrotem. Dokładnie tam, gdzie zaczęły. Znów obrót, i znowu ruszają.</color>",
+      "kr_sha256": "8212675299e0864731531b18ef9bdef78d43ffbbb7e90c0a4242262f91c1b550",
+      "en_sha256": "952f6479fa6d4e311f5a72acb0606deebb27d9bda8cf3373155a466eddcf816a",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#12].speaker": {
+      "pl": "Kromer",
+      "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#12].text": {
+      "pl": "<color=#ffe066>Hah! Brzmi znajomo? Wygląda raczej jak to, co ty robisz, nieprawdaż?</color>",
+      "kr_sha256": "f35316006af55496f28b48ec5ef1f559916575a6e070f3478698076d67da521b",
+      "en_sha256": "0b541975cb2e89bde5ffdea4419fff6977498f5846900b4cb022e7f5bd91e700",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#13].speaker": {
+      "pl": "Jeanne",
+      "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
+      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#13].text": {
+      "pl": "<color=#ebcaa2>Jak trzymają się twoje ramiona, tak przy okazji? Chętnie zaparzyłabym ci herbatę... lecz może jednak nie. Przecież musiałbyś puścić tamten głaz, by trzymać filiżankę.</color>",
+      "kr_sha256": "6116daef3285b6260e09a2a59d096b92fe149dabb65777093fd52932cf6c90d6",
+      "en_sha256": "0876162419ab7617209fee699716c1c0d4b9043b073e45b34bac76cdfc130f23",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#1].speaker": {
+      "pl": "Jeanne",
+      "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
+      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#1].text": {
+      "pl": "<color=#ebcaa2>No... Przypuszczam, że chcesz zapytać: „Gdzie jesteśmy?”. To trudne miejsce do nazwania. Należy do <i>konceptu</i> szóstego piętra, lecz to też miejsce, gdzie wszystkie piętra, które przeszedłeś, płyną wstecz, mieszając się i mieląc w osad.</color>",
+      "kr_sha256": "0a853b0544ef8235f4fc119b7723fdb1b15695d1159cdf4883d5fae54c7973bf",
+      "en_sha256": "e6d4b97da399f999e54c80fce4fe5bf160577f04a7f54d92cf1509e7ebc0a913",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#2].speaker": {
+      "pl": "Jeanne",
+      "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
+      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#2].text": {
+      "pl": "<color=#ebcaa2>Niesprzedany towar, zapasy spoza sezonu, przeniesienia, zwroty, i rzeczy pomijane, aż nawet sklep zapomniał, że tam są. Te rozróżnienia nic tu nie znaczą, bo wszystko, co przeszedłeś do tej pory, zostało zmiażdżone i wymieszane w tej samej stercze pod twoimi stopami.</color>",
+      "kr_sha256": "c83c7030bfa98b7d43ab14580002ad550f41b6e425ce3d7ccd1bb546ebf70e37",
+      "en_sha256": "422abd3d10d72b3f25b3984580b27549f819b534b9241228d990f9e0653775b9",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#3].speaker": {
+      "pl": "Jeanne",
+      "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
+      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#3].text": {
+      "pl": "<color=#ebcaa2>Warstwa dociśnięta na warstwę... dopóki wszystkie nie stały się tym twardym, śliskim wzgórzem.</color>",
+      "kr_sha256": "590cb32f1700cd351dab28cc7157bf6d4f8cf925b21558689d9dac777e7a023f",
+      "en_sha256": "fae33749ee8b7e4e67b1caaa5c79dd178f241a8f9e4e0f06542ca2bcbfaf838e",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#4].speaker": {
+      "pl": "Jeanne",
+      "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
+      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#4].text": {
+      "pl": "<color=#ebcaa2>Staraj się nie myśleć za wiele, cokolwiek akurat nadepniesz.</color>",
+      "kr_sha256": "e62cf79f2df526fe110e5c76bc73a1999d08ecc51fe1bdd5f29bbca7893c817f",
+      "en_sha256": "ab6a4eca98db9bb41561cf3057beb57d21f6d882eccf4d1f172bd411589e1856",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#5].speaker": {
+      "pl": "Matka",
+      "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
+      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#5].text": {
+      "pl": "<color=#cf0000>Twoje zadanie jest proste, Meursault. Pchnij głaz aż na sam szczyt.</color>",
+      "kr_sha256": "8cc73f0ebe7f2da254e68b302e025ed955438ccfbe4a24647557bed1bd0f1015",
+      "en_sha256": "ff1a660fe71eb782e5fa62938e334c4612087ddef74f91b79ee37d22725db624",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#6].speaker": {
+      "pl": "Matka",
+      "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
+      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#6].text": {
+      "pl": "<color=#cf0000>Nie ma w tym sztuczki. Po prostu przyłóż trochę siły, trzymaj kurs, i pchnaj dalej.</color>",
+      "kr_sha256": "63c2f0167125a358e5ea54d0f8c04eec4b70762f215fc1bb643308ef9d5fbf5c",
+      "en_sha256": "448ab77c84ab4726159a1b21b8c22b5e09b310bb327dcce3c07236dccbb6c88e",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#7].speaker": {
+      "pl": "Matka",
+      "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
+      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#7].text": {
+      "pl": "<color=#cf0000>Niektóre odcinki mogą być zbyt śliskie. Inne zbyt strome.</color>",
+      "kr_sha256": "157ba4bac810338994be8e34739231f354963b83754d3aa245f01650cd15373a",
+      "en_sha256": "f1507994028d632be04141c472c5f8255b03968c661f6dd1c3abc37c3fd420dd",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#8].speaker": {
+      "pl": "Matka",
+      "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
+      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#8].text": {
+      "pl": "<color=#cf0000>Ale <i>ty</i> zdołasz to zrobić, Meursault. Pamiętasz całe to szkolenie, które ci zafundowałem?</color>",
+      "kr_sha256": "0984bd36153d8932e48115cab6d27dd09fd7f5d8eebb72959366aaa1582551dc",
+      "en_sha256": "613799cb0c42dac0aae7ee82763c875e30058d550dd976f8539f8fa367384025",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#9].speaker": {
+      "pl": "Kromer",
+      "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_INTRO].texts[#9].text": {
+      "pl": "<color=#ffe066>No, proszę, popatrz tylko na to.</color>",
+      "kr_sha256": "46e0ef45c2b66a456bff564fba18601f076660f85110805b097def2ba99269c1",
+      "en_sha256": "4614f8c5afad2961d5d65074fbf2bac75a310009122fd303894da97a41f8bfcd",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_1].texts[#0].speaker": {
+      "pl": "Jeanne",
+      "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
+      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_1].texts[#0].text": {
+      "pl": "<color=#ebcaa2>Zatrzymanie się jest w porządku.</color>",
+      "kr_sha256": "a2c449c410e3f4e195c68d08f9df118a73c5a330dd7fb1f0f180ea6ad9566e6c",
+      "en_sha256": "291a0323ed16904ce4180e81e8d029b8d9e0efeb0af2dd7171767454b7f109e1",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_1].texts[#1].speaker": {
+      "pl": "Kromer",
+      "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_1].texts[#1].text": {
+      "pl": "<color=#ffe066>Och, nie możesz teraz przestać!</color>",
+      "kr_sha256": "b7394a2e064f573e4e79c8436d0468823b6b58afd43ff3a41c8b4f2ab363dd9c",
+      "en_sha256": "396058a3ed7b7ac7e42936e1fbbb9d791ebe5072393d0f20ab6ba0e295039817",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_1].texts[#2].speaker": {
+      "pl": "The Chaplain",
+      "kr_sha256": "2ec5f43408d90211d6d371691a1a12f0a13b7380e398f9fb49f36abed28ac1bc",
+      "en_sha256": "69b6002ecbfce75194784e89fa02bed7f375e2c647b1987378fe9552811b86eb",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_1].texts[#2].text": {
+      "pl": "<color=#7d7d7d>Nieść ciężar w pełni i nie robić nic poza wstępowaniem. To jest los grzesznika.</color>",
+      "kr_sha256": "18a51ff36f5c49228e96faa3c4eb77c08751d305815861c6e965f904747863c0",
+      "en_sha256": "736a1076ab2c2b5ea16e93b79fe2d9602f8c18e69e150f0500cfb4485d84b5d9",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_1].texts[#3].speaker": {
+      "pl": "Matka",
+      "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
+      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_1].texts[#3].text": {
+      "pl": "<color=#cf0000>Szczyt nie jest tym, co się liczy, Meursault. Ważne jest to...</color>",
+      "kr_sha256": "ec03de4f66dbd38a6c84e46b1137f2d233761a028cd73599e46d182b48c2d29c",
+      "en_sha256": "093f980ad2b6cf59b95a3d988b7336e7f85ead314e1389a2ecbd56f30a5513a6",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_2].texts[#0].speaker": {
+      "pl": "Carmen",
+      "kr_sha256": "fd7743ffaa5a22d7f2e004846cd4ed3c6d3f4894b35f3457565b8c8a4493d6b4",
+      "en_sha256": "6984772da8d911e2c09d42e72b3c5f32c18f3b660685dcdb6995c231be26e196",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_2].texts[#0].text": {
+      "pl": "<color=#e1b643>Ludzie lubią osądzać podróż po tym, dokąd cię zawiedzie.</color>",
+      "kr_sha256": "16f52d5b37694d934c6c06746c060181a4787950e4852c1c4aa783f99884a085",
+      "en_sha256": "e006625f70649ade293762267612ff5333672ac5c95caeed68265d59d3cd31d6",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_2].texts[#1].speaker": {
+      "pl": "Carmen",
+      "kr_sha256": "fd7743ffaa5a22d7f2e004846cd4ed3c6d3f4894b35f3457565b8c8a4493d6b4",
+      "en_sha256": "6984772da8d911e2c09d42e72b3c5f32c18f3b660685dcdb6995c231be26e196",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_2].texts[#1].text": {
+      "pl": "<color=#e1b643>Z drugiej strony... jemy, tylko by znów zgłodnieć.</color>",
+      "kr_sha256": "fb5e79450f2738674edd82aa7368eb613acccd93ef58299a42d16bddc499b2cd",
+      "en_sha256": "31b76214a36cb9b7acc12e29ba7c69c3f1da05e18563d9da77ffc255e8338d2a",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_2].texts[#2].speaker": {
+      "pl": "Carmen",
+      "kr_sha256": "fd7743ffaa5a22d7f2e004846cd4ed3c6d3f4894b35f3457565b8c8a4493d6b4",
+      "en_sha256": "6984772da8d911e2c09d42e72b3c5f32c18f3b660685dcdb6995c231be26e196",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_2].texts[#2].text": {
+      "pl": "<color=#e1b643>Myjemy się, i znów stajemy się brudni.</color>",
+      "kr_sha256": "fb6970edf9a0f647ee13511a03864f4e654d9dfa58b1070d76cc984cf3d2137d",
+      "en_sha256": "98850abdc4ee5ef52f51d96664bc16689f378ece35cc5470bf15bee8088c14bf",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_2].texts[#3].speaker": {
+      "pl": "Carmen",
+      "kr_sha256": "fd7743ffaa5a22d7f2e004846cd4ed3c6d3f4894b35f3457565b8c8a4493d6b4",
+      "en_sha256": "6984772da8d911e2c09d42e72b3c5f32c18f3b660685dcdb6995c231be26e196",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_2].texts[#3].text": {
+      "pl": "<color=#e1b643>Śpimy tylko, by znów być zmęczonymi. Każdy z nas wie, że to jest prawda. A jednak...</color>",
+      "kr_sha256": "2313bdc2f22f143104689236e32607ba3cf8d439a269a59041f7c09f09c4654e",
+      "en_sha256": "503ce4c9d6de59dead21bb2063722cc8e0e5e992e9dd88c5e26a13dba0f08ba6",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_2].texts[#4].speaker": {
+      "pl": "Carmen",
+      "kr_sha256": "fd7743ffaa5a22d7f2e004846cd4ed3c6d3f4894b35f3457565b8c8a4493d6b4",
+      "en_sha256": "6984772da8d911e2c09d42e72b3c5f32c18f3b660685dcdb6995c231be26e196",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_2].texts[#4].text": {
+      "pl": "<color=#e1b643>Wciąż przygotowujemy kolację, grzejemy wodę do kąpieli i gasimy światło, rzekając „śpij dobrze” i „dobranoc”.</color>",
+      "kr_sha256": "a66a59881878a93a8aa8ed02c8f43a79f6dab4730f6b06401199ad491fe8ea65",
+      "en_sha256": "35597fd34c30a48d30d7387ad800dae6a176b8a4dd8aae475b318f35ffc7ce18",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_2].texts[#5].speaker": {
+      "pl": "Carmen",
+      "kr_sha256": "fd7743ffaa5a22d7f2e004846cd4ed3c6d3f4894b35f3457565b8c8a4493d6b4",
+      "en_sha256": "6984772da8d911e2c09d42e72b3c5f32c18f3b660685dcdb6995c231be26e196",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_2].texts[#5].text": {
+      "pl": "<color=#e1b643>Czemu zmuszasz się, by wspiąć się na to wzgórze, Meur?</color>",
+      "kr_sha256": "fdc0b629ed407054abbe37d2de3813d04949afe36e33330d2d574252d32619a6",
+      "en_sha256": "b6d4327a601bd8233598054ce6afdc190a07189d50f9dd8d0bfce4d0d0ea8fd7",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_2].texts[#6].speaker": {
+      "pl": "Carmen",
+      "kr_sha256": "fd7743ffaa5a22d7f2e004846cd4ed3c6d3f4894b35f3457565b8c8a4493d6b4",
+      "en_sha256": "6984772da8d911e2c09d42e72b3c5f32c18f3b660685dcdb6995c231be26e196",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_LATE_2].texts[#6].text": {
+      "pl": "<color=#e1b643>Mogłeś owinąć się w te łańcuchy i znaleźć swój własny spokój.</color>",
+      "kr_sha256": "877feeb3e4e595afcb48372a5979aa49cd54c8227650e18d187c3d71d4f3b005",
+      "en_sha256": "4fb243b7502e7cfdf78af922603883a92590d21ff4acafea3cfcb26750eb20c2",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_1].texts[#0].speaker": {
+      "pl": "Jeanne",
+      "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
+      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_1].texts[#0].text": {
+      "pl": "<color=#ebcaa2>Modelki nie zatrzymują się, gdy pokaz wybiegu się rozpocznie.</color>",
+      "kr_sha256": "a50856678936d6b15d440d3f4d1a097a916e7770390754c598b6a39714b39284",
+      "en_sha256": "c34a70499f728183689a3e0e2ba240b232b6cf3e5ba6c7867817396c6d12bdd3",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_1].texts[#1].speaker": {
+      "pl": "Jeanne",
+      "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
+      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_1].texts[#1].text": {
+      "pl": "<color=#ebcaa2>Zastanawiam się, czy to jest to, co czyni ich krok pięknym.</color>",
+      "kr_sha256": "58f9a4bf876b93d6abcb16c81fef3f1eeba9fba7894234e3e679306183d24594",
+      "en_sha256": "0bba32d79c152fc7ad6272c52df76c2cfbf5dbd41927e0f7c0cb5a420d2c412f",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_1].texts[#2].speaker": {
+      "pl": "Jeanne",
+      "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
+      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_1].texts[#2].text": {
+      "pl": "<color=#ebcaa2>Czy może odwrotnie? Czy idą dalej, bo muszą wyglądać pięknie?</color>",
+      "kr_sha256": "7079ca625b700da43a7fdef739ff881093c25c99c60b7899529997d169168eb1",
+      "en_sha256": "a07a42d68a44585e3d9fb5d9d01b1fbb22946691b29b6461c404b704d8d68a55",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_2].texts[#0].speaker": {
+      "pl": "Matka",
+      "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
+      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_2].texts[#0].text": {
+      "pl": "<color=#cf0000>Stać się modelką było marzeniem każdego, kto żył w Grand Magasin Sisyphe.</color>",
+      "kr_sha256": "5e2723f332d1132e39c18785003a999468b0afb0556990ac159939a89aaa5df2",
+      "en_sha256": "237eaa838e40b59f56af7d51afe98923dec18d9d4cd39f197e926000f33a40a7",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_2].texts[#1].speaker": {
+      "pl": "Matka",
+      "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
+      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_2].texts[#1].text": {
+      "pl": "<color=#cf0000>To marzenie spełniane tylko przez noszenie drogich ubrań i bycie obiektem niezliczonych spojrzeń. Dlatego wszyscy byli tak rozpaczliwie pragnący wspiąć się choćby jedno piętro wyżej.</color>",
+      "kr_sha256": "d98d18f9464f9e8a1a3bea5ac5df998a7952d063f4264d1b3a914d2a27876309",
+      "en_sha256": "de2ae669b82edd51989aba2888f38429faa71ac57563e14bc02ccfa79ed62a2d",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_3].texts[#0].speaker": {
+      "pl": "Jeanne",
+      "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
+      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_3].texts[#0].text": {
+      "pl": "<color=#ebcaa2>A jednak, po wspinaniu i wspinaniu...</color>",
+      "kr_sha256": "5ce2f6965103ea5db713b056dfda23a79f8a1b7b0db23ec71877bcba87e96e64",
+      "en_sha256": "4f5ff3b0ee47a26788a077cc33b6144c322ddd4a6e3568cabe852ab965a6718f",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_3].texts[#1].speaker": {
+      "pl": "Jeanne",
+      "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
+      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_3].texts[#1].text": {
+      "pl": "<color=#ebcaa2>Nie zostaje nic do zrobienia, jak tylko iść wciąż wybiegiem. Co za rzecz do pogratulowania, hm?</color>",
+      "kr_sha256": "a68e22f5da57379cfd22158c7f6edcf831b158d8ebbc926f60ef67e098fe9880",
+      "en_sha256": "c0a0bb660a1b57565bbbd779de4997496dba2361b6625590bb277770db407ab2",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_4].texts[#0].speaker": {
+      "pl": "Kromer",
+      "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_4].texts[#0].text": {
+      "pl": "<color=#ffe066>Powiedz, czy kiedykolwiek zastanawiałeś się...</color>",
+      "kr_sha256": "f12593be0e632c02d70de267b0cbebe66c908126dae4e5d1df8e04c7d3d64558",
+      "en_sha256": "485994df98c22c15829b76dab3b59d3df5fd0626a267a0b897e3f6426460ae4f",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_4].texts[#1].speaker": {
+      "pl": "Kromer",
+      "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_4].texts[#1].text": {
+      "pl": "<color=#ffe066>... czy pchasz głaz, czy to głaz ciągnie <i>ciebie</i> pod górę?</color>",
+      "kr_sha256": "65b1e7bbe775f1e299e6b8a158398a5f06bd65d7bbb60c882c3d27b4ef3b1a06",
+      "en_sha256": "f8d6998303a3decefa89ba412f8dd3842e6b4cf80a1cc084d4af9da7f790f980",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_4].texts[#2].speaker": {
+      "pl": "Kromer",
+      "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_4].texts[#2].text": {
+      "pl": "<color=#ffe066>Zabawne małe ćwiczenie myślowe, nieprawdaż? Spróbuj puścić na moment. Umieram z ciekawości, co się stanie.</color>",
+      "kr_sha256": "89c3e49be00fcc9e6af6d81abd04e4edffe7a16fe44c99136ff33c8eeaf80e5f",
+      "en_sha256": "30282dd7bd92e00424af9f23088b6ae99e78e60482f7ce600d915ca26e3f24e1",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_5].texts[#0].speaker": {
+      "pl": "Matka",
+      "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
+      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_5].texts[#0].text": {
+      "pl": "<color=#cf0000>Patrz prosto przed siebie, Meursault.</color>",
+      "kr_sha256": "e694eef030c9e23a437234d7f63ed5e392e46b5fe282f26457cd6bb036769cff",
+      "en_sha256": "34d35b3cd8d4f1a790b4fb057024bc5cc2eb6dce081892fb036e50707d7853eb",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_5].texts[#1].speaker": {
+      "pl": "Matka",
+      "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
+      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_5].texts[#1].text": {
+      "pl": "<color=#cf0000>Broda do góry. Stopy płasko przy ziemi.</color>",
+      "kr_sha256": "fbcb1deda830cc11b86869853d876a8f8afbde7f6519e5620c863199cea3ede5",
+      "en_sha256": "8e6362f56e554f453141574f9fcd9fc3106b66f8ab9392812690626683f697da",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_5].texts[#2].speaker": {
+      "pl": "Matka",
+      "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
+      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_5].texts[#2].text": {
+      "pl": "<color=#cf0000>Nie pozwól im zobaczyć twego cierpienia i przybić im do głów, że to cierpienie.</color>",
+      "kr_sha256": "1d1b12faa90b5d76ad52a0be870db008541b3e10b7c15c60a89c9c94cc49a39b",
+      "en_sha256": "08ef18f7cf17e55ccdf27c04306bff40301f92685e5c1615f9d983c0f2bb0e6c",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_6].texts[#0].speaker": {
+      "pl": "The Chaplain",
+      "kr_sha256": "2ec5f43408d90211d6d371691a1a12f0a13b7380e398f9fb49f36abed28ac1bc",
+      "en_sha256": "69b6002ecbfce75194784e89fa02bed7f375e2c647b1987378fe9552811b86eb",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_6].texts[#0].text": {
+      "pl": "<color=#7d7d7d>Ta... jest to kara udzielona tobie, Grzeszniku.</color>",
+      "kr_sha256": "2261ac8c0458656d653e6d84508c1ec28be0809e2e2242321af6ab3990f81c12",
+      "en_sha256": "6784d8db89742239d44a7c3f762b4249e0e62db9ccf1dbda92b873bc7a7b8d7b",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_6].texts[#1].speaker": {
+      "pl": "The Chaplain",
+      "kr_sha256": "2ec5f43408d90211d6d371691a1a12f0a13b7380e398f9fb49f36abed28ac1bc",
+      "en_sha256": "69b6002ecbfce75194784e89fa02bed7f375e2c647b1987378fe9552811b86eb",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_6].texts[#1].text": {
+      "pl": "<color=#7d7d7d>Nie ośmiel się pragnąć, by się skończyła.</color>",
+      "kr_sha256": "a32dc6c033c77a3f2b950033fcdb3390ac7d885a27c251c6244b69b6cab7c46e",
+      "en_sha256": "2b3b4e0ca7d11c932633d05e87efc4604e8f645f73518bbb6c222bc54690bc06",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_7].texts[#0].speaker": {
+      "pl": "Jeanne",
+      "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
+      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_7].texts[#0].text": {
+      "pl": "<color=#ebcaa2>Osady każdego piętra, które przeszedłeś, zmieszane są tutaj razem.</color>",
+      "kr_sha256": "f2e5d61ad37ae37887879b67e8f7cac9f3abbe38c28362959731b79140c1bb2f",
+      "en_sha256": "0eec512944a75c28b430388dda11624a3c5a0898ac1f18fc5828e9cdb08d5bab",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_7].texts[#1].speaker": {
+      "pl": "Jeanne",
+      "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
+      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_7].texts[#1].text": {
+      "pl": "<color=#ebcaa2>Popatrz bliżej. Znajdziesz całe sterty gałek ocznych zatopionych w nim.</color>",
+      "kr_sha256": "68c55bd7048dbaefd35bd356e3f0f164d86ab9a4cc610830dc3c708edfbce720",
+      "en_sha256": "8fbea8f779d7b607f253139ee01bd0631caab51d01d8a6a576ad515a944ebf61",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_7].texts[#2].speaker": {
+      "pl": "Jeanne",
+      "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
+      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_7].texts[#2].text": {
+      "pl": "<color=#ebcaa2>Niektórzy spędzili całe swoje życie na zbieraniu ich.</color>",
+      "kr_sha256": "83416801145424f795d0149561cdc8ce978d5e116e8b38cb7d95fd8cd1bebae4",
+      "en_sha256": "43e64592feac0d7593a412067117e095bf82db22ca9cccd1aa77e511c2460005",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_8].texts[#0].speaker": {
+      "pl": "Matka",
+      "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
+      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_8].texts[#0].text": {
+      "pl": "<color=#cf0000>Gdzieś tam muszą też być taśmy mojego głosu.</color>",
+      "kr_sha256": "d35c1e09d7999308e054101652e513afadd479846cfdb7d29788aedc3933d923",
+      "en_sha256": "f52154b5d222f7b5950050408e83ce36c323bfbd97d82c28dc46ed81a4ff021e",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_8].texts[#1].speaker": {
+      "pl": "Matka",
+      "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
+      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_8].texts[#1].text": {
+      "pl": "<color=#cf0000>Każdego dnia, szedłem do pracy i czytałem im tamten podręcznik, słowo w słowo, od górnej krawędzi arkusza do dolnej.</color>",
+      "kr_sha256": "15753ef07616afd42f183aad27bebb153b88521de29109a950f002d3e7a78f6b",
+      "en_sha256": "85b319748e887f21a3d5f0e13f1e8960071e252f9b651baf5f70a94559a051f4",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_8].texts[#2].speaker": {
+      "pl": "Matka",
+      "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
+      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_8].texts[#2].text": {
+      "pl": "<color=#cf0000>To była moja rola. Czy zgadzałem się ze słowami—nieistotne. Tęsknoty mieszkańców Grand Magasin, ich ból, ich rozkosz... wszystko to było surowym materiałem na Konserwowe Doświadczenia.</color>",
+      "kr_sha256": "f5056c9c8885833e232416b43b072fe00e61d8536f040523edb57978e157c439",
+      "en_sha256": "e3096eeab1be7b64c1c01b0d0f3f6d315a59e7ee90fb5fc990d4fb9c7ba20cbb",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_9].texts[#0].speaker": {
+      "pl": "Kromer",
+      "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_9].texts[#0].text": {
+      "pl": "<color=#ffe066>Mam ci powiedzieć, jak daleko jeszcze do szczytu?</color>",
+      "kr_sha256": "b414e560f5ccae6c893179d3b93e8e1b6f06e34fc8b53bc8da2e13966b18c02c",
+      "en_sha256": "70a1675d867890e681eb858970c04c21474ee4c781472efd1a9262c0e0cbd51a",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_9].texts[#1].speaker": {
+      "pl": "Kromer",
+      "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_9].texts[#1].text": {
+      "pl": "<color=#ffe066>Chcesz wiedzieć, co nie? To cię zjada żywcem, prawda?</color>",
+      "kr_sha256": "c12a5fcbe074fd1737f380531824b452d216e9f17a25f6b97f7014bea6f2733a",
+      "en_sha256": "4138d546d19a6cc4a303b2a86eeffd36083775b22e2f241348dd65d911095fad",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_9].texts[#2].speaker": {
+      "pl": "Kromer",
+      "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_SISYP_MID_9].texts[#2].text": {
+      "pl": "<color=#ffe066>Możliwe, że jesteś poza półmetkiem. Albo... Hej, może jesteś kilka kroków od szczytu? A jeśli nie... Pff! Może ledwo przekroczyłeś linię startu? Kto wie?</color>",
+      "kr_sha256": "cba617a8176b1b104f5a838981004162cbc86537bce221cb6905802bf8af3335",
+      "en_sha256": "cd74a7f814f59e1a82b7237fb8a771de6f09fe81056abe638e014ab80b8bdad8",
+      "origin": "ai"
+    }
+  }
+}

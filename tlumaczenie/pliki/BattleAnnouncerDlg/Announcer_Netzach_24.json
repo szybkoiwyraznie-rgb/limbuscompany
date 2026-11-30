@@ -1,0 +1,178 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_24_1].dlg": {
+      "pl": "Jeśli będą tak robić dalej, może dziś tłumienie skończy się wcześniej.",
+      "kr_sha256": "55fbd56ed8f8420f6b765f181f04a9ea140999990f4e74116d44690162a4f0fc",
+      "en_sha256": "5dc40feefb4efa7067b751b49f7fadf186d4cf04217471ace1f078ffefb815c1",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_24_1].dlg": {
+      "pl": "... No, dobre trafienie. Niewiele to znaczy.",
+      "kr_sha256": "a2a56a0ae791456fad49b4121c0a9eee55c4d43cfe45a1da4f537b2bc81063a7",
+      "en_sha256": "263ab252545601c753cd0afc25b183824cc43b7431a532109d3f86afd0bc196b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_advex_24_1].dlg": {
+      "pl": "Żeby obniżyć liczbę ofiar... Może po prostu nie wysyłajcie tam tylu pracowników na starcie.",
+      "kr_sha256": "fb327986230d11200d6e8156649049f93a3dcc178236e5a58fd61bdd74c0e111",
+      "en_sha256": "094c68f3c75b7787d589f86ad8045ed5eda2f89a0583863a7e955a38702d4594",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_24_1].dlg": {
+      "pl": "I tak pęka kolejny kruchy chwyt życia.",
+      "kr_sha256": "b0ee66eb1491929592009548b1724d5d04e57ef888145c763f9e43c91e9a773c",
+      "en_sha256": "31db3ac94fee300952cd80e19580a6ef9270856b240b2f9a93f61a23dd2683da",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_24_1].dlg": {
+      "pl": "Nie przejmujcie się poczuciem winy. I tak nigdy byście ich nie uratowali.",
+      "kr_sha256": "670125d50b9fe580a010974e3be6d847eff9fa600d34f4e9f4778918faf854f2",
+      "en_sha256": "21262f429cd4df3f44ac1beb06279566b5d7a247736506862b193930e66b94a9",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_24_1].dlg": {
+      "pl": "Raz mamy przewagę. Czyli mogliście tak robić cały czas, a po prostu... nie robiliście? Co, dlatego, że nie waszą robotą było robić to dobrze?",
+      "kr_sha256": "4fb4f283eb47a107fb0275344f667573c40d32bb0dbd0af8b6347af36e31a6ee",
+      "en_sha256": "89f0a6707a085e85954432e6bf3660ebff5962d5bea23765a5c2898bc320b4db",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_24_1].dlg": {
+      "pl": "Coś jest nie tak z pracownikami. Wszyscy dziś wyglądają trochę... odjechani. Sprawdzicie ich za mnie?",
+      "kr_sha256": "31cab674eb94d54038281a2a449ed263755784536eaa4bb70e96838e20f1b09b",
+      "en_sha256": "0382813fb03d650735045d52a4855d749c1f934709416fb45e6643da89feabf2",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_24_1].dlg": {
+      "pl": "Umm... Właściwie nie wiem, co tu powiedzieć. «Damy radę», «Tak trzymać» i tym podobne to i tak nie te zachęty, których oczekujecie ode mnie.",
+      "kr_sha256": "f9ff96833676e7c10c9f8386dde00dea14578e6d05239bcb64d0d41a4527e871",
+      "en_sha256": "34ee4895dcea65bf225f35011e00996bb29d05cbad1e92bf4f6d957cdaa3504f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_24_2].dlg": {
+      "pl": "Nigdy nie chciałem być na tym stanowisku. Ani razu.",
+      "kr_sha256": "15509be9d5da416b5e2a43461421078d3f61fefb9efc03f8d1edb362cd6cd222",
+      "en_sha256": "755c0e537802750a65df7dffa3fa31de9fbf6825c0eab6701b14bd00d6106320",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_24_1].dlg": {
+      "pl": "Koniec jest tak, tak blisko. Niech będzie wspaniałym końcem, Kierowniku. Tu zawsze jest strasznie.",
+      "kr_sha256": "98359fdb5e68aa29662408dd58715dd9868aaee78ba91f6d711f431b256c33cb",
+      "en_sha256": "0788fe6d826524e7a49493deb3a59413569ac23f3f176844e0c9ee0d6cfd2de3",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_24_1].dlg": {
+      "pl": "Czemu do diabła— Właściwie, nieważne. Róbcie, co chcecie.",
+      "kr_sha256": "4a9a1522e487b88b71431ee0986c7871d41d9467f62cafa6aeed5ce98987cb31",
+      "en_sha256": "83035e78d9dab297e86816c4509bc033c5b14259bc94860638a49c58e3f780cc",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_24_1].dlg": {
+      "pl": "To było po prostu... wprost okropne, co... Jeśli chcecie coś powiedzieć, pożyczę wam ucho, chyba.",
+      "kr_sha256": "0af2c668d5f744390745514bf0f14ef3f6e4572f8c7a2c3d2ba39de8055d4741",
+      "en_sha256": "44ccebc437f08dadf9c42b27246049d4882cbe244f604d8ac4d1ed1eeb6bf1c6",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_24_1].dlg": {
+      "pl": "Poddajcie się. Po co przedłużać walkę bez nadziei?",
+      "kr_sha256": "e06e80fe4642fedf510c968d65bf15e495908f7b9197d6961160495b9fe58857",
+      "en_sha256": "b8db1fb6bb9f910d004d978acf2052d538f32c9f863026fe2c5a0f52237e454e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_24_1].dlg": {
+      "pl": "Chyba okazja, by stłumić wroga. I tak później znowu ucieknie.",
+      "kr_sha256": "26d53f5b92941b784aa7c06b738958b5ec4fea7f3a64827ed5d4bbb42ca08d43",
+      "en_sha256": "1afbda2171e6d0bc614d1d2197399c3fbcfb3cf29dff1ab2fc26731538f71a5e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_24_1].dlg": {
+      "pl": "Człowieku, czemu ziemia się tak trzęsie? Nawet nie mogę przyjrzeć się częściom Anomalii...",
+      "kr_sha256": "95654cb5e59affe68be0d96d96d67b800e0ca360a2d3e70d11f254418b218b92",
+      "en_sha256": "96000887f34827abea066ea2684a0b655be11cdef06fb741f1ca4c299efe585f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_24_2].dlg": {
+      "pl": "Oh. Słyszałem, że coś tam rozbiliście na drobiny czy coś, Kierowniku. Brawo.",
+      "kr_sha256": "d5e95ec34260912eeb41d24f23af835f3769729f920d0c7adc10a2aac7ec73ca",
+      "en_sha256": "4a0dac8f075ba4cce2552da8b8516a6e2ce9489fb5235337cb103694206c6f4b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_24_1].dlg": {
+      "pl": "Coś się dzieje z tamtą wrogą Anomalią. To uciążliwe, ale chyba warto coś z tym zrobić.",
+      "kr_sha256": "075f2e59540978f9c9472e38d818ca7db9d55ddd5dd46848ad489049960aa826",
+      "en_sha256": "579c87640d43b179b5ebf1627bd647e806d6ba41f0ccd362e2dd286c3e933823",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_24_1].dlg": {
+      "pl": "Ta wroga Anomalia ma się tam dość źle. To nie wielka sprawa, ale chyba zrobi się odrobinę lepiej.",
+      "kr_sha256": "5bfea37bd0fce91b76471cad4e3e2c8cbc7689cdb933d344fa5f1d9c063fac75",
+      "en_sha256": "5e195fa776b6a77fe23b34dfc7ac0bba8d025c48f796d92807efad777fbf0227",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_24_1].dlg": {
+      "pl": "Ta wroga Anomalia chyba coś robi... Nie wiem. Myślę, że będzie miło, gdy ten wróg wyczyści wszystko, by nie zostało nic, gdy znów otworzę oczy.",
+      "kr_sha256": "2be16d37ee9a7dbc3e235a6858208270e7a3b6b88757469b81c8528e2e54ce83",
+      "en_sha256": "27004e7562d55b6a849e0fa7e64fdea1e1ea793c3318b2b31f6543dc04fe208e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_24_1].dlg": {
+      "pl": "Nadchodzi niebezpieczny atak... nieważne. Po prostu pozwólcie mu się zdarzyć. To, co robicie najlepiej, nieprawdaż?",
+      "kr_sha256": "7e16990866d681962b68261eef894e24f321b1e0f1007f5148990146a1a95cb6",
+      "en_sha256": "556fa3c80709b469ba7053902278431c039db015ecd51bfe7c0a20f83d6c4148",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_24_1].dlg": {
+      "pl": "Uh, już znacie moje imię, prawda? ... Netzach. Sephirah bardzo niebezpiecznego Zespołu Bezpieczeństwa.",
+      "kr_sha256": "0cbffe869aa82aeb86043cdf8139b8dbed30d6d342cf7243d0d7354ca181815c",
+      "en_sha256": "04e655f2b1681aad6ccf817e008629882335639b3d10e07db6553fd0c25e204f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_24_1].dlg": {
+      "pl": "Nikt nie jest tu bezpieczny. Ta Anomalia nie jest wyjątkiem.",
+      "kr_sha256": "3e08cb7a0109807392493cdd521f0d52a0d966b7c63a167dc009b925c8928851",
+      "en_sha256": "502553fcb129eb3e9849b6979066d6b141c0f5f1f9fcf7477d4463b8bb3c02f7",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_24_1].dlg": {
+      "pl": "Oh hej, pracownik pokazuje trochę obietnice. Zainstalujcie mu automat z piwem albo coś, czemu nie?",
+      "kr_sha256": "a2427509c3adbcc86c573779816a8803b913f168430e4fae55d0856ffd4e6fc2",
+      "en_sha256": "45e98627872ebe44a9a5fe91a24137cf6a07063d85c02aeeae41d95b47d4b198",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_24_1].dlg": {
+      "pl": "Nngh... przepraszam, zrobiło mi się słabo i przegapiłem, co się stało. No, zaryzykuję strzał i powiem, że pewnie znów zrobiliście coś wielkiego.",
+      "kr_sha256": "e26ee2449a608f2045b548ada1ecbbdd258823b16f717458d5030de344d45f8b",
+      "en_sha256": "379fc302a283ed5ff33a42ed01f3dddf925646ffc6780860a301a64c850d3baf",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_24_2].dlg": {
+      "pl": "Będę szczery, to tamto nie było nic aż tak «wielkiego». Oh, liczyliście na prysznic komplementów? Czemu nie zawołacie Pani Angeli albo Malkuth dla tego i zostawicie mnie w spokoju?",
+      "kr_sha256": "2e786151a67291201962b3a519f0b4342e4834cd2223a27579ca210ac799e8dd",
+      "en_sha256": "2e41d7ded52d5dd1bfb00a72829c6a9554e67b7e906fc2b1481270bddcbd38ab",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_24_1].dlg": {
+      "pl": "To znajomy widok... Nie znaczy, że kiedykolwiek oswoję to przytłaczające uczucie bezsilności.",
+      "kr_sha256": "2fe373b99fab6e92052ba60ccc68ad98f4e00ea1f0c2c07f5d0d3d4c218a2579",
+      "en_sha256": "32d6a6270ce7b5bfa7c77d565e37b434c982b988ad8c29848de5b9841c832baa",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_24_2].dlg": {
+      "pl": "Chyba to miejsce nigdy naprawdę nie będzie bezpieczne. Zajmijcie się ocalałymi pracownikami. I tak wszystko znowu runie później...",
+      "kr_sha256": "94ffb2c479d83f680bccc9f0e48a768cea75d74394f02043363e9ad24219dd67",
+      "en_sha256": "6c21f538936e46c82a6e02eb2b3f5bac0f488915cb47501ad6e43bb5a9a8582c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_24_1].dlg": {
+      "pl": "Pewnie już wiecie, jak bezwartożne jest pojęcie «bezpieczeństwa» w miejscu takim jak to.",
+      "kr_sha256": "80d2e982f63b0eae8f4d77ad56abebaf3f9e3b1b24942c4d606c42cea97137ed",
+      "en_sha256": "75b8b95caef4be0bbc61e3ed2b91bdee1fe93eacb59ba3a5ef8d0a81d6411b4c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_24_2].dlg": {
+      "pl": "Ewakuacja albo śmierć, o to im chodzi. Nikt i tak nie zapamięta, nawet gdyby padli z bronią w ręce... Jesteście pewni, że chcecie dalej walczyć?",
+      "kr_sha256": "027c955cb56d4a748cd1da1560f7c639291b0fbf8bca2630cf0988eb0ed02457",
+      "en_sha256": "a765846c3ceda3847269848a5a12006c48d67d290e8d8447c90504674cd8e2e7",
+      "origin": "ai"
+    }
+  }
+}

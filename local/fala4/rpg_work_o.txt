@@ -1,0 +1,418 @@
+14491 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Unlike our last attempt... I may be able to adjourn the meeting.
+####
+14492 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Yeah? Then... it's all yours.>
+####
+14494 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... Still full of meeting.
+####
+14495 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Disturb the meeting, and you'll become two.
+####
+14496 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... You're pretty good.
+####
+14497 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Once we removed the pair of scissors, the rest of the Alterationist's body crumbled like an article of clothing removed from its hanging rack.
+####
+14498 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The path is now... locked. Whatever the Rouges choose to weave into existence now, it cannot be undone. You have irrevocably made yourselves enemies of the Noirs.
+####
+14499 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Cutting... is not the sole purpose of scissors... Sometimes... scissors are the only means... to untangle a knotted mess of strings...
+####
+14500 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Take my scissors with you... strangers... with drooping shoulder seams...
+####
+14501 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+You have beheld the pulse... I'm sure... you'll make... good use of it...
+####
+14502 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The Alterationist stirs no longer.
+####
+14503 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Let's take her pair of scissors and return to the Rouge vendor.>
+####
+14504 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Yes, Manager.
+####
+14505 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+We ripped the pair of scissors—which might even have been her skeleton, now that I'm getting a better look—off the Alterationist's torso.
+####
+14506 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Can't go this way.
+####
+14507 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Do you need anything altered?
+####
+14508 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+I can patch, and I can mend. Which would you like?
+####
+14509 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+We emerged into a round room whose walls were lined with multicolored spools of thread and swaths of cut fabric. At the center stood a figure, her arms moving up and down as she stitched something together in a carefully regulated rhythm.
+####
+14510 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+I simply do not see that same passionate desire in you. I do have other items available for purchase, however.
+####
+14511 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Looks like getting straight to the point won't work on her... This isn't what happened last time.>
+####
+14512 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Perhaps... we could procure the pair of scissors at our next opportunity, Manager.
+####
+14513 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Don't think we have any other choice.>
+####
+14514 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+So... why did we need a pair of scissors, again?
+####
+14515 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Scissors, when honed to perfection, make excellent weapons. Haven't you come to understand by now that every action the Executive Manager takes is backed up by perfectly reasonable explanations?
+####
+14516 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Um... Hello?
+####
+14517 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Shoulder seams hanging a touch too low... hems of the arm a span too short. Much work to be done, this one. So, what would you like to have altered?
+####
+14518 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+We would like to procure a pair of scissors.
+####
+14519 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... What? Scissors?
+####
+14520 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... My scissors are not tools to be hung and sold from the product racks. I do not part with my blades for just anyone, you see.
+####
+14521 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+They're reserved for customers whose eyes twinkle with the desire to go <i>snip-snip</i>. Like the Noirs, my longtime customers—they always visit me to have me weave fabric for them.
+####
+14522 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Are you... well-acquainted with the Noirs?
+####
+14523 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+I've been regularly supplying them with fabric for a while now, so one could say that we are partners.
+####
+14524 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The Noirs have been quite busy as of late—spreading and fishing tales, suspicious that the red ones are up to no good.
+####
+14525 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Dooooo noooot griiiieeeeve... Dooooo noooot griiiieeeeve...
+####
+14526 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+A voice once set... like the fallen sun... will never return...
+####
+14527 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Executive Manager, it appears that their only response will be to repeat "we're in a meeting" ad nauseam.
+####
+14528 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... Yeah, no need to talk to them.
+####
+14529 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Huh, looks like they're blocking the way through.
+####
+14530 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Agenda 1: Who is the outer fabric, and who is the lining?
+####
+14531 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Agenda 2: Who is the right hand, and who is the left hand?
+####
+14532 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Mmm, mmm. Good agendas. Let's write them both in the minutes.
+####
+14533 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Approaching them might be dangerous... Should we come back here later?
+####
+14534 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<... Talking to those things'll probably achieve nothing, but...>
+####
+14535 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Excuse me, would you let us into the store behind you?
+####
+14536 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Meeting! So much meeting!
+####
+14537 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+So no entry. No room for anything else.
+####
+14538 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+What's the taste of meeting?
+####
+14539 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Salty, so salty. Salty like tears. Too salty for anyone to swallow.
+####
+14540 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Meeting won't end. Swallow meeting to end debate. But can't swallow.
+####
+14541 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... So, what's this meeting about?
+####
+14542 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Huh? Weren't they further down the other side of the corridor earlier?
+####
+14543 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<There's a way south of the Rouge shop. Maybe we can take that route to the other side.>
+####
+14544 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Yeah. When'd they get here?>
+####
+14545 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Crawled here. Creepy-creep.
+####
+14546 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Meeting's over.
+####
+14547 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Agenda: Warm aroma. Aroma of life. Whose is it?
+####
+14548 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+So we creepy-creep. Encroaching. Creepy-creep. Narrowing the gap.
+####
+14549 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Hey, Meursault... I think they might be...>
+####
+14550 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<... after that piece of flesh you're carrying.>
+####
+14551 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+That appears to be the likely explanation.
+####
+14552 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Tsk... We're going to have to circumnavigate that monster to reach the other side, Executive Manager.
+####
+14553 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Huh? That didn't take very long.
+####
+14554 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Anyway, since we're here to show the kid to the Rouge vendor, let's head to her shop.>
+####
+14555 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+As expedient as always, Executive Manager—hm?
+####
+14556 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... What is that thing behind you?
+####
+14557 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<The... true form of the new "Voice" the Rouges have been talking about. I think.>
+####
+14558 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<One of the Rouges asked us to look after them, so... we decided to let the kid tag along for a while.>
+####
+14559 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+I see... So why are they standing so far away from us?
+####
+14560 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The child appears to be apprehensive of our presence.
+####
+14561 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Hmm... Doesn't appear to pose us any threats at the moment...
+####
+14562 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... but you don't want to have entities of dubitable intent following from behind, Executive Manager—I implore you to remain vigilant. Unlike your ever-so-faithful and trustworthy Outis, there is always a threat of backstabbing from such unknown factors.
+####
+14563 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Y-yeah...>
+####
+14564 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+What's happ— ...! Take cover, Executive Manager!
+####
+14565 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Aaaahhhh!? S-she exploded!
+####
+14566 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Uu...?
+####
+14567 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+…?
+####
+14568 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Ah... Ahh... You have brought them to me... I am truly blessed...
+####
+14569 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Oh, dearest Voice, revered be your presence... I have prepared a humble gift in anticipation of your promised advent...
+####
+14570 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Please... Please take this.
+####
+14571 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Uu...?
+####
+14572 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The vendor produced a red handkerchief—clearly of her make—and carefully placed it on the child's hands.
+####
+14573 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+She withdrew with visible reverence, and seeing the child hold her creation, began to tremble like she was a bomb about to go off.
+####
+14574 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Aaaaah... They accepted it! They accepted my creation...!
+####
+14575 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Nothing could ever make me happier than this... Oh, my God... I have no more needs... Take me, I am yours...!
+####
+14576 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Are you unhurt? Has any of that filth—
+####
+14577 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<I'm— I'm fine.>
+####
+14578 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Nnh... Uu...
+####
+14579 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<... Didn't see <i>that</i> coming.>
+####
+14580 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... So you haven't experienced this before.
+####
+14581 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+When I looked up, the child had already scurried off to a distance it seemed to have determined safe from us... Something about that made my heart ache a little.
+####
+14582 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<I wonder if the Rouge's spinal cord will be important again?>
+####
+14583 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+That cannot be said for certain. However, it is recommended that we bring with us any object that may potentially be useful.
+####
+14584 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<... Yeah, let's take that with us and head right upstairs.>
+####
+14585 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Understood.
+####
+14586 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... they've forgotten what artwork they were trying to create, or the fact that it was artwork at all.
+####
+14587 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<... They've become a customer.>
+####
+14588 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<This is the last one in the series, I think...>
+####
+14589 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Ah...! There's something written on the leather here.
+####
+14590 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+[... Artworks made from human corpus for cheap shock value are now long outmoded in the current zeitgeist.]
+####
+14591 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+[But... this department store doesn't seem to have gotten the news.]
+####
+14592 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+[I'm running out of material. Running out of inspiration. No one here really appreciates my art—they're all obsessed with clothes and nothing more. Then...]
+####
+14593 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+[... But these sell well. Le Rouge seems to somewhat value these... sorry excuse for artwork that the world outside regards as nothing more than mass-produced garbage...]
+####
+14594 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+[If they're worth something to them, I can sell these, make money—eyeballs. Then I'll buy better clothes, then I'll—]
+####
+14595 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<There are more installations like this one, but those didn't have any titles attached to them.>
+####
+14596 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Perhaps they were too ashamed to attach their name to these artworks, but the more likely explanation is simply that...
+####
+14597 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+There are numerous holes here. Possibly for plugging something in.
+####
+14598 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+These haven't been connected in a while. The sockets are full of dust.
+####
+14599 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Each hole has a tag taped on top of it. There used to be something written on the tags, but now they're faded and illegible.
+####
+14600 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Don't hear anything.
+####
+14601 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Sounds like the hubbub of a distant crowd.
+####
+14602 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+It's quiet. Must've mistaken some other sound.
+####
+14603 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+This device looks like a ventilation fan. 
+It's so dusty inside... Must have been out of order for a while.
+####
+14604 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+There's a dusting of... dust inside the long gap.
+####
+14605 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Fallen debris is blocking the way. There's no way over or around it.
+####
+14606 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Don't know any games that use these dice.
+####
+14607 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Random pips and letters are scattered on its sides without rhyme or reason.
+####
+14608 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+A useless, heavy die.
+####
+14609 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+A weird die.
+####
+14610 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Huh, wonder what this is? Some kind of broadcast device?
+####
+14611 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<It's a communication switchboard.>
+####
+14612 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+What's a communication switchboard?
+####
+14613 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... Have you had access to one of these devices in the past, Executive Manager?
+####
+14614 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<Uh... No, I just read about it in a pamphlet once.>
+####
+14615 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... As expected of our Executive Manager! Your rising passion for learning is most admirable indeed.
+####
+14616 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Outis seems to consider something for a moment.
+####
+14617 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The way these tubes are lining the wall reminds me of a massive pipe organ.
+####
+14618 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Though I don't know if it's for listening or relaying but...
+####
+14619 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... imagining that someone might be listening in on my every word, giving me commands from where I can't see... a strange trepidation gurgles from the pit of my stomach.
+####
+14620 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+The gaze is not beholden to the limitations of the sight, it seems.
+####
+14621 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Several birds lie beneath a long, trumpet-shaped tube.
+####
+14622 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+<color=#cf0000>No... don't understand it... you mustn't understand...</color>
+####
+14623 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+When I pick up one of the birds, the voice cuts off.
+####
+14624 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Obtained Dead Bird.
+####
+14625 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Something glints between the shafts of sunlight.
+####
+14626 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Meursault pulled out the glinting object. It's an old recorder.
+####
+14627 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+... Is it just me, or is this coat shrinking?
+####
+14628 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Those are socks that have become quite popular among the customers on the fourth floor. The kind you can put on simply by wearing them.
+####
+14629 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+S-Socks? This is a coat!
+####
+14630 | RPGSystem/rpg-loc-dialogue-floor-3-b.json
+Functional socks. One merely slips them on without having to go through the trouble of bending over.
+####

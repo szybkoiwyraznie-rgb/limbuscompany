@@ -1,0 +1,220 @@
+{
+  "entries": {
+    "dataList[id=97105601].behaveDesc": {
+      "pl": "Kto zdoła uśmierzyć to zamieszanie?",
+      "kr_sha256": "c58bd155397bb1c9a4e6d3180d1582414106178d1851e5481fb6ce7f47d6614b",
+      "en_sha256": "9a0435f85594aa8d129b57a4724c32703db42127e8140770f4a5cb8edfe2e090",
+      "origin": "ai"
+    },
+    "dataList[id=97105601].eventDesc": {
+      "pl": "Z łatwością możemy zostać wciągnięci w tego rodzaju bijatykę, zanim się spostrzegliśmy.\\n\\nOdejście to opcja, lecz... pośpieszna ucieczka ryzykuje przyciągnięcie uwagi pozostałych Bloodfiends, którzy nie zdążyli dotknąć strzykawki.\\n\\nWchodzić w wielką bitwę jest zwykle nierozsądne... może jest Grzesznik, który jakoś wyciągnie nas z tej sytuacji?",
+      "kr_sha256": "982ac29cf7fdc5781ad36b04a1b5cab4e7e57cef8b7eace0065e61b1590be794",
+      "en_sha256": "7fa7974f007a26882b601281fd0e412f17a64dbdadbc1b20fa9bd6d11c6fe43f",
+      "origin": "ai"
+    },
+    "dataList[id=97105601].failureDesc[#0]": {
+      "pl": "Nie możemy im dać naszej krwi... ani nie widzimy powodu, by to robić.\\nHmm, może możemy—\\n\\n\"Co ty jesteś?! Zejdź z drogi!\"\\n\\nGdy staliśmy, wpatrując się i roztaczając rozważania, Bloodfiends, którzy pchnęli prosto na {0}, pchają {0} na ziemię.\\n\\n...Musimy stąd zniknąć, nim sprawy wymkną się spod kontroli. Jeszcze bardziej, niż wymknęły się już.",
+      "kr_sha256": "82a52bc4c4e74951ade7c0f4703345091228c3260a3d14a9c1d7164dc8424dcf",
+      "en_sha256": "4cf4d8d3a4e978db1f916c75e6dc198716f670c3cd3038cc63ec586ae994889b",
+      "origin": "ai"
+    },
+    "dataList[id=97105601].successDesc[#0]": {
+      "pl": "{0} wysuwa się naprzód i podchodzi do jednego z Bloodfiends na obrzeżach wielkiej gromady, dotykając jego ramienia.\\n\\n\"...!\"\\n\\nBloodfiends natychmiast zawracają i pędzą na {0}, lecz gdy {0} krzyka coś donośnie, wszyscy zastygają w miejscu.\\n\\n\"Uaa, uaaaaagh!!!\"\\n\\nPadło jeszcze kilka słów, lecz nie zdołaliśmy złapać żadnego — utonęły w morzu krzyków.\\n\\nNiedługo potem przerażeni Bloodfiends pędem uciekli z miejsca zdarzenia. Została jedynie stwardniała, przypominająca kroplę krwi rzecz. Być może płyn ze strzykawki zastygł.",
+      "kr_sha256": "52be0b08cf7156bc91f500001900a01aadeead67f472cde17c2ef98798f4143b",
+      "en_sha256": "709be89f0b14ea106df15bc9e59a48f331dafb7cfe12a70e551b6db1c77250d7",
+      "origin": "ai"
+    },
+    "dataList[id=97105601].title": {
+      "pl": "Karniwal La Manchaland",
+      "kr_sha256": "4d3617a0037f7cb9159d365d4a91b46f7153afc65a811a237204828136a10b05",
+      "en_sha256": "e5d6ea2e42e7ad0701c1a09beb8b54bd42b8bed0311a16448557cbad8425f4fc",
+      "origin": "ai"
+    },
+    "dataList[id=97105701].behaveDesc": {
+      "pl": "Kto zademonstruje swą odwagę?",
+      "kr_sha256": "eeaa435e31d9d8f9819066d0f7b145c153227f4e0b26bf960c61c253b691a61a",
+      "en_sha256": "3e45ba86a4076bc1697390843cf1b8e6b42aa0208689c056073803784a3b9e73",
+      "origin": "ai"
+    },
+    "dataList[id=97105701].eventDesc": {
+      "pl": "Przyglądając się bliżej, karuzela zdaje się kręcić znacznie szybciej, niż te rzeczy zwykle się kręcą.\\n\\n\"...Coś zdaje się być w środku.\"\\n\\nKieruję wzrok tam, gdzie wskazuje palec Grzesznika, i dostrzegam dziwne światło sączące się z wnętrza.",
+      "kr_sha256": "48f4984b5ee2d999ea6bfe6175fe626fb08b1c00ea29e8443f129fb4300c249c",
+      "en_sha256": "497cdd4944a67cc1ce24ae3581edc63f2cd0633758ca9aed270068027895318b",
+      "origin": "ai"
+    },
+    "dataList[id=97105701].failureDesc[#0]": {
+      "pl": "\"A-czy wszystko w porządku?!\"\\n\\n...Karuzela kręciła się zbyt szybko.\\n\\n{0}, oceńawszy chwilę szaleńczo wirującej karuzeli, rzuca się na nią... lecz zostaje niezwłocznie strącony na ziemię, trafiony plastycznym koniem.\\n\\nBiegnę pędem, by zobaczyć, jak czuje się {0}. Gdy podnoszę wzrok, karuzela już zniknęła, jak iluzoryczny sen.",
+      "kr_sha256": "14f8f56b6fd2824e0c9d0fc4124b2830420e3d9bf408036ab71bb26e7878a63a",
+      "en_sha256": "76951d9ffd167be5c1c0eac4da724ddcb9367d8df82927e07e1d718c7a57f297",
+      "origin": "ai"
+    },
+    "dataList[id=97105701].successDesc[#0]": {
+      "pl": "Jakimś cudem {0} zdołał czepić się konia na karuzeli. Skądś rozbrzmiewa wesoły, podniecony głos — może z ukrytego głośnika.\\n\\n\"Zgratulacje! Odbierz nagrodę godną tak wspaniałego i udanego pokazu odwagi!\"\\n\\nPo tym karuzela zwalnia, aż w końcu zatrzymuje się całkowicie.\\n\\n{0} z truchtem schodzi z karuzeli i pokazuje nam, co było wewnątrz karuzeli.",
+      "kr_sha256": "e71778650798f8b99b1c438bf7a95c713ed2138031d73ecbf11016a4b1099314",
+      "en_sha256": "e5c848df22dd90a87b2bdc13f0723a53446b7523021803a0d998d1a9e1e8487d",
+      "origin": "ai"
+    },
+    "dataList[id=97105701].title": {
+      "pl": "Karuzela",
+      "kr_sha256": "65b0f6c70b5af283542f7ab4aaf661a219c838eb9c2d2bc25bcd4733b0467b3a",
+      "en_sha256": "755233d8d71beaeb947b566072ba37d3d605cf74d271a06d0ae071a240336bb6",
+      "origin": "ai"
+    },
+    "dataList[id=97105801].behaveDesc": {
+      "pl": "Kto zatrzyma zarys?",
+      "kr_sha256": "3ccc3bcc5e830eb1de5ca74d47e5ddd2f1fe0f55a1d7af279841e8a1e16ec17d",
+      "en_sha256": "603f4510b57e8b37aea22bbe484c40320884fede851ed15c0f86de516f27d2fc",
+      "origin": "ai"
+    },
+    "dataList[id=97105801].eventDesc": {
+      "pl": "Podeszliśmy do Anomalii. Jej zdesperowane próby oddechu tonęły pod donośnym, wydechowo-wdechowym hałasem nieznanego gazu.\\n\\nGdy Grzesznicy wciągnęli gaz, zaczęli mrużyć między sobą, że jakoś oczyszcza im głowy.\\n\\n\"Fajnie, posiedźmy tu chwilę i zbierzmy korzyści z tej Anomalii, zanim—\"\\n\\nZ Anomalii wyskoczył czarny zarys, kształtem człowieczy.\\nJakby komunikował: \"nie odbierajcie mi oddechu\".",
+      "kr_sha256": "32cb3f596fc752fdce93380027ca21bf5d9cc1499fe76de802e5acf3c6f50f52",
+      "en_sha256": "ffe9b995e051463e2cd2f105c316da422506080b116dabdb39f543a1a678a64b",
+      "origin": "ai"
+    },
+    "dataList[id=97105801].failureDesc[#0]": {
+      "pl": "{0} szybko wysunął się naprzód, lecz nie zdołał trafić niemal bezpostaciowego zarysu. {0} poniósł przy tym liczne rany.\\n\\nCzarna rzecz została wsysana z powrotem w łono Anomalii. Postanowiliśmy oddalić się stąd jak najszybciej, nim zaatakują ponownie.\\n\\n...Lecz nadal zdaje się nam, że oddech tej Anomalii wciąż jest przy nas.",
+      "kr_sha256": "9ebca7b7eb8189acca7b74db415c07befb8ed8ded72c19a21c6a5d88ae46f6dd",
+      "en_sha256": "5ebd66f4816b72fe10fa9b29e3de2a67fd361eeb776eb8d5329d05daf47ada15",
+      "origin": "ai"
+    },
+    "dataList[id=97105801].successDesc[#0]": {
+      "pl": "{0} błyskawicznie strąca zarys, nim zdążył nam realnie zaszkodzić, lecz ten pożyteczny gaz już nie był dalej wytwarzany.\\n\\nCzarna rzecz została wsysana z powrotem w łono Anomalii. Postanowiliśmy oddalić się stąd jak najszybciej, nim zaatakują ponownie.\\n\\n...Lecz nadal zdaje się nam, że oddech tej Anomalii wciąż jest przy nas.",
+      "kr_sha256": "b6af118647c061efb232f89a8fa639421e3146dd7699b7dcef0f330a0974501f",
+      "en_sha256": "227fce4dd4a2c0d8bdf5aa370fa05fba9b80aa5007780044c2324637f040c9cb",
+      "origin": "ai"
+    },
+    "dataList[id=97105801].title": {
+      "pl": "Refracted Sleeping Bag of a Bygone Day",
+      "kr_sha256": "8eebd20ada8e7f130a0869479c65b67babdd4aa81f45b711a4445bb32798183a",
+      "en_sha256": "8a050ebb0ef9e9a11c3293718080cb4c0858144b0f36d998cd7fc287b76111ca",
+      "origin": "ai"
+    },
+    "dataList[id=97105901].behaveDesc": {
+      "pl": "Kto złamie jej cierń?",
+      "kr_sha256": "82dee0de5537aab4f2681da4326efb212bef09b418cc10a93affe2674cd87c5a",
+      "en_sha256": "ba2b1408ee7b51fc76d47d8f7fe8526fb1a4a81bc9476da96ad667fc02bb9885",
+      "origin": "ai"
+    },
+    "dataList[id=97105901].eventDesc": {
+      "pl": "Z bliska ciernie wydają się jeszcze brzydsze i ostrzejsze.",
+      "kr_sha256": "da9c5ee6606b53c271dc086f8f8cab155fc9554e06752b418b96f0cfc73f4b2b",
+      "en_sha256": "188a059c226e00e935050865ea92045a19c335ac083b4383a9274301b900b5a5",
+      "origin": "ai"
+    },
+    "dataList[id=97105901].failureDesc[#0]": {
+      "pl": "{0} podkradł się do róży i jednym machnięciem broni...\\n\\n...uderzył w cierń i nie zdołał go odciąć. Był twardszy, niż którykolwiek z nas przypuszczał.\\n\\nRóża, spostrzegwszy zamieszanie, natychmiast opasała Grzesznika ciernistą łodygą.\\n\\n...Co dalej poczyniono Grzesznikowi, nie zamierzam opowiadać.",
+      "kr_sha256": "9ebea2ac1d3a77c39c7de7965d7e8fb1e22356bc86795ba1c31013c26cc2966d",
+      "en_sha256": "e9e602c667b02c39319a5b5ec7c83b087dda90773bb4b2d0d3f7f31353a95697",
+      "origin": "ai"
+    },
+    "dataList[id=97105901].successDesc[#0]": {
+      "pl": "{0} podkradł się do róży i jednym machnięciem broni...\\n\\n...czysto odciął cierń od łodygi. Z pozostawionego otworu chlusta jaskrawoczerwona krew.\\n\\nWbrew naszym obawom zdaje się mało zajekerowany faktem, że właśnie odcięliśmy mu jeden z cierni.\\n\\nUlżeni zabieramy złowieszczą cierń i opuszczamy miejsce zdarzenia.",
+      "kr_sha256": "45a30119af12d84d34fc5bbd8677a1c17b2226e6603edfecbcc329371ea88df2",
+      "en_sha256": "bdc0565fa4e19b88e5f524c6ce55c2c904635a2cd5a80f2de550add6eb4b3000",
+      "origin": "ai"
+    },
+    "dataList[id=97105901].title": {
+      "pl": "Refracted Four-hundred Roses",
+      "kr_sha256": "a819b463b6eb15b4d55b293bf56288e2144db58b70faacabc832d88ec002b209",
+      "en_sha256": "d21874e281fb6e4db6ab3ef55c117fdcd232f5adf6a134d025fd3d54c5a71115",
+      "origin": "ai"
+    },
+    "dataList[id=97106401].behaveDesc": {
+      "pl": "Kto pójdzie szukać poduszki?",
+      "kr_sha256": "21102e31ea6bc5f1e8813b123136e7b0b9e7761099b3e14b3310c3134b95efc5",
+      "en_sha256": "9a9452f67f3df63e14897887e6419fe755ec976a1476fb6829b1686e8013a804",
+      "origin": "ai"
+    },
+    "dataList[id=97106401].failureDesc[#0]": {
+      "pl": "Grzesznik {0} wrócił, niosąc coś w dłoni.\\n\\nWygląda na miękką poduszkę.\\n\\nAle...\\n\\n\"Ej, no co ty? Ale ta jest mała!\"\\n\\nLedwo starczyłaby na przykrycie czyjegoś tułowia.\\n\\n\"N-no, w sumie lepiej to niż nie mieć nic do przełamania upadku!\"\\n\\nTak czy inaczej, nie było czasu szukać czegoś innego. Grzesznicy ustawili się w krąg, by przełamać upadek własnymi ciałami.\\n\\n... I w końcu upadł.\\n\\nAmortyzacja rozłożyła się na kilka ciał, a malutka poduszka przynajmniej obroniła plecy tego człowieka, ale...\\n\\n... gdy wszystko się skończyło, większość Grzeszników szwankowała na boku ze złamanymi rękami lub pękniętymi kręgosłupami.",
+      "kr_sha256": "df0fcf4d0b01fbcfa91a188087f88e7d7359d218b05bc6f69e9291e04aa6b4f4",
+      "en_sha256": "04adcddcaf25b77e63d587e59a89630a9557907aab6112c6d8a11764fa0cd275",
+      "origin": "ai"
+    },
+    "dataList[id=97106401].successDesc[#0]": {
+      "pl": "Grzesznik {0} wrócił, niosąc coś w dłoniach.\\n\\nWygląda na miękką poduszkę.\\n\\n\"Spróbujmy tak, by spadł na tę poduszkę, a nie chwytali go na własne ręce...\"\\n\\nPozostali Grzesznicy szybko odsunęli z okolic przewidywanego miejsca upadku wszystko, co groźne.\\n\\nI {0} rozłożył poduszkę szeroko, czyniąc miejsce upadku mieszkańca bezpiecznym.\\n\\n... W końcu spadający człowiek miękko dosiadł na poduszkę. Brzmiało to przyjemnie.",
+      "kr_sha256": "2b55aa004837b69d27176b9d08cc7e38817862b7733ef4e5677fa8c304c96bb5",
+      "en_sha256": "f0a5431db62400fac93e2b522798d97d94cea738b9f2e6ae1702430cd12a4171",
+      "origin": "ai"
+    },
+    "dataList[id=97106401].title": {
+      "pl": "Życie Codzienne",
+      "kr_sha256": "8a37c045ea9bfba44745a2494057161ff2b5407a202d5751c56ca85140203f49",
+      "en_sha256": "edd2b137635d2903cb3708558f1d52d8d1b627e45d554da778a0d1c16a841b1f",
+      "origin": "ai"
+    },
+    "dataList[id=97106501].behaveDesc": {
+      "pl": "Kto pójdzie po przepustkę?",
+      "kr_sha256": "8effb76cf3edb2bd0c614ccbb63d79d5129b0b61454aa642f2f0eba3742692d4",
+      "en_sha256": "91432ae04c3c8cbc3b4af4604cff1a48f1d7ba5f859a258ab93d716a310a0ad9",
+      "origin": "ai"
+    },
+    "dataList[id=97106501].failureDesc[#0]": {
+      "pl": "Postanowiliśmy załatwić przepustkę, lecz drzwi już się zamknięto.\\n\\n\"Czas jest cenniejszy niż Ahn. Następnym razem prosimy przybyć przed godziną zamknięcia.\"\\n\\nPrzed biurem recepcji witała nas tylko pospiesznie nakreślona i przybita kartka.",
+      "kr_sha256": "9260c8283b3c2ac7e52a2be89db8e7a45c16ec1de64966fe11d52b9de30436db",
+      "en_sha256": "4378eeee307cfddf22f1662d655c28b650ea498747560f3abf926d2583daa8f7",
+      "origin": "ai"
+    },
+    "dataList[id=97106501].successDesc[#0]": {
+      "pl": "\"Przepustki przyjmuje się tutaj.\"\\n\\nJak wskazał recepcjonista, Grzesznik {0} bez wahania wypełnił zgłoszenie wydania przepustki.\\n\\n\"Prosimy wypełnić tu, tu i jeszcze tu.\"\\n\\n{0} wykonał zadanie jak gdyby nigdy nic.\\n\\n\"Dla takiego celu pobytu opłata podana jest tutaj.\"\\n\\n\"Ehh...\"\\n\\n{0} spojrzał ku nam z konsternacją.\\n\\n\"Ale, tym razem zwycięzca Loterii Czasu przekazał wygraną na opłacenie przepustek cywilów. Cóż za szczodra dusza.\"\\n\\n\"A teraz prosimy zapiąć tę odznakę. Po skończeniu sprawy prosimy ją osobiście zwrócić.\"\\n\\nUdało nam się uzyskać przepustkę bez wydawania ani jednego Ahn.",
+      "kr_sha256": "c0cb4d3d0faf1ecaa589a63ce4235aa2c05ec2fd45cf02737467a029be6aab6f",
+      "en_sha256": "50639a8558a4fed8d26d392636535530fb9e86839137b73b238b593299d39be3",
+      "origin": "ai"
+    },
+    "dataList[id=97106501].title": {
+      "pl": "Poborca T Corp.",
+      "kr_sha256": "824f82b90a58ce90c4d3611f301e011181dec543f4b7c6776472017e6bc771b5",
+      "en_sha256": "bc068a65f64bac352bc7e82b83c04e202510b008a5168cacb263b49904baa9d9",
+      "origin": "ai"
+    },
+    "dataList[id=97106601].behaveDesc": {
+      "pl": "Kto rozczyta wskazówki zbiórki?",
+      "kr_sha256": "0340e5e887a1589e8422aaccd65debfdf77bbb74ba83912158b4f45530fb83d7",
+      "en_sha256": "8d8a2cfec89ceaa97faa4d00143d4256a9cfe1def619ce6b116a0bb320262914",
+      "origin": "ai"
+    },
+    "dataList[id=97106601].failureDesc[#0]": {
+      "pl": "Gdy my się kryliśmy, Grzesznik {0} rozczytał szyfr z plakatu i ruszył w wyznaczone miejsce.\\n\\nAle...\\n\\n... nikt się nie zjawił.\\n\\nZamiast tego zza pleców dostrzegliśmy bandę ludzi w dziwnych szalikach.\\n\\n\"Wg zapisu, mieli przyjść w pojedynkę... wy, psy T Corp.?\"\\n\\n... Wygląda na to, że walka będzie nieunikniona.",
+      "kr_sha256": "95a9381cf361b46500e59ff939d5b313dfbce4c85a0da15083f6f305cc315694",
+      "en_sha256": "627834fa67ef641a41dee582a7cbe0d5ab0c6b65ea8914e193b7b53c4266c8ec",
+      "origin": "ai"
+    },
+    "dataList[id=97106601].successDesc[#0]": {
+      "pl": "Gdy my się kryliśmy, Grzesznik {0} rozczytał szyfr z plakatu i ruszył w wyznaczone miejsce.\\n\\nChwilę potem {0} krótko porozmawiał z kimś i wrócił do nas z czymś, co wygląda na mechanizm jakiejś maszyny.",
+      "kr_sha256": "1b64fc29c8e4b45ac2f7df72a9f0feac155f7e8cfde1aa75ed40b0e03b707459",
+      "en_sha256": "d265ab32526feeb7060471442eeb4c1c0491a81874463f5570f1450495b4d03c",
+      "origin": "ai"
+    },
+    "dataList[id=97106601].title": {
+      "pl": "Jurodiwi",
+      "kr_sha256": "cf1fdffec79754bcab3cc6a189647bafa1fa350d28cdd66ede9a41ae0f99ea2e",
+      "en_sha256": "714971a22bbf656b48890372de13b2c66e1d554e517becea3c5b3202cc2af637",
+      "origin": "ai"
+    },
+    "dataList[id=97106701].behaveDesc": {
+      "pl": "Kto udawać będzie chętnego?",
+      "kr_sha256": "cff9937b20250f26fdcae9e84d0922c18c747815585d4667e76046696e83e8ef",
+      "en_sha256": "7c318a76b11bf3cc19c3453e261a5cfd46c97b0d7570850b890136a789ca1911",
+      "origin": "ai"
+    },
+    "dataList[id=97106701].failureDesc[#0]": {
+      "pl": "Grzesznik {0} skinął na mnie znak i ruszył naprzód.\\n\\nWtedy rozległy się głosy — inne niż te sprzed chwili.\\n\\n\"Zaraz, a czemu mamy im ufać?\"\\n\\n\"Machnęlibyśmy ręką i szli dalej! Przecież niezweryfikowanych nie...\"\\n\\n\"Przykro mi. Najwyraźniej zaproponowaliśmy, zanim sami doszliśmy do zgody. Zapomnijcie wszystko, co było.\"\\n\\nGrzesznik {0} dołożył jeszcze parę słów obrony, jakby mu to na prawdę leżało...\\n\\n\"A jeśli nie zapomnicie, będziemy musieli zabrać wasz czas.\"\\n\\nÓw człowiek najwyraźniej nie zamierzał zmieniać zdania; mknął obok nas bez zatrzymania.",
+      "kr_sha256": "6406152ebf9ce097c356d07b59f605a5619bb9bd0e52f1bcc37d6248ade8a327",
+      "en_sha256": "8188469abe11448b0ea94f579fc6d5e842fe5a89294f07e216eead1a01181d70",
+      "origin": "ai"
+    },
+    "dataList[id=97106701].successDesc[#0]": {
+      "pl": "Grzesznik {0} skinął na mnie znak i ruszył naprzód.\\n\\n\"Doskonały wybór! Usuniemy ci mózg i przyjmiemy cię do siebie.\"\\n\\n\"Czas nagli. Na razie ofiarujemy ci to...\"\\n\\n{0} zwyczajnie chwyta to, co mu podają, i — nie oglądając się za siebie — tup-tup wraca do nas.\\n\\n\"... A?\"\\n\\n\"M-musisz posłuchać do końca! Bo ty...\"\\n\\n\"Głupie stwory! Nie rozumiecie? Nas oszukali!\"\\n\\nNie zważaliśmy na nic i ruszyliśmy tam, gdzie mieliśmy początkowo iść.",
+      "kr_sha256": "a065fe01dcef8019d8b29c5e41783b3786cb979519924d9f7ecc5123f6e09905",
+      "en_sha256": "b345b1e0eabefdf9e41cb866e3eb8d3f78fb3811af2b1a1b9983c70a05e1e79d",
+      "origin": "ai"
+    },
+    "dataList[id=97106701].title": {
+      "pl": "Jurodiwi",
+      "kr_sha256": "cf1fdffec79754bcab3cc6a189647bafa1fa350d28cdd66ede9a41ae0f99ea2e",
+      "en_sha256": "714971a22bbf656b48890372de13b2c66e1d554e517becea3c5b3202cc2af637",
+      "origin": "ai"
+    }
+  }
+}

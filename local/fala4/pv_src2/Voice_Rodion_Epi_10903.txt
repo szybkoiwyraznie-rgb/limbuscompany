@@ -1,0 +1,24 @@
+get|Oh~ So it’s you? You’re the one who’ll be bossing me around?
+lobby_morning|You really woke up this late? Doesn’t your head have an alarm or something?
+lobby_noon|Weather’s just right for some exercise. Are you gonna stand there and watch? Well, go right on ahead then.
+lobby_night|A quiet night. Moon’s not too bright… Perfect for infiltration.
+smalltalk1|You should be grateful that I joined you. You’re gabbing with a skilled worker here.
+smalltalk2|Gotta say~ The crew here is way below my class. Especially that one who screams all the time—ain’t that a sign of hysteria?
+smalltalk3|No need to make it long. Just tell me where to go and what to deal with. I’ll make sure to handle the rest.
+smalltalk4|I wasn’t this confident at the start. …I just had to become like this.
+smalltalk5|The Preliminary Observation Department’s damn expendable if we’re being real. They toss staff into danger all willy-nilly. No wonder it’s got five whole sections… Well, does pay well for what it’s worth.
+neglect|Got a lot of free time on your hands, huh? Why don’tcha quit loitering and come help me document these instead, hun.
+formation|Ah, geez. Reporting in~
+battleentry|Yeah, yeah. Heading to the mission area~ Rodya out!
+battle_select|Hm? Ya need something?
+battle_endcommand|Rodya, engaging enemy forces!
+battle_break|Tch…!
+battle_enemy_break|Target’s incapacitated.
+battle_kill|Target neutralization confirmed!
+battle_allydead|Shoot, we’ve got an injured unit! …Or even worse?
+choice_success_p|Had a gut feeling it was the red wire!
+choice_fail_n|Hmm… Was I supposed to cut the red wire…?
+battle_clear|Ahh, ahh. Observation complete~ Isn’t this too much of a cakewalk?
+battle_clear_ex|Mission objectives all met! Returning to base now~ Rodya out!
+battle_defeat|Pah… Mission failed. Tsk, talk about a downer.
+gacksung|A promotion at last? What’s on the table? A raise? Transfer to the After Team? …Neither? Phooey.

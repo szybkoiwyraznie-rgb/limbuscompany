@@ -1,0 +1,28 @@
+{
+  "entries": {
+    "dataList[id=130801_failure_1].content": {
+      "pl": "<color=#ebcaa2>[{0}]</color> <color=#ebcaa2>zyskuje</color> <color=#e30000>{2} {1}</color>",
+      "kr_sha256": "729b0c95960680d488b6feca9220f74ff5322e224ddf056d17fa39f03312b55c",
+      "en_sha256": "66cbe768ac31e9d976832fce890212e52d8ca7509a81023dde0af0686b9a2ed3",
+      "origin": "ai"
+    },
+    "dataList[id=130801_failure_2].content": {
+      "pl": "<color=#ebcaa2>[{0}]</color> <color=#ebcaa2>zyskuje</color> <color=#e30000>{2} {1}</color>",
+      "kr_sha256": "99ef34bbe180f31bc91cfa06f7f084d2cbe4bf54b6e4eaf5b222351bfcf524ca",
+      "en_sha256": "66cbe768ac31e9d976832fce890212e52d8ca7509a81023dde0af0686b9a2ed3",
+      "origin": "ai"
+    },
+    "dataList[id=130801_success_1].content": {
+      "pl": "<color=#ebcaa2>Wróżka popada w Oszołomienie!</color>",
+      "kr_sha256": "18c7a9f8dca722bdea810b482e907a15acaf7b4b06227a91d436efe440f5f059",
+      "en_sha256": "d44b36a86abbd49e56bfbabbd0d62397d930b5a56f2e4ef38cdbc928be1e91b5",
+      "origin": "ai"
+    },
+    "dataList[id=130801_success_2].content": {
+      "pl": "<color=#ebcaa2>Wróżka trwale zyskuje {1} {0}</color>",
+      "kr_sha256": "beed05947b34cb3d22cf952ef905b789c784dd252b47c5e1a428a268a3cdcb62",
+      "en_sha256": "2b1b9697313926f19afecb9dc7f9a00f14abba29bb910d00c8f6792c1e593d57",
+      "origin": "ai"
+    }
+  }
+}

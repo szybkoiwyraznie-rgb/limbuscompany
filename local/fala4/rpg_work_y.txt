@@ -1,0 +1,402 @@
+15891 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+A patch of once-luscious hair lies scattered on the ground withered, having lost all of its vibrance.
+####
+15892 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It has ground its teeth to tiny shards.
+####
+15893 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Its eyeball has popped and squeezed out of the skull.
+####
+15894 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The open cracks won't be filled again.
+####
+15895 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+They don't sell bodybags here.
+####
+15896 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Pwie hid behind us, evidently feeling a bit anxious from the overly saccharine reception.
+####
+15897 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Home?
+####
+15898 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Yes, home. The place where we all came from. We each had one—and I'm sure you do, too. A place to return to, where people are waiting for you to come back.
+####
+15899 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hm! The <i>bus!</i> is our place to return to... Indeed, a <i>bus!</i> so grand and dashing, young Mephi... And within that handsome <i>bus</i>, Lord Red Gaze, a Color Fixer most illustrious... and young Charon await our return.
+####
+15900 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Hoh... How peculiar! 'Tis as hazy as though I am speaking of events a millennium ago...
+####
+15901 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Oh, that's interesting. I thought the residents of the Grand Magasin never talked about their lives before coming here.
+####
+15902 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It's true, we do have to forget many, many things to become customers of this department store. I barely remember anything about the life I had before coming here.
+####
+15903 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The only memory I have left of the outside world... is the face of someone crying. When the judge's gavel hit the stand and sentenced me to the Sisyphe Penalty, our eyes met—and I saw tears streaming down their cheeks.
+####
+15904 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ah, verily... The finality and the weight behind the gavel as it hammered the stand... could bring tears to one's eyes. I recall feeling as though my vision had darkened from the sheer shock.
+####
+15905 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Where is it that you seek to journey?
+####
+15906 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+We're trying to get to the fifth floor.
+####
+15907 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Pwie be their name, kind vendor! Fortunes both ill and good have brought them presently under our care... A bashful young child, I say.
+####
+15908 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ah, perfect... I know how to get to the fifth floor. I can share that secret with you... if you help me find my way home.
+####
+15909 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<...! She knows how we can get to the fifth floor?!>
+####
+15910 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+She didn't really say anything of much significance to us when we were helping the Noirs... She was just a sales rep at a shoe store, and that's all she was to us.
+####
+15911 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+If the different choices we've made so far will unlock the fifth floor for us... maybe we can prove Jeanne wrong and bring us to a different end.
+####
+15912 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ah, yes. Please look after them well. Oh, and if you wanted to take a look at the shoes in our store... you'd better make it quick.
+####
+15913 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+We'll probably be closing down, soon.
+####
+15914 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Why is that?
+####
+15915 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Because the Noirs'll probably evict us.
+####
+15916 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Le Rouge is in decline... our Voice is growing increasingly faint and stretched. The higher Rouges already saw this coming a long time ago.
+####
+15917 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Lost... and abandoned... all over again.
+####
+15918 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+But I don't mind, because I know how to get home.
+####
+15919 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<Tell her that we'll help.>
+####
+15920 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... We will help.
+####
+15921 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Yay... Happy, so happy...
+####
+15922 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ever heard the story about the Heartshard Slippers? A living, pulsing pair of shoes embedded with an iridescent red shard of heart.
+####
+15923 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+And I'll tell you how to get to the fifth floor.
+####
+15924 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+They say clapping its heels thrice will guide you home...
+####
+15925 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I've been trying to make one, and I have all the materials, but... I've not been able to get my hands on the heart shard.
+####
+15926 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Where can we get the heart shard...?
+####
+15927 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... I don't know. There was this bejeweled person who used to manage this floor, and they had a beautiful heart...
+####
+15928 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... But they disappeared some time ago, and haven't been seen in a while.
+####
+15929 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+They really were a giving soul... I remember how they never hesitated to share their treasures with everyone.
+####
+15930 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<A giving soul...>
+####
+15931 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... You will find them in the Furniture Hall.
+####
+15932 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Oh, really...? Then please, go find the heart shard for me.
+####
+15934 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Whoaaaaa... You guys...
+####
+15935 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+You have someone so, so... special with you.
+####
+15936 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I'm so lucky and grateful... to have a chance to meet someone like that...
+####
+15937 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Hang on a minute... that lamp—he's got way more stuff than we do!
+####
+15938 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Gimme your toenails, at least. I don't wanna fall behind.
+####
+15939 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+And give up that pull switch, too.
+####
+15940 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+N-now hold your damn horses, everyone. This pull switch didn't come from—
+####
+15941 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+But he doesn't get to finish his sentence as the Furnishings begin to pile onto each other.
+####
+15942 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The racket eventually dies down, and all movements cease. Only a pile of broken Furnishings remain.
+####
+15943 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Ooh... A glittering heart. It's still beating, too.
+####
+15944 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+With this... I can fashion the slippers that will take me home.
+####
+15945 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+And you'll also tell us how to reach the fifth floor, yes?
+####
+15946 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Mhm... I go home, and you go to the fifth floor.
+####
+15947 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Follow me.
+####
+15948 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+*tap* *tap* *tap*
+####
+15949 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Here, here.
+####
+15950 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... You hear it too, don't you?
+####
+15951 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+H-hear what...?
+####
+15952 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The whisper guiding us home. Don't you hear it? The heartbeat from the shoes—it's quickening.
+####
+15953 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Now, this spot... is where I'll clap the heels together. Three times.
+####
+15954 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+As the heels of the shoes struck each other...
+####
+15955 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+An opening appeared in the wall, leading somewhere beyond.
+####
+15956 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Art thou certain... that this truly be thy homeward road?
+####
+15957 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Mhm. This... is the Lost Child Center.
+####
+15958 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+A gathering place... for children... lost on their way home...
+####
+15959 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I'll be waiting.
+####
+15960 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I need the heart of the giving soul to go home...
+####
+15961 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Can you please let me know when you find it?
+####
+15962 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The heart is likely in the Furniture Hall on the same floor, Manager.
+####
+15963 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... It smells of flowers...
+####
+15964 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+If only we can all vanish without a trace...
+####
+15965 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+If only we can all return to the earth...
+####
+15966 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Then I'll get to see their face again... The one who wept for me.
+####
+15967 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+The violet petals will take us all back home...
+####
+15968 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<There's an <i>Abnormality</i> in here...?>
+####
+15969 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Something resembling a pair of shoes was placed neatly atop the Abnormality's remains.
+####
+15970 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+There you go, the key... to the fifth floor...
+####
+15971 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... You came here knowing that you'd die?
+####
+15972 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ah... What a sweet scent.
+####
+15973 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I will... go back to the grave... with the lost... children...
+####
+15974 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+She... has not yet informed us how to reach the fifth floor, Manager.
+####
+15975 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... She was taken that way. Deeper in.
+####
+15976 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Then we need only venture further to her aid!
+####
+15977 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... This might be dangerous for you, too.
+####
+15978 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Verily, I say, for no adventure is without peril!
+####
+15979 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<The way to the escalator is blocked.>
+####
+15980 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It would be reasonable to explore the nearby stores first.
+####
+15982 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Welcome! Come right in. Excuse the mess; we've only just opened—so we've been repainting the interior.
+####
+15983 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+As you can see, the wallpaper won't stick smoothly when too many Noirs keep moving beneath it. The finish is far from the ideal interior design, too.
+####
+15984 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Our brand is, well, brand new. Despite that, we recently completed a successful collaboration with Briand, the model on the sixth floor.
+####
+15985 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+If I can ensure this establishment opens without issues, it might become the best Handbags Hall that's ever been erected by the Rouges!
+####
+15986 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ahh... Papering the wall... what a pleasing endeavor...
+####
+15987 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Um... 'twould seem the path toward the escalator hath been blocked...
+####
+15988 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+And why should that matter? All that matters is how perfectly smooth the wallpaper will look once it's up on the walls.
+####
+15989 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+She's really absorbed in her work.
+####
+15990 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<Let's try speaking to the salesperson next to this one...>
+####
+15992 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... This one seems to be my follower.
+####
+15993 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+But of course! The instant I beheld you, all the blood vessels in my body started to thrum for no one else but you. Your presence fills me with rapture...
+####
+15994 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Every Rouge who calls themselves faithful will cherish you, worship you, and offer everything at their disposal only for you.
+####
+15996 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Honored strangers, please care for our most precious one with the utmost devotion.
+####
+15997 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+That we shall. We have even shod Young Pwie in a pair of shoes.
+####
+15998 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... I have another request. Renée often mutters to herself while staring at the wall. A little self-directed discourse is harmless, of course; every handbag designer is fated to contemplate the great dilemma of design in the marrow of their bones.
+####
+15999 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+But Renée, you see...
+####
+16000 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+She likes to press her face against the wall and mutter without end... It's simply incessant. I'd like to stop being an unwilling audience to her hair-raising antics.
+####
+16001 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+At first, I thought she was taking a bite or two out of the wall, unable to contain her hunger... but no. She's simply rubbing her face against the wall. Never stops.
+####
+16002 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Would you be so kind as to inspect what she sees in the wall... and who she's speaking to?
+####
+16003 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Once that's dealt with... I believe I can clear the path leading to the escalator.
+####
+16004 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Welcome.
+####
+16005 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<There's a voice... coming from inside the wall...>
+####
+16006 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I've been following the sunlight faithfully from the first moment it reached out to this place.
+####
+16007 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+That's why the Rouges and the Noirs are both fools for obsessing over the Golden Hide without a care for the future. The collapse of the department store was sealed... when the cracks first appeared on the walls.
+####
+16008 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+If you're going to kick me out of the shop... at least let me bury myself in this sunlit wall. Let me remain in the light forever...
+####
+16009 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... What do you say, strangers? Ought I show this thing mercy?
+####
+16010 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I will lend my ears to your judgment.
+####
+16011 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I'll bury you inside the wall. It will be... your final piece of interior work.
+####
+16012 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Thank you. I'll wait in here, basking in sunshine, until everything inevitably dries up...
+####
+16013 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+That's a no, Renée.
+####
+16014 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+I can't let a vile Néant live.
+####
+16015 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... You do that. The sunlight... never scorns those who do not follow it, anyway.
+####
+16016 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+All it wants is to wait... and to embrace.
+####
+16017 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+It's quiet. Like nothing had happened.
+####
+16018 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Please call me up if you need help finding anything. We've just opened, so our handbags collection is brand-new.
+####
+16019 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Don't hesitate to try them and see how they look on you.
+####
+16021 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Oh, well. We'll need to hire a new clerk. I suppose I shouldn't assign the next one to wallpapering...
+####
+16023 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... It's not long now, my children.
+####
+16024 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... What a tiresome little abomination.
+####
+16025 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Well, this might prove convenient. Bring me golden materials from the roaming mannequins if you wish to know the way there.
+####
+16026 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Get me enough of what I ask for, and I may tell you.
+####
+16027 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<... Let's do as he says.>
+####
+16028 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Soon, you will be born as the most precious and beloved beings in this department store...
+####
+16029 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Hello. Do you happen to know how to get to the escalator of this floor?
+####
+16030 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+... Whether or not I know, it would do you little good. Getting on an escalator only makes noise.
+####

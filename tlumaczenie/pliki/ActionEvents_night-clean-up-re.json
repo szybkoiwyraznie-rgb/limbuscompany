@@ -1,0 +1,106 @@
+{
+  "entries": {
+    "dataList[id=971108].desc": {
+      "pl": "Skorzywszy swych obowiązków, Heishou rozdają Bolusy Mao, które otrzymali od Heishou-Xianrena.\\n\\n„A wy, kim jesteście? Nie widziałem was tu wcześniej...”\\n\\n„Chyba nowo przyjęci Zające?”\\n\\n„... Przedstawcie się.”",
+      "kr_sha256": "f8725e86ff07887944262db4fe00c513d34b262d3872cf8cd0314c9e36c3f76d",
+      "en_sha256": "7d11c4535e5ea2f01da9fdb3c2df6c1aad6ec6c47e86c78c7e978513a507f4ff",
+      "origin": "ai"
+    },
+    "dataList[id=971108].name": {
+      "pl": "Rozwinięcie po wyborze Heishou",
+      "kr_sha256": "9d51627d7c4a039a0dbaa31fb097f707d7d244de62f351a4a7d1a2db336916d9",
+      "en_sha256": "6310287a4aaa12aef0baa2cb2546bb5f1ae19f98f814c5f2661c46394ca23345",
+      "origin": "ai"
+    },
+    "dataList[id=971108].options[#0].message": {
+      "pl": "Pokazujemy im Zajęczy Krok i mówimy, że jesteśmy nowi.\\n<size=75%><color=#a16a3b>Wybór odblokowany z 'Zajęczym Krokiem'</color></size>",
+      "kr_sha256": "c59588a12047e85760c50680c338943d5a596924ea00410eab43d291038e8155",
+      "en_sha256": "9bf5dc25b9ca426d2707fc630b5f9cb108ada4cb775cd524db62048dc5983617",
+      "origin": "ai"
+    },
+    "dataList[id=971108].options[#0].messageDesc": {
+      "pl": "Wybierz, by zdobyć podarunek E.G.O Rupture",
+      "kr_sha256": "f5c59265df5dc26a4fdd08bfd075b1fc966aa83364d38535fe7d33f4d4fb032c",
+      "en_sha256": "6c87a01caa273e0217f0f7aeeaff3bb784e12ce5b845027d2f4adf1d0852cabc",
+      "origin": "ai"
+    },
+    "dataList[id=971108].options[#0].result[#0]": {
+      "pl": "Gdy zobaczyli Zajęczy Krok, Heishou odmaszerowali, zostawiając Grzesznikowi Bolus Mao.",
+      "kr_sha256": "b6c5e35536a009d7eeb28d9372f4e7cc477632facb2a444db852ce6d213c7798",
+      "en_sha256": "490dfd04ea3e31109864b8c371515703611c9f92a395cc456f8acbba300cd853",
+      "origin": "ai"
+    },
+    "dataList[id=971108].options[#1].message": {
+      "pl": "Mówimy, że jesteśmy Zającym, wracającym z misji gdzie indziej.",
+      "kr_sha256": "c614191f07c1609c1b9d1622162dffa0c89a9c44e12023d2a4fad082f0be694d",
+      "en_sha256": "046c63df41b4f8399d0f866dbbb999e6d509be9b7e8126ef9abacd95994cbd37",
+      "origin": "ai"
+    },
+    "dataList[id=971108].options[#1].messageDesc": {
+      "pl": "Test z Przewagą Ochłoty i Dumy — podarunek E.G.O Rupture.",
+      "kr_sha256": "90e3d1940c8a2aab3d4711205cc14260a34d6fe6b43c46ef79f27308c47bba26",
+      "en_sha256": "00bdf249dbca5df4d844850cb966163886bdb4c81914ec4b7c8d9aa7e9206221",
+      "origin": "ai"
+    },
+    "dataList[id=971108].options[#2].message": {
+      "pl": "Mówimy, że po prostu przechodzimy obok.",
+      "kr_sha256": "f266f00f3b1fd0e1ca20d47a3a2fd9904efeeeaf8876ea7b8f038bdd6e52c88b",
+      "en_sha256": "9b5478cfbe6623a31cf73ca6518230b2e1308f07210f46ccd65839dbb9e94d48",
+      "origin": "ai"
+    },
+    "dataList[id=971108].options[#2].messageDesc": {
+      "pl": "Brak specjalnego efektu",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=971108].options[#2].result[#0]": {
+      "pl": "Mijamy Heishou z niedbalstwem i wychodzimy bez szwanku.",
+      "kr_sha256": "a2cfa0d217b2808798dd852053cf878823cd6451dc6e26f04937d7eb347f1794",
+      "en_sha256": "d4f2cae4edca682c2ca0d158ed10a83cb388d84405c07eef3ceb96f23c52f698",
+      "origin": "ai"
+    },
+    "dataList[id=971109].desc": {
+      "pl": "Widzimy grupę zauszników Middle blokującą drogę przed nami, wszystkich w tym samym stroju jak ci, których widzieliśmy nad Wielkim Jeziorem.\\n\\nProste przejście przez nich ryzykowałoby walkę.\\n\\nRozglądając się, znajdujemy samotny Boombox jakiejś odległości od nich.\\n\\nCzy to źródło wrzaskliwej muzyki grającej w tle, ilekroć ci zausznicy się zjawiają?\\n\\nMoże przeniesienie go gdzie indziej wabiłoby zauszników od drogi jego muzyką.",
+      "kr_sha256": "6615e5740c98280bc75391596132b6044312dac38e2ecb66fa41c8926afebcb4",
+      "en_sha256": "a6a21d812a3f263e69c407cf32e20bf7a7b6dc3fc2e06625d074aad4bb1ebf14",
+      "origin": "ai"
+    },
+    "dataList[id=971109].name": {
+      "pl": "Dziwnie znajomy boombox",
+      "kr_sha256": "00c6d952ee98a47366f27bc2b9e92d59e3fec02a39dddf2e076cd5e7cfcc7031",
+      "en_sha256": "5ee0a43fa2b1e9da43f88cdd28afec3d064ac57aaa18cb83e6bba63f7747b605",
+      "origin": "ai"
+    },
+    "dataList[id=971109].options[#0].message": {
+      "pl": "Bierzemy Boombox.",
+      "kr_sha256": "e7be6334d511804180e24917c8c7a15190bc647c3f37616440a16a5968ebbc39",
+      "en_sha256": "3d270010ff41b19a1c47f5f75ebf0c5311dda5ce7dfafac2ba53348a7350ed24",
+      "origin": "ai"
+    },
+    "dataList[id=971109].options[#0].messageDesc": {
+      "pl": "Test z Przewagą Ochłoty. Sukces daje podarunek E.G.O Obuchowych.",
+      "kr_sha256": "e86c8765760434969de1d0b2445dc91684408fa8d54177754827449ab4214f04",
+      "en_sha256": "72cea9a613d035f935fe7ad0fb31f8a747a16cbfceb1364fc0ad0a2049d11c27",
+      "origin": "ai"
+    },
+    "dataList[id=971109].options[#1].message": {
+      "pl": "Szukamy innej trasy.",
+      "kr_sha256": "db74d37d81461b49d177e51cae465a6d4ee6d24be56066cee87b967de2e96fb1",
+      "en_sha256": "c6dc68b2b523646cec802336c6819f98cd7ec9054b473f8870a194747bd89942",
+      "origin": "ai"
+    },
+    "dataList[id=971109].options[#1].messageDesc": {
+      "pl": "Brak specjalnego efektu",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=971109].options[#1].result[#0]": {
+      "pl": "Nie ma powodu, by ryzykować walkę, idąc tą drogą.\\n\\nCicho zmieniamy kurs i ruszamy inną ścieżką.",
+      "kr_sha256": "79140b1457df1d64e8c878be08c86a83f3db6c4ff40e7be209f4757550bc8939",
+      "en_sha256": "a585e442d0468b0129cb51c4d295bd05d521357a40ce6371dfab204aa05e14ab",
+      "origin": "ai"
+    }
+  }
+}

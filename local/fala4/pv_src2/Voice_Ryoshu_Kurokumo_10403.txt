@@ -1,0 +1,24 @@
+get|If it gets in my way… not even the shadows are safe from my blade.
+lobby_morning|I’m sharpening my sword. Nothing more meaningful to start the day with.
+lobby_noon|I’m cleaning my sword. Nothing more appropriate to pass the noon with.
+lobby_night|I’m polishing my sword. Nothing more worthy to end the day with.
+smalltalk1|I like to act alone. Others only hinder me. Ah, there is one exception.
+smalltalk2|It’s best not to speak needless words. Some might take it as an invitation to fight.
+smalltalk3|Rodya is the only one I can get along with. She’s someone I can cross swords with, you dig?
+smalltalk4|Too many people are on this bus. A quarter of what we have now would suffice. What do you think?
+smalltalk5|If it’s to pursue a higher artistic caliber… I’m willing to accept this favor.
+neglect|Hey, did you seriously vanish without a word? Some bold clock you are.
+formation|My sword’s ready.
+battleentry|Wanna see what I can express with a sharp blade?
+battle_select|You’re not picking a fight, are you?
+battle_endcommand|Just don’t get in the way.
+battle_break|Tch!
+battle_enemy_break|Was the edge dull?
+battle_kill|Was sharpened pretty nicely.
+battle_allydead|One less source of noise for a while.
+choice_success_p|Came to an agreement.
+choice_fail_n|It was too bothersome.
+battle_clear|Behold, idiots. This is how you use a sword.
+battle_clear_ex|I believe I’ve seen a satisfying amount of blood.
+battle_defeat|I’d have dealt with this in seconds if I did it myself.
+gacksung|I’ll show you the ultimate swordsmanship.

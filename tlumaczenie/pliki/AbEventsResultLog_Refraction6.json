@@ -1,0 +1,184 @@
+{
+  "entries": {
+    "dataList[id=955101_1_1].content": {
+      "pl": "[Wszyscy wrogowie i sojusznicy zyskują następujące pozytywne efekty na tę Sekcję]",
+      "kr_sha256": "810e155a551ea4089dd80ca66c34c93931edec4300f83817ed7943cb8f05d0cd",
+      "en_sha256": "86bc25a88af5661588d28989eed98b3bbaa2850add813f9f6783a58074e4e35a",
+      "origin": "ai"
+    },
+    "dataList[id=955101_1_2].content": {
+      "pl": "- Zyskuje +50% maks. PŻ (maks. 200; z pominięciem Peccatula Invidiae)",
+      "kr_sha256": "5e5a1df1701a994558d091084e1cff9c75e59d3997ff4c5ad4c10d260143d1cf",
+      "en_sha256": "d9d70ab5b1b5fe8a94e170c494ea7c4a66464f197683bcba953ea6769fcb4048",
+      "origin": "ai"
+    },
+    "dataList[id=955101_1_3].content": {
+      "pl": "- Przy trafieniu Niezniszczalnymi Monetami otrzymuje obrażenia -20%",
+      "kr_sha256": "6be40749090f7a4dabaea6c9e5f71aa13b4ec149345e207db97a574c8b887fe1",
+      "en_sha256": "243cce0634512e9581fa760072214419f469a29e4b47d1aa090255e21a0c62c8",
+      "origin": "ai"
+    },
+    "dataList[id=955101_2_1].content": {
+      "pl": "[Wszyscy wrogowie i sojusznicy zyskują następujące pozytywne efekty na tę Sekcję]",
+      "kr_sha256": "810e155a551ea4089dd80ca66c34c93931edec4300f83817ed7943cb8f05d0cd",
+      "en_sha256": "86bc25a88af5661588d28989eed98b3bbaa2850add813f9f6783a58074e4e35a",
+      "origin": "ai"
+    },
+    "dataList[id=955101_2_2].content": {
+      "pl": "- Zyskuje 1 ładunek losowego efektu, wybranego spośród Wzrostu Obrażeń Cięcia, Wzrostu Obrażeń Kłucia i Wzrostu Obrażeń Uderzenia. Przy użyciu Umiejętności E.G.O danego typu ataku zadaje obrażenia +50%",
+      "kr_sha256": "c761b8ff1d893f57b01076d322ad73cd68b41616c219156d88c5cbc66c3353e2",
+      "en_sha256": "07c9fc29117a50e58cc75da9588c3d4a4bb78788e702d4e99c4d93d5f54693ad",
+      "origin": "ai"
+    },
+    "dataList[id=955101_2_3].content": {
+      "pl": "- Trafiając Niezniszczalnymi Monetami zadaje obrażenia +20%",
+      "kr_sha256": "26b62374a938554456f37050783910a165e18c291a8a05084e532f5cc71d0128",
+      "en_sha256": "e4f984578c053a57b5e791ecafc8a710ee2c1e2a8900137768874e176c8ff151",
+      "origin": "ai"
+    },
+    "dataList[id=955601_1_1].content": {
+      "pl": "[Wszyscy wrogowie i sojusznicy zyskują następujące pozytywne efekty na tę Sekcję]",
+      "kr_sha256": "810e155a551ea4089dd80ca66c34c93931edec4300f83817ed7943cb8f05d0cd",
+      "en_sha256": "86bc25a88af5661588d28989eed98b3bbaa2850add813f9f6783a58074e4e35a",
+      "origin": "ai"
+    },
+    "dataList[id=955601_1_2].content": {
+      "pl": "- Zyskuje +50% maks. PŻ (maks. 200; z pominięciem Peccatula Invidiae)",
+      "kr_sha256": "5e5a1df1701a994558d091084e1cff9c75e59d3997ff4c5ad4c10d260143d1cf",
+      "en_sha256": "d9d70ab5b1b5fe8a94e170c494ea7c4a66464f197683bcba953ea6769fcb4048",
+      "origin": "ai"
+    },
+    "dataList[id=955601_1_3].content": {
+      "pl": "- Usuwa pierwszy próg Oszołomienia",
+      "kr_sha256": "4127bf85787c6102cd0a6ab501a13393ad28636a3049530928b76cae974cc627",
+      "en_sha256": "57bcfa9b1ea5b9ac5a59822932e553caa3e4a9be1e4a53d421e779736d6c7c8b",
+      "origin": "ai"
+    },
+    "dataList[id=955601_2_1].content": {
+      "pl": "[Wszyscy wrogowie i sojusznicy zyskują następujące pozytywne efekty na tę Sekcję]",
+      "kr_sha256": "810e155a551ea4089dd80ca66c34c93931edec4300f83817ed7943cb8f05d0cd",
+      "en_sha256": "86bc25a88af5661588d28989eed98b3bbaa2850add813f9f6783a58074e4e35a",
+      "origin": "ai"
+    },
+    "dataList[id=955601_2_2].content": {
+      "pl": "- Na początek tury za każdego sojusznika tej samej frakcji na polu walki (wliczając siebie) zyskuje 1 Wzrost Poziomu Ataku (maks. 4)",
+      "kr_sha256": "515e2b8cf0455687e3dd132d27774161e69a06433001a19e938e9698e133484b",
+      "en_sha256": "ea9fdb2eeb7a9f35a3200b8bf5a01e95887d52397b5ea1c979af9ebafdbf4167",
+      "origin": "ai"
+    },
+    "dataList[id=956401_1].content": {
+      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywnego \"Past\":\\n\"Gdy zostaje trafiona przez Grzesznika, Butterfly of Entangled Lives nakłada na tego Grzesznika Poparzenie i Licznik Poparzenia\"",
+      "kr_sha256": "d57cde3e53f8921c1933bb58b00a72945ae0cd50668f94c76447d06e9b9190bf",
+      "en_sha256": "469c3c8881dd35e7246d10cc3fc7e116956c29cbc1a46a733ec7289af4f96705",
+      "origin": "ai"
+    },
+    "dataList[id=956401_2].content": {
+      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywnego \"Past\":\\n\"Umiejętność 'Kalpāgni', ekskluzywna dla stanu 'In the Past' Butterfly of Entangled Lives, zyskuje Moc Końcową, a jej ostatnia Moneta zadaje obrażenia Poczytalności przy trafieniu\"",
+      "kr_sha256": "769745a7359cf31ac6023a49703400cd48e61c6ce2f344b273bf6b7332df29d1",
+      "en_sha256": "7af72cfdf162b9efdb08d2e8664433dc5fdeb7acefff4ccb0d9cd3113350e8b6",
+      "origin": "ai"
+    },
+    "dataList[id=956401_3].content": {
+      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje trzeci efekt Pasywnego \"Past\":\\n\"Butterfly of Entangled Lives nakłada Spadek Wydajności Leczenia PŻ i Kruchość Gniewu na Grzeszników posiadających dostateczną ilość Poparzenia\"",
+      "kr_sha256": "1ce539a218df994ce84dec54ffd8ca5230866ac8960e5079a42c177a3f9ecae0",
+      "en_sha256": "16f2721084e8a18133010dad9237e586a6e6d8e88a56c8a3c0f7cbb35fc9a5a0",
+      "origin": "ai"
+    },
+    "dataList[id=956501_1].content": {
+      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywnego \"Present\":\\n\"Gdy Butterfly of Entangled Lives trafia krytycznie, nie traci Licznika Oddechu; na początku tury zyskuje dużą ilość Mocy i Licznika Oddechu\"",
+      "kr_sha256": "f11558875b954f31eb224ed4f6ec5052afc8849817ee265ffbb9a3b76061a355",
+      "en_sha256": "7b43d49fb7f5d2cbba35c89f6721402b44e389dd87c0f37c1d195b954874647a",
+      "origin": "ai"
+    },
+    "dataList[id=956501_2].content": {
+      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywnego \"Present\":\\n\"Umiejętność 'Smite the Wicked', ekskluzywna dla stanu 'In the Present' Butterfly of Entangled Lives, zyskuje Moc Końcową, a jej ostatnia Moneta podnosi próg Oszołomienia przy trafieniu\"",
+      "kr_sha256": "7b3d50aeda18f96d0b62382182d1bd1ec436ce0fb25096af75179e24e9601570",
+      "en_sha256": "4010d08fd2edaa4009f8371469379f309eb5a8cdddc66f851da54ccd74bdc37b",
+      "origin": "ai"
+    },
+    "dataList[id=956501_3].content": {
+      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje trzeci efekt Pasywnego \"Present\":\\n\"Butterfly of Entangled Lives zadaje większe obrażenia przy trafieniu krytycznym w zależności od swojej Mocy i Licznika Oddechu\"",
+      "kr_sha256": "d01cab9e63f5b61fa281461ad8a7912bd47a8fc38228083f75873552542e7ff5",
+      "en_sha256": "59712913e85fd90255c880b14143df9b3ce8b7ca326450b688c2f727f5cbb6c7",
+      "origin": "ai"
+    },
+    "dataList[id=956601_1].content": {
+      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywnego \"Future\":\\n\"Początek tury: Grzesznicy zyskują Licznik Krwawienia\"",
+      "kr_sha256": "b5404955108e82f887274c412ac2d058a9ab23414e454f4c7907227cbcfc8298",
+      "en_sha256": "1ce2e223f58d7a07c3b13330224d784e4ab6a0740c713a4d44433297dc41b99c",
+      "origin": "ai"
+    },
+    "dataList[id=956601_2].content": {
+      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywnego \"Future\":\\n\"Umiejętność 'Bloodflower', ekskluzywna dla stanu 'In the Future' Butterfly of Entangled Lives, zyskuje Moc Końcową; przy trafieniu jej ostatnia Moneta przywraca jej PŻ\"",
+      "kr_sha256": "32050e36db3b859cac619c5a1a9c74be463261c94d0c093a4925d48454847bdf",
+      "en_sha256": "e22d1be3efc90293e54f5c994806f71b376c52449eda6119de2c436df57a66dc",
+      "origin": "ai"
+    },
+    "dataList[id=956601_3].content": {
+      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje trzeci efekt Pasywnego \"Future\":\\n\"Butterfly of Entangled Lives przywraca PŻ za każdym razem, gdy Krwawienie zostaje aktywowane na niej lub Grzesznikach\"",
+      "kr_sha256": "845c019b6b0c87d236725f7c820010efeb269789214c16a3b52c8f9d171c7699",
+      "en_sha256": "10d3b6aeff249a9dd6b1492a89eb78a5967dcd135985a8738c05b21dd05d964a",
+      "origin": "ai"
+    },
+    "dataList[id=956701_1_1].content": {
+      "pl": "[Wszyscy sojusznicy zyskują następujące pozytywne efekty na tę Sekcję]",
+      "kr_sha256": "6fcd153919dbae44b37da9aecd4b64806900136605a72727a37145e634f091d5",
+      "en_sha256": "87d912863f1d0fa4da66d52ac17af5ca01a6f16a67c2a622431e71760b245ae1",
+      "origin": "ai"
+    },
+    "dataList[id=956701_1_2].content": {
+      "pl": "- Zyskuje +50% maks. PŻ (maks. 200; z pominięciem Peccatula Invidiae)",
+      "kr_sha256": "5e5a1df1701a994558d091084e1cff9c75e59d3997ff4c5ad4c10d260143d1cf",
+      "en_sha256": "d9d70ab5b1b5fe8a94e170c494ea7c4a66464f197683bcba953ea6769fcb4048",
+      "origin": "ai"
+    },
+    "dataList[id=956701_1_3].content": {
+      "pl": "- Usuwa pierwszy próg Oszołomienia",
+      "kr_sha256": "4127bf85787c6102cd0a6ab501a13393ad28636a3049530928b76cae974cc627",
+      "en_sha256": "57bcfa9b1ea5b9ac5a59822932e553caa3e4a9be1e4a53d421e779736d6c7c8b",
+      "origin": "ai"
+    },
+    "dataList[id=956701_1_4].content": {
+      "pl": "- Koniec tury: 4 sojuszników z najniższą Poczytalnością odzyskuje 4 Poczytalności (raz na turę; bez jednostek pod efektami blokującymi odzyskiwanie Poczytalności)",
+      "kr_sha256": "efbea4ff636a1e969f5974accbc7e8ac71170e4efbf9b9dda7da051bb0929de3",
+      "en_sha256": "7e8321aa17a44a23dfec6d6b2c2eb291e33504e391abd58fa225e7f0b30f25f2",
+      "origin": "ai"
+    },
+    "dataList[id=956701_2_1].content": {
+      "pl": "[Wszyscy sojusznicy zyskują następujące pozytywne efekty na tę Sekcję]",
+      "kr_sha256": "6fcd153919dbae44b37da9aecd4b64806900136605a72727a37145e634f091d5",
+      "en_sha256": "87d912863f1d0fa4da66d52ac17af5ca01a6f16a67c2a622431e71760b245ae1",
+      "origin": "ai"
+    },
+    "dataList[id=956701_2_2].content": {
+      "pl": "- Początek tury: Zyskuje 1 Wzrost Poziomu Ataku za każdego pokonanego w tym Spotkaniu sojusznika (maks. 6)",
+      "kr_sha256": "06745dfc1c4f40cd011bdfbbfa0d72da77a7cb2c715f21121efa966dcc10dc68",
+      "en_sha256": "6de8a7e61ddeb8fc6d6a5689c5fe93ae65bd9266ab6945d94ca8444a032e1183",
+      "origin": "ai"
+    },
+    "dataList[id=956701_2_3].content": {
+      "pl": "- Początek bitwy: Przy Pełnym Rezonansie Umiejętności wchodzące w skład łańcucha Pełnego Rezonansu zadają obrażenia +20%",
+      "kr_sha256": "5afae88be4405b1e65389315522d9fb955bebfab608327daaa0315e9a934e1ac",
+      "en_sha256": "8a01bc6f7c239c60fda07424d4f35365825a00f0d8a33b01d67d8fb61cd16691",
+      "origin": "ai"
+    },
+    "dataList[id=956801_1_1].content": {
+      "pl": "<color=#ebcaa2>Wszyscy sojusznicy w pełni odzyskują PŻ i Poczytalność</color>",
+      "kr_sha256": "ac05cc586373020c65e240d8420bf7f1b8d4883459fd795786763e29135a5f58",
+      "en_sha256": "2a1155c307aefe30277bc4c88ab27bf74179c6e2536675285d05ccff821db841",
+      "origin": "ai"
+    },
+    "dataList[id=956801_2_1].content": {
+      "pl": "Na czas tego Spotkania <color=#ebcaa2>wszyscy sojusznicy</color> zyskują {0}",
+      "kr_sha256": "7f26e5b314ce6893d4687638c1faa533e55d221699f232408675f073595de9cb",
+      "en_sha256": "a41302d6fb8b222be19f7b788a3ad98ad02949dc43ea7f3cc57784095d5a18ba",
+      "origin": "ai"
+    },
+    "dataList[id=956801_3_1].content": {
+      "pl": "Zyskaj {0} zasobu E.G.O dla wszystkich atrybutów",
+      "kr_sha256": "460027850296918e28daa00c2ac0f0a5419a51943145a3bf7e4c7fdffd03a91d",
+      "en_sha256": "9b20f8de92831a770f2943773adeb9105f0addddcb791d4e4d1842e6a83bc1c6",
+      "origin": "ai"
+    }
+  }
+}

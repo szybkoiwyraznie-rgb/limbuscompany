@@ -1,0 +1,268 @@
+{
+  "entries": {
+    "dataList[id=battle_break_10206_1].desc": {
+      "pl": "Przełamanie",
+      "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
+      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
+    },
+    "dataList[id=battle_break_10206_1].dlg": {
+      "pl": "Ach…",
+      "kr_sha256": "a146d5d856831953da0688760cfdfe5c57d9d1deda605e8b5a7f2b81ef5aaf81",
+      "en_sha256": "233ea8b2f1c80a37e171d1bd41c426a862bd109f30610be7228c204f10e77c66",
+      "origin": "ai"
+    },
+    "dataList[id=battle_clear_10206_1].desc": {
+      "pl": "Zwycięstwo",
+      "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
+      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10206_1].dlg": {
+      "pl": "Misja zakończona sukcesem. Ah, a teraz muszę wyruszyć na moją zmianę w bufecie. Więc, jeśli pozwolisz…",
+      "kr_sha256": "963a14588934837bf1e33929b04e2cbbb1052d59a6f9bd7528d51b15224da2ea",
+      "en_sha256": "62f3b2dd460886b2ed08a99fee056fe015acd8e5415c3f67c0b496361e44495c",
+      "origin": "ai"
+    },
+    "dataList[id=battle_clear_ex_10206_1].desc": {
+      "pl": "Zwycięstwo EX CLEAR",
+      "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
+      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
+    },
+    "dataList[id=battle_clear_ex_10206_1].dlg": {
+      "pl": "Herbatę z mlekiem, proszę. Nalaną, nie wymieszaną. Istotnie, herbata smakuje lepiej, gdy jest ci podana, niż gdy sam ją serwujesz.",
+      "kr_sha256": "2aa80f71e29afb350dd10623cf52bc002de240e093339c420280b0e21813da2a",
+      "en_sha256": "35b6da2bcc7711d7c4745e2d1a201da51cb7ac46a1e70c0ed9e87a1153711a8b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_dead_10206_1].desc": {
+      "pl": "Własna śmierć",
+      "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
+      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_10206_1].dlg": {
+      "pl": "Haah... Ale... nie ma nikogo... kto by mnie zastąpił na następnej zmianie...",
+      "kr_sha256": "5c5ed5badf0f21764f1accae3a56f312f6a182a20290a2f0947f31c0bbb902c7",
+      "en_sha256": "1ce46bec2435397ae14e5eaadb7f5e5bcbc24fbf7554e1221ed56eced968d949",
+      "origin": "ai"
+    },
+    "dataList[id=battle_defeat_10206_1].desc": {
+      "pl": "Porażka",
+      "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
+      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
+    },
+    "dataList[id=battle_defeat_10206_1].dlg": {
+      "pl": "To było… nieoczekiwane. Musimy wypić za mało herbaty. Odczyńmy się na chwilę na herbatę przed następną próbą.",
+      "kr_sha256": "60054450b6d924c401d5af2fbcc6020e5589074f46f3ee0dab38785a042e517c",
+      "en_sha256": "3a2a83a6ddff5def6d353ac7ac94b37d0ebaac3418d5fba8dc28d37adda9d650",
+      "origin": "ai"
+    },
+    "dataList[id=battle_endcommand_10206_1].desc": {
+      "pl": "Rozpoczęcie ataku",
+      "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
+      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10206_1].dlg": {
+      "pl": "Nieskazitelnie.",
+      "kr_sha256": "3953f07c932830a1bc2cb052508f2ace6e2bd4250744a554cd9c28443036a87f",
+      "en_sha256": "0526ee921cfde4eac2d517784f9084924803e52e7750952a51385dc1f809d9bb",
+      "origin": "ai"
+    },
+    "dataList[id=battle_enemy_break_10206_1].desc": {
+      "pl": "Przełamanie wroga",
+      "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
+      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
+    },
+    "dataList[id=battle_enemy_break_10206_1].dlg": {
+      "pl": "Jak rozsypane listki herbaty.",
+      "kr_sha256": "92b22f3b1a23bdebf8eb4befc778bccd9191f4fba3b1eb64ae00d0a09f5846ff",
+      "en_sha256": "e7157270b0c46d41a00dec910bbc41e96071f81fb5bce21e9719b8a8852d647d",
+      "origin": "ai"
+    },
+    "dataList[id=battle_kill_10206_1].desc": {
+      "pl": "Pokonanie wroga",
+      "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
+      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10206_1].dlg": {
+      "pl": "Nie ma już informacji do zdobycia.",
+      "kr_sha256": "e571c398a25cc5e4ed7f807ba52c2a1a050f53e4a4c36dba82162daa11479c48",
+      "en_sha256": "5a590cc5dc8c066a7139e3f4657fd59ab83bc177b24599fea492b67d73ec7629",
+      "origin": "ai"
+    },
+    "dataList[id=battle_select_10206_1].desc": {
+      "pl": "Wybór w walce",
+      "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
+      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
+    },
+    "dataList[id=battle_select_10206_1].dlg": {
+      "pl": "Zanim herbata ostygnie.",
+      "kr_sha256": "73dacb70a6a67cf857509118541b9e5cdcee809cb7bb4712043b5f37143354fe",
+      "en_sha256": "6cbaa4c163e3de1994cd8f5eaa8b640e6ebb88e2fc68c44c59f6a45104adbcd6",
+      "origin": "ai"
+    },
+    "dataList[id=battleentry_10206_1].desc": {
+      "pl": "Wejście na etap",
+      "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
+      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10206_1].dlg": {
+      "pl": "Spotkam się z tobą na polu akcji.",
+      "kr_sha256": "2c53d79163ee5d53ca37c473479840b76efdc03b276d820db313e62a6d93b5ee",
+      "en_sha256": "c9b71c44541f38aa43fe0f2bfe653bb7eee7661be2c9f0ad4c1f4c9b422e7c84",
+      "origin": "ai"
+    },
+    "dataList[id=choice_fail_n_10206_1].desc": {
+      "pl": "Nieudana próba",
+      "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
+      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
+    },
+    "dataList[id=choice_fail_n_10206_1].dlg": {
+      "pl": "…Powinnam była obserwować staranniej.",
+      "kr_sha256": "a10fb73330c181c43d3ba483b8e5d71f23065256bd68f8049f34a06bf6ad7000",
+      "en_sha256": "131203fe0185c5f92626a4b223e6f999e316276eac45c4051239ded664fea368",
+      "origin": "ai"
+    },
+    "dataList[id=choice_success_p_10206_2].desc": {
+      "pl": "Udana próba",
+      "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
+      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10206_2].dlg": {
+      "pl": "Owoc skrupulatnej obserwacji.",
+      "kr_sha256": "0b0b202657396dc7e0b005fb378f2afd76807ebcaef2536c1923d4a5bf934513",
+      "en_sha256": "6c97cef79298e07e2458dea9f5a74827e913a3391fcd7e4d92390f9426475148",
+      "origin": "ai"
+    },
+    "dataList[id=formation_10206_1].desc": {
+      "pl": "Wybór do składu",
+      "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
+      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
+    },
+    "dataList[id=formation_10206_1].dlg": {
+      "pl": "Pilne zamówienie, prawda?",
+      "kr_sha256": "e2036414db3bd239198ae9f43615bf5961915446a8dadc7f7e700019e50b986d",
+      "en_sha256": "ac5d37fd17bb93c9725ea47779d125420ef40b8b32684cd8cf4f51dd76d26137",
+      "origin": "ai"
+    },
+    "dataList[id=gacksung_10206_1].desc": {
+      "pl": "Synchronizacja",
+      "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
+      "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10206_1].dlg": {
+      "pl": "Tak, oczywiście. Możesz przywołać mnie w każdej chwili, gdy zajdzie potrzeba. Chyba że to pora herbaty, rzecz jasna.",
+      "kr_sha256": "1bd9b96616d5c08d187a5447e69bf8c94f66f31dc3d039bc89afc52b5827e2cc",
+      "en_sha256": "2ce59ef717c46517f470eb98b00a86de92243a85ff4b1636d01fad89d177245d",
+      "origin": "ai"
+    },
+    "dataList[id=get_10206_1].desc": {
+      "pl": "Pozyskanie Tożsamości",
+      "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
+      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
+    },
+    "dataList[id=get_10206_1].dlg": {
+      "pl": "Witamy. Przyjmę tu zamówienie.",
+      "kr_sha256": "d454339c675ac1f97eda46eeaa943d8f6eaed684bbb0c54daeef70473cbe02e6",
+      "en_sha256": "9450593ef1a9d9ff7d3f879f779702e636080a9a5cc5ac0a57022f666f93b6cc",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_morning_10206_1].desc": {
+      "pl": "Poranne powitanie",
+      "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
+      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10206_1].dlg": {
+      "pl": "Ta bufetowa nieustannie tętni ruchem, lecz teraz trwa jej największe oblężenie. Całkiem zrozumiałe — przeżyć dzień bez filiżanki herbaty to potykać się przez niego z umysłem na wpół rozbudzonym.",
+      "kr_sha256": "7502cbeb792fce70c792ed3af6d4919dab9c700b94456fb86ef264b88a91d5e1",
+      "en_sha256": "fb178d42b7e7115492cd7a175603ed991232e3280c04cf6d8590c77b373ab349",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_night_10206_1].desc": {
+      "pl": "Wieczorne powitanie",
+      "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
+      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
+    },
+    "dataList[id=lobby_night_10206_1].dlg": {
+      "pl": "Przyjmujemy zamówienia do późnych godzin — dla kolegów na nocnych zmianach czy nadgodzinach. Jeśli masz dziś wolne, czy mogę zaparzyć ci porządną herbatę z nutą sherry lub brandy?",
+      "kr_sha256": "c3a9dd19f158a1850ad589dd1bf1a38a2622a6ab931fb552b5a84a1abfd9063e",
+      "en_sha256": "b84443346c517c0e4d186307bd056cf8cfb88eabd581266944ebde9f3a2a113f",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_noon_10206_1].desc": {
+      "pl": "Popołudniowe powitanie",
+      "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
+      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10206_1].dlg": {
+      "pl": "Wyznaczenie pory na szybkie drugie śniadanie albo pięciogodzinną herbatę to mądry wybór Kierownika, skoro wiadomo, że poprawia sprawność pracy. Przyjmę tu zamówienie.",
+      "kr_sha256": "67ca221d35c2278218cdfd94d9f07d0f141c2e729a252bade107570a9421be03",
+      "en_sha256": "0cf80a98a75d2961c79eb17ecaa32ab6f8f9e39dddc92a5833f2eb8be3f65eb0",
+      "origin": "ai"
+    },
+    "dataList[id=neglect_10206_1].desc": {
+      "pl": "Bezczynność",
+      "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
+      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
+    },
+    "dataList[id=neglect_10206_1].dlg": {
+      "pl": "Przeparzenie herbaty to dopuszczenie do głosu smaków nieczystych. Proszę tego się wystrzegać.",
+      "kr_sha256": "5ef62e53386501715372825b611421863de1eb6255f491713f0ef7c25b2059fe",
+      "en_sha256": "5dddc0b992b8ea55a96a8add5afc097a8d242ec4e4ee8d959f49dce72387aad7",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10206_1].desc": {
+      "pl": "Rozmowa 1",
+      "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
+      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10206_1].dlg": {
+      "pl": "Ta bufetowa to prowadzony przez pracowników lokal, założony przez członków Stowarzyszenia Seven, którzy kochają herbatę ponad wszystko na świecie. Zmiany są całkowicie ochotnicze, a w wolnych chwilach wracamy do naszych zwykłych obowiązków. A, i oczywiście cały zysk idzie na zakupy lepszych gatunkowo liści herbaty i imbryków.",
+      "kr_sha256": "a90850c98f45766d6fe23e24a59f3d4c56a166a691baf43026ad8453af371fca",
+      "en_sha256": "6971f137ee7f4618ab19d94a96f7b1efd4dd500ca6e89d7cac76509517845ee4",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10206_2].desc": {
+      "pl": "Rozmowa 2",
+      "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
+      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
+    },
+    "dataList[id=smalltalk_10206_2].dlg": {
+      "pl": "MLEKO!...powinno już być w filiżance, zanim naleje się herbatę. Tak brzmi nasz… polecany sposób.",
+      "kr_sha256": "85d1df99c3c1d6bfb78c9d8efc69de8bbf2ea7ab39917ba526677bf04e1a8fb1",
+      "en_sha256": "4b575687b68feca7731022e712c69382627f734eab7b8f41df4eed1aef5bc4e2",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10206_3].desc": {
+      "pl": "Rozmowa 3",
+      "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
+      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10206_3].dlg": {
+      "pl": "Chciałbyś… lodu? Wybacz, ale ten lokal nie serwuje herbaty 'mrożonej'. Jeśli to niema kłopotu, czy mogę poświęcić chwilę twego czasu, by wyłożyć, czemu czarna herbata musi być delektowana w wysokich temperaturach?",
+      "kr_sha256": "ab13bf4a794f310f5de28f221c29217b31eb4f3e9b0ad06ebbe74a80545b4659",
+      "en_sha256": "3b8445c4f7d6dd3eda8ba732ddff9923e6eb8b33f613d5bd97448a2b08b3aa73",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10206_4].desc": {
+      "pl": "Rozmowa po synchronizacji 1",
+      "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
+      "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
+    },
+    "dataList[id=smalltalk_10206_4].dlg": {
+      "pl": "Ah, jestem zajęta w obecnej chwili. Choć zawsze cieszą mnie nasze dysputy herbaciane, muszą poczekać.",
+      "kr_sha256": "d31b9579b1ece3b92d42d644aabd31fb3fcd1eecdb2135deea1ae21f4dd31e90",
+      "en_sha256": "38c494beed5eb9590131a2f4dd647f513c9efb96f5ed6d9d575deb6652067f72",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10206_5].desc": {
+      "pl": "Rozmowa po synchronizacji 2",
+      "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
+      "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10206_5].dlg": {
+      "pl": "Precyzyjna etyka pracy i talent do zaparzania herbaty smaku dokładnego i czystego. Faust uważa to za swoje dwa nadrzędne cele.",
+      "kr_sha256": "09e6ff14198a4fa385fa0c4c52d2d7aefcafaf0c63e99b4395bfe11fa8163ed7",
+      "en_sha256": "9f355ccda9ed17b14394716c5b126b6edbb305f16453f93c8ce76630a7f537fc",
+      "origin": "ai"
+    }
+  }
+}

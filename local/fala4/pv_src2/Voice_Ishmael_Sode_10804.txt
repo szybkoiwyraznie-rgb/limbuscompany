@@ -1,0 +1,24 @@
+get|Ishmael speaking. Is there anything I can help you with?
+lobby_morning|Ah, I was… doing my morning routine. I need to warm up my body for what’s to come.
+lobby_noon|I make sure to have a balanced diet at all times. True professionals are not picky eaters.
+lobby_night|Did you have an untroubled day, Manager? It looks like I can finally rest.
+smalltalk1|I know better than anyone about efficient mission planning and reconnaissance.
+smalltalk2|One of the key qualities a manager must possess is the ability to utilize the ace members of their team.
+smalltalk3|When carrying out missions, there’s nothing worse than charging in without a thought—like a certain someone. You need to anticipate every variable.
+smalltalk4|I know—I know I can be obsessive about preplanning at times. In my defense, however, you should be well aware that even a small mistake can lead to discordance and consequently a total wipeout.
+smalltalk5|Occasionally… your capabilities reassure me, Manager. But at the same time, it leaves me with this empty feeling. Thinking about my old teammates—they couldn’t even be given a proper burial…
+neglect|Sigh… Have you gone off to clean up after the others again?
+formation|Mission confirmed, now on stand-by.
+battleentry|Preparations are complete. Awaiting orders.
+battle_select|…Wilco.
+battle_endcommand|Engaging the target.
+battle_break|Ah!
+battle_enemy_break|Target incapacitated.
+battle_kill|Target neutralization confirmed.
+battle_allydead|…Medic, don’t we have a medical team?
+choice_success_p|Ahem, reporting in that we’re all clear.
+choice_fail_n|Mission status… failure.
+battle_clear|Mission complete. Returning to base per procedure. Out.
+battle_clear_ex|This could earn me a medal… Ah, disregard this transmission! Mission complete. I-Ishmael, out!
+battle_defeat|My methodology was flawless. If you’re looking for a reason we failed, kindly search elsewhere.
+gacksung|A promotion? Yes, I was aware of it. …I do suppose I owe you some thanks.

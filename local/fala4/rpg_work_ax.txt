@@ -1,0 +1,45 @@
+19391 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ffe066>A fun little thought exercise, isn't it? Try letting go for a moment. I'm dying to see what happens.</color>
+####
+19392 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#cf0000>Look straight ahead, Meursault.</color>
+####
+19393 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#cf0000>Keep that chin up. Feet flat against the ground.</color>
+####
+19394 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#cf0000>Don't let them see your suffering and nail it in their head as suffering.</color>
+####
+19395 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#7d7d7d>This... is the punishment bestowed upon you, O Sinful One.</color>
+####
+19396 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#7d7d7d>Do not dare wish for it to end.</color>
+####
+19397 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ebcaa2>The dregs of every floor you've passed through are mixed together here.</color>
+####
+19398 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ebcaa2>Look closely. You'll find whole heaps of eyeballs embedded in it.</color>
+####
+19399 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ebcaa2>Some have spent their entire lives collecting those.</color>
+####
+19400 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#cf0000>There must be tapes of my voice somewhere there, too.</color>
+####
+19401 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#cf0000>Every day, I went to work and read them that manual, word for word, top of the sheet to the bottom.</color>
+####
+19402 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#cf0000>That was my role. Whether I agreed with the words was irrelevant. The longings of the Grand Magasin's denizens, their pain, their delight... all of it was raw material for Canned Experiences.</color>
+####
+19403 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ffe066>Shall I tell you how much farther to the top?</color>
+####
+19404 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ffe066>You want to know, don't you? It's eating you alive, isn't it?</color>
+####
+19405 | RPGSystem/rpg-loc-narration-floor-5-c2.json
+<color=#ffe066>You might be past the halfway point. Or... Hey, maybe you're just a few steps from the summit? Or, if not... Pfft! Perhaps you've barely left the starting line? Who knows?</color>
+####

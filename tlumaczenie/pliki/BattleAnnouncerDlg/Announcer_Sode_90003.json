@@ -1,0 +1,94 @@
+{
+  "entries": {
+    "dataList[id=announcer_9SV-SA1_90003_10].dlg": {
+      "pl": "Pani Alyssa... Co pani teraz robi...!?",
+      "kr_sha256": "57a8707ab82483c9f6e8e12276262bc57d2653fc1cbfa251487b437578470ba8",
+      "en_sha256": "2ea0bb1714d82f96abee7ba2fb8e72302107108a32fbe517f92dc936c8509cea",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_9SV-SA1_90003_11].dlg": {
+      "pl": "Potwierdzono stan nagły poziomu B2! Proszę wstrzyknąć rannym ampulkę K Corp. zgodnie z protokołem.",
+      "kr_sha256": "c5987af7069e787bd19a25628ef43895034e240fbc02a32b96222cca7ce9b66c",
+      "en_sha256": "7f37a1695d056efbb291950f80043cdb1f41a2455d1110cbc53d03cd27aa482e",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_9SV-SA1_90003_12].dlg": {
+      "pl": "Co to w ogóle... parametry bojowe Sinclaira...!",
+      "kr_sha256": "ea57e5afa756026b43f8c7077a460e86f5032d477f0e89e4c7850c2b40e37eca",
+      "en_sha256": "6398a4f8f5f82d6b7ca8fdafcbc33e7c42c070ab0d5f8bd1fde44d765312d4db",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_9SV-SA1_90003_13].dlg": {
+      "pl": "Oni... oni nie podołają takiej sile z dwóch wrogów naraz...! J-jest jakiś sposób, by to przeciąć...!",
+      "kr_sha256": "7521b94a50eaf6d402e94a346fc951a7ada9e763ed8b98394ed4cdcae6a505c0",
+      "en_sha256": "77f94f0d4868f16f2f341734f7f46f97707fd32ac8cb9eb628f1bf22ef438c77",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_9SV-SA1_90003_14].dlg": {
+      "pl": "Wyrżnął ich wszystkich jednym ciosem...",
+      "kr_sha256": "0e8ef7866fe3783b44c24045b29fea364076f59488a2a8dd21bb00b6a39ea250",
+      "en_sha256": "eefcbc3c25183a497adf512c16a839eb9a63c0ffecf983be3dac51d13ed4bf90",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_9SV-SA1_90003_15].dlg": {
+      "pl": "... Aktualizacja prognozy bitwy... „Dominacja”. Sinclair, jak ty w ogóle...?",
+      "kr_sha256": "832c86f632bec759a299e24221971bc8eb236a247c565f0efc87440f84665b97",
+      "en_sha256": "60a3d1c30d8e08612fbba5852ee730be773d7e6abb1840135bb4f860ed70f978",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_9SV-SA1_90003_1].dlg": {
+      "pl": "Wsparcie dowodzenia powiercie mnie. Do dzieła, skończmy to, zanim tu przybędzie Ring Nursefather.",
+      "kr_sha256": "2248fd1869ef80c317644698e256b4363c6a609643ae0f9319d7b80fa021152c",
+      "en_sha256": "8e26f5d5fbd313d2d6839fdf7a647e41d8ff8b31357af7cccfb9b96524419180",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_9SV-SA1_90003_2].dlg": {
+      "pl": "Wykryto reakcję spalania w manikinach ze zwłok! Zniszczcie je, nim zostaną w pełni uaktywnione!",
+      "kr_sha256": "373393710befccafaaec861c15e874333f2322202ecdebefae2ac67605315866",
+      "en_sha256": "0fca112c9ad272a66a9d16376a0484fd3264e40c0fd6d3bb8685f8372e9ccd52",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_9SV-SA1_90003_3].dlg": {
+      "pl": "Miecz świszczy gwałtowniej niż przed chwilą... Ograniczcie ją maksymalnie, nim— Nim ostrze ruszy na was z większą furią!",
+      "kr_sha256": "1c08b3c35719ef2f16bcd7cda7efd0061af4961f13550def7106bce618bb0d2e",
+      "en_sha256": "e4873096f740eef27b2b1511bd1a4c2ed964e1d6749c33b2c315c6c30973f5e7",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_9SV-SA1_90003_4].dlg": {
+      "pl": "Zaraz, to rozpoznaję z raportu pośmiertnego—ah! P-pozostańcie w gotowości i nie atakujcie! Nie uderzać na nią teraz!",
+      "kr_sha256": "5f0f801359031a8b52df59aa7245e2bbffdc36859f10109ac87392aa58a8a57a",
+      "en_sha256": "e313ad16f864cb3a2cc64d9ce1e3b13ee813c143ef50e1dc90c88a3849430451",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_9SV-SA1_90003_5].dlg": {
+      "pl": "Hohenheim zrobił to dobrze... Cel zostanie wkrótce zneutralizowany.",
+      "kr_sha256": "ba022c6bc0682b6e24218a5197ab93c3d8721b495fcf6c5854f6b4e4a13942c2",
+      "en_sha256": "c7ec0a17b4d84ecd404b61f88425dfe21b3746264343c2cca4b949680a5c2ebf",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_9SV-SA1_90003_6].dlg": {
+      "pl": "Waszym przeciwnikiem jest... Maestro. ... Podobno tej walki nie da się uniknąć. Wszyscy, dajcie z siebie wszystko...!",
+      "kr_sha256": "0fd826018ea9c538debc1ba2365056b1185dd820ce756224c0eeb98919219093",
+      "en_sha256": "d6228399fa8799994d02aae5d03a70ed59781692742b6cdca5edbfbb63cd29bf",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_9SV-SA1_90003_7].dlg": {
+      "pl": "Stan sojusznika...! Szybko, zniszczcie tę effigię!",
+      "kr_sha256": "6a10095c0452c07128ecc37f5c427188093378fc46c50ff15e8870a1f0242178",
+      "en_sha256": "5c1a0bee062881e502e5c2fccc28edc8bafa695ca4a580139f940c843a1db010",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_9SV-SA1_90003_8].dlg": {
+      "pl": "Miecz świszczy gwałtowniej niż przed chwilą... Ograniczcie ją maksymalnie, nim— Nim ostrze ruszy na was z większą furią!",
+      "kr_sha256": "1c08b3c35719ef2f16bcd7cda7efd0061af4961f13550def7106bce618bb0d2e",
+      "en_sha256": "e4873096f740eef27b2b1511bd1a4c2ed964e1d6749c33b2c315c6c30973f5e7",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_9SV-SA1_90003_9].dlg": {
+      "pl": "Wykryto atak we wszystkich kierunkach...! To nie mieści się w zasięgu uniku—musicie przeciwstawić mu się z całej siły...!",
+      "kr_sha256": "e43adbbfd65efa526ee06ed19a50fc118b65dc183fe853dc23565cbd814c07d7",
+      "en_sha256": "25da851d922f72eb02c39ed1bdcf01edf14cca2805506fd440d704d424c724fd",
+      "origin": "ai"
+    }
+  }
+}

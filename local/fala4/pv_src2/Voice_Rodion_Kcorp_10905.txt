@@ -1,0 +1,24 @@
+get|Hello, privyet~ Presenting the rep of Rosespanner Workshop, I’m Rodya~
+lobby_morning|Yaaawn… Take it easy, baby~ Get some coffee if you wanna. No need to wear yourself out so early in the morn~
+lobby_noon|You’re here? Check this out! I did it~ Won big again~ I earn more from playing card games during lunch than I do with a week’s work of running this joint~ …Sniffle.
+lobby_night|I’ll be going first~ What the, you’re staying for overtime? Oh boy… Got some work cut out, huh. You’ll get paid handsomely, I promise!
+smalltalk1|We make all the weapons we use~ Oh, what’s wrong with this stupid thing… Haha, w—we also fix ‘em all by ourselves.
+smalltalk2|Ooh~ Whuzzat, whuzzat? Got a job for me?
+smalltalk3|Am I not doing any work? Well, you see~ I’m a fieldwork kinda person. Fuhu. It’s gonna be fine, others’ve got the desk work covered, I’m sure~
+smalltalk4|Whaaat~?! Slot machines? Ugh, you dummy. You really think you can win money from that? You gotta use your skills!
+smalltalk5|Alright, take a seat here… Hold the mouse! That’s right. And when you click this~ You get into a game with that bucko! Wha… Four of a kind?!
+neglect|Whoocha~ Guess I’ll lie down for a wee bit~
+formation|Aight, let’s go for a round!
+battleentry|Let’s get this bread~!
+battle_select|Mm? Bit busy right now, make it quick!
+battle_endcommand|Let’s go!
+battle_break|Kuh…
+battle_enemy_break|Hmheh, pinched ‘em right!
+battle_kill|Yeah, that’s one done!
+battle_dead|If I knew this would happen… I woulda gone for a bigger spree… the other day.
+choice_success_p|Hmph, what a piece of rice cake!
+choice_fail_n|Psh… None of my tools fit.
+battle_clear|Got it! That should keep us afloat~ And if I wanna pay my bosom buddies a handsome salary, I’ve gotta make more fortune out of it~ Huhu.
+battle_clear_ex|Heehey, this is a huge success, ain’t it? Am I gonna get a bonus?
+battle_defeat|Ha… This might can the contract…
+gacksung|Hm~? I’m already the rep, I don’t see how I can get to a higher position~ Just get us more work instead!

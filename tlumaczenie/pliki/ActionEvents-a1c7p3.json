@@ -1,0 +1,538 @@
+{
+  "entries": {
+    "dataList[id=1070101].desc": {
+      "pl": "Minęliśmy wjazd i wkroczyliśmy do La Manchaland.\\n\\nKtórą Strefę odwiedzimy najpierw, by wydostać się z tego wesołego miasteczka-labiryntu?",
+      "kr_sha256": "f846c86945888a9d9e2f1f9b3a2ce4c4ea81a2b427a48434bd4393eb67fb352e",
+      "en_sha256": "adc6deb1576176fbde3b1e5aab3a669b78cd8c482bf1f0dc46a3b9e621994886",
+      "origin": "ai"
+    },
+    "dataList[id=1070101].options[#0].message": {
+      "pl": "Próbujemy sił w Fantasy Blood-shooting.",
+      "kr_sha256": "aa924fc3cbc68a2a5469330b46763083303890215f2257c1df7d80ad911e66cf",
+      "en_sha256": "09495bf4efc56d6c96be6b9ad3e47b90e9a1c8057ac224f0ca49e8ffce7c630f",
+      "origin": "ai"
+    },
+    "dataList[id=1070101].options[#0].messageDesc": {
+      "pl": "Rozpoczyna Spotkanie bojowe. Zwycięstwo daje podarunek E.G.O",
+      "kr_sha256": "2a0cdb13f9d7c9852f94b9db918d3c6cf7bdcd60bbdd486a57258e7770e3866c",
+      "en_sha256": "7e309d69ae77052dcde0f3a5393a1c6583d34c2c4d79b0c98aa289927547f6c7",
+      "origin": "ai"
+    },
+    "dataList[id=1070101].options[#0].result[#0]": {
+      "pl": "Może droga wyjścia otworzy się, jeśli pokonamy jak najwięcej Bloodfiends.\\n\\nZgodnie z sugestią kilku Grzeszników postanowiliśmy znowu spróbować sił w Fantasy Blood-shooting.\\n\\n<i>Przygodnikom, którzy dotrą do końca atrakcji, wręczymy Znak Zwycięstwa!</i>\\n\\nZ przed lat nagranego głosu dopinguje nas Bloodfiend.\\n\\nSkończyliśmy to już raz; pewnie damy radę i tym razem.",
+      "kr_sha256": "0f067e50a4e1399a95ff27745026b1ae6de866fbb8d990f13aac13a7409d076a",
+      "en_sha256": "4ba4c39e60a77279f904a4649f873be183c1551fdc7edb6c9189f538675e3548",
+      "origin": "ai"
+    },
+    "dataList[id=1070101].options[#1].message": {
+      "pl": "Kierujemy się do Konfesjonału.",
+      "kr_sha256": "f378d6e9ea693ce07cd1c8954d41b0b04f7f7fb029af19fb7e441457d41aa1fe",
+      "en_sha256": "f96e0a9c2ea36427e26c66797b434a89bee47e7925a8dd11f90178fd8075b2b3",
+      "origin": "ai"
+    },
+    "dataList[id=1070101].options[#1].messageDesc": {
+      "pl": "Wykonaj test Dumy. Zaliczenie daje podarunek E.G.O.",
+      "kr_sha256": "ee39a353ec39c93eb2333980ff97ed5a53d845707476659d125f8e0857cf3608",
+      "en_sha256": "12cb901dbc2d25fe1e9cfaa3d0c0cd970dc57f4586317c4c542d757369923fe2",
+      "origin": "ai"
+    },
+    "dataList[id=1070101].options[#2].message": {
+      "pl": "Oglądamy Paradę",
+      "kr_sha256": "8bd4cd0237e4942a79c9f7aeed1b8ddc3255c27583038ec65fc3dc751de67949",
+      "en_sha256": "d0f13006c5dfb3d9921fd44176d4b760a0616eac2a81ea61a38d8b02c8b61c8f",
+      "origin": "ai"
+    },
+    "dataList[id=1070101].options[#2].messageDesc": {
+      "pl": "Zdobyto Dar E.G.O",
+      "kr_sha256": "349c55a3dea1b02e2e847031f508dab350c3872e0d1ef8928e846cb04fe51a37",
+      "en_sha256": "c3ab9c111895f477a839ecec27746ac6f7ced8c6be4d483c8e9d8207c7b02724",
+      "origin": "ai"
+    },
+    "dataList[id=1070103].desc": {
+      "pl": "Bez zwłoki ruszyliśmy w stronę Strefy Parady.\\n\\nPo chwili marszu wzdłuż Parady, zjawił się znikąd Bloodfiend i zagadał.\\n\\n\"Może pamiątkowe zdjęcie na tle Parady?\"\\n\"Odrobina krwi, a ten moment zostanie z wami na wieki wieków!\"\\n\\nCo robimy?",
+      "kr_sha256": "09cfd142f6432862450b552999ac75db1b0c4871ea44d1e796a053a44d6b5c95",
+      "en_sha256": "d251db578c1cde55a7d0ec6f3a5e4169df2ce54ed37ff44f23f0935501198bbe",
+      "origin": "ai"
+    },
+    "dataList[id=1070103].options[#0].message": {
+      "pl": "Płacimy krwią i robimy pamiątkowe zdjęcie.",
+      "kr_sha256": "865ce1c3799eaadf99e5f395563829eff1147201bf16329fd37567a0d6653730",
+      "en_sha256": "5ea5807e5c2167ad25c0d50e94af7e0f11e05f72540a1ce1c701854245726d69",
+      "origin": "ai"
+    },
+    "dataList[id=1070103].options[#0].messageDesc": {
+      "pl": "Niektórzy Grzesznicy tracą PŻ. Zdobądź podarunek E.G.O",
+      "kr_sha256": "e73c679120449c146a5d5b6192d3dac3a88c8230099412416c7465e06c34969d",
+      "en_sha256": "6bfbe5ce51a1e9b4f187d177f30c448ac544978c97dbd7625766b2ae058a7088",
+      "origin": "ai"
+    },
+    "dataList[id=1070103].options[#0].result[#0]": {
+      "pl": "Kilku Grzeszników zgodziło się zapłacić krwią za kilka zdjęć.\\n\\nGdy stojamy razem do zdjęcia grupowego, nie sposób nie czuć bólu po pustce, którą zostawił Don Kichot.\\n\\nGdy odebraliśmy fotografię, która pojawiła się po błysku flesza, Parada odpłynęła daleko, a zniekształcona przestrzeń wróciła do normy.\\n\\nFotografia w moich dłoniach znikła; w dłoni została jedynie maska Bloodfienda.",
+      "kr_sha256": "51378feeca2f29a63f2fdfe8377f35008323319c94e2093ccc0c45137783b801",
+      "en_sha256": "c48844543545ca346904f12241282be09baa81c99314e20e855600429d2ce473",
+      "origin": "ai"
+    },
+    "dataList[id=1070103].options[#1].message": {
+      "pl": "Wydostajemy się stąd.",
+      "kr_sha256": "365adb8296550f197c9f11c6ba2906fc6355386a2f5b8954fc7357c466dde7d8",
+      "en_sha256": "54b72cd25ce426b2a472b52009bf280428b76873dc9188b2014870a947597bef",
+      "origin": "ai"
+    },
+    "dataList[id=1070103].options[#1].result[#0]": {
+      "pl": "Nie ma czasu do trwonienia na zdjęcia.\\n\\nPostanowiliśmy maszerować dalej, mijając Paradę.",
+      "kr_sha256": "5e0ba2ac3acf999ee7c2ae5ba49eec5ee81b4b13e6f342b5c00877c15d3757ce",
+      "en_sha256": "1a5b61c522fb7fb062b072bd2bde8ba93ece19585df6a15bb847e31005eadabe",
+      "origin": "ai"
+    },
+    "dataList[id=10701].desc": {
+      "pl": "W tej zniekształconej przestrzeni podeszliśmy do wyblakłego szyldu.\\n\\n<i>Witamy w La Manchaland.</i>\\n\\nPod tym napisem wypisano dwa rodzaje biletów i ich ceny.\\n\\nWygląda na to, że by wejść do środka, trzeba tu kupić bilet...\\n\\nKtóry kupujemy?",
+      "kr_sha256": "51a54d902b727f1d4aa10f8f320c430fc86fc5cd1084e3c4b1b88f2a863cc227",
+      "en_sha256": "3fd8cc08d19da594f4f0dc9900e7129ac749d4b857e0408a70c51e1425520225",
+      "origin": "ai"
+    },
+    "dataList[id=10701].options[#0].message": {
+      "pl": "Kupujemy Przepustkę Całodniową",
+      "kr_sha256": "f0e314e7107a5f1f4683e42eb948b3be5593a680fa71a7fd5cc64ba203398dcf",
+      "en_sha256": "5232f212cd44118f49b57ca7e800dfd972fa5fa776fdbad8442c7a79f1d5eab3",
+      "origin": "ai"
+    },
+    "dataList[id=10701].options[#0].messageDesc": {
+      "pl": "Wszyscy sojusznicy tracą PŻ. Zdobądź podarunek E.G.O.",
+      "kr_sha256": "0f50b9cecbabdc539bb9590b726d02c05fef5945b9792f3327c6d087659a5d21",
+      "en_sha256": "3d53818e090b5b33c1c1caef5829ef61f1169fffddbd2c70b3ad43d8d8a80058",
+      "origin": "ai"
+    },
+    "dataList[id=10701].options[#0].result[#0]": {
+      "pl": "Każdy Grzesznik zapłacił za własną Przepustkę Całodniową krwią.\\n\\nJedni mruknęli niezadowoleni, lecz na szczęście wszyscy zgodzili się na Przepustki Całodniowe.\\n\\nZ tym biletem powinniśmy móc doświadczyć każdej atrakcji w tym miejscu.",
+      "kr_sha256": "b33ac4040b4e737cffa81664476e3ae1ce75a65de53522d3ecb5a555f70f6b57",
+      "en_sha256": "a358e8338cb02ef80aaf04b18e32a643352e6a264454d02c0199c39a5ff16f62",
+      "origin": "ai"
+    },
+    "dataList[id=10701].options[#1].message": {
+      "pl": "Kupujemy Przepustkę Standardową",
+      "kr_sha256": "c8ff7908c013ae373943d0bf7d89e82208c96327fe56c116dab2613264d40eee",
+      "en_sha256": "bb36a9308b9fd4a98d1981ed5f1246b7212c8a21c1641ddb3d573674fb6b708b",
+      "origin": "ai"
+    },
+    "dataList[id=10701].options[#1].messageDesc": {
+      "pl": "Wszyscy sojusznicy zdobywają podarki E.G.O dające Krwawienie",
+      "kr_sha256": "63b8fca869c956efaa0a8539c4395675a1805925e800fe52ecdaab39b7eb46af",
+      "en_sha256": "ad0ad2c0d616c7dc79e1e4353714022e084c30a63b296673ff999535f9b09b99",
+      "origin": "ai"
+    },
+    "dataList[id=10701].options[#1].result[#0]": {
+      "pl": "Może być niemądre tracić tyle krwi już przy wejściu.\\n\\nPo naradzie z Grzesznikami kupiliśmy Przepustkę Standardową, która nie wymaga płacenia krwią.\\n\\nNa bilecie widnieje zastrzeżenie: 'odwiedzający muszą zapłacić określoną ilość krwi przed skorzystaniem z atrakcji'.\\n\\nMożemy uzyskać więcej wartej naszej krwi, o ile będziemy rozważnie wybierać, na którą atrakcję pójdziemy.",
+      "kr_sha256": "b0633b99d8ff86f30d099b6f209febe7042121d46d6609252a918c464ff238e8",
+      "en_sha256": "45c7486ea40a1ed0abdedb1e49b677ffcb00d5b24d64f0a9566cfa0245629b1c",
+      "origin": "ai"
+    },
+    "dataList[id=1070201].desc": {
+      "pl": "Odrobina krwi nie dała nam nic.\\n\\nCzy tekst reklamowy kłamie?\\n\\nA może po prostu mieliśmy pecha.\\n\\nCo robimy?",
+      "kr_sha256": "4e1b3265dc22bb0be82f2a980c76af82d9f2280371fba4e61de8e8313cb10843",
+      "en_sha256": "929e3b71943bbc31c3fcabe69003bc876fc5ff30fc92c355f412aeee02646d65",
+      "origin": "ai"
+    },
+    "dataList[id=1070201].options[#0].message": {
+      "pl": "Płacimy krwią, by spróbować losowania.",
+      "kr_sha256": "1b55da512ec0793208000eb92b27f9031ae3bbb820ee5eac69d716037dd5eb4d",
+      "en_sha256": "af9f795a51eb5f4ec7f4f26cf7b5b176c738dccb40eeeec120b6bcf1fee0a8ec",
+      "origin": "ai"
+    },
+    "dataList[id=1070201].options[#0].messageDesc": {
+      "pl": "Losowy Grzesznik traci PŻ. Losowa szansa na podarunek E.G.O",
+      "kr_sha256": "4d8d853680085f5cfcca6d12aee1b1579e318d9615220ec96f5cfeb67d8e0d14",
+      "en_sha256": "7f808bb09aa447ab56f3d4e75f021d8dcf6bd8fd19109e0c5c1dcb4c3fdaa153",
+      "origin": "ai"
+    },
+    "dataList[id=1070201].options[#0].result[#0]": {
+      "pl": "Gdy Grzesznik zapłacił krwią, loszka zaczęła głośno szumieć.\\n\\n<i>Dostajecie... nic!</i>\\n\\nZe smutnym dzwonekiem maszyna powoli stanęła i zamilkła.\\n\\nSzansa na wyciągnięcie tego, czego chcemy, jest chyba dość niska.",
+      "kr_sha256": "af778a5a53a8d51293e18d1223918aabeea63922661564dd60c48fd9d99edaeb",
+      "en_sha256": "6c91d30daa34695ac582847f3f23bf1b40a20918cf62c6c310ef34f98cc87376",
+      "origin": "ai"
+    },
+    "dataList[id=1070201].options[#0].result[#1]": {
+      "pl": "Gdy Grzesznik zapłacił krwią, loszka zaczęła głośno szumieć.\\n\\n<i>WYGRANA! WYGRANA!</i>\\n\\nOdzywa się głośna, radosna melodia, a z maszyny wyje sześcienny kryształ z krwi.\\n\\nMoże się kiedyś przyda.",
+      "kr_sha256": "8a6b4757cc13289846295ebe61449d2d6ac21c12c35d84d57d9edc9ce7791ca6",
+      "en_sha256": "9eb08e97d1e80bd5ea9c717f73bec2556d6a6a14b219daf43edf3f89f8c4868b",
+      "origin": "ai"
+    },
+    "dataList[id=1070201].options[#1].message": {
+      "pl": "Niszczymy loszkę nagród.",
+      "kr_sha256": "69f26e8c112aded04c9c0ee3df461d1e26a4e1ec96ce073e93e729d4a81424ca",
+      "en_sha256": "3ae24b309ddf507e77252bc722086c798709c0becc8541b13a4cfd891de4611b",
+      "origin": "ai"
+    },
+    "dataList[id=1070201].options[#1].messageDesc": {
+      "pl": "...",
+      "kr_sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+      "en_sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+      "origin": "ai"
+    },
+    "dataList[id=1070201].options[#1].result[#0]": {
+      "pl": "Nikogo w pobliżu nie było, kto mógłby nam przeszkodzić.\\n\\nPo co płacić krwią Grzeszników, by uruchomić tę loszkę?\\n\\nNie możemy po prostu ją rozłupać i zabrać nagrodę w środku?\\n\\nRozkazuję Grzesznikom rozbić maszynę, a niektórzy chętnie się do tego pocynu.\\n\\nMaszyna zaczyna się dziwacznie deformować — po czym przed nami zjawia się potężne Peccatulum.",
+      "kr_sha256": "eff8f10db3e8725a5effe18732f866cf2c23264e18495394907952d01dfd8061",
+      "en_sha256": "c008dd20ed6f194e120b0593f484983b5fb7b694ca94dc5af8d9c6a8e8dfcaad",
+      "origin": "ai"
+    },
+    "dataList[id=1070201].options[#2].message": {
+      "pl": "Odpuszczamy.",
+      "kr_sha256": "042b1c1ab7378d65da3d1773ab888503594849b08d039e984959be04c2b87f79",
+      "en_sha256": "d62d5a38472fbd70949a25fbec720f106c83099c1f302f6c6179f69c57cf0795",
+      "origin": "ai"
+    },
+    "dataList[id=1070201].options[#2].result[#0]": {
+      "pl": "Wątpię, by znalazło się tam coś dla nas użytecznego.\\n\\nPostanowiliśmy zignorować loszkę i iść dalej.",
+      "kr_sha256": "5be0276537703095fcd24982af31511f29f919a8c3b064e42533a7895c8496b4",
+      "en_sha256": "c204bcadd7a4903e5befc7bcae4e6b397cb9b682c1e0f34b72362a94cfd2c3b1",
+      "origin": "ai"
+    },
+    "dataList[id=10702].desc": {
+      "pl": "Widzimy drzwi do gigantycznej komory izolacji.\\n\\nBy wydostać się z tego labiryntu, musimy przejść właśnie tam.\\n\\nPo drodze do komory widnieje nieznana maszyna.\\n\\nChyba maszyna losująca nagrody, której La Manchaland używało w okresie imprez.\\n\\n<i>Odrobina krwi za coś naprawdę użytecznego!</i>\\n\\nReklama wypisana jest ozdobną typografią.\\n\\nMoże znajdziemy tam 'coś naprawdę użytecznego'?",
+      "kr_sha256": "f9aad9a1e6e734fee0c0fca58b08f7be2eacd9d5b53d6c5828a3165fbb8075f8",
+      "en_sha256": "b18d52d5adc9096f6e2905c8ca65e7d130aecdf14989a0a8005a873ff8e0a388",
+      "origin": "ai"
+    },
+    "dataList[id=10702].options[#0].message": {
+      "pl": "Płacimy krwią, by spróbować losowania.",
+      "kr_sha256": "1b55da512ec0793208000eb92b27f9031ae3bbb820ee5eac69d716037dd5eb4d",
+      "en_sha256": "af9f795a51eb5f4ec7f4f26cf7b5b176c738dccb40eeeec120b6bcf1fee0a8ec",
+      "origin": "ai"
+    },
+    "dataList[id=10702].options[#0].messageDesc": {
+      "pl": "Losowy Grzesznik traci PŻ. Losowa szansa na podarunek E.G.O",
+      "kr_sha256": "4d8d853680085f5cfcca6d12aee1b1579e318d9615220ec96f5cfeb67d8e0d14",
+      "en_sha256": "7f808bb09aa447ab56f3d4e75f021d8dcf6bd8fd19109e0c5c1dcb4c3fdaa153",
+      "origin": "ai"
+    },
+    "dataList[id=10702].options[#0].result[#0]": {
+      "pl": "Gdy Grzesznik zapłacił krwią, loszka zaczęła głośno szumieć.\\n\\n<i>Dostajecie... nic!</i>\\n\\nZe smutnym dzwonekiem maszyna powoli stanęła i zamilkła.\\n\\nSzansa na wyciągnięcie tego, czego chcemy, jest chyba dość niska.",
+      "kr_sha256": "af778a5a53a8d51293e18d1223918aabeea63922661564dd60c48fd9d99edaeb",
+      "en_sha256": "6c91d30daa34695ac582847f3f23bf1b40a20918cf62c6c310ef34f98cc87376",
+      "origin": "ai"
+    },
+    "dataList[id=10702].options[#0].result[#1]": {
+      "pl": "Gdy Grzesznik zapłacił krwią, loszka zaczęła głośno szumieć.\\n\\n<i>WYGRANA! WYGRANA!</i>\\n\\nOdzywa się głośna, radosna melodia, a z maszyny wyje sześcienny kryształ z krwi.\\n\\nMoże się kiedyś przyda.",
+      "kr_sha256": "8a6b4757cc13289846295ebe61449d2d6ac21c12c35d84d57d9edc9ce7791ca6",
+      "en_sha256": "9eb08e97d1e80bd5ea9c717f73bec2556d6a6a14b219daf43edf3f89f8c4868b",
+      "origin": "ai"
+    },
+    "dataList[id=10702].options[#1].message": {
+      "pl": "Niszczymy loszkę nagród.",
+      "kr_sha256": "69f26e8c112aded04c9c0ee3df461d1e26a4e1ec96ce073e93e729d4a81424ca",
+      "en_sha256": "3ae24b309ddf507e77252bc722086c798709c0becc8541b13a4cfd891de4611b",
+      "origin": "ai"
+    },
+    "dataList[id=10702].options[#1].messageDesc": {
+      "pl": "...",
+      "kr_sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+      "en_sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+      "origin": "ai"
+    },
+    "dataList[id=10702].options[#1].result[#0]": {
+      "pl": "Nikogo w pobliżu nie było, kto mógłby nam przeszkodzić.\\n\\nPo co płacić krwią Grzeszników, by uruchomić tę loszkę?\\n\\nNie możemy po prostu ją rozłupać i zabrać nagrodę w środku?\\n\\nRozkazuję Grzesznikom rozbić maszynę, a niektórzy chętnie się do tego pocynu.\\n\\nMaszyna zaczyna się dziwacznie deformować — po czym przed nami zjawia się potężne Peccatulum.",
+      "kr_sha256": "eff8f10db3e8725a5effe18732f866cf2c23264e18495394907952d01dfd8061",
+      "en_sha256": "c008dd20ed6f194e120b0593f484983b5fb7b694ca94dc5af8d9c6a8e8dfcaad",
+      "origin": "ai"
+    },
+    "dataList[id=10702].options[#2].message": {
+      "pl": "Odpuszczamy.",
+      "kr_sha256": "0e067c4551d4e3a8737a09ff7aa2e968cb2f71aa7622dd80227d9c58fb034eb6",
+      "en_sha256": "d62d5a38472fbd70949a25fbec720f106c83099c1f302f6c6179f69c57cf0795",
+      "origin": "ai"
+    },
+    "dataList[id=10702].options[#2].result[#0]": {
+      "pl": "Wątpię, by znalazło się tam coś dla nas użytecznego.\\n\\nPostanowiliśmy zignorować loszkę i iść dalej.",
+      "kr_sha256": "5be0276537703095fcd24982af31511f29f919a8c3b064e42533a7895c8496b4",
+      "en_sha256": "c204bcadd7a4903e5befc7bcae4e6b397cb9b682c1e0f34b72362a94cfd2c3b1",
+      "origin": "ai"
+    },
+    "dataList[id=1070301].desc": {
+      "pl": "\"Pożerają tę suchą, pozbawioną smaku 'żywność'.\"\\n\\n\"Lecz ich głód nie jest tego typu, by nasyciły go takie substytuty.\"\\n\\n\"Nie mogąc znieść tego pustego uczucia, próbują jeść więcej tej żywności.\"\\n\\n\"Jakby próbowali samych siebie przekonać, że objadanie się tą rzeczą uwolni ich z tego głodu.\"",
+      "kr_sha256": "ec5e25825b066601a632fd6f952ceae79e382cf7421714c0505a41a9be7a464d",
+      "en_sha256": "544d2c1d204a7506aea422581ac04128f65badda0410231feb64645079142ae6",
+      "origin": "ai"
+    },
+    "dataList[id=1070301].options[#0].message": {
+      "pl": "Zjedz hemobar.",
+      "kr_sha256": "b3cf76ed6c22e27e262d271fafc2500ea5fc5fb1cff7d0a81b27a8fb963a3488",
+      "en_sha256": "0366de2c10620804a8bf969416ee818e07dd70e115aeb999a53bbc71760c7611",
+      "origin": "ai"
+    },
+    "dataList[id=1070301].options[#1].message": {
+      "pl": "Zjedz hemobar.",
+      "kr_sha256": "b3cf76ed6c22e27e262d271fafc2500ea5fc5fb1cff7d0a81b27a8fb963a3488",
+      "en_sha256": "0366de2c10620804a8bf969416ee818e07dd70e115aeb999a53bbc71760c7611",
+      "origin": "ai"
+    },
+    "dataList[id=1070301].options[#2].message": {
+      "pl": "Przestajemy jeść.",
+      "kr_sha256": "a567ce36f8b75df09315d8866b075d3ece0990c463874989c856ba4eed4cb9d3",
+      "en_sha256": "4f174010aa6a4854b52ab1271bebfa6ebbbebc6f26a4e7558b66f4e1575b3051",
+      "origin": "ai"
+    },
+    "dataList[id=1070301].options[#2].result[#0]": {
+      "pl": "Przez chwilę czekaliśmy, odmawiając jedzenia owej rzeczy. Przestrzeń wokół nas zafalowała i pokręciła się, nim otworzyła drogę naprzód.\\n\\nNie ma czasu na odpoczynek. Ruszajmy dalej.",
+      "kr_sha256": "22c9bbcd5bfffca38258a438411dcf863555effa3eca19da8b7ebfe4cd80130a",
+      "en_sha256": "fe98cf21697e3b5631e12247ac494c298360bcaef3408324c64db4fab44d3929",
+      "origin": "ai"
+    },
+    "dataList[id=1070302].desc": {
+      "pl": "\"Znów pożerają żywność.\"\\n\\n\"Jedli, i jedli, i jedli, póki nie zdołali już wepchnąć sobie niczego więcej do ust.\"\\n\\n\"Ale o, jak nieszczęśliwie... Oni wciąż byli <i>głodni</i>.\"\\n\\n\"Rodzina raz jeszcze bezmyślnie zastawia stół tą pozbawioną smaku żywnością.\"",
+      "kr_sha256": "aa2e63786b38ac13147bfe2851b27ed2f5db95d32759d5320cfe253d064152ea",
+      "en_sha256": "c1d2eab9984a7fe135c6e7798305363a6c3cded9f77a622b0b9c3ecc1800186c",
+      "origin": "ai"
+    },
+    "dataList[id=1070302].options[#0].message": {
+      "pl": "Zjedz dziesięć hemobarów.",
+      "kr_sha256": "a3f60cb6967672e714c2c42f5586cf891f1bae6845b00139abceec7ebd1c2ec9",
+      "en_sha256": "602fd9c38ded59ce4f9c9a735049941f9c9ae9f88bc757240defe6571138e041",
+      "origin": "ai"
+    },
+    "dataList[id=1070302].options[#0].messageDesc": {
+      "pl": "OSTRZEŻENIE) Dalsze jedzenie skutkuje zdobyciem podarku E.G.O z wadą",
+      "kr_sha256": "f85225161fe9563d1c533455d05aeadd0da5c8a9ba687c0d4b1eb2d277b4b808",
+      "en_sha256": "9096dd2904f7557d7f625e6746daebc88812509e681237bdb52a422b93940aeb",
+      "origin": "ai"
+    },
+    "dataList[id=1070302].options[#1].message": {
+      "pl": "Zjedz dziesięć hemobarów.",
+      "kr_sha256": "a3f60cb6967672e714c2c42f5586cf891f1bae6845b00139abceec7ebd1c2ec9",
+      "en_sha256": "602fd9c38ded59ce4f9c9a735049941f9c9ae9f88bc757240defe6571138e041",
+      "origin": "ai"
+    },
+    "dataList[id=1070302].options[#1].messageDesc": {
+      "pl": "OSTRZEŻENIE) Dalsze jedzenie skutkuje zdobyciem podarku E.G.O z wadą",
+      "kr_sha256": "f85225161fe9563d1c533455d05aeadd0da5c8a9ba687c0d4b1eb2d277b4b808",
+      "en_sha256": "9096dd2904f7557d7f625e6746daebc88812509e681237bdb52a422b93940aeb",
+      "origin": "ai"
+    },
+    "dataList[id=1070302].options[#2].message": {
+      "pl": "Zjedz dziesięć hemobarów.",
+      "kr_sha256": "a3f60cb6967672e714c2c42f5586cf891f1bae6845b00139abceec7ebd1c2ec9",
+      "en_sha256": "602fd9c38ded59ce4f9c9a735049941f9c9ae9f88bc757240defe6571138e041",
+      "origin": "ai"
+    },
+    "dataList[id=1070302].options[#2].messageDesc": {
+      "pl": "OSTRZEŻENIE) Dalsze jedzenie skutkuje zdobyciem podarku E.G.O z wadą",
+      "kr_sha256": "f85225161fe9563d1c533455d05aeadd0da5c8a9ba687c0d4b1eb2d277b4b808",
+      "en_sha256": "9096dd2904f7557d7f625e6746daebc88812509e681237bdb52a422b93940aeb",
+      "origin": "ai"
+    },
+    "dataList[id=1070302].options[#3].message": {
+      "pl": "Przestajemy jeść.",
+      "kr_sha256": "a567ce36f8b75df09315d8866b075d3ece0990c463874989c856ba4eed4cb9d3",
+      "en_sha256": "4f174010aa6a4854b52ab1271bebfa6ebbbebc6f26a4e7558b66f4e1575b3051",
+      "origin": "ai"
+    },
+    "dataList[id=1070302].options[#3].result[#0]": {
+      "pl": "Przez chwilę czekaliśmy, odmawiając jedzenia owej rzeczy. Przestrzeń wokół nas zafalowała i pokręciła się, nim otworzyła drogę naprzód.\\n\\nNie ma czasu na odpoczynek. Ruszajmy dalej.",
+      "kr_sha256": "22c9bbcd5bfffca38258a438411dcf863555effa3eca19da8b7ebfe4cd80130a",
+      "en_sha256": "fe98cf21697e3b5631e12247ac494c298360bcaef3408324c64db4fab44d3929",
+      "origin": "ai"
+    },
+    "dataList[id=1070303].desc": {
+      "pl": "\"Wydaje się, że oni, w swojej niekończącej się naiwności, wciąż wierzą, że po prostu nie zjedli dość żywności.\"\\n\\n\"Zobaczmy, jak długo potrwa ta... bezsensowna uczta.\"",
+      "kr_sha256": "5eba5cbcccde98e856ab6a94e0b99228620f9a728388d61e60ac1d9f6b24b6bb",
+      "en_sha256": "853347ade094a811a83be217ac937e518621e41f0d4ade864fc54620301549e7",
+      "origin": "ai"
+    },
+    "dataList[id=1070303].options[#0].message": {
+      "pl": "Jedz hemobary dalej.",
+      "kr_sha256": "457571436b9492543f57a2ec8532747c7b432b7c5bbe467d6a802b9200b69797",
+      "en_sha256": "4871c5759bdb5f2cdec604a175d9ecbf33a073f0ad69b3ef1293e6b7bbc321dc",
+      "origin": "ai"
+    },
+    "dataList[id=1070303].options[#0].messageDesc": {
+      "pl": "Zdobądź podarunek E.G.O z wadami",
+      "kr_sha256": "63d51808ea5514999796cc3d311e8fbd206172c45344422d761d22ee37089736",
+      "en_sha256": "aa8a4bf2d3320b7aa3fe73e298105028fc33aa88ed604e3a8a8d40d8f0159001",
+      "origin": "ai"
+    },
+    "dataList[id=1070303].options[#0].result[#0]": {
+      "pl": "\"Rodzina jadła, i jadła, i jadła w tym rozpaczliwym pragnieniu.\"\\n\\n\"Że ten bolesny głód może minąć.\"\\n\\n\"Następnie zjawiło się pewne oczekiwanie.\"\\n\\n\"Że być może, otóż być może, głód ten minie, gdy Rycerz i jego Giermek wrócą z przygody.\"\\n\\n\"Ale nie minie.\"\\n\\n\"Nigdy nie minie.\"\\n\\nGdy narracja milknie, czujemy nagły, bezdenny głód.\\n\\nKażdy Grzesznik nagina się z głodu tak intensywnego, że stał się bólem.\\n\\nLecz droga się otwiera, bez czasu, by napełnić brzuchy.\\n\\nChyba nie zostaje nic innego, jak iść dalej.",
+      "kr_sha256": "8cb1f21a37acbabb213eec8b7c54fedab7517b2105a3305351d705a881f57cdf",
+      "en_sha256": "b13b847cb11c4b0a13f29e92a192989ffb286d80089ed6c6f79aec27127399ad",
+      "origin": "ai"
+    },
+    "dataList[id=1070303].options[#1].message": {
+      "pl": "Jedz hemobary dalej.",
+      "kr_sha256": "457571436b9492543f57a2ec8532747c7b432b7c5bbe467d6a802b9200b69797",
+      "en_sha256": "4871c5759bdb5f2cdec604a175d9ecbf33a073f0ad69b3ef1293e6b7bbc321dc",
+      "origin": "ai"
+    },
+    "dataList[id=1070303].options[#1].messageDesc": {
+      "pl": "Zdobądź podarunek E.G.O z wadami",
+      "kr_sha256": "63d51808ea5514999796cc3d311e8fbd206172c45344422d761d22ee37089736",
+      "en_sha256": "aa8a4bf2d3320b7aa3fe73e298105028fc33aa88ed604e3a8a8d40d8f0159001",
+      "origin": "ai"
+    },
+    "dataList[id=1070303].options[#1].result[#0]": {
+      "pl": "\"Rodzina jadła, i jadła, i jadła w tym rozpaczliwym pragnieniu.\"\\n\\n\"Że ten bolesny głód może minąć.\"\\n\\n\"Następnie zjawiło się pewne oczekiwanie.\"\\n\\n\"Że być może, otóż być może, głód ten minie, gdy Rycerz i jego Giermek wrócą z przygody.\"\\n\\n\"Ale nie minie.\"\\n\\n\"Nigdy nie minie.\"\\n\\nGdy narracja milknie, czujemy nagły, bezdenny głód.\\n\\nKażdy Grzesznik nagina się z głodu tak intensywnego, że stał się bólem.\\n\\nLecz droga się otwiera, bez czasu, by napełnić brzuchy.\\n\\nChyba nie zostaje nic innego, jak iść dalej.",
+      "kr_sha256": "8cb1f21a37acbabb213eec8b7c54fedab7517b2105a3305351d705a881f57cdf",
+      "en_sha256": "b13b847cb11c4b0a13f29e92a192989ffb286d80089ed6c6f79aec27127399ad",
+      "origin": "ai"
+    },
+    "dataList[id=1070303].options[#2].message": {
+      "pl": "Jedz hemobary dalej.",
+      "kr_sha256": "457571436b9492543f57a2ec8532747c7b432b7c5bbe467d6a802b9200b69797",
+      "en_sha256": "4871c5759bdb5f2cdec604a175d9ecbf33a073f0ad69b3ef1293e6b7bbc321dc",
+      "origin": "ai"
+    },
+    "dataList[id=1070303].options[#2].messageDesc": {
+      "pl": "Zdobądź podarunek E.G.O z wadami",
+      "kr_sha256": "63d51808ea5514999796cc3d311e8fbd206172c45344422d761d22ee37089736",
+      "en_sha256": "aa8a4bf2d3320b7aa3fe73e298105028fc33aa88ed604e3a8a8d40d8f0159001",
+      "origin": "ai"
+    },
+    "dataList[id=1070303].options[#2].result[#0]": {
+      "pl": "\"Rodzina jadła, i jadła, i jadła w tym rozpaczliwym pragnieniu.\"\\n\\n\"Że ten bolesny głód może minąć.\"\\n\\n\"Następnie zjawiło się pewne oczekiwanie.\"\\n\\n\"Że być może, otóż być może, głód ten minie, gdy Rycerz i jego Giermek wrócą z przygody.\"\\n\\n\"Ale nie minie.\"\\n\\n\"Nigdy nie minie.\"\\n\\nGdy narracja milknie, czujemy nagły, bezdenny głód.\\n\\nKażdy Grzesznik nagina się z głodu tak intensywnego, że stał się bólem.\\n\\nLecz droga się otwiera, bez czasu, by napełnić brzuchy.\\n\\nChyba nie zostaje nic innego, jak iść dalej.",
+      "kr_sha256": "8cb1f21a37acbabb213eec8b7c54fedab7517b2105a3305351d705a881f57cdf",
+      "en_sha256": "b13b847cb11c4b0a13f29e92a192989ffb286d80089ed6c6f79aec27127399ad",
+      "origin": "ai"
+    },
+    "dataList[id=1070303].options[#3].message": {
+      "pl": "Jedz hemobary dalej.",
+      "kr_sha256": "457571436b9492543f57a2ec8532747c7b432b7c5bbe467d6a802b9200b69797",
+      "en_sha256": "4871c5759bdb5f2cdec604a175d9ecbf33a073f0ad69b3ef1293e6b7bbc321dc",
+      "origin": "ai"
+    },
+    "dataList[id=1070303].options[#3].messageDesc": {
+      "pl": "Zdobądź podarunek E.G.O z wadami",
+      "kr_sha256": "63d51808ea5514999796cc3d311e8fbd206172c45344422d761d22ee37089736",
+      "en_sha256": "aa8a4bf2d3320b7aa3fe73e298105028fc33aa88ed604e3a8a8d40d8f0159001",
+      "origin": "ai"
+    },
+    "dataList[id=1070303].options[#3].result[#0]": {
+      "pl": "\"Rodzina jadła, i jadła, i jadła w tym rozpaczliwym pragnieniu.\"\\n\\n\"Że ten bolesny głód może minąć.\"\\n\\n\"Następnie zjawiło się pewne oczekiwanie.\"\\n\\n\"Że być może, otóż być może, głód ten minie, gdy Rycerz i jego Giermek wrócą z przygody.\"\\n\\n\"Ale nie minie.\"\\n\\n\"Nigdy nie minie.\"\\n\\nGdy narracja milknie, czujemy nagły, bezdenny głód.\\n\\nKażdy Grzesznik nagina się z głodu tak intensywnego, że stał się bólem.\\n\\nLecz droga się otwiera, bez czasu, by napełnić brzuchy.\\n\\nChyba nie zostaje nic innego, jak iść dalej.",
+      "kr_sha256": "8cb1f21a37acbabb213eec8b7c54fedab7517b2105a3305351d705a881f57cdf",
+      "en_sha256": "b13b847cb11c4b0a13f29e92a192989ffb286d80089ed6c6f79aec27127399ad",
+      "origin": "ai"
+    },
+    "dataList[id=10703].desc": {
+      "pl": "\"Gdy szlachetny Rycerz i jego Giermek trwali w swojej najcudowniejszej przygodzie...\"\\n\\n\"Reszta ich Rodziny czekała, nieruchomo żując to, co im dano za wyżywienie.\"\\n\\n\"Choć nie wiadomo, czy to czekanie było warte zachodu.\"\\n\\nZnikąd rozbrzmiewa sarkastyczna, bezcielesna narracja.\\n\\nPrzed Grzesznikami pojawia się owe 'pożywienie', którym Rodzina się żywiła.",
+      "kr_sha256": "6f8fb3cd541eb955c82b1625818afb4326434a2229e96e215613336e0eaac159",
+      "en_sha256": "a5fee850b284a7df7486e41102e3f582e2da8347a94a7a960fac046cbce437f6",
+      "origin": "ai"
+    },
+    "dataList[id=10703].options[#0].message": {
+      "pl": "Zjedz hemobar. (Jest niesmaczny.)",
+      "kr_sha256": "af9bc06051d78c0a0f7b391bc3144e278e57c51416c6f858928269692545c218",
+      "en_sha256": "d36426c0a48865b4d589555973d56393699dc5e21b7de6cbe647473229587345",
+      "origin": "ai"
+    },
+    "dataList[id=10703].options[#1].message": {
+      "pl": "Odpuszczamy.",
+      "kr_sha256": "a567ce36f8b75df09315d8866b075d3ece0990c463874989c856ba4eed4cb9d3",
+      "en_sha256": "c7cc6b64ada2c34f5537d90d0a56bc58f3bc34e74d275c7ed8d1080ff56da570",
+      "origin": "ai"
+    },
+    "dataList[id=10703].options[#1].result[#0]": {
+      "pl": "Przez chwilę czekaliśmy, odmawiając jedzenia owej rzeczy. Przestrzeń wokół nas zafalowała i pokręciła się, nim otworzyła drogę naprzód.\\n\\nNie ma czasu na odpoczynek. Ruszajmy dalej.",
+      "kr_sha256": "22c9bbcd5bfffca38258a438411dcf863555effa3eca19da8b7ebfe4cd80130a",
+      "en_sha256": "fe98cf21697e3b5631e12247ac494c298360bcaef3408324c64db4fab44d3929",
+      "origin": "ai"
+    },
+    "dataList[id=10704].desc": {
+      "pl": "Kępa kolczastych zarośli o ostrych cierniach zagradza nam drogę.\\n\\n\"Rycerz i Giermek bawili się w przygody przez długi, długi czas.\"\\n\\n\"Razem przeżyli tyle przygód.\"\\n\\n\"Która z nich była najciekawsza?\"\\n\\nNarracja, znów.\\n\\nCo należy odpowiedzieć?",
+      "kr_sha256": "47032742a2af7e49339af0ece100cc3793ec8bbb09fa645153694c7221fa533d",
+      "en_sha256": "91c042a55e8a32136dffee644545f867feeb0a8740c6edec39cca59633ae7a2a",
+      "origin": "ai"
+    },
+    "dataList[id=10704].options[#0].message": {
+      "pl": "Zaprawdę, to była batalia z górującymi olbrzymami",
+      "kr_sha256": "3b24b512676427e7faf403b0f04322f8474de9379e7132178ec0a47dc8181218",
+      "en_sha256": "d57d08ea22ee93398d3ebd500d7b63b421228e49f5264db5c02b23b8063ed6a1",
+      "origin": "ai"
+    },
+    "dataList[id=10704].options[#0].messageDesc": {
+      "pl": "Zyskaj zasoby E.G.O Gniewu i Dumy",
+      "kr_sha256": "263bc369b1f239b17c3f3f08daacc7824ba37207c184674a21270d8824f0b18b",
+      "en_sha256": "9d55dcb9db991a15a668d52e1c553f8066c326cfa2a232faad499e21be38124d",
+      "origin": "ai"
+    },
+    "dataList[id=10704].options[#0].result[#0]": {
+      "pl": "\"Dawno, dawno temu Rycerz i Giermek toczyli wojny z olbrzymami.\"\\n\\n\"Ale to nie było zbyt ekscytujące, bo zawsze kończyło się zwycięstwem Rycerza.\"\\n\\n\"Ciekawe, jaka inna przygoda czeka.\"'",
+      "kr_sha256": "3075d9f2a37f6949ced12403094f84f92abc62368d16e14593bb780ef08bd88d",
+      "en_sha256": "643467bcfd1de99c899f37ed5e21aa7e9162983b9ef11955aff76b3d8a91ee7f",
+      "origin": "ai"
+    },
+    "dataList[id=10704].options[#1].message": {
+      "pl": "To było wybawienie nękanej wioski od zła, zaiste",
+      "kr_sha256": "ec51d6d91ec44a3661cb10cc4065a0ce28c8e7deadf1d39e92df6e8ee98128c6",
+      "en_sha256": "f6d67b5c81044460563b41645b5b277e06dcf4896e67b8ab3aefa16c02cf676d",
+      "origin": "ai"
+    },
+    "dataList[id=10704].options[#1].messageDesc": {
+      "pl": "Zyskaj zasoby E.G.O Żądzy i Ochłoty",
+      "kr_sha256": "10c6d6f82ed2200878c2fbf30138062bc7d73774086e24e222a3d850c18df5f2",
+      "en_sha256": "a5e34fa48cfc0b71329ca71a7e5a95fb9ada73f946adc2f7a7e5568c49efa54b",
+      "origin": "ai"
+    },
+    "dataList[id=10704].options[#1].result[#0]": {
+      "pl": "\"Rycerz i Giermek wybawili nękaną wioskę.\"\\n\\n\"Było to dla nich takie proste — w końcu to dwie potężne istoty ukrywające swe prawdziwe moce.\"\\n\\n\"Ciekawe, jaka inna przygoda czeka.\"'",
+      "kr_sha256": "195cdfe1bea59ab4012e11f4674a457f6a06052c716f767a9fe789bd5e44b947",
+      "en_sha256": "6e9ceacf8d64e061ca5ce250de27a7011452684f424980c51d7bd3c19441aed5",
+      "origin": "ai"
+    },
+    "dataList[id=10704].options[#2].message": {
+      "pl": "Ach, to była wyprawa po hełm Mambrino",
+      "kr_sha256": "9bc833f772bacd1db170fb772104a71095deea9912860387903af4685709b531",
+      "en_sha256": "1d8a8b841ab1fc67d452b3183485603a916f55d33f7b0ef06390a0c110d78d25",
+      "origin": "ai"
+    },
+    "dataList[id=10704].options[#2].messageDesc": {
+      "pl": "Zyskaj zasoby E.G.O Smutku i Zazdrości",
+      "kr_sha256": "206c97eb3fbc26215e1415fb6cf4ccdffd62bfe108032b5a370625ea205579c5",
+      "en_sha256": "d698dbb0b25b91abfd385f286c43aa145be82d85130948b5b318098d0a29d641",
+      "origin": "ai"
+    },
+    "dataList[id=10704].options[#2].result[#0]": {
+      "pl": "\"Po długiej, uciążliwej podróży Rycerz i Giermek przywłaszczyli sobie wielki hełm Mambrino.\"\\n\\n\"Nie mając pojęcia o prawdziwych mocach hełmu.\"\\n\\n\"Ciekawe, jaka inna przygoda czeka.\"'",
+      "kr_sha256": "bb5d2307559fca3923c9b176b0aee6cfe385954908e7a07da4cabc96a74afb0e",
+      "en_sha256": "7389d3ebee2383070186dacaf476218ffad77b01b59e1e5c544c345af6748326",
+      "origin": "ai"
+    },
+    "dataList[id=837901].desc": {
+      "pl": "Miś z pluszu spogląda na nas smutnym spojrzeniem. Kilka ostrych gwoździ przebija jego ciało.",
+      "kr_sha256": "37000355421871a5ed19679b3af8be0ef554cee26ff8597b9f9adefedb9cd951",
+      "en_sha256": "7ae3a24e6eb85b22a9d3dcb66e4d9b8e5c44967f62c7677b362eb7e17f76abc8",
+      "origin": "ai"
+    },
+    "dataList[id=837901].options[#0].message": {
+      "pl": "Przytul pluszowego misia.",
+      "kr_sha256": "d364ee952d8a92c603b0fff60409ee625812fe8c86561c0248bfebbc7c9478d0",
+      "en_sha256": "d490ea4c758fe640ef50e7d7afe7e562dd2a5c64e41716534c5fceed851f7f07",
+      "origin": "ai"
+    },
+    "dataList[id=837901].options[#0].messageDesc": {
+      "pl": "Wybierz, by obniżyć Moc Starcia Anomalii. Przy udanym teście Żądzy wybrana Persona traci nieco PŻ, lecz w wielkim stopniu odzyskuje Poczytalność",
+      "kr_sha256": "f7743950c56f27e877659ab79777827f3b23eb1f2d365bf015d6a9edc3d5058c",
+      "en_sha256": "8e13b12c8d266890f5ca5e1d11e2d693ee3c6cf24e038e0c7bbb0607b00e14da",
+      "origin": "ai"
+    },
+    "dataList[id=837901].options[#1].message": {
+      "pl": "Odwracamy wzrok.",
+      "kr_sha256": "ba90f0207d17e8d8d386eef7c86bde9a045ec61561b2163ca3bb99dc59f596a5",
+      "en_sha256": "31ece2c8f4c95a7decc3e3153ecda51eda2fdf97959b2f01e94f92cf3c768661",
+      "origin": "ai"
+    },
+    "dataList[id=837901].options[#1].messageDesc": {
+      "pl": "Wszystkie Persony tracą Poczytalność",
+      "kr_sha256": "2ef95c4c209783b547ac2ffb24d271591da120ab8dbdedf566656a5d51e607b3",
+      "en_sha256": "aead76d0012087778e1b0b0332c8e93da065539a205eacfc3c664ae414721124",
+      "origin": "ai"
+    },
+    "dataList[id=837901].options[#1].result[#0]": {
+      "pl": "Chyba te gwoździe wyglądały zbyt groźnie.\\n\\nNikt nie chciał podchodzić do pluszowego misia.\\n\\nMiś opada ramionami, wyraźnie zraniony.\\n\\nWiększość Grzeszników ewidentnie żałowała tej decyzji.",
+      "kr_sha256": "1d585cd6a35df5f1189be65af09c5f7c332fedeba57e60fe9becae10005376ae",
+      "en_sha256": "7cafe9cf217387f76c5b464be30ea4fb2955b1391c55614391bd78a10016e732",
+      "origin": "ai"
+    },
+    "dataList[id=837901].subDesc": {
+      "pl": "NIEUŻYWANY TEKST",
+      "kr_sha256": "0c81cb467d0d13c45007c8295b42d61a7b97158fe1752284d53b1a329596aa47",
+      "en_sha256": "7f6b54f18004fcc897be0aad426f4324537ce2b9df296500988fb1d71b5ace24",
+      "origin": "ai"
+    }
+  }
+}

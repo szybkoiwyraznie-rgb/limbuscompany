@@ -1,0 +1,52 @@
+{
+  "entries": {
+    "dataList[key=D2501].texts[#0].text": {
+      "pl": "Noiry zostawiły stosy ubrań u podstawy tego filaru.",
+      "kr_sha256": "32d545337a50fa7f360d3ecc3c4f18cc478243c27cedba4fc32f4e03cf1d9add",
+      "en_sha256": "14a27601d1589d4a0e4ad69bf10664bf7c1da24cd81d2fbab7cbaac4ab4bd357",
+      "origin": "ai"
+    },
+    "dataList[key=D2501].texts[#1].text": {
+      "pl": "Choć musiały być niegdyś artykułami luxury, straciły wartość po sezonach zaniedbania.",
+      "kr_sha256": "9a25e76e96f9ca234218145c045a223b3bd6450e2ccaf213f007d7d7657f4590",
+      "en_sha256": "b0d59b73ca33eb52a52bbe7baba9fd8325d532d872fab7735ce1483eaebd4fda",
+      "origin": "ai"
+    },
+    "dataList[key=D2502].texts[#0].speaker": {
+      "pl": "Le Néant",
+      "kr_sha256": "cfb611d656410c2ac6122c360bcc4c441eda41edaf337ac19ab26fc064d6cc5c",
+      "en_sha256": "1ce9931b86f46efa9c961becdefa9cb95420b0ef21e8032c2f123e25ad1cde65",
+      "origin": "ai"
+    },
+    "dataList[key=D2502].texts[#0].text": {
+      "pl": "... Nie wiem, czy jesteś zaciekawiony, czy po prostu chcesz mnie zabić, ale nieważne. Rób, co chcesz.",
+      "kr_sha256": "784f7dd9c9900de6095f1cb8d0e8973cc7d1821008b018390d8969ccdbc51b87",
+      "en_sha256": "1379daf344e1e6e9b2a607e0dbc96ae8bc71574d6aa0768c262eb50322f09af4",
+      "origin": "ai"
+    },
+    "dataList[key=D2502].texts[#1].speaker": {
+      "pl": "Le Néant",
+      "kr_sha256": "cfb611d656410c2ac6122c360bcc4c441eda41edaf337ac19ab26fc064d6cc5c",
+      "en_sha256": "1ce9931b86f46efa9c961becdefa9cb95420b0ef21e8032c2f123e25ad1cde65",
+      "origin": "ai"
+    },
+    "dataList[key=D2502].texts[#1].text": {
+      "pl": "To „życie” tutaj to tylko bezsensowna symulacja, która i tak opadnie, gdy Grand Magasin się rozsypie.",
+      "kr_sha256": "870d93f402ff4b738d3ed20561c4be1b17d743e540807048f547a65db7411fbb",
+      "en_sha256": "3bb979773e1069ecd8d8dccac8af6dca985790e4279e68f58e3b8e13652dc77a",
+      "origin": "ai"
+    },
+    "dataList[key=D2503].texts[#0].speaker": {
+      "pl": "Le Néant",
+      "kr_sha256": "cfb611d656410c2ac6122c360bcc4c441eda41edaf337ac19ab26fc064d6cc5c",
+      "en_sha256": "1ce9931b86f46efa9c961becdefa9cb95420b0ef21e8032c2f123e25ad1cde65",
+      "origin": "ai"
+    },
+    "dataList[key=D2503].texts[#0].text": {
+      "pl": "Obcy tego dokonali. Wszystko jest tak, jak mówiła.",
+      "kr_sha256": "68269af17fcef1da5ecc1c56297d5f70807796d896a4b2e507f37e77ee8c26ab",
+      "en_sha256": "09fe8de431a30703cbfdb4f890861d28488a7526991cdaf00fbeca7ba6f2a9de",
+      "origin": "ai"
+    }
+  }
+}

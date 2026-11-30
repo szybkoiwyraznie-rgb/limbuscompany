@@ -1,0 +1,24 @@
+get|Say, Manager Bud, you like fireworks?
+lobby_morning|Sun’s bright today. Oughta be more than enough light.
+lobby_noon|No wonder everyone was in a rush, it’s lunchtime.
+lobby_night|Good grief, why do they have to keep everyone so late? Don’t I deserve some downtime to smoke, at least?
+smalltalk1|What’s up? If you’re bored, feel free to hang with me for a bit.
+smalltalk2|Check this out, Manager Bud. Thanks to this here, I don’t need to carry a lighter around. Tried giving Ryōshū a light the other day, but she got all snappy, calling it “inartistic” or whatever.
+smalltalk3|‘Bout Meursault? He’s, eh… kinda like a brick wall, but others say we make a good team.
+smalltalk4|“Isn’t this prosthetic arm uncomfortable?” Nah, not at all. You have no idea how much the lack of feeling helps me in fights. As long as it knows no pain, my arm’s invincible. That’s all I care.
+smalltalk5|I hate the frontline. If I can, I wanna stay at the back and chill, just flinging some flames every so often.
+neglect|Where’d you go, Manager Bud? Welp, guess I’ll take a smoke break…
+formation|Sure, let’s burn some stuff.
+battleentry|Not sure my body will work with me… but orders are orders.
+battle_select|What is it, Manager Bud?
+battle_endcommand|Let’s get right into it.
+battle_break|Ugh!
+battle_enemy_break|Pretty flammable, aren’t ya?
+battle_kill|Next.
+battle_allydead|Told you to watch it…
+choice_success_p|A better choice than I expected.
+choice_fail_n|Fire can leave dire consequences if you aren’t careful with it…
+battle_clear|Well… That punch I threw at the end was pretty cool, wasn’t it?
+battle_clear_ex|Man, I strained myself. That’s a week’s worth of excuses I could use.
+battle_defeat|Ignition’s not working well today…
+gacksung|C’mon, I don’t need all this. You’re pressuring me into working harder.

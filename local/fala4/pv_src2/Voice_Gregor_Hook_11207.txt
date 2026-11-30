@@ -1,0 +1,24 @@
+get|Hooh... Yeah, that's me. The first mate of the Twinhook Pirates. What, want an autograph?
+lobby_morning|Hey~ Good morning. Oh, talk'll have to wait. Right, lads! I want a report! How are our 'side jobs' doing~?
+lobby_noon|Lunch? On a ship? Lunch ain't a thing in the life of a sailorman, friend. Just eat when you're starting to feel peckish. If you steal from our food storage, though... Now that's asking to get tied to the mast.
+lobby_night|It's getting late... And I can feel the call of alcohol from outside. Hook, you bastard. Where the hell are you? I'd love to get out for a bit, but I've got responsibilities.
+smalltalk1|Mermaid Perfume ain't such a lucrative venture. Gotta branch out like a kraken. Intel, Whale oil, or even people!
+smalltalk2|What, we're poking too many hornet's nests? Well, that's just the life of a pirate. ... Besides, we've got somebody looking out for us.
+smalltalk3|Hey, wait up. Wait up. Hostages? A bit crude to call them that, nah? We're just having... very important guests over for business. And we're just putting up some of that tough guy act.
+smalltalk4|Uh huh. Yep yep. This is a threat. Come with us, or I'll give your skull a new hole to breathe out of. No, I'm not gonna shoot you. Bullets are pricey, y'know. Instead... lemme introduce you to my hook right here.
+smalltalk5|Now just go in ahead and rest up in that shipping container, 'kay? Wait~ Tsk tsk! Why are you shuddering? You'll have plenty of time for that once we get you situated nicely in that cold storage. Don't waste your strength now~
+neglect|Sigh~ Doin' this kinda boring desk job on a portship... Makes me miss the days Hook and I used to sail the high Lakes, looting treasures, ships...
+formation|Need a first mate?
+battleentry|Fine, I'll do it myself.
+battle_select|I'm busy. Go bother one of my underlings.
+battle_endcommand|I'll poke you a new breathing hole.
+battle_break|What...
+battle_enemy_break|Flapping like a torn sail, huh?
+battle_kill|Heh, that was nothing.
+battle_dead|I-I can't die like this... The M-Middle will...
+choice_success_p|Heh, easier than picking open a treasure chest.
+choice_fail_n|What'd I say? I'm not good with this kinda thing.
+battle_clear|Another day, another profitable business. Let's take some of 'em as our guests.
+battle_clear_ex|Well, we wiped the floor with them. That doesn't leave much for our... 'business'. Hm, let's check their wallets and see what they've got.
+battle_defeat|Haah... I got your faces and names... Once the Big Sister gets here, you're finished. All of you.
+gacksung|You wanna work together? Hmm~ Well, sure. I think you'll do. Well, then... let's make this work.

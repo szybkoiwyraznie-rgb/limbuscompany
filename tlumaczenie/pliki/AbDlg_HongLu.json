@@ -1,0 +1,130 @@
+{
+  "entries": {
+    "dataList[id=10].teller": {
+      "pl": "Kurokumo Hong Lu",
+      "kr_sha256": "f8f13f2c532f9d907fef5ea967eca3404d6603aa6e4ac4dd449f4ddc8d08ee31",
+      "en_sha256": "fb0a8adbeb1f8cdfbaf0af392e802d83456492977268a0778d342e8f111ff6e7",
+      "origin": "ai"
+    },
+    "dataList[id=11].teller": {
+      "pl": "Kurokumo Hong Lu",
+      "kr_sha256": "f8f13f2c532f9d907fef5ea967eca3404d6603aa6e4ac4dd449f4ddc8d08ee31",
+      "en_sha256": "fb0a8adbeb1f8cdfbaf0af392e802d83456492977268a0778d342e8f111ff6e7",
+      "origin": "ai"
+    },
+    "dataList[id=12].teller": {
+      "pl": "Kurokumo Hong Lu",
+      "kr_sha256": "f8f13f2c532f9d907fef5ea967eca3404d6603aa6e4ac4dd449f4ddc8d08ee31",
+      "en_sha256": "fb0a8adbeb1f8cdfbaf0af392e802d83456492977268a0778d342e8f111ff6e7",
+      "origin": "ai"
+    },
+    "dataList[id=13].teller": {
+      "pl": "Kurokumo Hong Lu",
+      "kr_sha256": "f8f13f2c532f9d907fef5ea967eca3404d6603aa6e4ac4dd449f4ddc8d08ee31",
+      "en_sha256": "fb0a8adbeb1f8cdfbaf0af392e802d83456492977268a0778d342e8f111ff6e7",
+      "origin": "ai"
+    },
+    "dataList[id=14].teller": {
+      "pl": "Kurokumo Hong Lu",
+      "kr_sha256": "f8f13f2c532f9d907fef5ea967eca3404d6603aa6e4ac4dd449f4ddc8d08ee31",
+      "en_sha256": "fb0a8adbeb1f8cdfbaf0af392e802d83456492977268a0778d342e8f111ff6e7",
+      "origin": "ai"
+    },
+    "dataList[id=1].dialog": {
+      "pl": "To równie łatwe jak jedzenie ciastek ryżowych, które moi słudzy przynosili do mych ust.",
+      "kr_sha256": "1d99b081e296eabc282e276444a46305b10b212e9ee584f5ca2a44572fc65532",
+      "en_sha256": "1fed744b7e30720825eb423d18723849e3269c9a24186b00907d7cf35c3ae708",
+      "origin": "ai"
+    },
+    "dataList[id=1].teller": {
+      "pl": "Hong Lu",
+      "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
+      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
+      "origin": "ai"
+    },
+    "dataList[id=2].dialog": {
+      "pl": "Myślę, że tym się zajmę!",
+      "kr_sha256": "a61f61112b6b80eb1797e5b2a65aab9f2f6eddd8908368f4847fad62dad13e4f",
+      "en_sha256": "7d48697779235aa7398b1a79e2fd0d99b84a001dd00ad3913c657d64d598993b",
+      "origin": "ai"
+    },
+    "dataList[id=2].teller": {
+      "pl": "Hong Lu",
+      "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
+      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
+      "origin": "ai"
+    },
+    "dataList[id=3].dialog": {
+      "pl": "Hmm, no cóż. Dobrze. Zrobię to.",
+      "kr_sha256": "3553c65ed8ea8a3eba3ca77aee97a5231d81b4d8712d4a086d5ea8de80714ab5",
+      "en_sha256": "22bc2d36490f7e235b8063b0d574e8a73ce9a67469a82ab9a6c5b141382be6e6",
+      "origin": "ai"
+    },
+    "dataList[id=3].teller": {
+      "pl": "Hong Lu",
+      "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
+      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
+      "origin": "ai"
+    },
+    "dataList[id=4].dialog": {
+      "pl": "Myślę… że to zadanie dla kogoś innego, nie uważasz?",
+      "kr_sha256": "977c27eba34b3c8506701a03ea9e994de4fef2c1f013b94c7b30b842874142f3",
+      "en_sha256": "ec9f55ce67a6b32db78ac6692d7bb97d96389fcd96053e7f83488854a99544b8",
+      "origin": "ai"
+    },
+    "dataList[id=4].teller": {
+      "pl": "Hong Lu",
+      "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
+      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
+      "origin": "ai"
+    },
+    "dataList[id=5].dialog": {
+      "pl": "Ah, właśnie przypomniałem sobie, że mam pilne sprawy do załatwienia…",
+      "kr_sha256": "69c51b455382002e5fa9f13be0d59b0edca9d9fa33db66e9e98fece52a47ba8d",
+      "en_sha256": "603ce4ee216ee9d1524e32e94869f169c66f5afc1181d6fac5b1c90bbefb9cd1",
+      "origin": "ai"
+    },
+    "dataList[id=5].teller": {
+      "pl": "Hong Lu",
+      "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
+      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
+      "origin": "ai"
+    },
+    "dataList[id=6].dialog": {
+      "pl": "Ahaha, nie ma potrzeby sypać na mnie chwały.",
+      "kr_sha256": "d814b845a8a7e8c7aa4b2fa8249d425c7bbeb38d2c1b866dc1bd0dca6d5213e0",
+      "en_sha256": "5230efae0fe49537aa9399c91dce3dc8545516f3e1123ba6f490249f7a10e5aa",
+      "origin": "ai"
+    },
+    "dataList[id=6].teller": {
+      "pl": "Hong Lu",
+      "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
+      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
+      "origin": "ai"
+    },
+    "dataList[id=7].dialog": {
+      "pl": "Och kochanie~ Nie obwiniaj się aż tak. To po prostu nie był twój dzień.",
+      "kr_sha256": "bd33060cd9133dc91fe4930b7a9e30a5040c5aefe0bd68ffcc94a795d94dda60",
+      "en_sha256": "033eafe24909ac8eb831fafae87043df607a7afb450c5b0b9c454358d7286cad",
+      "origin": "ai"
+    },
+    "dataList[id=7].teller": {
+      "pl": "Hong Lu",
+      "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
+      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
+      "origin": "ai"
+    },
+    "dataList[id=8].teller": {
+      "pl": "Kurokumo Hong Lu",
+      "kr_sha256": "f8f13f2c532f9d907fef5ea967eca3404d6603aa6e4ac4dd449f4ddc8d08ee31",
+      "en_sha256": "fb0a8adbeb1f8cdfbaf0af392e802d83456492977268a0778d342e8f111ff6e7",
+      "origin": "ai"
+    },
+    "dataList[id=9].teller": {
+      "pl": "Kurokumo Hong Lu",
+      "kr_sha256": "f8f13f2c532f9d907fef5ea967eca3404d6603aa6e4ac4dd449f4ddc8d08ee31",
+      "en_sha256": "fb0a8adbeb1f8cdfbaf0af392e802d83456492977268a0778d342e8f111ff6e7",
+      "origin": "ai"
+    }
+  }
+}

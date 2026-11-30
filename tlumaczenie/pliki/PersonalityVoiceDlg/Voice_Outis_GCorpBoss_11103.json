@@ -1,0 +1,244 @@
+{
+  "entries": {
+    "dataList[id=battle_allydead_11103_1].desc": {
+      "pl": "Śmierć sojusznika",
+      "kr_sha256": "799f5b4441c724a22ba095d2d03a9467f2ec24c625c3f7e78b1ec6922d00f72a",
+      "en_sha256": "eebaab5b4f511d3e29fd9ffa54b4dd988c5b1b4fe5284777db47909464c4d2a5"
+    },
+    "dataList[id=battle_allydead_11103_1].dlg": {
+      "pl": "Dziś apel całego oddziału.",
+      "kr_sha256": "5ca05cbea01f4797d95fd42524bd8e6b0893496fab2dfa2656427f7ed2ed2e85",
+      "en_sha256": "d18b1bd3e738f5e58ce4528d2fdd25fe23f0f5e9fe4c03b6c42921f16a58ec58"
+    },
+    "dataList[id=battle_break_11103_1].desc": {
+      "pl": "Przełamanie",
+      "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
+      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
+    },
+    "dataList[id=battle_break_11103_1].dlg": {
+      "pl": "Tsk!",
+      "kr_sha256": "2dc6af085f4fe0a1aaa7260968d09339d2aa44aa3f8de4b5026303a0d33b7d9b",
+      "en_sha256": "26b73a34c9d4ce83fd459e22c2a450cb182468b359115e074ebb5ce13b124778"
+    },
+    "dataList[id=battle_clear_11103_1].desc": {
+      "pl": "Zwycięstwo",
+      "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
+      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_11103_1].dlg": {
+      "pl": "Gorsi od owadzich rojów.",
+      "kr_sha256": "33e64d59c91680049258016888ce08ee16aa411a64b3b16f62d75f8f5dad9789",
+      "en_sha256": "3054b191ac2c88242e674e3419673279171b6201997b37cb3204f4602c0f51b2"
+    },
+    "dataList[id=battle_clear_ex_11103_1].desc": {
+      "pl": "Zwycięstwo EX CLEAR",
+      "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
+      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
+    },
+    "dataList[id=battle_clear_ex_11103_1].dlg": {
+      "pl": "Przyznaję. Pańskie umiejętności dowódcze dorównują moim.",
+      "kr_sha256": "04d6d7e2285ac967dd0b97e864544feac1b5ce43e6930d8f77bf6a86b400198d",
+      "en_sha256": "78ba68774f227ba84915bc2ae6810f2dd1174ef938d224a9e965d79ec9940e7c"
+    },
+    "dataList[id=battle_defeat_11103_1].desc": {
+      "pl": "Porażka",
+      "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
+      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
+    },
+    "dataList[id=battle_defeat_11103_1].dlg": {
+      "pl": "Gdybym tylko miała naczelne dowództwo…",
+      "kr_sha256": "2b0508310d2adefede91276ada82c413e27e129dd353fac0424a3b421c5b093a",
+      "en_sha256": "860999f382c3e2e586e0401f1188e093e998439f533d0a611f262d7ba6b3ae51"
+    },
+    "dataList[id=battle_endcommand_11103_1].desc": {
+      "pl": "Rozpoczęcie ataku",
+      "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
+      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_11103_1].dlg": {
+      "pl": "Nacieram.",
+      "kr_sha256": "9b9a23dac81ab2b6371cdd222dfe9504616f052057196886013d0e9307b6a2fa",
+      "en_sha256": "3348f48587dea159b13336d1bbb9cad727d0a4ac75ef4c74e10b784010826f11"
+    },
+    "dataList[id=battle_enemy_break_11103_1].desc": {
+      "pl": "Przełamanie wroga",
+      "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
+      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
+    },
+    "dataList[id=battle_enemy_break_11103_1].dlg": {
+      "pl": "Znalazłam słaby punkt.",
+      "kr_sha256": "5fad03d77cc7241af937b1485ba335cb43ea102e9f6a1d143382bb4c84fc0f5d",
+      "en_sha256": "365145dfbea1f8651446995c067a1bcdb13a17657cfa28458bc5d9614f565f41"
+    },
+    "dataList[id=battle_kill_11103_1].desc": {
+      "pl": "Pokonanie wroga",
+      "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
+      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_11103_1].dlg": {
+      "pl": "Dokąd teraz?",
+      "kr_sha256": "5aa32c2890ca19119cf730fe689482a5f460d4e91bb49e86a7c3a13230d2c010",
+      "en_sha256": "fab515bff9847b293b349a406e87569e59512734110404582031ed48571ed7ee"
+    },
+    "dataList[id=battle_select_11103_1].desc": {
+      "pl": "Wybór w walce",
+      "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
+      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
+    },
+    "dataList[id=battle_select_11103_1].dlg": {
+      "pl": "Potrzebuje pan rady?",
+      "kr_sha256": "cf48c6a2383154134d3c6fd92fc95479c7a815467a914508c175a5eedff023f8",
+      "en_sha256": "86aadba6e65a3aa56c1b120ac8eb3b29637d3163a32d15590c1d61054e7f27ab"
+    },
+    "dataList[id=battleentry_11103_1].desc": {
+      "pl": "Wejście na etap",
+      "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
+      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_11103_1].dlg": {
+      "pl": "Liczę i tym razem na pańskie dowodzenie.",
+      "kr_sha256": "e4905a2767a0c67a53204550cd15991688a6d98a71fa0c4c8f109896a90393b5",
+      "en_sha256": "633f6a79b0742c1bfdb43ceeb83ffda56ad23cd57afc1f8430e8b1e7512ab091"
+    },
+    "dataList[id=choice_fail_n_11103_1].desc": {
+      "pl": "Nieudana próba",
+      "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
+      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
+    },
+    "dataList[id=choice_fail_n_11103_1].dlg": {
+      "pl": "Nie każdy rozkaz może być doskonały.",
+      "kr_sha256": "82bca616e5bb549825cdf983f6c5b4794b5c3f37f57946bb95edbff9fd6cf73d",
+      "en_sha256": "13ce91e638fec7c2a06df513f1cfc9792ecc2673e2e1f80182c0060bde116bae"
+    },
+    "dataList[id=choice_success_p_11103_2].desc": {
+      "pl": "Udana próba",
+      "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
+      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_11103_2].dlg": {
+      "pl": "Znakomite dowodzenie.",
+      "kr_sha256": "5853f4bd2571b9b257b7cf69f12f1facd04f34a7454415e6bfc4a30b1687e19a",
+      "en_sha256": "a5c3d9577f2f03d4a42b51c05543527bad58717d0ea17a92066c274a7fb94206"
+    },
+    "dataList[id=formation_11103_1].desc": {
+      "pl": "Wybór do składu",
+      "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
+      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
+    },
+    "dataList[id=formation_11103_1].dlg": {
+      "pl": "Gotowa do natarcia!",
+      "kr_sha256": "ef4949a022cd2c1024c9a7a8439d2e4520ea946d806bbd951df7a0f1459559b7",
+      "en_sha256": "abf3e3b26cb0539503578d4dc77ed6eae7825567ac8c2a3f4c74625630a5a486"
+    },
+    "dataList[id=gacksung_11103_1].desc": {
+      "pl": "Synchronizacja",
+      "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
+      "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_11103_1].dlg": {
+      "pl": "Czołem! Dołożę wszelkich starań.",
+      "kr_sha256": "4840e1d92c022626812f34c1053e5601c282057039e089ebd53edb44bd53237a",
+      "en_sha256": "67c738210e8bb468a01a1b8aafc42eaad9fbaadeaafa6619d08192558280a80e"
+    },
+    "dataList[id=get_11103_1].desc": {
+      "pl": "Pozyskanie Tożsamości",
+      "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
+      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
+    },
+    "dataList[id=get_11103_1].dlg": {
+      "pl": "Od tej chwili każdy, kto skrzywi się na mój widok, zostanie wydalony z szeregu.",
+      "kr_sha256": "5c20cfce3432d90f9c22cee56249ba6d53cb51c1ae7f6949a504e494f0afc49b",
+      "en_sha256": "f05ab45688675e960c3a80a56ec17bc19d989bd78c3679072ccd73499bb88b13"
+    },
+    "dataList[id=lobby_morning_11103_1].desc": {
+      "pl": "Poranne powitanie",
+      "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
+      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_11103_1].dlg": {
+      "pl": "W moim słowniku nie ma miejsca na zaspanie. Kto podczas wojny beztrosko się wyleguje, szybko ginie.",
+      "kr_sha256": "ddf2ead9cfebd9dd6d6d49b9da135064dee5841c52c84f5c81301e3d45408054",
+      "en_sha256": "8d43e55242ae3d24dba897fd293313f66e7564e4bf3ae3e7f453e5a8a5cea311"
+    },
+    "dataList[id=lobby_night_11103_1].desc": {
+      "pl": "Wieczorne powitanie",
+      "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
+      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
+    },
+    "dataList[id=lobby_night_11103_1].dlg": {
+      "pl": "Od dawna nie przespałam porządnie nocy. Widziałam na własne oczy, że wystarczy na chwilę zamknąć oczy, a wszystko może obrócić się w ruinę.",
+      "kr_sha256": "896cfcb64df407f0c0261f0791741e91905ea9ead22750475ffcf12a8b3761c8",
+      "en_sha256": "1b9da0c39c48147e9869ada0b297b403a50bcbb9480e9e33033cacc7834b3442"
+    },
+    "dataList[id=lobby_noon_11103_1].desc": {
+      "pl": "Popołudniowe powitanie",
+      "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
+      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_11103_1].dlg": {
+      "pl": "Wszyscy tylko myślą, jak by się szwendać w poszukiwaniu jedzenia… Może trzymajmy w autobusie stały zapas racji polowych?",
+      "kr_sha256": "ccabdc73d66d9b52b471e23d921720ea74bcb7f2df2bc0b060db33afa3fa6dc4",
+      "en_sha256": "868f5e128937de2e944ac4283717560e5ac595f31c362c734926649f53c27c42"
+    },
+    "dataList[id=neglect_11103_1].desc": {
+      "pl": "Bezczynność",
+      "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
+      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
+    },
+    "dataList[id=neglect_11103_1].dlg": {
+      "pl": "Może zarządzić apel całego oddziału…",
+      "kr_sha256": "c3589fded4ba5938b2724ff4d794fdec89e3d5e4f23162083e40fbfc50b6240e",
+      "en_sha256": "2056a7a4b5356f4267544f48794fef063aa33ab5ebd1eb8408115e5aa37da627"
+    },
+    "dataList[id=smalltalk_11103_1].desc": {
+      "pl": "Rozmowa 1",
+      "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
+      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_11103_1].dlg": {
+      "pl": "Nie sądziłam, że go tu spotkam. Bohatera pola bitwy, który zniknął zaraz po wojnie…",
+      "kr_sha256": "6b25e5293ad17b51a711ee2380a29a50d1bce4541516e7dff9509c7e0534e706",
+      "en_sha256": "7cc65f1f27af14eccfd70fe320e8cf347efacd127201697de3656945e0a5bef0"
+    },
+    "dataList[id=smalltalk_11103_2].desc": {
+      "pl": "Rozmowa 2",
+      "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
+      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
+    },
+    "dataList[id=smalltalk_11103_2].dlg": {
+      "pl": "Owadzie roje nie znają słowa “odwrót”. Szarżują bez cienia wahania i obgryzają nawet trupy.",
+      "kr_sha256": "9a805d41312760790dd0ac0109c8ac0b3d605462ad1156dbc530b8d048504783",
+      "en_sha256": "4ed0188073d575d4fd5834d0a24f6dd1dfa3571a14b27352cb8f061704b04ddc"
+    },
+    "dataList[id=smalltalk_11103_3].desc": {
+      "pl": "Rozmowa 3",
+      "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
+      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_11103_3].dlg": {
+      "pl": "Moi dawni podwładni… na jeden mój gest szarżowali tak długo, aż ze wszystkiego, co żyło, zostawały same skorupy. W przeciwieństwie do tych tutaj.",
+      "kr_sha256": "817437124ee90277d4307676745094e7186e370c11e480f524841de4c96a7a26",
+      "en_sha256": "65099dfdb6a46fe048dd2957320b17cfe427c07922e62ce1c0b6ea95f756059b"
+    },
+    "dataList[id=smalltalk_11103_4].desc": {
+      "pl": "Rozmowa po synchronizacji 1",
+      "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
+      "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
+    },
+    "dataList[id=smalltalk_11103_4].dlg": {
+      "pl": "Wciąż nie mogę przywyknąć do błękitnego nieba. Do tego, że mogę swobodnie oddychać. I że dzień nie zaczyna się od wrzasków i okrzyków.",
+      "kr_sha256": "2546bb0b6d01a4783218f5e8b91f02aa40fcf09f0de1b02276b2a5eeae7c7693",
+      "en_sha256": "983de0335d72e8acd562fb3e800895920e7892bb5856d75338615be0db4c6bae"
+    },
+    "dataList[id=smalltalk_11103_5].desc": {
+      "pl": "Rozmowa po synchronizacji 2",
+      "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
+      "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_11103_5].dlg": {
+      "pl": "Słuchać rozkazów kogoś bez doświadczenia bojowego - w moim słowniku to było nie do przyjęcia. Ale… uczę się, że od każdej reguły są wyjątki.",
+      "kr_sha256": "661b18131c749b30129aa5224457e1cac6a0a46574f938268f84b6173d6fbce6",
+      "en_sha256": "c8219c1928ac9ad47689a899990f9f2a843c00f53e1400d590a65169e19db35c"
+    }
+  }
+}

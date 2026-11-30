@@ -1,0 +1,24 @@
+get|Tell me your destination, and I’ll guide you there.
+lobby_morning|There are many things I fail to comprehend, and those who are late to work are one of them. I believe timely arrival is a basic requirement for an employee to meet.
+lobby_noon|I often expose myself to sunlight at this hour. It may be attributed to the fact that the nature of my occupation prevented me from seeing it frequently.
+lobby_night|Few people enjoy conversing with me. That would make you a strange one, Manager.
+smalltalk1|I am familiar with dead bodies. Familiarity does not assure pleasantness, however.
+smalltalk2|Don Quixote says she is proud to have joined W Corp. I found that rather curious.
+smalltalk3|If you’re ever taking a WARP train, you may let me know, Manager. I will personally pick up your pieces.
+smalltalk4|If it is actually that important to empathize with others… they should have stated as much in the company guidelines.
+smalltalk5|W Corp. saw particularly many resignations. The quitting employees always had copious amounts of tears and saliva about their faces. I did not make an active effort to comprehend their behavior.
+neglect|Do make sure to return in time.
+formation|Understood, I’ll get you to your destination.
+battleentry|Onto our destination.
+battle_select|You are certainly a peculiar individual.
+battle_endcommand|Removing obstacles.
+battle_break|Hmpfh!
+battle_enemy_break|I am not particularly amused.
+battle_kill|I won’t have to collect these remains.
+battle_allydead|I’ll collect their remains later.
+choice_success_p|I merely followed the procedures.
+choice_fail_n|This was not in the procedures.
+battle_clear|The corpses here are more durable than what I work with.
+battle_clear_ex|All of them have been segmented into adequate pieces.
+battle_defeat|It’s a necessary step for familiarization.
+gacksung|Promotions… That, I am used to.

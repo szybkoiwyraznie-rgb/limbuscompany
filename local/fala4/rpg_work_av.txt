@@ -1,0 +1,417 @@
+19111 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The oil-soaked leather is drying out.
+####
+19112 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Voices can be heard among the passing shadows.
+####
+19113 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+How far are you gonna go over one lousy hide?
+####
+19114 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The season's gonna change soon and we're due to move up anyway... can't we just bring any old leather?
+####
+19115 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Adamant Customer
+####
+19116 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Nope. Definitely not.
+####
+19117 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The more you break leather in... the more it molds itself to you.
+####
+19118 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The color, the creases, even the way it moves... it all starts to take after me!
+####
+19119 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Those leathers over there... they haven't been broken in to me.
+####
+19120 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+A hazy figure of a customer keeps lingering in the same spot.
+####
+19121 | RPGSystem/rpg-loc-dialogue-route-a.json
+<Had a feeling this would happen... and sure enough, we're back here.>
+####
+19122 | RPGSystem/rpg-loc-dialogue-route-a.json
+<Yeah... let's not make a habit of it. But if things get bad enough, we should at least remember it's an option.>
+####
+19123 | RPGSystem/rpg-loc-dialogue-route-a.json
+<Wait, this makes me wonder... Why do the rest of us get dragged back to the restroom when Meursault is the only one who dies?> 
+####
+19124 | RPGSystem/rpg-loc-dialogue-route-a.json
+Because I am the subject to which the symbol is bound. Therefore, when I die, it would appear that both you and the other Sinners are returned to this restroom as well, Manager.
+####
+19125 | RPGSystem/rpg-loc-dialogue-route-a.json
+So what, that makes us some kinda ghosts now?
+####
+19126 | RPGSystem/rpg-loc-dialogue-route-a.json
+... That would be an inaccurate classification. However, if it aids your understanding, there is no practical issue with regarding it as such.
+####
+19127 | RPGSystem/rpg-loc-dialogue-route-a.json
+If that is indeed how this mechanism operates... then it may have tactical value, depending on the circumstances.
+####
+19128 | RPGSystem/rpg-loc-dialogue-route-a.json
+Tactical value...?
+####
+19129 | RPGSystem/rpg-loc-dialogue-route-a.json
+Indeed. What bears note is that, regardless of circumstance, our course appears certain to return us unto this privy.
+####
+19130 | RPGSystem/rpg-loc-dialogue-route-a.json
+Precisely. If we are cornered beyond reasonable escape, or our route becomes irretrievably lost... this could serve as a means of withdrawal.
+####
+19131 | RPGSystem/rpg-loc-dialogue-route-a.json
+I'd really prefer if we... didn't start treating this like an escape route.
+####
+19132 | RPGSystem/rpg-loc-dialogue-route-a.json
+Such a being... had never once entered my sight prior to our arrival at the restroom.
+####
+19133 | RPGSystem/rpg-loc-dialogue-route-a.json
+<Huh...?>
+####
+19134 | RPGSystem/rpg-loc-dialogue-route-a.json
+...Dante, why don'tcha rest a little longer if you're outta juice? We found Meur already, so...
+####
+19135 | RPGSystem/rpg-loc-dialogue-route-a.json
+The Sinners kept casting worried glances at the hands of my clock. Once they finally moved away, I went straight to Meursault and asked him what was going on.
+####
+19136 | RPGSystem/rpg-loc-dialogue-route-a.json
+<What the hell happened just now, Meursault? Do you—>
+####
+19137 | RPGSystem/rpg-loc-dialogue-route-a.json
+... I do remember, Manager.
+####
+19138 | RPGSystem/rpg-loc-dialogue-route-a.json
+To answer your question, the reason the other Sinners have no memory of what occurred is because we were "returned."
+####
+19139 | RPGSystem/rpg-loc-dialogue-route-a.json
+<"Returned"...?>
+####
+19140 | RPGSystem/rpg-loc-dialogue-route-a.json
+It means that the Grand Magasin was reset to a point before a particular choice was made.
+####
+19141 | RPGSystem/rpg-loc-dialogue-route-a.json
+<It just appeared out of nowhere and killed Meursault. It even blocked off the way out so we couldn't escape...>
+####
+19142 | RPGSystem/rpg-loc-dialogue-route-a.json
+This appears to be a phenomenon that most are incapable of perceiving. You and I, however, appear to be exceptions.
+####
+19143 | RPGSystem/rpg-loc-dialogue-route-a.json
+<Okay, fine, putting that aside... what caused the reset in the first place...?>
+####
+19144 | RPGSystem/rpg-loc-dialogue-route-a.json
+It likely wanted you to make a different choice.
+####
+19145 | RPGSystem/rpg-loc-dialogue-route-a.json
+... Because the choice you made before was not bound in chains.
+####
+19146 | RPGSystem/rpg-loc-dialogue-route-a.json
+I should probably take a moment to collect my thoughts before we head out.
+####
+19147 | RPGSystem/rpg-loc-dialogue-route-a.json
+Why did that entity appear...
+####
+19148 | RPGSystem/rpg-loc-dialogue-route-a.json
+... and why were we sent back...?
+####
+19149 | RPGSystem/rpg-loc-dialogue-route-a.json
+<Why would something like that even be wandering around a department store...?>
+####
+19150 | RPGSystem/rpg-loc-dialogue-route-a.json
+... Sorry, what are we talking about?
+####
+19151 | RPGSystem/rpg-loc-dialogue-route-a.json
+<You know, that entity we just encountered, it was...>
+####
+19152 | RPGSystem/rpg-loc-dialogue-route-a.json
+... was neither a Distortion nor an Abnormality.
+####
+19153 | RPGSystem/rpg-loc-dialogue-route-a.json
+And yet... I couldn't say with any confidence whether I should really call it...
+####
+19154 | RPGSystem/rpg-loc-dialogue-route-a.json
+Oh, come on. You can't get us all curious and then just trail off like that, Manager Bud.
+####
+19155 | RPGSystem/rpg-loc-dialogue-route-a.json
+<... human.>
+####
+19156 | RPGSystem/rpg-loc-dialogue-route-a.json
+<I'm talking about that monster with all those nails driven into its back.>
+####
+19157 | RPGSystem/rpg-loc-dialogue-route-b.json
+Not... now...
+####
+19158 | RPGSystem/rpg-loc-dialogue-route-b.json
+When fate... has fallen into alignment...
+####
+19159 | RPGSystem/rpg-loc-dialogue-route-b.json
+The eyes are fixed upon the shoes.
+####
+19160 | RPGSystem/rpg-loc-dialogue-route-b.json
+The sound of sorrowful weeping is heard no more.
+####
+19161 | RPGSystem/rpg-loc-dialogue-route-b.json
+Torn too badly to be stitched back together.
+####
+19162 | RPGSystem/rpg-loc-dialogue-route-b.json
+<Phew, looks like Pwie's able to come in here with the rest of us.>
+####
+19163 | RPGSystem/rpg-loc-dialogue-route-b.json
+<... Is it just me, or do they seem somewhat less... hyper?>
+####
+19164 | RPGSystem/rpg-loc-dialogue-route-b.json
+Pwie's childlike curiosity seems to have been dampened and replaced with mild anxiety ever since entering the Fount.
+####
+19165 | RPGSystem/rpg-loc-dialogue-route-b.json
+Hmm... Must be because it's too crowded in here.
+####
+19166 | RPGSystem/rpg-loc-dialogue-route-c.json
+... It's the restroom.
+####
+19167 | RPGSystem/rpg-loc-dialogue-route-c.json
+... (She says nothing more, but her smile lingers still.>
+####
+19168 | RPGSystem/rpg-loc-dialogue-route-c.json
+... Star...
+####
+19169 | RPGSystem/rpg-loc-dialogue-route-c.json
+... (She gazes at me without a word. The serene smile on her face suggests that she regards us favorably.)
+####
+19170 | RPGSystem/rpg-loc-dialogue-route-c.json
+To find the path you want... You have to defeat the Warden.
+####
+19171 | RPGSystem/rpg-loc-dialogue-route-c.json
+Just as we were about to head back outside after dying for the nth time, a voice stopped us.
+####
+19172 | RPGSystem/rpg-loc-dialogue-route-c.json
+... There is... an easier way. Do you want... to take it?
+####
+19173 | RPGSystem/rpg-loc-dialogue-route-c.json
+It will be safe... if you sink...
+####
+19174 | RPGSystem/rpg-loc-dialogue-route-c.json
+Put this on... and head to the dark place...
+####
+19175 | RPGSystem/rpg-loc-dialogue-route-c.json
+The woman in blue wrapped the scarf around Meursault.
+####
+19176 | RPGSystem/rpg-loc-dialogue-route-c.json
+The pain... won't change... and will be silent...
+####
+19177 | RPGSystem/rpg-loc-dialogue-route-c.json
+It's... going to be okay, now...
+####
+19178 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... Ah, behold! Hath not the radiance vanished entirely from the one who pursueth us? Perchance 'tis the moment we may fell the foe!
+####
+19179 | RPGSystem/rpg-loc-dialogue-route-c2.json
+True... Though simply moving on is an option, too.
+####
+19180 | RPGSystem/rpg-loc-dialogue-route-c2.json
+&+? !+@ *! &&@ !@$?%+ ?@@#
+####
+19181 | RPGSystem/rpg-loc-dialogue-route-c2.json
+^^# $*+ % @?# +&?& $*^@
+####
+19182 | RPGSystem/rpg-loc-dialogue-route-c2.json
+%! ##+% !!* %%!# &!$+$
+####
+19183 | RPGSystem/rpg-loc-dialogue-route-c2.json
+$$%! @++ !#* +? %$$ ^^+&
+####
+19184 | RPGSystem/rpg-loc-dialogue-route-c2.json
+?#@& #!! # *! %@ *$* @^@ @%^$# @%$ !##@ @!#?& #*?#
+####
+19185 | RPGSystem/rpg-loc-dialogue-route-c2.json
+!+% %@@ *#&%? @% !%% ^+! @!& &#* %#+ +#* #^*& ?#+&@?
+####
+19186 | RPGSystem/rpg-loc-dialogue-route-c2.json
+*@ ?&# #&+& $ *&*% ?& ?%# ?!@!
+####
+19187 | RPGSystem/rpg-loc-dialogue-route-c2.json
+? &#& !?^ #$ @!^ ***$
+####
+19188 | RPGSystem/rpg-loc-dialogue-route-c2.json
+$+? *%+%@ %? $+^!
+####
+19189 | RPGSystem/rpg-loc-dialogue-route-c2.json
+#!$! $?* %*^% @#+ *#@!
+####
+19190 | RPGSystem/rpg-loc-dialogue-route-c2.json
+@^&% ? +? $#% *%@?
+####
+19191 | RPGSystem/rpg-loc-dialogue-route-c2.json
+!*# % !@ ???& $?$$
+####
+19192 | RPGSystem/rpg-loc-dialogue-route-c2.json
+@&? ?! ?$+^ ^@^$ #!& ^@&
+####
+19193 | RPGSystem/rpg-loc-dialogue-route-c2.json
+@$! ^?? ^&* ?*& $!%
+####
+19194 | RPGSystem/rpg-loc-dialogue-route-c2.json
+@*$ #+$ $&%? &*% # *%$? +? && ^%!*$
+####
+19195 | RPGSystem/rpg-loc-dialogue-route-c2.json
+*!& *?+ +?*?
+####
+19196 | RPGSystem/rpg-loc-dialogue-route-c2.json
+?+ &$ ?%@& @#& ^!% +@ *! *%+ ^&& ?$%@+
+####
+19197 | RPGSystem/rpg-loc-dialogue-route-c2.json
+?% ^## +! +??% ^ *^^ #+% ?@#+!
+####
+19198 | RPGSystem/rpg-loc-dialogue-route-c2.json
+?#%& ?$ ^^$ %*& $^ &% $*#&? +! ^*+$ *+ !**^
+####
+19199 | RPGSystem/rpg-loc-dialogue-route-c2.json
+#@+ %@!? &^ #%@ @# %! *$ +$ ^$ *$+?!
+####
+19200 | RPGSystem/rpg-loc-dialogue-route-c2.json
+%%!% ### &&? *@& @! *%? #@! ?*! *#!
+####
+19201 | RPGSystem/rpg-loc-dialogue-route-c2.json
+!!@ ^?$ #%& ^+@^ ?%&& !@@ &+$+ &!@ #!%& ?*$!+$
+####
+19202 | RPGSystem/rpg-loc-dialogue-route-c2.json
+^+& $!@ ##^ $$# %?$*? &#!$ +$?
+####
+19203 | RPGSystem/rpg-loc-dialogue-route-c2.json
+?$?! ?@?%
+####
+19204 | RPGSystem/rpg-loc-dialogue-route-c2.json
+!&$ ?&@? #! +! ^& @&@* +^*! #@+%
+####
+19205 | RPGSystem/rpg-loc-dialogue-route-c2.json
+?+!* ?%# $@ +% ^+ ?$!$@ *!
+####
+19206 | RPGSystem/rpg-loc-dialogue-route-c2.json
+$?^$$ ?? ?@* + ^+ $%$@ +#
+####
+19207 | RPGSystem/rpg-loc-dialogue-route-c2.json
+%% ?^ @^^?%% ?# ^$ ^^!
+####
+19208 | RPGSystem/rpg-loc-dialogue-route-c2.json
++*^* $ ^## $$# &% *!#@ !^%* $#+ %&+$
+####
+19209 | RPGSystem/rpg-loc-dialogue-route-c2.json
+@+* %?% ? %! %@#
+####
+19210 | RPGSystem/rpg-loc-dialogue-route-c2.json
+@%*^ &!?$+
+####
+19211 | RPGSystem/rpg-loc-dialogue-route-c2.json
+^^%$ #%*?& ??%?
+####
+19212 | RPGSystem/rpg-loc-dialogue-route-c2.json
+%@ &+?# @^$# ^% +#? +@&^ ??
+####
+19213 | RPGSystem/rpg-loc-dialogue-route-c2.json
+*#@ + @+ ??$ @ +&# !^%^
+####
+19214 | RPGSystem/rpg-loc-dialogue-route-c2.json
+#&^ ?*! #$% *@^ &# ?+@ *^+$%
+####
+19215 | RPGSystem/rpg-loc-dialogue-route-c2.json
++^ &$% @? ?* !% !#^ !!#& +&!*
+####
+19216 | RPGSystem/rpg-loc-dialogue-route-c2.json
+$*#& !* @$#$ *? +$ %#^ ^% *#@&^%#
+####
+19217 | RPGSystem/rpg-loc-dialogue-route-c2.json
+** &#@ &?&% *? *^*^* ?&+% *+ !#*% ?%@ @ %%$@
+####
+19218 | RPGSystem/rpg-loc-dialogue-route-c2.json
+*??@ %* #&+ &&^ ?!& ^%$ %@@&
+####
+19219 | RPGSystem/rpg-loc-dialogue-route-c2.json
+^ #?# $??& ?+* %*& *@+ %^ ^*&! #$ !@! ?$^
+####
+19220 | RPGSystem/rpg-loc-dialogue-route-c2.json
+##&## ?@&^
+####
+19221 | RPGSystem/rpg-loc-dialogue-route-c2.json
+The Sinners all look to me for judgment.
+####
+19222 | RPGSystem/rpg-loc-dialogue-route-c2.json
+With endings both returned to my memory, I ruminate upon what the third might hold, and find myself becoming more curious... than afraid.
+####
+19223 | RPGSystem/rpg-loc-dialogue-route-c2.json
+It must have been a grueling struggle to bear it all without us. Now, let us stand together against yet another trial.
+####
+19224 | RPGSystem/rpg-loc-dialogue-route-c2.json
+I took a moment to briefly vent about the things we'd gone through to Yi Sang.
+####
+19225 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Faust's judgment was, ultimately... correct.
+####
+19226 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Unlike... mine...
+####
+19227 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... I should probably leave her alone for now.
+####
+19228 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Fie! To think that such a tale of adventure was almost forgotten whole...! Forsooth, there could be no greater horror...
+####
+19229 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Simply say the word, and we shall sally forth once again toward the peak. I have faith in thee, Manager Esquire!
+####
+19230 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Don Quixote proclaims confidently with redoubled determination.
+####
+19232 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... What was severed has been patched together again. Well, I think I appreciated it more than I'd have thought I would.
+####
+19233 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Araya rattles affirmatively.
+####
+19234 | RPGSystem/rpg-loc-dialogue-route-c2.json
+I see a bit of my old self in Meursault—burying his true feelings, hiding them from others... But there are differences, I think.
+####
+19235 | RPGSystem/rpg-loc-dialogue-route-c2.json
+What state must his heart be in, to continue moving despite the futility of it all?
+####
+19236 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Had a discussion about Meursault with Hong Lu.
+####
+19237 | RPGSystem/rpg-loc-dialogue-route-c2.json
+You alright, mate? I don't think you've ever had to rewind this much, even back inside that hellish meat train.
+####
+19238 | RPGSystem/rpg-loc-dialogue-route-c2.json
+I still remember how you used to squirm and thrash on the ground, screamin' about how much it hurt, and now you ain't even twitchin'. You're always all or nothin', eh?
+####
+19239 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Heathcliff tapped on my clock head for a while.
+####
+19240 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... I get why you couldn't tell us about the loops, but hmm...
+####
+19241 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... Okay, did you <i>have</i> to brush me off like that every single time, though? I know I ask a lot of questions, but it was like you just didn't want to deal with—
+####
+19242 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Got told off by Ishmael.
+####
+19243 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Aside from feeling like I missed out due to the memory shenanigans... Hey, I wasn't half bad here, huh?
+####
+19244 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Kinda wish I got to do more here than just one floor, but... hey, I was still pretty smooth~ huh?
+####
+19245 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Praised Rodya, who seemed pretty satisfied with herself.
+####
+19246 | RPGSystem/rpg-loc-dialogue-route-c2.json
+So... I wonder what her deal was? She did help us at the end of the day, but...
+####
+19247 | RPGSystem/rpg-loc-dialogue-route-c2.json
+... I feel even more mystified than I was when I met Demian.
+####
+19248 | RPGSystem/rpg-loc-dialogue-route-c2.json
+Sinclair still seems curious about the lady of the Fount.
+####
+19249 | RPGSystem/rpg-loc-dialogue-route-c2.json
+You've done excellent work so far, despite the demanding circumstances.
+####
+19250 | RPGSystem/rpg-loc-dialogue-route-c2.json
+I would expect no less from our Executive Manager.
+####

@@ -1,0 +1,24 @@
+get|Hippity-hop… Out on a bop… The rabbit hops in. To smash it to bits!
+lobby_morning|What? Never seen a hare up early to wash his face before?
+lobby_noon|Got any good missions for me? The kind that gets the blood pumping and eyes fierce… One of those exciting ones.
+lobby_night|I may not look it, but I’m a nocturnal creature—means the dark spurs me further.
+smalltalk1|Oi there! If you’ve got time for silly chinwags, send me on a mission instead.
+smalltalk2|I’m a rabbit. I go anywhere with grass to graze.
+smalltalk3|Who says rabbits’re weak? Ever seen what happens when you try to fight a horde of starving coneys?
+smalltalk4|Don’t get too bitter if I wallop you while I’m fightin’, mate. It’s in the rabbit’s nature.
+smalltalk5|That clock of yours seems pretty useful, so why don’tcha join the Rabbit Team and hop with me?
+neglect|Did you know? A rabbit’s got good ears, too.
+formation|Right, time to graze some grass.
+battleentry|I spy with my eyes a fresh patch of grass!
+battle_select|Got some sort of bombastic plan?
+battle_endcommand|Hop on!
+battle_break|Hah…!
+battle_enemy_break|Go on and get wild for me!
+battle_kill|Huff, that feels good to chew.
+battle_allydead|Kicked it already? Were you getting lonely or what.
+choice_success_p|Easy as salad.
+choice_fail_n|I was following the orders. You can say your complaints to the high heid yins.
+battle_clear|How’s that? Remarkably strong and unbelievably fast, eh?
+battle_clear_ex|My muscles are quivering with excitement. Got anyone else to scuffle? I’m just getting started!
+battle_defeat|No time for rest. We’re going right back in!
+gacksung|Alright, now that’s what I like to see!

@@ -1,0 +1,421 @@
+17431 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Now it needs a name.
+####
+17432 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+You... want to give the bug a name?
+####
+17433 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+They appear to have developed a significant emotional attachment to it.
+####
+17434 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Mhm. You call me "Pwie." This one needs a name, too.
+####
+17435 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... Well, your bug, your call. How about you pick whatever feels right?
+####
+17436 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... "Wriggle."
+####
+17437 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<Our next stop is the escalator hall.>
+####
+17438 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Glad you saved it in time, you hear?
+####
+17439 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+… Dante.
+####
+17440 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<... That's not true.>
+####
+17441 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<Faust has already more than pulled Faust's weight.>
+####
+17442 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... I see. Yes, certainly... Faust... would have done so.
+####
+17443 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<color=#ebcaa2>So this escalator's finally been nailed down completely.</color>
+####
+17444 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<color=#ebcaa2>Now it'll forever stay as a ladder going downward.</color>
+####
+17445 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<color=#ebcaa2>Poor thing. Thrown over the edge to go down and never up... all for your sake, and it'll never even know why.</color>
+####
+17446 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<color=#ebcaa2>Until... as always... the Grand Magasin reaches its end.</color>
+####
+17447 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Meursault's expression did not change. Even so...
+####
+17448 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... I would prefer that you refrain from saying such things.
+####
+17449 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<color=#ebcaa2>Why? Did I strike too close to your mother?</color>
+####
+17450 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+I assume you do not intend to explain the full basis of your decisions...
+####
+17451 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<color=#ebcaa2>Just remember—the entire reason your mother was here, and... the reason I'm still here... is to keep on nailing.</color>
+####
+17452 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Leaving Jeanne's voice echoing behind us, Meursault and I continued down toward B2.
+####
+17453 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Nevertheless, your seeming prescience and unexpected familiarity with this place have not gone unnoticed.
+####
+17454 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+So far, I have generally kept the specific inferential chain behind my conclusions undisclosed...
+####
+17455 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... and I am aware this has become a source of frustration for many of the Sinners—including yourself.
+####
+17456 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... I believe I now understand a small portion of that frustration.
+####
+17457 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<Maybe the day will come when we can both talk to each other with all of our cards on the table.>
+####
+17458 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Perhaps.
+####
+17459 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+And... it has been some time since Faust's operational utility was reduced to so marginal a degree.
+####
+17460 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Then... this one.
+####
+17461 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<Good. This one it is. Down we go.>
+####
+17462 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Rotten meat. Pwie ate it no problem, but we probably shouldn't.
+####
+17463 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Found a few dead larvae tucked in some corner of a dark alleyway.
+####
+17464 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... Unlike during our last attempt, Le Néant are starting to reveal themselves.
+####
+17465 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Up, down, up, down... There are so many.
+####
+17466 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Man... Checking every last one would take us all day, even with Pwie pitching in.
+####
+17467 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<It's fine. We already learned the trick for getting down on the other floor.>
+####
+17468 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+That is fortunate news. We are spared from having to unwillingly partake in an inefficient and methodologically unsound group scavenger hunt through each and every escalator in this chamber.
+####
+17469 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<... So that's what you were thinking earlier.>
+####
+17470 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+We possess the Golden... correction, we possess Wriggley... And we know the definition required to establish the destination. The descent should present no further difficulty.
+####
+17471 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<... In that case...>
+####
+17472 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<Maybe we can let Pwie pick whichever escalator catches their eye.>
+####
+17473 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... The escalator is merely a medium, Manager. The specific unit selected will not affect the result.
+####
+17474 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<I know. I just thought having a choice might make the whole thing more fun for Pwie.>
+####
+17475 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Pwie. Select the escalator you like best.
+####
+17476 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+The one I like best? Like Wriggley...?
+####
+17477 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Correct. Choose the one you find yourself looking at the longest.
+####
+17478 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<... We did spend quite a lot of time down here...>
+####
+17479 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+What've you got that faraway look for, Manager Bud?
+####
+17480 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... Welcome back, you hear?!
+####
+17481 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+What's taking her so long? She just needs to grab the larva from the storage and come back, right?
+####
+17482 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Do you have further business down here?
+####
+17483 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+They look busy. Better not get too close.
+####
+17484 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Strangers, wondering if you have eyeballs on you, you hear?
+####
+17485 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Boucher's here, you hear? *slurp*
+####
+17486 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Sous Chef tells us while wiping the saliva off her mouth.
+####
+17487 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Pass through the fish market to find the Shore, you hear? You go now bring the larva back, you hear?
+####
+17488 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+No need to proceed to the Food Court now, Manager. We should inspect the meat hanging from the ceiling first.
+####
+17489 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+A sign marked "No Entry" blocks the path leading downward.
+####
+17490 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+I can hear the faint sound of waves from the other side.
+####
+17491 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+The path ahead is thick with fishy odor and densely obstructed by fabric.
+####
+17492 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+For now, there seems to be no reason to force our way through.
+####
+17493 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+We examine the cut of meat hanging from the ceiling.
+####
+17494 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+A scrap of Golden Hide is lodged between the ribs. When peeled free, it quivers ever so softly in my hand.
+####
+17495 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Obtained "Ruminations of the Prey".
+####
+17496 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<... Let's head to the Food Court. Best we save as much time as we can.>
+####
+17497 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+An ascending escalator with no end in sight. There is no telling where it might... My head's starting to spin. I should just stop thinking about it.
+####
+17498 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+A descending escalator whose depth is impossible to gauge. Perhaps its far end is sealed.
+####
+17499 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+An escalator that leads to a blocked wall.
+####
+17500 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+A staircase, a ladder, a hill, a shoe... I try repeating what Meursault said, but to me, it remains an inactive escalator going nowhere.
+####
+17501 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Though only a small part of it has been trimmed, it's turned into a foul cut of spoiled meat.
+####
+17502 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+A sign blocks the path farther in.
+####
+17503 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... What...? That's... a larva... How did you...
+####
+17504 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+It's... breathing still. It's alive.
+####
+17505 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Hand it over... I'll trade you eyeballs. Anything...
+####
+17506 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Is this thing... worth its weight in gold down here?
+####
+17507 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... We are not considering relinquishing the larva.
+####
+17508 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+That heavy gray broth... I could taste it again... Squeeze the juices straight from a living one...
+####
+17509 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Chop, dice, stir-fry... tiny pulps, bursting with juices between my teeth... aah... I'm salivating.
+####
+17510 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Don't let them take it. They'll kill it.
+####
+17511 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Wasn't planning on handing it over without a fight. Hm? Hold on. You're worried about the larva itself?
+####
+17512 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+It's twitching weakly. It will die soon.
+####
+17513 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Its eyes and tentacles are twitching violently like it's seizing.
+####
+17514 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+So that's where the fishy smell was coming from.
+####
+17515 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+The eye darts around.
+####
+17516 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Pwie's eyes dart around.
+####
+17517 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... Darn, do we have to pay for this? Pwie just poked it, and y'know, with the "you touch it, you buy it" rule and everything...
+####
+17518 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+According to the announcement heard upon our entry to the Grand Magasin, it is likely that this degree of contact is permitted.
+####
+17519 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<Hey, wait a minute... Is this another larva? Looks a bit like that larva from Boucher's storehouse.>
+####
+17520 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+It has been altered to fool the viewer. Patches of leather and flesh were sown together to resemble the outward appearance of a larva.
+####
+17521 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Really? Who'd lie about this kinda stuff?
+####
+17522 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Pwie is poking a creature wriggling around inside the water tank. It seems to have drawn their interest.
+####
+17523 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Gheee...
+####
+17524 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Poke, poke, poke... Did they just poke it in the eye?
+####
+17525 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<i>GHEEEEEEEHHHHH!</i>
+####
+17526 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<... Meursault, can you stop Pwie from doing that?>
+####
+17527 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Meursault picked Pwie up and put them down a good distance away from the water tank.
+####
+17528 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<Huh, a creature inside a water tank... I wonder if it's food?>
+####
+17529 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+.. Yes. It appears to be one of the cooking ingredients sold at the Food Court.
+####
+17530 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+There's something at the bottom of the water tank, slowly being crushed by the weight of what is laid on top of it.
+It doesn't take long before more are poured over it, crushing what was once on top of the tank.
+####
+17531 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+They twitch intermittently, rapping on the tank walls... but the noise eventually dies down.
+####
+17532 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... It looks like it's hurting.
+####
+17533 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... Death is the end? But... Even if they die, they can start again.
+####
+17534 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+That distinction is meaningless. The new existence is not a continuation of the previous one.
+####
+17535 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Pwie turned toward another being that existed within the water tank and observed it thoughtfully, watching as it was slowly crushed to death under the weight of others.
+####
+17536 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Pwie pointed to the bottom of the water tank. 
+####
+17537 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Something shriveled and dried up is slowly getting flattened beneath the weight pressing down on it.
+####
+17538 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Oof... yeah, that's kinda rough to look at. Want me to pull it out?
+####
+17539 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+But... then the ones on top would get hurt...
+####
+17540 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Fair point... Then should we pull all of them out? Not sure that's such a good idea, though...
+####
+17541 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+... It's too late.
+####
+17542 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Just as Faust said, it was already too late. The thing being flattened gave one last sickening whimper before it was crushed completely.
+####
+17543 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+...If you die, it doesn't hurt anymore. But... I still don't like it.
+####
+17544 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Because death is the end.
+####
+17545 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+It seems whatever falls here is picked up and placed inside the water tank.
+####
+17546 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+It's been abandoned for a while.
+####
+17547 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Wonder if digging in will reveal the ship?
+####
+17548 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+The ship is buried so deeply. We're going to need some machinery to pull it out.
+####
+17549 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Tried digging into the side, but the ship's body is still far from visible.
+####
+17550 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+What look like black threads wrap around my ankles. Somehow, I don't soak up the water.
+####
+17551 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Too ragged to block out the sun or the rain.
+####
+17552 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Reminiscent of the U Corp. beach beyond the boundary we weren't allowed past.
+####
+17553 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Meursault tried to push it open to no avail. It looks as though it was designed to never be opened.
+####
+17554 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+I stand beneath the shade.
+####
+17555 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Feeling the ocean breeze.
+####
+17556 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+For the first time since we entered the department store, I feel like I'm taking a break.
+####
+17557 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+This looks nothing like a real beach,
+####
+17558 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+but it felt like one, at least for the briefest moment.
+####
+17559 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Just what could possibly be living in here?
+####
+17560 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Ominous warning signs have been nailed into the wall.
+####
+17561 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+I'll never give it up, you hear?!!
+####
+17562 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Ack! Don't hit me, you hear?
+####
+17563 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+It hurts, you hear?! Leave me alone, you hear?!
+####
+17564 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Why won't you stop beating me, you hear...?
+####
+17565 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+You must be doing this for a reason, you hear...? Why won't you say anything, you hear...?!
+####
+17566 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Sous Chef lies motionless on the ground.
+####
+17567 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+<... I don't feel good about this.>
+####
+17568 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+…….
+####
+17569 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+I will now collect the Golden Hide, Manager.
+####
+17570 | RPGSystem/rpg-loc-dialogue-floor-b1-b.json
+Obtained Sous Chef's Golden Hide.
+####

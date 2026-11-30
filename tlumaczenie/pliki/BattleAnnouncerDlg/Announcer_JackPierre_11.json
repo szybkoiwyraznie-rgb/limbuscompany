@@ -1,0 +1,178 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_11_1].dlg": {
+      "pl": "„- Nóż na mięso, piła na kość!\\n„- Zgoda, Pierre.",
+      "kr_sha256": "6ef89e13fcdb0b72eb75cef52c30e37b0422b482113ff87ca6d13b61d630e6b1",
+      "en_sha256": "1a169fadc9e6f41b4c87f056282d2256efc237ac299ac952e4cb616b2982f8be",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_advatk_physical_11_1].dlg": {
+      "pl": "„- Czyste cięcie.\\n„- To jest dopiero idealny kawałek mięsa!",
+      "kr_sha256": "3e9d96fb6929a043f3d16d81d086fefcd187a35823728431c55586bc980caa02",
+      "en_sha256": "82eed03d31fd772f6f428ea9ab0367a5c99589f1cec4a75c700f25bc4f891743",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_advex_11_1].dlg": {
+      "pl": "„- Chyba w końcu wygrają... ale mięso po obu stronach już zepsute.\\n„- C. Nie sprzedamy tego.",
+      "kr_sha256": "a1ffb206c0780e537feb3338c82c8407784af252372586eba4ac6ddff37ad153",
+      "en_sha256": "c032be1340ee7e1a12402acefc8a152d4bbeb571579b47840d6462be2d6017b7",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_break_11_1].dlg": {
+      "pl": "„- Och, zbytnio się pewli?\\n„- Tak sobie pójdą do bruku.",
+      "kr_sha256": "1bd45d63fe83a77391fa0a33b14967500b06573de7168b6bb65926bdd75b51e5",
+      "en_sha256": "c0e7e7091a9d48e4fbabfc5c91e1357275480d61c84661de7833a86bd9c4ee17",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_dead_11_1].dlg": {
+      "pl": "„- Zamienić się w składnik, idąc po składniki...?\\n„- Prawdziwi amatorzy. Prawda, Pierre?",
+      "kr_sha256": "45ed3a595df436773fd1ff5f699f57f994a4e1f7fae70215e9be0016f284742a",
+      "en_sha256": "d10a0696c1bfcc29a1f52cafef28729e3719f464f46f462ebe002663c01bbd31",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialbuff_11_1].dlg": {
+      "pl": "„- Naprawdę rozpierają ich siły.\\n„- Może upiekłaś im placuszki, Pierre? To syci.",
+      "kr_sha256": "97d21ae491ec10f89f216bf183b52c8fb427de3c30ffd2e8f42e980f2b4c812c",
+      "en_sha256": "661630c782b9c51a23c287c6362d3d8d97f623df2dd2ff4c739a2ea206a3df66",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_ally_specialdebuff_11_1].dlg": {
+      "pl": "„- Chyba zjadły zepsute mięso.\\n„- No...? Wyglądają naprawdę żałośnie.",
+      "kr_sha256": "8570613985581474916e8d8ca940ef58d6c480ef3e4e66a482156158198c6dcb",
+      "en_sha256": "a5856cc7f36c7cdef7beba3ed8990c728f5af4508e909ae71a83bdef83a95d4b",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_11_1].dlg": {
+      "pl": "„- Jack~, noże naostrzone?\\n„- Mhm. Gotowe.",
+      "kr_sha256": "a5399245407ab1a983f3db075988634991ea2029ac97c9c8921b20203234d8e8",
+      "en_sha256": "8994e368f6c31274b171c916a60c12d15b9bd56169de6dc57e82709609c35b3c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_cheer_11_2].dlg": {
+      "pl": "„- Ła, popatrzcie! Chodzące składniki!\\n„- Wystarczy zebrać mięso, gdy się pozabijają.",
+      "kr_sha256": "ba3b1244c6aaab58fd7da40e3c60ce81c6d8db95fa8bcafbbe68f9efef8098c3",
+      "en_sha256": "3bf377c18b78e4b5cae8d3a37dd05513715024cce44bdcc44d00e20d4bcb036c",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_danger_11_1].dlg": {
+      "pl": "„- Naprawdę trzeba aż tak daleko chodzić po składniki?\\n„- Jack, gdy znajdziesz się w takiej sytuacji, lepiej uciekaj, dobrze?",
+      "kr_sha256": "2c3fed64ab2c1751089116e9ffe1c42c480d32e19ab07a8cbdd6bef75b2ac8f2",
+      "en_sha256": "cb72f49eac2ac5edf7b156d659c1751098452ea70e55d95c3d791e2c8131e912",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_attr_11_1].dlg": {
+      "pl": "„- Osobliwy wybór narzędzi.\\n„- Ech... Oni tylko tępią własne ostrza.",
+      "kr_sha256": "daa55e2226afcde2cbf47a287ae322eb60b90012051e687916e2cdaef0d304be",
+      "en_sha256": "b4eeb712b7ed02b5cfa970b25387e3523cfcf7c6ef9000de016e1246ca3243da",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_disadvatk_physical_11_1].dlg": {
+      "pl": "„- Ochu, to, tak to...?\\n„- Mięso zrobi się gumowate.",
+      "kr_sha256": "f7c60f604234e8484990dd10f45b1ea356f7f37d42ea4efb34503d66e56006c2",
+      "en_sha256": "4cd703f6e361d1682deb89495fc940368a7b2509129198b83d389ed3db806e99",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_adv_11_1].dlg": {
+      "pl": "„- Ehu, sprawa stracona!\\n„- Lepiej uciekać, nim zrobią się z was mielonka.",
+      "kr_sha256": "9f82b3df238b4293a6469526a6b94a106b2abecee61b3796c3e7ae69c55a4622",
+      "en_sha256": "a6181c6073e293b4cf7c1eec0a57408655b8c8ae8e0192522de3d91aa28b1259",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_break_11_1].dlg": {
+      "pl": "„- O. Podoba mi się, gdy są w takim stanie do przywózki.\\n„- Tak też zaopatrujesz się w mięso, Jack?",
+      "kr_sha256": "04036b4a1333222632974e636437191ac956230b360e460f918a69197fe72be3",
+      "en_sha256": "8569c191e3bae80f027d72a7305b0bdee6dd2deafa4f36841a16c416bd5b1a91",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_11_1].dlg": {
+      "pl": "„- Ła~ Cały kawałek składnika odłamał się!\\n„- Mhm. Wygląda na wyborny sztuk.",
+      "kr_sha256": "7e6e609f3e711243cbe626e73b14ac0bf0b156378ba637ce976c1011d943a21e",
+      "en_sha256": "b55271690a160fb48af0e19febd637d3600d659a21b5f1a08fe5873f025b14ed",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_destroy_11_2].dlg": {
+      "pl": "„- Tamta część, którą odłamali wcześniej. Czy mogłabym po nią pójść?\\n„- A czemu nie? Jak będzie ci wygodnie, Jack~",
+      "kr_sha256": "c65da98e9a0c5323bd3c3e760496d20f1bd2b6ae023682f0ff32342c8ac84fa9",
+      "en_sha256": "826d5fed7249fb3681bb417c4e79b391d8bd3d8076b808cd945032a8c9b9cb4f",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialbuff_11_1].dlg": {
+      "pl": "„- Składniki wyglądają dziś wyjątkowo żywiołowo.\\n„- Chyba coś zrobili z mięsem.",
+      "kr_sha256": "33da57dc30c10525ce0f8c4cab1e0a8d15109778097a8c826f3ecb5e8d381226",
+      "en_sha256": "4613f5deaeab63b6c36e283c69f69e25bc8f1a319d4cd6f87c57ac00e9d1ef17",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_11_1].dlg": {
+      "pl": "„- Wyglądają na zmęczone.\\n„- Właśnie teraz trzeba je ubić, by mięso nie zrobiło się twarde~",
+      "kr_sha256": "eb37d5d864c8bcd18abcdec85f52a552f3f3962e46445cde45e9cf0179ef4ebd",
+      "en_sha256": "45fcc2482c6f584b5f6d6d68fe5c27925cf89c4558850ba021303f05793e1a2d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_11_1].dlg": {
+      "pl": "„- Co? Chyba szykują coś zagadkowego...\\n„- Chowajmy się.",
+      "kr_sha256": "38eb99d2490ce81892a23fe47a6d4dd36d11dc52398b1bff3f23d09f5bf9b387",
+      "en_sha256": "5e3fdbf3272f5bb7a4e36f328411b3366c9356740d3cf206b32937f84681deda",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_enemy_specialskill_11_1].dlg": {
+      "pl": "„- Składniki kręcą się w oporach.\\n„- Im bardziej miotają się, tym mięso bardziej zmięknie. Super!",
+      "kr_sha256": "d7238efadb2dbe11dd113a99fe155ed9927a1319bcacfdb6e7cb087cdd77d84a",
+      "en_sha256": "760fd17c1bd05c8e88f1f8e7b26a24940ad9a8c3789f07f16c65e4bff6f02d10",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_equip_11_1].dlg": {
+      "pl": "„- Pierre tu~\\n„- To Jack.\\n„- Co byśmy dziś ugotowali?",
+      "kr_sha256": "5bf7bdfdaf355ace3d7e7476aa0fed3cbca69eff0072921e7fde61803b2583bf",
+      "en_sha256": "4e789103abbec20c370fe1a2544a477abd7e25be862f7644fe063aa5cd4f4b9a",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_killenemy_11_1].dlg": {
+      "pl": "„- Składniki przygotowane. Tylko trochę chaotycznie.\\n„- No~? Cięcie aż do kości to kiepski sposób przyrządzania mięsa na placki.",
+      "kr_sha256": "0b1c59d95c2060aa79b7491c4ffcff97fc7ad0d056ae63a4d9f9933e5d7ad242",
+      "en_sha256": "78aa9622e377c6831db5761c49c4863eb476cc446cbea7309e361adc360388a8",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_multikillenemy_11_1].dlg": {
+      "pl": "„- Ile sztuk pociętych naraz... J-, Jack! Ty też poucz się czegoś takiego!\\n„- Mhm. Może.",
+      "kr_sha256": "76647be08eb26cb07a8bf0ad81164af05a3e7e7a71e20b0c85ec1cdcba5343cd",
+      "en_sha256": "f37c03ec076e499b4d16d1d61213f23592a404ad6107843084181fc63d8ca6b9",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_11_1].dlg": {
+      "pl": "„- Czyż to nie za wiele?\\n„- No! Łagodniej~ Ostrożnie z kośćmi, bo podamy placki z odłamkami kości!",
+      "kr_sha256": "221857c47b858c29b7e36b44282df89427bdc451e77af1407b30a24806845a3c",
+      "en_sha256": "52866d1d1d77d88acd210849ef9e1fe1d58d77543f429ad73778b14059f46157",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_givebigdmg_11_2].dlg": {
+      "pl": "„- Te kawałki mięsa, któreście odłupali? Lepiej je obrobić, zanim je odesłacie.\\n„- I tak wątpię, by na kościach zostało dużo mięsa...",
+      "kr_sha256": "f9682fbfc140bf616ac57b24a58cdde28c9b2ed245d882d8f9462349be6c1f0f",
+      "en_sha256": "156a4e2331907045127cb152d7f2489ae6a2e943d793c86f0a5aaa8fd5bcbc8d",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_11_1].dlg": {
+      "pl": "„- Au, au... To musiało boleć.\\n„- Trzeba było najpierw przywiązać składniki.",
+      "kr_sha256": "b1520bd76e1dfd0d4460970d812972b4df22e88f3781dfea1850adc7ebc3fcb0",
+      "en_sha256": "e1da86c61a5a26ec7850aa0a9188cafff7a01f495e19179bedfae5d942b64991",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_round_takebigdmg_11_2].dlg": {
+      "pl": "„- Wy... Naprawdę dacie radę przywieźć składniki?\\n„- Trzeba będzie przejrzeć kontrakt z dostawcą, Pierre.",
+      "kr_sha256": "ad3e2c95e03eea860dbc4efb9cabde56c6e4ee1b4138db78604a8de2c0bc9ea9",
+      "en_sha256": "e2c4bbc404537657f0f178dd2e69f273d2560f8888d32ee69b605e7a33741374",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_11_1].dlg": {
+      "pl": "„- Chwieją się. Umierają.\\n„- Jeśli już dobije ich koniec, możemy użyć ich jako składników. Co ty na to, Jack?",
+      "kr_sha256": "a1b63cd45e14f5f33718bfe488cd4e68f5061179a1e797ff070fbead55e9cfcb",
+      "en_sha256": "0d19491a4a67a4fa62b16e39682b5b286b2dd89ad08bed97d6ed96a5cee85c76",
+      "origin": "ai"
+    },
+    "dataList[id=announcer_specialcheer_11_2].dlg": {
+      "pl": "„- Uważajcie, bo staniecie się mielonką, co?\\n„- Nie przejmuj się, Pierre. To tylko znaczy, że dostaniemy mięso wstępnie ubite.",
+      "kr_sha256": "da40a7245a0c1045158218a9323ae4b9049ad19add0e459a68aecf6f7099bfce",
+      "en_sha256": "34f198525ce0bb054f822371205427e67bac536366764797383b3a34c88c92f3",
+      "origin": "ai"
+    }
+  }
+}

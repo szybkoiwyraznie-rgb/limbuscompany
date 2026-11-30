@@ -1,0 +1,269 @@
+{
+  "entries": {
+    "dataList[id=battle_break_10807_1].desc": {
+      "pl": "Przełamanie",
+      "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
+      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
+    },
+    "dataList[id=battle_break_10807_1].dlg": {
+      "pl": "Au...",
+      "kr_sha256": "633c8deaa8ef98f458debbb85b098172ea21b7ab02020b55c43790c65961c640",
+      "en_sha256": "47916aa99d9eb91ae4f0c6c3cf7020adcfce7dcea127c1610b483e7e17790061",
+      "origin": "ai"
+    },
+    "dataList[id=battle_clear_10807_1].desc": {
+      "pl": "Zwycięstwo",
+      "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
+      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10807_1].dlg": {
+      "pl": "No chodź, wracajmy do domu, umyć się i odpocząć.",
+      "kr_sha256": "cd1091983bc3f44b383952d811eb9576ef3d979d167668434127aa52c6813fc6",
+      "en_sha256": "250f19a76825393da6e6867c194e4dbbe756d3153eb109089ba739b092655903",
+      "origin": "ai"
+    },
+    "dataList[id=battle_clear_ex_10807_1].desc": {
+      "pl": "Zwycięstwo EX CLEAR",
+      "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
+      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
+    },
+    "dataList[id=battle_clear_ex_10807_1].dlg": {
+      "pl": "Hmm... To będzie całkiem dochodowe. Co powiecie na grilla z jakiegoś lądowego zwierza, po raz pierwszy?",
+      "kr_sha256": "e2f184ffbdc9a04b9e60aea7c8cf76cff8090517bd9cc92b4923d4d70ef46538",
+      "en_sha256": "67fd0b3c0ac38f1b34be215074cb0585cae7807db1720f620c9e327d899d226e",
+      "origin": "ai"
+    },
+    "dataList[id=battle_dead_10807_1].desc": {
+      "pl": "MARTWY",
+      "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
+      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3",
+      "origin": "ai"
+    },
+    "dataList[id=battle_dead_10807_1].dlg": {
+      "pl": "Ah... Haa... Czy to... koniec?",
+      "kr_sha256": "d1e8e449fd1d4f4113b566f7458b890077524aab5c3f80c2421abe46233b1c65",
+      "en_sha256": "206a70e4fd1ad4a2d8be6bd2e86ed0e3f3489df8b81af19d301a2ed725992688",
+      "origin": "ai"
+    },
+    "dataList[id=battle_defeat_10807_1].desc": {
+      "pl": "Porażka",
+      "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
+      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
+    },
+    "dataList[id=battle_defeat_10807_1].dlg": {
+      "pl": "Wzdycham... Teraz muszę zapłacić kary pieniężne, czyż nie?",
+      "kr_sha256": "855a2fa2cf237711148540a3027707b156d035e4c9a2adce1bdec6a2836e0b3b",
+      "en_sha256": "2b6194a3b926468da010149c60f5ceb6a00b0afe5b686ee9bb45acf38f09529f",
+      "origin": "ai"
+    },
+    "dataList[id=battle_endcommand_10807_1].desc": {
+      "pl": "Rozpoczęcie ataku",
+      "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
+      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10807_1].dlg": {
+      "pl": "Harponuję cię i rozłupię.",
+      "kr_sha256": "a119aebaf3a2f84e6e2af84756626009d5b1021af9072168e37e576978bdfde2",
+      "en_sha256": "65ecb9c7fe8d1df980e977f15f8624a7b8aabc0bab2ef64441eeb5bad68c3307",
+      "origin": "ai"
+    },
+    "dataList[id=battle_enemy_break_10807_1].desc": {
+      "pl": "Przełamanie wroga",
+      "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
+      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
+    },
+    "dataList[id=battle_enemy_break_10807_1].dlg": {
+      "pl": "No i jak? Boli, jestem pewna.",
+      "kr_sha256": "6570cb91b9b66c3561c3691712a551f1729a89bf547dc4119175bc9d65ecb9b6",
+      "en_sha256": "4df6e9fc1e4de5532fa38dd6566c5e1a0b6479175e9bc1a6c45fe84a3700a84f",
+      "origin": "ai"
+    },
+    "dataList[id=battle_kill_10807_1].desc": {
+      "pl": "Pokonanie wroga",
+      "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
+      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10807_1].dlg": {
+      "pl": "Zgnieciona.",
+      "kr_sha256": "75a533412932607441d4dec3cd33eb478f2785cd2fc1ea5a5de626c8a4344ea2",
+      "en_sha256": "a98fdb5f5db859be29340561b515ce845a707cc71c5c46d72a5991f128eba31c",
+      "origin": "ai"
+    },
+    "dataList[id=battle_select_10807_1].desc": {
+      "pl": "Wybór w walce",
+      "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
+      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
+    },
+    "dataList[id=battle_select_10807_1].dlg": {
+      "pl": "O co chodzi?",
+      "kr_sha256": "9ea22995bcf982608a82c5da7ca21d7796a1f9dc0666369a1889adf8b0af633b",
+      "en_sha256": "834032dfb827138e4c8e225ad71c83e696cbc58a8c6c82cc83e55e7512a3cf2f",
+      "origin": "ai"
+    },
+    "dataList[id=battleentry_10807_1].desc": {
+      "pl": "Wejście na etap",
+      "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
+      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10807_1].dlg": {
+      "pl": "Gotowa do nurkowania.",
+      "kr_sha256": "c90c4b8f2b94479edd6b6a984c9e479d34f62a9a1ea4a2847d5b3c31cc701e8e",
+      "en_sha256": "b44a63478f89d0d985785200b02bb7f763bea0cd22d517f4151698a6dd14d368",
+      "origin": "ai"
+    },
+    "dataList[id=choice_fail_n_10807_1].desc": {
+      "pl": "Nieudana próba",
+      "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
+      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
+    },
+    "dataList[id=choice_fail_n_10807_1].dlg": {
+      "pl": "Ech, nie jestem co do tego pewna...",
+      "kr_sha256": "5dd9b36f39e3467da3415771b3e6bb5fce35cd64d225fa1d2cf7034f0196566d",
+      "en_sha256": "bb26e198f5831edd3d554002fdca9c54d508985fae07c7895b0282a133bfd6e7",
+      "origin": "ai"
+    },
+    "dataList[id=choice_success_p_10807_2].desc": {
+      "pl": "Udana próba",
+      "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
+      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10807_2].dlg": {
+      "pl": "Świetnie, udało się!",
+      "kr_sha256": "a70ea2f69497981500d53b29113d1c57191b31c661a808e7b99b898d48ea2864",
+      "en_sha256": "eb1954e20d54edad5db3b770fc693151cab12fd5b97dcba90e2ca9f06780bbaa",
+      "origin": "ai"
+    },
+    "dataList[id=formation_10807_1].desc": {
+      "pl": "Wybór do składu",
+      "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
+      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
+    },
+    "dataList[id=formation_10807_1].dlg": {
+      "pl": "Chwytajcie swoje narzędzia, wszyscy.",
+      "kr_sha256": "cd38538c97f8dd99ff84bed283f949c192f32d3c8332584f3acecb43e863b3f5",
+      "en_sha256": "0a6207a9fc0d9b310f9b50029ed30aa0fe15c24963539d4fbae240f3c78f94e7",
+      "origin": "ai"
+    },
+    "dataList[id=gacksung_10807_1].desc": {
+      "pl": "Synchronizacja",
+      "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
+      "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10807_1].dlg": {
+      "pl": "Hup... Zrobiłam kilka modyfikacji w napędzie kraba. Mogę spróbować użyć tego, by złapać wielkiego.",
+      "kr_sha256": "515890b1fbd4ba8c6502dc637d28860e4073f2c6127f7a90f7298c413515dd4a",
+      "en_sha256": "1ce8e9ec68a0f9f766d03a0da210dca2566883add4c043cef3a9f553dd758454",
+      "origin": "ai"
+    },
+    "dataList[id=get_10807_1].desc": {
+      "pl": "Pozyskanie Tożsamości",
+      "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
+      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
+    },
+    "dataList[id=get_10807_1].dlg": {
+      "pl": "Haah, trzymaj dystans. Wciąż mam masy krabów do polowania. Poza tym... na pewno NIE chcesz krabich wnętrzności na sobie.",
+      "kr_sha256": "edde7ec5a59d7ae9096f49e423c101231d05e50d5b01bdbb21a995acb1c36e7b",
+      "en_sha256": "34749b1247f4a2addea6ea7c7120a545599a4d661972bb4997db06cd1a936894",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_morning_10807_1].desc": {
+      "pl": "Poranne powitanie",
+      "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
+      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10807_1].dlg": {
+      "pl": "Wczesny ptak dostaje robaka, wiesz. I kolację. I porę na picie.",
+      "kr_sha256": "ad815cc1a4e104cf465ec835ccc81610f92b2030c3eb4be0e52e0b587555e014",
+      "en_sha256": "172fc591760f8bd768f88c0cea89a19ff04c932deb5a07d504b4f0d64b35c96b",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_night_10807_1].desc": {
+      "pl": "Wieczorne powitanie",
+      "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
+      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
+    },
+    "dataList[id=lobby_night_10807_1].dlg": {
+      "pl": "No, słońce zaszło, i pora mi wracać do domu na dziś. I zgadnij co? Dziś odkorkuję moje sekretne wino! Hehe.",
+      "kr_sha256": "5e723970b6dd0f3c940ab60e90fbe0f2639b983eb4ec91bcbdd07067e7fbe02e",
+      "en_sha256": "5b03b6ddb07756f4413c2eb8a0e91ecfd8c6b53c5011e0ebf35666f48dd0f94e",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_noon_10807_1].desc": {
+      "pl": "Popołudniowe powitanie",
+      "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
+      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10807_1].dlg": {
+      "pl": "Uff... Parzy jak diabli. Poważnie. Chcesz wiedzieć, co więcej? Około południa to miejsce robi się okropnie wilgotne i zaczyna śmierdzieć rybą. To wkurzające.",
+      "kr_sha256": "8cc87797cf4c3cd9f2dd0133f8dd476e18fb61cc62c3a97d1694bcb160073523",
+      "en_sha256": "4bc2c8ee97cc8c11f32118cd34130bb4e38b52e8fb55ab4a5d4ba67b1105d56d",
+      "origin": "ai"
+    },
+    "dataList[id=neglect_10807_1].desc": {
+      "pl": "Bezczynność",
+      "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
+      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
+    },
+    "dataList[id=neglect_10807_1].dlg": {
+      "pl": "Uff... tak tu gorąco...",
+      "kr_sha256": "c2e90a1984724f02b981f901e5153e298b362de29168a3c862c0ab6a9612f5a1",
+      "en_sha256": "ac22e9a5d7557bcfb432f96a41540911743270deffaf66fc28d94e7d4886b68e",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10807_1].desc": {
+      "pl": "Rozmowa 1",
+      "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
+      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10807_1].dlg": {
+      "pl": "Gdyby tylko pogoda była odrobinę chłodniejsza. Ugh...",
+      "kr_sha256": "450d8469e3b7149c7bba9ec19f670237de4d1d5ad7eb64106e496deef480aa9b",
+      "en_sha256": "d9ac149ca742d74a705606d6f83485128bced9cbd90c7fb8f64915faf6bfa5b3",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10807_2].desc": {
+      "pl": "Rozmowa 2",
+      "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
+      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
+    },
+    "dataList[id=smalltalk_10807_2].dlg": {
+      "pl": "Hej... Uważaj z tym napędem kraba. Ma dorabianą przeróbkę ze złomu, więc mógłby połamać twe kości, jeśli nie będziesz uważać.",
+      "kr_sha256": "c252ef9a4c3e62cf2aff901e41e20baf5b16177142f80f25d86b667ac74f7f80",
+      "en_sha256": "d1b0a059002c61f3f072a86722fe798fa73a41a6ec0f4b74ebf8cd34d8f8ae51",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10807_3].desc": {
+      "pl": "Rozmowa 3",
+      "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
+      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10807_3].dlg": {
+      "pl": "Oh, co robię? Uh, trzeba najpierw zdjąć złom ze śmietnikowych krabów, zanim je przetworzymy... Tak robimy nowe rzeczy ze złomu, prowadzimy warsztat i ugotowujemy sobie kolację.",
+      "kr_sha256": "238140a5832c6b2bb50807e092da95eed6d07905f3f24621ccaa0b7ef1e96919",
+      "en_sha256": "1dc0bd2ad28ed7519a05515b67b8fb7f6e2efeadd2a01900244704829831cbcc",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10807_4].desc": {
+      "pl": "Rozmowa po synchronizacji 1",
+      "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
+      "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
+    },
+    "dataList[id=smalltalk_10807_4].dlg": {
+      "pl": "Teraz, kiedy o tym myślę... ten wielki raz wpełzał aż do naszego warsztatu. Zabił wszystkich, którzy pomogli nam stanąć na nogi, i... po prostu odszedł. Nie pielęgnuję jednak żadnej nienawiści do niego. Wielki stwór, ja, oboje walczymy po prostu o przetrwanie. ...Nawet nie wiem, czy to ten sam.",
+      "kr_sha256": "b5e0fb45d8ab72fda0d8df6c91ff0931a7eadf45ab47e7d965343671d35e0764",
+      "en_sha256": "949506f4460f37cef669f97f30943adfdabb98ab9f44aaf01c5a6867a6baff0a",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_10807_5].desc": {
+      "pl": "Rozmowa po synchronizacji 2",
+      "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
+      "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10807_5].dlg": {
+      "pl": "Hmph~ Przestań być abstynentem i dołączaj do nas czasem, co?",
+      "kr_sha256": "8545647a67a9e4336d16b34a5e3bbfefab1a3fa96dbe242cb455ccfb7f241274",
+      "en_sha256": "fd7f45bb22b77e362add6d0d4da78c385dd653d4eb92e045db2c7aa0ab6a0416",
+      "origin": "ai"
+    }
+  }
+}

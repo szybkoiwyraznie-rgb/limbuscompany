@@ -1,0 +1,24 @@
+get|Hm, it’s Outis. What brings you here?
+lobby_morning|Work is under prep at this time of day, so I can do little for you even if you visit me now… Well, I suppose I can hear what you have to say.
+lobby_noon|Lunch? Ah, you can leave it there. I’m rather busy with this document… Oh, you were asking to eat out? Sorry, I can’t make time for that.
+lobby_night|You can leave the office before I do—I’ll be fine. It’s only right that superiors take on difficult matters.
+smalltalk1|Could you get me some black tea? Here’s the money you need. Get something for yourself too.
+smalltalk2|Although I can’t spare much time… I can’t keep someone waiting forever. What is your business?
+smalltalk3|While fieldwork isn’t all too bad… It just doesn’t compare to the comfort of sitting at a desk.
+smalltalk4|Section 6 may be on the bottom rung, but it does have its share of valuable individuals. I’ve been noticing more of them lately… Their taste in drinks matches mine, too.
+smalltalk5|…with all that said, I’ve been meaning to hear the thoughts of someone I know I can trust. …re you dozing off? Hm, work must have worn you out. I’ll give you half a day off, so go get the rest you need. We can talk after you’ve recovered.
+neglect|This is Outis, Director of the Southern Branch’s Section 6. I’m away right now, so if you have any important matters to share, leave a message after the beep.
+formation|Need a field commander?
+battleentry|…Let’s go.
+battle_select|Do you have an opinion you want to voice?
+battle_endcommand|I’ll take charge.
+battle_break|Kgh…
+battle_enemy_break|You’re full of gaps.
+battle_kill|There goes one.
+battle_dead|As I feared… I’m not fit for the field…
+choice_success_p|Just as predicted.
+choice_fail_n|This was… not quite what I predicted.
+battle_clear|That was a fine constitutional. Let’s get back to the office.
+battle_clear_ex|Ran riot a little harder than I thought… It would be a waste to confine these capabilities to a desk.
+battle_defeat|Tch… I’ve rusted all too soon, haven’t I?
+gacksung|This means more fieldwork for me, doesn’t it… Well, fine. I won’t turn down additional experience.

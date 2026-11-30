@@ -1,0 +1,40 @@
+{
+  "entries": {
+    "dataList[id=877401].desc": {
+      "pl": "Miś z pluszu spogląda na nas smutnym spojrzeniem. Kilka ostrych gwoździ przebija jego ciało.",
+      "kr_sha256": "37000355421871a5ed19679b3af8be0ef554cee26ff8597b9f9adefedb9cd951",
+      "en_sha256": "7ae3a24e6eb85b22a9d3dcb66e4d9b8e5c44967f62c7677b362eb7e17f76abc8",
+      "origin": "ai"
+    },
+    "dataList[id=877401].options[#0].message": {
+      "pl": "Przytul pluszowego misia.",
+      "kr_sha256": "d364ee952d8a92c603b0fff60409ee625812fe8c86561c0248bfebbc7c9478d0",
+      "en_sha256": "d490ea4c758fe640ef50e7d7afe7e562dd2a5c64e41716534c5fceed851f7f07",
+      "origin": "ai"
+    },
+    "dataList[id=877401].options[#0].messageDesc": {
+      "pl": "Wybierz, by obniżyć Moc Starcia Anomalii. Przy udanym teście Żądzy wybrana Persona traci nieco PŻ, lecz w wielkim stopniu odzyskuje Poczytalność",
+      "kr_sha256": "f7743950c56f27e877659ab79777827f3b23eb1f2d365bf015d6a9edc3d5058c",
+      "en_sha256": "8e13b12c8d266890f5ca5e1d11e2d693ee3c6cf24e038e0c7bbb0607b00e14da",
+      "origin": "ai"
+    },
+    "dataList[id=877401].options[#1].message": {
+      "pl": "Odwracamy wzrok.",
+      "kr_sha256": "ba90f0207d17e8d8d386eef7c86bde9a045ec61561b2163ca3bb99dc59f596a5",
+      "en_sha256": "31ece2c8f4c95a7decc3e3153ecda51eda2fdf97959b2f01e94f92cf3c768661",
+      "origin": "ai"
+    },
+    "dataList[id=877401].options[#1].messageDesc": {
+      "pl": "Wszystkie Persony tracą Poczytalność",
+      "kr_sha256": "2ef95c4c209783b547ac2ffb24d271591da120ab8dbdedf566656a5d51e607b3",
+      "en_sha256": "aead76d0012087778e1b0b0332c8e93da065539a205eacfc3c664ae414721124",
+      "origin": "ai"
+    },
+    "dataList[id=877401].options[#1].result[#0]": {
+      "pl": "Chyba te gwoździe wyglądały zbyt groźnie.\\n\\nNikt nie chciał podchodzić do pluszowego misia.\\n\\nMiś opada ramionami, wyraźnie zraniony.\\n\\nWiększość Grzeszników ewidentnie żałowała tej decyzji.",
+      "kr_sha256": "1d585cd6a35df5f1189be65af09c5f7c332fedeba57e60fe9becae10005376ae",
+      "en_sha256": "7cafe9cf217387f76c5b464be30ea4fb2955b1391c55614391bd78a10016e732",
+      "origin": "ai"
+    }
+  }
+}

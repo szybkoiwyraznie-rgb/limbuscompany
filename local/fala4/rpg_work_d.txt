@@ -1,0 +1,415 @@
+12951 | rpg-loc-dialogue-floor-1-b.json
+Then... I suppose our only option is to climb toward the top. We found a way to sail through the Great Lake—we will find a way to navigate this place as well.
+####
+12952 | rpg-loc-dialogue-floor-1-b.json
+Thanks to—disregarding the notion of whether "thanks to" would be the most apt choice of words here—the "Liquidation," we're at a much better place than we were on our first attempt.
+####
+12953 | rpg-loc-dialogue-floor-1-b.json
+Our Prestige Tier was already decently high, and all the items we'd purchased with hard-earned eyeballs were still in our possession as well.
+####
+12954 | rpg-loc-dialogue-floor-1-b.json
+We might have an actual shot this time...
+####
+12955 | rpg-loc-dialogue-floor-1-b.json
+<Let's hurry on ahead. Who knows? Maybe we'll come across an escalator or something.>
+####
+12956 | rpg-loc-dialogue-floor-1-b.json
+... I will now brief them regarding any pertinent information.
+####
+12957 | rpg-loc-dialogue-floor-1-b.json
+Point one: This is not a physically constructed...
+####
+12958 | rpg-loc-dialogue-floor-1-b.json
+So you managed to help them to the exit. Thanks to you, more customers can now access our shop.
+####
+12959 | rpg-loc-dialogue-floor-1-b.json
+Whew... We've got so much on our plates at the moment. We need to redesign and revamp the entire lineup, what with the trend changing.
+####
+12960 | rpg-loc-dialogue-floor-1-b.json
+Shame we're forced to part with this material, but that's that...
+####
+12961 | rpg-loc-dialogue-floor-1-b.json
+<color=#916e46>Your attention, please. The Houndstooth Season has officially ended. We are pleased to inform you that...</color>
+####
+12962 | rpg-loc-dialogue-floor-1-b.json
+Good grief! The trend changed again while I was wasting time shooting the breeze with you. Scram if you're not buying anything!
+####
+12963 | rpg-loc-dialogue-floor-1-b.json
+Take a look around. The Casualwear Hall is catered to ever-changing trends. No need to weigh your options when it comes to fast fashion—just get one and dress up before the trend goes!
+####
+12964 | rpg-loc-dialogue-floor-1-b.json
+For Lost Customers:
+Please keep your eyes raised up to enjoy the Rouge collection. Keep your eyes fixed on the ground to enjoy the Noir collection.
+####
+12965 | rpg-loc-dialogue-floor-1-b.json
+Thank goodness. I got sent here after being sentenced to the Sisyphe Penalty, but nobody would explain anything to me! All anyone says are riddles and nonsense when it comes to this place—and I mean people <i>outside</i> as well. The ones here? They even get angry and complain about me not having common sense!
+####
+12966 | rpg-loc-dialogue-floor-1-b.json
+<Yeah, but this guy's as new to this place as we are. Doubt he's got anything revelatory to share with us.>
+####
+12967 | rpg-loc-dialogue-floor-1-b.json
+Dante, I've said this earlier, but you've been acting real weird today. Real Fau-like.
+####
+12968 | rpg-loc-dialogue-floor-1-b.json
+Can I feel your head? Is it getting fired up again?
+####
+12969 | rpg-loc-dialogue-floor-1-b.json
+<No, it's... nothing like that.>
+####
+12970 | rpg-loc-dialogue-floor-1-b.json
+The more I think about it, the fewer reasons there are to keep the Liquidation a secret. But...
+####
+12971 | rpg-loc-dialogue-floor-1-b.json
+Hmmm... I'll let it slide a second time. <i>But</i> that's only because it looks like you've got a plan or something cooking up there. Promise to tell us everything later though, 'kay?
+####
+12972 | rpg-loc-dialogue-floor-1-b.json
+<Yeah, I promise.>
+####
+12973 | rpg-loc-dialogue-floor-1-b.json
+Anyways... What's your name, new guy?
+####
+12974 | rpg-loc-dialogue-floor-1-b.json
+The name's Dubois, by the way. People also call me "Scar D."
+####
+12975 | rpg-loc-dialogue-floor-1-b.json
+I'm real sorry, Dubbs, but... we're in a bit of a hurry right now. Got places to be, ya know? If it isn't something super duper important, can we do this... maybe later? Next time we meet?
+####
+12976 | rpg-loc-dialogue-floor-1-b.json
+And guess what, one person even asked if they could use me as material. Must be some kind of jargon they use in here.
+####
+12977 | rpg-loc-dialogue-floor-1-b.json
+Ah, uh... I-I see. I don't mind, yeah...
+####
+12978 | rpg-loc-dialogue-floor-1-b.json
+So... when didya get here?
+####
+12979 | rpg-loc-dialogue-floor-1-b.json
+That's exactly what I'm trying to figure out. There are no clocks here, and they have this weird way of counting days. Oh! Speaking of clocks—you've got one for a head! Could you tell me what time it is now? I know for sure it's been ages since my last meal, but somehow I don't feel hungry...
+####
+12980 | rpg-loc-dialogue-floor-1-b.json
+Seeing Dubois, I recalled that we never actually got to encounter him again. That is, until now—after the last Liquidation of the entire department store.
+####
+12981 | rpg-loc-dialogue-floor-1-b.json
+He really might've reached a "different" second floor as Faust had explained, but... from what we heard on the third floor about what happens to those who jump on the escalator out of season... It was entirely possible that he'd simply gotten himself killed immediately after joining us.
+####
+12982 | rpg-loc-dialogue-floor-1-b.json
+Whoa, are those uniforms? You must've belonged to a pretty serious Syndicate. Just what did you do that they decided to throw everyone in here as a package?
+####
+12983 | rpg-loc-dialogue-floor-1-b.json
+Hm, how should I put this... They charged us with "caring a lil' too much about a certain colleague of ours", if that makes sense?
+####
+12984 | rpg-loc-dialogue-floor-1-b.json
+<... Alright, that's enough chit-chat. Let's keep moving forward.>
+####
+12985 | rpg-loc-dialogue-floor-1-b.json
+Uhh... Really? Shouldn't we try to learn as much as we can about this place?
+####
+12987 | rpg-loc-dialogue-floor-1-b.json
+Oh! You look like you've just got here, too! Right?
+####
+12988 | rpg-loc-dialogue-floor-1-b.json
+Dubois's eyes dart about nervously.
+####
+12989 | rpg-loc-dialogue-floor-1-b.json
+<color=#916e46>Your attention, please. The Stripe Season has officially ended. We are pleased to inform you that Houndstooth is the new trend.</color>
+####
+12990 | rpg-loc-dialogue-floor-1-b.json
+Something <i>definitely</i> smells fishy here, Dante... But I'll let it slide just this once.
+####
+12991 | rpg-loc-dialogue-floor-1-b.json
+What?! No! I flayed so much skin off my thighs to make those stripe patterns... and it was all for nothing?! I only just got the horizontal lines all the way up to my chin. They can't change the trend <i>now</i>!
+####
+12992 | rpg-loc-dialogue-floor-1-b.json
+I have to fill the new-arrivals displays! Need a plan, need a plan... Maybe tear what's there into a checkered pattern? I can't let those go to clearance!
+####
+12993 | rpg-loc-dialogue-floor-1-b.json
+<Meursault's right over there.>
+####
+12994 | rpg-loc-dialogue-floor-1-b.json
+Huh? How'd you know that, Dante?
+####
+12995 | rpg-loc-dialogue-floor-1-b.json
+<I recognized that part of the room after viewing it through Meursault's sight. Hurry up, time to reunite with Meursault.>
+####
+12996 | rpg-loc-dialogue-floor-1-b.json
+Best not to share with the Sinners that this is my second time here until I know what's going on. Something tells me I shouldn't reveal everything just yet...
+####
+12997 | rpg-loc-dialogue-floor-1-b.json
+Come on, let's get going.
+####
+12998 | rpg-loc-dialogue-floor-1-b.json
+... Huh, you're fully in your manager mode today... weirdly. Uh, not to say that you usually aren't, but...  How should I put this? Yeah, you seem more... confident and decisive than usual.
+####
+12999 | rpg-loc-dialogue-floor-1-b.json
+<Y-you think so?>
+####
+13000 | rpg-loc-dialogue-floor-1-b.json
+Gustave
+####
+13001 | rpg-loc-dialogue-floor-1-b.json
+This employee here isn't so eager to greet us.
+####
+13002 | rpg-loc-dialogue-floor-1-b.json
+<He probably doesn't need to talk to us.>
+####
+13003 | rpg-loc-dialogue-floor-1-b.json
+Welp, then let's not bother 'em and move on? Sounds like a win-win.
+####
+13005 | rpg-loc-dialogue-floor-1-b.json
+We can almost feel his guarded stare against our skin. If he's not about to stop us from browsing, why is he watching us like a hawk...?
+####
+13006 | rpg-loc-dialogue-floor-1-b.json
+<color=#7d7d7d>Heed ye, for again I proclaim this day. Blessed be the hall of our rest with eternal preservation.</color>
+####
+13007 | rpg-loc-dialogue-floor-1-b.json
+If I were to hazard a guess... I'd say the "blasphemous trinkets" are referring to Dante's clock hands...?
+####
+13008 | rpg-loc-dialogue-floor-1-b.json
+<color=#7d7d7d>Thou shalt not suffer those who would scrape out the Golden.
+Thou shalt cleanse our domain of apostasy.</color>
+####
+13009 | rpg-loc-dialogue-floor-1-b.json
+I shall grant them no mercy... I shall reclaim that radiant resin with my own hands and shore up the fading light of this sanctuary... Yes—your voice reaches me. As the hand of the will that is Le Noir, I shall make my stand here and...!
+####
+13010 | rpg-loc-dialogue-floor-1-b.json
+<color=#7d7d7d>Thou shalt banish the apostates...
+Thou shalt preserve the Golden hue...
+Thou art hallow'd with the divine duty to shade the profane light, O keeper of eternal rest...</color>
+####
+13011 | rpg-loc-dialogue-floor-1-b.json
+<color=#7d7d7d>Yet even today, ye do naught as the hideous and the wicked ceaselessly tear out the Golden from its walls and take its aureate light for themselves. How long will ye forgive your own craven spirits and feebly accept the end of days?</color>
+####
+13012 | rpg-loc-dialogue-floor-1-b.json
+I shall heed your command, Lord. Apostates who dare plunder the Golden Resin shall—
+####
+13014 | rpg-loc-dialogue-floor-1-b.json
+I see among our clientele... those who gladly bask in the tarnished glow of sacrilege.
+####
+13015 | rpg-loc-dialogue-floor-1-b.json
+Why is he looking at us...? Hey, we were just shopping and minding our own business!
+####
+13016 | rpg-loc-dialogue-floor-1-b.json
+The employee is speaking to the Manager.
+####
+13017 | rpg-loc-dialogue-floor-1-b.json
+That the forces of Le Rouge would seek to foment disorder and profane the sacred domain... Answer, what is this brazen attempt to null the ancient truce?
+####
+13018 | rpg-loc-dialogue-floor-1-b.json
+You listen here, Buddy. I don't even know what this funny "Rouge" business is, 'kay? We're nobodies, we're not in any forces of whatever, and we don't want any trouble!
+####
+13019 | rpg-loc-dialogue-floor-1-b.json
+Ah, then you claim to be Kakis? You, who strut through our store flaunting those irreverent trinkets on your face? Do you expect us to believe you?
+####
+13020 | rpg-loc-dialogue-floor-1-b.json
+I don't recognize the material... What do you think these clothes are made of?
+####
+13021 | rpg-loc-dialogue-floor-1-b.json
+The customers. This means they purchase and wear clothing, but may also become clothing themselves.
+####
+13022 | rpg-loc-dialogue-floor-1-b.json
+Customers? Oh... I see now. That's why the clerk called you "material" earlier.
+####
+13023 | rpg-loc-dialogue-floor-1-b.json
+Right... So how big is Sisyphe's "clientele"? The customers trapped in this place?
+####
+13024 | rpg-loc-dialogue-floor-1-b.json
+Approximately 300 million.
+####
+13025 | rpg-loc-dialogue-floor-1-b.json
+... Pretty sure I misheard that.
+####
+13026 | rpg-loc-dialogue-floor-1-b.json
+You did not. There is no discharge date for the Sisyphe Penalty, and those who enter remain permanently. Its population is theoretically on an infinite upward trend.
+####
+13027 | rpg-loc-dialogue-floor-1-b.json
+W-wait... Lower your weapons, please...
+####
+13028 | rpg-loc-dialogue-floor-1-b.json
+As you have doubtless noticed... The walls are riddled with the hideous bite marks left by those blasphemous red ones.
+####
+13029 | rpg-loc-dialogue-floor-1-b.json
+Grain of the Golden Resin, indeed... But those Rouge savages are busy shoveling that very essence of the stalwart bastion into their gullets...!
+####
+13030 | rpg-loc-dialogue-floor-1-b.json
+Okay, so... just what is the "Golden Resin"?
+####
+13031 | rpg-loc-dialogue-floor-1-b.json
+<He's probably referring those patches of gold filling the fractures on the walls.>
+####
+13032 | rpg-loc-dialogue-floor-1-b.json
+So they're the "Golden Resin," huh...
+####
+13033 | rpg-loc-dialogue-floor-1-b.json
+The time was nine arboreal Seasons ago—when the Age of Ruin descended upon Grand Magasin Sisyphe in the form of cataclysmic cracks forming upon its walls.
+####
+13034 | rpg-loc-dialogue-floor-1-b.json
+Then, mere moments before doom took us, salvation arrived in a form that couldn't be anything else but divine—brilliant resin of gold, materializing in the cracks that would have been our ruin, patching them back to wholeness. Are we not to praise and worship this providence? Alas... The Rouges fail to comprehend the unequivocal logic in this veneration, and instead elect to flay the walls... Preposterous.
+####
+13035 | rpg-loc-dialogue-floor-1-b.json
+Though a precarious truce between the two factions is in place... None fail to see the truth that is plainly before them: this peace is but a momentary lull, nothing more.
+####
+13036 | rpg-loc-dialogue-floor-1-b.json
+Then... only then... shall my mind be opened to the true "Voice," beyond the broadcast.
+####
+13037 | rpg-loc-dialogue-floor-1-b.json
+...? What was all that fuss about voices earlier, then?
+####
+13038 | rpg-loc-dialogue-floor-1-b.json
+Your aureate traces are... while similar, quite unlike the Golden Resin we must preserve.
+####
+13039 | rpg-loc-dialogue-floor-1-b.json
+Uh...! Right, indeed... I <i>do</i> hear the "Voice..." What I meant to say is that my mind shall be opened <i>further</i> so that I may hear it more frequently...
+####
+13040 | rpg-loc-dialogue-floor-1-b.json
+Anyways... If ya know a way upstairs, care to let us in on the secret?
+####
+13041 | rpg-loc-dialogue-floor-1-b.json
+Ah, so you are customers who seek to reach the Customer Service Center, I see...
+####
+13042 | rpg-loc-dialogue-floor-1-b.json
+To rise is to gain prestige, and to be prestigious is to spend and consume until your expenditure befits the status they demand.
+####
+13043 | rpg-loc-dialogue-floor-1-b.json
+Though I am bound to my post, to remain in this establishment and attend to its customers...
+####
+13044 | rpg-loc-dialogue-floor-1-b.json
+... perhaps you may be able to ascend in my stead and relay the account of my eternal fidelity toward the Golden Resin...
+####
+13045 | rpg-loc-dialogue-floor-1-b.json
+Gotcha. So if we want to go upstairs, we're gonna need to spend some cash. One more question, if you wouldn't mind—how exactly do we make money around here?
+####
+13046 | rpg-loc-dialogue-floor-1-b.json
+... Money?
+####
+13047 | rpg-loc-dialogue-floor-1-b.json
+The lingo for money here seems to be "eyeballs"... Right?
+####
+13048 | rpg-loc-dialogue-floor-1-b.json
+Oh... You strangers truly possess a determination unlike any other.
+####
+13049 | rpg-loc-dialogue-floor-1-b.json
+Yeah, well, why didn't you listen when we said as much? Could've avoided this whole mess...
+####
+13050 | rpg-loc-dialogue-floor-1-b.json
+Then I shall reveal the means by which eyeballs may be won. Take them from the Mannequins. They seek every opportunity to exhibit themselves without end; if you apply yourselves diligently, you will gather all the eyeballs you require.
+####
+13051 | rpg-loc-dialogue-floor-1-b.json
+And another thing—pray, be constantly vigilant beyond this point, for you will be entering the territory of the Rouges. The vulgar, heathen fiends cannot even drape a bolt of fabric properly, so they rend our Golden Resin and stitch it back together in whatever blasphemous shape that pleases them...
+####
+13052 | rpg-loc-dialogue-floor-1-b.json
+<…….>
+####
+13053 | rpg-loc-dialogue-floor-1-b.json
+... The Rouges... All right. Will keep that in mind.
+####
+13054 | rpg-loc-dialogue-floor-1-b.json
+If there isn't anything else, brave strangers, I am honored to inform you that this establishment is now open to your perusal.
+####
+13055 | rpg-loc-dialogue-floor-1-b.json
+Ishmael took a threatening stride toward the employee, who quickly shrank back.
+####
+13056 | rpg-loc-dialogue-floor-1-b.json
+Oh! I understand... Your voice resounds within me once more! These are true strangers, innocent of our ways—customers drawn here by the worth of our brand, and nothing more. I shall receive them anew.
+####
+13057 | rpg-loc-dialogue-floor-1-b.json
+Forgive my affront, dear customers. The golden light that hangs over you much resembles the blessed Golden Resin we must preserve.
+####
+13058 | rpg-loc-dialogue-floor-1-b.json
+We haven't met too many people who could pick up the Golden Bough's presence like you did... How'd ya do it?
+####
+13059 | rpg-loc-dialogue-floor-1-b.json
+Every one of us feels that golden pulse... and thirsts for it.
+####
+13060 | rpg-loc-dialogue-floor-1-b.json
+Our guiding light... The golden gleam that weaves us into our desired forms...
+####
+13061 | rpg-loc-dialogue-floor-1-b.json
+We desire it too, that brilliance. But unlike the Rouges who surrendered to their base urges, we Noirs are the eternally sworn guards of the blessed grain.
+####
+13062 | rpg-loc-dialogue-floor-1-b.json
+I think we've looked at pretty much everything they have to offer here.
+####
+13063 | rpg-loc-dialogue-floor-1-b.json
+Well, let's head to the other store up ahead and find out.
+####
+13064 | rpg-loc-dialogue-floor-1-b.json
+<Yeah, to the next store we go.>
+####
+13065 | rpg-loc-dialogue-floor-1-b.json
+Oh... How regrettable. We carry nothing suitable for Strangers of your... sensibilities. Return once you've cultivated some understanding of fashion—and raised your rank, too.
+####
+13066 | rpg-loc-dialogue-floor-1-b.json
+And how do we raise that?
+####
+13067 | rpg-loc-dialogue-floor-1-b.json
+There is but one way to raise one's standing in a department store, is there not?
+####
+13068 | rpg-loc-dialogue-floor-1-b.json
+... Spend money. Lots of it.
+####
+13069 | rpg-loc-dialogue-floor-1-b.json
+Precisely. Then until we meet again, Strangers of truly... arresting fashion.
+####
+13070 | rpg-loc-dialogue-floor-1-b.json
+Please come back later.
+####
+13071 | rpg-loc-dialogue-floor-1-b.json
+It looks something like a suit... only cut from a far more classy design.
+####
+13072 | rpg-loc-dialogue-floor-1-b.json
+Huh. That's actually a lot nicer than I expected. So chic!
+####
+13073 | rpg-loc-dialogue-floor-1-b.json
+... Let's look around some more.
+####
+13074 | rpg-loc-dialogue-floor-1-b.json
+Ooh, don'tcha think this one's made for Dante?
+####
+13075 | rpg-loc-dialogue-floor-1-b.json
+<Y-you think so?>
+####
+13076 | rpg-loc-dialogue-floor-1-b.json
+Ya bet! That fit is practically beggin' for ya. And we've got those eyeballs from earlier—why not treat yourself?
+####
+13077 | rpg-loc-dialogue-floor-1-b.json
+Hang on. It's the only kind of currency they'll accept around here. We should set our priorities right before we splash cash like—
+####
+13078 | rpg-loc-dialogue-floor-1-b.json
+Eeep... 450 eyeballs? What a ripoff!
+####
+13079 | rpg-loc-dialogue-floor-1-b.json
+Or maybe we're just too broke.
+####
+13080 | rpg-loc-dialogue-floor-1-b.json
+... I considered for a moment whether I should mention that we've spent multiples of 450 eyeballs in our journey so far, but I decided against it.
+####
+13081 | rpg-loc-dialogue-floor-1-b.json
+<Yeah, these garments don't seem that interested in being "trendy.">
+####
+13082 | rpg-loc-dialogue-floor-1-b.json
+When a designer's name carries enough weight, ya don't chase trends. Trends chase ya instead.
+####
+13083 | rpg-loc-dialogue-floor-1-b.json
+Slap a famous label and a ridiculous price on something this fancy, and people will line up before ya lift a finger.
+####
+13084 | rpg-loc-dialogue-floor-1-b.json
+No need to run yourself ragged.. to keep up with every little craze.
+####
+13085 | rpg-loc-dialogue-floor-1-b.json
+Ah... Do I spy a true connoisseur of fashion? A style much like our own... sophisticated... elegant... and that command of color—exquisite.
+####
+13086 | rpg-loc-dialogue-floor-1-b.json
+Ah, do pardon me... I got carried away, didn't I?
+####
+13087 | rpg-loc-dialogue-floor-1-b.json
+The truth is, I am the designer of this label.
+####
+13088 | rpg-loc-dialogue-floor-1-b.json
+Gosh, I could go on for hours about all the troubles I had to overcome to have this tiny corner of the department store to myself. It's no easy task launching a designer label at Sisyphe, you know.
+####
+13089 | rpg-loc-dialogue-floor-1-b.json
+Well... at least she seems to fall into the friendly camp.
+####
+13090 | rpg-loc-dialogue-floor-1-b.json
+Is there a particular silhouette you're after? If you like, I can select a line from my collection that will articulate your physique to perfection.
+####

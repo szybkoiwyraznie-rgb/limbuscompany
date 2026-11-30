@@ -1,0 +1,106 @@
+{
+  "entries": {
+    "dataList[id=1070102].eventDesc": {
+      "pl": "Możemy może wrócić do konfesjonału; wcześniej niewiele tam zrobiliśmy.\\n\\nKilku Grzeszników doradziło powrót do konfesjonału i tak też zrobiliśmy.\\n\\n<i>Prosimy podejść, kto pragnie wyznać swoje grzechy i odbyć konsultację.</i>\\n\\nGłos niesie się spośród wnętrza konfesjonału.\\n\\nMoże, jeśli wyznamy nasze grzechy, przed nami otworzy się nowa droga.\\n\\nKtóry Grzesznik potrafi odsłonić swoje szczere serce?",
+      "kr_sha256": "cfa680575edea3c1fc27921c7cd63b1498f43da824c88de3703b12092c331f7b",
+      "en_sha256": "51a63d3c1c46761ab4ef560c64dacb783c139e8302145384a974bceedbac4f5b",
+      "origin": "ai"
+    },
+    "dataList[id=1070102].failureDesc[#0]": {
+      "pl": "Grzesznik {0} wyszedł naprzód, by wyznać grzechy, lecz wyraz jego twarzy stawał się coraz bardziej skrępowany.\\n\\nPewnie nieprzyjemnie jest opowiadać o sobie prawdę całkiem obcej osobie.\\n\\nKiedy opowieść Grzesznika się kończy, postać za przegrodą sypie słowa pocieszenia i rady.\\n\\n<i>Być może pomoże ci karanie grzechów tym biczem.</i>\\n\\nCierniowy bicz łagodnie wysuwa się spod przegrody konfesjonału.\\n\\nMoże to wyznanie było kluczem: przestrzeń wokół nas faluje i przed nami otwiera się nowa droga.",
+      "kr_sha256": "305b6b78a71977074c285f1fbf0cfdf7929f8d3d7aaa3477b7d3ce9a8bf6a489",
+      "en_sha256": "3506d9262fe6303f222029055ee61ecc1a3a5c9e495352ff3d9be52b949f8d59",
+      "origin": "ai"
+    },
+    "dataList[id=1070102].successDesc[#0]": {
+      "pl": "Postać za przegrodą konfesjonału wyraża żal nad spowiedzią {0}.\\n\\n<i>Twój grzech wymaga głębokiej refleksji.</i>\\n\\n<i>Karaj swój grzech tym biczem; to przyniesie ulgę.</i>\\n\\nCierniowy bicz wysuwa się spod przegrody konfesjonału.\\n\\nGdy podnosimy bicz, przestrzeń wokół nas faluje, a nowa droga się otwiera.",
+      "kr_sha256": "c7d5b97c71c24713a6848386f0be4375c3c51b75d69b35c9a7464ffcd6ad7fa6",
+      "en_sha256": "9e4c8e082a38e212f33e76b6bf4404c09b14b68b0767618c2d5603a5e9ec6801",
+      "origin": "ai"
+    },
+    "dataList[id=1070401].behaveDesc": {
+      "pl": "Który Grzesznik torować będzie drogę przez ciernie?",
+      "kr_sha256": "fe52ccc95dfd1c0524de87ef29d429f8e86a0e969451c480d6edba5098249134",
+      "en_sha256": "10eeb7e95fa9480e26c2d02d2d24d6813e7ba7fa97b4b60d54903732d4165c2b",
+      "origin": "ai"
+    },
+    "dataList[id=1070401].eventDesc": {
+      "pl": "\"Jak żałować; nie czekały ich już żadne przygody.\"\\n\\n\"Nadeszła pora, by Rycerz i Giermek wrócili do domu.\"\\n\\n\"Do domu, gdzie ich Rod znosił tyle i czekał na ich powrót.\"\\n\\n\"Jeśli chcecie dowiedzieć się, co działo się dalej, przebijcie się przez ciernie.\"",
+      "kr_sha256": "ebece031ba6235d477db2d9093eae1265fc7c6fb64a3a04e8a402d3c35e8cc4c",
+      "en_sha256": "fed310bd3b88a4f0a3736e5c95b8b0870aae86dfa56b14801d2674a7f8552e53",
+      "origin": "ai"
+    },
+    "dataList[id=1070401].failureDesc[#0]": {
+      "pl": "Grzesznik {0} wszedł w ciernie, próbując utorować drogę reszcie z nas.\\n\\nIle by nie starał się przebić, krzaki były po prostu zbyt gęste, by przejść bez przelanej krwi.\\n\\nGdy przebiliśmy się przez ciernie, każdy Grzesznik miał ciało nabite kolcami.",
+      "kr_sha256": "f0960282953668d3f9d4a2bd276936ba4d3f06378e965d27542cd0920614a7fd",
+      "en_sha256": "a029612fa9ec97572d5cbd94e43d3a3768b982243b49d63bc2c51a82b5ce12f3",
+      "origin": "ai"
+    },
+    "dataList[id=1070401].successDesc[#0]": {
+      "pl": "Grzesznik {0} wszedł w ciernie i utorował nam przejście.\\n\\nDzięki niemu pozostali Grzesznicy przeszli przez ciernie, ponosząc zaledwie drobne zadrapania.",
+      "kr_sha256": "4a131a5e03ff7e9859e2a89479e35ba5353e9f801d939f4f0d35e1897d7f6216",
+      "en_sha256": "b773e7ec9bbe7be900988824ad34c34baa2657d5e5fa214213cfadaf8b5618fd",
+      "origin": "ai"
+    },
+    "dataList[id=837601].behaveDesc": {
+      "pl": "Kto wysunie się naprzód?",
+      "kr_sha256": "b9bc0d659cba95befb2e1a807b8cd3514b91ee17aec6038c4ad09b6935334e41",
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
+      "origin": "ai"
+    },
+    "dataList[id=837601].eventDesc": {
+      "pl": "Lasso celuje prosto w nas...\\n\\nLasso, napędzane ruchami łowcy, pędzi prosto na nas.",
+      "kr_sha256": "01eb21d77f75a7f27ecc402b47debc027e5a3ead8f6241dd4097c962372c28ea",
+      "en_sha256": "ed5f525a3181bbe5e80bd4bc8cb5ff484a48a8dc3af5b7ac8c5877840eb2a251",
+      "origin": "ai"
+    },
+    "dataList[id=837601].failureDesc[#0]": {
+      "pl": "Kolczaste lasso trafiło Grzesznika {0} z całej siły.\\n\\nWidok wijącego się w bólu Grzesznika zdaje się rozpędzać Łowcę Róż.",
+      "kr_sha256": "c879f858f112eef0c05238d8ca102a0d1f0ad9bb633833124dc6e42abdaa1dc4",
+      "en_sha256": "4421a6884d7d2ba626066cd35c2d59718a4ba74899d4d3947b41b8d43fce5b4e",
+      "origin": "ai"
+    },
+    "dataList[id=837601].prevDesc": {
+      "pl": "Łowca Róż mistrzowsko kręci Kolczastym Lasso nad własną głową.",
+      "kr_sha256": "4f65c4d50937a648ec6321897581d15bfde0f43e4c360267d4ad97bb3fc37359",
+      "en_sha256": "a4bda87b1e24af9ae2f87932ef05dd179a583526ac659563507ceb601e9dae5a",
+      "origin": "ai"
+    },
+    "dataList[id=837601].successDesc[#0]": {
+      "pl": "Grzesznik {0}, z odruchem szybkim jak błyskawica, odbija kolczaste lasso w bok.\\n\\nOdbite lasso pędzi w przeciwnym kierunku.\\n\\nŁowca Róż na moment przystaje, zaskoczony obrotem spraw.",
+      "kr_sha256": "ea4795ba4533007b13ed0c42cf4453da9309c3e2f1768e642c3d15ce2153c845",
+      "en_sha256": "ad619c1e817d643928a7a97d36b63e35263d638c82a8470f3c565c611a05c964",
+      "origin": "ai"
+    },
+    "dataList[id=837601].title": {
+      "pl": "Rose Hunter",
+      "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
+      "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
+      "origin": "ai"
+    },
+    "dataList[id=837901].prevDesc": {
+      "pl": "Miś z pluszu spogląda na nas smutnym spojrzeniem. Kilka ostrych gwoździ przebija jego ciało.",
+      "kr_sha256": "37000355421871a5ed19679b3af8be0ef554cee26ff8597b9f9adefedb9cd951",
+      "en_sha256": "7ae3a24e6eb85b22a9d3dcb66e4d9b8e5c44967f62c7677b362eb7e17f76abc8",
+      "origin": "ai"
+    },
+    "dataList[id=837902].behaveDesc": {
+      "pl": "Co robimy?",
+      "kr_sha256": "2fc6e6148383eaf57988512f4625639716f0f9a71cf314351b5aae5976d0abc8",
+      "en_sha256": "e570aa3a6406876d00f5e115f0d2f377df79cf4f13e4cb538fb582137fc80548",
+      "origin": "ai"
+    },
+    "dataList[id=837902].failureDesc[#0]": {
+      "pl": "Grzesznik {0} przytulił pluszowego misia.\\n\\nSzczególnie tępy gwóźdź wbija się w skórę {0}...\\n\\n... ale wesoło podskakujący miś zdaje się ukajać uczucia Grzesznika.",
+      "kr_sha256": "a43793486a21f80330523373beb401c44743129b5b5b3e350162c8ea873576d6",
+      "en_sha256": "eaf95599722f1fac7b8539f40b2ce11f2cd7af799b2155962c2c78cd99f75c3f",
+      "origin": "ai"
+    },
+    "dataList[id=837902].successDesc[#0]": {
+      "pl": "Grzesznik {0} przytulił pluszowego misia.\\n\\nMimo że jego gwoździe wbijają się w skórę {0}...\\n\\n... wesoło podskakujący miś zdaje się ukajać uczucia Grzesznika.",
+      "kr_sha256": "2a6158b98179a9a6c5e3c8cb94e2997a0b7dfc8a007c9a44a0c4f3ce31427368",
+      "en_sha256": "399cfbe83a34adf0e1e3cb36ed13a419e09dc27c8b42e6adfbedbd107694f721",
+      "origin": "ai"
+    }
+  }
+}

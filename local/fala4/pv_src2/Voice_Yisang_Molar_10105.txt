@@ -1,0 +1,24 @@
+get|Alas, it appears that we must involve ourselves in this matter.
+lobby_morning|Thus it is a morning like any other, its patterns forever unchanging. If you have a matter concerning a contract, please make yourself comfortable in our office.
+lobby_noon|Hmm... Half a day remains. How do you fare?
+lobby_night|Though it may appear pitiable that I am working so late into the night... it is not entirely unideal, as it signifies that there is work to be done. Many Offices in this city oft go days with nary a proper contract.
+smalltalk1|An official contract must first be drafted and signed, if we are to accept a request. Well... there is no need to be intimidated. It is but a simple covenant betwixt two entities.
+smalltalk2|Big Sister is... occupied with an outside business at the moment. If there are any words you must pass on to her, you may say them unto me. ... Asking for her contact information... may be unwise. I can speak with certitude that she is not in an ideal state to engage in dialogue.
+smalltalk3|You ask of this weapon? It is a handicraft of a workshop, indeed. Modifications...? Hmm, why would there be a need for modifications? I do not see myself tampering with its build, either.
+smalltalk4|Contracts from Associations and contracts from Wings carry entirely different levels of significance. To be contracted by a Wing is to have our competency acknowledged. Thus, this contract from R Corp. is also... something of grave importance.
+smalltalk5|While I do have my reservations... I also understand that it may be a marvelous opportunity. I am hopeful that we should be able to fulfill this contract as long as I prove to be a sufficient support for Big Sister.
+neglect|I shall use this downtime to catalogue our documents. One must not idle... in times such as these.
+formation|Departure, is it? Allow me to accompany you.
+battleentry|Let this be a positive experience for us all.
+battle_select|The situation has hitherto been quite... ideal.
+battle_endcommand|Stay calm.
+battle_break|Ach...
+battle_enemy_break|This is an opportunity.
+battle_kill|There was naught to worry.
+battle_dead|...I expected as little from myself.
+choice_success_p|It appears that my gamble bore fruit.
+choice_fail_n|... I have miscalculated the risks of this gamble.
+battle_clear|... The contract is fulfilled. Let us make ourselves scarce before further trouble finds us.
+battle_clear_ex|Presuming that we remain steady, a contract of such caliber should pose no difficulty to us.
+battle_defeat|I've made far too many mistakes... I apologize. I was of no help to you.
+gacksung|Hm. This is quite the responsibility. I shall try my best to live up to your expectations.

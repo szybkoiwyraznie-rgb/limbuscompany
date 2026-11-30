@@ -1,0 +1,24 @@
+get|Right, I—I am… Wait, you’re not the superior… What?
+lobby_morning|I’m busy at this time of day. Don’t talk to me. Oh… Where’d I put my book?
+lobby_noon|Heretics shall be pur— Gah. What’d I just say? Bugger… This keeps happening after meals.
+lobby_night|Wonder if I can get to sleep on time tonight… You should sleep while you can.
+smalltalk1|Enough gabbing at me. I need this passage to stick in my head, and you aren’t helping.
+smalltalk2|Hope I can get a proper meal someday. I’m sick of opening those cans of mushy stuff…
+smalltalk3|Heret—! Ah, bloody… Won’t you take off that minging mask? I almost killed you!
+smalltalk4|My eyes look all sunken…? Yeah, I didn’t get my sleep. They made me recite the book all night for being five minutes late to the last gathering.
+smalltalk5|I am… a hammer… He who shall be gripped… to pound the filth away…
+neglect|…No one around? Guess a… short break can’t hurt.
+formation|Aye! Oh… Right.
+battleentry|Haaa… It’s time.
+battle_select|What is it now…
+battle_endcommand|“Puri…fy.” Was that how it goes?
+battle_break|…Gah! Where am…
+battle_enemy_break|Eliminate the heretic…
+battle_kill|…Another one goes.
+battle_dead|Dammit… Catherine…
+choice_success_p|I did as I was told.
+choice_fail_n|I did as I was told, yet…
+battle_clear|Are we… heading back now?
+battle_clear_ex|If I keep up… I’ll be able to go back one day, right?
+battle_defeat|No, it can’t! I—If I head back like this… Nrgh!
+gacksung|Me…? No, don’t think I deserve to get all this… Not like I can refuse if you mean it.

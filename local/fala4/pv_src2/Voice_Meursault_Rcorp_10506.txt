@@ -1,0 +1,24 @@
+get|I'm ready. Let me take the vanguard.
+lobby_morning|Every morning, I feel as though I am newly hatched.
+lobby_noon|It's afternoon—time for maneuver training. As for lunch, I had something simple.
+lobby_night|Nighttime brings back memories of my selection.
+smalltalk1|This suit...? I'm sorry, but only the Rhino Team can use this suit. You won't be able to lift a finger without a special procedure allowing your bioelectricity to be detected by the suit, much less endure the suit's weight.
+smalltalk2|We are vanguards of the battlefield. We defend those who work with us and disrupt the enemy lines.
+smalltalk3|The training may appear excessively frequent... yet it is all necessary. Unforeseen deployment may happen at any time. ...Not many of them appear enthusiastic, however.
+smalltalk4|To be frank, not many are lacking in combat experience. Joining R Corp. means that you'll soon have plenty of it, that's why... I don't wish to recall them, however.
+smalltalk5|Breaking and bursting myself is an awfully unpleasant experience. I do understand its necessity, however... I hope you won't ever experience it yourself.
+neglect|This seems like a good time to do some anaerobic exercise.
+formation|Deployment.
+battleentry|Commencing... suit pressurization.
+battle_select|It's not safe here.
+battle_endcommand|Haah!
+battle_break|Hnnh...
+battle_enemy_break|Their lines are broken.
+battle_kill|Confirming cessation of biological activity.
+battle_dead|Ah... must I repeat the selection process...?
+choice_success_p|Selecting me brings success.
+choice_fail_n|I did not anticipate... this outcome.
+battle_clear|An adequate result. I will make up for the mistakes today with additional training.
+battle_clear_ex|A flawless result. An outcome made possible by the rigorous selection process of the Hatchery.
+battle_defeat|I lacked... combat experience... I will be sent back to the Hatchery, then...
+gacksung|Understood. I will bring you results that are as good as your support.

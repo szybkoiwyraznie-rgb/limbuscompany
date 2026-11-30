@@ -1,0 +1,16 @@
+{
+  "entries": {
+    "dataList[key=DC2001].text": {
+      "pl": "Rozpruć Kołyskę.",
+      "kr_sha256": "a7a74b686548da01e61f42705994c49fa0f17969aaf35096b9cd7e0b8e6f2c55",
+      "en_sha256": "4dcd465b7f8892e68494adec476772b88e7341b8b12a5bb38c21af9a0d2a1f10",
+      "origin": "ai"
+    },
+    "dataList[key=DC2002].text": {
+      "pl": "Pomyśleć nad tym jeszcze chwilę.",
+      "kr_sha256": "4d1245fe6ae2f5ba0e38a30baba1d39d1d788f9fcfa9081d92b298712f2ae1da",
+      "en_sha256": "5b27e2634ba07b397a58362efc030bed031059d60d9eb46d7b67681795f63468",
+      "origin": "ai"
+    }
+  }
+}

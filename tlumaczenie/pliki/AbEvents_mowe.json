@@ -1,0 +1,76 @@
+{
+  "entries": {
+    "dataList[id=97102702].behaveDesc": {
+      "pl": "Kto wyjdzie naprzód?",
+      "kr_sha256": "44833eeee1ea1afa3a65c317a5c65b626a42195c962683e4e455697d547dc602",
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
+      "origin": "ai"
+    },
+    "dataList[id=97102702].failureDesc[#0]": {
+      "pl": "\"Nie jest pan przypadkiem pracownikiem W Corp...?\"\\n\\n\"Nie wiem, brzmi to, jakby pan zbyt usilnie mnie do tego przekonywał.\"\\n\\n\"Zastanowię się nad tym.\"\\n\\nChoć tak powiedział, łatwo pojąć, że sercem pasażer skłania się już ku biletowi klasy ekonomicznej.",
+      "kr_sha256": "1260f21c3b5c1bbbc6ca0b914f4fdac7c51aad9fcbc88ed7b208fcf15609d51f",
+      "en_sha256": "c0d32784e5f44bc08a788771080a09176f20caa0daf613cc8ad6f37be8c38e20",
+      "origin": "ai"
+    },
+    "dataList[id=97102702].successDesc[#0]": {
+      "pl": "\"No, dobrze. I ja słyszałem dość złe rzeczy o miejscach pierwszej klasy, ale... pan rzeczywiście potrafi przekonać.\"\\n\\n\"A zresztą, zarobiłem na tej podróży niemało. Kupię sobie bilet pierwszej klasy.\"\\n\\nChyba dał się uwieść żarliwej rekomendacji {0}; pasażer postanowił kupić bilet pierwszej klasy.\\n\\n\"Dziękuję za radę, obcy przyjacielu.\"\\n\\nPasażer wyjmuje z kieszeni papierowy kupon i wręcza go {0}.\\n\\n\"Dostałem go od czasopisma, które prenumeruję. To dla was.\"",
+      "kr_sha256": "3edfbae94be9032a149bf3ca2d874380696ed6191ceb3590c7b4c6dc3602c940",
+      "en_sha256": "8da12c59e952bbcdb5dbfffe61baa69dfab4748433c3d6b5716dad6d598ab5ce",
+      "origin": "ai"
+    },
+    "dataList[id=97102901].behaveDesc": {
+      "pl": "Kto wyruszy?",
+      "kr_sha256": "57cca9fbf3dbcfcfc2208f7d1a02b344d3637c582418754913d6c66d16dc83e7",
+      "en_sha256": "4966d112ee77f3a892d589d3672f4afa7ae8a8672e62e68c4d2e8e593d982ade",
+      "origin": "ai"
+    },
+    "dataList[id=97102901].failureDesc[#0]": {
+      "pl": "U stóp agentów oczyszczania widać kilka pozornie użytecznych sprzętów.\\n\\nJeśli kryją w sobie technologię W Corp... mogą się przydać w przyszłych bitwach.\\n\\n{0} ostrożnie czołga się w stronę, gdzie leżą te sprzęty.\\n\\nSzelest.\\n\\nUbranie {0} zahaczyło o coś... dźwięk napinającej się tkaniny głośno rozniósł się po cichym wagonie.\\n\\nJuż wkrótce jeden z Bloodbagów spostrzega {0} i zaczyna wymachiwać bronią.",
+      "kr_sha256": "8481d4bd47c9b4f0d05c94a82b802b488853bf9ffd2ddeb15045b3fa7f39999d",
+      "en_sha256": "4ac52c60838a495e7edc35b0ee793162bc499490fa94187eff9b3043f463468c",
+      "origin": "ai"
+    },
+    "dataList[id=97102901].successDesc[#0]": {
+      "pl": "U stóp agentów oczyszczania widać kilka pozornie użytecznych sprzętów.\\n\\nJeśli kryją w sobie technologię W Corp... mogą się przydać w przyszłych bitwach.\\n\\n{0} ostrożnie czołga się w stronę, gdzie leżą te sprzęty.\\n\\nWydaje się, że Bloodbagi jeszcze nie spostrzegły {0}.",
+      "kr_sha256": "e54bcec4b84fce0254a13033a7d10cc9a7b539884b1c00896ed5c4d907b5d1e2",
+      "en_sha256": "29d3b7b6330e7afd2f5e726d719baccb517a69e95fb7a5fada23a305e376d3ba",
+      "origin": "ai"
+    },
+    "dataList[id=97103001].behaveDesc": {
+      "pl": "Kto wyjdzie na przód?",
+      "kr_sha256": "dce66c067ae9647c140df5365d51812dbaedb276bd646a5a7e7d075aa886b76f",
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
+      "origin": "ai"
+    },
+    "dataList[id=97103001].failureDesc[#0]": {
+      "pl": "Biokable uplecione z ciała pasażera wyciągają się ku {0}.\\n\\nPulsująca masa i ohydne wrażenie przewyższają {0}; natychmiast zaczyna odcinać kable.\\n\\nNieskończone żyły, odłamki kości i flaki szamotają się jak wrząca woda.\\n\\nKolejny gruby kabel chwyta {0}...\\n\\n...lecz zdołaliśmy przedrzeć się do następnego wagonu.\\n\\nNa piersi {0} coś przysiadło.",
+      "kr_sha256": "43a0e5a00b02a32325f6c929d825b13fa0848eda3cc2f9ab5e893d98a1c5e66e",
+      "en_sha256": "cf75576b3f4e01163e75391c4d0d87216c27bef845ad180f9f8cf409d5e3f982",
+      "origin": "ai"
+    },
+    "dataList[id=97103001].successDesc[#0]": {
+      "pl": "Biokable uplecione z ciała pasażera wyciągają się ku {0}.\\n\\n{0} przezwycięża wstręt i ohydne wrażenie, nieruchomo wytrzymując całą próbę.\\n\\nPo chwili głos oznajmia, że uwierzytelnienie biometryczne zostało ukończone. Kabel wraca na swoje miejsce.\\n\\nU stóp {0} coś leży.",
+      "kr_sha256": "ccba5d0630f485f631be3daa5e1cf3f9e55300072d8c0c9afc270c2a2c7495ef",
+      "en_sha256": "6b57fd5a89a93c4afd1d1daad23a85da94568708604b50342d6d05d9ded155cd",
+      "origin": "ai"
+    },
+    "dataList[id=97103101].behaveDesc": {
+      "pl": "Kto przyjrzy się temu?",
+      "kr_sha256": "74d3acc46051c6ca7d684d8cf03d43eda72eb1eee0a2badf0d4d1274142e27f0",
+      "en_sha256": "b92c555980d0b94ccdef014a56ead4b651da184badb19b941ba6cab097333d0f",
+      "origin": "ai"
+    },
+    "dataList[id=97103101].failureDesc[#0]": {
+      "pl": "Nie ma sposobu, by tu pomóc.\\n\\nPozostaje mieć nadzieję, że proces odtworzenia potoczy się gładko, gdy pociąg przybędzie.",
+      "kr_sha256": "dabbb406f7c1b3fad7daa822ac417b56c2c68f015198804f17b20d19b33d9d8e",
+      "en_sha256": "eba532af1320a201021580fb9e7ee2cdcfec151a0858218e0a20bd0076b9676f",
+      "origin": "ai"
+    },
+    "dataList[id=97103101].successDesc[#0]": {
+      "pl": "Nie ma wiele, czym moglibyśmy pomóc.\\n\\nGdy rozglądaliśmy się po protezowym ciele, {0} wskazał jeden z mechanicznych elementów.\\n\\nChoć jego pan nie może się już poruszać, mechaniczne części wciąż działają.\\n\\nNa moment zastanawiam się, czy zepsute protezy też wrócą do normy, gdy pociąg dotrze do celu.\\n\\nBiorąc pod uwagę, że i ubrania pasażerów się odtwarzają, zapewne to samo dotyczy protez.\\n\\nTo chyba nic złego, by na chwilę pożyczyć jedną z części, co?\\n\\nPoprosiłem {0}, by rozebrał protezę.",
+      "kr_sha256": "f8005dfb25104f44567c3621ceb716c7f87128c88e59b76b8ab1200404d52c33",
+      "en_sha256": "373b24775b537bea6aff5f2b9fefccb0e5309b781f52f6cd697e20162a91a370",
+      "origin": "ai"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+get|Huff, let’s skip the formalities. What do I need to do?
+lobby_morning|I normally spend my morning in meditation. I have to cleanse my mind of distractions.
+lobby_noon|Haah, why is everyone so noisy around noon? Can’t they have their meals quietly?
+lobby_night|Phew… I can finally have some peace and quiet. Please don’t talk to me. I need the rest.
+smalltalk1|Knh… Give me a moment. My—my head, it’s splitting… Ahh… I’m better now. It’s been happening a lot recently.
+smalltalk2|I must remain focused at all times. In other words, I cannot afford to engage in unimportant chitchats with you.
+smalltalk3|Unh… If you see my antlers vibrating like they’re about to break, tell everyone to evacuate…
+smalltalk4|Manager, hypothetically speaking… in the slightest chance that I lose my mind… If that does occur… can your clock reverse that, too?
+smalltalk5|Keeping tight reins on my sanity… entails maintaining conscious control even in my sleep. I don’t remember what deep sleep feels like anymore.
+neglect|You’re doing one of my least favorite things: calling me here only to leave me behind.
+formation|Kngh… I’m—ready.
+battleentry|Let’s hurry up and get to it.
+battle_select|I’m in my right mind… for now.
+battle_endcommand|Huff… Engaging in combat.
+battle_break|Argh!
+battle_enemy_break|Your mind… is too easy to blow.
+battle_kill|Huff… The noise is reduced a little.
+battle_allydead|Urgh… My head… Too much noise…
+choice_success_p|Task… complete.
+choice_fail_n|Apologies. …Nrh, my head is pounding.
+battle_clear|How… fortunate… We managed to end this while I was sane.
+battle_clear_ex|Hngh… The electric discharge was too intense. It hurts, but… at least it’s over.
+battle_defeat|Gah… My head… Are everyone else’s psyches alright?
+gacksung|Hngh… Haah, I feel my power has grown more potent… but my headache’s gotten worse, too…

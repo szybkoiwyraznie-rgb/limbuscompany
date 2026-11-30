@@ -1,0 +1,405 @@
+18831 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Yes, that is the crucial part. A bespoke garment must be made from Hides touched by the customers or marked by their passage.
+####
+18832 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Some among those listed... seem unlikely to part with their Golden Hide without a struggle.
+####
+18833 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+That problem is for the strangers to overcome. The Golden Hide is a valuable resource obtained through conquest in this department store. ARDUOUS JOURNEY ANTICIPATED.
+####
+18834 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Bring every Golden Hide I named, and my children will make the garment. WORKLOAD DIVISION.
+####
+18835 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+In any case, thanks... This is a lot of help without asking for anything. Everyone upstairs was obsessed with eyeballs, you know...
+####
+18836 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Processing completed.
+####
+18838 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+This is the tannery. It processes various treatments to leather to prevent it from rotting.
+####
+18840 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... When, after placing my hand over the leather handrail of an escalator... the speed of the railing exactly matches my own...
+####
+18841 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The upper-tier customers returned with every required Golden Hide. AMAZEMENT AND COMPLIMENTS.
+####
+18842 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Tanner performs the fittings. You can find her in the room over there. KINDLY DIRECTED.
+####
+18843 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+I bore no part in the gathering... I shall kindly relay that praise at the feet of those who carried the burden.
+####
+18844 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Now you can make the Golden Hide outfit, right?
+####
+18845 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Golden Hide couture cannot be produced at the snap of a finger. CUSTOMER COMMON SENSE DEFICIENT.
+####
+18846 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+You mean collecting the materials was not the only errand?
+####
+18847 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Have the customers never commissioned bespoke clothing? INCOMPREHENSION RISING.
+####
+18848 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... No, we haven't. Do you have any idea how much a single bespoke suit costs inside a Nest?
+####
+18849 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... Customers appear less affluent than they initially appeared. STATUS DOWNGRADED.
+####
+18850 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... He appears to grow more candid with each word traded...
+####
+18851 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+All hides pass through processing stages. Process observation. The first step is to get their size. PRACTICAL MEASUREMENTS PRIORITIZED.
+####
+18852 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+There. It is done.
+####
+18853 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Quite a crowd gathered for today's fitting.
+####
+18854 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Though we did naught but follow behind... the press of bodies seemed to steal the breath from us.
+####
+18855 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+We don't have to do this for every single stage of the process, do we?
+####
+18856 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The pattern is complete. One pass beneath the needle, with some stitching and cutting, and the garment will be finished.
+####
+18857 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Head to the Cutting Room and start up the machine. And keep an eye out for customers who are after the hide. They can get... a bit violent.
+####
+18858 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Once all the pieces are cut, take them outside and have the Nurturer stitch them up.
+####
+18859 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+We build the garment around the body itself, correcting every flaw and letting every strength take the stage. Ready-to-wear is merely a compromise cut by the dozen.
+####
+18860 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Now, which type of lapel suits your preference? Notched? Peak? Semi-peak? Or perhaps fish mouth?
+####
+18861 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+What are tho—
+####
+18862 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<Nope, nope! Time out! It's gonna take all day at this rate. Let's skip the lecture and get to crafting.>
+####
+18863 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Use your judgment. We'll leave it to you.
+####
+18864 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+...! My judgment...! That means... tailor-made...!
+####
+18865 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Very well. I will put every talent I possess to the needle and leave no detail wanting.
+####
+18866 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Now, the measurements. This way, please.
+####
+18867 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+With a series of dazzling flourishes, the Tanner sent the measuring tape spinning around Pwie and began taking their measurements.
+####
+18868 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Measure Wriggley too.
+####
+18869 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... I understand now. It would seem, dear customer, all that's left for you...
+####
+18870 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... is to grow into the garment... and beyond.
+####
+18871 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+You will have your hands full from here on.
+####
+18872 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Whenever hide this valuable enters processing... rude scraps gather, hoping to make a quick fortune out of it.
+####
+18873 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Offcuts from hides that were never properly tanned...
+####
+18874 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Keep them from laying so much as a finger on the work, please.
+####
+18875 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<Meursault! We've got company closing in from every direction!>
+####
+18876 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Acknowledged, Manager.
+####
+18878 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+A pleasure to have you, strangers.
+####
+18879 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+You have come to commission a bespoke garment of Golden Hide, yes?
+####
+18880 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+May I ask who will be wearing it?
+####
+18881 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+This child.
+####
+18882 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<This must be the cutting machine.>
+####
+18883 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Activating the device now, Manager.
+####
+18884 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+...! Something's coming.
+####
+18886 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Gold... Gold... Golden Hide... Want... the Hide...
+####
+18887 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+They appear to covet the Golden Hide we are processing...
+####
+18888 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<Let's keep them away until the machine's done with the processing.>
+####
+18889 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The Golden Cocoon.
+####
+18890 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The Golden Cocoon must be wrung for its extract, which will be used to paint over the garment. Eight good twists should squeeze out nearly everything inside.
+####
+18891 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Then what becomes of Wrigg—no, the cocoon?
+####
+18892 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Its work as a cocoon will be finished, and only the husk will remain. Still, an empty shell should feel pleasant to touch, heh heh... Soft and limp...
+####
+18893 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+There has to be another way. A substitute material, maybe, or another process...
+####
+18894 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Anything, as long as the Cocoon can be included in the outfit... Becoming one with it should work, too. Meaning, the wearer can simply... gulp it down.
+####
+18895 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... Is Wriggley going to die?
+####
+18896 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Because of my new clothing?
+####
+18897 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... Correct.
+####
+18898 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Then... I don't want it anymore.
+####
+18899 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Oh no... We only have the last step to go through, though. No one will feel good if you stop now.
+####
+18900 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... I don't want it!
+####
+18901 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+There... almost done. One final material and it will be complete.
+####
+18902 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Do you have any idea how many laps we've made around this department store for materials? I wasn't there for every run, sure, but still...
+####
+18903 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Aw... My mood's worsened now... But you already have... the material you need...
+####
+18904 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Oh, we do? Well, why didn't you start with that—
+####
+18905 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Nobody can force you if you really don't want the clothes... But you need the garment to enter the fifth floor, don't you?
+####
+18906 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+All right, then. Let's head back up, Pwie.
+####
+18907 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... No, I can't stay downstairs. I'm... I was born because... I'm supposed to... I...
+####
+18908 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+I can't put this off anymore.
+####
+18909 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Pwie...?
+####
+18910 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Are you all right with not going up?
+####
+18911 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+That... that can't happen either...
+####
+18912 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+If I don't go up... I'll let everyone down. I won't be able to make my voice heard... I won't be able to move forward...
+####
+18913 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The purpose I was born for... the thing I'm supposed to be... what everyone expects from me... everyone who got extinguished because of me...
+####
+18914 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... You must be deeply troubled. This fork in the road is far too cruel for any child to choose.
+####
+18915 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<... Let's return to B1. Scouring through the Shore may be a needle-in-a-haystack job, but we might be able to find another living larva that still has its cocoon.>
+####
+18916 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The probability is low.
+####
+18917 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+But Pwie cares for it so much. I don't know, asking a child to kill it is just...
+####
+18918 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+It may be rare, but there has to be one more somewhere. We can keep looking.
+####
+18919 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Have to fill. Empty. Began empty... Not enough. There's nothing. Have to fill.
+####
+18920 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Pwie, what are you saying? You're not making sense. Are you not feeling well or...
+####
+18921 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Pwie lunged forward and snatched the cocoon floating above Meursault's shoulder.
+####
+18922 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+They cradled Wriggley in both hands and glared at the Nurturer as though he were about to come for the cocoon.
+####
+18923 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<i>*screeeeeee*</i>
+####
+18924 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... Ghhh!!
+####
+18925 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<... It's too late.>
+####
+18926 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Pwie folded in on themselves, trembling violently against the floor.
+####
+18927 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The voice that escaped them sounded equally terrified and entranced, as though they'd been possessed by something.
+####
+18928 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+That reaction, that trembling slick with naked desire... It's a lot like... that raw, unfiltered appetite I'd felt through Don Quixote.
+####
+18929 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<Pwie, wait. Give Wriggley back to Meursault first...!>
+####
+18930 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Hungry.... I'm so hungry...
+####
+18932 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... Pwie, should you wish it... We could scour this place for another cocoon identical in form to Wriggley. Yet...
+####
+18933 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+It would not be Wriggley... but merely another cocoon.
+####
+18934 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Pwie stared blankly at the wet pieces of Wriggley dangling between their fingers as if they'd just come back to their senses.
+####
+18935 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+As though looking back at what they had done and finding regret waiting there.
+####
+18936 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The customer ate the cocoon! Now we can finish making a garment out of the Golden Hide.
+####
+18937 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+I... I thought I was the one who wouldn't hurt Wriggley.
+####
+18938 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+I never wanted to...
+####
+18939 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... but everything turned red. I was so hungry... and so lonely...
+####
+18940 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... I'll never see Wriggley again, will I?
+####
+18941 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Overtaken by the hunger and greed they must've never felt before,
+####
+18942 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Pwie tore into the cocoon they had cherished, swallowing it in frantic mouthfuls before anyone could intervene.
+####
+18943 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+All we could do... was stand there and watch.
+####
+18944 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Hey... We've seen this before, haven't we? It's that same craving for...
+####
+18945 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... There might have been warning signs.
+####
+18946 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The Rouges have been consuming the department store to the point of depletion.
+####
+18947 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<And Pwie... kept saying they were hungry.>
+####
+18948 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<Were they fighting it this entire time...?>
+####
+18949 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Pwie... Are you all right?
+####
+18950 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+There... Good to go. The Golden Hide garment is sewn~ Hee hee. Once the Floor Manager gives it a final inspection, it'll finally be completed.
+####
+18951 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+It turned out well... Another thing to go on my list of pleasant memories.
+####
+18952 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Game? I wanna play, too.
+####
+18953 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+I'm listing thoughts that make the mind purr just by imagining them...
+####
+18954 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+The damp, slippery feeling whenever I touch Wriggley.
+####
+18955 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Looking ahead and knowing there is someone I can follow.
+####
+18956 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+What I feel when the one whose chains rattle looks back to check that I'm still following.
+####
+18957 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<... You really did that?>
+####
+18958 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Watching everyone sigh and complain... then still gather materials because the clothes are for me.
+####
+18959 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Mmm... yes. All feel-good thoughts, yours.
+####
+18960 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Thinking about them makes me feel good. I'll sew the Golden Hide into your clothes while it lasts.
+####
+18961 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+*slurp* *smack*
+####
+18962 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+... <i>That's</i> what passes as sewing here?
+####
+18963 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Miss Ishmael, every person... nay, every employee of this department store must have their own technique of sewing...
+####
+18964 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+*lick* *smack* *slurp*
+####
+18965 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+More are coming. They want my clothes.
+####
+18966 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+But aren't those... the Rouges?
+####
+18967 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Rouges blinded by the sunlight.
+####
+18968 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+What has so enthralled them that they would assail even the being they intend to exalt?
+####
+18969 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+Their blindness keeps them from discerning what must be done.
+####
+18970 | RPGSystem/rpg-loc-dialogue-floor-b3-b.json
+<All yours again, Meursault.>
+####

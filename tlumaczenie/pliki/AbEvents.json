@@ -1,0 +1,1516 @@
+{
+  "entries": {
+    "dataList[id=10100201].behaveDesc": {
+      "pl": "Kto pomoże temu żołnierzowi zaznać spokoju?",
+      "kr_sha256": "4eadc7aa653f7789ce7b588f6b4f0aeb014318793cb942909bcc0e0831ea5425",
+      "en_sha256": "3e4e150b8f82dbef139ce8fb8d180a943ba83804837638712039d3c3ee9d883e",
+      "origin": "ai"
+    },
+    "dataList[id=10100201].eventDesc": {
+      "pl": "Żołnierz przygnieciony przez gruz jęcza w agonii.\\n\\n'Proszę, po prostu mnie zabij… To zbyt boli.'\\n\\nNie można tego człowieka zignorować.",
+      "kr_sha256": "596e8889eafd9d963fbc9c843f036e2a3d1393bd9c02a7fd4af6c90ee1faf704",
+      "en_sha256": "4b12b705656f8c918b1802fb0acce84b8714b61d26755b4d4e0a9d83ffdcbcba",
+      "origin": "ai"
+    },
+    "dataList[id=10100201].failureDesc[#0]": {
+      "pl": "\"Gyaagh…!\"\\n\\nSztylet wszedł w niewłaściwe miejsce.\\nKrwawe jęki żołnierza i twarz pełna grozy ciągnęły się jak wieczność.\\n\\nPo jakimś czasie cierpiący żołnierz zgasł.\\nW oczach mu zostały tylko żal i nienawiść.",
+      "kr_sha256": "05de9c8a52df4ff5058dfede559e544249cf0235c8d22e4eaeab3d95fe8c2971",
+      "en_sha256": "02ac10384ba849bf6f591219fed2ac74fbece26f3f48a7a56ec98ba5af11dbd4",
+      "origin": "ai"
+    },
+    "dataList[id=10100201].successDesc[#0]": {
+      "pl": "\"Dzięk…uję…\"\\n\\nSztylet w mgnieniu oka przebił serce żołnierza.\\nRytm życia, czuty przez ostrze, wnet zamarł, a żołnierz zasnął z ulgą na twarzy.",
+      "kr_sha256": "fd94e27c5bea0f40e37425cb7a0c0e863114782b1fe17fe467021458b74bee25",
+      "en_sha256": "b6932632e730a40f16f94833ab18550219cb143f880dc341447e297de050c231",
+      "origin": "ai"
+    },
+    "dataList[id=10100201].title": {
+      "pl": "Wieczny Odpoczynek",
+      "kr_sha256": "a2f2b3d48e3e47572aa6f0c983459d8ccf134e513f9c4ac4e2b16ad563c0fcfa",
+      "en_sha256": "d8afc63fc4f9523f6ace3a8d64bd8ccad34ad26470f787aecf36e34e563fda32",
+      "origin": "ai"
+    },
+    "dataList[id=10200201].behaveDesc": {
+      "pl": "Chyba kulka musi trafić do czerwonego pola o liczbie wyższej niż 4.\\nKto ma kręcić ruletką?",
+      "kr_sha256": "56716a7245b23baf25d33fb60f3c5c2b64fe2a95ac6989f8da8afabe0d95464c",
+      "en_sha256": "ada41047aaf02a7114f946ef9fd2b09a62c517d8bfafcd8d0ed03b5accbfd385",
+      "origin": "ai"
+    },
+    "dataList[id=10200201].eventDesc": {
+      "pl": "\"Lubić czerwony kolor! Lubić czerwony kolor! Lubić! Lubić!\"\\n\\nWzmocnieni krzyczeli w dziwnym rytmie.\\n\\n\"Czerwona 4!!!\"\\n\\nJak tylko wykrzyczeli liczbę, mocno zakręcili ruletką.\\nA potem wciśnili Grzesznikowi w dłoń kulkę ruletki.",
+      "kr_sha256": "d2833a3c732908e16482239b5bc5b4fba9f298b94e605d47707cf67d40af00f1",
+      "en_sha256": "86abde6d1d7a9168f808b6fa1ea26a948f90e173de1f9b3bbe7642939116174f",
+      "origin": "ai"
+    },
+    "dataList[id=10200201].failureDesc[#0]": {
+      "pl": "\"Bita! Bita, bita!\"\\n\\nZaledwie kulka wpadła do innego pola, wzmocniony, który kręcił ruletką, trzasnął Grzesznika wielką ręką.\\n\\nPróbowany Grzesznik osunął się na ziemię i gra nie mogła się dalej toczyć…",
+      "kr_sha256": "9346a4f2dfe1fcbbbea37bda9951108460e653d2f5a7961f0f0e68ec1a1df4e8",
+      "en_sha256": "9b1ac71cee431a78a1f657d2614d9480e32980e4cc56c68586af10eced6f15ec",
+      "origin": "ai"
+    },
+    "dataList[id=10200201].successDesc[#0]": {
+      "pl": "\"Przegrana! Porażka!! Ugh-ack!\"\\n\\n\"Ulepszony\" krupier upadł, iskrząc i bucząc.\\nNawet jego ostatnie konwulsje brzmiały rytmicznie.",
+      "kr_sha256": "ea7ded0443238106a7b7d58b4fa4c1683000a7583b46f18462cd63667ad20c6e",
+      "en_sha256": "a556b15414a9f583963c407498b2c51a6b7b8bafd71753a2fca5d68d8254293e",
+      "origin": "ai"
+    },
+    "dataList[id=10200201].title": {
+      "pl": "Ekscytująca Edukacja z Nadmiarem Przemocy!",
+      "kr_sha256": "7b6b0cda5a65511bcbd6c08eaf7e0f90c1658989a1235b5cd83fc66620cd917b",
+      "en_sha256": "311892c0a741735282a2751514756dc26a4361ecf9e825d3a2502651253cae5c",
+      "origin": "ai"
+    },
+    "dataList[id=10200202].behaveDesc": {
+      "pl": "Teraz kulka musi trafić do żółtego pola o liczbie wyższej niż 6.\\nKto ma kręcić ruletką?",
+      "kr_sha256": "7b5a004236155abeb4f78c9c4b865b60c90316026da424fc8f3bfe6d71a5547d",
+      "en_sha256": "bf231354940f56452c77a3393b51b49d3b67fceef61ca650edd6ae44c7c165f1",
+      "origin": "ai"
+    },
+    "dataList[id=10200202].eventDesc": {
+      "pl": "\"Nie ma~ czasu~ na b. Ó. L!\"\\n\\nWzmocnieni chechocząc ponownie zakręcili ruletką.\\n\\n\"Lubić żółty kolor! Lubić żółty kolor! Żółty! Żółty! Żółty!\"\\n\\n\"Żółta 6!!!\"",
+      "kr_sha256": "43e7eb98b4232d8a18c145cd4204f32cf6240f4c4aab430c2c744d0144ded3e2",
+      "en_sha256": "543c197edd215208f59c02f966a58f40644e997aa518a65cf98b41fa537605c0",
+      "origin": "ai"
+    },
+    "dataList[id=10200202].failureDesc[#0]": {
+      "pl": "\"Nadciąga pięść~! Gotów? Pędem-mędem-ledem!\"\\n\\nWzmocniony, który kręcił ruletką, wymachnął wielką ręką i trzasnął Grzesznika.\\n\\nPróbowany Grzesznik osunął się na ziemię i gra nie mogła się dalej toczyć…",
+      "kr_sha256": "aea55eff1e681cf1c45fe203c5cd0292886d02a8f963e43bb01dff818bb5a1f5",
+      "en_sha256": "a6e1d41bccf85f3a9ca5b20bf7e66471beaf29faa6bf00238fcd48d6124e0665",
+      "origin": "ai"
+    },
+    "dataList[id=10200202].successDesc[#0]": {
+      "pl": "\"Wszystko przegrane! Znowu lipa!! A-aaa-argh!\"\\n\\n\"Ulepszony\" krupier upadł, iskrząc i bucząc.",
+      "kr_sha256": "ed02f8a12367833e924087c0923d195122ccea86adefc3588386d57157a09b92",
+      "en_sha256": "74236af84c114d813e0c7d2b2be6a387462dfac6638cda433ed942fd87355af4",
+      "origin": "ai"
+    },
+    "dataList[id=10200202].title": {
+      "pl": "Ekscytująca Edukacja z Nadmiarem Przemocy!",
+      "kr_sha256": "7b6b0cda5a65511bcbd6c08eaf7e0f90c1658989a1235b5cd83fc66620cd917b",
+      "en_sha256": "311892c0a741735282a2751514756dc26a4361ecf9e825d3a2502651253cae5c",
+      "origin": "ai"
+    },
+    "dataList[id=10200203].behaveDesc": {
+      "pl": "Teraz kulka musi trafić do niebieskiego pola o liczbie wyższej niż 8.\\nKto ma kręcić ruletką?",
+      "kr_sha256": "d12980671fda4b2ee2d904ecea343da75061961e8c932098631dadb8524a047c",
+      "en_sha256": "6421d75b7fe2d987c2bc36ac9d101fa543e0b82c9062df2c615269a480371b60",
+      "origin": "ai"
+    },
+    "dataList[id=10200203].eventDesc": {
+      "pl": "\"Zabawy nie można odmówić! Ani. Odrobinę!\"\\n\\nWzmocnieni, śpiewając, kręcą ruletką.\\n\\n\"Lubić niebieski kolor! Lubić niebieski kolor! Niebieski! Niebieski! Niebieski!\"\\n\\n\"Niebieska 8!!!\"",
+      "kr_sha256": "72d2514a2319289e8158e0abd4d6f0e710ed032ecd1bca3f61407f618d3198fa",
+      "en_sha256": "eb95503f9ef1f13e5796b241ca29aa754f3f9ee599614d75e0c30035049f0c09",
+      "origin": "ai"
+    },
+    "dataList[id=10200203].failureDesc[#0]": {
+      "pl": "\"BACH!\"\\n\\nWzmocniony, który kręcił ruletką, wymachnął wielką ręką i trzasnął Grzesznika.\\n\\n\"KONIEC GRY! Czas na nagrodę pocieszenia!\"\\nWzmocnieni cisnęli w nas coś, po czym gdzieś odeszli.",
+      "kr_sha256": "ccffc3b8b828b58f589447ac7c2d51be7d85f83adee18dbb96b2e7fbb0358633",
+      "en_sha256": "485e70a4173c0bd16272405b6ac073643d7eb8e0ff01c87c5cc3792ce17cd101",
+      "origin": "ai"
+    },
+    "dataList[id=10200203].successDesc[#0]": {
+      "pl": "\"Wszystko! Wszystko przepadło!! Diabli!\"\\n\\n\"Ulepszony\" krupier upadł, iskrząc i bucząc.\\n\\nWszyscy pozostali wzmocnieni rozpadli się razem z nim w tej samej chwili.\\nCzy wygraliśmy…?\\n\\nW hałdzie cynowego złomu coś się lśniło.\\nPodnieśliśmy to ostrożnie.",
+      "kr_sha256": "00089784f77f27c118cdf95ed03826cd01160bab44cb7c82ba7c775dea61838b",
+      "en_sha256": "a68f05632d7da28bc0718ce5ef8f0e1e02d5dc2e119a4d4056b61ee45200104a",
+      "origin": "ai"
+    },
+    "dataList[id=10200203].title": {
+      "pl": "Ekscytująca Edukacja z Nadmiarem Przemocy!",
+      "kr_sha256": "7b6b0cda5a65511bcbd6c08eaf7e0f90c1658989a1235b5cd83fc66620cd917b",
+      "en_sha256": "311892c0a741735282a2751514756dc26a4361ecf9e825d3a2502651253cae5c",
+      "origin": "ai"
+    },
+    "dataList[id=103003].behaveDesc": {
+      "pl": "Kto z nas rozleje najwięcej łez?",
+      "kr_sha256": "ce73635ee330e43758512625ed92bfe90ee4b0e1e96e483ecd10f33b6b9be419",
+      "en_sha256": "8f628cc580742a14cf0b4895564fdffa7d924bca8b083d6843a019cfd02f29be",
+      "origin": "ai"
+    },
+    "dataList[id=103003].eventDesc": {
+      "pl": "Nad zapieczętowanymi drzwiami widnieje napis.\\n\\n'Udowodnij trwogę i lęk.\\nNapełnij czarę łzami.'",
+      "kr_sha256": "dfdcccdab5ffe4083cf79d23e64d056a7896c35dc2f005a38fd83417acdeec2b",
+      "en_sha256": "5664c7f064ca2088789f37ffccbb38df8bc09ae5bb45ed63f87cd3fcfe909261",
+      "origin": "ai"
+    },
+    "dataList[id=103003].failureDesc[#0]": {
+      "pl": "[{0}] nie zdołał napełnić czary łzami.\\nDrzwi trzeba było otwierać wspólnymi siłami wszystkich.",
+      "kr_sha256": "1f9dad668beb2933094342f68621a8a5822c965c1d7c639b38648316d1d9068e",
+      "en_sha256": "c6128ef3737180abd5b0415101f23105c5f21650bd09737160e65734269c5c16",
+      "origin": "ai"
+    },
+    "dataList[id=103003].successDesc[#0]": {
+      "pl": "[{0}] napełnił czarę swoimi łzami.\\nCzara pełna łez zeszła w głąb ziemi, a brama się otworzyła.",
+      "kr_sha256": "010c1cdd085fc117a8b201463ebba2daf6798cb394ffff16ecdd0c4f30227608",
+      "en_sha256": "4bf500b22e8096e357c35f068a9bf6aefe8456d3fcd79416fbf6a522cf55253b",
+      "origin": "ai"
+    },
+    "dataList[id=103004].behaveDesc": {
+      "pl": "Kto przejdzie rozżarzonym przejściem?",
+      "kr_sha256": "7b4f66310b828a04cdb1e1919227264e66859971dd8525ce534c5eac2b85482b",
+      "en_sha256": "df7e72f6c3781f50d3c1522e079d4a05e6948d4b528505b1c7fe5ee6d3de6ee3",
+      "origin": "ai"
+    },
+    "dataList[id=103004].eventDesc": {
+      "pl": "Na końcu rozżarzonego przejścia widać drzwi.\\nObok nich widnieje napis.\\n\\n'Udowodnij niemoc i zgniliznę.\\nWypal ścieżkę własnymi krokami.'",
+      "kr_sha256": "c9e80c15f60944f97beccd7f918b5dcb024b6317ca420e311a21f69767b9bb39",
+      "en_sha256": "bd382cf36a80042c11c48b89c469eb9803c7ae46d32303d1f6d1eeaaee352865",
+      "origin": "ai"
+    },
+    "dataList[id=103004].failureDesc[#0]": {
+      "pl": "[{0}] wszedł gołą stopą na rozżarzoną drogę.\\nLecz nie znosząc żaru, zawrócił.\\nNiepodzielnie wszyscy musieliśmy przejść rozżarzone przejście.",
+      "kr_sha256": "cfa9ff47c365aa3504380bb452038e29010a6f5962c48a04703f5c73599c6206",
+      "en_sha256": "21ba287aac7a37e9f784c5e6ddcb305d0f72c359e67a1bdaa70ea8c035673b1b",
+      "origin": "ai"
+    },
+    "dataList[id=103004].successDesc[#0]": {
+      "pl": "[{0}] przeszedł gołymi stopami rozżarzoną drogę.\\nGdy dotarł na drugi koniec, obok drzwi wynurzył się panel.\\n\\nGdy [{0}] go użył, przejście zaczęło stygnąć.\\nReszta przeszła bez szwanku.",
+      "kr_sha256": "c31dff3de2d9ac4defb2ba27b165d52870b19501f9cfccbbf13337c908fb0096",
+      "en_sha256": "50ef2cab20dfc1e666617cc37f1ed951a11c6a3cd31eb8e8ded17d91b954278d",
+      "origin": "ai"
+    },
+    "dataList[id=103005].behaveDesc": {
+      "pl": "Kto najlepiej odprawi pokutę?",
+      "kr_sha256": "8bd23c530b79f84376edd4cd7d3ac1e91983b6d48be47ab31c32b1a4121ded8a",
+      "en_sha256": "1235686fec4b9f0a1e1d25e050aecab28cd9d2b3ae10b2ab6434d896c23e96e5",
+      "origin": "ai"
+    },
+    "dataList[id=103005].eventDesc": {
+      "pl": "Nad wielką bramą widnieje napis.\\n\\n'Jedynie pokutujący mogą przejść.\\nUkłuj ciało cierniami; przez ból odkup grzechy.'",
+      "kr_sha256": "029359dbd6fb2d21921158d91d263441df6840136314cccad3b187c7fcac3f84",
+      "en_sha256": "26e71349359eba41ab1418ec2eabd0eac863839c9836a83841765c22ffc52d5d",
+      "origin": "ai"
+    },
+    "dataList[id=103005].failureDesc[#0]": {
+      "pl": "[{0}] wszedł na urządzenie nabite kolcami.\\nKrzyk rozbrzmiał w hali.\\nLecz nic nie zareagowało.\\n\\nW końcu, po kilku próbach rytuału, ledwie udało się otworzyć drzwi.",
+      "kr_sha256": "177e4b1bed8bff027d22eee9da4fcda7593439e7f577fbc9c3fc05ef6bc8cb97",
+      "en_sha256": "cebee553b49ffebbdbb10dbd3c095557fa408ad9ac3bdbd7e16f5f69271eedce",
+      "origin": "ai"
+    },
+    "dataList[id=103005].successDesc[#0]": {
+      "pl": "[{0}] wszedł na urządzenie nabite kolcami.\\nKrzyk pełen agonii rozbrzmiał w hali.\\n\\nWnet drzwi otworzyły się z ciężkim chłopotem.\\nChyba zdjęło się z serca {0} jakiś ciężar.",
+      "kr_sha256": "7d24911f094885b1dbede1a53b624d5e45f3b2ae78ac4e8090f069e0f95b87cd",
+      "en_sha256": "95835eabed13d1dbd58536958360e722a519c5462e12bb731d894664c09ba2e8",
+      "origin": "ai"
+    },
+    "dataList[id=10300601].behaveDesc": {
+      "pl": "Który Grzesznik zdoła przekonać Inkwizytorów?",
+      "kr_sha256": "6eab86211cb7a3189f2c7fe7a18a204460f19f4bd08a89768999522189d4f1bd",
+      "en_sha256": "9c937b188f2e00b177b995f3a51e025db646b9954240ea8bbe9140ec59a8d371",
+      "origin": "ai"
+    },
+    "dataList[id=10300601].eventDesc": {
+      "pl": "Najpierw spróbujmy rozmowy.",
+      "kr_sha256": "67392d851725f0285834ed2098aacd332af016cf86acfd97f91ec4aff81f692e",
+      "en_sha256": "85cb0c2e445553ad4c4b3ec4b1e157f37fa8300e9f5b33ed69f4ca85cf1d3748",
+      "origin": "ai"
+    },
+    "dataList[id=10300601].failureDesc[#0]": {
+      "pl": "[{0}] zagadnął Inkwizytora.\\nLecz nie zdążył wymienić paru słów, gdyż Grzesznika wyproszono.\\n\\nChyba dziś miecz przeważa nad piórem.",
+      "kr_sha256": "e83cad5be4df3b57dbff52c76139b70536e546f275bcdbab12e61b3ef4046603",
+      "en_sha256": "2ea294e1173818a619e1e3fa43837e131214a703399174a862f4af382cd264c2",
+      "origin": "ai"
+    },
+    "dataList[id=10300601].successDesc[#0]": {
+      "pl": "[{0}] podeszł do Inkwizytora i wygłosił pociągającą mowę.\\nPo chwili dyskusji Inkwizytorzy otworzyli nam drogę.",
+      "kr_sha256": "42fa42f0355bcef21e8e37b827237ec89fc59a1244b76be9b788073e069957d0",
+      "en_sha256": "ca7717ac932c731669cd725ca8870c01bd762328558c76b63c463506f9f2df1a",
+      "origin": "ai"
+    },
+    "dataList[id=1030201].behaveDesc": {
+      "pl": "Kto otworzy te drzwi?",
+      "kr_sha256": "e87c1dd5fc8cf816e66d8fe58c35b1af66de8033a01dd230849aa7e84004273d",
+      "en_sha256": "9748b821fd5b438d26aa05d1a37b75155ad022160f1ae76ab52e1cc5ccb1d6df",
+      "origin": "ai"
+    },
+    "dataList[id=1030201].eventDesc": {
+      "pl": "Stal jest gruba, lecz siła Grzeszników może i by dała radę.\\nKto najlepiej się nadaje do tego zadania?",
+      "kr_sha256": "e7948ed683c3511591ebf5a73a7807c239581af776131aa6fd7b1ac708030142",
+      "en_sha256": "0e0c3bf98f6a9deabb7359f8c3aef87f02e7fc5eeb7e15b6dc02979fb3de76f3",
+      "origin": "ai"
+    },
+    "dataList[id=1030201].failureDesc[#0]": {
+      "pl": "[{0}] pchnął drzwi z całej siły.\\n\\n\"...Nie wyjdzie.\"\\n\\nDrzwi nie drgnęły ani na włos.\\n\\nJakże ciekawe, co skrywają za sobą...\\nAle nie było wyjścia: trzeba było opuścić pokój.",
+      "kr_sha256": "5d9914bad4bd1080c6445b5bbc619cc05827d7434292df530defc6bb95e55385",
+      "en_sha256": "3ac6d0368ebfc72239b82261ee4cd5880ffae550e9f51be75272988378560365",
+      "origin": "ai"
+    },
+    "dataList[id=1030201].successDesc[#0]": {
+      "pl": "[{0}] pchnął drzwi z całej siły.\\n\\n\"Chrrr…\"\\n\\nDrzwi lekko się poruszały, lecz siły wciąż brakowało.\\n\\n\"Dość, przestań…\"\\n\\nChciałem powiedzieć Grzesznikowi, by przestał, lecz [{0}], jakby nie słysząc otoczenia, pchał drzwi z potworną koncentracją.\\n\\nCzas płynął…\\n\\n\"Jest!\"\\n\\nDrzwi w końcu się otworzyły.\\nZa nimi skrywała się ukryta droga.",
+      "kr_sha256": "021e0671884c779e021f3487f362c1973c7328aaa03102b8c33406c7ba7b8ffc",
+      "en_sha256": "a8d184924fcc779c85556726ddd4741d0e218c31312e6de8d41a6d843a4f5ca6",
+      "origin": "ai"
+    },
+    "dataList[id=1030201].title": {
+      "pl": "Przed Zapieczętowanymi Drzwiami",
+      "kr_sha256": "eee911b1378916aee35f6ff442e3e43f0d02997bf5502e86ad78bd92f0dfc330",
+      "en_sha256": "a2c8457974c8c28f9177f1deb02cda4f7e53a424e0a303eb796f5acfda219d9b",
+      "origin": "ai"
+    },
+    "dataList[id=1030202].behaveDesc": {
+      "pl": "Skrupulatny Grzesznik świetnie się tu sprawdzi…",
+      "kr_sha256": "c5e40c82c4cb3682000be1c826f78cc3d7847d339243798ecf6c14339855e1e0",
+      "en_sha256": "d5f3388496df84c5db0201bc74c4303aeabd5bbf6e6eaf14ef84ebecefab4b9f",
+      "origin": "ai"
+    },
+    "dataList[id=1030202].eventDesc": {
+      "pl": "Na pewno istnieje droga inna niż naiwnie frontalne uderzenie.\\nMoże dokładne rozejrzenie się coś da.",
+      "kr_sha256": "26e324e21b92c0991b72a09d5a550173d7f4977061fa6ee68a882779c029db60",
+      "en_sha256": "7aa6c93f8d782fd52948d2c0fdc1825e13e641d1996445b314f889416d1a4002",
+      "origin": "ai"
+    },
+    "dataList[id=1030202].failureDesc[#0]": {
+      "pl": "[{0}] rozejrzał się wokół drzwi.\\n\\nLecz choć czas mijał, nic nie znalazł.\\n\\n\"Cóż…\"\\n\\nZ żalem nie pozostało nic innego, jak opuścić pokój.",
+      "kr_sha256": "2f569b9b3e0dca895722689f83e0d62aaec4ecd75758abaa9321ca039a892aa9",
+      "en_sha256": "9d7312e92988ed28e0d88b0a5aee80e3f016209c1060ab06133d1b778c852c44",
+      "origin": "ai"
+    },
+    "dataList[id=1030202].successDesc[#0]": {
+      "pl": "[{0}] rozejrzał się wokół drzwi.\\n\\n\"…….\"\\n\\nCoś przy murze obok drzwi wyskrobywał i macał,\\na potem [{0}] wydał dźwięk narastającej siły.\\n\\n\"Co to?!\"\\n\\nI drzwi się otworzyły.\\n\\nObok drzwi samotnie wystawała cegła.\\n[{0}] oświadczył, że odepchnął ją na właściwe miejsce i drzwi się otworzyły, po czym przeszedł w środek, jakby nic.\\n\\nZa drzwiami skrywała się ukryta droga.",
+      "kr_sha256": "72f6d06c841d339bf39f058c0739f6f55d10011adb750842d4e254fb8eb43451",
+      "en_sha256": "87f0757065bb597beb444136a6d07b1a96a52bee8f7d77459f30b098fb1fa726",
+      "origin": "ai"
+    },
+    "dataList[id=1030202].title": {
+      "pl": "Przed Zapieczętowanymi Drzwiami",
+      "kr_sha256": "eee911b1378916aee35f6ff442e3e43f0d02997bf5502e86ad78bd92f0dfc330",
+      "en_sha256": "a2c8457974c8c28f9177f1deb02cda4f7e53a424e0a303eb796f5acfda219d9b",
+      "origin": "ai"
+    },
+    "dataList[id=1030301].behaveDesc": {
+      "pl": "Kto najlepiej skrada się przez las, by zadać cios od tyłu?",
+      "kr_sha256": "ee9c6ad8480ded261d6c33b8f7912f1983f9a3a70fa3dce860f938bcb958ba0a",
+      "en_sha256": "cc68368be4e2f2104d6a922d402b0774528bdd15cb2446bade70011ec9a6067f",
+      "origin": "ai"
+    },
+    "dataList[id=1030301].eventDesc": {
+      "pl": "Las jest dość gęsty, lecz nie pozbawiony szczelin.\\n\\nUmiejętnie go używając, możemy umknąć oczom Inkwizytorów i uderzyć od tyłu.\\nJeśli się uda, sama walka przyjmie korzystniejszy przebieg.",
+      "kr_sha256": "d38d8aff63de881cec192757dc2651250ccdd5f67009d92fb7082d199cd35f24",
+      "en_sha256": "490980a93004fc11160b9af9263b80afbc0d47f78e346829fe0509d8e88ccbdd",
+      "origin": "ai"
+    },
+    "dataList[id=1030301].failureDesc[#0]": {
+      "pl": "[{0}] powoli wszedł w las.\\nNiebawem przy bramie wybuchło zamieszanie.\\n\\n\"Co to?\"\\n\\n\"Chyba heretyk; co on tu robi?\"\\n\\n\"Chyba się potknął.\"\\n\\n... Chyba zasadzka się nie udała.",
+      "kr_sha256": "1751cca2a966229eef6956234b26e1328902b9a3c3189c18125a87a574248949",
+      "en_sha256": "e9f027853d16f93188102e1697e3401cd1b159fb43abd9cc585999a4fc5bd90a",
+      "origin": "ai"
+    },
+    "dataList[id=1030301].successDesc[#0]": {
+      "pl": "[{0}] powoli wszedł w las.\\nNiebawem dwóch-trzech Inkwizytorów w mgnieniu oka powaliło się na ziemię.\\n\\n\"Heretycy! Heretycy!\"\\n\\nChoć nie pokonaliśmy wszystkich od razu, ich szyk już się załamał.\\nGdy pokonamy nadchodzących, będzie można przejść.",
+      "kr_sha256": "1719477a67d8f5e2f4b1d0638927067a6be7c618b6a37ff5ccd60e2a5291e936",
+      "en_sha256": "3f172ba20e9acb9614c935c3ef6779431b06d20d732b5266bc7b9a8be5f3e202",
+      "origin": "ai"
+    },
+    "dataList[id=1030301].title": {
+      "pl": "Pierwsza Brama",
+      "kr_sha256": "bddefb870fb69b3e51f1e5b21ea9df57b6ecc7e487f637c887573d55c37e8cc6",
+      "en_sha256": "8cb2161d7fe019a5aa04d55626527bddeedb62ce60ebf1b0049fc7d869671140",
+      "origin": "ai"
+    },
+    "dataList[id=1030302].behaveDesc": {
+      "pl": "A więc, kto ma przystąpić do wykonania tego planu?",
+      "kr_sha256": "7d50bf2dd7ce5e39e1d617d9ed9cc28465a428dda5158af95eabc584d5ef4c82",
+      "en_sha256": "ac94fcdcf9bfd7cf5c976d6c23b046d2ae75b872c0fe54774176dd36a4089703",
+      "origin": "ai"
+    },
+    "dataList[id=1030302].eventDesc": {
+      "pl": "Możemy rozproszyć ich uwagę, wywołując gdzieś indziej zamieszanie.\\nProblem w tym, jak je wywołać…\\n\\n\"Wysłuchajcie, wysłuchajcie — mam plan!\"\\n\\nChyba można jej dać głos.\\n\\n…Nie wiadomo, czy to naprawdę dobry pomysł, ale nie wygląda na zły.",
+      "kr_sha256": "281a5d47b8e854e3187e5c820da8e16ed31f8a8d1afbcea37358a4b5f8b020cc",
+      "en_sha256": "c9c815ccf0fa89da308e5f309161da0558012ce20fa131e445f5d3ef98048a42",
+      "origin": "ai"
+    },
+    "dataList[id=1030302].failureDesc[#0]": {
+      "pl": "{0} przystąpił do wykonania planu.\\n\\n\"…! Heretyk! Rzucać gwoździe!\"\\n\\n\"Szli stamtąd; tam chmara heretyków.\"\\n\\n… Tak i miało być.\\nNie ma wyjścia. Trzeba przebić się wprost.",
+      "kr_sha256": "2f6c9fcfc7d6a0028a933ace33c20812872f9ee49d6edb5c2969c9a0f31060a9",
+      "en_sha256": "8d07f7ccbf95fcf652a374f309baa290e02cc4b215840c090bc2bf477cfa48a8",
+      "origin": "ai"
+    },
+    "dataList[id=1030302].successDesc[#0]": {
+      "pl": "{0} przystąpił do wykonania planu.\\n\\n\"W-wait…\"\\n\"Hej, sprawdźmy, co tam.\"\\n\\nInkwizytorzy strzegący bramy ruszyli w stronę, gdzie był Grzesznik {0}.\\n\\n\"Dywersja wraca! Mówiłem przecież! Plan bez skazy, od pomysłu po wykonanie!\"\\n\\nMistrzyni intrygi dumnie oznajmia.\\n\\nNaprawdę nie spodziewałem się, że aż tak dobrze zadziała…\\nGdy ogarniemy pozostałych Inkwizytorów, będzie można przejść.",
+      "kr_sha256": "1ce1dc3063ddafeb1b184443ad4abfa7b497ddf3f8ea133fa8de6e4f8c12fe25",
+      "en_sha256": "037ba9604cf671e6a11bda22b3c11194a439f6d8ca81d5189b91d3096f50d6c5",
+      "origin": "ai"
+    },
+    "dataList[id=1030302].title": {
+      "pl": "Pierwsza Brama",
+      "kr_sha256": "bddefb870fb69b3e51f1e5b21ea9df57b6ecc7e487f637c887573d55c37e8cc6",
+      "en_sha256": "8cb2161d7fe019a5aa04d55626527bddeedb62ce60ebf1b0049fc7d869671140",
+      "origin": "ai"
+    },
+    "dataList[id=1030501].behaveDesc": {
+      "pl": "Czy pozwolić, by Sinclair poradził sobie sam?\\nA może rozkazać innemu Grzesznikowi odbić atak?",
+      "kr_sha256": "33a5b50a02a6871568136ee7a7a81ab75652b0e31105adf80e48944ad6741640",
+      "en_sha256": "cb4d6fb5f0133f41e20d311d032c028d4bfefb041fe9762caee69bb9333c0307",
+      "origin": "ai"
+    },
+    "dataList[id=1030501].eventDesc": {
+      "pl": "\"Heretycy! Heretycy nadejść!\"\\n\\nGdy Grzesznicy się zbliżyli, Inkwizytor porzucił torturowanego człowieka i rzucił się na nas.\\n\\n\"Ty skurwysynu!\"\\n\\nSinclair stanął przeciwko niemu na czele szyku.\\nLecz ten wielki młot zdaje się przerastać broń Sinclaira.",
+      "kr_sha256": "98f1191d8e2cd336cbaff7a734f7864c7d07a23fb81819b49479456f395f86e6",
+      "en_sha256": "1baee709e14ccbb356e47d1e2f34cd2e6d2fd28145ea9a9c34d16565538f769a",
+      "origin": "ai"
+    },
+    "dataList[id=1030501].failureDesc[#0]": {
+      "pl": "Poprosiłem Grzesznika {0}, lecz…\\nWygląda na to, że machnięcie olbrzymiego młota przerastało jego możliwości.\\n\\nWokół chwiejnego [{0}] zaczęli się gromadzić Inkwizytorzy.\\nNastawienie jest niekorzystne, ale walkę trzeba kontynuować.",
+      "kr_sha256": "5a746520f414aa0da2ff265c25d12f752f7c9d8db69d5294e53575674a72d1c8",
+      "en_sha256": "f608241f1272607c92ec026e75e54d32441507539be6f10bbcfc7e7d54aec1df",
+      "origin": "ai"
+    },
+    "dataList[id=1030501].successDesc[#0]": {
+      "pl": "Lepiej będzie poprosić Grzesznika {0}.\\nMłot odbił się, a Inkwizytorzy, zaskoczeni kontratakiem, porozchodzili się poruszeni.\\n\\nJeśli teraz przejmiemy inicjatywę, walka pójdzie o wiele łatwiej.",
+      "kr_sha256": "ac1ba555446088e2e446159a109d29a3c00500afa6f24aee517df07cd343268e",
+      "en_sha256": "91bfd2b1eb018739eed372c5b50c9248731cdde0ae8933191380f3c3f68b68a4",
+      "origin": "ai"
+    },
+    "dataList[id=1030501].successDesc[#1]": {
+      "pl": "Mimo wszystko postanowiłem zaufać jemu.\\n\\n\"Raaaah!!\"\\n\\nSinclair przyłożył halabardę do trzonu młota i osunął pędzący młot w bok.\\n\\nMłot odbił się, a Inkwizytorzy, zaskoczeni, porozchodzili się poruszeni.\\nJeśli teraz przejmiemy inicjatywę, walka pójdzie o wiele łatwiej.",
+      "kr_sha256": "d6ec97be3b81d4a2afe07a10d4ecc853f0e833e7b647bd05fc35ef7dda6e2aac",
+      "en_sha256": "0018caa7a1fbb120c5ccbde707279f9fcc691a87d9e5a3c72914da70edd39f6c",
+      "origin": "ai"
+    },
+    "dataList[id=1030501].title": {
+      "pl": "Kto Sądzi Sędziego",
+      "kr_sha256": "a46c1ec5d01c709bf5227c40e50b75bd971edb16e01038c76a7290991fb3fc89",
+      "en_sha256": "68a1657d5614647dd67e7bf259d9b95bcaa33ee0ee46feb886bff100abb14f86",
+      "origin": "ai"
+    },
+    "dataList[id=1030601].behaveDesc": {
+      "pl": "Któremu Grzesznikowi zlecić przyniesienie przedmiotu?",
+      "kr_sha256": "6f8c6d20d68d83cf6bb1adc9020fc5087196d439b31761fc7441c075b5420eed",
+      "en_sha256": "477b3e024e13c843cb575615a66f9ca02bb57678fed6a800397490050170daae",
+      "origin": "ai"
+    },
+    "dataList[id=1030601].eventDesc": {
+      "pl": "Grzesznik łatwo kuszący się od błyskotek i lichych ozdób pewnie przebi się przez ten makabryczny bałagan po przedmiot.\\nZ kolei Grzesznik obojętny na takie rzeczy przyjmie to polecenie niechętnie.",
+      "kr_sha256": "1684e1aef048f337ae6b44ee4ea6a7c80ef5ba68c1a20ca5464cd46fbe0cb7af",
+      "en_sha256": "a140bdaa94f23c7932284d56fded5e177546b7486bf857b3ce4524f7b0b163f0",
+      "origin": "ai"
+    },
+    "dataList[id=1030601].failureDesc[#0]": {
+      "pl": "Grzesznik {0} starannie przetrząsał grzywy, lecz najwyraźniej niczego nie znalazł.\\n\\n\"Hrk… Geh…\"\\n\\nIm dłużej przeszukiwano trupa, tym bardziej {0} wywracało mu na żołądek.\\n…Dalsze grzebanie nie miało już sensu.\\n\\nPowiedzieliśmy Grzesznikowi {0}, że robił, co w jego mocy, i opuściliśmy pokój.\\nStraciliśmy, a nic nie zyskaliśmy.",
+      "kr_sha256": "e01ec4f8c76ddb62cfb35c9186eab2c618325d961f3a6d9f4552d9f72f7792ea",
+      "en_sha256": "6ad871afabec556f53c2f45724eb667e1b9f2b63094e399c75e952397df4631a",
+      "origin": "ai"
+    },
+    "dataList[id=1030601].failureDesc[#1]": {
+      "pl": "Grzesznik {0} starannie przetrząsał grzywy, lecz najwyraźniej niczego nie znalazł.\\n\\n\"Hrk… Geh…\"\\n\\nIm dłużej przeszukiwano trupa, tym bardziej {0} wywracało mu na żołądek.\\n…Dalsze grzebanie nie miało już sensu.\\n\\nPowiedzieliśmy Grzesznikowi {0}, że robił, co w jego mocy, i opuściliśmy pokój.\\nStraciliśmy, a nic nie zyskaliśmy.",
+      "kr_sha256": "e01ec4f8c76ddb62cfb35c9186eab2c618325d961f3a6d9f4552d9f72f7792ea",
+      "en_sha256": "6ad871afabec556f53c2f45724eb667e1b9f2b63094e399c75e952397df4631a",
+      "origin": "ai"
+    },
+    "dataList[id=1030601].successDesc[#0]": {
+      "pl": "Grzesznik {0} znalazł w grzywach pogiętą pieczęć N Corp.\\n\\nWarte to nie było tego, by grzebać w trupie, ale pewnie gdzieś się przyda.\\n\\nZabrawszy pieczęć, opuściliśmy pokój, ukojając Grzeszników, co na ten widok ze wstrętem wywracali się.",
+      "kr_sha256": "4bae88d2cfe2b69adc30384fbde36aa7d4331a6dfac696c470166da1bca60a20",
+      "en_sha256": "c7378341f79a412e4d538d7c57b935872bbe52d4c02895a5c8e3f368aff6b4b0",
+      "origin": "ai"
+    },
+    "dataList[id=1030601].title": {
+      "pl": "Pamiątka Gnijącego Trupa",
+      "kr_sha256": "a0794a50a17ddf32964eef521a1e12ee1df67154fb2e4aa361517f0256b80f30",
+      "en_sha256": "c71c6f4a8041d50f17f7da702d9b99c46431d34cf20ca2a5140284445157c340",
+      "origin": "ai"
+    },
+    "dataList[id=1030801].behaveDesc": {
+      "pl": "Kogo wysłać, by kroczył tą drogą?",
+      "kr_sha256": "a64714dae5c599c0d07175c77f1e03916c29c76d0edfcb0b51f725a181cd165d",
+      "en_sha256": "bc22d521c11a882a55c2046a9a37dc4875c85c5bc2faad1bd78614f3660a6be5",
+      "origin": "ai"
+    },
+    "dataList[id=1030801].eventDesc": {
+      "pl": "\"...Nie wychodzi. Inkwizytorzy zbyt licznie strzegą innej drogi.\"\\n\\nGrzesznik rozejrzał się po okolicy; wygląda na to, że ta droga jest najmniej ryzykowna.\\nKtoś z płonącą wolą być może zniesie ten ból.",
+      "kr_sha256": "246efc0f1153073cf987454b2f8413925094e40bcd6cfc2c0dcd8fbfe114a3aa",
+      "en_sha256": "57863dd47c5b64fa8ea69d57fdc029988a5c0c2ffe5eec780b9a38b11f10ed7b",
+      "origin": "ai"
+    },
+    "dataList[id=1030801].failureDesc[#0]": {
+      "pl": "Grzesznik {0} pędził gołymi stopami po rozżarzonej drodze.\\nPozostali krzywiły się od odrażającego fetoru palącego się ciała.\\n\\n{0} dotarł niemal do połowy tej bolesnej drogi…\\n\\nLecz nie móc już znieść, wrócił pędem.\\nChyba nie pójdziemy tą drogą.\\nMusimy wrócić drugą, gdzie czekają tłumy Inkwizytorów.",
+      "kr_sha256": "1db8aaed3bd94551f978b9167d0961c01bc6c791b916f11e47306491cdd264ec",
+      "en_sha256": "2c5ef2ea7540fc7fdc6d7e9547f090affbf3e55fc3258abdafd30481939d1461",
+      "origin": "ai"
+    },
+    "dataList[id=1030801].failureDesc[#1]": {
+      "pl": "Don Quixote oznajmia:\\n\\n'Nie będę kroczyć na bosaka!'",
+      "kr_sha256": "63102dfd60f53e46510e967549dcf82cb28ee2f4d85144c6280ad22c1dd134cc",
+      "en_sha256": "41155923bd55ebce27404d050adb2d240bfb86a3653b6482d6df76a7a783f407",
+      "origin": "ai"
+    },
+    "dataList[id=1030801].successDesc[#0]": {
+      "pl": "Grzesznik {0} pędził gołymi stopami po rozżarzonej drodze.\\nPozostali krzywiły się od odrażającego fetoru palącego się ciała.\\n\\nJęcząc w agonii, {0} dotarł na drugi koniec…\\n\\nPrzed nim wynurzył się ołtarz z czerwoną pieczęcią i dźwignią.\\nGdy {0} pociągnął dźwignię, droga szybko stygnęła.\\nReszta z nas zdołała przejść drogę bezpiecznie.",
+      "kr_sha256": "024bad3dab81947ed52b979f222ccb90ad9e91d4e38f8b3d24d422c12a0fe574",
+      "en_sha256": "d2e04176d25ff947e5211e9289f9e0da4c7394f881f553d7bbaad4084e546941",
+      "origin": "ai"
+    },
+    "dataList[id=1030801].title": {
+      "pl": "Rytuał Zgnilizny",
+      "kr_sha256": "2b29f07890dd1407a910f1cc741000db6cedfaa4fe8763c2c235968f3b497439",
+      "en_sha256": "38dea7ffce328e925a37795718748f752416b181af2493a66c13a20c0334e2c7",
+      "origin": "ai"
+    },
+    "dataList[id=1031001].behaveDesc": {
+      "pl": "Którego Grzesznika posadzić?",
+      "kr_sha256": "b8eccd2b53ab7dc1d2a311e8c8d8e20c2600ecdf729c121f1a820e0052f20679",
+      "en_sha256": "f1fa0ca1843dae188ab14caa92755740d860d3a9b7b62a27d660778fe7844521",
+      "origin": "ai"
+    },
+    "dataList[id=1031001].eventDesc": {
+      "pl": "Chyba na tym krześle rozpoczyna się rytuał.\\nNie wiadomo, jaki to rytuał… ale to jedyny sposób, by otworzyć bramę.",
+      "kr_sha256": "530d736eab4af9df9dff0fdf4855b2f06d4b5d49707f12745aa707a6304b6ac4",
+      "en_sha256": "f17f64aac97bcda914e65bebd00b10b1ddc25788ee5d6458cded5404bb11dcfd",
+      "origin": "ai"
+    },
+    "dataList[id=1031001].failureDesc[#0]": {
+      "pl": "Grzesznik {0} usiadł na krześle.\\n…Potworny krzyk wypełnił pokój.\\nNieustanny strumień łez spływał po twarzy {0}.\\n\\nLecz nie wystarczyło, by napełnić czarę.\\nWygląda na to, że Grzesznik tak się wstrząsnął, że nawet łzy ledwie wykręcały się z niego.\\nOpuściliśmy pokój, pomagając {0}, zalanemu żalem, wstać.",
+      "kr_sha256": "555bfa6ee6d0f2c56302ecccfe98dedce340869bf75fd2289aae89212fca5bac",
+      "en_sha256": "a04e991e414b1da2ea378dec76aaa4bf9b01a0c166dc753f08bb105e7b6f93c0",
+      "origin": "ai"
+    },
+    "dataList[id=1031001].successDesc[#0]": {
+      "pl": "Grzesznik {0} usiadł na krześle.\\n…Potworny krzyk wypełnił pokój.\\nNieustanny strumień łez spływał po twarzy {0}.\\n\\nWnet czara pełna była łez.\\nGdy odstawiliśmy ją na ołtarz przy drzwiach, ołtarz zjechał w dół i droga stanęła otworem.\\n\\n\"Uch, chhh… Hic.\"\\n\\nOczy {0} wciąż drżały.\\nNajlepiej nie pytać, co zobaczył.\\n\\n\"…Za drzwiami jest pieczęć.\"\\n\\nZabrawszy niebieską pieczęć, opuściliśmy pokój.",
+      "kr_sha256": "99a625a390e3915778368c527145492c80e19d8d1953a93a1b489aeba08a515c",
+      "en_sha256": "0d28429a46e5bf563dde2c240a0c66ed1c25fa9725e118dfe65400e666febc7b",
+      "origin": "ai"
+    },
+    "dataList[id=1031001].title": {
+      "pl": "Rytuał Konfrontacji",
+      "kr_sha256": "06f7968f23b2cffe3e81ae57e9bb3a80422cbcd24988aabf654c75390724f550",
+      "en_sha256": "e952ea4d4ad5b6bc64a1ce797de388f4fbace9a364ee1e9851bd3a262fd41821",
+      "origin": "ai"
+    },
+    "dataList[id=1031201].behaveDesc": {
+      "pl": "Kogo wysłać na kolce?",
+      "kr_sha256": "14e16442c51f8997b1e4dc6b6576963e8be1cc3d15d4e7ee15783cb23393273e",
+      "en_sha256": "473061f2d1fc8954cd339935816d0de0eba06866fa492fbfb125f9bed447ff89",
+      "origin": "ai"
+    },
+    "dataList[id=1031201].eventDesc": {
+      "pl": "Ktoś musi stanąć na kolcach i przebić własne kończyny.",
+      "kr_sha256": "97aed508fd3104f34391a848a3b06e1d5c8d122f1a4edbd613e14c98fb5656d0",
+      "en_sha256": "87a5fc0ef4aead0f2a7708a24fff31ec8d9988d4fcb97a10878bf3c6998fd6b4",
+      "origin": "ai"
+    },
+    "dataList[id=1031201].failureDesc[#0]": {
+      "pl": "Grzesznik {0} wszedł na urządzenie nabite kolcami.\\nGdy Grzesznik spojrzał na mnie z drżącymi oczami, cicho skinąłem głową.\\n\\n…Potworny krzyk rozbrzmiał w hali.\\n\\nLecz nic nie zareagowało.\\nChyba cierpienie Grzesznika było zbyt krótkie?\\nKazaliśmy {0} próbować rytuału kilkakrotnie, lecz drzwi wciąż się nie otworzyły.",
+      "kr_sha256": "4e334a583fa439c0c66154825c01bfc77588a01221489a71ca6b4c376ecfa3ea",
+      "en_sha256": "36e157cb604790900bf138b2ec538102887d7bf7c63ca04be0f5ad1d80266e9d",
+      "origin": "ai"
+    },
+    "dataList[id=1031201].successDesc[#0]": {
+      "pl": "Grzesznik {0} wszedł na urządzenie nabite kolcami.\\nGdy Grzesznik spojrzał na mnie z drżącymi oczami, cicho skinąłem głową.\\n\\n…Potworny krzyk rozbrzmiał w hali.\\n\\nWnet drzwi otworzyły się z ciężkim brzękiem.\\nW środku czekała pomarańczowa pieczęć.\\nZabraliśmy pieczęć, a przebitego kolcami {0} wnieśliśmy z hali.",
+      "kr_sha256": "ab1d397c4ef191b99b3a5771ac3a190ed5d506614a1bbca53acc8799d8a0c732",
+      "en_sha256": "aa6c19a3a6dc8a10080316180b684661d6deaddaffb3e62152067cd479de9e37",
+      "origin": "ai"
+    },
+    "dataList[id=1031201].title": {
+      "pl": "Rytuał Pokuty",
+      "kr_sha256": "2581657c142399c92e0f94edec320b91a62f61a153633bd9c6655f5749de9df9",
+      "en_sha256": "c83827bdee62f2a61d66b23f4f8e70ab0cf8f16ba090e58af4fb801a4d15fd4d",
+      "origin": "ai"
+    },
+    "dataList[id=1031401].behaveDesc": {
+      "pl": "Kto z nas wszystkich najlepiej przemawia?",
+      "kr_sha256": "7fc15fcfd1f693d760f605109a67f6c3b91cd1427ea32191bd74ada21e603cab",
+      "en_sha256": "52bccded1a8675daf2aa29c9827e45955391611d00fff63b650ef838d92ee867",
+      "origin": "ai"
+    },
+    "dataList[id=1031401].eventDesc": {
+      "pl": "Nie widać innej drogi; pozostaje nam tylko rozmowa.",
+      "kr_sha256": "945498f09a3ee44be8ab8c10b89be7e54bf55561c7ec81b3b253d205272dfb81",
+      "en_sha256": "a1a3620b094a39f30b999fe4acbe5446300e58dc79368a7c0529f3f2cec9ae12",
+      "origin": "ai"
+    },
+    "dataList[id=1031401].failureDesc[#0]": {
+      "pl": "Grzesznik {0} podszedł do Inkwizytora.\\n\\n\"…….\"\\n\\nLecz Inkwizytor milczy.\\n\\n\"…Odrzucam.\"\\n\\nOd czasu do czasu padały tylko słowa odmowy.\\nW końcu {0} musiał zrezygnować z rozmowy i wrócić do nas.\\n…Chyba trzeba będzie rozprawiać pięściami.",
+      "kr_sha256": "723cf8fe848507117e55d9909cae1d55ec4e20f7ea8596c6dc73997780d1d65f",
+      "en_sha256": "78ac64f31288350ba83409284066371436224cdd9c04a2ee3d4cc7c331d9b0f6",
+      "origin": "ai"
+    },
+    "dataList[id=1031401].successDesc[#0]": {
+      "pl": "Grzesznik {0} podszedł do Inkwizytora.\\n\\n\"…Ty, wymowny. Twoje słowa… były przekonujące.\"\\n\\nPo chwili rozmowy Inkwizytor, zadowolony, otworzył nam bramę.",
+      "kr_sha256": "7a6408c6f25099afa6d166ee0f9d169259f647d27dc05bab093dd90615e9a236",
+      "en_sha256": "d5711c99a0610e07210ad166dc5feab82289342e1d15ede6c6b4d0a783172f9d",
+      "origin": "ai"
+    },
+    "dataList[id=1031401].title": {
+      "pl": "Rytuał Końcowy",
+      "kr_sha256": "8a850bc4c57f2ab41d841069b0ec8ccc0d7f109f54b4802661a3af54244f1b10",
+      "en_sha256": "1c914aaaaacb59ac7c7d3035eeb4da56ab16896ba7e3d81539ec7c2f7d179ad4",
+      "origin": "ai"
+    },
+    "dataList[id=1040101].behaveDesc": {
+      "pl": "Kto wykona to zadanie najsprawniej?",
+      "kr_sha256": "f73b49d068f4ba25e77237d0fee0247080fbffb650508decbe14e83cb69db81e",
+      "en_sha256": "1ab7e36bebe66273023b61f4e1faefb4da697c4bc5ce4a47a450bf3abd1cdce0",
+      "origin": "ai"
+    },
+    "dataList[id=1040101].eventDesc": {
+      "pl": "Grzesznik z zacięciem do poszukiwań powinien się przydać.",
+      "kr_sha256": "2bd06ec96ebd2e754d91d0ab57651f8e1430333e1914d8ae252974c097121642",
+      "en_sha256": "ff4e0377f2dd13a2ebff051f875677e35abd76601b226a8c41fb63a603a31adc",
+      "origin": "ai"
+    },
+    "dataList[id=1040101].failureDesc[#0]": {
+      "pl": "Rozbite odłamki były ostrzejsze, niż się spodziewano.\\n\"…!\"\\nW dłoniach Grzesznika {0} zostały rany, gdy przeszukiwał wraki.\\n\"Chyba niczego tu nie ma.\"\\nJeszcze kilka minut szukania nie przyniosło niczego użytecznego.\\n\"…….\"\\nW plecy czuję urażone spojrzenia Grzeszników.",
+      "kr_sha256": "617082345728cf4167b4a11b69ca2666046be1855000de18a3567cb668972dae",
+      "en_sha256": "39da1adefe507be6333e51c9312d5c9c4e2a8eda415f57dafab15432d063439c",
+      "origin": "ai"
+    },
+    "dataList[id=1040101].successDesc[#0]": {
+      "pl": "W dłoniach Grzesznika {0} zostały rany, gdy przeszukiwał wraki.\\nNa szczęście znaleźliśmy w nich małą ampułkę.\\n\"Tyle zamieszania…\"\\nPozostali Grzesznicy westchnęli nad ostatecznie bezużytecznym łupem.\\n…Opuściliśmy pokój, obiecując, że następnym razem odkręcę im zegar.",
+      "kr_sha256": "e70ec88c88cb00e62a47a85bdc9d65627f06f19bbedd085229e8ce340203b465",
+      "en_sha256": "362fa42ab8dd07a462b1ae813624e2a1ee868ad8601a46317d42e3dff0e12de9",
+      "origin": "ai"
+    },
+    "dataList[id=1040101].title": {
+      "pl": "Poszukiwanie Drona",
+      "kr_sha256": "cbc66fabfe930d8fce25f1366bab6b85fdeaa33480883ad32b3dc57b6f5619c5",
+      "en_sha256": "7db4ea8eb0e43775ef075a7f439b49bf37b1cb1ce154eabd4c50e0c4711de83d",
+      "origin": "ai"
+    },
+    "dataList[id=1040301].behaveDesc": {
+      "pl": "Kto wykona to zadanie najskuteczniej?\\nSubtelniejsza ręka łatwiej sobie poradzi.",
+      "kr_sha256": "6d3123db7837ef6879eae292ef4dec91d64dd60e3df6c97119383d1642f9404c",
+      "en_sha256": "91b1ec03f9ae36e9af88032f827e32336aa129db948e5ba5a0224ae47decfbff",
+      "origin": "ai"
+    },
+    "dataList[id=1040301].eventDesc": {
+      "pl": "Mając na uwadze nasze doświadczenia z prezentami od Anomalii,\\nmoże uda nam się tu zdobyć coś, co pomoże nam przetrząsać te lochy.",
+      "kr_sha256": "7e98ff0cd89a45350814cf9dc5fd945b13b439001e7aa1c53f755a3e01d65862",
+      "en_sha256": "cc809a6b74c32e603565635237c979f36d1d918416e8bbbd07901e7d9a276364",
+      "origin": "ai"
+    },
+    "dataList[id=1040301].failureDesc[#0]": {
+      "pl": "\"Uwa!\"\\nGdy Grzesznik {0} dotknął jaja, zaczęło ono świecić.\\nLecz jajo wnet rozkruszyło się w pył.\\n\"Ugh...\"\\nNa dłoni Grzesznika {0} została tajemnicza rana.\\nA sam Grzesznik wyglądał też na zmęczonego.\\n…Opuściliśmy pokój, pocieszając Grzesznika {0}.",
+      "kr_sha256": "5ed6bb1a9965856ba322a471ed982643e7d43e22de2627e6db877157e52850e7",
+      "en_sha256": "b714ceae0f35e0cb44b85fcecfa110fdf32c58690d19ceb8ebf9ebcc852f21e5",
+      "origin": "ai"
+    },
+    "dataList[id=1040301].successDesc[#0]": {
+      "pl": "\"Uwa!\"\\nGdy Grzesznik {0} dotknął jaja, zaczęło ono świecić.\\nPo czym jajo w mgnieniu oka stwardniało i zamieniło się w kamień o kształcie klejnotu.\\n\"To chyba warto zabrać.\"\\nGrzesznik {0} wyglądał trochę na zmęczonego, lecz ciało, o ile mogliśmy dostrzec, nie nosiło śladów urazu.\\nOpuściliśmy miejsce z tym czymś, przypominającym klejnot.",
+      "kr_sha256": "879fe054c896754266b8b66d4580a9a55bf166539af2ade1ab17e7dee3310989",
+      "en_sha256": "de73d73362817330c9d4f09610a66d33b5a95f0fa97886a1a9acc4e7c27c97e0",
+      "origin": "ai"
+    },
+    "dataList[id=1040301].title": {
+      "pl": "Szturchanie Jaja",
+      "kr_sha256": "08166bde46ef61d8c4fff77cce86563b582252fe6598fcc49fbc70e0a7fb30aa",
+      "en_sha256": "13ab42974bc432b030ae33e22464b8d298311ade59128b0f8d50ecb4e96f59bd",
+      "origin": "ai"
+    },
+    "dataList[id=1040401].behaveDesc": {
+      "pl": "Kto się przyjrzy?",
+      "kr_sha256": "17c24a959a6f2d6cf7ee38cb0caeb84ef866fc67c1c5ed96e80e6e68d548cee6",
+      "en_sha256": "733227a9634867c3eff4657daecd95ad66fd2c1a5ab26c470437500a32458a0e",
+      "origin": "ai"
+    },
+    "dataList[id=1040401].eventDesc": {
+      "pl": "Gdy przyjrzeć się bliżej, wydaje się, że w środku kryje się coś jeszcze.\\nGrzesznik z przenikliwym okiem może zdobyć coś lepszego.",
+      "kr_sha256": "793ecef2f555859abef8220cdece4c7a0bcfed6449bd6cbee6d9fef6a101fee2",
+      "en_sha256": "7b095b639e173ddfe4e3025cc0f764c0209fd7c73bbfe1801a77cb1d60f7fee5",
+      "origin": "ai"
+    },
+    "dataList[id=1040401].failureDesc[#0]": {
+      "pl": "Grzesznik {0} przyjrzał się gablocie.\\nChyba zbyt długo się zastanawiał; przestrzeń zlała się w mętność, a gablota zniknęła.",
+      "kr_sha256": "a686a9c0d296ae6dd43889ed25b2f99facaeb840cb8defa5a897b9f36a4faa4a",
+      "en_sha256": "57a6c5e2c839d645ce584c7fea09a22fad6004f96193348dd499301313f0cf03",
+      "origin": "ai"
+    },
+    "dataList[id=1040401].successDesc[#0]": {
+      "pl": "Grzesznik {0} przyjrzał się gablocie.\\nGrzesznik odkrył ukrytą szufladę. W szufladzie znalazło się wiele użytecznych przedmiotów.\\nChwilę później przestrzeń zlała się w mętność, a gablota zniknęła.",
+      "kr_sha256": "884da5b3c302d83caf2a2405ef88329d59f144b35fc3258a60d72c1ea18a29da",
+      "en_sha256": "f1a1cbf4b7fdb908ee725bd84e4355e600df69cfce81f9b588a6dfe9c728290e",
+      "origin": "ai"
+    },
+    "dataList[id=1040401].title": {
+      "pl": "PickingRowAndColumn",
+      "kr_sha256": "149e5aa5477ec93e0531230b578c5c0a8b48cd8f8bf4490914068374092d59fc",
+      "en_sha256": "41af02f8a4f37e0fa5e44e954cd4a51f54d2064fa49a47fdf1898f6db2667ecc",
+      "origin": "ai"
+    },
+    "dataList[id=1040801].behaveDesc": {
+      "pl": "Kto zagada do postaci?",
+      "kr_sha256": "9a90bc2c14cdbaf69b17a7ca2aca48c92e09bd5396cf566498ecd6c370f8fc32",
+      "en_sha256": "9a417347e9905763c011e49e3d8874337623a4cf4ba4a948e7749b97332e154e",
+      "origin": "ai"
+    },
+    "dataList[id=1040801].eventDesc": {
+      "pl": "Wszyscy Grzesznicy zwrócili się ku oknu.",
+      "kr_sha256": "ce060de57e8c95361470d947572803aa4bec60f05588256e9f31200ff83eee36",
+      "en_sha256": "c4383eae16e347c9aee3fec37f1a6c5df3d9df2fa5437c2667e529de154b6470",
+      "origin": "ai"
+    },
+    "dataList[id=1040801].failureDesc[#0]": {
+      "pl": "…………..\\nGrzesznik {0} próbował zagadać, lecz brak było reakcji.\\nWnet postaci wykręciły się i zniknęły.\\n\"No co, może chcieli, żebyśmy zaśpiewali?\"\\nOpuściliśmy pokój, słysząc poniewierki Grzeszników.",
+      "kr_sha256": "101b751307421240986632b9c44a006052ef1f6101dce96e4882a72c93b19969",
+      "en_sha256": "3f35aadb15d25aa2e927731c2096a0590670cf65c32bdab5c1ddbfdc83e4cb53",
+      "origin": "ai"
+    },
+    "dataList[id=1040801].successDesc[#0]": {
+      "pl": "<i>Płakaćmusiałem.\\nO ▽ ! Boli.\\nRozważamtakąmyśl:\\nJakmuszępłakać.\\n\\nGdy Grzesznik {0} zagadał do postaci w oknie, wykręciły się i zniknęły.\\nPo chwili z okna odpadł odłamek.\\nZabraliśmy go i opuściliśmy pokój.</i>",
+      "kr_sha256": "47513507398e745d17b40a3cf166e2cac6672e319699302f8aaeb625d5fa7b93",
+      "en_sha256": "b11dd872623daf9baacf9b58bdee3b70c8fb7bc650163bd503cd06742079594e",
+      "origin": "ai"
+    },
+    "dataList[id=1040801].successDesc[#1]": {
+      "pl": "<i>Płakaćmusiałem.\\nO ▽ ! Boli.\\nRozważamtakąmyśl:\\nJakmuszępłakać.\\n\\nGdy Grzesznik {0} zagadał do postaci w oknie, wykręciły się i zniknęły.\\nPo chwili z okna odpadł odłamek.\\nZabraliśmy go i opuściliśmy pokój.</i>",
+      "kr_sha256": "47513507398e745d17b40a3cf166e2cac6672e319699302f8aaeb625d5fa7b93",
+      "en_sha256": "b11dd872623daf9baacf9b58bdee3b70c8fb7bc650163bd503cd06742079594e",
+      "origin": "ai"
+    },
+    "dataList[id=1040801].title": {
+      "pl": "Spróbuj Zagadać",
+      "kr_sha256": "f6245fd69cbd3abb875232b6738eb75daf31b4078070ad8e320ead1054e6de51",
+      "en_sha256": "618f6ba2265a5196b62d404fe8a6bc181492de433c4a4c746623105c1ad88114",
+      "origin": "ai"
+    },
+    "dataList[id=800101].behaveDesc": {
+      "pl": "Należy przekopać wyschłą ziemię.\\nKtóry Grzesznik był na to gotów?",
+      "kr_sha256": "8ee75d9ba0180c6ff6adf53936b7c98d5d0889146b04d7c669037bce313b7bed",
+      "en_sha256": "4750bc81b8156cb0ec15254ae8720b1e6ec7215067041216057138e31cb5c4ee",
+      "origin": "ai"
+    },
+    "dataList[id=800101].eventDesc": {
+      "pl": "Serce porwane na tysiące strzępów musi być schowane przed wszystkimi oczami, więc wcisnęło się w ziemię i splątało.\\n\\nLecz ktoś musi wyciągnąć te cierniste korzenie,\\nbo nie ma rany, która mogłaby zostać niewykopana.\\n\\nGrzesznicy spojrzeli na siebie nawzajem.\\nByć oplecionym kłującym, ostrym bólem nie chciałby nawet we śnie.",
+      "kr_sha256": "a11c2baf536d9331951062c2eb8938f8f634e0c0304d7eae3b627514a5679628",
+      "en_sha256": "c5625d9a025bed01e1dd8b6a69c0f31e037f658f03a3946fbd00db5f20dbf93c",
+      "origin": "ai"
+    },
+    "dataList[id=800101].failureDesc[#0]": {
+      "pl": "Grzesznik {0} nie zdołał niczego wykopać.\\nTo nie było łatwe zadanie — tak ciasno splątane, że głowy ani ogona nie dostrzeżesz.\\n\\nŚciskając się, wytrwała sieć włókien wciąż się rozrastała,\\na Grzesznicy będą cierpieć dalej.",
+      "kr_sha256": "671655009e0687b3b26b4eb43f13f58a31f6f11ce2ee6bf6e49d0eac399202eb",
+      "en_sha256": "e0ff74784576193128e1b0adf320e47e1a7b8746f72e7d81af37ff209d4d96d0",
+      "origin": "ai"
+    },
+    "dataList[id=800101].prevDesc": {
+      "pl": "Pnącza rosnące po ziemi są uciążliwe.\\nMoże jest szansa, by się ich pozbyć?",
+      "kr_sha256": "39671663c1bd02fbd15508450f79e0e51e732981b5c67e01d26731b79f984e4e",
+      "en_sha256": "b7544c9fe3426995691b4510da0faaa636fc57902355b9badb464296a78fc326",
+      "origin": "ai"
+    },
+    "dataList[id=800101].successDesc[#0]": {
+      "pl": "Grzesznik {0} szedł drżącym krokiem.\\nGołymi rękami wykopał korzenie.\\n\\nW jego dłoniach były zwątpienia innych.\\nGrzesznik pojął…\\n\\nŻe choć rana się zagoi, nieufność może zapaść głęboko w jego serce.",
+      "kr_sha256": "cd83d0abfbf819d61827b3927ef4dc193b56068767ad41e72df19df0d7761249",
+      "en_sha256": "3823a41701e43455d0eb3044b7bd55755b1b85d0f22d7f4b3edb3b34e3da5764",
+      "origin": "ai"
+    },
+    "dataList[id=800102].behaveDesc": {
+      "pl": "W ziemi odkryto drobną szczelinę.\\nKto ją załata?",
+      "kr_sha256": "9f000546cc6150cb03ef5311e5cb1f69d1afbc8b4ef7ed5be7f79b8d892a25cf",
+      "en_sha256": "59ee102492602047a3206b39dc385d601ee0e368c415c05514e3c8e3999246e9",
+      "origin": "ai"
+    },
+    "dataList[id=800102].eventDesc": {
+      "pl": "Ziemia zaczęła nieznacznie drgać.\\nGrzesznicy milczeli, lecz ze spojrzeń odczytywali wspólną jedną myśl:\\n\"Czy jeden z nas nie powinien wyjść naprzód i znosić ból, by reszta została oszczędzona cierpienia?\"",
+      "kr_sha256": "0b8af10e71669308fdfdfa38d4bf497489d1b8b5f3e4281a69aa00c0f7b7b439",
+      "en_sha256": "f4b54d936d56e0dfeb06956cb3df1b93761702f52ca10c073dd789a5e3a273fe",
+      "origin": "ai"
+    },
+    "dataList[id=800102].failureDesc[#0]": {
+      "pl": "Korzenie szepczą, przebijając każdego Grzesznika:\\n\"Wszyscy powinniśmy czuć ból.\"\\n\"Jak twój smutek rzuca mgłę na mnie, tak ból powinien być równy.\"\\nTysiące korzeni, jedna całość, przebijające ciało każdego.",
+      "kr_sha256": "fe856251cffa969a0c4e9b1707beb1731cfd63736a6c0dd04c8680b0b5ad13f5",
+      "en_sha256": "2fca2dd703caf16a1790bd91d98d743b40c36ca3fcc401bbe0bb9ab6e51f9e42",
+      "origin": "ai"
+    },
+    "dataList[id=800102].successDesc[#0]": {
+      "pl": "Korzeń przebija pierś Grzesznika {0} i wznosi się ku niebu.\\nGrzesznik łapczywie chłonie powietrze, lecz to już nie twoja sprawa.",
+      "kr_sha256": "2a56f18d75c18779ff8ecf199e03c71bc5b12fd73ee45c0a01fc49be49ef348e",
+      "en_sha256": "c57fc8fe6eff4b695a8ddb5d669f37a9023d16ad4d14931387699182510c2277",
+      "origin": "ai"
+    },
+    "dataList[id=800104].behaveDesc": {
+      "pl": "W końcu jeden z Grzeszników sięgnął po owoc.\\nKtóry z nich sięgnął ugryzienia?",
+      "kr_sha256": "6678b2a7ddbea9a17d94eb8776386fb105b998da450b78e140894926df0be00f",
+      "en_sha256": "27936c4c849799496d4db88abc07b7735a66ac7fb4639b0697f5495dfe99da9d",
+      "origin": "ai"
+    },
+    "dataList[id=800104].eventDesc": {
+      "pl": "Jakby dla pokazania, że życie nie wynagradza za trudy, choć znosił tyle bólu, z trupa nie rozkwitał ani jeden kwiat.\\nZamiast tego Grzesznicy znajdują na nim owoce.\\n\\nKtoś wyraźnie przełknął ślinę.\\nRodzi się pragnienie, by poznać smak owocu dojrzałego na składnikach odżywczych Grzesznika.",
+      "kr_sha256": "f0fd1789aa14b11892d8a7d3e9ec17c8e887bb3fd76d7f07fbb90d361d6b2848",
+      "en_sha256": "e6074e9185a616eed437dee61782009b082ea4df27a98d4d87b5a56e5d6553b7",
+      "origin": "ai"
+    },
+    "dataList[id=800104].failureDesc[#0]": {
+      "pl": "Coś zaczęło obgryzać Grzesznika od środka.\\nNajwyżej jakiś robak łasy na słodycz, lecz to było coś poniższego; to była emocja, niecne uczucie.\\n\\nGrzesznik rozejrzał się.\\nOdtąd zazdrościł wszystkiemu i przestał kochać samego siebie.",
+      "kr_sha256": "d9da4fecc4f0355ad789533deaa1ce556103cf702b22f95c03636a54f3b5e4b4",
+      "en_sha256": "3a219f10ff3c316701b25329cd31fd45a4d3cbfa6567476423432cbf04999d7d",
+      "origin": "ai"
+    },
+    "dataList[id=800104].successDesc[#0]": {
+      "pl": "Grzesznik {0} ugryzł owoc.\\nJęzyk zanurzył się w czystym rozkoszeniu.\\n\\nA jednak to raczej klątwa, bo żaden inny smak już nigdy go nie poruszy.",
+      "kr_sha256": "cc48b9ca4b5d3d73d4e58475a485717e1f476aa3f800e2fc7daf605a54a949b9",
+      "en_sha256": "5766c67bd5641ecd13d0f06c2a49931a9897b308d47b5af1fb03225ace78d2c6",
+      "origin": "ai"
+    },
+    "dataList[id=800105].behaveDesc": {
+      "pl": "Jabłko jest odsłonięte na atak.\\nKtóry Grzesznik strąci jabłko w chwili jego rozkoszy?",
+      "kr_sha256": "d34b105e0d77f57ffe0141b3c50eb34e803c3abc0008c43cd38c24da0e0f3ab1",
+      "en_sha256": "24b438b13ec00006b2833e730c32b0adde0fb46dc00cb1f6c3c54f686d8edba6",
+      "origin": "ai"
+    },
+    "dataList[id=800105].eventDesc": {
+      "pl": "Grzesznicy wpatrywali się w jego twarz.\\nPrzyglądali się zwietrzałym wspomnieniom w niej…\\n\\nAż po dziury po szkodnikach.\\n\\nJabłko nie dochodzi do zenitu, gdy dojrzeje do błyszczącej czerwieni.\\nGdy jabłko brązowieje, pęka, marszczy się i przyciąga liche istoty…\\nWtedy jabłko spotyka swoją złotą rozkosz.\\n\\nGrzesznicy wiedzieli, że nadszedł czas, by strącić jabłko na ziemię.",
+      "kr_sha256": "6daebbc669f914f87b41b46675c1874000271d04df22f7f5351ccac72685a821",
+      "en_sha256": "3a1844c214c3c8b081370223316d5113e725a289b47c4f8851bc68d84fd73ce5",
+      "origin": "ai"
+    },
+    "dataList[id=800105].failureDesc[#0]": {
+      "pl": "Grzesznik {0} nie zdołał strącić jabłka.\\nZ pewnością chwiejne serce Grzesznika sprawiło, że się zachwiał.\\n\\nUmysł to tak płytkie rzeczy.\\nW każdym umyśle znajdziesz poczucie niższości, co lubi umniejszać samego siebie.",
+      "kr_sha256": "9990af07049aa6c60300c56daea5657e26729ff7d2466b5396cb4204bf9b562b",
+      "en_sha256": "9d135728e281b41edc4f7e97a7d5d83d37e944f17d3f58e432a4a6f6514c753d",
+      "origin": "ai"
+    },
+    "dataList[id=800105].prevDesc": {
+      "pl": "Owoc znów zrodził się na nowo.\\nMoże to szansa, by zniszczyć go raz na zawsze?",
+      "kr_sha256": "cdfbf8e7b8ac85e850b7fd14136bc832f9f25da2f8ea2589ad7d4c4cceb6748d",
+      "en_sha256": "823897a9788c14bfd20ab8fe5ab531e0a43bf3fbd0e739fb774050a9e7318c84",
+      "origin": "ai"
+    },
+    "dataList[id=800105].successDesc[#0]": {
+      "pl": "Grzesznik {0} strącił jabłko na ziemię.\\nUpadek brzmiał tępo.\\n\\nOwoc pozbawiony był życiodajnej krwi od dawna; została tylko próżność.\\nTen atak dał Grzesznikom choć na chwilę oddech.",
+      "kr_sha256": "c608c9757c53c4045fa4bcf68ef9fbd68aa988b0af79511e5f240d7be63d0753",
+      "en_sha256": "b8f483cc50ecbbde230837b460c600d5ac2de20a33a5d925a76aa4d57ae64bd0",
+      "origin": "ai"
+    },
+    "dataList[id=800201].prevDesc": {
+      "pl": "Anomalia wygląda na zdenerwowaną.\\nChyba czegoś pragnie — co jej dać?",
+      "kr_sha256": "762f921cacdd4786427617ef83346278efd00751bec8e91164bb4789c8efa123",
+      "en_sha256": "e79c184d2b07e91b2a284e3a9cf8b127e7f4ad52fdfc6912b902ce1b43d2a991",
+      "origin": "ai"
+    },
+    "dataList[id=800202].behaveDesc": {
+      "pl": "Kto ukoi Anomalię?",
+      "kr_sha256": "81c6559d742d88055619906ff76a9ee49ceb2c0ef3464137dddcf98ea2a182ad",
+      "en_sha256": "44fe73214af802cc2137a14263c63ba65f934786cc079748d9796aa25e7a7d94",
+      "origin": "ai"
+    },
+    "dataList[id=800202].eventDesc": {
+      "pl": "Chyba jeden z Grzeszników będzie musiał wypełnić rolę glinianej lalki.",
+      "kr_sha256": "b082b156eeece5af72168de4664a6234c648915e59bea6458c69c5c7d2cc3d99",
+      "en_sha256": "2fd047a3a9e2e8488973bacd7231f84ab4f588f6353779e576f9a97c98ca8cc5",
+      "origin": "ai"
+    },
+    "dataList[id=800202].failureDesc[#0]": {
+      "pl": "Chyba nie spodobała mu się krew Grzesznika {0}.\\nAnomalia wygląda na jeszcze bardziej oszalałą niż wcześniej.",
+      "kr_sha256": "d561d1d8720dda2a6a2100013233a473ceeb5a75dc1dc7f7c9a82b7eadc4d857",
+      "en_sha256": "76bc844b92f1fb71fd19bf02623f6b05c234858af89188944a4a8f37c4391409",
+      "origin": "ai"
+    },
+    "dataList[id=800202].successDesc[#0]": {
+      "pl": "Wygląda na to, że krew Grzesznika {0} była wystarczająco świeża.\\nNasycona, Anomalia na chwilę się uspokoiła.",
+      "kr_sha256": "e14948f1452e53d414d22b4a888338d00d539c040673dda5eb81d684a464a40a",
+      "en_sha256": "d458f2c6c1ca4e8d8427d43cbcdbe4bdd7fa7de5b6afdd333b4f8224487aec12",
+      "origin": "ai"
+    },
+    "dataList[id=800203].prevDesc": {
+      "pl": "Gorąco Anomalii męczy wszystkich.\\nBy ukojić jej gniew, trzeba złożyć ofiarę.",
+      "kr_sha256": "db93655c1ebd031c6946118fb600f1192a0c3df525c8a3bbebcc68e57bcc49b6",
+      "en_sha256": "701df90e4af5a6097168a36f4919f8e6fde5fb34d58236a196e78593afa8b122",
+      "origin": "ai"
+    },
+    "dataList[id=800204].behaveDesc": {
+      "pl": "Czyje serce jest wśród nich najzimniejsze?",
+      "kr_sha256": "af04e593f22d86a2a82bdcdbcd062b28d248e32a3374a4e734b4f77c79065a4f",
+      "en_sha256": "f73bed1fbe0f338a85c3f5d419e9209eb73c866d2abeb90ff88b8f02a88e5fc8",
+      "origin": "ai"
+    },
+    "dataList[id=800204].eventDesc": {
+      "pl": "Chyba jeden z Grzeszników będzie musiał wypełnić rolę glinianej lalki.",
+      "kr_sha256": "b082b156eeece5af72168de4664a6234c648915e59bea6458c69c5c7d2cc3d99",
+      "en_sha256": "2fd047a3a9e2e8488973bacd7231f84ab4f588f6353779e576f9a97c98ca8cc5",
+      "origin": "ai"
+    },
+    "dataList[id=800204].failureDesc[#0]": {
+      "pl": "Chyba Grzesznik {0} był cieplejszy, niż myśleliśmy.\\nAnomalia zieje teraz jeszcze gwałtowniejszym płomieniem.",
+      "kr_sha256": "745f32eb3d548da947e0b6ef37642b2e2a9400b8cfc714f29a66160e8afe2c98",
+      "en_sha256": "71aeed051d1e1da64b9a7081428031ad7efc97effbd8415516bcc93db37a5353",
+      "origin": "ai"
+    },
+    "dataList[id=800204].successDesc[#0]": {
+      "pl": "Grzesznik {0} zdołał ostudzić żar Anomalii.\\nPłomień skurczył się do drobnego drgania.",
+      "kr_sha256": "85a858f4ae2bf5477f64281dc9bf98e5503f46ab77e93fd3428067fa92be269b",
+      "en_sha256": "a8f9c986144e00172180f187bc69cca10bf62bc516ee78a4a83756a6c8d866bb",
+      "origin": "ai"
+    },
+    "dataList[id=800205].behaveDesc": {
+      "pl": "Gwiazdy migoczą.\\nGdy zaiskrzą, odbiorą nam wszystkim wzrok.\\nJaki podarunek lubią gwiazdy?",
+      "kr_sha256": "8e52e4bada0fa7f6aeec04a48e48536472a76490598f6afb041d33991a6c79e7",
+      "en_sha256": "651a2885a94e94fa76323cf09fdd5b2b58f4a0c90f6ebb714a30b5797689499b",
+      "origin": "ai"
+    },
+    "dataList[id=800205].prevDesc": {
+      "pl": "Czujesz niebezpieczny blask.",
+      "kr_sha256": "6d878454890d073b81227791f97cf94dd13a5dc5cca6228a518521951deb33fd",
+      "en_sha256": "52dc813743a3d11401529b834e0c5ee36716b4ad1f8590d12186776eaaa81689",
+      "origin": "ai"
+    },
+    "dataList[id=800206].behaveDesc": {
+      "pl": "Czyj głos mógłby uśpić gwiazdy?",
+      "kr_sha256": "f4ff96f7d1e7908b1880d5ba90592815ea57f660594fab98e1137bf224860d38",
+      "en_sha256": "b3586041d8498ed43808d567e20c05cfd9e390891217e6bbcf6ac7e374aa8f91",
+      "origin": "ai"
+    },
+    "dataList[id=800206].eventDesc": {
+      "pl": "Chyba jeden z Grzeszników będzie musiał wypełnić rolę glinianej lalki.",
+      "kr_sha256": "b082b156eeece5af72168de4664a6234c648915e59bea6458c69c5c7d2cc3d99",
+      "en_sha256": "2fd047a3a9e2e8488973bacd7231f84ab4f588f6353779e576f9a97c98ca8cc5",
+      "origin": "ai"
+    },
+    "dataList[id=800206].failureDesc[#0]": {
+      "pl": "Kołysanka Grzesznika {0} ostatecznie obudziła gwiazdy.\\nChyba zamierzają nas ukarać.\\n\\nNiewyobrażalnie jasny błysk spali nam wszystkim oczy.\\nMoże przed naszą opaloną oczodołami rozpostre się kosmos.",
+      "kr_sha256": "64be0435f0db337c647f75f91ae9c16ee7e6e0df4dcbdcd2307386b2928fe018",
+      "en_sha256": "cf8019567b6156e5101b8f7365905d4a51a314e28a15b4808a317b86b060d8d1",
+      "origin": "ai"
+    },
+    "dataList[id=800206].successDesc[#0]": {
+      "pl": "Kołysanka Grzesznika {0} wprawiła gwiazdy w głęboki sen.\\nIch światło na jakiś czas zostawi nas w spokoju.",
+      "kr_sha256": "8d73c3f84f225f60436830bc2b7ab0dc5557578fb8dbfd4e98ef05979948477a",
+      "en_sha256": "251d33c7cc9ad589544af3acfbaa48a4d47f59b9b1c7f7977ef7e9cdbf881604",
+      "origin": "ai"
+    },
+    "dataList[id=800801].behaveDesc": {
+      "pl": "Nie można po prostu wysłać Yuri tam samej.\\nKtóry Grzesznik zdoła ją ochronić?",
+      "kr_sha256": "f509637bba67087ad3c93b6f5c0f8fde351b2110e04541bd378833c2f886c9f9",
+      "en_sha256": "3cd62888e918bc036903faee9cf9161cb349ecae97ad2cb0cd52fd0000677dce",
+      "origin": "ai"
+    },
+    "dataList[id=800801].eventDesc": {
+      "pl": "Ciało jabłka pękło, a szalejący owoc wciąż rósł.\\nNaprawdę Złota Gałąź tam jest?\\n\\n\"Idę sprawdzić!\"\\nYuri oznajmiła pozostałym.\\n\\nGrzesznik z ręką owada wygląda na podnieconego.\\nMoże chce iść z nią razem?",
+      "kr_sha256": "933e5cefd187424b118dffc03b0c8b4ddd5f1d3ae100b96a29a3ba9901237c65",
+      "en_sha256": "3d8d67811f9c9b2e9f022b0004491e8be71c5700c26b9327f32c62403d39c735",
+      "origin": "ai"
+    },
+    "dataList[id=800801].failureDesc[#0]": {
+      "pl": "Pęknięta skorupa owocu nagle zadrżała, jakby miała w każdej chwili skoczyć.\\n\\nGrzesznik {0} był zajęty zbyt bardzo, by dostrzec to na czas.\\nZdołał uciec, ale wyszedł ranny.\\n\\nYuri zauważyła jeszcze później. Miąższ owocu zdążył już rozpuścić się z nią, tworząc nowe ciało.\\n\\nNieszczęście, ale nic nie poradzimy. Ranny jest już jeden z naszych.",
+      "kr_sha256": "df895b5277d09c8fcfcd84da4f1786585bb8a0e9c5166d058857d31a1e92f62c",
+      "en_sha256": "5f7fc0996264bb7f5b12d6cebefd56acfad213516ac3bb323e4fb88e112e156c",
+      "origin": "ai"
+    },
+    "dataList[id=800801].prevDesc": {
+      "pl": "Może Złota Gałąź skrywa się w jabłku?",
+      "kr_sha256": "d85fa6c1b13398feff49d7794189aa144c2fdb12943d0efabbc3a4b5f9a22282",
+      "en_sha256": "be97e6a1c9419f247f63e6806083e9481b4a5adf5c008c81b4eed03b325a0e57",
+      "origin": "ai"
+    },
+    "dataList[id=800801].successDesc[#0]": {
+      "pl": "Pęknięta skorupa owocu nagle zadrżała, jakby miała w każdej chwili skoczyć.\\n\\nGrzesznik {0} zdołał uciec, ale chyba Yuri już nie.\\nMiąższ owocu rozpuścił się, tworząc nowe ciało.\\n\\nNie czuj się zbyt winny. Jedno stracone życie to lepiej niż dwa.",
+      "kr_sha256": "f46423fc0835720070aa0c1feb4d8c6e488fb580b728ecc722333c1f4d3b4fda",
+      "en_sha256": "aefdef81d1793e01f8ae8dd50ac7b277ab969f9700abc1b77c064798fe77d669",
+      "origin": "ai"
+    },
+    "dataList[id=801201].prevDesc": {
+      "pl": "Pokonaliśmy wroga, a on znów wstaje. Co się dzieje?",
+      "kr_sha256": "2ec3c67f4de45b7b41c1995c6d4773e054e24d523767b5803ff6c7e74556c662",
+      "en_sha256": "44237b92ed66c0a74d42bdc76d353aac32aa202f08f112e24aec88ac9c8b5d64",
+      "origin": "ai"
+    },
+    "dataList[id=801202].prevDesc": {
+      "pl": "Celowaj w największego!",
+      "kr_sha256": "bacca410e5fe936ff8e407174ed55cf3baa14984423f83d876e79d67d3193bce",
+      "en_sha256": "81a9e958effd65c4c25d8a92d43bd1b64e5798bbf39b52fb07cf65cb5f11de84",
+      "origin": "ai"
+    },
+    "dataList[id=801501].prevDesc": {
+      "pl": "Pasy różowych wstążek dryfują w naszą stronę.",
+      "kr_sha256": "42289dd898a0909299e65fc802d4766b2d6206db5aa5d750968786b130af99b9",
+      "en_sha256": "25f66d1ae5709d5d046137ce4798d654f4071f90f6cf1ed4f33b5f694cf06ba3",
+      "origin": "ai"
+    },
+    "dataList[id=801502].behaveDesc": {
+      "pl": "Kto rozplącze węzeł?",
+      "kr_sha256": "cd578d759c7e12ecae0d9044b956c836c6d0705cd2e97da68c47a5ad8bdbde6c",
+      "en_sha256": "fae56a97486573e95089a3efe18280acf2121cb2df09764baa9f97cb19e21b7b",
+      "origin": "ai"
+    },
+    "dataList[id=801502].eventDesc": {
+      "pl": "Węzeł zawiązany pragnieniami musi zostać rozpleciony.",
+      "kr_sha256": "6464595810524ff80d75e135530b0025c73520811e13a7e1f7df3607433e348c",
+      "en_sha256": "7cb49e8a38285b07669838bf99b496acd148722951cfd9b5ac3d65e388ff487b",
+      "origin": "ai"
+    },
+    "dataList[id=801502].failureDesc[#0]": {
+      "pl": "Różowe wstążki ostatecznie opłatały wszystkich.\\nNie można znaleźć siły, by stawiać opór, ani nawet myśleć.\\n\\nWygląda na to…\\n\\nŻe już na zawsze nie uda się stąd uciec.",
+      "kr_sha256": "23b583a4316fc51192c8bedb19451a149d031d809569a74e6e022690fe20dc3f",
+      "en_sha256": "b0d441cc70b4bbd60c4f2ba45d62c8a90ec4f8068e478d4b0de9eb9f42c71953",
+      "origin": "ai"
+    },
+    "dataList[id=801502].prevDesc": {
+      "pl": "\"Ochłoń! Cokolwiek mówi, to same kłamstwa!\"\\n\\nKtoś krzyknął.\\n\\nDzięki temu ostrzeżeniu dostrzegliśmy, że wstążki były ozdobione błyskotkami chciwości.\\nTrzeba rozpleść węzeł utkany z pragnień.",
+      "kr_sha256": "fee661eb416b0eb7c82cc4874bccb5954eb7d55b1ea00a0d4a364e06f38515f8",
+      "en_sha256": "8b534aa11223119c9602d629d0c785c9c25accfe255d0e8145d9a035b779b14c",
+      "origin": "ai"
+    },
+    "dataList[id=801502].successDesc[#0]": {
+      "pl": "\"Aargh…\"\\n\\n\"Moja głowa wali.\"\\n\\n\"Mmh… Dopiero zaczynało być dobrze.\"\\n\\nWstążki wiążące zespół rozpadły się i rozpłynęły.\\n\\n\"Wolność! Wolność!\"\\n\\nObce głosy docierają do uszu, ale na razie trzeba pomóc Grzesznikom ochłonąć.",
+      "kr_sha256": "2f1d9475b34f4baed541d5304be90c75c827a6d12b86d9df2acc178a3d874d72",
+      "en_sha256": "027d395e6bceb1e78701030470c3b42b5a981719f496e9bee1b6257606e4ca1d",
+      "origin": "ai"
+    },
+    "dataList[id=802501].behaveDesc": {
+      "pl": "Kto zdoła powstrzymać pędzącą bestię?",
+      "kr_sha256": "074e1253d4946a398afc968d89e7cbd3dc95d7c5311be3798a737c47edb87004",
+      "en_sha256": "7bda1e835e0b0b6b2ebc6c79dd89d90bf133661582a0364d7e7539c9e4e10a36",
+      "origin": "ai"
+    },
+    "dataList[id=802501].eventDesc": {
+      "pl": "Gdy przybrał pozycję, rzucił się na nas.\\nZbliża się szybciej, niż można było przypuszczać.",
+      "kr_sha256": "ef91b759584f37d26e2b7d52e727e36f6bf884fc8110dc35be5db572eb21b1dd",
+      "en_sha256": "6a6a28133d15ef91597f4cec6b0c62ac0842d87c27b9cd8878f930d6bd1ddd16",
+      "origin": "ai"
+    },
+    "dataList[id=802501].failureDesc[#0]": {
+      "pl": "Natarcie wilka i kolejne jego uderzenie nic nie zatrzymało.\\nCzy w ogóle można zatrzymać coś, co prędze niż oko?\\n\\nAtak zostawił poważną ranę.",
+      "kr_sha256": "eb481265c31b25dbd0058e2a6f7bdb5178253d9fdfd070541518f277d0edf038",
+      "en_sha256": "d57e3e14e813e1c802ef3a6a935df7853df4451223724ee28f1f91bf3c1a45f8",
+      "origin": "ai"
+    },
+    "dataList[id=802501].prevDesc": {
+      "pl": "Wilk się niży!\\nPrzygotowuje się do skoku?",
+      "kr_sha256": "8819811d7ecb945294acb1815e4d71b0f25574c3051c83739ffa6166185aa874",
+      "en_sha256": "8724d7742fbc43f16f504c640aea8c04cf65ea7f5ffa8d4d7b9690f919f150e2",
+      "origin": "ai"
+    },
+    "dataList[id=802501].successDesc[#0]": {
+      "pl": "Zwinna bestia została zatrzymana.\\nTeraz wpatruje się w nas w czujnej postawie.\\n\\nChoć długo tak nie zostanie.\\nMoże to przypomni jej ból, który odciśnął te blizny…",
+      "kr_sha256": "ca214cba7df7cb650b58d7ed2d49869b3f28f8129c07c32718d9d3d9fbd09b2f",
+      "en_sha256": "e959e4d4d8f8866cfdcfb0e0a3e3d4607badc70dcda3a37219b592b584672f46",
+      "origin": "ai"
+    },
+    "dataList[id=802801].behaveDesc": {
+      "pl": "Kto powstrzyma gniew tego potwora?",
+      "kr_sha256": "ec6d454196daae855bb0e64f283dd2be86defb11da6f5d9178b4873be92140cf",
+      "en_sha256": "922296b07e55ead2cda7a57103735b0c79765aaa110e6c659584fa36b97aefed",
+      "origin": "ai"
+    },
+    "dataList[id=802801].eventDesc": {
+      "pl": "Amok trwa dalej.\\nMoże dojdzie do punktu krytycznego szybciej, niż można przypuszczać.",
+      "kr_sha256": "2faed100298940f697140db3ddecb0ac0acbb54300b32dec64f2e8e067f680c2",
+      "en_sha256": "f11bc439ffa24c412a226e7e196ef4f8fee4b4c7422b8d445fb9f5e70897d414",
+      "origin": "ai"
+    },
+    "dataList[id=802801].failureDesc[#0]": {
+      "pl": "Podjęto próbę kontrataku na potwora.\\n\\nJednak, jak zwykle, atak minął się z celem, rozdrażniając wroga jeszcze bardziej.",
+      "kr_sha256": "6e569dd73bcef762874ce4e91b6bb802b2797c63d0b04e7d17ee3b864241ceb4",
+      "en_sha256": "12cee5754b181b31d77dc12382dfa3d9a4e791932c70463ca196cacb4ba1395f",
+      "origin": "ai"
+    },
+    "dataList[id=802801].prevDesc": {
+      "pl": "Coś w jego otoczeniu się zmieniło!\\nCzy gniew sięga już zenitu?",
+      "kr_sha256": "4178c03995ccfcd4a3b6c8590a1d1e4e63f2902e522794190c7bde1fa11cc8bc",
+      "en_sha256": "e6ea6d983b968f43eb12ebdc32e08455ce12a9ada3c7a9cc6e404023bdd7550f",
+      "origin": "ai"
+    },
+    "dataList[id=802801].successDesc[#0]": {
+      "pl": "Grzesznik wymierzył potężny atak oszalałemu wrogowi.\\nWygląda na to, że nieoczekiwany ruch wprawił go w konsternację.\\n\\nTo może być nasza szansa.\\nAlbo jeszcze większe zagrożenie…",
+      "kr_sha256": "befde78a269279c7438795b654e68cd9a48862f78dbbc317fd0c1a93081ab7c4",
+      "en_sha256": "a0e1db337598878b29d015a16be0bfa133fd4c2d4ee6c5594446b79596c1ac88",
+      "origin": "ai"
+    },
+    "dataList[id=802901].behaveDesc": {
+      "pl": "Kto przyjmie ostry przyrząd Kromer na wprost?",
+      "kr_sha256": "20fab6893c987255fe4e774c514bf7f51695e914de2296df1c889e2422de1486",
+      "en_sha256": "ac50125b69cb439b61eee6a1c0bf6922675c3723fb66f5df0208306c5669fa0e",
+      "origin": "ai"
+    },
+    "dataList[id=802901].eventDesc": {
+      "pl": "Kromer udaje, że jest spokojna i zebrana.\\nLecz gwóźdź w jej dłoni lśni jak sztylet, czekając, by rozedrzeć fasadę spokoju.",
+      "kr_sha256": "2df3d037d06ffca8c00fd387a576e9f0ce638e7f313f04564d9a5cc0f240b1b4",
+      "en_sha256": "6f0e1e057c581f30767007a780c2870fa8d2a4ea687e69048c0e8122f394f9b9",
+      "origin": "ai"
+    },
+    "dataList[id=802901].failureDesc[#0]": {
+      "pl": "Kromer na moment się zachwiała, lecz zwinę uniknęła kontrataku.\\nCofa się, jakby tego się spodziewała, i wpatruje się w nasze szeregi wzrokiem łowcy szukającego zdobyczy.\\n\\nKtoś musi paść ofiarą tej nienawiści i żądzy.",
+      "kr_sha256": "a95f35019e310920f0817bf509322704faff6e4dfc4d6d95c2c10d0c3266be6c",
+      "en_sha256": "a3e528123bf0e1e74bfb63114d4fb96c71d57f965f673480bc9672f00cec14b2",
+      "origin": "ai"
+    },
+    "dataList[id=802901].prevDesc": {
+      "pl": "W spojrzeniu Kromer czuć coś złowieszczego.\\nJej oczy płoną nienawiścią i żądzą!",
+      "kr_sha256": "3b65b9fb63540b55268473649183664f19df47428217d618c924ace3e1f764d3",
+      "en_sha256": "74f7734cc4290d25b5a4e58400bf88ebc91d45cf54975d299347e05c5ee3949c",
+      "origin": "ai"
+    },
+    "dataList[id=802901].successDesc[#0]": {
+      "pl": "Kromer dostała nieoczekiwanym kontratakiem.\\nJej nienawistne oczy na moment utraciły ostrość.\\n\\nOstre narzędzie w jej dłoniach nie zdążyło nikogo przebić.\\nUpadło na ziemię w kojącym milczeniu.",
+      "kr_sha256": "ab9ad23ec2f28227aa941f2ad8a0b801d5eb45f72f5f467e7a5369d3014c5d92",
+      "en_sha256": "d77e2af5047eee04d0c773c95f3a19482412def8ab627a11dae0fd45980b212c",
+      "origin": "ai"
+    },
+    "dataList[id=803001].behaveDesc": {
+      "pl": "Kto zdoła wykorzystać tę sposobność?",
+      "kr_sha256": "4c2117b22da08242388e56e3fa1c0c4178d49082e8f83fcd597ff65eaedbd3b4",
+      "en_sha256": "26a7b1cd42fec01459e5cf1234cccb233b27fd424f3edd07773782dd2ed7c2e2",
+      "origin": "ai"
+    },
+    "dataList[id=803001].eventDesc": {
+      "pl": "Kromer ciężko dyszy. Może to skutek uboczny przemiany.\\n\\nJej postawa jest chwiejna, a wzrok błądzi gdzie indziej.\\n\\nSkoro jej skupienie jest zakłócone, być może zdołamy zadać krytyczny cios.",
+      "kr_sha256": "42ab2bcce3680a438be3fb8e58ec04f14dcaae744d1254084fec3e2a2320baed",
+      "en_sha256": "e58fbf6ca6743bebe358dafc063b4c299602be8ae57fd1fa09c72b2080655692",
+      "origin": "ai"
+    },
+    "dataList[id=803001].failureDesc[#0]": {
+      "pl": "Grzesznik {0} krążył wokół ciała Kromer, by zbić ją z tropu.\\n\\n\"…A.\"\\n\\nLecz z jakiegoś nieznanego powodu Grzesznik {0} nagle zastygł na miejscu.\\n\\nCzy to poruszenie z bliskiego widoku wijącego się ciała, czy strach wzbudzony oczami Kromer?\\n\\nDziecko wróciło, nie zdążywszy nawet dobyć broni. Wygląda na psychicznie wyczerpane.\\n\\nNie da się wiele poradzić. Trzeba walczyć z nią po dawnemu.",
+      "kr_sha256": "a1c4dd40abe74764a3224ef0e8e6dbf48ac3d7b4dc48bf4043fca13deaa5e0c6",
+      "en_sha256": "e5b6d260dbb6d32eb850c7597f3b2ba0953dfbcbaf99aac21b0f61855dfcc59a",
+      "origin": "ai"
+    },
+    "dataList[id=803001].prevDesc": {
+      "pl": "Kromer się męczy. Wkrótce odsłoni słabość.",
+      "kr_sha256": "5af0cc0549c0eecafbfb82fd61133d488968bcab492710d6c9c2950066782aa8",
+      "en_sha256": "471a0a01a207619d37c9f0cec97afd5db52091e2a18833a9933c80fc93da6d9e",
+      "origin": "ai"
+    },
+    "dataList[id=803001].successDesc[#0]": {
+      "pl": "Grzesznik {0} krążył wokół ciała Kromer, by zbić ją z tropu.\\n\\nWnet wyraźnie pokazała słaby punkt.\\nGrzesznik {0} nie przegapił tej szansy i wbił niszczący cios.\\n\\nWydawał się całkiem skuteczny. Głęboka, niezatarta rana została na ciele Kromer.\\nCzy to koniec?",
+      "kr_sha256": "5d8b088d295ea0a713a3ac3b78def3c11588c2789bb851b777c9697c17419159",
+      "en_sha256": "e061de3a3093942f2c5b1a5f7181537f09d711cb57f65311ed3d3b17af90d874",
+      "origin": "ai"
+    },
+    "dataList[id=803101].behaveDesc": {
+      "pl": "Kto zdoła zatkać gardło?",
+      "kr_sha256": "af203c2977830309e06e8d5c35172c21ee83c60df7f0d2a5efe8a7823c8c6ddd",
+      "en_sha256": "f05910a16cae3f555123ae993e9e19f258bb018be8b50bde2101e571cbf01be4",
+      "origin": "ai"
+    },
+    "dataList[id=803101].eventDesc": {
+      "pl": "Jego brzuch napełniła czerwona ciecz.\\nWygląda, że może ją trysnąć w każdej chwili.\\nWokół odciętej szyi widać bulgoczący rozbryzg krwi.",
+      "kr_sha256": "176217551012a529f4fb15a3051794e205c6d9158610c158fc8524dd6ebdfb00",
+      "en_sha256": "b4df21c89fd81a910e7116fd061bcd5136afd990f184f5e54f05febf7055340c",
+      "origin": "ai"
+    },
+    "dataList[id=803101].failureDesc[#0]": {
+      "pl": "Grzesznik {0} pędem podbiegł i przeciął mu szyję.\\nLecz skracanie już ciętego gardła nie osłabiło tej krwawej fali.\\n\\n\"Błąd.\"\\n\\nJeden z Grzeszników jęknął, lecz co się stało, to się nie odstanie.\\nSposobność była tylko jedna — i przepadła.",
+      "kr_sha256": "bcca4da59c2eb4bea92970a12c0aa72eedb86c1d73ffaf4736b212322da588fd",
+      "en_sha256": "cbcbe835c7931d12b4b2e3b2060104941dc4e7c4bac4fe9a0df745ce4300326a",
+      "origin": "ai"
+    },
+    "dataList[id=803101].prevDesc": {
+      "pl": "Brzuch tej bezgłej rzeczy zdaje się rozdęty do granic.",
+      "kr_sha256": "9b2b1f4ccc0f75f84ef17cb7637b46f80b18c4b3f8157c7c6b1062a50b93f5b6",
+      "en_sha256": "80bc1d3607912262151b185621eb5c420ead52d9a0c64cfc2e65a28966a029b3",
+      "origin": "ai"
+    },
+    "dataList[id=803101].successDesc[#0]": {
+      "pl": "Grzesznik {0} pędem podbiegł i spojrzał w górę, na szyję.\\nGrzesznik nie miał czym zatkać ciętego gardła.\\nPo krótkiej rozmyślności {0} użył broni, by rozpołowić brzuch.\\nCiecz bezsilnie chlustnęła na ziemię, tracąc całą spiętrzoną siłę.",
+      "kr_sha256": "de2d1d88d9e0f02b2143b3b0882ad2b34ff3497c14a422969df01d58b72272f4",
+      "en_sha256": "25427a96c092160e661da5580ebd55d51b1f5036bbf35fe78c753eb9a3d18c0f",
+      "origin": "ai"
+    },
+    "dataList[id=803201].behaveDesc": {
+      "pl": "Kto upoluje te uciążliwe pioruny?",
+      "kr_sha256": "7ebc432beed4b04b4ac7b4e223b80e54bf682c46a0fef0dc456070c7cb4516f8",
+      "en_sha256": "b4402fd428c1dc0967ebad82ebcc30cc857ef08e0a6fbc4b99b32e71d241590e",
+      "origin": "ai"
+    },
+    "dataList[id=803201].eventDesc": {
+      "pl": "Purpurowe błyski skaczą między słupami.\\nJeśli ich nie pojmiemy, stanie się coś złego.",
+      "kr_sha256": "263ec930088f07e2f86bf79b632d3a99d9bdff4df17017a778b4fd3b11709dd8",
+      "en_sha256": "237e8b53f82d2f09822a5aec98c2537bb2aafdb2be041ad5aa2336fec4b24b15",
+      "origin": "ai"
+    },
+    "dataList[id=803201].failureDesc[#0]": {
+      "pl": "Grzesznik {0} wbił broń w ziemię.\\nGrzesznik próbował nakierować szalejące iskry w głąb ziemi.\\n\"…Za nisko. Tu nie trafią.\"\\nI rzeczywiście, gruby piorun prosto, bez wahania, popłynął w stronę słupów.\\n\"Ej, to nie wygląda… zbyt różowo?\"\\nNiestety, król zaułka opanował teraz czerwone błyskawice.",
+      "kr_sha256": "bea1cd91e40be19476b75a5d9c9a0f425a93f61f2e6749ad887993389da82fab",
+      "en_sha256": "4571d251cb5a7e597eaf18837f151b3074e4344ec2323bccc7ee18b84686c944",
+      "origin": "ai"
+    },
+    "dataList[id=803201].prevDesc": {
+      "pl": "Grzmoty się zbiegają, a purpurowe iskry szaleją.\\nGdzie mają zmierzać?",
+      "kr_sha256": "bd996e741fc6f60cfa33fca351ececbce6a6949d3e41a39862d6c11c84e6e710",
+      "en_sha256": "4529e58a13e03f269e154fd0be90e68e18533e3eb166f815074392596a205661",
+      "origin": "ai"
+    },
+    "dataList[id=803201].successDesc[#0]": {
+      "pl": "Grzesznik {0} wbił broń w ziemię.\\n\"Osczepiałeś?\"\\nKtoś krzyknął, lecz szybko okazało się, że obawy były bezpodstawne.\\nGruby piorun przyciągnęła broń Grzesznika i wsiąkł w głąb ziemi.\\n\"…A wtedy zostanie przewodzony.\"\\nI rzeczywiście, odrzucone iskry wskoczyły w słup obok broni.\\nIronia losu: król zaułka dostał porażenia prądem.",
+      "kr_sha256": "e9c6bb3c3be09a7fd6c2b6234d498d6cfdca7aac8e4faab9bbc00b652ccacffd",
+      "en_sha256": "b08b7746d39b1ed6603437418524b08f6acf63d57b18545a1073c7c9ffaf69f0",
+      "origin": "ai"
+    },
+    "dataList[id=804501].behaveDesc": {
+      "pl": "Kto zdoła to powstrzymać?",
+      "kr_sha256": "62bc35f5dd02cc91e441b213901b9dce08caacc9aa01d49c3a117d6e01faae9c",
+      "en_sha256": "5b09a84050c5efc183331dcdddef2c5f0707aba496b072ff8e175cb5760aa9e2",
+      "origin": "ai"
+    },
+    "dataList[id=804501].eventDesc": {
+      "pl": "Ciało Stonogi Wstrząsu zaczyna zwijać się w jednym miejscu.\\n\"Chyba gromadzi się elektryczność.\"\\nJak zauważył Grzesznik, z centrum zwiniętego ciała tryskają iskry.\\nChyba lepiej powstrzymać to zanim się zwinie.",
+      "kr_sha256": "fea2e1a25c2885d549b517eddb1e8827a9cc452a30f897ae06e0671e3d8f33a4",
+      "en_sha256": "dec23851fe00d2ef588e577e833844081f8842337c685f4ebd0023adae702e4c",
+      "origin": "ai"
+    },
+    "dataList[id=804501].failureDesc[#0]": {
+      "pl": "Grzesznik {0} zadał cios w pancerz Stonogi Wstrząsu.\\nA jednak...\\nCzy zgromadzona moc się uwolniła?\\nZe stonogi, z centrum jej zwiniętego ciała, wytrysnęły lawinowe rozbryzgi iskier wraz z grzmotem.\\nNaturalnie, [{0}] porwał odrzut.\\nNa szczęście wypad jedynie w bok, bez większych obrażeń...\\nLecz Stonoga wygląda na mocno rozzłoszczoną.\\nChyba lepiej się przygotować, co?",
+      "kr_sha256": "cf04aaed67098ce9dd8f24af6f312cd6d6bd01d24c1907e33019104ed12378eb",
+      "en_sha256": "5da857f8a8eca7b5bf670869a13d6c8aa52086642f0ae246089811771b138846",
+      "origin": "ai"
+    },
+    "dataList[id=804501].prevDesc": {
+      "pl": "Stonoga wije się, jakby zamierzała się zwinąć.",
+      "kr_sha256": "cacb8fc21184b5fa72d0622b9fe4ff572211a9d5445c8168a7d3a61823d77ef0",
+      "en_sha256": "69d278615607ea24e257c7b6d4b776d8adab043ea0e53c4c5d3ffc3ef5687b7c",
+      "origin": "ai"
+    },
+    "dataList[id=804501].successDesc[#0]": {
+      "pl": "Grzesznik {0} zadał cios w pancerz Stonogi Wstrząsu.\\n\"Ooo…!\"\\nW pozornie twardej płycie pojawiła się wielka rysa.\\nCzy naprawdę zdołał zatrzymać stonogę?\\nTo chyba rzadka sposobność.",
+      "kr_sha256": "ef56251486c6849f4a7cad982246e87f5197f415e30f9516b261a5ce78f5790e",
+      "en_sha256": "24769028f4400df2cd0ceba20701b7ffbd8ee580938c2db97df62d19431cefc9",
+      "origin": "ai"
+    },
+    "dataList[id=804501].title": {
+      "pl": "Shock Centipede",
+      "kr_sha256": "566b3f75f6da44d7f4c72eb47cf485c2c8fbd3f82d66a7b9e7fb8e6082610db7",
+      "en_sha256": "118a965f744e7283ea63e1b048a7d62778dcebd1d6db9b6d7be7653125fa6c13",
+      "origin": "ai"
+    },
+    "dataList[id=804601].behaveDesc": {
+      "pl": "Kto podeszł do lisa?",
+      "kr_sha256": "4e7973fc1fbef1daa56b8a78d47f0823a2c5eb2a848e03c86f45698762c2938c",
+      "en_sha256": "d892268922b8a273e591fffc73846a9cf9a70e2acf6960bbc6f9feb180bd0bcf",
+      "origin": "ai"
+    },
+    "dataList[id=804601].eventDesc": {
+      "pl": "Wokół Lisa Włóczykija ustawione były stare parasole.\\nStare, zużyte, podziurawione parasole.\\nWyglądają, jakby stały tam od wieków, próbując chronić lisa, lecz najwyraźniej robią to marnie.\\n\"…….\"\\nWtedy jeden z Grzeszników powoli ruszył w jego stronę.\\nLisa dostrzegł zbliżającego się Grzesznika, ale nie zagrzekł ani nie rozluźnił się radośnie.\\nPo prostu trwał, pilnując swego niezmiennego miejsca.",
+      "kr_sha256": "6a3092d37c6481e342a83944ef10f4637879e528cae41365f369622eb87e0e0b",
+      "en_sha256": "7d920b63356924f4daa240bca2352bd89739f97447f46a81ca55760f6ce5429c",
+      "origin": "ai"
+    },
+    "dataList[id=804601].failureDesc[#0]": {
+      "pl": "Grzesznik {0} ruszył ku lisowi i zatrzymał się pod zużytym parasolem.\\nMimo nazwy, przez parasol bezustannie przesączały się krople deszczu.\\nLodowaty wiatr i wilgotne powietrze obdzierały Grzesznika spod parasola.\\n\"…Haah.\"\\nGrzesznik {0} osiadł z wielkim westchneniem.\\nZ daleka może tego nie widać,\\nale to musiała być kumulacja przygnębienia i tlącej wilgoci, którą czuł ten spod parasola.",
+      "kr_sha256": "39ce1181a8d24077dee004c54fe10264a6bc89a1240dcf38c9c70ce09f30baac",
+      "en_sha256": "5eff5e6524daecc4a029639053a9644fac079f630a257513ae89ec99c36863a2",
+      "origin": "ai"
+    },
+    "dataList[id=804601].prevDesc": {
+      "pl": "Czy te poszarpane parasole naprawdę zdołają ochronić tego lisa?",
+      "kr_sha256": "e44a5a92bc1b146fd740a19be892e2838dfbd57c18d1461a21e893beaa02ee10",
+      "en_sha256": "5736c90839826e66792b1428526955c36bbae5dbcb9c7cbd899b0a42ab517a5a",
+      "origin": "ai"
+    },
+    "dataList[id=804601].successDesc[#0]": {
+      "pl": "Grzesznik {0} ruszył ku lisowi i zatrzymał się pod zużytym parasolem.\\nMimo nazwy, przez parasol bezustannie przesączały się krople deszczu.\\nLodowaty wiatr i wilgotne powietrze obdzierały Grzesznika spod parasola.\\n\"…….\"\\nLecz Grzesznik {0} uniósł głowę ku niebu, z głębokim uśmiechem.\\nJakby wiedział, że ten deszcz kiedyś minie.",
+      "kr_sha256": "7bcb251094aefb41007522e37073200c52ff75e04ea603b557c1b5a4dc62971e",
+      "en_sha256": "e12f513a0a3146d13d6cdea621a148418f2e4694e3ef1c47235600d1a059ab65",
+      "origin": "ai"
+    },
+    "dataList[id=804601].title": {
+      "pl": "Drifting Fox",
+      "kr_sha256": "89816fbc3d677c96a580e8d7787174df113e4d53ae315fa8752e23e2cfb18655",
+      "en_sha256": "e2489665ce5d9394091f7c4661aed43aeedab65fa54aa178dc5870a4a83000a9",
+      "origin": "ai"
+    },
+    "dataList[id=804701].behaveDesc": {
+      "pl": "Kto zbierze te talizmany i odda je?",
+      "kr_sha256": "236211473a53a35bcca70ee7461e4d6eb03005dd6432508255c08f3ba279c47a",
+      "en_sha256": "328ada4a2742c7f0781b26489d13342de73d3c04aee0fa4ae4b061d2d33f8e5f",
+      "origin": "ai"
+    },
+    "dataList[id=804701].eventDesc": {
+      "pl": "Drewniany ludzik stanął w miejscu, jakby nic się nie działo.\\nGłowa lekko pochylona, jakby przyglądał się własnym talizmanom...\\nA może przyglądał się talizmanom Grzeszników.\\n\"…….\"\\nGrzesznicy, jakby opętani, powoli ruszyli ku drewnianemu ludzikowi.\\nJakby zapomnieli, że przed chwilą walczyli.\\nI zaczęli odczepiać talizmany oplecione na ich ciałach.\\nCo właściwie się dzieje?",
+      "kr_sha256": "a016a8b4c60ac5ea5fdd1241a2d7dd4bb248e008102932e9e89da97e88afdbeb",
+      "en_sha256": "4c38b197d89709f0bd4f2905f2c6382b85cb5d03469d3707e409e3d262344070",
+      "origin": "ai"
+    },
+    "dataList[id=804701].failureDesc[#0]": {
+      "pl": "Grzesznik {0} zebrał odpięte talizmany i stanął przed drewnianym ludzikiem.\\n\"…….\"\\nSkrzypnął nieco, po czym wyciągnął rękę ku Grzesznikowi {0}.\\nGrzesznik, myśląc, że chce odzyskać talizmany, podał wiązkę,\\n\"A!\"\\nLecz drewniana dłoń zmieniła tor i dotknęła ciała Grzesznika.\\nW tej chwili wszystkie talizmany na ciele Grzesznika {0} wykręciły się i rozpłynęły w lepką krew.\\n…To nie zapowiada nic dobrego, prawda?",
+      "kr_sha256": "83979225a705d175c344285e92d155dfe149b556d64d220b45d88e7defbee20e",
+      "en_sha256": "74443f0d15cd2a2de9fe8ac4b7b24f6767e01d6c0bfecbcb022ff5768306281c",
+      "origin": "ai"
+    },
+    "dataList[id=804701].prevDesc": {
+      "pl": "Przeklęty drewniany ludzik przestał się ruszać.\\nCo się dzieje?",
+      "kr_sha256": "e6b54a30980c1dde7661f8f54e4935e21d71d8f38f81c1fa521f77ae3d881628",
+      "en_sha256": "f21fce2e9887078f1c5ed3fb8fd135841301e5fcf1cd98cb677a4ff77b848976",
+      "origin": "ai"
+    },
+    "dataList[id=804701].successDesc[#0]": {
+      "pl": "Grzesznik {0} zebrał odpięte talizmany i stanął przed drewnianym ludzikiem.\\nZdaje się po cichu na niego patrzeć.\\nA może to tylko sumienie Grzesznika tak mu się wydawało.\\nPragnienie, by oddać talizmany tam, gdzie ich miejsce.\\nGrzesznik {0} wyciągnął rękę z wiązką talizmanów...\\nJakby przyciągnięte magnesem, talizmany poleciały ku ludzikowi.\\n\"By nikt już nie płakał…\"\\nWymamrotał tę frazę, po czym Grzesznik {0} wrócił na swoje miejsce.",
+      "kr_sha256": "a50cbc9cdeeb4fa04eb4d7882972c156d15c01d3868f9853a98182afa77d2e39",
+      "en_sha256": "aea5d4f784d9b363af81d1b4360691c211945d0e076f6b7a0b79affca139bbd0",
+      "origin": "ai"
+    },
+    "dataList[id=804701].title": {
+      "pl": "So That No One Will Cry",
+      "kr_sha256": "2c54ae6796f8f632ca927767e50556d5f7ea02e127cf782f8a6fc4423a34d8c6",
+      "en_sha256": "5b0d4e31944a59cebca590808f82da35e272f3b52ec801ab3aa76c70685b457e",
+      "origin": "ai"
+    },
+    "dataList[id=804801].behaveDesc": {
+      "pl": "Kto zabierze kieliszek dżentelmenowi?",
+      "kr_sha256": "cc17d79119d5ba193c8dda6b4bf3e4817fdef7b360b90eb3b489db98f506b7c9",
+      "en_sha256": "ae750b30bddd31ef39e4cd3bdcef0fdd37a30b19d439cd02b22007b78bf5fd05",
+      "origin": "ai"
+    },
+    "dataList[id=804801].eventDesc": {
+      "pl": "Fairy Gentleman przemówił z wesołym śmiechem.\\n\"Huhu... Nie myślałem, że wypije się tyle.\"\\nSłychać też krótkie czknięcie.\\n\"Przyznaję, lekko mnie to zaskoczyło... Lekko.\"\\nFairy Gentleman przystawia trzymany w dłoni kieliszek do ust.\\n\"Ej! Ona próbuje się trzeźwić?\"\\n\"Musimy trzymać tego łobuzniaka w otumanieniu!\"\\n…Chyba trzeba powstrzymać Fairy Gentlemana przed piciem z kieliszka.",
+      "kr_sha256": "98b44a2ffd6522a06c29920a5b34a1156bff052982cfedcc4f440fb811781da0",
+      "en_sha256": "2b727cb9905e9313431f977487e68776bc2246baa9344bd924ce22181a7ba451",
+      "origin": "ai"
+    },
+    "dataList[id=804801].failureDesc[#0]": {
+      "pl": "Grzesznik {0} stanął przed górującym brzuchem Fairy Gentlemana.\\n\"Ah, tego ci nawet tobie, uprzywilejowany gościu, nie mogę się podzielić.\"\\nZamiast żądać, [{0}] po prostu wpatruje się w Wróżkę.\\n\"...Ahem.\"\\nCałkowita bezruch, ani mięśniem nie poruszy.\\n\"...Takie stanie nic nie zmieni w mojej odpowiedzi, wiecie?\"\\nPo głośnym śmiechu Fairy Gentleman wlał zawartość kieliszka prosto do brzucha.\\n\"Choćbym cię jak brata lubił, nie mogę oddać ci wszystkiego, co moje, prawda? Haha.\"\\nPobity, [{0}] wrócił.",
+      "kr_sha256": "ee65f23e96b87a7269086ec3941e3de61400bf995cf5f22e77a89666f5deed84",
+      "en_sha256": "8b709dd6e36f2b2bb98ed1ecaab5102a83a166372630956d73a338da0e609f80",
+      "origin": "ai"
+    },
+    "dataList[id=804801].prevDesc": {
+      "pl": "Powietrze wypełnia odurzający zapach; prawie można się nim upić.",
+      "kr_sha256": "11cf8f185b6daae33123098dfcfd4dd69366f5094dc4474571b7b0e7e1a5f47e",
+      "en_sha256": "bfa9092e702391b05275205523a619dc0c9e8690c2a01970dd219a2ce64858c0",
+      "origin": "ai"
+    },
+    "dataList[id=804801].successDesc[#0]": {
+      "pl": "Grzesznik {0} stanął przed górującym brzuchem Fairy Gentlemana.\\n\"Ah, tego ci nawet tobie, uprzywilejowany gościu, nie mogę się podzielić.\"\\nZamiast żądać, [{0}] po prostu wpatruje się w Wróżkę.\\n\"...Ahem.\"\\nCałkowita bezruch, ani mięśniem nie poruszy.\\n\"...A-alright! Mogę oddać... trochę.\"\\nGrzesznik {0} potrząsnął głową.\\n\"Myślisz, że oddam ci wszystko?\"\\nGrzesznik {0} skinął głową.\\n\"Ty...\"\\n\"Fu, haha. Dobrze. Poddaję się. Weź.\"\\nGrzesznik {0} dopiero teraz uśmiechnął się lekko, odbierając kieliszek.",
+      "kr_sha256": "dff2c505b7656d6414417a7945a6b924b8709340815d1c0fdb5816943548278c",
+      "en_sha256": "bcdd2daa3103a3e689adbded091ca9b3e582eea60517c1127d3c41d3144e487b",
+      "origin": "ai"
+    },
+    "dataList[id=804801].title": {
+      "pl": "Fairy Gentleman",
+      "kr_sha256": "e23e5a9a7e2c1c1d68583f7f74a8a123325ae1fc90cc99cbe0c86f75d7b1b0f0",
+      "en_sha256": "9e73cfce0aad0c0e914038930f9d254c361d6e551c16a7797e29a2293f8535b8",
+      "origin": "ai"
+    },
+    "dataList[id=805002].behaveDesc": {
+      "pl": "Powstrzymać Dongranga?",
+      "kr_sha256": "6f8ad1a77f48df069490aa6dd9ed99ce249f0aa128ed28a397f56adf4dd45017",
+      "en_sha256": "1255698c1c713ffb00c336ae88675f2676d750766297c9d1a0d92501625fa144",
+      "origin": "ai"
+    },
+    "dataList[id=805002].failureDesc[#0]": {
+      "pl": "Grzesznik {0} próbował powstrzymać Dongranga, lecz cóż…\\n\\n\"Haha, co za próżne starania.\"\\n\\nChyba atak był mocniejszy, niż się spodziewał. To Grzesznika odrzuciło.\\n\\n\"Haah… Jesteście uciążliwi.\"\\n\"Znacznie wolałbym, gdybyście stali się nasionami… dla mojego osiągnięcia.\"\\n\\nPod kpiącym uśmiechem kryła się zimna furia.",
+      "kr_sha256": "680bc8db343533e542f4014c3430717f9d0174cc40ddd210007fdce51b94db62",
+      "en_sha256": "6dfbd643262eb4c29dbf312730ad113106ddf9a0fc27bd6ab87102c4f15c8719",
+      "origin": "ai"
+    },
+    "dataList[id=805002].successDesc[#0]": {
+      "pl": "Grzesznik {0} zdołał zablokować atak Dongranga.\\n\\n\"Haah… Jesteście uciążliwi.\"\\n\\nDongrang warknął, gdy jego broń się odbiła.\\nPod gorzkim chichotem kryła się zimna furia.",
+      "kr_sha256": "db511e596d3bc474e69df2cb5a1683a1512f6bf09cb3c5b4f2570e69c7f9c855",
+      "en_sha256": "808bc3b3a50b4282525f71da136133a524972ac51d9595195a059bb3291cca28",
+      "origin": "ai"
+    },
+    "dataList[id=805002].title": {
+      "pl": "Postaw mu przeszkodę.",
+      "kr_sha256": "15239c8772ff1b9f8b44673f553471062d707eaed246b120fa8072fb2e6eb1cd",
+      "en_sha256": "506706016586a917e3675233b77175f18fe1f87628ce2f0f56339c25a9384e27",
+      "origin": "ai"
+    },
+    "dataList[id=805004].behaveDesc": {
+      "pl": "Znowu powstrzymać Dongranga?",
+      "kr_sha256": "e07a3f224c31b2fcdb4e331fd4727775ffed48530b27e8ca00185b068ae434be",
+      "en_sha256": "b5d1ea25f2d3f900a17946e650a77cf49ee404d3b2e2f16b6d0c268bfc886916",
+      "origin": "ai"
+    },
+    "dataList[id=805004].failureDesc[#0]": {
+      "pl": "[{0}] wbił broń głęboko w Dongranga, gdy jego uwaga błądziła gdzie indziej.\\n\\n\"Taka niekompetencja.\"\\n\\nLecz ta luka w jego obronie była tylko pułapką.\\nGrzesznika odrzucił jego atak.\\n\\n\"Ha, rozumiem, co czujecie…\"\\n\\n\"Nie zostawiacie mi wyboru. Pozbędę się was wszystkich razem z Yi Sangiem i jego ideałem.\"",
+      "kr_sha256": "848e4ffe74b486967e769d83e360cd0539473cb266deaca625736c2a92e97302",
+      "en_sha256": "d5ff72c70376cf177c85c1f4fd01d0dcc114f6bf43cf715a3e834f619507d73e",
+      "origin": "ai"
+    },
+    "dataList[id=805004].successDesc[#0]": {
+      "pl": "[{0}] wbił broń głęboko w Dongranga, gdy jego uwaga błądziła gdzie indziej.\\n\\n\"Kgh…\"\\n\\nWygląda na to, że atak się powiódł.\\nPrzygotowane przez Dongranga uderzenie w końcu obróciło się w dym.\\n\\n\"Rozumiem, co czujecie…\"\\n\\n\"To po prostu pozbędę się was wszystkich razem z Yi Sangiem i jego ideałem.\"",
+      "kr_sha256": "7304ee3c82c3126558122457d0b4d31a715fc391ea29877e8d33d22632d995d1",
+      "en_sha256": "2a8b014a7bc1f6c705bdabe9195ebe1374ffca6dfb5ec2f9586dd653311aae92",
+      "origin": "ai"
+    },
+    "dataList[id=805004].title": {
+      "pl": "Postaw mu przeszkodę.",
+      "kr_sha256": "15239c8772ff1b9f8b44673f553471062d707eaed246b120fa8072fb2e6eb1cd",
+      "en_sha256": "506706016586a917e3675233b77175f18fe1f87628ce2f0f56339c25a9384e27",
+      "origin": "ai"
+    },
+    "dataList[id=805006].behaveDesc": {
+      "pl": "…",
+      "kr_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43",
+      "origin": "ai"
+    },
+    "dataList[id=805006].eventDesc": {
+      "pl": "\"…….\"\\n\\nYi Sang wysunął się naprzód.\\n\\n\"Muszę nalegać... że to mnie przypadnie zakończyć Dongranga.\"\\n\\n\"...Bo takie byłoby najwłaściwsze.\"",
+      "kr_sha256": "7cd8ea0b75c876ae02c3084d6f4d9a00fd0c26fe517e7cf110614c33abeb0915",
+      "en_sha256": "d8a8e3dc965394c3b010a1184ee7f2b944f594a60984a33da882310d5eeea29a",
+      "origin": "ai"
+    },
+    "dataList[id=805006].successDesc[#0]": {
+      "pl": "Yi Sang zdołał powstrzymać Dongranga.\\n\\n\"Yi Sang...\"\\n\\n\"Proszę cię, zakończ to teraz... Dongrang.\"\\n\\n\"Haha... Jakżebym mógł?\"\\n\\n\"W końcu ktoś... musi... rozlać łzy, prawda...?\"\\n\\nDongrang sam wbił głębiej broń tkwiącą w nim.\\n\\n\"…!\"\\n\\n\"Zakończmy to tak... Yi Sang...\"",
+      "kr_sha256": "b0f5b74f72b44288631cb719a536481c6691165345141df543912d2d77adbf43",
+      "en_sha256": "91e409c476d3eb3a7a56be04d2577d6126860fc841c368f24e7d95e306478cfb",
+      "origin": "ai"
+    },
+    "dataList[id=805006].title": {
+      "pl": "Postaw mu przeszkodę.",
+      "kr_sha256": "15239c8772ff1b9f8b44673f553471062d707eaed246b120fa8072fb2e6eb1cd",
+      "en_sha256": "506706016586a917e3675233b77175f18fe1f87628ce2f0f56339c25a9384e27",
+      "origin": "ai"
+    },
+    "dataList[id=805901].behaveDesc": {
+      "pl": "Kto uderzył w łodygę?",
+      "kr_sha256": "bae9abe73d9d5ced9a006e738de37c11db94784ea1d88ea873694bf6f1279ddb",
+      "en_sha256": "2855d7a7ec75131d259312698136502af2ec1ac32b81ef91620810e8e7891a86",
+      "origin": "ai"
+    },
+    "dataList[id=805901].eventDesc": {
+      "pl": "Ogromna roślina, którą wyhodowała Wróżka, była tak gruba, jak wysoka.\\n\\nTo miało swoje zalety.\\n\\nJak zasłonięcie się kolumną budynku, jeden Grzesznik zdołał umknąć wzrokowi Wróżki.\\n\\nGrzesznik ostrożnie uderzył w łodygę.",
+      "kr_sha256": "d27cdebe134de11a9538bd01dd0a836b40aafa73369c8e1efcab30049f7ad28f",
+      "en_sha256": "b769ed84244912312aa771ed18c3cd32ac8412b0b57834b93e8739376110a4b9",
+      "origin": "ai"
+    },
+    "dataList[id=805901].failureDesc[#0]": {
+      "pl": "Uderzając w łodygę, [{0}] wspinał się po roślinie, ręka nad nogą, ręka nad nogą.\\n\\nGrzesznik wspiął się tak wysoko, że pozostali i Wróżka wyglądali jak ziarnka ryżu.\\n\\nRoślina wydawała się niezmierzona, lecz miała swój kres.\\n\\nWreszcie [{0}] wszedł na wielki liść na szczycie.\\n\\nChyba nie przeliczył ilości wody, która na nim stała…\\n\\nLedwie [{0}] stanął na liściu, pośliznął się i runął prosto na ziemię.\\n\\n…Jeśli szczęściem jest to, że Grzesznik nie zginął, to szczęściem.",
+      "kr_sha256": "c65f98987eb5e60c3749e49b829a139fa44218772308b6c3ed1e8f87d194e5ae",
+      "en_sha256": "1f819ada717e09d5c1ab44863838b82377c94f92953a17c287a9cdb2f37ff141",
+      "origin": "ai"
+    },
+    "dataList[id=805901].prevDesc": {
+      "pl": "Niebo zdaje się znów zasłonięte. Czemu wciąż rzuca ten cień?",
+      "kr_sha256": "f13f4d912bd954ac8c0421378c36b82da8c6dc9fa65e6f3ebe10941102418bad",
+      "en_sha256": "88f6522b4ed63def61eda9df8fee7044b092e254748fdb77397a15ec69dc5eac",
+      "origin": "ai"
+    },
+    "dataList[id=805901].successDesc[#0]": {
+      "pl": "Uderzając w łodygę, [{0}] wspinał się po roślinie, ręka nad nogą, ręka nad nogą.\\n\\nGrzesznik wspiął się tak wysoko, że pozostali i Wróżka wyglądali jak ziarnka ryżu.\\n\\nRoślina wydawała się niezmierzona, lecz miała swój kres.\\n\\nWreszcie [{0}] wszedł na wielki liść na szczycie.\\n\\nPotem ostrożnie podszedł do krawędzi...\\n\\nI zrobił dziurę w liściu, przez co cała stojąca nad Wróżką woda wylała się jej na głowę.\\n\\nWróżka, wyraźnie zaskoczona, huczy ze wzruszeniem.",
+      "kr_sha256": "91a09635b8b47b5e189a4e26a8fd121153bba4722dc1c440cc1703a3bf289163",
+      "en_sha256": "817abdbb23585d2909b3e1f9212fee8b91a40f3d5e361fa06b31ea2009835b4d",
+      "origin": "ai"
+    },
+    "dataList[id=805901].title": {
+      "pl": "Fairy Longlegs",
+      "kr_sha256": "3f9fdc150789304a9c321e502144e7f271541222a769fdd130571b5f204cfd20",
+      "en_sha256": "f3929b7c549608ebdbbc3379f4bd0c19ad2b3606359c3395411f18aebb161f37",
+      "origin": "ai"
+    },
+    "dataList[id=851001].behaveDesc": {
+      "pl": "Kto zdoła powstrzymać ten płacz?",
+      "kr_sha256": "cf73025e1576f90a2c2bd3e5d3883c84ccf59dc551fcb9ffc2658d275a1677a2",
+      "en_sha256": "2e1510e458e64a9be4c98b9c235912bea339e8bf0b5bf3d696fd067922eb884b",
+      "origin": "ai"
+    },
+    "dataList[id=851001].eventDesc": {
+      "pl": "Ropucha nabierała głębokiego oddechu, dmuchając brzuch.\\nW jej wielkich, okrągłych oczach lśniły po jednej niebieskiej łezce.\\nGdy tylko rozdzieli pysk, jaskinię wypełni powiew przygnębienia.\\nLepiej odebrać jej oddech.",
+      "kr_sha256": "3c32c9432a246eb7c435579d4b9a55595d236f6f83dcf1e461c3ebb83378b8ed",
+      "en_sha256": "3bd4fe1f411daeb13411567afb7e7aab01d0c9b89465bdda9fafbd088c5fda79",
+      "origin": "ai"
+    },
+    "dataList[id=851001].failureDesc[#0]": {
+      "pl": "Grzesznik {0} podszedł do ropuchy.\\n\\n\"Kwa!\"\\n\\nChyba Grzesznik był zbyt ostrożny.\\n\\nGdy {0} dotarł do ropuchy, jej pysk już się rozdzierał, wydobywając niewyobrażalnie melancholijny dźwięk.\\n\\n\"Kuuoo… Kuuhik… Kuuoo…\"\\n\\nGrzesznik {0} stracił przytomność, uwięziony w smutku.\\nTeraz tylko płacze, tak jak ropucha.",
+      "kr_sha256": "5f702a1755fc278b689fb09fd831228ea15df49c2f660ef6ee0d878a1948bed0",
+      "en_sha256": "31334869a615b96314d77a2e707bfcd4205a0f2d2b8934537e831222c2614eae",
+      "origin": "ai"
+    },
+    "dataList[id=851001].prevDesc": {
+      "pl": "Ropucha zdaje się nabierać potężnego oddechu.",
+      "kr_sha256": "8da72d083bf5e88f3611fb76b94a1bde6150e0e808a4c9b9a884978f92443c3d",
+      "en_sha256": "3646f75d64bcebb9c999a18cb70102e911c845ecf5f4c27af61c1c24e0381d85",
+      "origin": "ai"
+    },
+    "dataList[id=851001].successDesc[#0]": {
+      "pl": "\"Trochę martwię się, że to może być okrutne…\"\\n\\nGrzesznik {0} mocno uderzył w nadmuchany worek głosowy.\\n\\n\"Pfahk!\"\\n\\nW jaskini rozbrzmiał gnuśny dźwięk.\\n\\n\"Kuuoong…\"\\n\\nSpłaszczona ropucha jedynie pośkakiwała. Chyba obraziła się, że nie mogła zawyć, jak jej się podobało.\\n\\n\"Jak melancholijnie.\"\\n\\nChoć pewnie niesmak został… sposobność to i tak sposobność.",
+      "kr_sha256": "b27f507b2cb47d335e5dda21ba2e4162559f8db9eaad32c92e5c0f0ccc4198bc",
+      "en_sha256": "3ac5d45c1d10959e519fbf198e3f6db8dec54387f78be438164155afe0cc717b",
+      "origin": "ai"
+    },
+    "dataList[id=851001].title": {
+      "pl": "Blubbering Toad",
+      "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
+      "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
+      "origin": "ai"
+    },
+    "dataList[id=851901].behaveDesc": {
+      "pl": "Kto zdoła pokrzyżować jej próby naładowania?",
+      "kr_sha256": "971c97d8e486d5db0788b6dce5bf9a320aa8f926a8aea092bf3153968fd572ca",
+      "en_sha256": "974728fffa6efc2ee97fe46e8e2e176d730a932b78357b43425306a170773956",
+      "origin": "ai"
+    },
+    "dataList[id=851901].eventDesc": {
+      "pl": "Mechaniczna kukła rozciągnęła przewody po ziemi.\\nPotem, jak korzenie, wsunęła je pod ziemię.\\nChyba próbuje czerpać elektryczność z podłogi?\\n\\nNa ekranie na piersi wyświetliło się:\\n\\n<Współpracujcie!>\\n\\n\"…Zaraz, to chyba znaczy, że podczas ładowania nie może nic zrobić?\"\\n\\nGrzesznicy wyglądają całkiem niechętni, by spełnić jej prośbę.",
+      "kr_sha256": "d4a35ba387521e4260c6266c439b1ba76645504e5c9c870fa4418d642a3b89f6",
+      "en_sha256": "ddba68e353d3d05aace2156038dcc9034a787294f0efea7b1341cc19186f7322",
+      "origin": "ai"
+    },
+    "dataList[id=851901].failureDesc[#0]": {
+      "pl": "Grzesznik {0} ruszył prędko.\\nMechaniczna kukła nie wykazywała żadnego ruchu — doskonała sposobność.\\nAleż przecież…\\n\\n\"Cz-chwileczkę!\"\\n\\nZanim inni zdążyli go uprzedzić, broń Grzesznika {0} trafiła w przewody, które kukła wpiła w podłogę.\\nNie trzeba dodawać, że dotykanie wysokiego napięcia czymkolwiek przewodzącym ma swoje konsekwencje.\\nGrzesznik {0} zastygł, skuty prądem.\\nNa szczęście wstrząs nie okazał się śmiertelny, lecz maszyna zaczęła się ruszać… teraz wyciągając przewody z ziemi.\\nTaki los.\\nNie zawsze wszystko idzie po naszej myśli, co?",
+      "kr_sha256": "a897aa356d6a09bff700ad2dd0aa60202acd82500fe7f6903a2a8d675dd70722",
+      "en_sha256": "5ce22488e3454cc654023f0ab5422e044f87b00b73a4b47bb3176e246175e3b1",
+      "origin": "ai"
+    },
+    "dataList[id=851901].prevDesc": {
+      "pl": "Mechaniczne ramię sięga ku ziemi. Co knuje?",
+      "kr_sha256": "ba517974ef6e087ef30a65b547d7daa803705e2a5d56c1b70a4c2ba34bd1b491",
+      "en_sha256": "1f4dcf593543a29cea38eb1e796f1045a78d6c2e40c86ba80af0a2aec2208023",
+      "origin": "ai"
+    },
+    "dataList[id=851901].successDesc[#0]": {
+      "pl": "Grzesznik {0} ruszył prędko.\\nMechaniczna kukła nie wykazywała żadnego ruchu — doskonała sposobność.\\nWnet czysty dźwięk rozbrzmiał w przestrzeni.\\nGrzesznik zadał potężny atak, który roztrzaskał kondensator kukły.\\n\\n<Współpracujc… Csdk… wsp…@#@%!%^#$>\\n\\nEkran wypełniły przypadkowe znaki, po czym wkrótce zgasł.\\nDoskonałe uderzenie, prawda?",
+      "kr_sha256": "82eca6c4d93a49ea8137aadd2e4ccb48d816c1660d3309e5e67d72385adf156f",
+      "en_sha256": "51212879b63a2aa3b6c0c0f702daf4b863c88682cac9bc33745fb5f31905a3b4",
+      "origin": "ai"
+    },
+    "dataList[id=851901].title": {
+      "pl": "Kqe-1j-23",
+      "kr_sha256": "96369d123d0b490b069f3b4780e2f95328a77fee5ca39d26ca360f158f6ddf5c",
+      "en_sha256": "7f0c6155326de122e4998a2623b50da98a88357e2af3b34f52e47ea2f42413e9",
+      "origin": "ai"
+    },
+    "dataList[id=852701].behaveDesc": {
+      "pl": "Kto zdoła pokruszyć tę kłamliwą rzeźbę?",
+      "kr_sha256": "9c1fec108b6787a183f8a8324eee8ce2b9a5adabc962bf39963053780583e326",
+      "en_sha256": "2c749a517b8227412a6f3f692cf75e31e33dbd198c25b45fb440d594e8b51ea5",
+      "origin": "ai"
+    },
+    "dataList[id=852701].eventDesc": {
+      "pl": "Sam sam widok tego daje poczucie spokoju.\\nRzeźba zdaje się przygarniać cierpienie i udrękę wszystkich.\\nNie ma w niej nic od siebie — tylko wszyscy.\\nNie dziwi więc, że człowiek traci wolę walki.\\nLecz nikt nie zdoła w pełni wziąć na siebie cudzej męki.\\nZanim wszyscy ulegniemy jej fałszowi miłosierdzia, ktoś musi pokruszyć rzeźbę.",
+      "kr_sha256": "d248315412657ccf33251a36885a5d6be20c506629c4695839b5135d495766ea",
+      "en_sha256": "a7f035315365a258d7f4fe10cab18779110790254bc2baeb01f3907378639a30",
+      "origin": "ai"
+    },
+    "dataList[id=852701].failureDesc[#0]": {
+      "pl": "Grzesznik {0} tasował się ku rzeźbie, kroki ciężkie jak kamień.\\nNikt nie mógł powstrzymać Grzesznika; wszyscy schylali głowy, kłaniając się jej.\\nGrzesznik {0} mamrotał po drodze jakąś mantrę.\\nGdy się przysłuchać, była to spowiedź. Grzesznik wyliczał wszystkie negatywne przeszłości i myśli ze swojego umysłu.\\nGrzesznik {0} czuł, jak serce robi się lżejsze, a wybaczenie bliższe — lecz nic takiego nie nastąpi.\\nFałszywy bodhisattwa po prostu zyskiwał czas na odzyskanie sił, mało dbając o spowiedź.\\nA teraz…\\nCzas minął.",
+      "kr_sha256": "ea7366db20ffd41fc728633ce1943692366bb9a7bdbad43b2c4bfc718706485b",
+      "en_sha256": "4b9cce37e89e4507184ec5f252d67ce6391ff5749111a99e346bc1e3646cc632",
+      "origin": "ai"
+    },
+    "dataList[id=852701].prevDesc": {
+      "pl": "Rzeźba wygląda równie spokojnie jak zawsze. O czym może myśleć?",
+      "kr_sha256": "7a77de93f5d0baf8a6e33b674535d88c6633790ae303df131e1cf01b1648cbd4",
+      "en_sha256": "d0807ad4cc68c1b2f50f44cc4be366ae9f7d173a866750878b95a4e6b4ab45fa",
+      "origin": "ai"
+    },
+    "dataList[id=852701].successDesc[#0]": {
+      "pl": "Grzesznik {0} potrząsnął głową.\\nRozejrzawszy się, Grzesznik dostrzegł, że wszyscy inni kłaniają się rzeźbie. Niektórzy mamrotali też dziwne mantry.\\nGrzesznik {0} pojął, że owy spokój to owoc prania mózgu.\\nNie trzeba opisywać, co czuliby wyznawcy po odkryciu tej prawdy.\\nPotężny atak roztrzaskał rzeźbę, a wszyscy ochłonęli.",
+      "kr_sha256": "7724c45dda8940b7caccdb690d98f5f4e30055c34836056b6fe0f76cab48b37b",
+      "en_sha256": "b06bc320c9d9abae0b0a37a0cf34a9bffdc18b511a50eb17bfce27fe358aba55",
+      "origin": "ai"
+    },
+    "dataList[id=852701].title": {
+      "pl": "My Form Empties",
+      "kr_sha256": "431f49d42256146bef82208002335a14c228820268c318c7575b7cb001d57aa2",
+      "en_sha256": "91a22cada51b386a9180bc8d7d16216dbbd8c3046fcd307f450c40c55abb581d",
+      "origin": "ai"
+    },
+    "dataList[id=91030201].behaveDesc": {
+      "pl": "Czyje dłonie nadają się do tego zadania?",
+      "kr_sha256": "4561d00738af3d69bb5cf8d0220aa3a925d5b1b4a631325ec830837c60d250ec",
+      "en_sha256": "eda4fda736dc210093b7a6e6ef030ccfb8555c783852a2b048a6d2de11ea14ec",
+      "origin": "ai"
+    },
+    "dataList[id=91030201].eventDesc": {
+      "pl": "Kura z akcesoriami do szycia błaga wypukłymi oczami.\\nKtoś musi to zrobić. Tych oczu nie da się zignorować.",
+      "kr_sha256": "bb527a6864e832adf86f810b83836dd9f170963de28dbc8d0c98a0b95cdf89b3",
+      "en_sha256": "723b9b994dba654c202db1a2b4d39c48a18415436da085f438f5750447e6ad13",
+      "origin": "ai"
+    },
+    "dataList[id=91030201].failureDesc[#0]": {
+      "pl": "Grzesznik {0} ruszył z dumą.\\n\"No to proszę…\"\\nWziąwszy nitkę i igłę, Grzesznik usiadł za kurą.\\nLecz mimo początkowej pewności szwy robiły się coraz krzywe.\\n\"Kieerh!\"\\nZanim Grzesznik {0} zdążył skończyć, kura odepchnęła Grzesznika.\\n\"…Czemu od razu sama tego nie zrobiłaś?\"\\nWydarła przybory i sama się zaszyła, po czym zniknęła gdzieś w kącie.\\nGrzesznik {0} został w konsternacji.",
+      "kr_sha256": "705ab2f87a1dd5049101c5923cfe4a194decc449e78ed6810a6d6bc2141ec763",
+      "en_sha256": "20cd0c33a24083ae737012e39fc464afca0ef23f7a79b24a01e35dd32db6d5d3",
+      "origin": "ai"
+    },
+    "dataList[id=91030201].successDesc[#0]": {
+      "pl": "Grzesznik {0} niepewnie ruszył naprzód.\\n\"Mmh…\"\\nWziąwszy nitkę i igłę, Grzesznik usiadł za kurą.\\nNieporadnymi, lecz ostrożnymi rękami zaczął zaszywać szew klasyczną metodą.\\n\"Kieph.\"\\nNa szczęście chyba nie czuła bólu igły.\\nGdy szycie dobiegło końca, wskoczyła Grzesznikowi {0} na kolana, jakby dziękowała.\\n\"Kieeh!\"\\nGrzesznik {0} był konsternowany, lecz zadowolony.",
+      "kr_sha256": "a3c18b310bf222053a5f5db3dddd7e02bae9e4b06ac39ff47dab930b3a20b11b",
+      "en_sha256": "b9a225d15fd880985059f22963f4f01c5a50d28310f12b71791490ef5add5b59",
+      "origin": "ai"
+    },
+    "dataList[id=91030201].title": {
+      "pl": "Tango Kurzej Namiętności",
+      "kr_sha256": "e0dbda643c5f3a5b74b4eb39d4425abef7d79233f2364f83ff4135fa49070072",
+      "en_sha256": "9eac86dbb7b764ce4cdb0a5a925f6c594f695dcb9b6aece52cce88da868ae026",
+      "origin": "ai"
+    }
+  }
+}

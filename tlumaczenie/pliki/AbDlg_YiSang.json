@@ -1,0 +1,172 @@
+{
+  "entries": {
+    "dataList[id=10].dialog": {
+      "pl": "Jeśli uważasz, że ktoś zdoła, być może zdoła.",
+      "kr_sha256": "4a88738d2f36f11e54d7bcb001eda4f482a058af3f01d68d55191e0d472df461",
+      "en_sha256": "0b8183394588a95ea2d79c3dc926cf7a06f8685e837b9c2ce522fe59afc3cdfd",
+      "origin": "ai"
+    },
+    "dataList[id=10].teller": {
+      "pl": "Yi Sang",
+      "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
+      "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    },
+    "dataList[id=11].dialog": {
+      "pl": "Czy pogodzisz się z niesatysfakcjonującym wynikiem?",
+      "kr_sha256": "c18aee7268bb8f807f93bc1e3d99b33991c805205dfc174c3cbaca3623090e22",
+      "en_sha256": "103693b3e9818eb03a9739701112f33178b66909fc53d2084354bc633a1ea200",
+      "origin": "ai"
+    },
+    "dataList[id=11].teller": {
+      "pl": "Yi Sang",
+      "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
+      "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    },
+    "dataList[id=12].dialog": {
+      "pl": "Zdaje się, że stanie się to sprawą próżną.",
+      "kr_sha256": "adc5eea5261ab973d3f36c02102a1c640345410e85e83bcef26c08a8bccda59c",
+      "en_sha256": "e2d844396846eb9f69f42624b7596f796b1040594ab7bcef34ff46f8cb83c7b4",
+      "origin": "ai"
+    },
+    "dataList[id=12].teller": {
+      "pl": "Yi Sang",
+      "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
+      "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    },
+    "dataList[id=13].dialog": {
+      "pl": "Zastała mnie wesołość.",
+      "kr_sha256": "03892670d4c6c8b8c587f273e15f76356f18884748e5e8a45f2e7ea7487ec95f",
+      "en_sha256": "334c0a606fde68a2cfb8ef3c9a034b6a07d456076748124fbcec1bb03ff9af46",
+      "origin": "ai"
+    },
+    "dataList[id=13].teller": {
+      "pl": "Yi Sang",
+      "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
+      "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    },
+    "dataList[id=14].dialog": {
+      "pl": "Człowiek ma popadać w rozpacz.",
+      "kr_sha256": "c43f54d09bdcd9da8a27a338fedecf83289ce5d91993b935812ae7a09ececa34",
+      "en_sha256": "038d23cb8623961b94dd04352defa6e39d069c4a84a85013fc84785ac335d770",
+      "origin": "ai"
+    },
+    "dataList[id=14].teller": {
+      "pl": "Yi Sang",
+      "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
+      "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    },
+    "dataList[id=1].dialog": {
+      "pl": "Zawód byłby przy takim tempie raczej dziwactwem.",
+      "kr_sha256": "6f3cc3652358ff7d59c261932f5014ae7cc6a653a4e2eb7132ee1fc44619f2dc",
+      "en_sha256": "34aaa5f709a6adfe689145ffc430b0b01892e070879a6c6845e8980275335003",
+      "origin": "ai"
+    },
+    "dataList[id=1].teller": {
+      "pl": "Stowarzyszenie Seven Yi Sang",
+      "kr_sha256": "d174330933c1d3838c98c029c5b6e133e8d083cbdffd6374b7f8b31de12b8646",
+      "en_sha256": "dac57f4c98507175e87d50deb35b47d1840e92237f017dc4de6507fa3af28be3",
+      "origin": "ai"
+    },
+    "dataList[id=2].dialog": {
+      "pl": "Zdaje się, że jest to wprost warte spróbowania.",
+      "kr_sha256": "eee78612c42311e807780c704307835a7d6b0d1b262a73322568ce9fb0458c8d",
+      "en_sha256": "855a229cbb7ab7a7ddf79c943777120cf39c2c32e1e2db0cf135fabfcbf0f259",
+      "origin": "ai"
+    },
+    "dataList[id=2].teller": {
+      "pl": "Stowarzyszenie Seven Yi Sang",
+      "kr_sha256": "d174330933c1d3838c98c029c5b6e133e8d083cbdffd6374b7f8b31de12b8646",
+      "en_sha256": "dac57f4c98507175e87d50deb35b47d1840e92237f017dc4de6507fa3af28be3",
+      "origin": "ai"
+    },
+    "dataList[id=3].dialog": {
+      "pl": "Jeśli uważasz, że ktoś zdoła, być może zdoła.",
+      "kr_sha256": "4a88738d2f36f11e54d7bcb001eda4f482a058af3f01d68d55191e0d472df461",
+      "en_sha256": "0b8183394588a95ea2d79c3dc926cf7a06f8685e837b9c2ce522fe59afc3cdfd",
+      "origin": "ai"
+    },
+    "dataList[id=3].teller": {
+      "pl": "Stowarzyszenie Seven Yi Sang",
+      "kr_sha256": "d174330933c1d3838c98c029c5b6e133e8d083cbdffd6374b7f8b31de12b8646",
+      "en_sha256": "dac57f4c98507175e87d50deb35b47d1840e92237f017dc4de6507fa3af28be3",
+      "origin": "ai"
+    },
+    "dataList[id=4].dialog": {
+      "pl": "Czy pogodzisz się z niesatysfakcjonującym wynikiem?",
+      "kr_sha256": "c18aee7268bb8f807f93bc1e3d99b33991c805205dfc174c3cbaca3623090e22",
+      "en_sha256": "103693b3e9818eb03a9739701112f33178b66909fc53d2084354bc633a1ea200",
+      "origin": "ai"
+    },
+    "dataList[id=4].teller": {
+      "pl": "Stowarzyszenie Seven Yi Sang",
+      "kr_sha256": "d174330933c1d3838c98c029c5b6e133e8d083cbdffd6374b7f8b31de12b8646",
+      "en_sha256": "dac57f4c98507175e87d50deb35b47d1840e92237f017dc4de6507fa3af28be3",
+      "origin": "ai"
+    },
+    "dataList[id=5].dialog": {
+      "pl": "Zdaje się, że stanie się to sprawą próżną.",
+      "kr_sha256": "adc5eea5261ab973d3f36c02102a1c640345410e85e83bcef26c08a8bccda59c",
+      "en_sha256": "e2d844396846eb9f69f42624b7596f796b1040594ab7bcef34ff46f8cb83c7b4",
+      "origin": "ai"
+    },
+    "dataList[id=5].teller": {
+      "pl": "Stowarzyszenie Seven Yi Sang",
+      "kr_sha256": "d174330933c1d3838c98c029c5b6e133e8d083cbdffd6374b7f8b31de12b8646",
+      "en_sha256": "dac57f4c98507175e87d50deb35b47d1840e92237f017dc4de6507fa3af28be3",
+      "origin": "ai"
+    },
+    "dataList[id=6].dialog": {
+      "pl": "Zastała mnie wesołość.",
+      "kr_sha256": "03892670d4c6c8b8c587f273e15f76356f18884748e5e8a45f2e7ea7487ec95f",
+      "en_sha256": "334c0a606fde68a2cfb8ef3c9a034b6a07d456076748124fbcec1bb03ff9af46",
+      "origin": "ai"
+    },
+    "dataList[id=6].teller": {
+      "pl": "Stowarzyszenie Seven Yi Sang",
+      "kr_sha256": "d174330933c1d3838c98c029c5b6e133e8d083cbdffd6374b7f8b31de12b8646",
+      "en_sha256": "dac57f4c98507175e87d50deb35b47d1840e92237f017dc4de6507fa3af28be3",
+      "origin": "ai"
+    },
+    "dataList[id=7].dialog": {
+      "pl": "Człowiek ma popadać w rozpacz.",
+      "kr_sha256": "c43f54d09bdcd9da8a27a338fedecf83289ce5d91993b935812ae7a09ececa34",
+      "en_sha256": "038d23cb8623961b94dd04352defa6e39d069c4a84a85013fc84785ac335d770",
+      "origin": "ai"
+    },
+    "dataList[id=7].teller": {
+      "pl": "Stowarzyszenie Seven Yi Sang",
+      "kr_sha256": "d174330933c1d3838c98c029c5b6e133e8d083cbdffd6374b7f8b31de12b8646",
+      "en_sha256": "dac57f4c98507175e87d50deb35b47d1840e92237f017dc4de6507fa3af28be3",
+      "origin": "ai"
+    },
+    "dataList[id=8].dialog": {
+      "pl": "Zawód byłby przy takim tempie raczej dziwactwem.",
+      "kr_sha256": "6f3cc3652358ff7d59c261932f5014ae7cc6a653a4e2eb7132ee1fc44619f2dc",
+      "en_sha256": "34aaa5f709a6adfe689145ffc430b0b01892e070879a6c6845e8980275335003",
+      "origin": "ai"
+    },
+    "dataList[id=8].teller": {
+      "pl": "Yi Sang",
+      "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
+      "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    },
+    "dataList[id=9].dialog": {
+      "pl": "Zdaje się, że jest to wprost warte spróbowania.",
+      "kr_sha256": "eee78612c42311e807780c704307835a7d6b0d1b262a73322568ce9fb0458c8d",
+      "en_sha256": "855a229cbb7ab7a7ddf79c943777120cf39c2c32e1e2db0cf135fabfcbf0f259",
+      "origin": "ai"
+    },
+    "dataList[id=9].teller": {
+      "pl": "Yi Sang",
+      "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
+      "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
+      "origin": "ai"
+    }
+  }
+}

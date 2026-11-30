@@ -1,0 +1,124 @@
+{
+  "entries": {
+    "dataList[id=862901].desc": {
+      "pl": "Pusta sala bankietowa, owinięta w otoczkę szkarłatnego światła.\\n\\nSamotny król, skowany do tronu, podnosi ramię w niespiesznym geście.\\n\\nStopy toną w zimnej mgle mglistej melodii.\\n\\nTen samotny król uprzejmym gestem wskazuje na podest nieopodal was, jakby zapraszał.\\n\\nNa nim leżą maski, każda odmalowująca inny wachlarz emocji.\\n\\nJest maska radości. Maska smutku. Maska gniewu.\\n\\nJaką twarz przyoblec na tę audiencję u króla?",
+      "kr_sha256": "23f5f427e015a1af7405be781d970d39ecdc8dc8fdf26c0889b063db7f2d0c6e",
+      "en_sha256": "15c53a92bbb0908c5d96af0cdab9a7f7cbb2218e04910a923a10a91534d399d2",
+      "origin": "ai"
+    },
+    "dataList[id=862901].options[#0].message": {
+      "pl": "Zakładamy maskę radości.",
+      "kr_sha256": "19eb437163caaf0a865bab71d856ed4c0d22ea8af78b8c92ac910cb45ba83d69",
+      "en_sha256": "e2312b3b1dcbe78e86e23a202a85674f54509a2a84ab60a0c53c3a2d74fc6836",
+      "origin": "ai"
+    },
+    "dataList[id=862901].options[#0].messageDesc": {
+      "pl": "Wybierz, by zyskać zwiększoną Maks. Szybkość, uzdrowienie Poczytalności dla wszystkich oraz Uroczystą Gościnę na to Spotkanie.",
+      "kr_sha256": "b1fc9a9b5683644d1ef709d00fbb009656a8e0cb511a9cc3e3eb68dc9f3ab563",
+      "en_sha256": "acf299bf8000e652614e86de327daa8c0108bf8461326fd65a9aa5bfaacd2fcf",
+      "origin": "ai"
+    },
+    "dataList[id=862901].options[#0].result[#0]": {
+      "pl": "Przykładasz maskę radości do twarzy.\\n\\nPewność siebie, że zdołasz dokonać wszystkiego, owija cię od stóp do głów.\\n\\nGrzesznicy wkraczają dumnie do sali bankietowej krokiem przesyconym pewnością siebie.\\n\\nDo tronu, który nigdy nie mógł być schronieniem.\\n\\nNiech ta walka przyniesie ulotną chwilę radości samotnemu królowi, który panować będzie wiecznie, panować bez towarzystwa.\\n\\nTak Grzesznicy, w wyrazach nieskończonej radości, otwierają wstęp do tego wspaniałego bankietu.",
+      "kr_sha256": "c90797792b792f0ba79e4575eda5317a1402b4cc1425ccb9c13c8f9931266d1e",
+      "en_sha256": "ba5de6ae374c19fdbc2a87ed223f5512a836d5d84443dfd098483a5297a3577c",
+      "origin": "ai"
+    },
+    "dataList[id=862901].options[#1].message": {
+      "pl": "Zakładamy maskę smutku.",
+      "kr_sha256": "188e9901fba234ec189fb72feba6099de4904c9f74167c5b833ec553713f2fa0",
+      "en_sha256": "1408f6458bc866ee7f8c6afc6698b76b315eb5ae500745e2f410329491794e5b",
+      "origin": "ai"
+    },
+    "dataList[id=862901].options[#1].messageDesc": {
+      "pl": "Wybierz, by zyskać Moc Starcia, uzdrowienie Poczytalności dla wszystkich oraz Uroczystą Gościnę na to Spotkanie.",
+      "kr_sha256": "91a18278138fa7ecaa9579d3a27353e9459b7bfe630d517c6669b844cb1d0f3c",
+      "en_sha256": "08cfdf631d09ed7a9dedb87260c0f829a89f2ab71f73a00135e7f7ca5901bcae",
+      "origin": "ai"
+    },
+    "dataList[id=862901].options[#1].result[#0]": {
+      "pl": "Przykładasz maskę smutku do twarzy.\\n\\nPresja, opasująca wszystko dokoła, stopniowo cichnie.\\n\\nGrzesznicy cicho wkraczają do sali bankietowej spokojnym krokiem.\\n\\nDo tronu, który nigdy nie mógł być schronieniem.\\n\\nNiech ta walka przyniesie ulotną chwilę pociechy samotnemu królowi, który panować będzie wiecznie, panować bez towarzystwa.\\n\\nTak Grzesznicy, w wyrazach uroczystego smutku, otwierają wstęp do tego wspaniałego bankietu.",
+      "kr_sha256": "9c72b87fc53b9b9102613db9e034f71fe8064a81c758af7b3237b9398e2f739c",
+      "en_sha256": "a5b612ccaf4c29d1b370fdffdd5a7f0f9ba2c35006ee997936e56f5df1aa13ac",
+      "origin": "ai"
+    },
+    "dataList[id=862901].options[#2].message": {
+      "pl": "Zakładamy maskę gniewu.",
+      "kr_sha256": "80744b7bfc48146c29f60f917b11eeee0eb025c41408915645f4c4b660890eda",
+      "en_sha256": "cc39b6cca6ab4408ecaa0e2272155eaa75d3e98e16570b80bbb3a55f53db420b",
+      "origin": "ai"
+    },
+    "dataList[id=862901].options[#2].messageDesc": {
+      "pl": "Wybierz, by zadać większe obrażenia, uzdrowić Poczytalność wszystkich oraz Uroczystą Gościnę na to Spotkanie.",
+      "kr_sha256": "df7d5a96e6e59b800eaa5b57d9d07ced1047f686897a4292f5395cc5d5c0a054",
+      "en_sha256": "df9a959ed0e8b5519d771cf4674c884cbbe387e9f2bf06077c5f1df75d0bca24",
+      "origin": "ai"
+    },
+    "dataList[id=862901].options[#2].result[#0]": {
+      "pl": "Przykładasz maskę gniewu do twarzy.\\n\\nCiało lżejsze niż zwykle, a pięści zaciskają się z większą niż zwykle mocą.\\n\\nGrzesznicy sprintem rwą się ku tronowi.\\n\\nDo tronu, który nigdy nie mógł być schronieniem.\\n\\nNiech ta walka rozpali płomienie radości boju dla samotnego króla, który panować będzie wiecznie, panować bez towarzystwa.\\n\\nTak Grzesznicy, w wyrazach bitwy, otwierają wstęp do tego wspaniałego bankietu.",
+      "kr_sha256": "1662cfdd642f4ed74bfb2a9dd4f146e3a93cecdcb078aab73280e8cd30f51655",
+      "en_sha256": "753e0c3e42b28f0898817f4ab7a9b779400db52a96646a94e4046471513ef342",
+      "origin": "ai"
+    },
+    "dataList[id=862902].desc": {
+      "pl": "Gdy nastroje bankietu dojrzewają.\\n\\nKról Skuty Więzami daje znak, by walka na chwilę uległa pauzie.\\n\\nTa ilość luzu wystarczy, by zdjąć maski rozbite albo uszkodzone i wrócić w nowych.\\n\\nJaką nową twarz przyobleczemy na audiencję u króla?",
+      "kr_sha256": "304701389f8e35444d67ff043ed7dcaafc5175cf4151faa1fe68a00a5cecdab8",
+      "en_sha256": "7cc626cae29536ae29886a59e60e114ff31de20bee66a1836734f820c40552d7",
+      "origin": "ai"
+    },
+    "dataList[id=862902].options[#0].message": {
+      "pl": "Zakładamy maskę radości.",
+      "kr_sha256": "19eb437163caaf0a865bab71d856ed4c0d22ea8af78b8c92ac910cb45ba83d69",
+      "en_sha256": "e2312b3b1dcbe78e86e23a202a85674f54509a2a84ab60a0c53c3a2d74fc6836",
+      "origin": "ai"
+    },
+    "dataList[id=862902].options[#0].messageDesc": {
+      "pl": "Wybierz, by uleczyć Poczytalność wszystkich sojuszników.",
+      "kr_sha256": "8c1b945a5e82f980d26571fc7a6721fd64751e23277600056143195a710d51c4",
+      "en_sha256": "d78316a35fbe679258180156913e88469a862a937f9bb9f5247edb95b1c99201",
+      "origin": "ai"
+    },
+    "dataList[id=862902].options[#0].result[#0]": {
+      "pl": "Nosisz maskę radości na twarzy.\\n\\nTwoje myśli stają się orzeźwiającym klarowne.",
+      "kr_sha256": "e122a9ec435f2be986caedf87972f31a44220d8dc668e9741b805fa1fbca6587",
+      "en_sha256": "15e72e17990405e4851caef8b8713c7acee86812d3e9a0f0bc6f3b072ac0da65",
+      "origin": "ai"
+    },
+    "dataList[id=862902].options[#1].message": {
+      "pl": "Zakładamy maskę smutku.",
+      "kr_sha256": "188e9901fba234ec189fb72feba6099de4904c9f74167c5b833ec553713f2fa0",
+      "en_sha256": "1408f6458bc866ee7f8c6afc6698b76b315eb5ae500745e2f410329491794e5b",
+      "origin": "ai"
+    },
+    "dataList[id=862902].options[#1].messageDesc": {
+      "pl": "Wybierz, by zdobyć Zasoby E.G.O.",
+      "kr_sha256": "50a146747be7e8d82366263024538eccb88dc3e73cb2c1f0acc109d7d8721bda",
+      "en_sha256": "501ac71751c9f48d78a1b6cfcfd0befb15e453d2cf333c81d276b6a68ab2b075",
+      "origin": "ai"
+    },
+    "dataList[id=862902].options[#1].result[#0]": {
+      "pl": "Nosisz maskę smutku na twarzy.\\n\\nSerca Grzeszników wchłaniają jej siłę i determinację jak gąbki.",
+      "kr_sha256": "3101bd43acb859aae6acf2cd23101c15fd90e2712e6f8e2025fa66b5be1767a1",
+      "en_sha256": "bdc0d7f168bda8c143952959af5c62c05530ef0ff95fedb7b310343dc9218bf9",
+      "origin": "ai"
+    },
+    "dataList[id=862902].options[#2].message": {
+      "pl": "Zakładamy maskę gniewu.",
+      "kr_sha256": "80744b7bfc48146c29f60f917b11eeee0eb025c41408915645f4c4b660890eda",
+      "en_sha256": "cc39b6cca6ab4408ecaa0e2272155eaa75d3e98e16570b80bbb3a55f53db420b",
+      "origin": "ai"
+    },
+    "dataList[id=862902].options[#2].messageDesc": {
+      "pl": "Wybierz, by zyskać Wzrost Obrażeń na to Spotkanie.",
+      "kr_sha256": "2e2d71a562008aed5416112d701018ea354f7a52c6b1bead3edc017680993970",
+      "en_sha256": "3482f1aa5694d0f8d37293bff0c7fe9ae43e1392197d7a0b98085c1cbcc98523",
+      "origin": "ai"
+    },
+    "dataList[id=862902].options[#2].result[#0]": {
+      "pl": "Nosisz maskę gniewu na twarzy.\\n\\nPasja przymusza dłonie Grzeszników, by gwałtownie zacisnęły swe bronie.",
+      "kr_sha256": "543101536b9bde91ac3f2af85957da9d1a0a79fff0228217d29ce25dc8609ef8",
+      "en_sha256": "d6b94173f20d1894aedeb6dc49dcfaacc8023672a372a894d7e00be56cb0e853",
+      "origin": "ai"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+get|Mm... Are you here to get your boat fixed up? We'll take good care of it.
+lobby_morning|The shop isn't open yet... Oh, I'll get you a chair so you can sit and rest while you wait.
+lobby_noon|Mmgh... I wanna eat something else for once... We've made all kinds of dishes out of those trash crabs—steamed, stewed, roasted, souped, you name it... but none of them ever taste any good!
+lobby_night|Ah! Did the flash from the welding rod hurt your eyes? Sorry about that... There's work to be done even after the shop's closed.
+smalltalk1|When I first got up and found myself here, I had no idea what to make of anything... I almost starved to death wandering around.
+smalltalk2|I'm not all too used to handling machinery...but I've got to practice hard if I want to get back to where I used to live. And who knows, this experience might be pretty handy in the future.
+smalltalk3|I'm used to it now, but U Corp's Singularity was always so fascinating to me... Attaching parts with this thing melds them together, as though they were made this way from the start.
+smalltalk4|This weapon too, was made from mechanical knowledge and welding skills I learned here. It doesn't look very sophisticated, but... Not bad, right?
+smalltalk5|We could come this far thanks to all the help from people in other boat shops here. ...They're no longer around, though.
+neglect|Hmm... I should read more books on maintenance in the meantime.
+formation|The gears are in motion.
+battleentry|Häää? What's wrong with the power output...?
+battle_select|Need something repaired?
+battle_endcommand|Stabilizing output... There!
+battle_break|Ngh…
+battle_enemy_break|Good going...!
+battle_kill|Phew, took care of that one.
+battle_dead|No... They're... waiting... for me.
+choice_success_p|That was the right answer!
+choice_fail_n|This... wasn't quite it.
+battle_clear|I should go back and deal with the remaining work.
+battle_clear_ex|That was clean, wasn't it? I'm pretty proud of it if I do say so myself. Huh, my weapon's going... Wha, what's wrong with it?
+battle_defeat|Noo... I didn't think it'd go this way... What was I missing...
+gacksung|The upgrade certainly improved the output... but it kinda feels redundant if all I'm doing with it is catching more crabs.

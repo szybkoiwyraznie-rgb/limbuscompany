@@ -1,0 +1,24 @@
+get|Haah, keep your distance. I still have loads of crabs to hunt. Plus... you do NOT want crab guts on you.
+lobby_morning|Early bird gets the worm, you know. And the dinner. And the time for drinking.
+lobby_noon|Phew... It's sweltering. Seriously. Wanna know what's more? Come midday, this place gets awful humid and begins to reek of fish. It's infuriating.
+lobby_night|Well, the sun's gone down, and it's about time I went home for the day. And guess what? Today I pop the cork off my secret wine! Hehe.
+smalltalk1|If only the weather was a bit cooler. Ugh...
+smalltalk2|Hey... Be careful with that crab driver. It's got a makeshift mod with scraps, so it could break your bones if you're not careful.
+smalltalk3|Oh, what am I doing? Uh, we have to pull the scraps off the trash crabs first before processing them... That's how we make new stuff with the scrap, run the workshop, and cook us up dinner.
+smalltalk4|Now that I think about it... the big one once crawled all the way up to our workshop. It killed everyone that helped us get started and... just left. I don't harbor any hatred against it, though. The big guy, me, we're both just fighting to survive. ...I don't even know if it's the same one, either.
+smalltalk5|Hmph~ Quit being a teetotaler and join us sometimes, huh?
+neglect|Whew... it's so hot out here...
+formation|Grab your tools, everyone.
+battleentry|Ready to dive.
+battle_select|What's up?
+battle_endcommand|I'll harpoon and crack you open.
+battle_break|Oww...
+battle_enemy_break|How's that? Painful, I'm sure.
+battle_kill|Crushed it.
+battle_dead|Ah... Haa... Is this... the end?
+choice_success_p|Nice, I did it!
+choice_fail_n|Man, I'm not sure about this...
+battle_clear|Come on, let's go home 'n clean and rest up.
+battle_clear_ex|Hmm... This'll be pretty lucrative. How about we barbecue some land animal for once?
+battle_defeat|Sigh... Now I gotta pay the penalty fees, don't I?
+gacksung|Hup... I made a few modifications to the crab driver. I might try using this one to get the big guy.

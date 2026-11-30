@@ -1,0 +1,24 @@
+get|Ah! Hey, our client buddy, pal... Any chance I could borrow a light?
+lobby_morning|Whew, you're an early riser. Don't stray too far, eh? Make it a little easier for your bodyguard to tag along.
+lobby_noon|'Scuse me, client fella? Can we at least get something to eat? I can't fight on an empty stomach...
+lobby_night|It gets dark at night, so let's watch our steps... If anything happens, just stick to my side. Got it?
+smalltalk1|I don't look very vigilant? Come on, you should know that the best bodyguards are the least obvious ones.
+smalltalk2|Oh, the glove? Heh, don't want to show all my cards just yet, wouldn't you agree?
+smalltalk3|Let's take a smoke break here before moving on. Damn, aren't I lucky to have a client who smokes? Gives me time for a cig.
+smalltalk4|Heh~ Right, right. Stick close!
+smalltalk5|What'd I say? Thought they'd send some greenhorn to protect you? I'm not in Section 4 for nothing, yeah?
+neglect|Hmm hmm, time for a smoke break... Oh, right. I'm out of lighter fluid...
+formation|Uh huh. On my way.
+battleentry|Puff... Slow down, will ya?
+battle_select|Yeah, what's up?
+battle_endcommand|Get behind me!
+battle_break|Ugh...
+battle_enemy_break|Oof, did it hurt that much?
+battle_kill|Threat neutralized!
+battle_dead|Haah... Sorry about that... Client fella...
+choice_success_p|How do you like that?
+choice_fail_n|Darn... Well, things don't always work out, I guess.
+battle_clear|Contract fulfilled. See? It wasn't anything to worry about.
+battle_clear_ex|The best defense is always offense... Ha, ever heard of offensive shield-use?
+battle_defeat|Tsk... Mission failed, damn... Looks like I'll be forced to quit smoking for a while.
+gacksung|My time to shine, huh? Let me be your shield!

@@ -1,0 +1,24 @@
+get|Wow~ We can just kill people left and right and get praised in this Office?
+lobby_morning|It's been a while since I had breakfast without trembling in the cold~ I'm used to eating in the streets.
+lobby_noon|My my~ I think I gave myself muscle cramps pulling so many people apart yesterday~ I should really stop getting swept up in other people's excitements.
+lobby_night|I love these dark hours of the day. Not only is it good for my line of work, but it's also fun creeping people out in the shadows~ It's the most entertaining time of day, except during the Night in the Backstreets.
+smalltalk1|What a nice guy our representative is, picking up people from killer Syndicates like ours. I never imagined that people like us would be working as Fixers!
+smalltalk2|The Hook Office... Hm. I don't know how long I'll be working here. It's still got a long way to go... But you know how Offices can be. As easy as they are to start, it's just as easy for them to shut down without a warning.
+smalltalk3|I don't think our Office name is very memorable. Even when I introduce myself, it rarely seems to ring a bell in people...?
+smalltalk4|Hm, hm. Don't talk softly like that. It's a little... irritating. Let's not make your death even more painful, hm?
+smalltalk5|This bionic gear from that Workshop is really handy. Apparently it's easier to equip than others, too. And they move just like my very own limbs. Ripping, tearing, decorating... It's got a lot of uses~
+neglect|Mm~ Downtime again. Do they really have that little work to give us?
+formation|Do we have a contract?
+battleentry|How much shall I rip and tear today?
+battle_select|Ah, I wasn't supposed to hang them up like that?
+battle_endcommand|Get over... here!
+battle_break|Uh oh...
+battle_enemy_break|Hmm~ No point dragging on.
+battle_kill|Let's get this over with, okay?
+battle_dead|Oh... they were... predicting my moves...
+choice_success_p|Hm, that was easy. I'm leavin' first!
+choice_fail_n|Give me something I'm good at. Not something like this.
+battle_clear|I didn't enjoy that. They couldn't hold out long enough for me.
+battle_clear_ex|Haah~ I think I'm finally starting to straighten out my life! I should keep saving up money and buy me some better gear.
+battle_defeat|What...? Fixers aren't allowed to just kill people...? So they lied to me...
+gacksung|I agree, I did good work~ Just bring me some more, and I'll show you what I'm really made of. You will, right?

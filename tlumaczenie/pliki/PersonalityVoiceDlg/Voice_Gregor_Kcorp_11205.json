@@ -1,0 +1,268 @@
+{
+  "entries": {
+    "dataList[id=battle_break_11205_1].desc": {
+      "pl": "Przełamanie",
+      "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
+      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
+    },
+    "dataList[id=battle_break_11205_1].dlg": {
+      "pl": "Au... Łatwo, kumplu.",
+      "kr_sha256": "71dad32adf5a454f7f538c9598ccdd7a311a06d6cc3ca4282beaf17c7945f065",
+      "en_sha256": "a138845d8c4c31c15474fe7646fd1b09a70c8f59dfbe0dd0e812980743de723d",
+      "origin": "ai"
+    },
+    "dataList[id=battle_clear_11205_1].desc": {
+      "pl": "Zwycięstwo",
+      "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
+      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_11205_1].dlg": {
+      "pl": "Lepiej wykonać moją część.",
+      "kr_sha256": "b9a08c7b62fbd9a56720af7a5fb2885019d8aba68ce7179aaafb699af7876345",
+      "en_sha256": "c3ce4a6dbed591c3563df04d74c262f88abbe0c314d668173f7728a92f9849b9",
+      "origin": "ai"
+    },
+    "dataList[id=battle_clear_ex_11205_1].desc": {
+      "pl": "Zwycięstwo EX CLEAR",
+      "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
+      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
+    },
+    "dataList[id=battle_clear_ex_11205_1].dlg": {
+      "pl": "Co takiego? Zapłacisz mi premię? Nie zamierzam jej odmówić.",
+      "kr_sha256": "998b1f7b251a376cfd7e7c715b89be3e3875b6f610517975244801952dfdd60d",
+      "en_sha256": "dc18d60c306354952fa91dbba2f8f55724badcc08aa9c9b72a85f7a2f0e971cf",
+      "origin": "ai"
+    },
+    "dataList[id=battle_dead_11205_1].desc": {
+      "pl": "Własna śmierć",
+      "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
+      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_11205_1].dlg": {
+      "pl": "Powinienem był... dać memu ramieniu... ulepszenie samozniszczenia...",
+      "kr_sha256": "f518bf6a0c76987a5d4a14bb2b4cbf161ffa26f1e4ee674979049e9b3d873ac1",
+      "en_sha256": "507a84ed8113bebe41181375c7e5d1e53a8ed85ffff1bb45e91260e4e30e668b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_defeat_11205_1].desc": {
+      "pl": "Porażka",
+      "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
+      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
+    },
+    "dataList[id=battle_defeat_11205_1].dlg": {
+      "pl": "Ah, psia rzecz... Moje ramię uparcie odmawia współpracy z tym smarem... Było odrobinę skrzypiące.",
+      "kr_sha256": "1976c799fc3dc6e2d5ed65d214d02afc7db5f6ec61f44c750d970f33dc902660",
+      "en_sha256": "aa27ac9ef1bab88bad8efc4994a0e7b8eeb10c3f34a5aaefeaa0e38cc52788a8",
+      "origin": "ai"
+    },
+    "dataList[id=battle_endcommand_11205_1].desc": {
+      "pl": "Rozpoczęcie ataku",
+      "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
+      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_11205_1].dlg": {
+      "pl": "Czas przygazować?",
+      "kr_sha256": "09fdfd0dc5df59d969a6ce20aaf24daf847828429ffa9f04b18531212fa401c0",
+      "en_sha256": "884d2156506523f59b16bc6840fd48f376e2fcffe6b07163737d77cb9ba9f6ae",
+      "origin": "ai"
+    },
+    "dataList[id=battle_enemy_break_11205_1].desc": {
+      "pl": "Przełamanie wroga",
+      "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
+      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
+    },
+    "dataList[id=battle_enemy_break_11205_1].dlg": {
+      "pl": "Wykonalne.",
+      "kr_sha256": "aa266443899e1b43c833c5ab12700db687d07689b16205239bd99b4e58b4487a",
+      "en_sha256": "83a48165c5d67434c6d8b79309e9fe73660fb9e4be6214ac0e499934669fde3f",
+      "origin": "ai"
+    },
+    "dataList[id=battle_kill_11205_1].desc": {
+      "pl": "Pokonanie wroga",
+      "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
+      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_11205_1].dlg": {
+      "pl": "Ostrzenie piły wczoraj się opłaciło.",
+      "kr_sha256": "5d7c359c71033fc0cd5fd2be14a0407f2c306a5eba9b8fcd23d188a7601c136a",
+      "en_sha256": "d44af085dd6265695c1f07be64881ba892df6f7fcfef9f2eef49a9a40b0d6e20",
+      "origin": "ai"
+    },
+    "dataList[id=battle_select_11205_1].desc": {
+      "pl": "Wybór w walce",
+      "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
+      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
+    },
+    "dataList[id=battle_select_11205_1].dlg": {
+      "pl": "Co, coś wymaga konserwacji?",
+      "kr_sha256": "a6cf657d744b765b61071c23013e54c31630a524bde92ebe2950d7ce36d5f98d",
+      "en_sha256": "3328b9542766146efd2aae0c97bddc7e98c7e6585f4f257cc8e424f0ab18bbd9",
+      "origin": "ai"
+    },
+    "dataList[id=battleentry_11205_1].desc": {
+      "pl": "Wejście na etap",
+      "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
+      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_11205_1].dlg": {
+      "pl": "No tak. Czy wymieniłem baterie do mojego ramienia?",
+      "kr_sha256": "167cca81bee62d84f10ec758798e6957299baa563fa60624efbaf7e181605411",
+      "en_sha256": "38508540ac430547b2372ac525cb2341f9ffde9291b8972d29599d2b66c9377a",
+      "origin": "ai"
+    },
+    "dataList[id=choice_fail_n_11205_1].desc": {
+      "pl": "Nieudana próba",
+      "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
+      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
+    },
+    "dataList[id=choice_fail_n_11205_1].dlg": {
+      "pl": "Ojej, czemu moje ramię jest dziś aż tak sztywne... Ahem... Kehm, hmm...",
+      "kr_sha256": "0e6ad2f408939e3bf9d47dad5beacf031cf3150606069501517968f95108cc9d",
+      "en_sha256": "e3fec828c95a57b4dec99420991b23c71705f7d38982f7bce2b77850735d847d",
+      "origin": "ai"
+    },
+    "dataList[id=choice_success_p_11205_1].desc": {
+      "pl": "Udana próba",
+      "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
+      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_11205_1].dlg": {
+      "pl": "No, nie należę do tych, co nadymają się z takich rzeczy. Hmmm... Hmhmm~",
+      "kr_sha256": "4b99527d1491874a0502e61fc16043002c0a0d9c7ee8d9c88d8e11b04a63e93a",
+      "en_sha256": "ca1ba5533ab3209c6a818dcc390421a04adc08573a2b16a332a2f5056cfff9aa",
+      "origin": "ai"
+    },
+    "dataList[id=formation_11205_1].desc": {
+      "pl": "Wybór do składu",
+      "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
+      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
+    },
+    "dataList[id=formation_11205_1].dlg": {
+      "pl": "Nie obchodzi mnie gdzie. Po prostu prowadź.",
+      "kr_sha256": "602951dc75e60039ec573d704155c4e850dee7c6d7aec0857d87664df1327ce3",
+      "en_sha256": "5307b7c973beb0e32cc96d0b1b3ed655cbfc12b4885afa0a4d16525f67a09f92",
+      "origin": "ai"
+    },
+    "dataList[id=gacksung_11205_1].desc": {
+      "pl": "Synchronizacja",
+      "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
+      "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_11205_1].dlg": {
+      "pl": "Oh, eee... Nie planowałem zostawać tu długo... Weźmiesz za to odpowiedzialność?",
+      "kr_sha256": "e59594557373fc0208ddb7583199839a206dd975dfbd412c0850fe3c865a5ab6",
+      "en_sha256": "b0a41979047652824dfcddea83bff0fee7e166d05d8fac219e52d18f5f091172",
+      "origin": "ai"
+    },
+    "dataList[id=get_11205_1].desc": {
+      "pl": "Pozyskanie Tożsamości",
+      "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
+      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
+    },
+    "dataList[id=get_11205_1].dlg": {
+      "pl": "Tak, hej tam, miło cię poznać... Masz śrubę w zapasie?",
+      "kr_sha256": "3f5fffeb218d037139b5796b52a8567a0d07912b458f9519dcfdac21a5089217",
+      "en_sha256": "001d8e024082139fe3d3f1d4bf6a2f81c3f0a4414e6099f500c64f3ac81c9b42",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_morning_11205_1].desc": {
+      "pl": "Poranne powitanie",
+      "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
+      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_11205_1].dlg": {
+      "pl": "Zobaczmy~ Dwie roboty na ten poranek, trzy po południu... Yup, zdaje się, że mogę sobie pozwolić na jedną przerwę na kawę.",
+      "kr_sha256": "20ca265840ec51feb62a5385f66de1efdc8f46b992032019ba2e470117a20b66",
+      "en_sha256": "719a63da4c0d58f2bbfe3ecdc4b91ec73beca67ddd5d07c006500e25dd3e7297",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_night_11205_1].desc": {
+      "pl": "Wieczorne powitanie",
+      "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
+      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
+    },
+    "dataList[id=lobby_night_11205_1].dlg": {
+      "pl": "Nocny krajobraz Gniazda zawsze fascynuje. Szkoda, że żadne z tamtych świateł nie są moje.",
+      "kr_sha256": "03923c71b82ac4b5edd196f42a64e1f3692b9355715cb0266492251f2b8610db",
+      "en_sha256": "bba1f0ab113bd63fe4e51cace389069a42dc79fdfc7cf2ff7a03c155a924db8b",
+      "origin": "ai"
+    },
+    "dataList[id=lobby_noon_11205_1].desc": {
+      "pl": "Popołudniowe powitanie",
+      "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
+      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_11205_1].dlg": {
+      "pl": "Widziałeś moją szefową tutej? Przegrała przed chwilą zakład ze stawką placek curry z pieprzem chili i sałatą, i jeszcze nie wróciła.",
+      "kr_sha256": "00986e8ff195406291903b0b98e8d5b9efe68a2c4098ac0d048d08e8a253d930",
+      "en_sha256": "3e265612a9c87d3633af650ed4bc4bae1a6a0cef4b57da560a03374f3c5e1be1",
+      "origin": "ai"
+    },
+    "dataList[id=neglect_11205_1].desc": {
+      "pl": "Bezczynność",
+      "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
+      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
+    },
+    "dataList[id=neglect_11205_1].dlg": {
+      "pl": "Nie zostawiaj mnie samego, kolego. Mogę się dość łatwo poczuć samotny.",
+      "kr_sha256": "ae2bb49b7a424eaddd392c8b4bbdc9e5731e6c07b573e647765b3a9bbe2e9af7",
+      "en_sha256": "9dc9878185820264315a00a0ee0fbbee1a675c99e4eef73907ca95644c3e439c",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_11205_1].desc": {
+      "pl": "Rozmowa 1",
+      "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
+      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_11205_1].dlg": {
+      "pl": "Hej, to tykanie twego zegara robi mnie nerwowym, możesz pozwolić mi popalić choćby w spokoju...",
+      "kr_sha256": "d8e1052ac5fde4216aa47e2f4d4ce27101fe72a8f173d862d16fe415f0bd01bf",
+      "en_sha256": "8dbb2a2029ef1c17858811006d7260c6a9cd30b439df14db72a17727e019e7bd",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_11205_2].desc": {
+      "pl": "Rozmowa 2",
+      "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
+      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
+    },
+    "dataList[id=smalltalk_11205_2].dlg": {
+      "pl": "Płatności na czas to wszystko, o co proszę. Jeśli jesteś w ścisku, nie będę miał nic przeciwko użytecznym złomom.",
+      "kr_sha256": "0599c8508c100ee4bc56332bbdbf63491b42b6bf976bf6b6ae4ce2267941de60",
+      "en_sha256": "4d1268f23f43436e55805e87eee079f66faf8d003d9b41b026a0af2c268d9898",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_11205_3].desc": {
+      "pl": "Rozmowa 3",
+      "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
+      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_11205_3].dlg": {
+      "pl": "Czekaj minute, co jest nie tak z... Hę? Oh... Jestem okej. Ta rzecz po prostu czasem kapituluje... Hm? Czemu stoisz aż tak daleko?",
+      "kr_sha256": "507b050faf0b1cef274f187bc10f4ca65a30ff0d2d3fa539e45fb2bad0e0d50b",
+      "en_sha256": "929890e1f841153158510c809639f27a2d8e4fd0c1cd31079c9ac7484e0b1d0f",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_11205_4].desc": {
+      "pl": "Rozmowa po synchronizacji 1",
+      "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
+      "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
+    },
+    "dataList[id=smalltalk_11205_4].dlg": {
+      "pl": "No, tak, wymieniam to ramię, kiedy trzeba. Kiedyś miałem jedno do rozpalania ognia, ale byłem niedbały i spaliłem nim swoją brodę.",
+      "kr_sha256": "d6dc9fd783b4c3ad44eeddb3bc19dcca12c6fb46c0f2d002714e57671c805f82",
+      "en_sha256": "adc584fbf95a4a037c251584ea24fe81603572a3f408a0f5c24cfcc58ff464d7",
+      "origin": "ai"
+    },
+    "dataList[id=smalltalk_11205_5].desc": {
+      "pl": "Rozmowa po synchronizacji 2",
+      "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
+      "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_11205_5].dlg": {
+      "pl": "No powiedz, ty i ja rozumiemy się całkiem dobrze, nie uważasz? Jeśli masz dla mnie interes, gdy to zlecenie się skończy, powiedz mojej szefowej, a tam będę.",
+      "kr_sha256": "a81d5830f27ccb68734fb0d9cc74a01ad8354987a1362b6d6a3d7babdf91f218",
+      "en_sha256": "33b6c81dfa5e8a04e78189d1377a8370003ddf80bc1c9aa01c7fa87f6915c96e",
+      "origin": "ai"
+    }
+  }
+}

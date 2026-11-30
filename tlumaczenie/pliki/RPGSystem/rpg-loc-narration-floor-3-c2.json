@@ -1,0 +1,46 @@
+{
+  "entries": {
+    "dataList[key=NAR_3F_HighDomestic_1].texts[#0].text": {
+      "pl": "<color=#cf0000>Pożądaj. A według miary twojego pożądania, konsumuj wszystko.</color>",
+      "kr_sha256": "9dd6b1d453f6ae59dea99ec09ffbe3e9361f907f32e596dd402a4dceff812314",
+      "en_sha256": "fec9afe791b2c4afc820da6f84a7adab1e5720a92070e50715a5b144e384c594",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_3F_HighDomestic_2].texts[#0].text": {
+      "pl": "<color=#cf0000>Oblecz się w wszystko. Pożeraj bez powściągnięcia.</color>",
+      "kr_sha256": "6072985999799fed80f58480c55dc88f7dd198a5cc9ae8e3e4831e4b0a48c677",
+      "en_sha256": "98263a8e5a14f80914269b5a9cb8ac6624d795245406804319ee8f8c16feba3d",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_3F_HighDomestic_3].texts[#0].text": {
+      "pl": "<color=#cf0000>Desideruj. A według miary twojej desideracji, wyczerpuj wszystko.</color>",
+      "kr_sha256": "849305f71e4375ac6a19781c712797865ff1a3078c913d4ce3e9c908befa426e",
+      "en_sha256": "c5046a55a8de674768cb90ea1e900e622dbe81cacd8bdf783bb0ed15944b68f1",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_3F_HighDomestic_4].texts[#0].text": {
+      "pl": "<color=#cf0000>Pożądanie. Wtedy zostanie ono przywdziane.</color>",
+      "kr_sha256": "088f85777de87c95913f04019310c8c3738cce3baa4b17a3b4381d1a7990c223",
+      "en_sha256": "c06f5b3ae44d3633c0ed93c2add43accc709be42ec29b5bf8e47b8173d312792",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_3F_Le_Noir_1].texts[#0].text": {
+      "pl": "<color=#7d7d7d>Choć możesz nasycić siebie, nie będziesz. Choć możesz hołdować, będziesz się wstrzymywał.</color>",
+      "kr_sha256": "5f288650f06935d436e339e79f96feeaabb275cdcafe657d361d0bb89c30d778",
+      "en_sha256": "48236751193d98b3ea70c7eb6b29a0d38f73700452fffb34536cef18b809ce70",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_3F_Le_Noir_2].texts[#0].text": {
+      "pl": "<color=#7d7d7d>Powstrzymywał będziesz się od nadmiaru. Przestrzegał będziesz przykazań porządku.</color>",
+      "kr_sha256": "856032d150aa7adfaadc8b2f3c95831df533fa883ec85e3f1281fd9bb003817c",
+      "en_sha256": "ab307cd69ce5b5e552f55d9ea14be5342ac36122631d9fbf65b56161e8b7f5f7",
+      "origin": "ai"
+    },
+    "dataList[key=NAR_3F_Le_Noir_3].texts[#0].text": {
+      "pl": "<color=#7d7d7d>Nie będziesz się sprzeciwiał regułom. Każda chwila twego cierpienia jest wyryta i pamiętana przez samo Sisyphe.</color>",
+      "kr_sha256": "ba7438285d72af75e7caed3bf953817bf063c41a5477471119c119ab9cdc8569",
+      "en_sha256": "1d49e57210d7c59ba67080c99509b990e20a8648d953b7833db592bf367b8560",
+      "origin": "ai"
+    }
+  }
+}

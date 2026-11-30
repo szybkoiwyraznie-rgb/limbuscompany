@@ -1,0 +1,70 @@
+{
+  "entries": {
+    "dataList[id=9SV-EGO-01].dlg": {
+      "pl": "No dalej, Stubbles... Otrząśnij się!",
+      "kr_sha256": "f24f3340fdfb021e8691c75940f2f8f7b34951561048dcfd4c883aa3e2ea41da",
+      "en_sha256": "9e3f7b63aa711146c884b37d56c9cad57a24eaf3cf3a699d6990e6c02b079469",
+      "origin": "ai"
+    },
+    "dataList[id=9SV-EGO-02].dlg": {
+      "pl": "Pozostań na chwilę zamarznięty, Greg!",
+      "kr_sha256": "6930190ec85637ba0b924d0369a9183e482a808626c41925682f41deb9acd5f8",
+      "en_sha256": "2c055dc567c9ada158c1255dcbc80385253c6f3613882b36d7ef3fe60022f750",
+      "origin": "ai"
+    },
+    "dataList[id=9SV-EGO-04].dlg": {
+      "pl": "Faust... stworzy okazję.",
+      "kr_sha256": "cc63f50244f87fce12ca7934dadec113494b27bb93dfdc47f423b6d02c4eb507",
+      "en_sha256": "670d30992b3d9ad62c18ec554c518d17736c478a2896e3fe2eecb0c8341055fe",
+      "origin": "ai"
+    },
+    "dataList[id=9SV-EGO-05].dlg": {
+      "pl": "Sinclair... pozostawiam resztę tobie...!",
+      "kr_sha256": "0b9e14603d92e94a2a851c6643b8540646307782709f98d938aa520df888ad5f",
+      "en_sha256": "ec188d3717a7d3bfb7eddd846a31ba141deb8ddf448817fc71062e42fe3225f3",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_201011_1].dlg": {
+      "pl": "Odroczyć to chcę, tę mgnienie okazji...!",
+      "kr_sha256": "d073fb1a25713ef89a34f6f77295e2b3dd02ace02a8f730343ef3398ec889aa7",
+      "en_sha256": "0f3c04490a67e803299c18cdac70f093d5f0364b4c864a2d237ef0abb9dc01a9",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_203011_1].dlg": {
+      "pl": "Oto nasza szansa, by giermkiem służyć Fixerowi Koloru!\\nRuszajmy, Rocinante!!",
+      "kr_sha256": "c9f7a8947bc0698408d17a2e0d89becc54e5857276aa77988895ce0407193db6",
+      "en_sha256": "e55830860299d67b00f8dd860bd6863b8e05f2f78ae6b5288e56c318f73a766a",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_203011_2].dlg": {
+      "pl": "Oto nasza szansa, by giermkiem służyć Fixerowi Koloru!\\nRuszajmy, Rocinante!!",
+      "kr_sha256": "c9f7a8947bc0698408d17a2e0d89becc54e5857276aa77988895ce0407193db6",
+      "en_sha256": "e55830860299d67b00f8dd860bd6863b8e05f2f78ae6b5288e56c318f73a766a",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_205011_1].dlg": {
+      "pl": "Związałem wroga, Kierowniku. Ten manewr,\\nchoć na krótko, obniży ich skuteczność bojową.",
+      "kr_sha256": "e9f9f741dee99e6261d6707603f7e7c43ef508d4dadcbe5aa999e12fe5a9f4a8",
+      "en_sha256": "960f645fa73faac815458eda20adb102437e4d85ba5cf52d3afea63c449181bb",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_206011_1].dlg": {
+      "pl": "Płynąca rzeka zmyje nawet ognie piekieł.",
+      "kr_sha256": "633e9dc7549e6f1155597fbcd9e47bd7648b87ad7b272b2cca2c033ae3c5efdd",
+      "en_sha256": "36b3452b73832143e875d597303280a9722d50c1d739a9b20db9338e31cfeefb",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_206011_2].dlg": {
+      "pl": "Płynąca rzeka zmyje nawet ognie piekieł.",
+      "kr_sha256": "633e9dc7549e6f1155597fbcd9e47bd7648b87ad7b272b2cca2c033ae3c5efdd",
+      "en_sha256": "36b3452b73832143e875d597303280a9722d50c1d739a9b20db9338e31cfeefb",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_211011_1].dlg": {
+      "pl": "Tutaj temu położę kres, Wykonawczy Kierowniku.\\nStrzał z bliska!",
+      "kr_sha256": "c9379ea361937eceb14ef5e702a73644ef7df3642fe7b65c6ba7ca278d45a550",
+      "en_sha256": "c4aa1f3ae513eb913092ee52cdaef3b86f37db30f1770b87076d8eb15c3d1ecc",
+      "origin": "ai"
+    }
+  }
+}

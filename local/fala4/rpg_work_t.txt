@@ -1,0 +1,413 @@
+15191 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>... Aren't you a busy bee?</color>
+####
+15192 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The voice snaps me back to reality, and I realize I've been greedily pawing at the inside of the cash drawer.
+####
+15193 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>If you're that strapped for eyeballs... Why don't you go help the Mannequins exit the stage?</color>
+####
+15194 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Shuddering at the subtle contempt in her voice, I slam the cash register shut and quickly leave the scene.
+####
+15195 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Am I just blindly rummaging through these in hopes of finding a stroke of luck...?
+####
+15196 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Cloth straps wrapped around the figure make a faint straining noise.
+####
+15197 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The description calls this a "formal suit", but it looks more like a straitjacket.
+####
+15198 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Something's watching from the dark hollows of its eye sockets...
+####
+15199 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Is it in fashion to cover the face like that...?
+####
+15200 | RPGSystem/rpg-loc-dialogue-floor-3.json
+This outfit is called [La Première Superposition].
+Unlike the other articles of clothing here, this one has just one dangly bit on its arm. It's cheaper, too. It must be a more "affordable" version of the Signature collection on display.
+####
+15201 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Something's breathing from behind the fabric...
+####
+15202 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... Looks like the outfit is pricier and rarer than it looks.
+####
+15203 | RPGSystem/rpg-loc-dialogue-floor-3.json
+On display are bizarrely normal-looking pairs of glasses and sunglasses that look distinctly out of place. Some of these look like Gregor's glasses.
+####
+15204 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Staring at it for too long is somehow exhausting.
+####
+15205 | RPGSystem/rpg-loc-dialogue-floor-3.json
+It says [Origami CollectioN° 92, 2 of 5. Someone's fall sublimated into superpositioned time.]
+####
+15206 | RPGSystem/rpg-loc-dialogue-floor-3.json
+A communication switchboard, as described by Outis.
+####
+15207 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Looks similar to the fleshy outfits from the first floor. Probably made from the same material, too... But something about these designs feels more refined, so to speak.
+####
+15208 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... Despite having seen plenty of things reminiscent of this installation, gory art remains just as incomprehensible.
+####
+15209 | RPGSystem/rpg-loc-dialogue-floor-3.json
+I fail to see why anyone would put something like this on display and call it art.
+####
+15210 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Though I cannot say what that woman, with her fixation on such bizarre aesthetics, might have thought of it...
+####
+15211 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Hmm... you're right. If Ryōshū were here, she'd...>
+####
+15212 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Ryōshū... I think she'd call this D.R.A.B.
+####
+15213 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Drab? Oh... D.R.A.B. Acronym, huh?>
+####
+15214 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Yup. "Dull. Repetitive. Artless. Boring." ... That's probably how she'd see all of this.
+####
+15215 | RPGSystem/rpg-loc-dialogue-floor-3.json
+This is more than mere interpretation... You might as well be forming a genuine psychic link with her.
+####
+15216 | RPGSystem/rpg-loc-dialogue-floor-3.json
+It occurred to me that Sinclair's progress was becoming more frightening by the day.
+####
+15217 | RPGSystem/rpg-loc-dialogue-floor-3.json
+A T-shirt dyed in a unique pattern. Judging by the price tag, it seems cheaper than most of the other clothing.
+####
+15218 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>Still haven't figured out jokes, have you?</color>
+####
+15219 | RPGSystem/rpg-loc-dialogue-floor-3.json
+..."Field requisitioned" some eyeballs.
+####
+15220 | RPGSystem/rpg-loc-dialogue-floor-3.json
+There are no criminal designations or legal framework for punishment for such behavior in the Grand Magasin, Manager.
+####
+15221 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>*scoff* You're no fun. Why would you tell them that?</color>
+####
+15222 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>Take it. It doesn't belong to anyone, anyway.</color>
+####
+15223 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>And you...</color>
+####
+15224 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Uh... Are you sure?>
+####
+15225 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Apparel with striking use of wrinkled skin as its material. The price tag simply says "Sarcopenic Weight".
+####
+15226 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The label calls it [Seasonal Apparel], but it's unclear which season they could possibly be for...
+####
+15227 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The snip-snip of the scissors have gone silent.
+####
+15228 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Lumps of dough gummed together into a bigger lump. Not sure if it's an objet to be admired in itself, or a stand for one.
+####
+15229 | RPGSystem/rpg-loc-dialogue-floor-3.json
+A plush couch to rest one's weary feet and, possibly, enjoy that installation over there.
+####
+15230 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Reminds me of the things we saw back at the Ring Nursefather's gallery.
+####
+15231 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<I just... I just don't get what's so <i>artistic</i> about these things.>
+####
+15232 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Ah. There's something lying over there, though. Is that part of the... artwork too?
+####
+15233 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<I don't think so. Can you grab that for me, Meursault?>
+####
+15234 | RPGSystem/rpg-loc-dialogue-floor-3.json
+It is within reach. These appear to be eyeballs. I will hold on to it for the time being.
+####
+15235 | RPGSystem/rpg-loc-dialogue-floor-3.json
+["Les Oiseaux" Experimental Collection.]
+The caption below reads that it was inspired by a bird. It is plastered from top to bottom with a thick coating of feathers—where did they even get the feathers?
+####
+15236 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Meeting underway.
+####
+15237 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Like the alterationist said, the scissors were well-sharpened.
+####
+15238 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<i>Snip snip</i>, the tangled strings fall apart with little resistance...
+####
+15239 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Oh?
+####
+15240 | RPGSystem/rpg-loc-dialogue-floor-3.json
+There you are. Thought you were inside of me all along.
+####
+15241 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Here you are. Thought you were outside of me all along.
+####
+15242 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Which means you can adjourn the meeting now, right?
+####
+15243 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Agenda empty. Agenda finally done.
+####
+15244 | RPGSystem/rpg-loc-dialogue-floor-3.json
+I remember now. We were two. We were always two.
+####
+15245 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Important agenda. Very important.
+####
+15246 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Are we one, or are we two?
+####
+15247 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Resolution killed. Vote was one to one. Majority vote needed to pass.
+####
+15248 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Let me cut to the chase... How about we draw that conclusion for you right now?
+####
+15249 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The audience will decide?
+####
+15250 | RPGSystem/rpg-loc-dialogue-floor-3.json
+No such precedent! How?
+####
+15251 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... Like this.
+####
+15252 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Sinclair paused, glancing back at Meursault and me.
+####
+15253 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Outis returned an encouraging nod.
+####
+15254 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Do you think that'll work...?>
+####
+15255 | RPGSystem/rpg-loc-dialogue-floor-3.json
+I will attempt to evade as you command.
+####
+15256 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<... Yeah... my command's the part where I'm not so confident about. But fine, let's try this again.>
+####
+15257 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Whoa. That thing blew up much sooner than I'd expected.>
+####
+15258 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... That wasn't a very pleasant noise.
+####
+15259 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Are you unhurt, Executive Manager?
+####
+15260 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<I'm a bit rattled by the noise, but... otherwise unhurt.>
+####
+15261 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Meursault, on the other hand... got his head exploded.>
+####
+15262 | RPGSystem/rpg-loc-dialogue-floor-3.json
+It felt as though something were slowly filling and inflating my head.
+####
+15263 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Hearing Meursault's placid description of that horrible death, Sinclair scratched the back of his head and awkwardly chimed in.
+####
+15264 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Ah... I'm glad I didn't have to go through that. Thanks for telling me to plug my ears, Miss Outis.
+####
+15265 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<That's good. Then... Let's take five and head out again.>
+####
+15266 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Huh? What's happening? Who's hitting me?
+####
+15267 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Ooh... Voice, help me... Was becoming blinded and nailed not enough? Must I now be killed by the hands of an assailant who refuses me even the courtesy of telling me what I'm dying for?
+####
+15268 | RPGSystem/rpg-loc-dialogue-floor-3.json
+It remains silent, enveloped under a cocoon of numerous hands.
+####
+15269 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Ah... You've returned. We've been waiting for you.
+####
+15270 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Well... our goals seem to align anyway. We need those Luxury clothes from the second floor to be admitted to the fifth floor.>
+####
+15271 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Our goals align.
+####
+15272 | RPGSystem/rpg-loc-dialogue-floor-3.json
+*sigh* Much obliged.
+####
+15273 | RPGSystem/rpg-loc-dialogue-floor-3.json
+We're not entirely unfamiliar with the Golden Fabric—we've even used it for some of our works, though we had to commission the Alterationist for it.
+####
+15274 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The tricky part's going to be the Golden Skein, though... I have no idea where that's sourced from.
+####
+15275 | RPGSystem/rpg-loc-dialogue-floor-3.json
+According to the recipe on the note... we might be able to get it from some kind of cocoon.
+####
+15276 | RPGSystem/rpg-loc-dialogue-floor-3.json
+That means you're going to need the Golden Cocoon to obtain the Golden Skein. Flannel, where do people usually come by the cocoons?
+####
+15277 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The cocoon can be found on B1... Huh. The basement floors?
+####
+15278 | RPGSystem/rpg-loc-dialogue-floor-3.json
+B1F...! I see, this journey will bring you to the subterranean floors. Then I presume you will be dealing with B2's Floor Manager as well... which answers the question concerning how the Golden Skein is to be spun.
+####
+15279 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Uh... Is it dangerous down there?
+####
+15280 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Did you relay our message to the Noirs on the fourth floor?
+####
+15281 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Not dangerous per se, but... certainly <i>unique</i> in its atmosphere.
+####
+15282 | RPGSystem/rpg-loc-dialogue-floor-3.json
+We have been down there a few times before, yes. But only to lay an early claim to the raw fibers... That place is, hm, you see, quite <i>primal</i>.
+####
+15283 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Anyway, I suggest you explore B2 once you acquire the cocoon. B2's Floor Manager is a long-time collaborator of the Noirs, so I'm sure it'll all go smoothly as long as you bring the Authenticity Certificate with you.
+####
+15284 | RPGSystem/rpg-loc-dialogue-floor-3.json
+As for the "Nail"... A long piece of bone should do, but... which one? We'll have to think about it.
+####
+15285 | RPGSystem/rpg-loc-dialogue-floor-3.json
+I say it's about time we made use of that revolting Rouge on the other end of this floor. I've always thought her spinal cord would come in useful as a long nail.
+####
+15286 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Neither is in our possession, nor have we seen anything like it before.
+####
+15287 | RPGSystem/rpg-loc-dialogue-floor-3.json
+It's going to be a very roundabout journey, with all the pieces scattered throughout the floors.
+####
+15288 | RPGSystem/rpg-loc-dialogue-floor-3.json
+And of course, we will be sure to compensate you handsomely with eyeballs.
+####
+15289 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Can you also ask them, once we're done carrying out their tasks, if they'll let us have some clothes from the second floor so we can get onto the fifth?>
+####
+15290 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The Executive Manager would like to ask the two of you if this collaboration would secure us access to the fifth floor.
+####
+15291 | RPGSystem/rpg-loc-dialogue-floor-3.json
+We did.
+####
+15292 | RPGSystem/rpg-loc-dialogue-floor-3.json
+I can't guarantee that, unfortunately, but... I promise that you will have Le Noir's eternal gratitude.
+####
+15293 | RPGSystem/rpg-loc-dialogue-floor-3.json
+It is not within my authority to grant you anything of the like, but I can write you another Authenticity Certificate for this collaboration, at the very least.
+####
+15294 | RPGSystem/rpg-loc-dialogue-floor-3.json
+I'll be sure to pull all the strings I have and put in as good a word as I can to the other Noirs.
+####
+15295 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<... Good enough for me. Let's go.>
+####
+15296 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Much appreciated... Did they have anything to say about it?
+####
+15297 | RPGSystem/rpg-loc-dialogue-floor-3.json
+The Noirs on the fourth floor wanted us to deliver this to you.
+####
+15298 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Along with the note, we relayed what we learned from the fourth floor as the two Noirs listened anxiously.
+####
+15299 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Le Rouge, abandoned by their Voice, is conspiring within the Luxury Hall to give life to a new Voice...?
+####
+15300 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... I see... And an implement made of "Nail" and Golden Fabric is needed if we're to have any hope of stopping their vile plan from coming to fruition.
+####
+15301 | RPGSystem/rpg-loc-dialogue-floor-3.json
+If it really is as the noble one on the upper floor says, then our path forward is clear. ... We can claim the Luxury Hall as Le Noir's by tearing apart that new "Voice" of theirs before it is born.
+####
+15302 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... I hate to ask again, but we are in need of your assistance once again, strangers.
+####
+15303 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<And now...we just need the "Nail" to complete this.>
+####
+15304 | RPGSystem/rpg-loc-dialogue-floor-3.json
+According to the Noir employees, the Rouge vendor's... spinal cord... would make a decent long nail.
+####
+15305 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<Hm... Well, let's go check up on her, then.>
+####
+15306 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<... I think her Distortion's getting worse...>
+####
+15307 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<I can hear something from the inside. Muttering...>
+####
+15308 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>Witness the culmination of your choices. Events follow events without rhyme or reason in a vaguely-defined series of additions until, one day, it <i>happens</i>.</color>
+####
+15309 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>This one's been squeezing herself into an ill-fitting outfit.</color>
+####
+15310 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>Or maybe she's only now learned of her exact measurements? Familiarity's a powerful thing... It can acclimatize you to even the most uncomfortable of outfits.</color>
+####
+15311 | RPGSystem/rpg-loc-dialogue-floor-3.json
+<color=#ebcaa2>Remember, ma puce? The ill-fitting green dress I wore to our date. Remember how long I complained?</color>
+####
+15312 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Should probably get this skein to the Alteration Shop as soon as possible.
+####
+15313 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Should probably visit the Rouge vendor.
+####
+15314 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Ripped the spine off the Rouge who'd stopped moving.
+####
+15315 | RPGSystem/rpg-loc-dialogue-floor-3.json
+Ugh... didn't know it was this hard to remove a spine.
+####
+15316 | RPGSystem/rpg-loc-dialogue-floor-3.json
+... So, this is what they meant by "nail"? A spine removed from a corpse?
+####
+15317 | RPGSystem/rpg-loc-dialogue-floor-3.json
+It is <i>defined</i> as a nail.
+####
+15318 | RPGSystem/rpg-loc-dialogue-floor-3.json
+We draped the Golden Fabric around the nail we took from the Rouge.
+####
+15319 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ah... At last, to be graced with the sweet release from the gaol that was the restroom...
+####
+15320 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+"Picked up" a child, thou sayest...?
+####
+15321 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+There was a mutual consent of unspoken nature.
+####
+15322 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<The Rouges requested that we bring them to the fifth floor...>
+####
+15323 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Ooh, a re<i>quest</i>, thou sayest? This be a contract, then! Well met, I am Don Quixote! 'Tis my dream to become the best Fixer there is! And whoever might thou be?!
+####
+15325 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+W-whomst...?
+####
+15326 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Uuh... eeh...
+####
+15328 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+Eh, Manager Esquire? Wouldst thou do the honors of introduction...? I would much like to call this child by a name, though they might not speak their own...
+####
+15330 | RPGSystem/rpg-loc-dialogue-floor-4-b.json
+<H-huh, we never asked their name...>
+####

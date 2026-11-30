@@ -1,0 +1,69 @@
+{
+  "entries": {
+    "dataList[id=DanteNoteDetail_64].desc": {
+      "pl": "- Autobus, którym jeżdżę razem z Grzesznikami. Nasze biuro i zarazem dom. Stąd wszyscy wyruszamy do pracy, tu jemy, śpimy i się kłócimy.\n- Wygląda trochę jak pociąg, a trochę jak autobus, ale wszyscy, jakby to było oczywiste, mówią na niego “autobus”. Zważywszy na nazwę działu, to chyba rzeczywiście autobus.\n- Podobno Mephistophelesa napędza silnik zaprojektowany przez Faust.\nOd silnika biorą się wszystkie funkcje Mephistophelesa. Nie tylko wiezie nas tam, dokąd chcemy dojechać: dzięki mocy silnika możemy też wydobywać Tożsamości z innych światów, a za Tylnymi Drzwiami autobusu czekają miejsca, w których można odpocząć albo nabrać doświadczenia.\n- Mephistopheles może podobno, zależnie od potrzeb, dostawać nowe funkcje i ulepszenia. Ktoś z Grzeszników powiedział chyba na to, że autobus jakby rośnie. (Kto to był?)",
+      "kr_sha256": "4472aacf6177126a6b1ec8b25191f728f4b4a8df750c59a74dc7107f79fb0229",
+      "en_sha256": "f4fdd977181f298988ea480918155bfbfdcb01b0816a6219bebf96fed50107ec"
+    },
+    "dataList[id=DanteNoteDetail_65].desc": {
+      "pl": "- Drzwi w tylnej części Mephistophelesa. Kiedy się je otworzy, wychodzi się na korytarz z drzwiami do pokoi, w których odpoczywają Grzesznicy.\n- Z tego, co mówią Grzesznicy, każdy pokój jest urządzony inaczej. Faust wyjaśniła, że odbijają się w nich pewnie osobiste uczucia i wspomnienia każdego z nich.\n- Drzwi, z których korzystamy, jest mniej niż ludzi, ale zależnie od tego, kto je otwiera, prowadzą w inne miejsce, więc przez jedne drzwi chodzi kilkoro Grzeszników.\n- Na każdych drzwiach napisano też, do czyich pokoi mogą prowadzić.\n- Oprócz pokoi do odpoczynku są też drzwi do innych pomieszczeń.",
+      "kr_sha256": "975aaf4351e4bcc42f158e6caa14a5e51ccfc4d48c29ffab303eaaaacd2b5f38",
+      "en_sha256": "94efaf8f15c41a584adacbb503c520b2622e4457f77d30a16023cc52822936b7"
+    },
+    "dataList[id=DanteNoteDetail_66].desc": {
+      "pl": "- Przez drzwi mojego pokoju można wejść do korytarza prowadzącego do Lochów Lustra i Lochów Wydobywczych.\n- Korytarz za Tylnymi Drzwiami wydaje się dłuższy i obszerniejszy, niż wskazywałyby drzwi, z których możemy korzystać, ale stoi tam tabliczka ostrzegająca, żeby nie iść dalej.\nRaz Heathcliff przeszedł za nią i omal nie doszło do poważnego wypadku. W głębi korytarza chyba czają się niebezpieczne rzeczy albo prowadzi on w niebezpieczne miejsca.\nWciąż pamiętam przerażoną minę Heathcliffa… I to, jak Faust, zupełnie do niej niepodobnie, się spieszyła.\n- Ryōshū nazywa chyba tę ciągnącą się bez końca przestrzeń “Korytarzem”, ale mam wrażenie, że chodzi jej o coś innego niż zwykły korytarz, jaki przychodzi nam na myśl. Co to właściwie jest…?",
+      "kr_sha256": "1f3924934c0d9abb27c1011fe5f19a597882ce951e5655234b7f34714fbfb077",
+      "en_sha256": "3d4353944b3480f186c0002f28d918fb7bb7a55b8e10540b27e60435aa6699cd"
+    },
+    "dataList[id=DanteNoteDetail_67].desc": {
+      "pl": "- Lochy, do których wchodzi się przez Tylne Drzwi.\nKorytarz prowadzący do Lochu Lustra jest z zimnego, ciężkiego metalu i budzi zupełnie inny niepokój niż drewniane drzwi Korytarza, którym chodzimy na co dzień.\n- Na początku były tylko drzwi do jednego Lochu Lustra, a pozostałe stały zamknięte, ale teraz otworzyły się kolejne i można iść w dwa miejsca. Skoro Faust zapowiada, kiedy się otworzą, chyba obowiązują jakieś warunki albo terminy.\n- Po wejściu do Lochu Lustra rozpościera się mgła i przestrzeń, w której ma się wrażenie, że idzie się przez kosmos. To ja decyduję, których Grzeszników zabiorę do którego Lochu Lustra.",
+      "kr_sha256": "c4358827b84ebb2ba8a16dec5e92e700e84a580e387cf55d12b701e384d848ae",
+      "en_sha256": "a619c7338a441479619a1bb9792fa8faa81a272354554c3327d55e6edeb20ab7"
+    },
+    "dataList[id=DanteNoteDetail_68].desc": {
+      "pl": "- Jeden z rodzajów lochów, do których można wejść przez Tylne Drzwi.\n- Za drzwiami po lewej jest wejście do Lochu Wydobywczego biletów doświadczenia, a po prawej do Lochu Wydobywczego nici.\n- Chodzi chyba o to, żeby znów stoczyć walkę z Anomaliami albo wrogami, z którymi już walczyliśmy, i zdobyć surowce potrzebne do rozwoju Grzeszników.\n- Tu też działa moc silnika Mephistophelesa, więc podobno potrzeba Enkefaliny.",
+      "kr_sha256": "3ec72111da30bcf9ef6b525936ef9b9378d0786bf6338de7fdaa85ebbef74915",
+      "en_sha256": "2126f741ba79869a16bb97cec7071909b055e7d29fda22aad54ed9f045d4f7f8"
+    },
+    "dataList[id=DanteNoteDetail_69].desc": {
+      "pl": "- Według Faust lochy dostępne przez Tylne Drzwi są kontrolowane i stabilizowane mocą silnika Mephistophelesa.\n- Ich ostatecznym celem i przeznaczeniem jest chyba rozwój mój i Grzeszników. Może dlatego Faust radziła sumiennie korzystać z lochów za Tylnymi Drzwiami, nawet kosztem Enkefaliny, paliwa silnika.",
+      "kr_sha256": "d42dc8b4fd4c85691b84a377c483378afe41b0f26956a0b94eb5b89e72653327",
+      "en_sha256": "69516c572b96bfb72629d33f44565f9fad7ee1a3afc03df10cf9e66838a7e4c6"
+    },
+    "dataList[id=DanteNoteDetail_70].desc": {
+      "pl": "- Miejsce, do którego można się dostać przez Tylne Drzwi.\n- Gregor mówi, że bardzo przypomina stacje metra w Mieście.\n- Stacja wygląda na starą, jakby minęło wiele czasu, a na torach stoi coś, co wygląda na pociąg.\n- Pociąg kształtem przypomina naszego Mephistophelesa, ale sprawia wrażenie bardziej wysłużonego i zaniedbanego.\n- Gdy wsiadłem sam, ani drgnął, ale kiedy wsiedliśmy ze wszystkimi Grzesznikami, drzwi same się zamknęły i ruszył gdzieś przed siebie.\n- Grzesznicy mówili, że chyba dojechaliśmy do następnej stacji.\n- Z dotychczasowych doświadczeń wynika, że za każdą stacją kryje się inna przestrzeń, a czasem pojawiają się miejsca, które już widzieliśmy.\n- Kiedy wszyscy wysiądziemy na nowej stacji, drzwi pociągu się zamykają. Potem znienacka wyskakują Anomalie albo wrogowie i od razu zaczyna się walka.\n- Po walce zamknięte drzwi pociągu się otwierają. Gdy wszyscy wsiądą, jedziemy do następnej stacji, i tak w kółko, aż do stacji końcowej.",
+      "kr_sha256": "3e5c4da945ee6acaeea72b2e37a55ecd8df4bba7fd23580c47cb51562e90e5cd",
+      "en_sha256": "1cf7cfcd04a5354fa0f75d3a88b5d7d3a1044b314e50b923d98d4f112a76355d"
+    },
+    "dataList[id=DanteNoteDetail_71].desc": {
+      "pl": "- Według Faust to “seria miejsc albo symulacji, które mają podnosić ogólne umiejętności, moje i Grzeszników, podobnie jak Lochy Lustra i Lochy Wydobywcze połączone z Tylnymi Drzwiami”.\nRzeczywiście, skoro wrogowie, których już spotkaliśmy, na przykład Kromer, tak jak w Lochach Lustra tylko walczyli i nic poza tym, przyszło mi do głowy, że to może być symulacja.\n- Nie wiem, czy to symulacja naśladująca rzeczywistość, czy naprawdę trafiamy tam, gdzie żyją Anomalie. Za mało informacji.\n- Kiedy pociąg przejechał całą wyznaczoną trasę, mogliśmy wysiąść na stacji, z której da się wrócić do autobusu.\n- Jeden z Grzeszników wściekał się, po co ta cała katorga, ale ucichł, kiedy zobaczył, jak Faust wyjmuje stos surowców ze skrzyni rzeczy znalezionych przy wyjściu.",
+      "kr_sha256": "ebf018ae8a0af5e331d5e5e759b5aaba11c606d4a4ebfa1c50dad2695d0f7366",
+      "en_sha256": "fea0419820de9bc0db3e8bf8d6dfe0131cdfda81adcfc477413c5fa0857d7fb6"
+    },
+    "dataList[id=DanteNoteDetail_72].desc": {
+      "pl": "- Stacja, na której już byliśmy, ale teraz jest zamknięta.\n- Miejsce skąpane w niebieskawej poświacie.\n- Spotkaliśmy wrogów, z którymi już walczyliśmy, ale też Anomalie, których nie widzieliśmy w żadnej filii.\n- Spotkaliśmy też Anomalie, z którymi mogliśmy wchodzić w interakcje w Lochach Lustra. Według Faust przestrzenie Anomalii, z którymi w Lochach Lustra dało się porozumieć albo coś zrobić, to ich wewnętrzne obrazy, ich światy.\nMoże pociąg dojechał do jednego z tych światów.\n- To może jednak nie symulacja…",
+      "kr_sha256": "91844c47607240ea8846d8d6a2ff57267f6a9328151544c6b35d3973a71053da",
+      "en_sha256": "4564fa0f676dd878558f7f53ba163cc8b2b87af872f9610e3e9316525f16f4ea"
+    },
+    "dataList[id=DanteNoteDetail_73].desc": {
+      "pl": "- W przeciwieństwie do linii 1 stacja jest w zielonkawej poświacie. Pewnie każda linia o innym numerze ma inny kolor.\n- Tym razem też spotkaliśmy Anomalie, które widzieliśmy w Lochach Lustra, ale z którymi jeszcze nie walczyliśmy.\n- Do stacji końcowej dotarliśmy przez dużo mniej stacji niż na linii 1, więc wszyscy wiwatowali, ale kiedy Yi Sang, spojrzawszy na jakiś symbol wyryty na stacji, stwierdził, że to chyba linia okrężna, którą trzeba objechać wiele razy, posypały się narzekania kilku Grzeszników.\n- Przy każdym okrążeniu mijaliśmy te same stacje, ale pojawiały się też nowe.\n- Przy czwartym okrążeniu Heathcliff zaczął wrzeszczeć, jak długo jeszcze mamy krążyć, bo on zaraz padnie trupem. Paru Grzeszników się zaniepokoiło, ale na szczęście uspokoili się, kiedy Yi Sang powiedział, że z oznaczeń wynika chyba, że piąte okrążenie będzie ostatnie.\n- Po piątym okrążeniu w skrzyni rzeczy znalezionych było sporo różnych surowców. Pewnie od linii zależy, jak przebiega jazda, tak jak tym razem.",
+      "kr_sha256": "79fcfc889466adbcadf34f171d08147848afa8e47a430acfba1782c841713fdb",
+      "en_sha256": "3c95b5f631049bc533adf730bffdc1d838e96a56f1193ecbe413c1b4cfbbfcc4"
+    },
+    "dataList[id=DanteNoteDetail_74].desc": {
+      "pl": "- Stowarzyszenie, które gromadzi i bada wiedzę.\n- Jego członkowie zyskują podobno siłę fizyczną dzięki specjalnemu wyposażeniu, za które płacą przyswojoną wiedzą.\n- Im trudniejsza i cenniejsza wiedza, tym większą siłę daje, ale w zamian za tę siłę wiedza chyba wyparowuje.\n- Dzielą się chyba na frakcję walczącą pięściami i frakcję walczącą kluczami. (Co to ma znaczyć?)",
+      "kr_sha256": "bf2c5be44be9c9175ce756ebccb603a775b6dcb2b2c722ccb2ff78820daeaf72",
+      "en_sha256": "ab10f324ca4d986439585c993cb9b07ba656510b781af601214d621a481768f0"
+    },
+    "dataList[id=DanteNoteDetail_75].desc": {
+      "pl": "- Dziwiło mnie, że po całym Gnieździe rozmieszczono drony, które same filmują ludzi umierających albo cierpiących, ale miało to swój powód.\n- Pomagając K Corp. przy jego zleceniu, dowiedziałem się więcej o Gnieździe… i nie wiem, czy powinienem to zapisywać.",
+      "kr_sha256": "06a09f21ecfb6d1d17466aa55157ecc15303842d708b8da4239a76112ba573eb",
+      "en_sha256": "868b682945e24548b081e55cde4296205af0865df792662798b7365a5868b322"
+    },
+    "dataList[id=DanteNoteDetail_76].desc": {
+      "pl": "- To, co poniżej, to raczej informacje, których nie powinienem zapisywać… ale i tak chcę je jakoś utrwalić, więc zapisuję.\n- …Bo może i moja pamięć wyparuje, tylko trochę później.\n- Mówiono nam, że ampułki lecznicze działają tak, że niewiarygodnie małe nanoroboty w jakiś sposób wspomagają leczenie, a są tak drobne, że zebrane razem wyglądają jak zielony płyn.\nTymczasem to wcale nie żadne roboty, tylko po prostu płyn, dokładnie taki, na jaki wygląda.\n- Pociski HP i ampułki regeneracyjne K Corp. to w gruncie rzeczy nie lek w rodzaju maści, jak zwykle sobie wyobrażamy: przywracają człowieka, któremu je podano, do stanu, który on pamięta… to znaczy do stanu, w którym uważa, że nic go nie boli.\n- Założycielka K Corp., Stephanette, dotarła aż do miejsca zwanego Zaperyferiami i przywiozła stamtąd istotę zwaną “Płaczącym Czymś”, z której wyciska się płyn do ampułek leczniczych.\n- Z tego, co zobaczyłem dzięki rezonansowi ze Złotą Gałęzią, ta istota, “Płaczące Coś”, też była kiedyś chyba człowiekiem.\n- Miała chyba życzenie, żeby nikt już nie cierpiał, i to życzenie spełniło się, w takiej czy innej formie. Dlatego teoretycznie da się wyleczyć i zregenerować każdą część ciała, byle został mózg.\n- “Płaczące Coś”, jak sama nazwa wskazuje, płacze, kiedy czuje smutek, a z rozcieńczonych czy przetworzonych łez powstają ampułki, Osobliwość K Corp.\n- Na początku założycielka doprowadzała je do łez, opowiadając mu smutne albo wzruszające historie, ale po jej śmierci, żeby zwiększyć produkcję, zaczęto pokazywać mu sceny przemocy, które szybciej i mocniej wyciskają łzy.\n- Drony filmowały umierających ludzi właśnie po to, żeby “Płaczące Coś” oglądało okrutne, drastyczne sceny.\n- Oglądanie tego samego drugi raz chyba słabo działa, więc trzeba mu ciągle pokazywać nowe okrucieństwa, i podobno sprowadza się nawet takie nagrania z innych Gniazd. Żeby nie zależeć od innych Gniazd i zwiększyć produkcję u siebie, planowano stale dostarczać nagrania za pomocą technologii szyb podobnej do technologii luster, ale nasza z Grzesznikami interwencja chyba to udaremniła.\n- “Płaczące Coś” to w gruncie rzeczy żywa istota, więc może chyba mieć potomstwo. Sądząc po tym, że niejaki Alfonso nazwał to, co widzieliśmy, jego dzieckiem…\n- Nie wiem, jak to się odbywa, ale zgaduję, że zwiększają produkcję dzięki potomstwu “Płaczącego Czegoś”.",
+      "kr_sha256": "ed2b09a0b69e79adbeeecfb535b192939ad1aacec76fc3c777a25eae02db88e5",
+      "en_sha256": "dcfce6c14a4dba8652ddcbb8743eab522628fd4881bcebc6568fdd7b452638f3"
+    }
+  }
+}

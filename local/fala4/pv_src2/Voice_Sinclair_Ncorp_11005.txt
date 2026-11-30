@@ -1,0 +1,24 @@
+get|Everything—I’ll burn it all… and my whole disgusting life, too.
+lobby_morning|So it’s you. Have you slept well? As for me… sleep wouldn’t come.
+lobby_noon|I don’t feel like eating. You should take off your mask and have a nice meal.
+lobby_night|Have you ever been afraid of dreaming? …I wish I were like you.
+smalltalk1|Ever since I realized that my life had been intertwined with disgusting beings, my every memory haunts me as its own nightmare.
+smalltalk2|I burned and scorched them away… I saw them turn to ashes before my eyes, yet they still torment me.
+smalltalk3|…She is right—I must carry out more purification… That will then purify my mind with certainty.
+smalltalk4|I skewered sixteen today. Tomorrow, I will nail and cremate twice as many. Huhu… It gets fun as you keep at it, doesn’t it?
+smalltalk5|The power to cleanse filth with fire… Indeed, it was certainly a good idea to listen to her.
+neglect|…If you have nothing to say, then may I go see her now?
+formation|I’ll wrest them upon stakes.
+battleentry|To purge the grounds with fire, and build anew a clean world.
+battle_select|I’m busy right now.
+battle_endcommand|Unto the fire.
+battle_break|Huch!
+battle_enemy_break|…Good.
+battle_kill|…Go down in flames.
+battle_dead|Was this… not the answer…?
+choice_success_p|That wasn’t troublesome at all.
+choice_fail_n|Tsk, I knew that wouldn’t work.
+battle_clear|I think… I did well enough to be acknowledged by her.
+battle_clear_ex|It’s only natural. Because I… am the chosen one… Isn’t that right?
+battle_defeat|Scheiße, just how did—? Grrmgh…
+gacksung|This doesn’t really feel special. I have… always had talent… as the chosen one.

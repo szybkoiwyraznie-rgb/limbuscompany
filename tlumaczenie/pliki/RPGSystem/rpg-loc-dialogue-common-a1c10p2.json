@@ -1,0 +1,568 @@
+{
+  "entries": {
+    "dataList[key=D1001_B].texts[#0].text": {
+      "pl": "W polu widzenia pojawia się płonąca głowa zegara. Niczym nie różni się od zwykłej, ale... czemu wydaje się osobliwie obca?",
+      "kr_sha256": "9fa8e47eedd8f9794d99427f7f5b424f860d031f75d5eeeddfc9d1fc8ae4303f",
+      "en_sha256": "e334e23dddeb00315dd46b4114060d719f1ba0a313c399297c4f090812095c03",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#0].speaker": {
+      "pl": "Outis",
+      "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
+      "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#0].text": {
+      "pl": "Hm... Ani drgnie.",
+      "kr_sha256": "b355f4b765afc2bc3618faadbc84ae04d986f9b433d32e8a6949cf4dc7b18f45",
+      "en_sha256": "75249bd07a69b8192b8b3a726bed95a2d04e89158e7a2d219acfec08093255a8",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#10].speaker": {
+      "pl": "Heathcliff",
+      "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#11].speaker": {
+      "pl": "Heathcliff",
+      "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#11].text": {
+      "pl": "W porządku, chciałeś tego, Clock.",
+      "kr_sha256": "786206917c0a1c0e038990d0092c37917b383c1cac50b65f3d87e472d5673e01",
+      "en_sha256": "38d714b7ff7a79f95e312a2e54a3806abba38544fd59cabb44909bc241775582",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#12].text": {
+      "pl": "Heathcliff zamachnął się kijem z całych sił, lecz został odrzucony do tyłu, jakby coś go odepchnęło.",
+      "kr_sha256": "cd6e5764695a81740482e0f5e05967a1e3224900ac4bebedebcd1c283676086f",
+      "en_sha256": "1ea466ee59a75b6109733046eda584137fa7ab4bc3763130f08a87403d45d862",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#13].speaker": {
+      "pl": "Outis",
+      "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
+      "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#13].text": {
+      "pl": "Hmm. Zdaje się, że nie da się tego przebić środkami fizycznymi, Kierowniku Wykonawczy.",
+      "kr_sha256": "2230d27f34f3b0887658de6b7afc929f103caa086b0dbb6add4c1dea10457f92",
+      "en_sha256": "b01b852048c9901d65bb3ffe4986b55f11874918879e72acf31a87cc88bc7ed5",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#14].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#14].text": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "56d6f745e008c0e3b5a72e6a9fca9cbc4a7fecc66c1677a2eb2f902e7d38604f",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#1].speaker": {
+      "pl": "Heathcliff",
+      "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#1].text": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#2].speaker": {
+      "pl": "Outis",
+      "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
+      "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#2].text": {
+      "pl": "Nie słyszałeś, co powiedziałem? Drzwi ani drgną.",
+      "kr_sha256": "82666e93697d894d82be8f5bbae146a71d58612a91cd6601ea108e4c2b8be3ce",
+      "en_sha256": "ecd2e678b78bdc6ff16fe8a3eda0574620022e793452abf172db7845a1122396",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#3].speaker": {
+      "pl": "Heathcliff",
+      "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#3].text": {
+      "pl": "*ziew*",
+      "kr_sha256": "0b066d0fa5afe9e8ab2cc5c38602857908aa95e7117862b8d27db964703b3d65",
+      "en_sha256": "64628784a34996ff33b53e9720bcc1a3562a00d40b5e0d110ddf19423ca40f0d",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#4].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#4].text": {
+      "pl": "<Heathcliff... Myślę, że ona mówi do ciebie.>",
+      "kr_sha256": "b09ea0e180e96e8d65db1a991d2e7f34d60395b13c18ae3e6cc2ed9112805070",
+      "en_sha256": "0916ce5e280632d033d3afd035b3d0a48ff27a5714017f39b84a5b5114ae9957",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#5].speaker": {
+      "pl": "Heathcliff",
+      "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#5].text": {
+      "pl": "... Drzwi nie drgną, no. I co mam z tym zrobić?",
+      "kr_sha256": "04b43a546971e2c6154c784e76e9560d866f60e7f1d7b81ff29f472de38b0171",
+      "en_sha256": "d8ca1938d4f0c0282c80de0906b1357052433c62c17016ee7dd2d1c56179864f",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#6].speaker": {
+      "pl": "Outis",
+      "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
+      "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#6].text": {
+      "pl": "Jak absurdalne pytanie. Pojawia się przeszkoda—ty i twój kij kończycie ją bez żadnej myśli o ryzyku czy dostępnej taktyce. Czyż nie taka ma być twoja codzienna doktryna działania?",
+      "kr_sha256": "f2456dbd9b3c8e29069feb4faf69ec22d49752484112de96553ba39194c6eda1",
+      "en_sha256": "41b07295b40b6c730b4cf02cc7eb053eac26cc52f25b3bfac616ecd7f61553d5",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#7].speaker": {
+      "pl": "Outis",
+      "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
+      "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#7].text": {
+      "pl": "Teren poza tymi drzwiami nie został jeszcze skontrolowany, Kierowniku Wykonawczy. Proszę wycofać się na dystans obronny. Heathcliff wybije drzwi i rozpozna przód.",
+      "kr_sha256": "2248a77c9006f16c78b5ebd3c9772aab5ce89dca6514804bbd35c024c237059b",
+      "en_sha256": "ebf6ee3dc1eea1d689a0b6cbcc15f858035428cd7628ffa9fc3db5230e92625b",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#8].speaker": {
+      "pl": "Heathcliff",
+      "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#8].text": {
+      "pl": "Cholera jasna, świetnie ci wychodzi rozkazywanie mi rozbijania drzwi! Jedno spojrzenie i widać, że wydali na to miejsce fortunę... Co, jeśli po roztrzaskaniu ich na kawałki każą nam pokryć rachunek?",
+      "kr_sha256": "eb3863bf3f74f4b27ebe0b8e1b58459434916518d6b7c766911422028e947230",
+      "en_sha256": "9b2d7e908c253354a74764a02efca9c5ba661f409a907783ae58fdfaa3d27dd4",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#9].speaker": {
+      "pl": "Dante",
+      "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
+      "origin": "ai"
+    },
+    "dataList[key=D1003_B].texts[#9].text": {
+      "pl": "<... Wszystko w porządku. Próba nic nie kosztuje. Rozbij to.>",
+      "kr_sha256": "4df9ee9cef753c6275118a46897a2e87347024b0baad579614cfcadfbb4ba81b",
+      "en_sha256": "7f0af9a6ca4edb5f1e90afc3d5410581ee278177cca5caebefd12dd7072784ec",
+      "origin": "ai"
+    },
+    "dataList[key=D1007_B].texts[#0].text": {
+      "pl": "Drzwi toalety są zamknięte. Skoro nie da się ich nawet wyważyć, nie ma powodu się nimi zaprzątać.",
+      "kr_sha256": "788a62640829ef0a3963e35fa93fce16c684246baa1eea117b0ad33d8da9ed49",
+      "en_sha256": "af1c3f552fae7421cb31076fc2e932e1f74730a0113dfbdd316f4c9d473cc11d",
+      "origin": "ai"
+    },
+    "dataList[key=D1108_B].texts[#0].text": {
+      "pl": "Tędy nie przejść.",
+      "kr_sha256": "dc1a8cfa5b5e7f6be447b8f145ff1c866771cb521590f62735f2828624720750",
+      "en_sha256": "399fa60e0ffff9a7fc606e8362d40cecbc8ba54f9394e9753b0ecc85b7bde942",
+      "origin": "ai"
+    },
+    "dataList[key=D1944].texts[#0].text": {
+      "pl": "Stoją przy wejściu i nie chcą drgnąć, z dala od wszystkich innych. Chyba po prostu zdenerwowani z powodu tłoku w toalecie.",
+      "kr_sha256": "d474e40db46a049b5ef8ef5c73d489cefb9e7fa8bdf9acf09010a9ce4c7966b8",
+      "en_sha256": "b98fbe2a71d81a22203fcbb3b610ac42a5516d59c58c733451770dc520fd9af2",
+      "origin": "ai"
+    },
+    "dataList[key=D1946].texts[#0].speaker": {
+      "pl": "Pwie",
+      "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
+      "origin": "ai"
+    },
+    "dataList[key=D1946].texts[#0].text": {
+      "pl": "Wychodzimy... już teraz?",
+      "kr_sha256": "9ee8a2bed0402d66881eb90bdf8bb034d1f34132a9e3a797df3aa9c45b0406ea",
+      "en_sha256": "f0c24e82526a5a8440d646dfafc4c6b8be52fb332df1b3edd84dd44933da2cb6",
+      "origin": "ai"
+    },
+    "dataList[key=D3901_B].texts[#0].text": {
+      "pl": "Stosy tkanin leżą powalone pod wszelkimi kątami. Dokąd miały być zaniesione?",
+      "kr_sha256": "02891b618002f3362e2f2eb51bb3c47f1e0b8d8fa3f655c9ae40526998c72494",
+      "en_sha256": "46bfc6f61aea617e67dd92a80899de6e92d4fe784c44f95b5a204930ab7e0b40",
+      "origin": "ai"
+    },
+    "dataList[key=D90003_B].texts[#0].text": {
+      "pl": "Brak reakcji.",
+      "kr_sha256": "70219466391849c1a5d9adfd3a73d7de67ad878939cdb1f624dec3fc786e9c03",
+      "en_sha256": "da4c444400a6b15cd367da3465371f216e77547eab461912caaee865b687a556",
+      "origin": "ai"
+    },
+    "dataList[key=D90008].texts[#0].text": {
+      "pl": "Zgniła larwa. Tego nie da się raczej użyć jako składnika potrawy.",
+      "kr_sha256": "c425b7da39901ed44a222665983cc9a600db4380dc3ef0f0e7743a8380b8244a",
+      "en_sha256": "13de5d2fc76b4bfb0a38ae7c01a5af56cec741beb64e6af7dbbabcd6aed3cd52",
+      "origin": "ai"
+    },
+    "dataList[key=D91001_B].texts[#0].text": {
+      "pl": "Może w poprzednim życiu naprawdę byłem drzewem.",
+      "kr_sha256": "f1ee4784e4e8b13f6322118e0a35e770a70138b205899b9142303948b1b434a0",
+      "en_sha256": "820edb8e9f46d10deb9885b429a63aaf8ae29a2d297856400a1deccf31bca2da",
+      "origin": "ai"
+    },
+    "dataList[key=D91001_B].texts[#1].text": {
+      "pl": "Kiedy zetknąłem się ze schematem i strukturą umysłu w formie drzewnej...",
+      "kr_sha256": "e1c360c8cd5f5705517a5df0f16df545b8365e6dd11378a6fccde896df3ab66d",
+      "en_sha256": "4e28a1d55e90568e395c2a1e86c55bdda496c8d04573ae3ec027456aad5ccbcc",
+      "origin": "ai"
+    },
+    "dataList[key=D91001_B].texts[#2].text": {
+      "pl": "... poczułem do niego pociąg i uznałem go za odwzorowanie duszy.",
+      "kr_sha256": "ce323419c5cd3e43f285abb21463ebd5ac4624f2d6d3f368e9ffd0ec1e7def96",
+      "en_sha256": "07d02ed34f23b410e72a3144cf2426da86526a9239f4056f1119c72189a6f313",
+      "origin": "ai"
+    },
+    "dataList[key=D91001_B].texts[#3].text": {
+      "pl": "Ale czy dusza naprawdę przybiera kształt drzewa?",
+      "kr_sha256": "3be5be0df6a7b73799f4af87d9bc7c5546af45cbff1c51ff0f1647433d691782",
+      "en_sha256": "0f22fcb03b0bc4e4cebf9d402c0cebee5d936ecd98a103b720a1bc01064d8520",
+      "origin": "ai"
+    },
+    "dataList[key=D91001_B].texts[#4].text": {
+      "pl": "Może drzewo to tylko jeden ze sposobów jej przedstawienia. Umysł może być zbyt niestabilny, by w ogóle posiadać ustaloną strukturę.",
+      "kr_sha256": "c6458b848ae46f04929dc0c70ae8ad5a53780dafe7752fd535ea54774cf82742",
+      "en_sha256": "ff314abe52e31e9b27fa81141e29a2527059b181860fe1a37b741affea234956",
+      "origin": "ai"
+    },
+    "dataList[key=D91001_B].texts[#5].text": {
+      "pl": "A jednak ludzkie formy, które widziałem, jak Skrzydła kształtują w całym Mieście, znów i znów zbiegają się ku strukturze drzewa.",
+      "kr_sha256": "cb8f62d77b035d48ea8367ebe8c0ee232dedafbdad956a56f821e0df85552780",
+      "en_sha256": "50afc78de1a7e2d095abf2b9d36676665374bb783490932b8a4cc0181c89d66a",
+      "origin": "ai"
+    },
+    "dataList[key=D91001_B].texts[#6].text": {
+      "pl": "Sam plan N Corp.'s Sisyphe System już na to wskazuje, czyż nie?",
+      "kr_sha256": "69d12820cdac019fb54efeb7cee1dcb31541164843d16e292a8e517eaaa30d44",
+      "en_sha256": "a75438b805adc52e55c3e56f8dcb96ba5274ab2d6238d45431edd99bb40b5a49",
+      "origin": "ai"
+    },
+    "dataList[key=D91002_B].texts[#0].text": {
+      "pl": "Kiedyś dziecko zstąpiło z gwiazdy i spadło jak woda.",
+      "kr_sha256": "d12759e7acfa9b31db85d4603f5484eca21e30ae6dce4fc7f9acdd03c1359228",
+      "en_sha256": "7bb724facf7002187bfa8a56662ce35498634924744dd0137bf60b161d438dd6",
+      "origin": "ai"
+    },
+    "dataList[key=D91002_B].texts[#1].text": {
+      "pl": "Woda, która nadaje umysłowi postać materialną. Cogito.",
+      "kr_sha256": "5e0b46ecb6c82887861890a554d3846b981f813322e8f0cfd2646d4a8896835b",
+      "en_sha256": "b83ed6b8ecd80eb9ee4217999a20e627d7f9452baef75cb950f53d4bf2efdedb",
+      "origin": "ai"
+    },
+    "dataList[key=D91002_B].texts[#2].text": {
+      "pl": "Eksperymenty przeprowadzone z użyciem Cogito dały mi pewność:",
+      "kr_sha256": "c184aee793b5083a8e1b6cd45ddc7b187a3dc2540a0b4734596866ce96dd3b22",
+      "en_sha256": "58b6f472e4a64ade817ebef53f0238a67219faaa9d4caff5b2d950f894008d9a",
+      "origin": "ai"
+    },
+    "dataList[key=D91002_B].texts[#3].text": {
+      "pl": "Drzewo rodzi dziesięć owoców.",
+      "kr_sha256": "9da3e13ce9e3ad08f8b6a48d25583efc30fbe53190694b80d89f0a179c230cba",
+      "en_sha256": "87460f1f197c66d312a025544eae7e3adc97f08a79cd913e082145edb64b3aeb",
+      "origin": "ai"
+    },
+    "dataList[key=D91002_B].texts[#4].text": {
+      "pl": "Drzewo dzieli się na trzy domeny.",
+      "kr_sha256": "c49b04a8d22bc54bec15d65bc059bedde9a6c8fc174fa4f0c843915df097fdd8",
+      "en_sha256": "656a5f92ec841c706a89344c3ba4e427792cf852165f56d37a89885a7ae6a1b4",
+      "origin": "ai"
+    },
+    "dataList[key=D91002_B].texts[#5].text": {
+      "pl": "A porządek, w jakim drzewo się wznosi, niesie znaczenie.",
+      "kr_sha256": "f4f7818922fc2f697199f28f27e6ebf4536686f32d6eff813cd857a211ac4d79",
+      "en_sha256": "548fe5ef365685dd261fabc826240dd39e7e6748fcebd1ae4e46dab17c003cdf",
+      "origin": "ai"
+    },
+    "dataList[key=D91003_B].texts[#0].text": {
+      "pl": "Nawet jeśli umysł nie przybierze formy drzewa,",
+      "kr_sha256": "2c9aac3f2b150a3814cbad204db2f9cb852b58ad2b3814396687cfbd7393670d",
+      "en_sha256": "724cb68d24a1535494b48f4cf3ec6d63153700910e3e3ead9b87f0ea3aafd809",
+      "origin": "ai"
+    },
+    "dataList[key=D91003_B].texts[#1].text": {
+      "pl": "ta metoda jest warta podjęcia, jeśli umysł da się ustabilizować w model drzewny i zinterpretować przez niego.",
+      "kr_sha256": "0aa3d3f16e45d31ae8988e3e41c54427de9e0366ca3e6a8b3529df0dbb3295d6",
+      "en_sha256": "9bc56f99ccec2f3f8833153621f8e9d0c335a5645af73b4065f9da336170fcb7",
+      "origin": "ai"
+    },
+    "dataList[key=D91003_B].texts[#2].text": {
+      "pl": "Czy język nie jest tym samym?",
+      "kr_sha256": "8cc63b9ff4c552deeeaa4db919ff4776d4bd06e2589be4ae578c055053f2472d",
+      "en_sha256": "7f4fe8edb2597eee1c51b4f39b25394a741e018d637be1d1ddf4b60298fc4b99",
+      "origin": "ai"
+    },
+    "dataList[key=D91003_B].texts[#3].text": {
+      "pl": "Bierzemy zwykłe drgania dźwiękowe, pozbawione znaczenia, i zamykamy je w formie języka — i przez to się komunikujemy.\\n",
+      "kr_sha256": "086c9be73983f7884ee9dd7236295402517de27788443509d0fdeb80001c6878",
+      "en_sha256": "2d581a94e318fef968e8a00056ed8c0136a00622e4eddc7a4795b9d38658ea1d",
+      "origin": "ai"
+    },
+    "dataList[key=D91003_B].texts[#4].text": {
+      "pl": "Ten niewidzialny, niestabilny umysł definiuję jako drzewo.",
+      "kr_sha256": "bc5d8840371a593999dc7c8e273aad2b3b7d23adb698077b44e8e55231106940",
+      "en_sha256": "0899bf69698bf0db702a909f993acc53399335391d8f470667d24cb598bbcde7",
+      "origin": "ai"
+    },
+    "dataList[key=D91004_B].texts[#0].text": {
+      "pl": "Cogito przyciąga podobne do podobnych, przybierając formę, która budzi najmniejszą niechęć.",
+      "kr_sha256": "74f1cf8e6a9957bc3366d6437b6ff2bb1d1088289aac520342cee140cfda0869",
+      "en_sha256": "ce3e08d53f79f05069d46503d4bfba194d3e01218c976d016cf635ca605317fd",
+      "origin": "ai"
+    },
+    "dataList[key=D91004_B].texts[#1].text": {
+      "pl": "Ale tym, czego potrzebujemy, nie jest to, co zostało wciągnięte, lecz to, co rozkwita.",
+      "kr_sha256": "12cbaf53743f7549f9c67aabc6c77eb720bf7526e8a6df4949bca6b9ffc469c3",
+      "en_sha256": "e14615d36b1fa5cfb80184f522a7d7bc83410724b0b65e74359bb6dab3e1a87c",
+      "origin": "ai"
+    },
+    "dataList[key=D91004_B].texts[#2].text": {
+      "pl": "Wiadro musi stać się nasieniem. Musi stać się wolą, która wyrywa się na zewnątrz.",
+      "kr_sha256": "e1c197a81e403e632865ce265804c2c25d8dfde665264c80dc36ab5bd958d1fd",
+      "en_sha256": "67273ac7d1bc10e7966187b8e376f26b44218599a09644292cd93dccb04d933d",
+      "origin": "ai"
+    },
+    "dataList[key=D91004_B].texts[#3].text": {
+      "pl": "Materialne ciało człowieka i jego struktura zbudowane są według projektu wpisanego w same nasze geny.",
+      "kr_sha256": "4cf49fcb91883919891c26377c8271c0691205448e58f6d14977a3e16f435528",
+      "en_sha256": "f40c682d1b7eca42ef640aa251c59f813b6cd41285c2c3af18a29b23145f4983",
+      "origin": "ai"
+    },
+    "dataList[key=D91004_B].texts[#4].text": {
+      "pl": "W ten sam sposób w ludzi trzeba wszczepić plan niosący schemat drzewa.",
+      "kr_sha256": "36448c8097f16af12bdbab161f5ad2492dcfcd03cff51b410bd44c70487fb446",
+      "en_sha256": "50cf8d6daa11b2c76a3515631194a42dded0492d681ec2e96ac6f7f3e8f42657",
+      "origin": "ai"
+    },
+    "dataList[key=D91004_B].texts[#5].text": {
+      "pl": "... Ale jak?",
+      "kr_sha256": "6ba35ec60e8cd863189b4dd7eadfe34e62d67d4ef3d646da0b8d04617b8db878",
+      "en_sha256": "de38b46fe9579628b4fdbb4e5eec7aef861a5dc13cac6109f9d99ea56155aa55",
+      "origin": "ai"
+    },
+    "dataList[key=D91004_B].texts[#6].text": {
+      "pl": "Może Cogito powinno było przybrać formę światła, nie wody.",
+      "kr_sha256": "9fb6b7e8c4dad6a935840e0eb0c0e96e17a6101201e759ba20da9bafc4428302",
+      "en_sha256": "7f6aa85cbf6de309f0c2e48ad933aa0e2cab7affbfedcca6dde462ef4a4e3da8",
+      "origin": "ai"
+    },
+    "dataList[key=D91004_B].texts[#7].text": {
+      "pl": "Bo patrzenie na coś oznacza, że światło weszło we mnie.",
+      "kr_sha256": "331043e8a5809bdaf5c982272fa68dd0ad176abf95f0c8a6c3ca1b05c2ac3ad5",
+      "en_sha256": "a2d2bbd66e6e72cc6f7c833196e68c5b9e3fa92904e2dab85d3b67f38bbc5179",
+      "origin": "ai"
+    },
+    "dataList[key=D91004_B].texts[#8].text": {
+      "pl": "Bo patrzenie na coś znaczy nieść jego nasienie ponad wszelką moc oporu.",
+      "kr_sha256": "258e60ed87668c821df5ed04c7c191c377cebeef8d0555a036e0a630903a5321",
+      "en_sha256": "98f456e1b6b29a1e09cd607a7bf892767af91a6d8584ad0d1eeb42a4235f4331",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_B].texts[#0].text": {
+      "pl": "Gdybyś miał się ponownie narodzić, w kogo albo w co chciałbyś się wcielić?",
+      "kr_sha256": "3ca30f3ae03c471ed7ca6e03855ff12fdeddebf20858cf642d229bfa2afa7f3b",
+      "en_sha256": "9a65ade858c81158f056d37b4e187fd545d5ccbc44962d659a99a97919122c9f",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_B].texts[#10].text": {
+      "pl": "Zostawiam to tu—„Projekt: Szkic Nasienia Światła”. Jedyna droga.",
+      "kr_sha256": "9466d95f26c660b1568874e108605e5b41b4718d14197d99b9f40a6f17b906b1",
+      "en_sha256": "8a299b5350df908dcae8c5b9aa35d7daeb64dc321684841c435634a231599ba9",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_B].texts[#11].text": {
+      "pl": "Powinieneś być zdolny to znieść.",
+      "kr_sha256": "eb6ff82dd1ed28334ade57d7deaca8792762d362b6b44beb4086e114731bdc20",
+      "en_sha256": "84903f213984e03e2f3cd744ea0c18b3e3e902e537434c8ed910e0661193bb36",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_B].texts[#12].text": {
+      "pl": "Dlatego... powierzam ci to.",
+      "kr_sha256": "f36b577d2dedb4a83680321cbb279dc230795d2551c34ee0bb460eef243d7f20",
+      "en_sha256": "d3826a2095ecab513c9f352f4e48bfac5ae456e4486f910e17f64b582305faf0",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_B].texts[#13].text": {
+      "pl": "Dla mojej ukochanej młodszej,\\n- Carmen.",
+      "kr_sha256": "ed75c7869d2a6bd8c212ba4510995f208fd7b3ee1d7bcf019946120896d69371",
+      "en_sha256": "3905d39d57080c7e4fccad2dc96c11eafea52be3f85b57869f14e0714f3e698f",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_B].texts[#1].text": {
+      "pl": "Chyba... wciąż chciałabym być kimś o pięknym głosie.",
+      "kr_sha256": "c8ece1584fc34668013d936b019baa9afbcd1b04f3511cb161aa8f2718ccdcef",
+      "en_sha256": "f0f035e52cff41364c8e6b3154a5efffb8833c4aaeafebbd503af4de5b272c18",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_B].texts[#2].text": {
+      "pl": "Żeby wszyscy przywiązywali większą uwagę do tego, co mówię.",
+      "kr_sha256": "b13d318426d081461f0e1a84cdcbebbb3ed54123df675c408cfbdb5f8128e197",
+      "en_sha256": "1577ce49a3667e2d9d3c3e8a4a119fb0e8455ac4abdc94daf7a883619681c3b3",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_B].texts[#3].text": {
+      "pl": "Człowieczeństwo wzięło początek z wody, a woda krąży w ludzkim ciele. Może właśnie dlatego...",
+      "kr_sha256": "e6a21d69978dd09e25f9214688977f72be8abfbbfbe767976ecb77ae660a5400",
+      "en_sha256": "162c5a065dd273adc3b161f089572263a5c978173c169f3a4edd9cf2891de242",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_B].texts[#4].text": {
+      "pl": "Gwiazda, o którą prosiłem, została już nieodwracalnie utwierdzona w formie wody.",
+      "kr_sha256": "dbdd3b2c1efcb190a566cc950d7d168e7bf6b55c15322a39ff10669fd0638acb",
+      "en_sha256": "86d50d2a102ccdd42793140612a964921a4d60ce3f3b0a2fd78a31d8cc89d507",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_B].texts[#5].text": {
+      "pl": "Tak długo, jak będę kontynuować myślenie, Cogito zmaterializuje to, czego pragnę.",
+      "kr_sha256": "f625d8eb488b44273e513811acc50de3fec59ff8d10c11ad4d541a73e42ba847",
+      "en_sha256": "b209f4e8febef2904dc417efde617c3bab1a9603e558fa14e6fa8a56a82b7ddd",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_B].texts[#6].text": {
+      "pl": "To znaczy: jeśli zdołam przeżyć... jeśli Cogito, które stworzę, zdoła działać tak, jak działają gwiazdy...",
+      "kr_sha256": "097e4a3dbd6ea9ef93b09dc12c2932c7d64a2ef00f87060efb7691227c8f21db",
+      "en_sha256": "8b1bba94d158b1b394c0c803b6e0eafd619ccf364e88a8599d34cd7480752521",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_B].texts[#7].text": {
+      "pl": "To wciąż jest droga. Droga, by uleczyć wszystkich.",
+      "kr_sha256": "f4fbfaad6961d737e1dc7501e68b427fd7e1448a4a372341618b91a1f8794473",
+      "en_sha256": "a5d70d5e566035d8c7947d7d92a4fce89332e27b18e13710d11a0479060b4754",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_B].texts[#8].text": {
+      "pl": "Ta praca jest tego warta. Może dlatego nigdy nie prosiłeś mnie o wyjaśnienia.",
+      "kr_sha256": "a30fafd32e9f891cd84a7a31ee78f6ef99cb8a67fd68b5ec860d4b95c3a2b92c",
+      "en_sha256": "53762513fe11f472989fdddff4c53847ee80e2da5a5f869c25cd9f38c5cf588b",
+      "origin": "ai"
+    },
+    "dataList[key=D91005_B].texts[#9].text": {
+      "pl": "Prawda, Ayin...?",
+      "kr_sha256": "0419aded0785ad077b5340f34144f302cff03d52251a9b8121738c56604e65c3",
+      "en_sha256": "ecb5217b9a49329b5a25744af20cd6012fa2dfb73abb43ac34448dec691333c7",
+      "origin": "ai"
+    },
+    "dataList[key=D91020_B].texts[#0].text": {
+      "pl": "Terapia ani rozmowa nie uleczy duszy.",
+      "kr_sha256": "5eec6271de73dc4fa506016bc75e93150ce3aadf554bfa10215222ca43e0d3c5",
+      "en_sha256": "15c6d2132956068d4ae960487452769c6a5c30e052d605a4e1411051e8824623",
+      "origin": "ai"
+    },
+    "dataList[key=D91020_B].texts[#1].text": {
+      "pl": "Zmierzona tym schematem psychoterapia to nie więcej niż prymitywny zastępczy opatrunek.",
+      "kr_sha256": "0499d3a3f911bac1175623e67eb6fa30b6df95a83010ea2724cda6e62d049152",
+      "en_sha256": "91fb035adcaea3ddd3cc10066fb885daef98f395f27c29a502955d77bc6ec4db",
+      "origin": "ai"
+    },
+    "dataList[key=D91020_B].texts[#2].text": {
+      "pl": "Ale skoro znam kształt ludzkiego umysłu, czy nie mógłbym go zdiagnozować i uleczyć?",
+      "kr_sha256": "b6785df2f283301623914bcff237e826333975c2bff17a07e8f70c6fc19f6f44",
+      "en_sha256": "5d3114a741eec8839c6a2d668b98c17b7304a0ea06415ae6574afe03453910c7",
+      "origin": "ai"
+    },
+    "dataList[key=D91020_B].texts[#3].text": {
+      "pl": "Jeśli tak, może uda się uleczyć nie tylko N Corp., gdzie przyszedłem na świat, ale też straszliwe cierpienie, które ogarnęło samo Miasto.",
+      "kr_sha256": "6e228b3a51a73bf3e49ed2f62865e934bac7e5bf02a1282658f31bd8b52a66e1",
+      "en_sha256": "4127dea728a76967939d91b7ccba9df5e137dd1a32a5e4580ce156e23e6660ad",
+      "origin": "ai"
+    },
+    "dataList[key=D91020_B].texts[#4].text": {
+      "pl": "Może uda się uleczyć mieszkańców Miasta dotkniętych chorobą, która nie pozwala im wiedzieć, kim są, w ich drodze ku śmierci.",
+      "kr_sha256": "047e4ec0866201a91ae1688f5afbb114f2e2aa8259e063a0b43f06749856b656",
+      "en_sha256": "4e3be886c7d443c3e552f388902fc61a154f97712e3254043ec7457c4cd290f1",
+      "origin": "ai"
+    },
+    "dataList[key=D91021_B].texts[#0].text": {
+      "pl": "Kształt tego drzewa to tylko wynik zestawienia moich eklektycznych odkryć; nie narzuciłem tej formy.",
+      "kr_sha256": "4626580b89c39b1db00ee4c5f17a5f09c4776734124bb879c6b282b09b17bea0",
+      "en_sha256": "6ed93719b6fb7ab9b79cfec34e98dee502f5e831e7257940007237d215739fd6",
+      "origin": "ai"
+    },
+    "dataList[key=D91021_B].texts[#1].text": {
+      "pl": "Tak jak ciało człowieka ma anatomiczny diagram, drzewo to jest diagramem ludzkiego umysłu.",
+      "kr_sha256": "423aa331c496f98841e04a23ecaff06756d7ed0b60bfa9e2d33dc12582cf154a",
+      "en_sha256": "8a9fdbc99ac09deffaa184c1e2aa552dc4df74e0a9ac716221e0911fafa9e787",
+      "origin": "ai"
+    },
+    "dataList[key=D91021_B].texts[#2].text": {
+      "pl": "By leczyć dotkniętych chorobą, trzeba najpierw zrozumieć ciało.",
+      "kr_sha256": "44ea9fcbda1146f2cde6b490051962851d544d4a363ac2dd215e3f0313d5ef33",
+      "en_sha256": "286f450f917616b63cef37edea2a5f6d823bd5e1fcb4eb700c02f6aac0e796d1",
+      "origin": "ai"
+    },
+    "dataList[key=D91021_B].texts[#3].text": {
+      "pl": "A nikt dotąd nie ukończył wizualizacji ludzkiej duszy—ani świadomości—nie wspominając już o wymyśleniu sposobu na usystematyzowanie jej struktury.",
+      "kr_sha256": "51960b958c1163881821102e9eae0382c61dab16e745031c736b207b8ee890a4",
+      "en_sha256": "77f81ab21dca1da997b5acbd66c9fb3822c60d8e9e8afdac98fa68893d223a13",
+      "origin": "ai"
+    },
+    "dataList[key=D91022_B].texts[#0].text": {
+      "pl": "Bez względu na sposób zaistnienia, w momencie, gdy coś zyskuje materialną egzystencję, bez wyjątku przypisywana jest mu struktura.",
+      "kr_sha256": "76845b67d21f0c3be1d91c6f977717f0bbf3a5f604f5d638ff96d4b412a208fd",
+      "en_sha256": "04c43a3c249b551efffc308730fb34afcb48292f32fa4ce32cc6c9e176e1b359",
+      "origin": "ai"
+    },
+    "dataList[key=D91022_B].texts[#1].text": {
+      "pl": "Uznałem, że można to uważać za los człowieka.",
+      "kr_sha256": "b91112f3f9e73e3ddd104996a82ba12c4c3bf36a13821c56f29561cc3ae73e55",
+      "en_sha256": "fb13c4d038809a52496b79b7060b7bcf6a6878ffd7fa9b45537ae5a0574665fd",
+      "origin": "ai"
+    },
+    "dataList[key=D91022_B].texts[#2].text": {
+      "pl": "To nie jest los w sensie narracyjnym. Nie ma w nim nic metafizycznego ani wielkiego—nic bardziej skomplikowanego niż sekwencja genetyczna.",
+      "kr_sha256": "b351e15116f486e89053ddaeadcc155906ecdacbf67c1336354110988bed776d",
+      "en_sha256": "a548c6724be079625d9d20447eee5d168a0b5c0023bffa8d8fdba6a5145d57a1",
+      "origin": "ai"
+    },
+    "dataList[key=D91022_B].texts[#3].text": {
+      "pl": "Komórki ryby mogą różnicować się we wszystkie rodzaje form, lecz ostatecznie ryba nie może opuścić wody. Gdy ryba porzuci swoje wodne istnienie, nie jest już klasyfikowana jako „ryba”.",
+      "kr_sha256": "443c3f01eb4cbe17150d57a81a097f918078d8d51f86b00264bca2ab7c54883f",
+      "en_sha256": "951137347cf3fa9e51b3b65047b7da252c6f1a78e278304fd748e70eb042d908",
+      "origin": "ai"
+    },
+    "dataList[key=D91022_B].texts[#4].text": {
+      "pl": "Taka struktura obserwowana jest także u ludzi. Równoważny los.",
+      "kr_sha256": "72f27fa5626c93a27d7dc0670ba73ad6e43631f49a1ec048820e64719e1b3fc2",
+      "en_sha256": "cfa5dfd3d3b6acc85416c828600554cbf3304240a66fdee6a9e9294c53d70397",
+      "origin": "ai"
+    },
+    "dataList[key=D91022_B].texts[#5].text": {
+      "pl": "A na skutek jakiegoś zbiegu okoliczności struktura ta przybrała kształt drzewa.",
+      "kr_sha256": "84772d860d53328313d222b48362cd1dac34a62a88ecf8432572fda8bc201cb8",
+      "en_sha256": "12b7ae545677a54b2ff23272c4267dd5c5e8614a81c026813a0502813bec9652",
+      "origin": "ai"
+    },
+    "dataList[key=D91022_B].texts[#6].text": {
+      "pl": "Drzewo to nosi nazwę Sephirot.",
+      "kr_sha256": "cce15c6adf40451b0f95f92bb367252d1beeb2999770b9d11d23b1949e46fc67",
+      "en_sha256": "5b595ed629714b0ce5be4c5a3b1409b7ac2f4a13f65bcb3027b15961906e903c",
+      "origin": "ai"
+    }
+  }
+}

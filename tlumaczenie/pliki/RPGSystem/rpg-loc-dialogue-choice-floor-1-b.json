@@ -1,0 +1,28 @@
+{
+  "entries": {
+    "dataList[key=DC10992A].text": {
+      "pl": "Zerknąć.",
+      "kr_sha256": "912a2532a7d93e4183328f742ed8edbc0194e768882ab714ba0f63bf723291fc",
+      "en_sha256": "723c2ea97e868d240be79225c9a579e5e844ab58b7418a9e0517784a5aee0925",
+      "origin": "ai"
+    },
+    "dataList[key=DC10992B].text": {
+      "pl": "Nie.",
+      "kr_sha256": "f4c6eb4cad0b1239cd10fee77a71880e61e0a6de4563fcb497a2423a3622d91e",
+      "en_sha256": "20c6dfc2675f544dc62452eaf3faa7f2fd9f2ef77dc2d7f79de8f2adaa6d45e4",
+      "origin": "ai"
+    },
+    "dataList[key=DC3021].text": {
+      "pl": "Dobrze, pomóżmy Mannekinom dotrzeć do wyjścia.",
+      "kr_sha256": "335032094905c0fcb320a72e7ce4bcda8013ed6f7266dd16e7eaffdba446152c",
+      "en_sha256": "ea32ef2bd448208cb9e37a772827b91777aeb1dea772b0f3863a9652c025fd81",
+      "origin": "ai"
+    },
+    "dataList[key=DC3022].text": {
+      "pl": "Potrzebujemy trochę czasu do namysłu.",
+      "kr_sha256": "b7440361d33f05455aaf132476038ddf7ed5e1eb315cd531af0243c3bc316f48",
+      "en_sha256": "d13fffdc5fba0527dbe1b7219cd460c679ea09863d41ac203c06569f5296f2c4",
+      "origin": "ai"
+    }
+  }
+}

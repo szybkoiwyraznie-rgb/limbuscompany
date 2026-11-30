@@ -1,0 +1,414 @@
+16871 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+<color=#E1B643>That's right, Meur.</color>
+####
+16872 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+<color=#E1B643>... None of it means anything in the face of death.</color>
+####
+16873 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+<color=#E1B643>It will be the same for that child.</color>
+####
+16874 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+<color=#E1B643>The memories shared with you, the expectations the Rouges placed upon them, and the instinctive, insatiable hunger...</color>
+####
+16875 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+<color=#E1B643>Buffet is bearing all that anguish. They won't stop this time.</color>
+####
+16876 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+<color=#E1B643>And they must know it, too—that for anything to exist... they themselves must first exist.</color>
+####
+16877 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+<That voice again...>
+####
+16878 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+<color=#E1B643>Do you know why it's so cruel to be brought into this world without having any say in it?</color>
+####
+16879 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+<color=#E1B643>It's because we're born to be afraid of death... even when we have chosen to die.</color>
+####
+16880 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+<I've felt it since the first floor. This voice... it's getting closer.>
+####
+16881 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Closer... with each floor we ascend?
+####
+16882 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+<color=#E1B643>The guilt of having sacrificed a child.</color>
+####
+16883 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+<color=#E1B643>The calling to heal mankind.</color>
+####
+16884 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+<color=#E1B643>The responsibility of not wanting to let your colleagues down.</color>
+####
+16885 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+... I could follow you now, but it's too late. This hunger would not disappear.
+####
+16886 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Nor would the hopes and expectations of the Rouges fade away.
+####
+16887 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+If this hunger is to be appeased... I must devour everything here. Even the place you seek above, I must devour.
+####
+16888 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Why don't you remain here with me once more, strangers?
+####
+16889 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+<... We can't.>
+####
+16890 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+<Which means... we'll have to make... another choice we'll regret.>
+####
+16891 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+... We will proceed to the next floor, Buffet.
+####
+16892 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+So you choose not to follow me in the end, strangers...
+####
+16893 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+... I do remember you. The ones who called me Pwie.
+####
+16894 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+But there were times when you forgot that fact.
+####
+16895 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+When you learned something new.
+####
+16896 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+When you were with Wriggley.
+####
+16897 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+When you played games.
+####
+16898 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Those brief moments allowed you to forget the pain.
+####
+16899 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Yes. I did.
+####
+16900 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Your words bring back another vivid memory. This one you didn't mention.
+####
+16901 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+When I followed you, you would sometimes turn to look at me. And when our eyes met...
+####
+16902 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+There was no pain at all.
+####
+16903 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+And he who never lied—Meursault.
+####
+16904 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+It made me... very happy. I enjoyed our adventure so much that I'd even forgotten my hunger.
+####
+16905 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Buffet stopped attacking us.
+####
+16906 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Pwie. We have no wish to take up arms against you.
+####
+16907 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+... But we will have no choice but to do so.
+####
+16908 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+All who claim to be my followers ask things of me, yet none have offered answers.
+####
+16909 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+You, on the other hand... You may be able to answer. My questions were unending, but you never failed to tell me what you knew, exactly as you knew it.
+####
+16910 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Meursault... Why... am I always so empty? I eat and eat in this restaurant and fill myself, yet still...
+####
+16911 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+I wished for none of this. Wanted none of it.
+####
+16912 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+So why must I endure... this crushing hunger?
+####
+16913 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Because you were born that way.
+####
+16914 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+I see...
+####
+16915 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Ahh... How... exciting...
+####
+16916 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+I don't feel...
+####
+16917 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+... so hungry anymore...
+####
+16918 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+The escalator heading upstairs is not moving. It likely won't move until we deal with what's on the dining table.
+####
+16919 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+The terrible noise that had been pursuing us for a while finally came to a stop.
+####
+16920 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+We are on the fifth floor once again.
+####
+16921 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+<We're... finally here.>
+####
+16922 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Huh... Not quite the reunion I had in mind...
+####
+16923 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+It would seem our arrival has gone... unperceived. The feast persists still, with nary a pause to mark our presence.
+####
+16924 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Now that we had broken free of fate and of the predetermined ending, the Sinners had regained their memories in this place. Gregor and Yi Sang regards the sight ahead of us sadly.
+####
+16925 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+At the end of Gregor and Yi Sang's troubled gaze was the being we had once called Pwie—or "Buffet," as they had revealed their name. The being who had devoured the entire department store in the previous loop.
+####
+16926 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+<Looks like the Rouges won while the Chaplain had us trapped.>
+####
+16927 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+<If the Chaplain is indeed the Voice for the Noirs... His absence must have thrown the Noirs into disarray and made things easier for the Rouges.>
+####
+16928 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+With the Grand Magasin's rules broken, Pwie had reached the fifth floor and eaten everything in sight, just as before.
+####
+16929 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+But unlike the figure we had seen in that earlier ending...
+####
+16930 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+They had not grown bloated like a termite queen. Instead, their presence felt all the more imposing, as though they had come fully into their own.
+####
+16931 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Strangers, yet... familiar. Faces from my memory...
+####
+16932 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Pwie slowly turned to look at us.
+####
+16933 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+... That is not my name.
+####
+16934 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+I am Buffet, the new Voice of Le Rouge...
+####
+16936 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+However... you were Pwie to us.
+####
+16937 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Pwie slowly lowered the food in their hands, as though Meursault's words had stirred an interest in them.
+####
+16938 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+... Doesn't look like they remember us, does it?
+####
+16939 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+<Back then, Pwie remembered what happened before the Liquidation—when the Noirs gained the upper hand. Which means they should still remember us...>
+####
+16940 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Unlike ourselves, they may have had to bear witness to every minute, every second that passed within that interval. Perhaps those memories have since been consigned to oblivion... or perhaps the sentiments once bound to them have simply faded in color.
+####
+16941 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Pwie... no, Buffet. We must pass through.
+####
+16942 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+You cannot. This is a place for feasting.
+####
+16943 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+You must remain... until all has been consumed.
+####
+16944 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+We cannot. We must leave this place.
+####
+16945 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+... Then I have no choice but to consume you.
+####
+16946 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+You don't have to be hungry... anymore.
+####
+16947 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+<... What's this?>
+####
+16948 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+An assortment of dishes is laid out on the table, which is covered with a white tablecloth.
+####
+16949 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+It's a full-course meal. Bon appétit!
+####
+16950 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+The reason those things never made it past the fifth floor...
+####
+16951 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+... was that they wouldn't mind their manners in the Restaurant of Grand Magasin Sisyphe.
+####
+16952 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+You know restaurants call for civilized dining, right? Use the right utensil, put on airs, and all that. Dine, not <i>consume</i> like some starved troglodyte.
+####
+16953 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+What not to do when dining... Let's see, not knowing what the next course is, not wanting to wait, stuffing in the next mouthful before you've even had the time to properly taste the last bit... Nope, that's no way to dine!
+####
+16954 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+You must've met people with all sorts of desires here in the Grand Magasin.
+####
+16955 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+The Noirs want to preserve the department store. And the Rouges, of course, want to bleed it to depletion. There are the Kakis, interested in nothing but consuming more clothes. Next, for good measure, the Néants, who hide away to bask in the sunlight.
+####
+16956 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+The Noirs told you about the values they were trying to protect.
+####
+16957 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+And you brought them some lovely news—that the Rouge's Voice had been silenced for good.
+####
+16958 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+As for one of you being the culprit of that heinous murder... let's keep that our little secret, shall we?
+####
+16959 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Anyway, that gave the Rouges a huge danger warning, so they've all been "scheming" for a long time. The plan was to birth a new Voice, molded with their own hands. They simply can't bear to go without one, after all.
+####
+16960 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+The Noirs used you to crush that little plan underfoot.
+####
+16961 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+The cradle of the Rouge's hope was torn apart, and what crawled out there went back to sleep again before it could even learn to get a proper word out.
+####
+16962 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+That's how the Noirs brought the eternity they so wished for into this department store. Perfect stillness—with nothing ever changing, nothing being born.
+####
+16963 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Just like this soup. Slowly cooling and forever congealing until it becomes a solid mass.
+####
+16965 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Another dish was set down before us.
+####
+16966 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Now, for starters: the soup. It's been simmering long enough for everything inside to melt together into something wonderfully thick and rich. The surface looks pristine and smooth, but stir your spoon a little, and everything that's been lying at the bottom comes swirling right back up.
+####
+16967 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+What happened in the aftermath was that the Grand Magasin was reverted to the beginning, and so were you, forced to start over from the first floor. And if I'm to hazard a guess as to what your silly clockhead must've had in its mind...
+####
+16968 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+... It probably thought that a different choice would bring a different result.
+####
+16969 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+So this time, you threw in your lot with the Rouges. Granted their wish. Helped bring the creature they so desperately wanted into their world.
+####
+16970 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+And did you leave it at that? Of course not. You gave the thing a name. Put shoes on its feet and clothes on its back. You even saw it safely up to the fifth floor.
+####
+16971 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Thanks to you... it finally earned its place to be here—the restaurant of the fifth floor.
+####
+16972 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Aww, but what you'd placed your hope in for the second time was nothing more than a Rouge in the end. An entity that wanted to consume the Grand Magasin to the point of depletion.
+####
+16973 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+It ate everything. Left the department store stripped to the bone... only to learn that its hunger will never ever be sated.
+####
+16974 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+All right, then...
+####
+16975 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+The appetizer.
+####
+16976 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+This isn't to fill your stomach, by the way. It's a morsel of food served to remind the customers just how hungry they are.
+####
+16977 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+The Grand Magasin, unfortunately for you, decided to go through with another Liquidation.
+####
+16978 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Meanwhile, a very, veeeery long time had passed in the system of the Grand Magasin...
+####
+16979 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Le Noir's Voice had gone quiet during that time, and Le Rouge claimed victory. Their creation... settled on the fifth floor, following its instincts just as before.
+####
+16980 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Artificial or not, it was still a god within this system. Seems it used its memories with you to take over the department store a little more cleverly. Even spared itself that ugly, bloated end form or whatever it is.
+####
+16981 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Haha! Here's the funny part: along you came next and snuffed out its life again, just like you did the first time! What a long, clingy path to walk. Wouldn't you agree?
+####
+16982 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+And in your infinite wisdom that led you to drill that subhuman prosthetic into your spine, you've figured out... precisely nothing!
+####
+16983 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+The big question was, if neither Le Noir nor Le Rouge was the answer, then just what exactly were you supposed to change, and how?
+####
+16984 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Being a merciful Giant, I couldn't stand to watch your stupidity any longer. So I gave you a hint.
+####
+16985 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+To kill... a fellow Giant.
+####
+16986 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Hey, that's way too harsh, don't you think? It's not as if this world... actually exists.
+####
+16987 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Unlike the customers, when a Giant's avatar dies here, all it does is put a little strain on us in the real world.
+####
+16988 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+I mean, who'd willingly clock in at a job that couldn't even guarantee the employees would live to clock out, right...? Just a joke with a touch of dark humor, by the way. In case you numbskulls took it seriously.
+####
+16989 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Besides... I didn't know the Chaplain would push himself that far. N Corp.'s model employee, that one. Honestly.
+####
+16990 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Anyhow, in the end... you finally managed to get rid of the Warden and unshackled the Grand Magasin from its rules.
+####
+16991 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+And that leaves us with...
+####
+16992 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+A small plate was set down on the table.
+####
+16993 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Time for the main course, of course! No need to dress it up with all the trimmings.
+####
+16994 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+It's the dish that takes the longest to cook. The highlight of a full-course meal.
+####
+16995 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+The dessert. The meal's finale. Its full stop.
+####
+16996 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Saved me a great deal of legwork, I'll give them that.
+####
+16997 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+The Giants... are all people who fear the world.
+####
+16998 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+You must be the same.
+####
+16999 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Exactly. Scared out of my wits every single day—even now. Can you hear it? See my poor heart trembling?
+####
+17000 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+You do know that the memory of a full-course meal is always defined by the finishing dish, right?
+####
+17001 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+You... are a Giant, who is obliged to administer this department store faithfully.
+####
+17002 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Why are you helping us reach the top floor?
+####
+17003 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+You're right. I'm a Giant. The hardest-working Giant this place has ever had, in fact.
+####
+17004 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+I practically <i>lived</i> across these floors while the other three sat in their rooms clutching microphones. Nobody else put in more overtime than I did. Well, unpaid overtime... that is.
+####
+17005 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+You see, we Giants have to hold up the Grand Magasin together... which makes it difficult for us to cause direct harm to one another. We're all keeping an eye on each other.
+####
+17006 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+So what I needed... was a variable from the outside world. I don't mind playing friend or chef as the occasion demands, so long as our purposes align. I'm a people person.
+####
+17007 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+You're no different. You didn't get in here entirely on your own, did you? And certainly not via the "normal" route.
+####
+17008 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Quite a few others have taken an interest in you, you know. That one in the restroom, for a start.
+####
+17009 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Meursault finished his meal.
+####
+17010 | RPGSystem/rpg-loc-dialogue-floor-5-c2.json
+Once he laid down the utensils, a path to the sixth floor opened through the space that had been barring our way.
+####
