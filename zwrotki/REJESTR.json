@@ -117,6 +117,14 @@
     "zwrotki/ai/K06_nazwy_tlumacza_w_tekstach"
    ],
    "opis": "Korekta (E-093): 1937 adresów AI — formy Tłumacza z K03 przeniesione do pozostałych tekstów AI (nazwy E.G.O, tytuły Tożsamości, Dom Pająków: Piastun/Uczeń z/ze …, Bój odbić, Bongi…), 370 warunków zdobycia Tożsamości odtworzonych z tytułów Personalities oraz usunięte przecieki etykiet pakietu („— opis skrócony] ” itd.); tabela paczki_ai/K06_nazwy_tlumacza_w_tekstach.tsv, tools/korekta_ai.py podmiany. Wpisy zostają origin: ai — zwrotka Tłumacza je zastąpi."
+  },
+  {
+   "id": "K07",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K07_cudzyslowy_komentatorow"
+   ],
+   "opis": "Korekta (E-094, zgłoszenie z gry): 805 kwestii komentatorów (BattleAnnouncerDlg) z nadmiarowym „ na początku linii, którego nie ma w KR/EN — usunięty (także domykające ” przy liniach w całości w cudzysłowie); cytowane słowa wewnątrz zdań zostają. Decyzja E-038b: dymki bez cudzysłowów. Tabela paczki_ai/K07_cudzyslowy_komentatorow.tsv, tools/korekta_ai.py podmiany. Wpisy zostają origin: ai."
   }
  ]
 }

@@ -1,103 +1,103 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_22_1].dlg": {
-      "pl": "„- Hę? Czy to butelka wody?\n„- H-hey, d-dzieciaczku! Butelki wody są zakazane wewnątrz naszych atrakcji— WAAAAAH!!!",
+      "pl": "- Hę? Czy to butelka wody?\n- H-hey, d-dzieciaczku! Butelki wody są zakazane wewnątrz naszych atrakcji— WAAAAAH!!!",
       "kr_sha256": "1d19b4ebd11e0f576b1c85b5c4b9950c67774e41809892e190a82b1e4b69bc5a",
       "en_sha256": "bde67ba167574cfa3b76b9e7cb0ff36a367eef9d560e2f8cbcdbaccf3651fabe",
       "origin": "ai"
     },
     "dataList[id=announcer_advatk_physical_22_1].dlg": {
-      "pl": "„- Widzę, że osiągnęliście zrozumienie.\n„- Perfekcyjnie! Bloodfiends w kapeluszach są słabe na piankowe miecze!",
+      "pl": "- Widzę, że osiągnęliście zrozumienie.\n- Perfekcyjnie! Bloodfiends w kapeluszach są słabe na piankowe miecze!",
       "kr_sha256": "310a08a3612319eae253368d7547fb258e12cc9544f8652faa65e19972d11476",
       "en_sha256": "a411864803d119e5e21d132bedfe71ca4396d02725c1b7f15db3a161bc681649",
       "origin": "ai"
     },
     "dataList[id=announcer_ally_adv_22_1].dlg": {
-      "pl": "„- Czyż moja Parada nie jest znacznie przyjemniejsza od tej fizycznie wyczerpującej atrakcji?\n„- Zauważyłem, że ludzie jak i Bloodfiends lubią od czasu do czasu swawolić i ruszać swoje ciała.",
+      "pl": "- Czyż moja Parada nie jest znacznie przyjemniejsza od tej fizycznie wyczerpującej atrakcji?\n- Zauważyłem, że ludzie jak i Bloodfiends lubią od czasu do czasu swawolić i ruszać swoje ciała.",
       "kr_sha256": "93bfae847e5efc687ccde29da3a50e774680312618cca35540aec612f6e0f760",
       "en_sha256": "2ad6bbad0f1b43bf7730f0ee75b5fcf7dde0c327eca44b05b704d6b8cb3794f5",
       "origin": "ai"
     },
     "dataList[id=announcer_ally_break_22_1].dlg": {
-      "pl": "„- O nie! Tam wasz przyjaciel jest w niebezpieczeństwie!\n„- Fikser wart swojego imienia nie porzuca tak lekko swego towarzysza. Ojciec wielokroć pouczał nas o tej lekcji.",
+      "pl": "- O nie! Tam wasz przyjaciel jest w niebezpieczeństwie!\n- Fikser wart swojego imienia nie porzuca tak lekko swego towarzysza. Ojciec wielokroć pouczał nas o tej lekcji.",
       "kr_sha256": "c1808c40e87b2817b21fce1b1a056919f91ca690fc7219d56d954aa3ff508321",
       "en_sha256": "29285f5935271f422c1771eb4dfc361377fffe1eac404a0b24284959386921ca",
       "origin": "ai"
     },
     "dataList[id=announcer_ally_dead_22_1].dlg": {
-      "pl": "„- ... Gość padł. Proszę przetransportować ich do ambulatorium.\n„- No weźcie... Chłopcy, dziewczyny! Mówiłem wam, żebyście ich oszczędzali!",
+      "pl": "- ... Gość padł. Proszę przetransportować ich do ambulatorium.\n- No weźcie... Chłopcy, dziewczyny! Mówiłem wam, żebyście ich oszczędzali!",
       "kr_sha256": "11d2bbe421a427b649d6792db4e83e865da65e9ac79b9bfa6ed75b616c622ecc",
       "en_sha256": "db756a1bce0a7f9d32f34a155ba9c68563ae6552b80ceadd9c97341bde955e59",
       "origin": "ai"
     },
     "dataList[id=announcer_ally_specialbuff_22_1].dlg": {
-      "pl": "„- Ta-da! Przygotowałam dla was wszystkich prezent-niespodziankę!\n„- Aha... ubranie własnego projektu.\n„- Włóżcie moje stroje fashionisty i ruszajcie korzystać z atrakcji!",
+      "pl": "- Ta-da! Przygotowałam dla was wszystkich prezent-niespodziankę!\n- Aha... ubranie własnego projektu.\n- Włóżcie moje stroje fashionisty i ruszajcie korzystać z atrakcji!",
       "kr_sha256": "0c047899032a9d68067e19800522c7b905cbda5b40ab616e751b82089e2c0d4b",
       "en_sha256": "37f43b26691cb6b1fc75e428ba32991e6002b22c964b057d5315d6001590ccd4",
       "origin": "ai"
     },
     "dataList[id=announcer_ally_specialdebuff_22_1].dlg": {
-      "pl": "„- Ah, straszna próba odwiedzi wkrótce naszych drogich gości...\n„- Hej, Kapłanie... to nie jest żadna «Próba». To czas karny! Uciekajcie przed pistoletami na wodę, ile sił, albo złapie was piłka spadająca z sufitu!",
+      "pl": "- Ah, straszna próba odwiedzi wkrótce naszych drogich gości...\n- Hej, Kapłanie... to nie jest żadna «Próba». To czas karny! Uciekajcie przed pistoletami na wodę, ile sił, albo złapie was piłka spadająca z sufitu!",
       "kr_sha256": "5cd1912824bc1c463c8c652dcbfc0f116d66dc257eb44cfe1cba294860c29261",
       "en_sha256": "6adc0d0e729a29367e9e49f6eae5f4bc487e4bece4d0c012b4cd162ee13dd43c",
       "origin": "ai"
     },
     "dataList[id=announcer_cheer_22_1].dlg": {
-      "pl": "„- Czy mamy też iść im pomóc, Pani Dulcineo?\n„- Nie, nie zniosę upokorzenia, by pozwolić im bić mnie tymi kijami.\n„- Ooh... prawdziwie stanowisko najrozumniejsze.",
+      "pl": "- Czy mamy też iść im pomóc, Pani Dulcineo?\n- Nie, nie zniosę upokorzenia, by pozwolić im bić mnie tymi kijami.\n- Ooh... prawdziwie stanowisko najrozumniejsze.",
       "kr_sha256": "1516c4cefd008512bea86ac0fb82ea562c32aeb62cd1adda48964d605dab4ff6",
       "en_sha256": "1d7814c7940ebfd625f63aaf28a60429c175aa0f90ad38523f2b5c4074c51e5f",
       "origin": "ai"
     },
     "dataList[id=announcer_cheer_22_2].dlg": {
-      "pl": "„- ... Trochę osobliwe, by mieć tu atrakcję polującą na Bloodfiends.\n„- To tylko pokaz miłosierdzia i pojemności Ojca.\n„- Czyżbyśmy mieli zmienić jej nazwę na «Ojcowski Miłosierny Popis Jego Zdolności do Tolerancji»?\n„- ... Jak głupio.",
+      "pl": "- ... Trochę osobliwe, by mieć tu atrakcję polującą na Bloodfiends.\n- To tylko pokaz miłosierdzia i pojemności Ojca.\n- Czyżbyśmy mieli zmienić jej nazwę na «Ojcowski Miłosierny Popis Jego Zdolności do Tolerancji»?\n- ... Jak głupio.",
       "kr_sha256": "77bc4c458f7fdccb71d91384cab919838ae8bcb358bc8f5fd20ff9cd70b9ba7a",
       "en_sha256": "0fcbea2f3b0a208198f70c290bc7059299816a267452b353933f1b7ec45c0989",
       "origin": "ai"
     },
     "dataList[id=announcer_danger_22_1].dlg": {
-      "pl": "„- Tyk-tak! Czas ucieka, wszyscy! Naprzód, pchnąć!\n„- A jednak radzę nie spieszyć się zbyt bardzo.",
+      "pl": "- Tyk-tak! Czas ucieka, wszyscy! Naprzód, pchnąć!\n- A jednak radzę nie spieszyć się zbyt bardzo.",
       "kr_sha256": "76d09b53a9e3acd5c3c0252bf8f7c94257a6a9fdca041f91ad943a027e4d8211",
       "en_sha256": "1ec4b4af0f5bd327d6c8c8f26ade5a088b8736007a419e6483a0900a10cf39fb",
       "origin": "ai"
     },
     "dataList[id=announcer_disadvatk_attr_22_1].dlg": {
-      "pl": "„- Nastała godzina, by odgonić nadciągających Bloodfiends czosnkiem.\n„- Bezczelność. Czy którykolwiek z nas naprawdę boi się czosnku?",
+      "pl": "- Nastała godzina, by odgonić nadciągających Bloodfiends czosnkiem.\n- Bezczelność. Czy którykolwiek z nas naprawdę boi się czosnku?",
       "kr_sha256": "6f5af113613c345f446faf6a9cb2c31837d1a3a37cb6dc71ad1f05d3958b510d",
       "en_sha256": "f95f80f1ebaabe39de73185f9bdc2ba91386bdb2c67271afaf6bbdd5a0f9bff8",
       "origin": "ai"
     },
     "dataList[id=announcer_disadvatk_physical_22_1].dlg": {
-      "pl": "„- Ojej! Tamto uderzenie kompletnie minęło się!\n„- Może spróbujecie innej broni, która lepiej pasuje do okazji? Przy wejściu.",
+      "pl": "- Ojej! Tamto uderzenie kompletnie minęło się!\n- Może spróbujecie innej broni, która lepiej pasuje do okazji? Przy wejściu.",
       "kr_sha256": "5917fd6ad8ca9624b1915a91db3199c596557cbae046d6fa6258a460c8fc432d",
       "en_sha256": "045de6bd37e2d8b2fdd46ae99c79691191415ca2cbfbbb15b4678932f74cb794",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_adv_22_1].dlg": {
-      "pl": "„- No cóż. To koniec gry.\n„- Moje, Pani Dulcinea! Dzieci słuchają! Nie wolno tak mówić, wasza łaskawość!",
+      "pl": "- No cóż. To koniec gry.\n- Moje, Pani Dulcinea! Dzieci słuchają! Nie wolno tak mówić, wasza łaskawość!",
       "kr_sha256": "a6f185dbec5a5c36f9f53866689babbd396725a69bbdf3f987f0fb66dc8793e6",
       "en_sha256": "1ff1bf30efe8d972125b7e7300ad7935e8af641bb97d56cc2b4e3c3a252e4713",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_break_22_1].dlg": {
-      "pl": "„- FEVER TIME! Przywalcie tym nieprzytomnym Bloodfiends tam, by zdobyć DODATKOWE punkty!\n„- O Barberze... tak flirciarskie wykręcanie się od reguł nie może służyć zdrowiu gry.\n„- Tak jest zabawniej, nie martwcie się!",
+      "pl": "- FEVER TIME! Przywalcie tym nieprzytomnym Bloodfiends tam, by zdobyć DODATKOWE punkty!\n- O Barberze... tak flirciarskie wykręcanie się od reguł nie może służyć zdrowiu gry.\n- Tak jest zabawniej, nie martwcie się!",
       "kr_sha256": "9834eb5b50125beeedfd0a7fb94e0645495b09dcd77ac3e81bd240381ea23ae5",
       "en_sha256": "bd11389ada9c444771606de3343dbb2490dd7216d69f1220a73974a93ecaaf8e",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_destroy_22_1].dlg": {
-      "pl": "„- Punkty bonusowe za trafienie w naklejkę na ramieniu.\n„- Prosimy, prosimy pamiętać, by odebrać waszą specjalną nagrodę przy wyjściu.",
+      "pl": "- Punkty bonusowe za trafienie w naklejkę na ramieniu.\n- Prosimy, prosimy pamiętać, by odebrać waszą specjalną nagrodę przy wyjściu.",
       "kr_sha256": "17b5c1f0fbf2f66c458cb4ac54d916bb358103b9fba88a21874834a635189db8",
       "en_sha256": "d56b3acfbe3c4a3f0f24c70bca244ce3a6529401c1368cf0ba222ed2b9c0b4b9",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_destroy_22_2].dlg": {
-      "pl": "„- Specjalną nagrodą jest... darmowe wejście do Haunted: Bloody Mary.\n„- Teraz możecie doświadczyć spoooookiego Haunted: Bloody Mary, nie płacąc paczką krwi! Prosimy dobrze się bawić!",
+      "pl": "- Specjalną nagrodą jest... darmowe wejście do Haunted: Bloody Mary.\n- Teraz możecie doświadczyć spoooookiego Haunted: Bloody Mary, nie płacąc paczką krwi! Prosimy dobrze się bawić!",
       "kr_sha256": "3f1f9d1157f7ea9cf3adf1f20f03e4391cb6da5ef27e803553b4c2be0ded5874",
       "en_sha256": "ff5ffa4c31adf06e32e048e819b8349fab1e39af787c897bdd68ed90bd3ddad9",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialbuff_22_1].dlg": {
-      "pl": "„- Ah... chyba smakowali im hemobary. Odgrywają gniewne Bloodfiends zadowalająco.\n„- Oni naprawdę są zli.\n„- Hę? Naprawdę...?\n„- Cóż, hemobary są obrzydliwe.",
+      "pl": "- Ah... chyba smakowali im hemobary. Odgrywają gniewne Bloodfiends zadowalająco.\n- Oni naprawdę są zli.\n- Hę? Naprawdę...?\n- Cóż, hemobary są obrzydliwe.",
       "kr_sha256": "3fdefa0ee9c2131fdacaf6b1f7f2c6092e0e11f411c25753d6ae25d352aee039",
       "en_sha256": "a91e8a1f357d12c700a6370a26a5b01e7ee4f910368125f151a26e1941e78f66",
       "origin": "ai"
@@ -109,67 +109,67 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialgimmick_22_1].dlg": {
-      "pl": "„- ... Czyż to pytanie nie jest odrobinę za trudne?\n„- Ojciec podniósł poziom trudności pytań, by atrakcja była przyjemna także dla dorosłych.\n„- Haaah...",
+      "pl": "- ... Czyż to pytanie nie jest odrobinę za trudne?\n- Ojciec podniósł poziom trudności pytań, by atrakcja była przyjemna także dla dorosłych.\n- Haaah...",
       "kr_sha256": "dfdd2e5ac3a482f1fdf976718bffe5865e27bbfcd88e8f531a59c07451f5a460",
       "en_sha256": "9390682766e55b5a8f49fa3c9d49aacb7bd9fef04dec35a66ab76ba96bfdc957",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialskill_22_1].dlg": {
-      "pl": "„- Bloodfiends przygotowują przerażający szturm.\n„- O nie! Kto, jeśli nie nasi najmilszi goście, powstrzyma ten wielki, straszliwy atak?",
+      "pl": "- Bloodfiends przygotowują przerażający szturm.\n- O nie! Kto, jeśli nie nasi najmilszi goście, powstrzyma ten wielki, straszliwy atak?",
       "kr_sha256": "549ed8cca1ffb498eb21d81e654ff58d39426ac0a66f096c27084bf282a5a4d7",
       "en_sha256": "4515ad6d4e755623dc60c3929a83ac1e7f959591d1c67ea33cd8ac8855f6181a",
       "origin": "ai"
     },
     "dataList[id=announcer_equip_22_1].dlg": {
-      "pl": "„- Wiem, że dzieciaczki czekały na ten moment~!\n„- ... «Dziś Jestem Fikserem Tutajszej Strefy» czas.\n„- Atrakcja zaraz się rozpocznie. Prosimy wejść w porządku.",
+      "pl": "- Wiem, że dzieciaczki czekały na ten moment~!\n- ... «Dziś Jestem Fikserem Tutajszej Strefy» czas.\n- Atrakcja zaraz się rozpocznie. Prosimy wejść w porządku.",
       "kr_sha256": "2baf9dc2518ef4e8f5f54cb934f9782178ed041f40b2fc96904e10f3db9874f5",
       "en_sha256": "1242649836e0a4f93655fc7e9cd8aa6fa92357be9c28d962c88991c154d68c00",
       "origin": "ai"
     },
     "dataList[id=announcer_killenemy_22_1].dlg": {
-      "pl": "„- Hej, wy tam! Zejdź ze sceny, jeśli jesteś martwy!\n„- Jeśli jesteście ranni, prosimy odwiedzić ambulatorium albo odebrać hemobar.\n„- No, więc! Następna fala Bloodfiends, wejście ze sceny po lewej!",
+      "pl": "- Hej, wy tam! Zejdź ze sceny, jeśli jesteś martwy!\n- Jeśli jesteście ranni, prosimy odwiedzić ambulatorium albo odebrać hemobar.\n- No, więc! Następna fala Bloodfiends, wejście ze sceny po lewej!",
       "kr_sha256": "2561febdea98bdcb527c0cebb983dde4b6c5a131d6ed17c08235439ac4db3123",
       "en_sha256": "6acccb06d832783fcfd3767caa0007d437d9dca43bfefaaf6d2bc36899baca5e",
       "origin": "ai"
     },
     "dataList[id=announcer_multikillenemy_22_1].dlg": {
-      "pl": "„- Co za występ! Psst, Kapłanie. Czemu oni wszyscy padają jak w dwa uderzenia?\n„- Kolejny świetny Fikser! ... Chyba że był jakiś wypadek na scenie.\n„- ... Skoro mają padać tak niepozornie, to niech lepiej idą się prześpią.",
+      "pl": "- Co za występ! Psst, Kapłanie. Czemu oni wszyscy padają jak w dwa uderzenia?\n- Kolejny świetny Fikser! ... Chyba że był jakiś wypadek na scenie.\n- ... Skoro mają padać tak niepozornie, to niech lepiej idą się prześpią.",
       "kr_sha256": "97e3f9a4590dfdabe717cb5311242a82a6161209230878ca02476804f9665d10",
       "en_sha256": "b984787cb4d96e8d6386aabc30263cfcc02aab8de2d907392a57744918a2e9b2",
       "origin": "ai"
     },
     "dataList[id=announcer_round_givebigdmg_22_1].dlg": {
-      "pl": "„- T-to może było za mocn—\n„- Co za swing! Słyszycie, jak wasz stres odlatuje w dal?!",
+      "pl": "- T-to może było za mocn—\n- Co za swing! Słyszycie, jak wasz stres odlatuje w dal?!",
       "kr_sha256": "8817236488e7f828b3bc1bb9f63605667d94856f7d54b39f06ad7465f6a702a3",
       "en_sha256": "4087878d2e9940494cbbe7c20449a5fd0094cd9b98ecfc5f787380163bd6250b",
       "origin": "ai"
     },
     "dataList[id=announcer_round_givebigdmg_22_2].dlg": {
-      "pl": "„- Pani Dulcineo, czyżby tamten Bloodfiend, który musiał pójść wcześniej do ambulatorium, czuł się dobrze?\n„- Ma lekki siniak, ale będzie okej. ... Czy to metalowy kij?\n„- ... Oczywiście, że nie, moja pani! To piankowy kij!",
+      "pl": "- Pani Dulcineo, czyżby tamten Bloodfiend, który musiał pójść wcześniej do ambulatorium, czuł się dobrze?\n- Ma lekki siniak, ale będzie okej. ... Czy to metalowy kij?\n- ... Oczywiście, że nie, moja pani! To piankowy kij!",
       "kr_sha256": "f8cc45253eb8077567f9a0509eddbdd84c95b3edfb607bed248eb04ab5281a51",
       "en_sha256": "6d58b11e777477a425ca18b29c6c5d26302a1544272a7f28bb0bb7f91ae552b7",
       "origin": "ai"
     },
     "dataList[id=announcer_round_takebigdmg_22_1].dlg": {
-      "pl": "„- Jeśli czujecie się zmęczeni, śmiało idźcie odpocząć.\n„- Prosimy zapytać jednego z uprzejmych Bloodfiends o drogę wyjścia~",
+      "pl": "- Jeśli czujecie się zmęczeni, śmiało idźcie odpocząć.\n- Prosimy zapytać jednego z uprzejmych Bloodfiends o drogę wyjścia~",
       "kr_sha256": "a2f769bba25034e35848b192c2e6c779248f1f40cc6854bb62a4242b7c31f06d",
       "en_sha256": "18d126920812f0913c9c56d1512c9fce80504011ee53c40877a16c477550c184",
       "origin": "ai"
     },
     "dataList[id=announcer_round_takebigdmg_22_2].dlg": {
-      "pl": "„- Wyjście z tyłu po lewej! I powrót z tyłu po lewej!\n„- T-to narracja z wejścia. Tutaj jest «wyjście z przodu po prawej»...",
+      "pl": "- Wyjście z tyłu po lewej! I powrót z tyłu po lewej!\n- T-to narracja z wejścia. Tutaj jest «wyjście z przodu po prawej»...",
       "kr_sha256": "233a62b397d64b9fe73e621a1c7df70377a675600cb4d57c03145a50139d0a12",
       "en_sha256": "e820f3722f735870920020e41afd927bd55edf9a0720401f1565a2e62beae484",
       "origin": "ai"
     },
     "dataList[id=announcer_specialcheer_22_1].dlg": {
-      "pl": "„- No no! Timer wciąż tyka! Tylko nie mówcie, że jesteście już wykończeni!\n„- Jeśli jesteście duchowo zmęczeni, nie wahajcie się mnie odwiedzić.",
+      "pl": "- No no! Timer wciąż tyka! Tylko nie mówcie, że jesteście już wykończeni!\n- Jeśli jesteście duchowo zmęczeni, nie wahajcie się mnie odwiedzić.",
       "kr_sha256": "9f861f262e65a37da521b040f8f3328cf4973b8df85fe237193f744cf89c6705",
       "en_sha256": "2171f5b7c87629187e8fa74ec48d07b361e205cd281a14e382743582550be166",
       "origin": "ai"
     },
     "dataList[id=announcer_specialcheer_22_2].dlg": {
-      "pl": "„- Popatrzcie na nich, chwiejących się z boku na bok tak niezdarnie.\n„- Ja przypuszczam, że to mogłoby być kolejnym sposobem na cieszenie się tym—\n„- Nie zmywajcie im. Ja nie dostrzegam w tym nic, co choćby z daleka byłoby rozrywką.",
+      "pl": "- Popatrzcie na nich, chwiejących się z boku na bok tak niezdarnie.\n- Ja przypuszczam, że to mogłoby być kolejnym sposobem na cieszenie się tym—\n- Nie zmywajcie im. Ja nie dostrzegam w tym nic, co choćby z daleka byłoby rozrywką.",
       "kr_sha256": "8311fca965952b9d1adbed360109aee9bcc50802b6e4eed9077be6cd71bc0590",
       "en_sha256": "c18588477438bf4a183f9102d256f862c3ffde809d5b50cae575f43270977802",
       "origin": "ai"

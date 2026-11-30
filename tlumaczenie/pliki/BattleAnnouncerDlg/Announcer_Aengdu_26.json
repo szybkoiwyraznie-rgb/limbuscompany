@@ -1,175 +1,175 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_26_1].dlg": {
-      "pl": "„Rzeczywiście... Taka forma ataku była najbardziej odpowiednia wobec tamtego przeciwnika. Dobrze zadane.",
+      "pl": "Rzeczywiście... Taka forma ataku była najbardziej odpowiednia wobec tamtego przeciwnika. Dobrze zadane.",
       "kr_sha256": "f5e44755d9feecbb833668b3c6496ce7197cd66273e783f17ad7214dfa9ed373",
       "en_sha256": "fdbafd8b002f452f6aee1796455272c8cd9b91a2dbfa9ff77a530184657c9d53",
       "origin": "ai"
     },
     "dataList[id=announcer_advatk_physical_26_1].dlg": {
-      "pl": "„Wyborny kąt cięcia.",
+      "pl": "Wyborny kąt cięcia.",
       "kr_sha256": "07116b3a58f20baf138e7bbb58b0d6239f4cbd41ad518cc8fdb246e1a460751e",
       "en_sha256": "8a28982282d6fc93880c8f1fb0c065153e851cfaac70197f9092f771b404b8db",
       "origin": "ai"
     },
     "dataList[id=announcer_ally_advex_26_1].dlg": {
-      "pl": "„Ciężar krwi przelanej przez towarzyszy nie może być bagatelizowany. Pozostali Salsu są świadomi tej wagi; toteż i to przeciwnictwo należycie pokonamy.",
+      "pl": "Ciężar krwi przelanej przez towarzyszy nie może być bagatelizowany. Pozostali Salsu są świadomi tej wagi; toteż i to przeciwnictwo należycie pokonamy.",
       "kr_sha256": "41c51536d50afafc1aae3a32de413c7629159c15d6f3e74fbcf79cbf2a8d5bee",
       "en_sha256": "db14a7870e0316550db813e3a6b1f1c9b47eae27f5719565743ca5f110d500f9",
       "origin": "ai"
     },
     "dataList[id=announcer_ally_break_26_1].dlg": {
-      "pl": "„Jeszcze nie czas na sen, noc bowiem wciąż daleko...",
+      "pl": "Jeszcze nie czas na sen, noc bowiem wciąż daleko...",
       "kr_sha256": "643b8601502e561210b10ce63c33860a3bf33e369be2337fc024c09c88638db6",
       "en_sha256": "0db955abffcf9de515e3c21c0c54b75ac5f569880d7dbf8ea15cf74f64852f44",
       "origin": "ai"
     },
     "dataList[id=announcer_ally_dead_26_1].dlg": {
-      "pl": "„Nie przystoi Salsu tyle rozpaczać nad utratą towarzysza, lecz... w moim wnętrzu wciąż mieszka ludzkie serce. Jest to dość... bolesne.",
+      "pl": "Nie przystoi Salsu tyle rozpaczać nad utratą towarzysza, lecz... w moim wnętrzu wciąż mieszka ludzkie serce. Jest to dość... bolesne.",
       "kr_sha256": "ee4f650e7cf9a020c2378920173f7b01319e3a2e07a74442fcf74875c03dceb4",
       "en_sha256": "f0ecaeca380fec6f4f99454e48d7c8b3d8ecaf84a5cc8d9204938525ed335fc0",
       "origin": "ai"
     },
     "dataList[id=announcer_ally_specialbuff_26_1].dlg": {
-      "pl": "„Widzę, że morale waszych sił kwitnie. Jakby delektowanie się chrupką bryzą pod jasnym księżycem wśród wspólników.",
+      "pl": "Widzę, że morale waszych sił kwitnie. Jakby delektowanie się chrupką bryzą pod jasnym księżycem wśród wspólników.",
       "kr_sha256": "5ca1c0365f3986dc860b959f629f9d1f8220e20f52f21f14c19ffc910a710f56",
       "en_sha256": "3f03d975eb1e63cee8fb5da55641e179686deec47eafe995a320b75f58549108",
       "origin": "ai"
     },
     "dataList[id=announcer_ally_specialdebuff_26_1].dlg": {
-      "pl": "„Czy zmęczenie was trapi? Mm... wasze oblicza zdają się dość bladawe.",
+      "pl": "Czy zmęczenie was trapi? Mm... wasze oblicza zdają się dość bladawe.",
       "kr_sha256": "364db471e867ca5e9660031c8885bc8a1500da10ff38883b990e6b4c4a717d66",
       "en_sha256": "ba1a3a51d4b73327fb5a2eb5797c696674f7ae8ee39f9ef340b12ff74e2a9ce0",
       "origin": "ai"
     },
     "dataList[id=announcer_cheer_26_1].dlg": {
-      "pl": "„Życzę pomyślnych nowin waszej walce.",
+      "pl": "Życzę pomyślnych nowin waszej walce.",
       "kr_sha256": "8c0170feedb5bbcbcd9e6132506ad9cce4c908f3abf704b925b7403042f71746",
       "en_sha256": "7cdb7e1561713f0736e0cad7ceced88dceafd360de9ec23100f4ac7b490697f2",
       "origin": "ai"
     },
     "dataList[id=announcer_cheer_26_2].dlg": {
-      "pl": "„Odwrót to już nie opcja. Jedyna droga naprzód będzie utkana z dobycia waszych mieczy. Niech łotrzykowaci poczują, jak wasza zimna stal rozłupuje ich aż do kości!",
+      "pl": "Odwrót to już nie opcja. Jedyna droga naprzód będzie utkana z dobycia waszych mieczy. Niech łotrzykowaci poczują, jak wasza zimna stal rozłupuje ich aż do kości!",
       "kr_sha256": "a1d8c8bbc6a5722c7b053ef4bc70836519cb9e2047cf30721eee07a2b54b58d2",
       "en_sha256": "0bf8e09cea9184caacaa2b29ea7619c922b01df7d784b8724734a95992723aae",
       "origin": "ai"
     },
     "dataList[id=announcer_danger_26_1].dlg": {
-      "pl": "„Oto nadszedł moment wymogu; jedno starcie może być rozstrzygaczem waszego losu. Bądźcie ostrożni, acz odważni; tak nauczał nas Mentor.",
+      "pl": "Oto nadszedł moment wymogu; jedno starcie może być rozstrzygaczem waszego losu. Bądźcie ostrożni, acz odważni; tak nauczał nas Mentor.",
       "kr_sha256": "68b54d9b46f56af1db821d55e919f2ab26f5de63cbafd48384cb93e5c31ea116",
       "en_sha256": "9113a3deef441d598b46c5bb3a1d2b9d058ff631ad02a3788d73bfc89d37ddbe",
       "origin": "ai"
     },
     "dataList[id=announcer_disadvatk_attr_26_1].dlg": {
-      "pl": "„Cóż, niektórzy mówią, że w dyskursie strategii nigdy nie ma jednej odpowiedzi. ... Achm. Jednakże wierzę, że istnieje skala poprawności.",
+      "pl": "Cóż, niektórzy mówią, że w dyskursie strategii nigdy nie ma jednej odpowiedzi. ... Achm. Jednakże wierzę, że istnieje skala poprawności.",
       "kr_sha256": "0b39a1511dc6f09f207af42e35bad3170c6cd5ad6354745136ff1d8ea9c59a25",
       "en_sha256": "06d2510db2ce8317ce9167784484d8349b41d213c7e17b5a07ec9d00ab847b11",
       "origin": "ai"
     },
     "dataList[id=announcer_disadvatk_physical_26_1].dlg": {
-      "pl": "„Co— Ty... Musiało wam się tam puść, jak przypuszczam?",
+      "pl": "Co— Ty... Musiało wam się tam puść, jak przypuszczam?",
       "kr_sha256": "131fd726271620113401c2520083cdb5e07d1d579bcb67b78a84b0eff5921109",
       "en_sha256": "13f3afd64755c7f6e9e4a62f7e6b1a6ace317c2b44e6562ce2ee4833574ba6f4",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_adv_26_1].dlg": {
-      "pl": "„Być może należałoby przemyśleć swe położenie i wybrać ochronę samych siebie... albo, być może, uciec z obietnicą powrotu w późniejszym czasie...",
+      "pl": "Być może należałoby przemyśleć swe położenie i wybrać ochronę samych siebie... albo, być może, uciec z obietnicą powrotu w późniejszym czasie...",
       "kr_sha256": "5be9507d157f61e09e901ee78e56062fe461b4df25dc41790e2b301748ae98e5",
       "en_sha256": "bf688fe5960972943990acc60f0877ecc67306795fa65d4420e0dec1b166da1e",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_break_26_1].dlg": {
-      "pl": "„Opadające kwiaty rozsypują się w powietrzu. Mówi się, że kwiat jest najpiękniejszy w chwili rozproszonego zniżania.",
+      "pl": "Opadające kwiaty rozsypują się w powietrzu. Mówi się, że kwiat jest najpiękniejszy w chwili rozproszonego zniżania.",
       "kr_sha256": "de7cdb72cfdaf437e4bccf66096b79a4816cea5d1151b55a49b563caf5c1b6aa",
       "en_sha256": "3737f6e5d7de3e3eb48aea83d1ecb68ad3d0839a369375f06cfa4129848c455d",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_destroy_26_1].dlg": {
-      "pl": "„Czyste cięcie. Z ledwością powiedzieć, że dawniej byli jedną częścią.",
+      "pl": "Czyste cięcie. Z ledwością powiedzieć, że dawniej byli jedną częścią.",
       "kr_sha256": "d9182e3cabaab43c502e114606a39ad74e50a14ad5d7e21bbc160860006c89ca",
       "en_sha256": "1489a13374d6ed4b1ffb8affbbc88c0be9c09b2ba348b0dbb81689b3bd8979da",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_destroy_26_2].dlg": {
-      "pl": "„Odcięliście kłopotliwą część; stąd walka będzie dość łatwiejsza do prowadzenia.",
+      "pl": "Odcięliście kłopotliwą część; stąd walka będzie dość łatwiejsza do prowadzenia.",
       "kr_sha256": "264a87963b2ecc6feaf91f5c7a7362a61ecb7d7c0c90a5d56d5d13ac783f4a65",
       "en_sha256": "7462495b497a90c920af92cd5f20c18af057524c4d0b7702fad778392bcc433d",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialbuff_26_1].dlg": {
-      "pl": "„Łotrzykowacy wyglądają dość wesoło. ... Może podzielili butelkę wina cheongju?",
+      "pl": "Łotrzykowacy wyglądają dość wesoło. ... Może podzielili butelkę wina cheongju?",
       "kr_sha256": "0d5a1c4fc62f6cab56880cbecd26868a2794ecae148be959b610ea3b21c8c58e",
       "en_sha256": "f785ff0424e06f1561db86715bda8c4f8fa373d4f2a2e230f713db304a9353a3",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialdebuff_26_1].dlg": {
-      "pl": "„Strach musiał ich chwycić; złamaliście ich wole.",
+      "pl": "Strach musiał ich chwycić; złamaliście ich wole.",
       "kr_sha256": "f880af7025bb07bdbb5c8ee01abe6964178ea2b853920d4cae6806b9a4b96c0b",
       "en_sha256": "7670e465e8c84632394894a8d7c901233cc92531271a533ce18cbdac3d3442b1",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialgimmick_26_1].dlg": {
-      "pl": "„Jaką dziwaczną strategię stosują... Obserwowałem takie ekscentryki wśród Blade Lineage w partiach baduk.",
+      "pl": "Jaką dziwaczną strategię stosują... Obserwowałem takie ekscentryki wśród Blade Lineage w partiach baduk.",
       "kr_sha256": "88458c5fd982049f215f9b5823f3cefecea434f0ef094d021c8f5a7fb3f616f8",
       "en_sha256": "f47c92d9e82091686d1031612872ebc954600c39cbc180d786f436801a827cdb",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialskill_26_1].dlg": {
-      "pl": "„... Przybierają kształt nieuchronnej egzekucji. Przygotujcie stosowną kontrmiarę, albo... haah.",
+      "pl": "... Przybierają kształt nieuchronnej egzekucji. Przygotujcie stosowną kontrmiarę, albo... haah.",
       "kr_sha256": "3ad8eaabd56facff8f9f219d6f265602acce9a99ed431a0a95a0c4d6851cb9f0",
       "en_sha256": "463c3b08a353f94085a8a9de33ef95ade4c47cd53837989cb2919f46fa0acb7e",
       "origin": "ai"
     },
     "dataList[id=announcer_equip_26_1].dlg": {
-      "pl": "„Jaka to... osobliwa misja. Po co nagrywać mój— Mm. Sądzę, że nie przysługuje mi swoboda wyboru, zważywszy na okoliczności.\nMianujcie mnie Aeng-du. Jestem Salsu z Blade Lineage.",
+      "pl": "Jaka to... osobliwa misja. Po co nagrywać mój— Mm. Sądzę, że nie przysługuje mi swoboda wyboru, zważywszy na okoliczności.\nMianujcie mnie Aeng-du. Jestem Salsu z Blade Lineage.",
       "kr_sha256": "1f1c99b7db8dbd05fd7dba8f0e3f753fc7c980650a062c43bac4a40e3713900b",
       "en_sha256": "857f2e06132efdcd103921a54a1cd98b6fabae93fc25505e3a36105d32eb7c80",
       "origin": "ai"
     },
     "dataList[id=announcer_killenemy_26_1].dlg": {
-      "pl": "„Rozbijacie łotrzyków. Przy tym tempie wszyscy zostaną pocięci na kawałki. Piękny popis szermierki.",
+      "pl": "Rozbijacie łotrzyków. Przy tym tempie wszyscy zostaną pocięci na kawałki. Piękny popis szermierki.",
       "kr_sha256": "354483ce221cb5fe5b683547a8a2d7d137bcf373e242a421f4d92d7387bdacd8",
       "en_sha256": "7c1a0f6e18aa5cfbbb5684af4c7d1317536bc7d7138f0babb22b916a3e58d434",
       "origin": "ai"
     },
     "dataList[id=announcer_multikillenemy_26_1].dlg": {
-      "pl": "„Chroniono, co należało chronić, zabito, co należało zabić. To uczyniliście. Obawiam się, że ta uwaga może brzmieć dziwnie, lecz... to bardzo brzmiało jak demon klingi.",
+      "pl": "Chroniono, co należało chronić, zabito, co należało zabić. To uczyniliście. Obawiam się, że ta uwaga może brzmieć dziwnie, lecz... to bardzo brzmiało jak demon klingi.",
       "kr_sha256": "04e0e0d14a51f8615fc5b70a34398bf10842739055c4b418acadbf8b17e5cc2a",
       "en_sha256": "40b4649b994fda18e05b953d70273b937d492d494f2da41bd6939e2a6d5aba42",
       "origin": "ai"
     },
     "dataList[id=announcer_round_givebigdmg_26_1].dlg": {
-      "pl": "„Cięcie tak celne, że przecięłoby nawet światło księżyca... wybornie. Nauczyłem się dziś od was czegoś.",
+      "pl": "Cięcie tak celne, że przecięłoby nawet światło księżyca... wybornie. Nauczyłem się dziś od was czegoś.",
       "kr_sha256": "dfd474f71abe3bb4c0385a02b94638f7f68d0d3b8f1375f8739cc502eb9e4295",
       "en_sha256": "a1f5ad59e1ff550aa104419688e92df08b4f09e078f538f6b68d2710b7f20614",
       "origin": "ai"
     },
     "dataList[id=announcer_round_givebigdmg_26_2].dlg": {
-      "pl": "„Wielu Salsu mogłoby zrobić lekcję z tej walki. Dobrze zrobione.",
+      "pl": "Wielu Salsu mogłoby zrobić lekcję z tej walki. Dobrze zrobione.",
       "kr_sha256": "3c46d81ca9255a6e9c21c142dc0e1bf6dab311667443ddee13558408a3eb6f51",
       "en_sha256": "68af6ef102d3b44eed608657c3cab1e0ca7ebc60990ab7fdd654e07a0b629ed2",
       "origin": "ai"
     },
     "dataList[id=announcer_round_takebigdmg_26_1].dlg": {
-      "pl": "„Nieprzewidziana szkoda...! Wycofajcie klingę z pośpiechem!",
+      "pl": "Nieprzewidziana szkoda...! Wycofajcie klingę z pośpiechem!",
       "kr_sha256": "98507d65180d240cca782a26f069a525cd7117e4e326e564ce8e64f93ac44837",
       "en_sha256": "68ec6ca556226ce40efcee115df5a5fe7fe20456a56e50b0ca0ce0f923e82270",
       "origin": "ai"
     },
     "dataList[id=announcer_round_takebigdmg_26_2].dlg": {
-      "pl": "„Normalnie, to właśnie tutaj odwrót może być mądrą opcją, lecz zdaje się, że nie przysługuje wam taki luksus.\nHm... Chrońcie swych towarzyszy i walczcie dalej.",
+      "pl": "Normalnie, to właśnie tutaj odwrót może być mądrą opcją, lecz zdaje się, że nie przysługuje wam taki luksus.\nHm... Chrońcie swych towarzyszy i walczcie dalej.",
       "kr_sha256": "b0e07d2940b0bc147c82bf14c0f3abb4a60b485eb9a03416846cb1a3cefdc835",
       "en_sha256": "3aceb0fa1970da1491d1e294b928097c7124195df7ceea5727414335ddfbe060",
       "origin": "ai"
     },
     "dataList[id=announcer_specialcheer_26_1].dlg": {
-      "pl": "„Być może krótki odwrót pomoże. Mentor zawsze poświęcał chwilę, by opatrzyć rany naszych towarzyszy, nim ruszał naprzód.",
+      "pl": "Być może krótki odwrót pomoże. Mentor zawsze poświęcał chwilę, by opatrzyć rany naszych towarzyszy, nim ruszał naprzód.",
       "kr_sha256": "2e4dc10e5c149f01adcf3c240414848848d20b64376c52ccaf3a6432bb8c7c7d",
       "en_sha256": "33aa7de00a17804c12f34fefad3b7de4d51adfa0587e6f6883311ca37dbbb251",
       "origin": "ai"
     },
     "dataList[id=announcer_specialcheer_26_2].dlg": {
-      "pl": "„Znajdować się w gorszej pozycji w walce to po prostu codzienność życia Salsu; toteż ta sytuacja jest daleka od niezniesienia. Uspokójcie serca i czytajcie swych wrogów, a znajdziecie tę walkę daleko za sobą.",
+      "pl": "Znajdować się w gorszej pozycji w walce to po prostu codzienność życia Salsu; toteż ta sytuacja jest daleka od niezniesienia. Uspokójcie serca i czytajcie swych wrogów, a znajdziecie tę walkę daleko za sobą.",
       "kr_sha256": "07833e4d316209b47b1852392f2204d323bef84897dd69e892d52839057e3c61",
       "en_sha256": "8efcdb4f46b1571b02250e236eeb78035ff9131830a6026a773423e6bd521a5b",
       "origin": "ai"

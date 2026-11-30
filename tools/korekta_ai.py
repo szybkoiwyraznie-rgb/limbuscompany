@@ -24,8 +24,9 @@ Tryby:
 * ``podmiany`` — podmienia w tekstach AI stare formy nazw na formy Tłumacza jawną
   tabelą ``--podmiany`` (TSV: zakres KR, wzorzec regex, zamiana, uwaga): reguła działa
   tylko na wpisach, których KR zawiera ``zakres KR`` (``*`` = bez ograniczenia, ``=KR`` = KR
-  dokładnie równy), np.
-  ``paczki_ai/K06_nazwy_tlumacza_w_tekstach.tsv`` (E-092).
+  dokładnie równy, ``@ścieżka`` = plik logiczny zaczyna się od ``ścieżka``), np.
+  ``paczki_ai/K06_nazwy_tlumacza_w_tekstach.tsv`` (E-093),
+  ``paczki_ai/K07_cudzyslowy_komentatorow.tsv`` (E-094).
 
 Wpisy zwrotek ``--chronione`` (domyślnie te same co ``--nazwy``) nie są nigdy
 zmieniane — to teksty Tłumacza. Wpisy Tłumacza (bez ``origin``) nie są czytane.
@@ -336,10 +337,13 @@ def load_substitutions(path: Path) -> list[tuple[str, re.Pattern, str, str]]:
     return rules
 
 
-def apply_substitutions(pl: str, kr: str, rules, counts: collections.Counter) -> str:
+def apply_substitutions(pl: str, kr: str, rules, counts: collections.Counter, logical: str = "") -> str:
     new = pl
     for scope, pattern, repl, _ in rules:
-        if scope.startswith("="):
+        if scope.startswith("@"):
+            if not logical.startswith(scope[1:]):
+                continue
+        elif scope.startswith("="):
             if scope[1:] != kr.strip():
                 continue
         elif scope != "*" and scope not in kr:
@@ -426,7 +430,7 @@ def main(argv: list[str] | None = None) -> int:
                     kr_map, en_map = load_sources(snapshot, logical)
                 kr, en, pl = kr_map.get(addr, ""), en_map.get(addr, ""), entry["pl"]
                 if args.tryb == "podmiany":
-                    new = apply_substitutions(pl, kr, subst, counts)
+                    new = apply_substitutions(pl, kr, subst, counts, logical)
                 elif args.tryb == "mapa":
                     new = pl
                     if pl.strip() == en.strip() and (kr.strip(), en.strip()) in mapping:

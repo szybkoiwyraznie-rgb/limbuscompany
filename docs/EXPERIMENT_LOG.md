@@ -1912,3 +1912,38 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   `0be85988…82da`; `114 975 / 193 309` liści — bez zmian, bo zmieniły się
   tylko teksty AI), Czytanki v21 (112 MD, 42 pliki zmienione;
   SHA-256 `c3a2d632…5faa`).
+
+## E-094 · 2026-11-30 · Nadmiarowe „ w kwestiach komentatorów (BattleAnnouncerDlg) — patch v33
+
+- **Zgłoszenie właściciela (zrzuty z gry):** kwestie komentatorów w walce
+  zaczynają się od „ bez domknięcia, np. `Announcer_EpiSode_7`:
+  „- Trafienie krytyczne!⏎„- Ta bitwa prawie nasza, co?…”, `Announcer_Charon_3`:
+  „Pasażer przywalił im z kopyta.”. Ten błąd był już zgłaszany:
+  E-038/E-038b poprawiło wtedy tylko rodzinę `BattleSpeechBubbleDlg*`
+  (dymki postaci), a komentatorzy (`BattleAnnouncerDlg/`, fala 4, same wpisy
+  AI) zostali bez zmian. Przyczyna: poprawka trafiła do niewłaściwej rodziny,
+  bo nie sprawdzono, który plik wyświetla zgłoszony tekst.
+- **Diagnoza:** `BattleAnnouncerDlg` ma 1 982 wpisy AI w 68 plikach; 805
+  wpisów w 30 plikach ma „ na początku linii (791 bez domykającego ”,
+  12 z linią w całości w „…”). KR/EN tych kwestii nie mają cudzysłowów
+  (apostrofy w EN to skróty „That's”), więc „ dopisało AI. Wyjątek to
+  `Announcer_Charon_3` „Dwa szczury na jednym kamieniu”: EN ma tam cudzysłów,
+  a AI podwoiło „„, więc zostaje jeden „…”.
+  Inne rodziny dialogów (`.dlg`, dymki, PV, kwestie E.G.O) mają 0 takich
+  wpisów. W opisach zostają poprawne „ cytatów wieloakapitowych i nazwy w
+  samouczkach („Starcie”).
+- **Narzędzie:** `tools/korekta_ai.py podmiany` ma nowy zakres reguły
+  `@<prefiks pliku logicznego>` (np. `@BattleAnnouncerDlg/`), bo dotąd zakres
+  działał tylko po KR. Dodane testy `tests/test_korekta_ai.py` (+2, razem 99).
+- **Tabela `paczki_ai/K07_cudzyslowy_komentatorow.tsv` (2 reguły):** linia
+  w całości w „…” traci oba cudzysłowy; początkowe „ (także podwójne) bez
+  domknięcia ” w tej samej linii zostaje usunięte. Słowa cytowane w środku
+  zdania („zaufaniem”, „Binah”, „instynkt”) zostają, a wszystkie pary są
+  domknięte. Zgodnie z decyzją E-038b dymki nie mają cudzysłowów.
+- **Wynik:** zwrotka `zwrotki/ai/K07_cudzyslowy_komentatorow`, 805 adresów,
+  wpis w `REJESTR.json` po `K06`; `rebuild_store.py --check` zgodny bajt
+  w bajt; 0 wpisów Tłumacza zmienionych; w `BattleAnnouncerDlg` 0 linii
+  zaczynających się od niedomkniętego „. Wpisy zostają `origin: ai`.
+- **Wydanie:** patch v33 (`7 691 492` B, SHA-256 `51d354e1…811b`;
+  `114 975 / 193 309` liści, bez zmian). Czytanki bez zmian (v21, ten sam
+  SHA-256 — komentatorów w nich nie ma).

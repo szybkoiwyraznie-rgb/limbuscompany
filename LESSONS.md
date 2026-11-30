@@ -164,3 +164,11 @@ Nowe lekcje z tego projektu dopisuj na końcu, z datą i odnośnikiem do wpisu w
     Grzeszników” — oba wyłapane w próbce. Przy okazji: etykiety pakietu
     („— opis] ”) przeciekły do gry w 1 670 tekstach — eksport/rekonstrukcja
     musi zdejmować znaczniki struktury, a test powinien ich szukać w magazynie.
+
+34. **Poprawkę zgłoszenia z gry weryfikuj w rodzinie, którą pokazuje zrzut.**
+    (LCB, 2026-11-30, E-094.) Zgłoszenie „nadmiarowy „ w dymkach bitewnych”
+    poprawiono w E-038 w `BattleSpeechBubbleDlg`. W grze ten sam objaw
+    wyświetlali komentatorzy z `BattleAnnouncerDlg` (805 kwestii), więc
+    właściciel zgłosił go ponownie. Najpierw znajdź w magazynie dokładny
+    tekst ze zrzutu, potem przeskanuj objaw we wszystkich rodzinach dialogów,
+    a nie tylko w tej, którą sugeruje nazwa.

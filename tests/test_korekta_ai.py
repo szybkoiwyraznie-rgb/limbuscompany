@@ -113,6 +113,23 @@ class SubstitutionTests(unittest.TestCase):
         self.assertEqual(apply_substitutions("Dom Pajęczyn: Ojciec Zastępczy Kciuka", "거미집 엄지 아비", rules, counts),
                          "Dom Pająków: Piastun z Kciuka")
 
+    def test_file_prefix_scope(self) -> None:
+        rules = self.rules("@BattleAnnouncerDlg/\t(?m)^„\t\n")
+        counts: collections.Counter = collections.Counter()
+        self.assertEqual(apply_substitutions("„- Raz\n„- Dwa", "", rules, counts, "BattleAnnouncerDlg/A.json"), "- Raz\n- Dwa")
+        self.assertEqual(apply_substitutions("„Cytat”", "", rules, counts, "StoryData/A.json"), "„Cytat”")
+        self.assertEqual(apply_substitutions("„Cytat”", "", rules, counts), "„Cytat”")
+
+    def test_k07_announcer_quotes(self) -> None:
+        table = Path(__file__).resolve().parent.parent / "paczki_ai" / "K07_cudzyslowy_komentatorow.tsv"
+        rules = load_substitutions(table)
+        counts: collections.Counter = collections.Counter()
+        f = "BattleAnnouncerDlg/Announcer_EpiSode_7.json"
+        self.assertEqual(apply_substitutions("„„- Trafienie krytyczne!\n„- Ta bitwa prawie nasza, co?", "", rules, counts, f),
+                         "- Trafienie krytyczne!\n- Ta bitwa prawie nasza, co?")
+        self.assertEqual(apply_substitutions("„Warstwa została zdjęta...”", "", rules, counts, f), "Warstwa została zdjęta...")
+        self.assertEqual(apply_substitutions("Mówi się „zaufanie” — tak.", "", rules, counts, f), "Mówi się „zaufanie” — tak.")
+
 
 if __name__ == "__main__":
     unittest.main()

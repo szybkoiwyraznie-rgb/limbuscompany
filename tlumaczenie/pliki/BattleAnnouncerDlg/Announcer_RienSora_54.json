@@ -13,13 +13,13 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_adv_54_1].dlg": {
-      "pl": "„- Los umie być łagodny w ten sposób, od czasu do czasu.\n„- C-co to znaczy? Czyż P-Prescripty nie są zawsze takie łagodne?\n„- ... Sora. Nie wszystkim błogosławi przychylność boga. Jeśli ktoś jest kochany, ktoś inny musi być nienawidzony.",
+      "pl": "- Los umie być łagodny w ten sposób, od czasu do czasu.\n- C-co to znaczy? Czyż P-Prescripty nie są zawsze takie łagodne?\n- ... Sora. Nie wszystkim błogosławi przychylność boga. Jeśli ktoś jest kochany, ktoś inny musi być nienawidzony.",
       "kr_sha256": "68e507e4bbe674e4871b68d2fc6a045be5f656812ddfa5eaec9949e5a7eb3bc7",
       "en_sha256": "796393e1182798d48ebe07fa2f02daab2995ae82044f12617651a451fe06050f",
       "origin": "ai"
     },
     "dataList[id=announcer_ally_advex_54_1].dlg": {
-      "pl": "„- Muszą natknąć się na wskazówkę, by rozwiązać ten dość zawilo-poskręcony Prescript.\n„- N-nie m-martwcie się zbytnio. Los i tak jest już w-wykuty w kamień.",
+      "pl": "- Muszą natknąć się na wskazówkę, by rozwiązać ten dość zawilo-poskręcony Prescript.\n- N-nie m-martwcie się zbytnio. Los i tak jest już w-wykuty w kamień.",
       "kr_sha256": "64e0346727983bf880cf943b92df09282e68dec46cb959a1486965536f39a605",
       "en_sha256": "d498eb2410a31795756c6fdbe6632f8eb098bc45ea7a3e97b5ede8113dd34d2d",
       "origin": "ai"
@@ -55,25 +55,25 @@
       "origin": "ai"
     },
     "dataList[id=announcer_battle_win_54_1].dlg": {
-      "pl": "„- *beep* P-Prokura wykonana.\n„- *beep* Prokura wykonana.",
+      "pl": "- *beep* P-Prokura wykonana.\n- *beep* Prokura wykonana.",
       "kr_sha256": "454f390d4980be81d38c20e718abb1597fb9093ea5a0f4e0effdf615f87a7ec7",
       "en_sha256": "508e6d24d0702c6a21a9ad9e88bdeffd8c47ea56f2ce99d578e5e59a561fb6bf",
       "origin": "ai"
     },
     "dataList[id=announcer_cheer_54_1].dlg": {
-      "pl": "„- Kartka Papieru. Towarzyszyć. Obserwować. Trzynaście... Chyba to są ci.\n„- Jestem pewna, że już wam to przekazano, ale nie zwracajcie na nas uwagi. Musimy jedynie wykonać i prokurować Prescripty, jakie zostały nam wszystkim podane.",
+      "pl": "- Kartka Papieru. Towarzyszyć. Obserwować. Trzynaście... Chyba to są ci.\n- Jestem pewna, że już wam to przekazano, ale nie zwracajcie na nas uwagi. Musimy jedynie wykonać i prokurować Prescripty, jakie zostały nam wszystkim podane.",
       "kr_sha256": "342dfc2897e8f2b0e1fc816339cf20d5022845f3dbac49d224ea01a9969fbef7",
       "en_sha256": "feebe0fede042b8394de74fb2f53e831df43a439b48e41a831b78577818ae56b",
       "origin": "ai"
     },
     "dataList[id=announcer_cheer_54_2].dlg": {
-      "pl": "„- P-Panie Rien, c-czy mogę dalej wychodzić na te wyprawy z panem od czasu do czasu... n-nawet gdy moja starsza siostra Yoshihide wróci?\n„- Teraz zdaje się być zbyt wczesna pora, by rozważać takie pytania. Ale... Nie widzę, czemu nie.\n„- J-jestem szczęśliwa to słysząc, hehe.",
+      "pl": "- P-Panie Rien, c-czy mogę dalej wychodzić na te wyprawy z panem od czasu do czasu... n-nawet gdy moja starsza siostra Yoshihide wróci?\n- Teraz zdaje się być zbyt wczesna pora, by rozważać takie pytania. Ale... Nie widzę, czemu nie.\n- J-jestem szczęśliwa to słysząc, hehe.",
       "kr_sha256": "0bb65afc91b1eacbbc723de87d283db9b63db65f033fad4471a1ef1ce0815653",
       "en_sha256": "97ad22db7e96c3d44e085a5f42e215ca8f15c812aca62a5cc9597dcfbcb5f733",
       "origin": "ai"
     },
     "dataList[id=announcer_danger_54_1].dlg": {
-      "pl": "„- Z-zostaje wam niewiele czasu, by dokończyć swój... Prescript. O-o nie, co robimy? Prescript nie może zostać n-niewykonany...\n„- Hm. Chyba powinniście się spieszyć, nim los opuści waszą stronę.",
+      "pl": "- Z-zostaje wam niewiele czasu, by dokończyć swój... Prescript. O-o nie, co robimy? Prescript nie może zostać n-niewykonany...\n- Hm. Chyba powinniście się spieszyć, nim los opuści waszą stronę.",
       "kr_sha256": "87d1605f07f629e7f0c31fb51410f72a5c08483b47013cc1f6e6435b2bdd9819",
       "en_sha256": "22b039539721302ba950f275de24f4fb156e714615f8078c85eaf10d528873b9",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_destroy_54_2].dlg": {
-      "pl": "„- S-simply genialne... N-nie sądziłam, że rozwiążecie Preskryptę 【Uczyn ślepych ślepymi】 w ten sposób...!\n„- Skoro ich ramiona zostały usunięte, ich los został zapieczętowany dla wykonania waszej następnej Preskripty.",
+      "pl": "- S-simply genialne... N-nie sądziłam, że rozwiążecie Preskryptę 【Uczyn ślepych ślepymi】 w ten sposób...!\n- Skoro ich ramiona zostały usunięte, ich los został zapieczętowany dla wykonania waszej następnej Preskripty.",
       "kr_sha256": "c41aae770f8e12703ce4f05cb368a6c92f5c2f0a4e1fe481bd2ad5c879c9ca6f",
       "en_sha256": "8088a59a73ffdd6936a4a175514703f5091066d45e7fb2ee5152f71241438f23",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialgimmick_54_1].dlg": {
-      "pl": "„- Rada odemnie—świat nie jest podzielony tylko na widelce i łyżki... Złączenie ich też może być odpowiedzią.\n„- Jak fp-fpork?\n„- Poprawnie. Jak spork.",
+      "pl": "- Rada odemnie—świat nie jest podzielony tylko na widelce i łyżki... Złączenie ich też może być odpowiedzią.\n- Jak fp-fpork?\n- Poprawnie. Jak spork.",
       "kr_sha256": "8352ac84e438e16f501b82e7dd728e77a7be3de03fa7c3ad650056c2dc3c1b0c",
       "en_sha256": "bed52453e5e4eb66e14a1c2f7d5fe6fea75fa2b390b7394174ca4a2bbd796761",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_equip_54_1].dlg": {
-      "pl": "„- Wsparcie dla Proselytów... Ah, b-byłoby tak miło mieć Pana Riena przy sobie przy takiej Preskrypcie...!\n„- *beep* ... Daj mi znać, gdy będziecie gotowi. Zdaje się, że mam wam towarzyszyć.\n„- P-pan otrzymał tę samą Preskryptę co ja, P-Panie R-Rien...?! Ah... Po raz kolejny W-wola Prescriptu zbiegła się z moją. Hehe.",
+      "pl": "- Wsparcie dla Proselytów... Ah, b-byłoby tak miło mieć Pana Riena przy sobie przy takiej Preskrypcie...!\n- *beep* ... Daj mi znać, gdy będziecie gotowi. Zdaje się, że mam wam towarzyszyć.\n- P-pan otrzymał tę samą Preskryptę co ja, P-Panie R-Rien...?! Ah... Po raz kolejny W-wola Prescriptu zbiegła się z moją. Hehe.",
       "kr_sha256": "9225a8a811af9fa2817b0a2ac1d31fe8e55279daef397aac1ed31736d833f1c3",
       "en_sha256": "a782ee35756b102728754db986bccd806cd8ba3118d0b819fa7ccf5ecc451ac7",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_multikillenemy_54_1].dlg": {
-      "pl": "„- Whoa... To było t-tak cool!\n„- Chyba wkrótce otrzymają tkaninę, by wydłużyć swoje płaszcze.",
+      "pl": "- Whoa... To było t-tak cool!\n- Chyba wkrótce otrzymają tkaninę, by wydłużyć swoje płaszcze.",
       "kr_sha256": "43e9ec128277bead72bbadd9eb9caa4628a2d9e3e3277e8b854af7d37d051aa7",
       "en_sha256": "ae36df92e513df7e43dd58482bd3c79447d449c0799aef43fda617ca8ef4c605",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_round_givebigdmg_54_2].dlg": {
-      "pl": "„- Wy po prostu wykonywaliście Preskryptę daną przez Wolę Miasta. Nie trzeba być tak przesadnie wyniosłym, by odczuwać takie zawiłe emocje jak wstyd czy wyrzuty moralne, prawda?\n„- R-rozumiem, jak przykro wam musi być z ich powodu, ale P-Prescript <i>musi</i> zostać wykonany, niezależnie od wszystkiego.",
+      "pl": "- Wy po prostu wykonywaliście Preskryptę daną przez Wolę Miasta. Nie trzeba być tak przesadnie wyniosłym, by odczuwać takie zawiłe emocje jak wstyd czy wyrzuty moralne, prawda?\n- R-rozumiem, jak przykro wam musi być z ich powodu, ale P-Prescript <i>musi</i> zostać wykonany, niezależnie od wszystkiego.",
       "kr_sha256": "7ae187131e51583a9f304e456f7f63645fd1e60bc9b118d434d884393af55f01",
       "en_sha256": "01d168b56ebec851d54249e1d6ee52953c165f575c04695b0d62929a186b6d57",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_round_takebigdmg_54_2].dlg": {
-      "pl": "„- Czy wiecie, co zostaje z tych, którzy zawiedli w ochronie tego, co musieli chronić?\n„- N-nie wiem...\n„- ... Nic. Stają się pustą łupiną, wydrążoną na wskroś.",
+      "pl": "- Czy wiecie, co zostaje z tych, którzy zawiedli w ochronie tego, co musieli chronić?\n- N-nie wiem...\n- ... Nic. Stają się pustą łupiną, wydrążoną na wskroś.",
       "kr_sha256": "19ba0b9ec5406b337050e4050031a2eb1a87a3d1b3ff9edb430bd4a0de4d8889",
       "en_sha256": "1a9da1fb015b838ab2830aaba6478a7bc8af26e01e294dfca54ef8ba8becd140",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_specialcheer_54_2].dlg": {
-      "pl": "„- Hm. Chyba najlepiej zacząć przygotowania do powrotu do domu.\n„- T-tam wciąż zdaje się zostawać trochę n-nadziei, choć wygląda to p-późno cienko.",
+      "pl": "- Hm. Chyba najlepiej zacząć przygotowania do powrotu do domu.\n- T-tam wciąż zdaje się zostawać trochę n-nadziei, choć wygląda to p-późno cienko.",
       "kr_sha256": "29b2a04d08c5533ac4685bc6879a1ce7b0bc64753297181d014e80bf37073f84",
       "en_sha256": "dff390fc10faf5093eca5e3c4d48fc5e5b7557b5e8d1466b59cd57541b5bcd16",
       "origin": "ai"

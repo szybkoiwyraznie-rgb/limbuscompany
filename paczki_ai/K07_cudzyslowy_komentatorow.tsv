@@ -1,0 +1,6 @@
+# K07 — nadmiarowe cudzysłowy w kwestiach komentatorów (BattleAnnouncerDlg); wpisy zostają origin: ai.
+# Zgłoszenie właściciela (zrzuty z gry: „- Trafienie krytyczne!, „Pasażer przywalił im z kopyta.). Decyzja E-038b: dymki bez cudzysłowów.
+# KR/EN tych kwestii nie mają cudzysłowów (apostrofy w EN to skróty „That's”); „ dopisało AI na początku linii.
+# Kolumny: zakres (@ = prefiks pliku logicznego) / wzorzec regex / zamiana / uwaga. Stosowane po kolei.
+@BattleAnnouncerDlg/	(?m)^([ \t]*)„([^„”\n]*)”([ \t]*)$	\1\2\3	linia w całości w „…” → bez cudzysłowów
+@BattleAnnouncerDlg/	(?m)^([ \t]*)„+(?![^„”\n]*”)	\1	otwierające „ na początku linii bez domknięcia ” (cytat z domknięciem zostaje)

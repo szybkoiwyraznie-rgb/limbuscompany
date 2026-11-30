@@ -1,211 +1,211 @@
 {
   "entries": {
     "dataList[id=announcer_a1c5p3_ish_special_1_1].dlg": {
-      "pl": "„Ishmaelu... Nie słuchaj nikogo innego. Słuchaj tego, co mówi ci serce.",
+      "pl": "Ishmaelu... Nie słuchaj nikogo innego. Słuchaj tego, co mówi ci serce.",
       "kr_sha256": "977879bb9d9a68df6ce1aeaa4875c8673bd7cea35d04b3be0eb493bb29d97fa8",
       "en_sha256": "b09adcf16aa0fa9ae1b4645d598520ab268876e8fa2447609a3ad437b0d3493d",
       "origin": "ai"
     },
     "dataList[id=announcer_a1c7p3_don_special_1_1].dlg": {
-      "pl": "„NADCHODZĄ! BROŃCIE SIĘ!",
+      "pl": "NADCHODZĄ! BROŃCIE SIĘ!",
       "kr_sha256": "80c65cef749a2e82e9cf6067bdfeafc1cdb158fa8ce389da6dbe0380d3c06a42",
       "en_sha256": "71fce2e534a4692dc75dba9feaa5c15bacb4caaa7d84cb56e1de53a03b9d59d1",
       "origin": "ai"
     },
     "dataList[id=announcer_advatk_attr_1_1].dlg": {
-      "pl": "„Wygląda na to, że ten Grzech całkiem skutecznie wglebił się we wrogów. Tak trzymać.",
+      "pl": "Wygląda na to, że ten Grzech całkiem skutecznie wglebił się we wrogów. Tak trzymać.",
       "kr_sha256": "8a43741aa9e5d90e32d13ff82b6cbf028d8089246c9e350a7f992c098c642fd5",
       "en_sha256": "dfa8afb2ec53809c6380c55ddefa9840c1b1a26982f71f5075d74027456f6fcd",
       "origin": "ai"
     },
     "dataList[id=announcer_advatk_physical_1_1].dlg": {
-      "pl": "„Przed chwilą — świetnie. Widać było, że ten atak wszedł naprawdę mocno.",
+      "pl": "Przed chwilą — świetnie. Widać było, że ten atak wszedł naprawdę mocno.",
       "kr_sha256": "e468441f39b4aeaf48f089673b3052c08e4d4121bcafe61d4c2865709a46854a",
       "en_sha256": "635c954f0f9ce6df1839e328538c61cabd025e1d6e3ece21b23267a279a6b2de",
       "origin": "ai"
     },
     "dataList[id=announcer_ally_adv_1_1].dlg": {
-      "pl": "„Wygląda, że sprzyja nam los? Póki tak jest, nie zatrzymujmy się.",
+      "pl": "Wygląda, że sprzyja nam los? Póki tak jest, nie zatrzymujmy się.",
       "kr_sha256": "a5fbeec8a0c3581bbbac0536cf5592bf1a15d0b8b1748c709709d8c9113c5824",
       "en_sha256": "9202555bd1814e08d6f96f66b8440b1c9b89df281dca351bf85b434445330627",
       "origin": "ai"
     },
     "dataList[id=announcer_ally_break_1_1].dlg": {
-      "pl": "„Ojej, zaraz czeka was niemiłosierna czterdziestka...",
+      "pl": "Ojej, zaraz czeka was niemiłosierna czterdziestka...",
       "kr_sha256": "8f096bd7574af508f2d06b9849fbfa19b7e0073d8ede082d2eec3897fc06ee23",
       "en_sha256": "1a63c3ad6f423c595c07a770d65cb41e52ff543b3adf09d51d859eb87fa40e94",
       "origin": "ai"
     },
     "dataList[id=announcer_ally_dead_1_1].dlg": {
-      "pl": "„Grzesznik zmarł. Oczywiście mogę ich później przywrócić...",
+      "pl": "Grzesznik zmarł. Oczywiście mogę ich później przywrócić...",
       "kr_sha256": "2127666a8d82cc3e59704e9e86d472b9a5709790b8fabd97d11f949886e465ca",
       "en_sha256": "1113319e675e52708de7dbb7bf69c4266c748f541704705d937480f93d1ce003",
       "origin": "ai"
     },
     "dataList[id=announcer_ally_specialbuff_1_1].dlg": {
-      "pl": "„Widzę, że czujecie się lepiej niż zwykle. Póki ten rozpęd trwa, walczmy dalej.",
+      "pl": "Widzę, że czujecie się lepiej niż zwykle. Póki ten rozpęd trwa, walczmy dalej.",
       "kr_sha256": "49023ae6517058da25e37d3de395394f5ba76572c92b78038e2e42d798198584",
       "en_sha256": "4e6a774c1c39dff052bf1baf773d1ac5972c413ff45005fef2d14c59620e94fb",
       "origin": "ai"
     },
     "dataList[id=announcer_ally_specialdebuff_1_1].dlg": {
-      "pl": "„Wygląda na drobną perturbację. Wszystko u was w porządku? No cóż, i tak nie mam jak pomóc...",
+      "pl": "Wygląda na drobną perturbację. Wszystko u was w porządku? No cóż, i tak nie mam jak pomóc...",
       "kr_sha256": "2ff9538e447d9dca914d90ec6600304ac1b1363a5d49f16a2335a6cf9e08db46",
       "en_sha256": "13297d872aaebc05300003a9c970d910a3ed5299942c4d8f370101d53b4eccea",
       "origin": "ai"
     },
     "dataList[id=announcer_cheer_1_1].dlg": {
-      "pl": "„Mój zegar nie jest magicznym panaceum na wasze kłopoty... Nie ruszajcie na oślep, dobrze?",
+      "pl": "Mój zegar nie jest magicznym panaceum na wasze kłopoty... Nie ruszajcie na oślep, dobrze?",
       "kr_sha256": "21f4a2af7a7f7448dfa8d64153b6de30564e36410f473086604abf518c0f0be1",
       "en_sha256": "c8304c6e2d3a8f3698d357427353a2c8d25d1a2cb0e4630468f0437884f02253",
       "origin": "ai"
     },
     "dataList[id=announcer_cheer_1_2].dlg": {
-      "pl": "„Starajcie się nie nadwyrężać zdrowia. Nie, to... to ja... po prostu się o was martwię.",
+      "pl": "Starajcie się nie nadwyrężać zdrowia. Nie, to... to ja... po prostu się o was martwię.",
       "kr_sha256": "170009d889f959fed256a5695a9d83eb276cad9dd9b77cbb6580f1b4aca4bd67",
       "en_sha256": "a44bedde51830c30b7637e8e752578fa6bd774b176f36568102754e0ef1683f6",
       "origin": "ai"
     },
     "dataList[id=announcer_danger_1_1].dlg": {
-      "pl": "„To wygląda na krytyczny moment, nie? Liczę na to, że podejmiecie właściwą decyzję.",
+      "pl": "To wygląda na krytyczny moment, nie? Liczę na to, że podejmiecie właściwą decyzję.",
       "kr_sha256": "e2d3627dd9506c6fe7c7d28faddf48091b1117895b1b02f686cbb07ff1cd8ace",
       "en_sha256": "7bc7167f8e0bc89eb75c60fae4362da06268554c9c70317085fb9ab1a10153a8",
       "origin": "ai"
     },
     "dataList[id=announcer_disadvatk_attr_1_1].dlg": {
-      "pl": "„Och... Ten Grzech chyba niezbyt wszedł. Następnym razem wycelujmy lepiej.",
+      "pl": "Och... Ten Grzech chyba niezbyt wszedł. Następnym razem wycelujmy lepiej.",
       "kr_sha256": "2145c92b73fa0ef207de3f3f4c0d3eade02e6e81426b4ff5e41932aed28f4e72",
       "en_sha256": "f7c227023f0a655dfbf3f3d42fa5f96582a58ec9c32ef5facb9b9dcbe9cbfb21",
       "origin": "ai"
     },
     "dataList[id=announcer_disadvatk_physical_1_1].dlg": {
-      "pl": "„Szkoda. Nasz atak chyba nie wszedł do końca.",
+      "pl": "Szkoda. Nasz atak chyba nie wszedł do końca.",
       "kr_sha256": "579ddbad011e7de23391c7b0a1e34b2bda616e1f49cbe9ac757b8c20be41e0ce",
       "en_sha256": "cc55f32859af70d24048bdf3fcbfc4364f38ab0ccc522e0b948f702ed5943fec",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_adv_1_1].dlg": {
-      "pl": "„Jak nic, przy tym tempie wrogowie wygrają. Wtedy przyjdzie mi znów nakręcić zegar.",
+      "pl": "Jak nic, przy tym tempie wrogowie wygrają. Wtedy przyjdzie mi znów nakręcić zegar.",
       "kr_sha256": "b09d0a120287a7de134c94a983019da9edbecf35ea4f18acb1b898f25685e47e",
       "en_sha256": "cc6d5a9831cdd500175922692208664875c7dd4502ac4e87d77775a4ff475716",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_break_1_1].dlg": {
-      "pl": "„Wrogowie się zachwiali. Można atakować bez obaw.",
+      "pl": "Wrogowie się zachwiali. Można atakować bez obaw.",
       "kr_sha256": "532c819000f956d6ee9d859b48ea571b72bb2d9faad4ab9cbf168c2ae5ac8e8d",
       "en_sha256": "80473ecafc8e9f34ba0fd3490a530f2f3dfbc345d1cd0332f3b55f8bc523c8ba",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_destroy_1_1].dlg": {
-      "pl": "„Świetnie, jedną z części wroga rozbiliśmy. Teraz celujmy w resztę tak samo.",
+      "pl": "Świetnie, jedną z części wroga rozbiliśmy. Teraz celujmy w resztę tak samo.",
       "kr_sha256": "2c993b8483bde01eaee752e745e50f1004531106fa53abc283b8c000b83df061",
       "en_sha256": "5a8071e7213ce424ceb93e38a0b27245bdf43e55cdeb4a96266de97a543b0bee",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_destroy_1_2].dlg": {
-      "pl": "„Część wroga zniszczona. Jeszcze tylko odrobinę więcej wysiłku.",
+      "pl": "Część wroga zniszczona. Jeszcze tylko odrobinę więcej wysiłku.",
       "kr_sha256": "d1295d254da92f9ee2f74fe2e4d402f3654d30bc216f2a42bed087338e2aa716",
       "en_sha256": "70aa61fdc255c94591c40f11618752cc2dff951d162bd9cdae6fe1e5fc41fe68",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialbuff_1_1].dlg": {
-      "pl": "„Chyba szykują jakiś korzystny dla siebie numer? Trzeba by się strożyć.",
+      "pl": "Chyba szykują jakiś korzystny dla siebie numer? Trzeba by się strożyć.",
       "kr_sha256": "f877b398c49dde0de980a425bae28ddeaffc30be15b4845d7a41578a1dde95bd",
       "en_sha256": "f695e753a171cfc52a7bc064f59966a30e41d0428c7a943b4a636ec1590d3bf4",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialdebuff_1_1].dlg": {
-      "pl": "„Wrogom chyba coś dolega. Wykorzystajmy to.",
+      "pl": "Wrogom chyba coś dolega. Wykorzystajmy to.",
       "kr_sha256": "9178a5468c6ee14e928efa86158e4bfe37428045200b0b7a71e0d9a978c70bc4",
       "en_sha256": "7c18292be1f186b537e4451497f660fc2a34b3c5ce8962ecfbe44873fdb1b91d",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialgimmick_1_1].dlg": {
-      "pl": "„Czy to tylko ja, czy... coś złowrogiego się zbliża?",
+      "pl": "Czy to tylko ja, czy... coś złowrogiego się zbliża?",
       "kr_sha256": "6423abb989496067041d41415aebeea3695c68b3cf689e2220685a4e300cd4f0",
       "en_sha256": "1734324a4312966b06197b9e875ac6518938a6bfa7207fcb0811fd3404b74280",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialskill_1_1].dlg": {
-      "pl": "„Mam wrażenie, że wrogowie zaraz zrobią coś naprawdę złego. Przygotujcie się, dobrze?",
+      "pl": "Mam wrażenie, że wrogowie zaraz zrobią coś naprawdę złego. Przygotujcie się, dobrze?",
       "kr_sha256": "50c1d9e34c75da1ffc66d7d723aceb374814cf366504d46fba41f2c13e406d74",
       "en_sha256": "90019d9f1146e6e30b000e3fc0bf62eb902667d4433375589f762978c20ebddd",
       "origin": "ai"
     },
     "dataList[id=announcer_equip_1_1].dlg": {
-      "pl": "„Wiem, to samo znudzone oblicze jak zawsze... ale oto jestem.",
+      "pl": "Wiem, to samo znudzone oblicze jak zawsze... ale oto jestem.",
       "kr_sha256": "896541c60702fd7541c9ac4d3029251379f48418160b9ad4ac5e85271ae4f25d",
       "en_sha256": "e3e25197c2faea24a719eb295a6df0df397ca22b13a551d38f73b5df7521f858",
       "origin": "ai"
     },
     "dataList[id=announcer_killenemy_1_1].dlg": {
-      "pl": "„Dobrze. Grzesznik zdołał powalić wroga. Póki ten rozpęd trwa, ruszajmy.",
+      "pl": "Dobrze. Grzesznik zdołał powalić wroga. Póki ten rozpęd trwa, ruszajmy.",
       "kr_sha256": "b005779fc859ccfbbe2203ba7e48248be99a716b5261a921dc0da19b65845410",
       "en_sha256": "fcb76e403cf4723f9f64d51f6ad766398ec8907ca369e624ce9e92ae096552f8",
       "origin": "ai"
     },
     "dataList[id=announcer_multikillenemy_1_1].dlg": {
-      "pl": "„Jeden z Grzeszników pokonał kilku wrogów naraz. Zalegam wam kilka słów uznania.",
+      "pl": "Jeden z Grzeszników pokonał kilku wrogów naraz. Zalegam wam kilka słów uznania.",
       "kr_sha256": "6ee773431d79f4f49b17b9fb0890da60f298d0f19b95f140925fb11f76bc233c",
       "en_sha256": "739feb59000038606da66e24c18549b87846d2be9ea7f7eb5ae22ebeaa1dc681",
       "origin": "ai"
     },
     "dataList[id=announcer_round_givebigdmg_1_1].dlg": {
-      "pl": "„Ten cios był naprawdę świetny. Może tak dalej, dobrze?",
+      "pl": "Ten cios był naprawdę świetny. Może tak dalej, dobrze?",
       "kr_sha256": "ace16777e0f10309cce330461d9f93bf88fd226377a014243c3aef32bc239d82",
       "en_sha256": "0fa7a5ec18eba13b0881ef900bded99ac0db6089c112aca0159592d92b89e216",
       "origin": "ai"
     },
     "dataList[id=announcer_round_givebigdmg_1_2].dlg": {
-      "pl": "„Zróbcie to jeszcze raz. Macie w sobie drugi miażdżący cios, prawda?",
+      "pl": "Zróbcie to jeszcze raz. Macie w sobie drugi miażdżący cios, prawda?",
       "kr_sha256": "66fba4b27d9109af4f2b6110bffe2defe3fdeb634bf0aad04322620b72aee4e7",
       "en_sha256": "0d5f3cd933b144b93fb2b26767d671bbef8e724ea3886b8df492e587b34f4c17",
       "origin": "ai"
     },
     "dataList[id=announcer_round_takebigdmg_1_1].dlg": {
-      "pl": "„Ktoś dostał poważnie, nie?",
+      "pl": "Ktoś dostał poważnie, nie?",
       "kr_sha256": "e669ba319e4e03e944f5982e6ed5b87fa2aa656732c95718e575f36b1de17f9f",
       "en_sha256": "8c13016730f3c36acc81440445a13ab78c8b5b19a653302abf902dc5162aad4d",
       "origin": "ai"
     },
     "dataList[id=announcer_round_takebigdmg_1_2].dlg": {
-      "pl": "„Tożsamość poniosła poważne uszczerbki.",
+      "pl": "Tożsamość poniosła poważne uszczerbki.",
       "kr_sha256": "8476ea66db8602649cd1c42cfbf42243d0403579af5a33c54a2cf01fff5285cf",
       "en_sha256": "388dc50efe6621993067b7dbedfb957eb2eff404181d46e961fec7527f166467",
       "origin": "ai"
     },
     "dataList[id=announcer_special9999_1_1].dlg": {
-      "pl": "„Nie będę ukrywać — sytuacja nie wygląda dobrze. Lecz nigdyśmy się nie poddawali. Skupmy się i walczmy dalej.",
+      "pl": "Nie będę ukrywać — sytuacja nie wygląda dobrze. Lecz nigdyśmy się nie poddawali. Skupmy się i walczmy dalej.",
       "kr_sha256": "574a83c259912bc111378dcf29cbfa4bcd99c4afaca13f1ba903edf4f43ef1d7",
       "en_sha256": "71029201f70e0b7bbc395781c6c45d41ad415e41878e0ba1692fd316cf8893eb",
       "origin": "ai"
     },
     "dataList[id=announcer_special9999_1_2].dlg": {
-      "pl": "„Nawet... nawet jeśli was zabiją, nie przestanę nakręcać zegara. Proszę, wytrzymajcie.",
+      "pl": "Nawet... nawet jeśli was zabiją, nie przestanę nakręcać zegara. Proszę, wytrzymajcie.",
       "kr_sha256": "470838c2a9caeb29a8188f3c72a17a253ddef3627c66d9f89ee268101a944da5",
       "en_sha256": "3df4ac0dd2784357fca13ba64a121b84fb551d123755ddfa0c45dfd7bba18cb2",
       "origin": "ai"
     },
     "dataList[id=announcer_special9999_1_3].dlg": {
-      "pl": "„To... naprawdę ma to w ogóle koniec?",
+      "pl": "To... naprawdę ma to w ogóle koniec?",
       "kr_sha256": "9b3f3d3a739ca0fa5404b7a34f2c3e2753efdbbebe27479a340075e3ef802fc2",
       "en_sha256": "47c3d738b3112da3e85f89d5f0fcb74ad4a62c6fbb2f5413717565ccb6eecc26",
       "origin": "ai"
     },
     "dataList[id=announcer_special9999_1_4].dlg": {
-      "pl": "„Oni znowu... się zjawiają? Cóż to w ogóle...",
+      "pl": "Oni znowu... się zjawiają? Cóż to w ogóle...",
       "kr_sha256": "378c993885665ab001756a26436c27231339f069ff744e87ce068039173940e3",
       "en_sha256": "ec807b8e96750fb80c2e76484f948dcfa24189bc032a137e2800a273f8e7d9a9",
       "origin": "ai"
     },
     "dataList[id=announcer_specialcheer_1_1].dlg": {
-      "pl": "„Ee... Nie jesteście mocno poszkodowani? Czy ja powoli zaczynam się przygotowywać?",
+      "pl": "Ee... Nie jesteście mocno poszkodowani? Czy ja powoli zaczynam się przygotowywać?",
       "kr_sha256": "a0e27e7a2b3bd8ca9a13cb24e088088fdb80c9ed3a051988410ce7ea4f418157",
       "en_sha256": "eda83b5eb4611a3bff301a367af540c00dfe4bf735c954a1fa069ec6d54e39ff",
       "origin": "ai"
     },
     "dataList[id=announcer_specialcheer_1_2].dlg": {
-      "pl": "„Nie ruszacie przecież na oślep w niebezpieczeństwo tylko dlatego, że mogę was naprawić, prawda? Nie bądźcie zbyt lekkomyślni.",
+      "pl": "Nie ruszacie przecież na oślep w niebezpieczeństwo tylko dlatego, że mogę was naprawić, prawda? Nie bądźcie zbyt lekkomyślni.",
       "kr_sha256": "af88fab0117308f6edb44d23dc2ff07eae298c3b5413c918cffc59eca59678cc",
       "en_sha256": "6b9cd1f28c91fdfb159b053e0e693e2a27dfa4e054d3da58cc08d7ee13b88945",
       "origin": "ai"
