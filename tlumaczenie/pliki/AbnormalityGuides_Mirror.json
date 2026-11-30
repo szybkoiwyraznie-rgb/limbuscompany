@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=8084].name": {
-      "pl": "Headless Ichthys",
+      "pl": "Bezgłowy Ichtis",
       "kr_sha256": "b4f6872f9cd092e6b1d3a3099cd7b873be9d5292431fea651a91b11291e45047",
       "en_sha256": "a8fa217d2974000b703cfab2e142f009e2d799d6a9abebdbbc2d292307c9f24b",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=8085].name": {
-      "pl": "Alleyway Watchdog",
+      "pl": "Pies Stróżujący Zaułków",
       "kr_sha256": "c4f0cb1fa9dbfc6198496adb1e4756fc86484268658a0eeaf69b070e3b2760b3",
       "en_sha256": "c80a0ef10c8fb477b5ac1b5cfe46e25ae2119d761a3158d3a93536388b64ce7a",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=8087].name": {
-      "pl": "Drifting Fox",
+      "pl": "Błędny Lis",
       "kr_sha256": "89816fbc3d677c96a580e8d7787174df113e4d53ae315fa8752e23e2cfb18655",
       "en_sha256": "e2489665ce5d9394091f7c4661aed43aeedab65fa54aa178dc5870a4a83000a9",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=8089].name": {
-      "pl": "So That No One Will Cry",
+      "pl": "By Nikt Nie Płakał",
       "kr_sha256": "2c54ae6796f8f632ca927767e50556d5f7ea02e127cf782f8a6fc4423a34d8c6",
       "en_sha256": "5b0d4e31944a59cebca590808f82da35e272f3b52ec801ab3aa76c70685b457e",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=8090].name": {
-      "pl": "Fairy Gentleman",
+      "pl": "Wróżkowy Dżentelmen",
       "kr_sha256": "e23e5a9a7e2c1c1d68583f7f74a8a123325ae1fc90cc99cbe0c86f75d7b1b0f0",
       "en_sha256": "9e73cfce0aad0c0e914038930f9d254c361d6e551c16a7797e29a2293f8535b8",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=8092].name": {
-      "pl": "Fairy-Long-Legs",
+      "pl": "Długonoga Wróżka",
       "kr_sha256": "3f9fdc150789304a9c321e502144e7f271541222a769fdd130571b5f204cfd20",
       "en_sha256": "a7430a50b0b5cb78f5cc5503028f7e61f6df160ad67db8d5b58152bf2def9804",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=8094].name": {
-      "pl": "Golden Apple",
+      "pl": "Złociste Jabłko",
       "kr_sha256": "b7f91ea7d70ed1e9516e77accae682818a73d313c516ce1db6c1d770dbe6fb45",
       "en_sha256": "d7270ab860ace8e552323e951cde67f70e16d4b9018f64b8393aa01692c2016f",
       "origin": "ai"
@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=8095].name": {
-      "pl": "False Apple",
+      "pl": "Fałszywe Jabłko",
       "kr_sha256": "e35a677c1a700fc49b6eb2d6e46c910cb5d881708ee5fd3b7a97eb8ac8368e39",
       "en_sha256": "dfc65a6ba5ac6d3378013c7e657ba2739c7a5ccaa541c7a5106917f573eb250e",
       "origin": "ai"
@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[id=8096].name": {
-      "pl": "Brazen Bull - Tearful",
+      "pl": "Spiżowy Byk — Łzawiący",
       "kr_sha256": "1c5404374e42d495151949e75d4b56fca0555a5ee1f7f915e30087ffc610925c",
       "en_sha256": "6074430456a3f06815d5d23e7a71bc47e108fc2523d05c13c5733d2744b8cca2",
       "origin": "ai"

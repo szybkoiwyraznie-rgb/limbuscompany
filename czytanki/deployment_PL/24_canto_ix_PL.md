@@ -1096,6 +1096,63 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 *Opis:* Główne Ciało
 
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 130801)*
+
+*Zapowiedź:* Turkusowa wróżka znów pojawiła się na końcu gałęzi.  
+Teraz już wszyscy wiedzieli, że to nic innego jak przynęta.
+
+> Atakując tę wróżkę ponownie, zmusimy ją do pokazania swej prawdziwej postaci.
+>
+> To nie pierwsze spotkanie z tą istotą. Nie będzie tak trudno, jak za pierwszym razem.
+>
+> Grzesznicy zdają się zgadzać.
+>
+> Wróżka siedziała niemal nieruchomo, jedynie od czasu do czasu drgały jej skrzydła. Jakby wiedziała, że nadejdziecie.
+
+*Wybór:* Który Grzesznik sam złapie się na przynętę?
+
+*Sukces:* [‹imię›] rzucił się w stronę wróżki.  
+  
+Lekko odbiwszy się w górę, Grzesznik wymachnął bronią ku wróżce.  
+  
+"!!!"  
+  
+Wróżka jakby krzyczała, lecz z jej ust nie dobiegał żaden dźwięk.  
+  
+Może wcale nie krzyczała. Może to tylko kołysały się gałęzie.  
+  
+"Oczy się wyłaniają..."  
+  
+"Uciekaj stamtąd! No, zaczyna się od nowa."  
+  
+Z mroku jedno za drugim otwierają się liczne oczy, lśniące.  
+  
+Drgają, jakby miały na nas wyskoczyć lada moment.  
+  
+I... co dalej?
+
+*Porażka:* [‹imię›] rzucił się w stronę wróżki.  
+  
+Lekko odbiwszy się w górę, Grzesznik wymachnął bronią ku wróżce.  
+  
+Ale…  
+  
+"Że co... ona unika...?!"  
+  
+No jasne, że nie miało być tak łatwo. Zakładać, że przynęta stoi w miejscu, to myślenie zbyt wygodne.  
+  
+Wróżka też lekko wzbiła się w powietrze i wpatruje się w Grzesznika, który śmiał ją zaatakować.  
+  
+"W-wycofaj się! Znowu się rusza!"  
+  
+[‹imię›] próbował uciec, lecz jej właściwe ciało już oplatało mu nogi.  
+  
+I... co dalej?
+
 **Części (anatomia):**
 
 ##### Wróżka
@@ -1182,6 +1239,40 @@ przy ponownym ukryciu Korpusu usuwa wszystkie posiadane bonusy i debuffy
 | Odporności  | wszystkie ×1 (Zwykła)    |
 
 *Opis:* Główne Ciało
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 855001)*
+
+*Zapowiedź:* Znów ukryła się w innym wymiarze?
+
+> Sądząc po tym, jak potoczyła się ta walka, lada chwila wynurzy się z jednej ze szczelin wymiarów.
+>
+> Gdybyśmy wyczuli, gdzie wyjdzie następny raz, może zdołalibyśmy zadać mu śmiertelny cios, zanim w pełni wydostanie się ze szczeliny.
+
+*Wybór:* Kto wyczuje, skąd następnym razem się wynurzy?
+
+*Sukces:* Wnet istota zaczęła wynurzać się ze szczeliny wymiarów wybranej przez [‹imię›].  
+  
+"!"  
+  
+Choć wyczuła obecność Grzesznika, zanim się wynurzyła,  
+  
+nie zdążyła zareagować, [‹imię›] już posłał w nią swą broń.  
+  
+Istota pośpiesznie zamknęła szczelinę wymiarów, uciekając w swoje bezpieczne schronienie. Szczelina zdaje się przez to niestabilna.  
+  
+Sposobność.
+
+*Porażka:* Wnet istota zaczęła wynurzać się ze szczeliny wymiarów.  
+  
+… Niestety, ze szczeliny naprzeciwko tej, którą wybrał [‹imię›].  
+  
+[‹imię›] błyskawicznie się odwrócił, dobywając broń... lecz istota była szybsza.  
+  
+Nie trzeba mówić, że potężny atak wnet dosięgnął Grzesznika.
 
 **Części (anatomia):**
 
@@ -3488,6 +3579,42 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 132001)*
+
+*Zapowiedź:* W połyskujących językach szkarłatnego płomienia zalega ciemny cień.
+
+> W środku płonącego motyla zalega ciemny cień.
+>
+> Jego kształt był niewyraźny i zmienny, a jednak... jakoś wiadomo, że ów cień jest samym rdzeniem motyla.
+>
+> Gdyby dało się go oddzielić od płomieni, może żar by na chwilę osłabł.
+
+*Wybór:* Który Grzesznik sięgnie po tamten cień?
+
+*Sukces:* [‹imię›] sięga ku płomieniom, znosząc piekący żar.  
+  
+Koniuszki palców zaczynają się pęcherzyć, lecz może żar pasji [‹imię›] płonął goręcej od samych płomieni.  
+  
+Zanim motyl zdążył cokolwiek zrobić, [‹imię›] wyrwał ciemną rzecz z ognia i cisnął ją od płomieni.  
+  
+Ogień i żar na motylu i Grzesznikach natychmiast przygasły.  
+  
+Jakby płomienie nigdy nie płonęły.
+
+*Porażka:* [‹imię›] sięga ku płomieniom, znosząc piekący żar.  
+  
+Lecz ból skóry, która od żaru pęcherzy i parzy, przerasta jego wytrzymałość. [‹imię›] cofnął rękę, zanim dosięgnął cienia.  
+  
+Cena za zmarnowaną sposobność okazała się dotkliwa.  
+  
+Motyl zaczął wibrować skrzydłami coraz szybciej i z niespodziewaną mocą; płomienie w odpowiedzi biły coraz wyżej.  
+  
+Nie trzeba mówić, że wnet świat ognia spadł na Grzeszników.
 
 **Części (anatomia):**
 

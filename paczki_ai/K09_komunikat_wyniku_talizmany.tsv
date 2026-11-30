@@ -1,0 +1,4 @@
+# K09 — angielskie nazwy w komunikacie wyniku punktu wyboru Anomalii „By Nikt Nie Płakał” (E-096); wpis zostaje origin: ai.
+# Nazwa Anomalii jak w Enemies (By Nikt Nie Płakał), status jak w Bufs (ReattachedCurseTag = Ponownie Naklejony Talizman Klątwy).
+# Kolumny: zakres (@ = prefiks pliku logicznego) / wzorzec regex / zamiana / uwaga.
+@AbEventsResultLog.json	So That No One Will Cry zyskuje</color> 5 Reattached Curse Talisman	By Nikt Nie Płakał zyskuje</color> 5 Ponownie Naklejonych Talizmanów Klątwy	804701_nobodygonnacry_success_1_1

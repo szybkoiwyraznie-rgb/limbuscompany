@@ -1,0 +1,40 @@
+# K08 — nazwy Anomalii i przeciwników, które w Kompendium Anomalii (AbnormalityGuides*), tytułach punktów wyboru (AbEvents*) i ActionEvents zostały po angielsku (E-096).
+# PL = nazwa tej samej pary KR+EN z Enemies* (nagłówki kart deploymentów; krmap), chyba że glosariusz Tłumacza mówi inaczej.
+# Kolumny: KR, EN, PL, źródło. Stosuje: tools/korekta_ai.py mapa --mapa paczki_ai/K08_nazwy_anomalii_po_angielsku.tsv
+골목파수견	Alleyway Watchdog	Pies Stróżujący Zaułków	Enemies
+울음 두꺼비	Blubbering Toad	Szlochająca Ropucha	Enemies
+놋쇠 황소 - 눈물 흘리는	Brazen Bull - Tearful	Spiżowy Byk — Łzawiący	Enemies
+본체	Core	Główne Ciało	Enemies
+모든 것을 부정하는 동랑	Dongrang, Who Denies All	Dongrang, Który Zaprzecza Wszystkiemu	Enemies+popr
+종말 달력	Doomsday Calendar	Kalendarz Zagłady	Enemies
+머금은 목화	Drenched Gossypium	Nasiąknięta Bawełna	Enemies
+떠돌이 여우	Drifting Fox	Błędny Lis	Enemies
+흑단여왕의 사과	Ebony Queen's Apple	Jabłko Hebanowej Królowej	Enemies
+개화 E.G.O::마름	Effloresced E.G.O::Farmwatch	Rozkwitłe E.G.O::Nadzorca Farmy	Enemies
+요정초롱	Faelantern	Wróżkowa Latarnia	Enemies
+신사 요정	Fairy Gentleman	Wróżkowy Dżentelmen	Enemies
+키다리 요정	Fairy Longlegs	Długonoga Wróżka	Enemies
+요정 덩이	Fairy Mass	Zbitka Wróżek	Enemies
+여왕 요정	Fairy Queen	Królowa Wróżek	Enemies
+키다리 요정	Fairy-Long-Legs	Długonoga Wróżka	Enemies
+거짓 사과	False Apple	Fałszywe Jabłko	Enemies
+황금빛의 사과	Golden Apple	Złociste Jabłko	Enemies
+단수어	Headless Ichthys	Bezgłowy Ichtis	Enemies
+로보토미 E.G.O::여우비 - 동백	Lobotomy E.G.O::Sunshower - Dongbaek	Lobotomy E.G.O::Ślepy Deszcz - Dongbaek	glossary (여우비 = Ślepy Deszcz)
+선망하여 표류하는 메이어스	Mayors, the Yearning Flotsam	Mayors, Tęskniący Dryf	Enemies
+나는 비워내느니	My Form Empties	Forma, Którą Wypełnia Pustka	Enemies
+탐식 죄종	Peccatulum Gulae	Peccatulum Obżarstwa	Enemies
+분노 죄종	Peccatulum Irae	Peccatulum Gniewu	Enemies
+색욕 죄종	Peccatulum Luxuriae	Peccatulum Żądzy	Enemies
+우울 죄종	Peccatulum Morositatis	Peccatulum Przygnębienia	Enemies
+나태 죄종	Peccatulum Pigritiae	Peccatulum Lenistwa	Enemies
+오만 죄종	Peccatulum Superbiae	Peccatulum Pychy	Enemies
+초상화	Portrait	Portret	Enemies
+어느 날의 초상	Portrait of a Certain Day	Portret Pewnego Dnia	Enemies
+굴절된 사백송이의 장미	Refracted Four-hundred Roses	Załamane Czterysta Róż	Enemies
+굴절된 지난 날의 침낭	Refracted Sleeping Bag of a Bygone Day	Załamany Śpiwór Minionych Dni	Enemies
+충격지네	Shock Centipede	Wstrząsowa Stonoga	Enemies
+지난 날의 침낭	Sleeping Bag of a Bygone Day	Śpiwór Minionych Dni	Enemies
+누구도 울지 않도록	So That No One Will Cry	By Nikt Nie Płakał	Enemies
+묶인 왕	The King in Binds	Król w Spętaniu	Enemies
+너 맞아볼래? 매우?	You Want To Get Beat? Hurtily?	Chcesz oberwać? Mocno?	Enemies

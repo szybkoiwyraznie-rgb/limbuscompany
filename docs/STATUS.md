@@ -1,14 +1,14 @@
 # Status
 
-Stan na **2026-11-30** (E-095).
+Stan na **2026-11-30** (E-096).
 
 ## Gdzie jesteśmy
 
-- **Paczka do gry — patch v33:** `LCB_PL_Polski_26917622.zip` (`7 691 492` B,
-  SHA-256 `51d354e1…811b`, build Steam **`26917622`**): `2 422` pliki JSON,
+- **Paczka do gry — patch v34:** `LCB_PL_Polski_26917622.zip` (`7 691 419` B,
+  SHA-256 `dacfa3a5…bfa9`, build Steam **`26917622`**): `2 422` pliki JSON,
   **`114 975 / 193 309` = `59,48%`** liści po polsku, fallback EN dla reszty,
   0 znaczników diagnostycznych. Zbudowana z repozytorium (`build_lang.py`).
-- **Czytanki PL v22:** `LCB_Czytanki_PL_2026-11-30_v22.zip` — 112 plików MD w
+- **Czytanki PL v23:** `LCB_Czytanki_PL_2026-11-30_v23.zip` — 112 plików MD w
   6 seriach (fabuła, plik ID, E.G.O, META, Historie Grzeszników, deploymenty),
   jedno polecenie `build_czytanki.py`. W Gicie także fabuła i plik ID EN/KR.
 - **Magazyn przekładów (`tlumaczenie/`):** `1 552` pliki, **`11 934` wpisy
@@ -17,7 +17,7 @@ Stan na **2026-11-30** (E-095).
   Grzeszników, widoki rozdziałów/interfejsu, kwestie Tożsamości) i
   **`95 781` wpisów AI** (`"origin": "ai"`), `197` mówców/tytułów/miejsc.
   Magazyn jest **pochodną `zwrotki/REJESTR.json`** (`P01-P50`, `LC_PL1`–`4`,
-  `R01`, `K01`–`K05`, `B01`, `B02`, `K06`, `K07`) — CI sprawdza zgodność bajt w bajt (D-13).
+  `R01`, `K01`–`K05`, `B01`, `B02`, `K06`–`K09`) — CI sprawdza zgodność bajt w bajt (D-13).
 - **Nomenklatura Tłumacza (E-090):** wpisy AI ujednolicone z jego archiwum
   roboczym `stan_pracy.zip` — `K03` nazwy R1 (882 adresy), `K04` przecieki
   etykiet (1 587), `K05` terminy (3 549: Przełamanie, Przygnębienie,
@@ -47,6 +47,10 @@ Stan na **2026-11-30** (E-095).
   `BattleAnnouncerDlg`, które zaczynały się od niedomkniętego „ (zgłoszenie z
   gry; E-038 poprawiło wcześniej tylko `BattleSpeechBubbleDlg`). Tabela
   `paczki_ai/K07_cudzyslowy_komentatorow.tsv`, zakres `@BattleAnnouncerDlg/`.
+- **Punkty wyboru i nazwy Anomalii (E-096):** karty Anomalii w deploymentach
+  mają sekcję „Punkty wyboru” (`AbEvents`, indeks `abnormalityEventList`);
+  `K08` daje 116 nazwom w Kompendium Anomalii i tytułach wydarzeń polską nazwę
+  z `Enemies`, a `K09` poprawia komunikat wyniku 804701.
 - **AI-tymczasowe:** paczki `P01`–`P87` (D-11) i fala 4 (D-13: komentatorzy,
   piosenki, dymki, dzienniki obserwacji, zdarzenia Anomalii, kwestie E.G.O,
   lore Notatek Dantego, RPGSystem 6 742/6 742, kwestie 76 Tożsamości do
@@ -59,19 +63,19 @@ Stan na **2026-11-30** (E-095).
 - **Pakiety dla Tłumacza na Dysku:** bazowy `plik_dla_tlumacza_v2.zip`
   (`26652290`, E-008) i przyrostowy
   `pakiet_przyrostowy_26652290_do_26917622.zip` (E-013).
-- **Repozytorium:** decyzje `D-01`…`D-13` (otwarta `O-08`), 100/100 testów,
+- **Repozytorium:** decyzje `D-01`…`D-13` (otwarta `O-08`), 104/104 testy,
   CI Ubuntu + Windows × Python 3.11/3.12 (kontrola indeksu, testy, zgodność
   magazynu z rejestrem). Jedyna lista narzędzi: [WORKFLOW.md](WORKFLOW.md).
 
 ## Następny krok
 
 1. **Właściciel:**
-   - zainstalować i przetestować w grze patch v33 (zmiana wobec v32: kwestie komentatorów bez
-     nadmiarowego „ — E-094; wobec v31 także 1 199
+   - zainstalować i przetestować w grze patch v34 (wobec v33: polskie nazwy Anomalii w Kompendium — E-096;
+     wobec v32 kwestie komentatorów bez nadmiarowego „ — E-094; wobec v31 także 1 199
      nazw i opisów przeciwników i umiejętności po polsku — E-092, 1 937
      tekstów AI z formami Tłumacza i bez przecieków etykiet — E-093) i
-     przeczytać Czytanki v22 (nowość: tutoriale lochu 1-11 w „Tekstach z
-     misji” — E-095);
+     przeczytać Czytanki v23 (nowości: tutoriale lochu 1-11 w „Tekstach z
+     misji” — E-095, punkty wyboru Anomalii w deploymentach — E-096);
    - przekazywać kolejne zwrotki Tłumacza (`LC_PL5`…);
    - gdy zechce — zdecydować `O-08` (kwestie Tożsamości po Canto V).
 2. **Agenci:** po każdej zwrotce Tłumacza: `zwrotki/tlumacz/LC_PLn/` → wpis w

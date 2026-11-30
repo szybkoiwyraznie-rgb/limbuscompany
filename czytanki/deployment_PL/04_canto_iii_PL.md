@@ -5628,6 +5628,44 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 *Opis:* Główne Ciało
 
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 803001)*
+
+*Zapowiedź:* Kromer się męczy. Wkrótce odsłoni słabość.
+
+> Kromer ciężko dyszy. Może to skutek uboczny przemiany.
+>
+> Jej postawa jest chwiejna, a wzrok błądzi gdzie indziej.
+>
+> Skoro jej skupienie jest zakłócone, być może zdołamy zadać krytyczny cios.
+
+*Wybór:* Kto zdoła wykorzystać tę sposobność?
+
+*Sukces:* Grzesznik ‹imię› krążył wokół ciała Kromer, by zbić ją z tropu.  
+  
+Wnet wyraźnie pokazała słaby punkt.  
+Grzesznik ‹imię› nie przegapił tej szansy i wbił niszczący cios.  
+  
+Wydawał się całkiem skuteczny. Głęboka, niezatarta rana została na ciele Kromer.  
+Czy to koniec?
+
+*Efekt:* [‹…›] wpada w Przełamanie!
+
+*Porażka:* Grzesznik ‹imię› krążył wokół ciała Kromer, by zbić ją z tropu.  
+  
+"…A."  
+  
+Lecz z jakiegoś nieznanego powodu Grzesznik ‹imię› nagle zastygł na miejscu.  
+  
+Czy to poruszenie z bliskiego widoku wijącego się ciała, czy strach wzbudzony oczami Kromer?  
+  
+Dziecko wróciło, nie zdążywszy nawet dobyć broni. Wygląda na psychicznie wyczerpane.  
+  
+Nie da się wiele poradzić. Trzeba walczyć z nią po dawnemu.
+
 **Części (anatomia):**
 
 ##### Tułów

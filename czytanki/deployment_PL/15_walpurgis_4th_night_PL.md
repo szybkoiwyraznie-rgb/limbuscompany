@@ -335,6 +335,46 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Opis:* Wróg zwykły
 
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 836601)*
+
+> Znów dotarliśmy do korytarzy Zespołu Szkoleniowego.
+>
+> Zgodnie z instrukcją szkoleń roboczych, by przetrwać wstrząs Południa Violet, potrzebna będzie Tarcza Interwencji Fizycznej.
+>
+> Zgromadzeni w korytarzu, wspominając słowa Hod, Sephirah Zespołu Szkoleniowego, po chwili odmętu — gdzieś znów wyleciały pociski.
+>
+> Wokół trafionych Grzeszników migają czerwone pola siłowe.
+>
+> 'Zobaczmy... Zgodnie z rozkładem mamy trochę czasu do kolejnego Południa.'
+>
+> Jeden z Grzeszników dostrzegł przybitą na ścianie korytarza instrukcję postępowania awaryjnego.
+>
+> Zawierała opis aktywowania przez konsolę systemów Regeneratora połączonych z Zespołem Bezpieczeństwa.
+>
+> 'To brzmi na warte spróbowania.'
+>
+> Jeśli się spieszyć, może zdążymy uruchomić Regenerator przed Południem.
+
+*Wybór:* Kto uruchomi Regenerator?
+
+*Sukces:* Twarz ‹imię› się rozjaśnia, gdy czyta instrukcję.  
+  
+Wnet komunikat oznajmia, że układ rozpoznawczy Regeneratora został zmodyfikowany, przywracając większość funkcji Regeneratora.
+
+*Porażka:* Twarz ‹imię› robi się ponura, gdy czyta instrukcję w kółko.  
+  
+Chyba trafił na mur; przez chwilę mrużył oczy na kartkę...  
+  
+... aż w końcu udało mu się ponownie uruchomić podstawowe funkcje Regeneratora.  
+  
+Do następnej Próby nie zostało dużo czasu.  
+  
+Nie było czasu dłużej potykać się z tą konsolą. Z Grzesznikami pośpieszyliśmy do holu.
+
 **Części (anatomia):**
 
 ##### Korpus
@@ -738,6 +778,46 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Odporności | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Wróg zwykły
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 836601)*
+
+> Znów dotarliśmy do korytarzy Zespołu Szkoleniowego.
+>
+> Zgodnie z instrukcją szkoleń roboczych, by przetrwać wstrząs Południa Violet, potrzebna będzie Tarcza Interwencji Fizycznej.
+>
+> Zgromadzeni w korytarzu, wspominając słowa Hod, Sephirah Zespołu Szkoleniowego, po chwili odmętu — gdzieś znów wyleciały pociski.
+>
+> Wokół trafionych Grzeszników migają czerwone pola siłowe.
+>
+> 'Zobaczmy... Zgodnie z rozkładem mamy trochę czasu do kolejnego Południa.'
+>
+> Jeden z Grzeszników dostrzegł przybitą na ścianie korytarza instrukcję postępowania awaryjnego.
+>
+> Zawierała opis aktywowania przez konsolę systemów Regeneratora połączonych z Zespołem Bezpieczeństwa.
+>
+> 'To brzmi na warte spróbowania.'
+>
+> Jeśli się spieszyć, może zdążymy uruchomić Regenerator przed Południem.
+
+*Wybór:* Kto uruchomi Regenerator?
+
+*Sukces:* Twarz ‹imię› się rozjaśnia, gdy czyta instrukcję.  
+  
+Wnet komunikat oznajmia, że układ rozpoznawczy Regeneratora został zmodyfikowany, przywracając większość funkcji Regeneratora.
+
+*Porażka:* Twarz ‹imię› robi się ponura, gdy czyta instrukcję w kółko.  
+  
+Chyba trafił na mur; przez chwilę mrużył oczy na kartkę...  
+  
+... aż w końcu udało mu się ponownie uruchomić podstawowe funkcje Regeneratora.  
+  
+Do następnej Próby nie zostało dużo czasu.  
+  
+Nie było czasu dłużej potykać się z tą konsolą. Z Grzesznikami pośpieszyliśmy do holu.
 
 **Części (anatomia):**
 

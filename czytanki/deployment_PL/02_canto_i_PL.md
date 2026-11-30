@@ -1391,6 +1391,79 @@ Spotkania z Anomaliami (loch; kolejność wg danych gry):
 
 *Opis:* Główne Ciało
 
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 800101)*
+
+*Zapowiedź:* Pnącza rosnące po ziemi są uciążliwe.  
+Może jest szansa, by się ich pozbyć?
+
+> Serce porwane na tysiące strzępów musi być schowane przed wszystkimi oczami, więc wcisnęło się w ziemię i splątało.
+>
+> Lecz ktoś musi wyciągnąć te cierniste korzenie,
+> bo nie ma rany, która mogłaby zostać niewykopana.
+>
+> Grzesznicy spojrzeli na siebie nawzajem.
+> Być oplecionym kłującym, ostrym bólem nie chciałby nawet we śnie.
+
+*Wybór:* Należy przekopać wyschłą ziemię.  
+Który Grzesznik był na to gotów?
+
+*Sukces:* Grzesznik ‹imię› szedł drżącym krokiem.  
+Gołymi rękami wykopał korzenie.  
+  
+W jego dłoniach były zwątpienia innych.  
+Grzesznik pojął…  
+  
+Że choć rana się zagoi, nieufność może zapaść głęboko w jego serce.
+
+*Efekt:* Efekty [‹…›] wygasły.
+
+*Porażka:* Grzesznik ‹imię› nie zdołał niczego wykopać.  
+To nie było łatwe zadanie — tak ciasno splątane, że głowy ani ogona nie dostrzeżesz.  
+  
+Ściskając się, wytrwała sieć włókien wciąż się rozrastała,  
+a Grzesznicy będą cierpieć dalej.
+
+*Efekt:* Nic się nie stało.
+
+**Punkt wyboru 2** *(`AbEvents` 800105)*
+
+*Zapowiedź:* Owoc znów zrodził się na nowo.  
+Może to szansa, by zniszczyć go raz na zawsze?
+
+> Grzesznicy wpatrywali się w jego twarz.
+> Przyglądali się zwietrzałym wspomnieniom w niej…
+>
+> Aż po dziury po szkodnikach.
+>
+> Jabłko nie dochodzi do zenitu, gdy dojrzeje do błyszczącej czerwieni.
+> Gdy jabłko brązowieje, pęka, marszczy się i przyciąga liche istoty…
+> Wtedy jabłko spotyka swoją złotą rozkosz.
+>
+> Grzesznicy wiedzieli, że nadszedł czas, by strącić jabłko na ziemię.
+
+*Wybór:* Jabłko jest odsłonięte na atak.  
+Który Grzesznik strąci jabłko w chwili jego rozkoszy?
+
+*Sukces:* Grzesznik ‹imię› strącił jabłko na ziemię.  
+Upadek brzmiał tępo.  
+  
+Owoc pozbawiony był życiodajnej krwi od dawna; została tylko próżność.  
+Ten atak dał Grzesznikom choć na chwilę oddech.
+
+*Efekt:* Część [‹…›] została zniszczona! · [‹…›] wpada w Przełamanie!
+
+*Porażka:* Grzesznik ‹imię› nie zdołał strącić jabłka.  
+Z pewnością chwiejne serce Grzesznika sprawiło, że się zachwiał.  
+  
+Umysł to tak płytkie rzeczy.  
+W każdym umyśle znajdziesz poczucie niższości, co lubi umniejszać samego siebie.
+
+*Efekt:* Nic się nie stało.
+
 **Części (anatomia):**
 
 ##### Owoc
@@ -1487,6 +1560,71 @@ Spotkania z Anomaliami (loch; kolejność wg danych gry):
 
 *Opis:* Główne Ciało
 
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 800201)*
+
+*Zapowiedź:* Anomalia wygląda na zdenerwowaną.  
+Chyba czegoś pragnie — co jej dać?
+
+**Punkt wyboru 2** *(`AbEvents` 800202)*
+
+> Chyba jeden z Grzeszników będzie musiał wypełnić rolę glinianej lalki.
+
+*Wybór:* Kto ukoi Anomalię?
+
+*Sukces:* Wygląda na to, że krew Grzesznika ‹imię› była wystarczająco świeża.  
+Nasycona, Anomalia na chwilę się uspokoiła.
+
+*Porażka:* Chyba nie spodobała mu się krew Grzesznika ‹imię›.  
+Anomalia wygląda na jeszcze bardziej oszalałą niż wcześniej.
+
+**Punkt wyboru 3** *(`AbEvents` 800203)*
+
+*Zapowiedź:* Gorąco Anomalii męczy wszystkich.  
+By ukojić jej gniew, trzeba złożyć ofiarę.
+
+**Punkt wyboru 4** *(`AbEvents` 800204)*
+
+> Chyba jeden z Grzeszników będzie musiał wypełnić rolę glinianej lalki.
+
+*Wybór:* Czyje serce jest wśród nich najzimniejsze?
+
+*Sukces:* Grzesznik ‹imię› zdołał ostudzić żar Anomalii.  
+Płomień skurczył się do drobnego drgania.
+
+*Porażka:* Chyba Grzesznik ‹imię› był cieplejszy, niż myśleliśmy.  
+Anomalia zieje teraz jeszcze gwałtowniejszym płomieniem.
+
+**Punkt wyboru 5** *(`AbEvents` 800205)*
+
+*Zapowiedź:* Czujesz niebezpieczny blask.
+
+*Wybór:* Gwiazdy migoczą.  
+Gdy zaiskrzą, odbiorą nam wszystkim wzrok.  
+Jaki podarunek lubią gwiazdy?
+
+**Punkt wyboru 6** *(`AbEvents` 800206)*
+
+> Chyba jeden z Grzeszników będzie musiał wypełnić rolę glinianej lalki.
+
+*Wybór:* Czyj głos mógłby uśpić gwiazdy?
+
+*Sukces:* Kołysanka Grzesznika ‹imię› wprawiła gwiazdy w głęboki sen.  
+Ich światło na jakiś czas zostawi nas w spokoju.
+
+*Efekt:* Wszyscy Grzesznicy tracą ‹…› Poczytalności. · Anomalię stłumiono!
+
+*Porażka:* Kołysanka Grzesznika ‹imię› ostatecznie obudziła gwiazdy.  
+Chyba zamierzają nas ukarać.  
+  
+Niewyobrażalnie jasny błysk spali nam wszystkim oczy.  
+Może przed naszą opaloną oczodołami rozpostre się kosmos.
+
+*Efekt:* Wszyscy Grzesznicy tracą ‹…› Poczytalności.
+
 ##### Umiejętności
 
 *Brak danych o umiejętnościach.*
@@ -1550,6 +1688,46 @@ Spotkania z Anomaliami (loch; kolejność wg danych gry):
 | Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 800801)*
+
+*Zapowiedź:* Może Złota Gałąź skrywa się w jabłku?
+
+> Ciało jabłka pękło, a szalejący owoc wciąż rósł.
+> Naprawdę Złota Gałąź tam jest?
+>
+> "Idę sprawdzić!"
+> Yuri oznajmiła pozostałym.
+>
+> Grzesznik z ręką owada wygląda na podnieconego.
+> Może chce iść z nią razem?
+
+*Wybór:* Nie można po prostu wysłać Yuri tam samej.  
+Który Grzesznik zdoła ją ochronić?
+
+*Sukces:* Pęknięta skorupa owocu nagle zadrżała, jakby miała w każdej chwili skoczyć.  
+  
+Grzesznik ‹imię› zdołał uciec, ale chyba Yuri już nie.  
+Miąższ owocu rozpuścił się, tworząc nowe ciało.  
+  
+Nie czuj się zbyt winny. Jedno stracone życie to lepiej niż dwa.
+
+*Efekt:* Złote Jabłko utworzyło nowe ciało!
+
+*Porażka:* Pęknięta skorupa owocu nagle zadrżała, jakby miała w każdej chwili skoczyć.  
+  
+Grzesznik ‹imię› był zajęty zbyt bardzo, by dostrzec to na czas.  
+Zdołał uciec, ale wyszedł ranny.  
+  
+Yuri zauważyła jeszcze później. Miąższ owocu zdążył już rozpuścić się z nią, tworząc nowe ciało.  
+  
+Nieszczęście, ale nic nie poradzimy. Ranny jest już jeden z naszych.
+
+*Efekt:* Złote Jabłko utworzyło nowe ciało!
 
 **Części (anatomia):**
 

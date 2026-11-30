@@ -125,6 +125,22 @@
     "zwrotki/ai/K07_cudzyslowy_komentatorow"
    ],
    "opis": "Korekta (E-094, zgłoszenie z gry): 805 kwestii komentatorów (BattleAnnouncerDlg) z nadmiarowym „ na początku linii, którego nie ma w KR/EN — usunięty (także domykające ” przy liniach w całości w cudzysłowie); cytowane słowa wewnątrz zdań zostają. Decyzja E-038b: dymki bez cudzysłowów. Tabela paczki_ai/K07_cudzyslowy_komentatorow.tsv, tools/korekta_ai.py podmiany. Wpisy zostają origin: ai."
+  },
+  {
+   "id": "K08",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K08_nazwy_anomalii_po_angielsku"
+   ],
+   "opis": "Korekta (E-096): 116 wpisów AI po angielsku — nazwy Anomalii i części w Kompendium Anomalii (AbnormalityGuides*, 93), tytuły punktów wyboru (AbEvents*, 18) i ActionEvents (5) — uzupełnione nazwą tej samej pary KR+EN z Enemies* (np. So That No One Will Cry → By Nikt Nie Płakał, Faelantern → Wróżkowa Latarnia, Core → Główne Ciało); 여우비 = Ślepy Deszcz wg glosariusza Tłumacza. Tabela paczki_ai/K08_nazwy_anomalii_po_angielsku.tsv, tools/korekta_ai.py mapa. Wpisy zostają origin: ai."
+  },
+  {
+   "id": "K09",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K09_komunikat_wyniku_talizmany"
+   ],
+   "opis": "Korekta (E-096): komunikat wyniku punktu wyboru 804701 (AbEventsResultLog) — „So That No One Will Cry zyskuje 5 Reattached Curse Talisman” → „By Nikt Nie Płakał zyskuje 5 Ponownie Naklejonych Talizmanów Klątwy” (nazwy z Enemies i Bufs). Tabela paczki_ai/K09_komunikat_wyniku_talizmany.tsv, tools/korekta_ai.py podmiany. Wpis zostaje origin: ai."
   }
  ]
 }

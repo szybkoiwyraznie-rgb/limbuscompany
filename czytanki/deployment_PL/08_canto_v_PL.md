@@ -6041,6 +6041,36 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 
 *Opis:* Główne Ciało
 
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 810101)*
+
+*Zapowiedź:* Co to właściwie lśni w tym kipiącym gnójbie?
+
+> Gdy przyjrzeć się bliżej, to chyba rzecz jak klejnot.
+> Po długim, długim czekaniu…
+> w końcu się narodził w gnójbie, który to wypluwa i ponownie połyka przy każdym ruchu.
+> Jeśli więc odbiorę mu klejnot, może straci sens istnienia i runie.
+
+*Wybór:* Który Grzesznik pozbawi je znaczenia?
+
+*Sukces:* [‹imię›] wyciąga rękę ku białemu światłu.  
+Lepka zielona zgniłość wspina się po ręce, żarzący ból, tarzające się larwy — ciało i duch Grzesznika chwieją się coraz bardziej.  
+Ale mimo tej okropności [‹imię›] wydobył klejnot i podniósł go.  
+!!!  
+Krótko rozbrzmiał niezrozumiały ryk.  
+Co prawda zaraz wytworzył sobie w paszczy coś nowego…  
+Ale to na pewno nie to samo, co poprzednio.
+
+*Porażka:* [‹imię›] wyciąga rękę ku białemu światłu.  
+Lepka zielona zgniłość wspina się po ręce, żarzący ból, tarzające się larwy — ciało i duch Grzesznika chwieją się coraz bardziej.  
+…Szukanie czegokolwiek w tej makabrycznej zawiesinie na pewno nie należy do łatwych.  
+Z [‹imię›] było podobnie.  
+Cierpliwość ma gdzieś swoją granicę i w końcu musiał wyrwać rękę niczego nie wskorałszy.  
+Ani ono, ani [‹imię›]. Nie zostanie po tym nic prócz ran.
+
 **Części (anatomia):**
 
 ##### Muszla
@@ -6286,6 +6316,39 @@ gdy dochodzi do siebie z Przełamania, zyskuje 10 Green Slime.
 
 *Opis:* Główne Ciało
 
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 810001)*
+
+*Zapowiedź:* Kreśli słowa, a końca brak.
+
+> Koniec tych linii, kreślonych płonącym piórem, na pewno nie nastąpi.
+> A jednak trzeba pisać dalej.
+> Bo nowe jutro przelewa się bez końca.
+
+*Wybór:* Który Grzesznik odczyta te zapiski?
+
+*Sukces:* [‹imię›] zagłusił płonące płomienie i przyjrzał się zapisanym słowom.  
+@#$!@%!!@%!@%!@%  
+Grzesznik nie rozumiał ani słowa… ale wkrótce poczuł, że nie ma takiej potrzeby.  
+[‹imię›] przyjął te zapiski, jakby po prostu popłynęły do niego.  
+Głowa ściskała się boleśnie, ale broń w dłoni zdawała się napełniać mocą.  
+A gdy podniósł wzrok — jeden z łbów tamtej rzeczy wpatrywał się w niego.
+
+*Efekt:* Obniża PŻ ‹…› z najwyższym PŻ do 1
+
+*Porażka:* Czy nie dało się zagłusić wszystkich płomieni?  
+W niezręcznej ciszy [‹imię›] przyjrzał się zapisanym słowom.  
+@#$!@%!!@%!@%!@%  
+Wrażenie zaprzeczenia i trwogi wpełzło po całym ciele Grzesznika.  
+Odruchowy krok w tył zdaje się rzeczą zbyt naturalną.  
+Czy to odruchowe odrzucenie było błędem?  
+Księga Proroctw, pełna zapisanych słów, potoczyła się po podłodze.  
+Leżała na ziemi, rozwinięta na pokaz przed wszystkimi…  
+I każdy z Grzeszników zdaje się otrząsnąć z niewysłowionego wstrząsu.
+
 **Części (anatomia):**
 
 ##### Korpus
@@ -6526,6 +6589,35 @@ gdy Tarcza się wyczerpie, Candle gasną w następnej turze.
 | Odporności | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 810201)*
+
+*Zapowiedź:* Wśród kołyszących się fal coś się miga.
+
+> To chyba coś, co dryfowało tu z daleka.
+> Skąd i jak wpłynęło i utknęło w tym miejscu?
+> Minęło już tyle czasu, że sam wrak mógł o tym zapomnieć.
+> Byłoby dobrze, gdyby tylko dzięki temu zagubionemu przedmiotowi dało się powstrzymać atak tej Anomalii.
+
+*Wybór:* Który Grzesznik zdoła dopłynąć do wraku?
+
+*Sukces:* [‹imię›] wreszcie dopłynął do wraku.  
+Może to też zasługa pozostałych Grzeszników, którzy z całych sił ściągali na siebie wzrok Anomalii.  
+[‹imię›] ujął wrak i szarpał go tu i tam, po czym raz machnął bronią.  
+Teraz sterczą na nim tu i tam ostre, kłujące krawędzie.  
+Jeśli coś wpadnie na ten wrak… nabije się na nie i nie popłynie dalej.
+
+*Porażka:* [‹imię›] wreszcie dopłynął do wraku.  
+Może to też zasługa pozostałych Grzeszników, którzy z całych sił ściągali na siebie wzrok Anomalii.  
+[‹imię›] ujął wrak i szarpał go tu i tam, po czym raz machnął bronią.  
+…Ale na falującej wodzie bronią trudno władać.  
+Wrak był dość twardy, a nawet broń zeszła po nim ukośnie…  
+Nie dało się nic innego, niż wydać wielki, głuchy odgłos.  
+I nie trzeba było długo czekać, aż przyciągnięta tym dźwiękiem Anomalia obróciła się ku [‹imię›] i ruszyła szarżę.
 
 **Części (anatomia):**
 
@@ -6942,6 +7034,58 @@ Początek tury: przy SP równym -45, na koniec tury dochodzi do siebie z Paniki 
 **Efekt Paniki:** Zyskaj 2 Wrażliwość. Po przegranym Starciu cel traci 5 SP
 
 *Opis:* Główne Ciało
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** — Ahab 2 *(`AbEvents` 810602)*
+
+> Można by tak rzec.
+> Ale… czy ostatecznie nie najważniejsze jest to, co ona sama o tym sądzi?
+> „……."
+> Jej oddech jest spochopniały. Rozmyśla.
+> Czym zakończą się jej rozterki? Jaki wniosek wyciągnie?
+
+*Wybór:* Czy zdoła pokonać przeszłość?
+
+*Sukces:* „…Ach!"  
+Ciężkawo, ale jakby chcąc strząsnąć rozproszenia… Ishmael zamachała ręką.  
+„Wciąż ten bełkot… Zaraz ci tę gębę porwę!"  
+„Dobrze. Rób to."  
+„Cóż cię powstrzymuje? Jesteś zbyt słaba, by to zrobić? …Hahaha!"  
+Na wyzwisko Kapitanowej Ishmael rzuciła się z oczami wpadającymi w szał nienawiści.  
+Chyba nie wywalczyła wniosku… ale przez moment gniew potrafi zastąpić myślenie, nieprawdaż?
+
+*Efekt:* ‹…› odzyskuje pełną Poczytalność · Wszyscy sojusznicy odzyskują ‹…› Poczytalności
+
+*Porażka:* „……."  
+Na pytanie Kierownika odpowiedzią jest tylko bezkresna cisza.  
+Czy nie dokończyła rozmyślań? A może uznała, że te słowa są złe?  
+Rzeczywiście… na to chyba jeszcze za wcześnie.  
+By wyciągnąć wniosek.
+
+**Punkt wyboru 2** — Ahab 3 *(`AbEvents` 810603)*
+
+> „\<Ishmael.>"
+> „\<To jeszcze nie koniec.>"
+> „\<Za wcześnie, by wyciągać wniosek. Nic jeszcze się nie skończyło.>"
+> „\<A ten wniosek… nikt ci go nie wręczy.>"
+> „\<Ani ja. Ani Ahab.>"
+> „\<Gdy będziesz w stanie myśleć sama, znajdziesz i ten wniosek.>"
+> „……."
+> Ishmael nie odpowiada. Zamiast tego zaciska chwyt na broni.
+
+*Wybór:* Wstrzymanie werdyktu na chwilę…  
+…nie jest złym pomysłem.
+
+*Sukces:* „…Ach!"  
+Ciężkawo, ale jakby chcąc strząsnąć rozproszenia… Ishmael zamachała ręką.  
+„Wciąż ten bełkot… Zaraz ci tę gębę porwę!"  
+„Dobrze. Rób to."  
+„Cóż cię powstrzymuje? Jesteś zbyt słaba, by to zrobić? …Hahaha!"  
+Na wyzwisko Kapitanowej Ishmael rzuciła się z oczami wpadającymi w szał nienawiści.  
+Chyba nie wywalczyła wniosku… ale przez moment gniew potrafi zastąpić myślenie, nieprawdaż?
 
 **Części (anatomia):**
 

@@ -5976,6 +5976,30 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 *Opis:* jednostka
 
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 837901)*
+
+*Zapowiedź:* Miś z pluszu spogląda na nas smutnym spojrzeniem. Kilka ostrych gwoździ przebija jego ciało.
+
+**Punkt wyboru 2** *(`AbEvents` 837902)*
+
+*Wybór:* Co robimy?
+
+*Sukces:* Grzesznik ‹imię› przytulił pluszowego misia.  
+  
+Mimo że jego gwoździe wbijają się w skórę ‹imię›...  
+  
+... wesoło podskakujący miś zdaje się ukajać uczucia Grzesznika.
+
+*Porażka:* Grzesznik ‹imię› przytulił pluszowego misia.  
+  
+Szczególnie tępy gwóźdź wbija się w skórę ‹imię›...  
+  
+... ale wesoło podskakujący miś zdaje się ukajać uczucia Grzesznika.
+
 **Części (anatomia):**
 
 ##### Korpus
@@ -6048,6 +6072,34 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* jednostka
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 837601)*
+
+*Zapowiedź:* Łowca Róż mistrzowsko kręci Kolczastą Pętlą nad własną głową.
+
+> Pętla celuje prosto w nas...
+>
+> Pętla, napędzana ruchami łowcy, pędzi prosto na nas.
+
+*Wybór:* Kto wysunie się naprzód?
+
+*Sukces:* Grzesznik ‹imię›, z odruchem szybkim jak błyskawica, odbija kolczaste lasso w bok.  
+  
+Odbite lasso pędzi w przeciwnym kierunku.  
+  
+Łowca Róż na moment przystaje, zaskoczony obrotem spraw.
+
+*Efekt:* Łowca Róż zyskuje 3 Spadki Poziomu Ataku i 3 Spadki Poziomu Obrony
+
+*Porażka:* Kolczaste lasso trafiło Grzesznika ‹imię› z całej siły.  
+  
+Widok wijącego się w bólu Grzesznika zdaje się rozpędzać Łowcę Róż.
+
+*Efekt:* Łowca Róż zyskuje 3 Wzrosty Poziomu Ataku i 3 Wzrosty Poziomu Obrony
 
 **Części (anatomia):**
 

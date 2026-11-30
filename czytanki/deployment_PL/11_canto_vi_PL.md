@@ -3399,6 +3399,74 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 **Efekt Niskiego Morale:** Zyskaj 3 [Spadek Poziomu Obrony] oraz 3 [Wzrost Obrażeń]
 **Efekt Paniki:** Zyskaj 6 [Spadek Poziomu Obrony] oraz 5 [Wzrost Obrażeń]
 
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** — Król Olch Heathcliff *(`AbEvents` 816401)*
+
+> Heathcliff z innego świata wpatruje się w Heathcliffa.
+>
+> Każde naczynko krwi w jego zaczerwienionych oczach zdaje się tętnić płonącą nienawiścią.
+>
+> "Twoja dziecinna przygoda... kończy się tutaj."
+>
+> "Rzuć się ze skalnego urwiska cierpienia. Niech rozpacz dręczy cię, aż twe ciało uderzy o ziemię, zimne."
+>
+> "To najmniejsza ekspjacja, jaką możesz zapłacić Cathy jako jej zabójca."
+>
+> "Ten wyrodek, nawet teraz...?!"
+>
+> Heathcliff rusza pędem, niezdolny już się powstrzymać.
+
+*Wybór:* Atak Heathcliffa…
+
+*Sukces:* "Gaah...!"  
+  
+Heathcliff pędzi szturmem naprzód, wrzeszcząc z gniewu, i trafia Heathcliffa z innego świata prosto w czoło.  
+  
+"Tak... może masz rację. Może jestem tylko marnym łajdakiem, jak powiedziałeś..."  
+  
+"Ale... najpierw to ja cię zabiję...!"  
+  
+Ów Heathcliff wydaje krótki chichot.  
+  
+"Dobrze! Bardzo dobrze, Heathcliffie! Podoba mi się to."  
+  
+"Powalaj mnie w kółko, aż nie zostanie ze mnie kałuża krwi! Będę tylko jednym z wielu, wielu Heathcliffów, których zabijesz po drodze ku własnej zagładzie!"  
+  
+"Razem! Wszyscy spadniemy aż na samo dno tej otchłani!"  
+  
+Powoli się podnosi, jakby pędzony aurą szaleństwa. Przy każdym wypowiedzianym słowie z jego ust wydobywa się krwista piana.  
+  
+To wciąż nie koniec... Grzesznicy też doskonale o tym wiedzieli. Stanęli gotowi, by walczyć dalej.
+
+*Porażka:* Heathcliff rusza naprzód, wrzeszcząc, pochłonięty gniewem... być może jednak gniew stanął mu w drodze do chłodnej oceny.  
+  
+"Haah..."  
+  
+Heathcliff z innego świata czytał jego ruchy jak otwartą księgę; śmiertelny kontratak spadł na Heathcliffa.  
+  
+"Pogódź się z losem, Heathcliffie. Przyjmij w objęcia śmierci."  
+  
+Heathcliff z innego świata przemawia do naszego Heathcliffa, który wstrząśnięty osuwa się na kolana.  
+  
+"Tak... może masz rację. Może jestem tylko marnym łajdakiem, jak powiedziałeś..."  
+  
+"Ale... najpierw to ja cię zabiję...!"  
+  
+... Heathcliff jeszcze się nie poddał.  
+  
+Pozostali Grzesznicy też stają do walki. To wciąż nie koniec.  
+  
+"... No dobrze. To dobrze, Heathcliffie. Prawda?"  
+  
+"Żywij się do mnie urazą, nienawidź mnie. Nie ustępuj. Bo to będzie początek twej wędrówki, by zabić każdego Heathcliffa... wędrówki, która kończy się twoją zagładą!"  
+  
+"Razem... wszyscy spadniemy aż na samo dno tej otchłani!"  
+  
+Znów ryka z rozpaczy. Bitwa szaleje dalej.
+
 **Części (anatomia):**
 
 ##### Korpus
@@ -3784,6 +3852,110 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 | HP          | 939 (+32,38 za poziom) |
 | Sloty akcji | start: 6 · maks. 6     |
 | Odporności  | wszystkie ×1 (Zwykła)  |
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 816601)*
+
+> Heathcliff, Pogrążony w Żałobie, drży i chwiejnie się kołysze.
+> Co to za ciecz sącząca się z jego ust? Krew... czy łzy pełne smutku?
+> ... To może być nasza szansa, by przekazać Heathcliffowi coś ważnego.
+
+*Wybór:* Z kim mam iść?
+
+*Sukces:* Podeszedłem do Heathcliffa, mając [‹imię›] u swego boku.  
+  
+"\<Heathcliffie.>"  
+  
+Ostrożnie próbuję z nim rozmawiać, lecz on cofa się, jakby obawiał się czegoś przerażającego.  
+  
+... Może mój głos do niego nie dociera.  
+  
+Proszę Grzesznika ‹imię›, by przekazał Heathcliffowi moje słowa.  
+  
+"\<Nie mogę współczuć wszystkiemu, co przeszedłeś. Nie mam takiego doświadczenia...>"  
+  
+"\<... Ale wiem jedno: te działania nic nie zdejmią z twej agonii.>"  
+  
+Może owe słowa na coś u niego wpłynęły.  
+  
+Heathcliff, Pogrążony w Żałobie, wił się i cichutko warczał, jakby coś wewnątrz go boleło.  
+  
+Nie wiem, czy to mu pomogło, czy tylko sypnęliśmy solą na jego rany, ale...  
+  
+... podnosi się na nogi. Na pewno to jeszcze nie koniec.
+
+*Porażka:* Podeszedłem do Heathcliffa, mając [‹imię›] u swego boku.  
+  
+"\<Heathcliffie.>"  
+  
+Ostrożnie próbuję z nim rozmawiać, lecz on cofa się, jakby obawiał się czegoś przerażającego.  
+  
+... Może mój głos do niego nie dociera.  
+  
+Proszę Grzesznika ‹imię›, by przekazał Heathcliffowi moje słowa.  
+  
+"\<Nie mogę współczuć wszystkiemu, co przeszedłeś. Nie mam takiego doświadczenia...>"  
+  
+"\<... Ale wiem jedno: te działania nic nie zdejmią z twej agonii.>"  
+  
+"...!!!!"  
+  
+Nagle wyrywa się z niego żałobny lament.  
+  
+Może moje słowa nie zostały zrozumiane, a może po prostu sypnęłem solą na jego rany.  
+  
+Ten boleczny krzyk zdaje się przeszywać nasze serca. Moje i Grzeszników...
+
+**Punkt wyboru 2** *(`AbEvents` 816602)*
+
+> Heathcliff, Pogrążony w Żałobie, znów osuwa się na ziemię.
+>
+> Śpierczo dyszy i dziko potrząsa głową. Trudno na to patrzeć.
+>
+> Ciecz wciąż się rozlewa, zbierając na ziemi w małą kałużę.
+
+*Wybór:* Teraz muszę przyjąć w siebie smutek Heathcliffa. Kto pójdzie ze mną?
+
+*Sukces:* Znów podeszedłem do Heathcliffa, mając [‹imię›] u swego boku.  
+  
+"\<Nie pozwól, by ta nienawiść cię pochłonęła, Heathcliffie.>"  
+  
+Ach, nie. To nie to...  
+  
+Muszę znaleźć słowa, które naprawdę dotrą do jego serca.  
+  
+"\<Wszystko się zmieniło. Ty, ludzie wokół ciebie... to już nie ta przeszłość.>"  
+  
+"\<Wciąż możesz się zmienić i jesteś w stanie to zrobić. A obok są i tacy, którzy ci w tym pomogą.>"  
+  
+"\<Odkręcę zegar tyle razy, ile potrzebujesz.>"  
+  
+"\<Aż w końcu zobaczysz ścieżkę, którą naprawdę masz kroczyć...>"  
+  
+... Czyżby nas usłyszał?  
+  
+Pozostaje mi tylko mieć nadzieję, że ten cichy pomruk to dobry znak...
+
+*Porażka:* Podeszedłem do Heathcliffa, mając [‹imię›] u swego boku.  
+  
+"\<Nie pozwól, by ta nienawiść cię pochłonęła, Heathcliffie.>"  
+  
+Nie... coś podobnego mówiłem też wtedy, gdy Sinclair niemal się roztopił.  
+  
+Muszę znaleźć słowa, które naprawdę dotrą do serca Heathcliffa...  
+  
+"...!"  
+  
+Może zbyt długo się wahałem.  
+  
+A może poczuł się zagrożony przez Grzesznika tuż obok mnie, stojącego z dobytą bronią.  
+  
+Heathcliff, Pogrążony w Żałobie, nagle się podskoczył i przybrał napiętą, agresywną postawę.  
+  
+Może słowa już nic tu nie poradzą...
 
 **Części (anatomia):**
 
@@ -5914,6 +6086,104 @@ Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
 Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
 Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 817101)*
+
+> Przed nami stoi kobieta. Ciało i umysł ma wycieńczone, przytłoczone; tonie w zapomnieniu czasu.
+
+*Wybór:* Kto zagada do Nelly?
+
+*Sukces:* Grzesznik ‹imię› podszedł do Nelly.  
+  
+W oczach Nelly płonęło dziwne pragnienie.  
+  
+Może to była zazdrość, a może oczekiwanie na coś...  
+  
+"Ona..."  
+  
+"Dała mi zwierciadło najpiękniejsze, najbardziej kuszące. Olśniewało jak lśniący manicure."  
+  
+Nelly zadrżała, porwana przez niezrozumiałe uczucie, i szepnęła chłodnym, obojętnym głosem.  
+  
+"Tam zobaczyłam. Ten... ten rodzaj życia, który został mi wyznaczony."  
+  
+Grzesznik ‹imię› odskoczył w tył, przestraszywszy się nagłego metalicznego dźwięku, lecz widocznie było już za późno.  
+  
+Łańcuchy, które wyrwały się z walizki Nelly, oplatają ramię ‹imię›.  
+  
+Choć ruchy Grzesznika ‹imię› są ograniczone... może da się to przewrotnie wykorzystać przeciwko Nelly.
+
+*Sukces:* Grzesznik ‹imię› podszedł do Nelly.  
+  
+W oczach Nelly płonęło dziwne pragnienie.  
+  
+Może to była zazdrość, a może oczekiwanie na coś...  
+  
+"Ona..."  
+  
+"Dała mi zwierciadło najpiękniejsze, najbardziej kuszące. Olśniewało jak lśniący manicure."  
+  
+Nelly zadrżała, porwana przez niezrozumiałe uczucie, i szepnęła chłodnym, obojętnym głosem.  
+  
+"Tam zobaczyłam. Ten... ten rodzaj życia, który został mi wyznaczony."  
+  
+Grzesznik ‹imię› odskoczył w tył, przestraszywszy się nagłego metalicznego dźwięku, lecz widocznie było już za późno.  
+  
+Łańcuchy, które wyrwały się z walizki Nelly, oplatają ramię ‹imię›.  
+  
+"Nie chcę już dłużej być przywiązana do ciebie... ani do Panienki. Stało się."  
+  
+Choć ruchy Grzesznika ‹imię› są ograniczone... może da się to przewrotnie wykorzystać przeciwko Nelly.
+
+*Porażka:* Grzesznik ‹imię› podszedł do Nelly.  
+  
+W oczach Nelly płonęło dziwne pragnienie.  
+  
+Może to była zazdrość, a może oczekiwanie na coś...  
+  
+"Ona..."  
+  
+"Dała mi zwierciadło najpiękniejsze, najbardziej kuszące. Olśniewało jak lśniący manicure."  
+  
+Nelly zadrżała, porwana przez niezrozumiałe uczucie, i szepnęła chłodnym, obojętnym głosem.  
+  
+"Tam zobaczyłam. Ten... ten rodzaj życia, który został mi wyznaczony."  
+  
+Może smutek w jej głosie rozproszył ‹imię›.  
+  
+Łańcuchy, które wyrwały się z walizki Nelly, oplatają całe ciało ‹imię›.  
+  
+Grzesznik ‹imię› został przybity do balustrady, z odsłoniętymi newralgicznymi punktami.  
+  
+... Nie pozostaje nam nic innego, jak kontynuować tę walkę.
+
+*Porażka:* Grzesznik ‹imię› podszedł do Nelly.  
+  
+W oczach Nelly płonęło dziwne pragnienie.  
+  
+Może to była zazdrość, a może oczekiwanie na coś...  
+  
+"Ona..."  
+  
+"Dała mi zwierciadło najpiękniejsze, najbardziej kuszące. Olśniewało jak lśniący manicure."  
+  
+Nelly zadrżała, porwana przez niezrozumiałe uczucie, i szepnęła chłodnym, obojętnym głosem.  
+  
+"Tam zobaczyłam. Ten... ten rodzaj życia, który został mi wyznaczony."  
+  
+Może smutek w jej głosie rozproszył ‹imię›.  
+  
+Łańcuchy, które wyrwały się z walizki Nelly, oplatają całe ciało ‹imię›.  
+  
+"Nie chcę już dłużej być przywiązana do ciebie... ani do Panienki. Stało się."  
+  
+Grzesznik ‹imię› został przybity do balustrady, z odsłoniętymi newralgicznymi punktami.  
+  
+... Nie pozostaje nam nic innego, jak kontynuować tę walkę.
+
 **Części (anatomia):**
 
 ##### Korpus
@@ -6017,6 +6287,202 @@ przy trafieniu w wroga w Przełamaniu zadaje +20% obrażeń
 
 **Efekt Niskiego Morale:** Zyskaj 3 [Spadek Poziomu Obrony] oraz 3 [Wzrost Obrażeń]
 **Efekt Paniki:** Zyskaj 6 [Spadek Poziomu Obrony] oraz 5 [Wzrost Obrażeń]
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 817302)*
+
+> "Co się... dzieje...?"
+>
+> Słaby, rozpaczliwy głos niesie echem. Straszliwie drży.
+>
+> "Nie o to prosiłam... nie o to..."
+>
+> Ostrożnie zadaję głosowi pytanie.
+>
+> "\<Czyżby to przez to wszystko...>"
+>
+> "Nigdy nie chciałam Heathcliffa, który istnieje tylko dla Catherine i wyłącznie dla niej..."
+>
+> ... Wydaje mi się, że nie słyszy naszych głosów.
+>
+> "Chciałam tylko... żeby każdy Heathcliff był szczęśliwy..."
+>
+> "Chciałam tylko... zabić każde moje istnienie..."
+>
+> "Proszę... niech ktoś mi pomoże."
+>
+> "Czy ktoś mnie w ogóle słyszy?!"
+
+*Wybór:* Krzycz. Krzycz, że możemy ją usłyszeć.
+
+*Sukces:* "To..."  
+  
+Skądś zaczyna bije ciepłe światło Złotej Gałęzi.  
+  
+"Heathcliffie?! To ty? To ty tam jesteś?"  
+  
+"T-tak, Cathy! Wróciłem! Ja..."  
+  
+Smutek. Radość. Gniew. Obsesja... Czuję burzę uczuć szalejących w Heathcliffie.  
+  
+"Ach... A jednak cisza... Nie słyszę jego głosu..."  
+  
+Te same uczucia słychać w głosie Catherine.  
+  
+"Diabli wzięli..."  
+  
+Ciepło powoli gaśnie, pochłaniane przez chłód.  
+  
+Głosu Catherine już nie słyszę.  
+  
+"Ćś. Wiedziałem, że nie będzie tak łatwo."  
+  
+Lecz Heathcliff nie pozwala, by rozczarowanie go powstrzymało. Z determinacją maszeruje naprzód.  
+  
+... Pozostali Grzesznicy podążają za nim, gotowi do walki.
+
+*Porażka:* "\<Chyba naprawdę nas nie słyszy...>"  
+  
+Heathcliff i ja krzyczeliśmy, jak tylko mogliśmy, lecz żadne słowo do niej nie dotarło.  
+  
+Panuje całkowita cisza, przerywana jedynie cichym płaczem Catherine.  
+  
+"... Nie szkodzi. I tak nie spodziewałem się, że będzie tak łatwo."  
+  
+"Ale ten głos... to przecież ona. Jestem pewien."  
+  
+"Będę krzyczał w kółko, aż mnie usłyszy. Będę krzyczał, że już nigdy nie ucieknę."  
+  
+Heathcliff zaciska zęby, pełen determinacji. Pozostali Grzesznicy ustawiają się obok niego jak w linii, jakby zaczerpnęli otuchy z jego postanowienia.  
+  
+Tak. Jeszcze możemy to zrobić.
+
+**Punkt wyboru 2** *(`AbEvents` 817304)*
+
+> "Cathy, ja...!"
+>
+> Zanim Heathcliff zdążył coś powiedzieć, piskliwy krzyk przecina nam głowy.
+>
+> "Catherine!!! Nie zawracaj mi teraz głowy!!!"
+>
+> "Obiecałyśmy, nieprawdaż? Obiecałyśmy zabić nas wszystkie, żeby Heathcliff mógł znaleźć szczęście!!!"
+>
+> W tym ostrym głosie brzmi dziwne ciepło, jakby to był ktoś inny.
+>
+> "Nie, ja..."
+>
+> Może dwie Catherine walczą o panowanie.
+>
+> Jedna z jej kolosalnych dłoni dygotuje i chwieje się.
+>
+> ... To może być nasza szansa, by obezwładnić tę dłoń.
+
+*Wybór:* Którego Grzesznika wysłać?
+
+*Sukces:* [‹imię›] natychmiast pojął, o co mi chodzi, i pędem rzucił się w stronę dłoni.  
+  
+"N-nie może być...!"  
+  
+Dobrze. Zaskoczyliśmy ją... i obezwładniliśmy dłoń.  
+  
+Instynktownie wiedziałem...  
+  
+... że jesteśmy tak, tak blisko.
+
+*Sukces:* "Doskonale wiem, co masz na myśli...!"  
+  
+Heathcliff ma na twarzy najpoważniejszy wyraz, jaki u niego widziałem, gdy pędzi w stronę ogromnej dłoni.  
+  
+"Ach, Heathcliffie...!"  
+  
+"Oddaj mi moją Cathy... Tyle jej jeszcze muszę powiedzieć...!"  
+  
+Nagłe natarcie Heathcliffa całkowicie zaskoczyło dłoń i z powodzeniem ją obezwładniło.  
+  
+Instynktownie wiedziałem...  
+  
+... że jesteśmy tak, tak blisko.
+
+*Porażka:* [‹imię›] natychmiast pojął, o co mi chodzi, i pędem rzucił się w stronę dłoni.  
+  
+"PRECZ!!!"  
+  
+Może ktoś, kogo uznała za nieważnego, rzucał się w oczy tym bardziej.  
+  
+Grzesznik ‹imię› ledwo zdążył uknąć się przed wymachującą dłonią.
+
+*Porażka:* "Doskonale wiem, do czego zmierzasz...!"  
+  
+Heathcliff ma na twarzy najpoważniejszy wyraz, jaki u niego widziałem, gdy pędzi w stronę ogromnej dłoni.  
+  
+"Heathcliffie?! Jak mogłeś...!"  
+  
+Rozpoznała Heathcliffa natychmiast, mimo całego tego chaosu.  
+  
+"Cholera!"  
+  
+Heathcliff ledwo zdążył uknąć się przed wymachującą dłonią.  
+  
+"\<Heathcliffie...>"  
+  
+"Nie stój z tak przygnębioną gębą, Zegarowa Łepko. Bądź śmiały."  
+  
+"Ja już się nie poddam. Już nigdy się nie poddam."
+
+**Punkt wyboru 3** *(`AbEvents` 817305)*
+
+> Niech to diabli, to...
+>
+> ... trumna Cathy.
+>
+> Tak zimno... i tak ciemno w środku.
+>
+> ... Tu spędziłaś całe życie, zamknięta...
+>
+> Tylko... dla mojego szczęścia...
+>
+> Ty, która tak, tak nienawidziłaś ciemności...
+
+*Wybór:* Wyrwij się z trumny.
+
+*Sukces:* Gdybym... gdybym tylko odczekał, aż usłyszę twoje słowa do końca.  
+  
+Gdybym tylko... nie uciekał. Gdybym tylko sam podszedł, by z tobą porozmawiać.  
+  
+Co za beznadziejny, głupi chałas.  
+  
+ALE...!  
+  
+“…!”  
+  
+"Więc wydostałeś się z trumny, Heathcliffie?"  
+  
+"Bezsens. Wszystko to bezsens...! Powinieneś zostać tam, dusząc się w największym żalu swego życia!"  
+  
+“Zamknij się.”  
+  
+Już nie ucieknę. Nie tutaj, na końcu wszystkich rzeczy.  
+  
+Wiem, że jest za późno. Ale... skorzystam z tej szansy, zanim ona także przepadnie na zawsze.  
+  
+Nawet jeśli ta szansa nie doprowadzi mnie do mojego szczęścia.  
+  
+Nawet jeśli ta droga nie zakończy się twoim szczęściem.  
+  
+Bo na pewno wiem jedno: dopóki nasze słowa pozostaną niewypowiedziane...  
+  
+... nikt nigdy nie będzie szczęśliwy.  
+  
+“…Rozumiem.”  
+  
+"Masz rację. Pragnąć twego szczęścia, nawet nie próbując z tobą rozmawiać, ze strachu... Nigdy... nigdy nie powinienem był tego robić. Pomyliłem się."  
+  
+Wydało mi się...  
+  
+Że usłyszałem głos Cathy.
 
 **Części (anatomia):**
 

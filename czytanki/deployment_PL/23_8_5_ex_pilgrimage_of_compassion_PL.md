@@ -1155,6 +1155,96 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 *Opis:* Główne Ciało
 
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** — Wchodzi Ostatni Rycerz *(`AbEvents` 12880101)*
+
+*Wybór:* Kto przemówi do rycerza, przekrzykując jego okrzyk?
+
+*Sukces:* "……."  
+  
+*Nie jesteśmy morzem.  
+Nie jesteśmy jego falami.*  
+  
+*Wielka włócznia rycerza faluje zwątpieniem.  
+Dla niego znaczenie mają tylko fale.*
+
+*Porażka:* Grzesznik ‹imię›, przebity włócznią, chyłkiem się cofa.  
+  
+*Mgła zaślepiła mu oczy, a słowa nie docierają do jego uszu.  
+Jakby świeżo nakręcony zegar, Rycerz znów unosi włócznię.  
+Ona przebija wszystko, co stanie mu na drodze.*
+
+**Punkt wyboru 2** — Zamarznięci Grzesznicy *(`AbEvents` 12880201)*
+
+*Wybór:* Kto utrzyma pozycję obok Zamarzniętych Grzeszników?
+
+*Sukces:* Ciepło Grzesznika ‹imię› rozpala na nowo ogień determinacji pozostałych Grzeszników.  
+  
+W tej chwili Irene unosi swoją latarnię, zalewając rycerza światłem.  
+Płomień Iberii wskazuje nam drogę.  
+  
+*Nie jesteśmy sami — w przeciwieństwie do niego.  
+Więc nie musieliśmy znosić lodowatej samotności w pojedynkę.*
+
+*Porażka:* *Szarża rycerza przebija wichr jak niepowstrzymana fala.  
+Samotności nie można było podzielić.*
+
+**Punkt wyboru 3** — Ostatni Rycerz i Rocinante *(`AbEvents` 12880301)*
+
+*Wybór:* Kto zdoła powstrzymać szarżę rycerza?
+
+*Sukces:* Szaleńcza szarża rycerza na moment zwalnia, gdy Grzesznik ‹imię› rzuca się mu pod nogi.  
+  
+Inkwizytorka natychmiast korzysta z tej krótkiej luki—  
+Oślepiający błysk wystrzeliwuje z jej ręcznego działka i rycerz spada z konia.
+
+*Porażka:* Grzesznik ‹imię› rzuca się prosto pod nogi Rycerza i gorzko za to płaci.  
+  
+*Dokądkolwiek się skręcisz, horyzont zamyka morze.  
+A tam, gdzie morze — Rycerz pędzi.  
+A pędząc, nie potrafi się zatrzymać.*
+
+**Punkt wyboru 4** — Ostatni Rycerz i Rocinante *(`AbEvents` 12880302)*
+
+> Gęsty cień zbiera się pod samotnym Rycerzem.
+> Sporu spod wody dobiega szelest ciała ocierającego się o ciało.
+>
+> "... Czy po to się zebrały, by pokonać rycerza?"
+> "Zebrały się zapewne, wierząc, że jest jednym z nich, aż przyszło uświadomienie..."
+> "... że rycerz jest zdrajcą wielkiej woli."
+>
+> Rycerz odbija się od powierzchni, lecz morze gwałtownie wzbiera, by wciągnąć go z powrotem.
+> Fale sterczą wysoko, obgryzając rycerza, wlewając go z powrotem na taflę.
+>
+> Lecz on znów skacze, wznoszące fale jako stopnie.
+> Nie należy do morza.
+>
+> *Wysoki w obliczu wielkiej woli, z podniesioną głową w wiecznym oporze.
+> Nieustępliwy Rycerz przekracza wodne góry i szarżuje na nas.*
+
+*Wybór:* Wysokie, potężne rżenie niesie się echem.  
+Koń rycerza przestrzega przed czymś.
+
+*Sukces:* Grzesznik ‹imię› zatrzymuje szarżę rycerza.  
+A potem... fale zaczynają hukać.  
+  
+Raz, dwa, trzy...  
+Lecz inaczej niż Noc w Zaułkach, fale nie przestają przybywać.  
+  
+*Zawsze występował przeciw falom i tak wyznaczono mu na wieki.  
+Fale zawsze będą miotać morzem, aż do dnia zatonięcia rycerza.*
+
+*Porażka:* Grzesznik ‹imię› rzuca się pod nogi rycerza i gorzko za to płaci.  
+  
+*Rycerz jedzie pod prąd fal i dotyka lądu.  
+Ląd-dom. Kłosy, co nie wykiełkowały. Jego droga lśni—nie, jest niedościgle wysoka.*  
+  
+*Na tej drodze została już tylko legenda minionych dni.  
+Nie zostanie związany, ilekroć fale na niego runą.*
+
 **Części (anatomia):**
 
 ##### Korpus
@@ -2760,6 +2850,96 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zyskiwanej z efektów umiejętności
 
 *Opis:* Główne Ciało
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** — Wchodzi Ostatni Rycerz *(`AbEvents` 12880101)*
+
+*Wybór:* Kto przemówi do rycerza, przekrzykując jego okrzyk?
+
+*Sukces:* "……."  
+  
+*Nie jesteśmy morzem.  
+Nie jesteśmy jego falami.*  
+  
+*Wielka włócznia rycerza faluje zwątpieniem.  
+Dla niego znaczenie mają tylko fale.*
+
+*Porażka:* Grzesznik ‹imię›, przebity włócznią, chyłkiem się cofa.  
+  
+*Mgła zaślepiła mu oczy, a słowa nie docierają do jego uszu.  
+Jakby świeżo nakręcony zegar, Rycerz znów unosi włócznię.  
+Ona przebija wszystko, co stanie mu na drodze.*
+
+**Punkt wyboru 2** — Zamarznięci Grzesznicy *(`AbEvents` 12880201)*
+
+*Wybór:* Kto utrzyma pozycję obok Zamarzniętych Grzeszników?
+
+*Sukces:* Ciepło Grzesznika ‹imię› rozpala na nowo ogień determinacji pozostałych Grzeszników.  
+  
+W tej chwili Irene unosi swoją latarnię, zalewając rycerza światłem.  
+Płomień Iberii wskazuje nam drogę.  
+  
+*Nie jesteśmy sami — w przeciwieństwie do niego.  
+Więc nie musieliśmy znosić lodowatej samotności w pojedynkę.*
+
+*Porażka:* *Szarża rycerza przebija wichr jak niepowstrzymana fala.  
+Samotności nie można było podzielić.*
+
+**Punkt wyboru 3** — Ostatni Rycerz i Rocinante *(`AbEvents` 12880301)*
+
+*Wybór:* Kto zdoła powstrzymać szarżę rycerza?
+
+*Sukces:* Szaleńcza szarża rycerza na moment zwalnia, gdy Grzesznik ‹imię› rzuca się mu pod nogi.  
+  
+Inkwizytorka natychmiast korzysta z tej krótkiej luki—  
+Oślepiający błysk wystrzeliwuje z jej ręcznego działka i rycerz spada z konia.
+
+*Porażka:* Grzesznik ‹imię› rzuca się prosto pod nogi Rycerza i gorzko za to płaci.  
+  
+*Dokądkolwiek się skręcisz, horyzont zamyka morze.  
+A tam, gdzie morze — Rycerz pędzi.  
+A pędząc, nie potrafi się zatrzymać.*
+
+**Punkt wyboru 4** — Ostatni Rycerz i Rocinante *(`AbEvents` 12880302)*
+
+> Gęsty cień zbiera się pod samotnym Rycerzem.
+> Sporu spod wody dobiega szelest ciała ocierającego się o ciało.
+>
+> "... Czy po to się zebrały, by pokonać rycerza?"
+> "Zebrały się zapewne, wierząc, że jest jednym z nich, aż przyszło uświadomienie..."
+> "... że rycerz jest zdrajcą wielkiej woli."
+>
+> Rycerz odbija się od powierzchni, lecz morze gwałtownie wzbiera, by wciągnąć go z powrotem.
+> Fale sterczą wysoko, obgryzając rycerza, wlewając go z powrotem na taflę.
+>
+> Lecz on znów skacze, wznoszące fale jako stopnie.
+> Nie należy do morza.
+>
+> *Wysoki w obliczu wielkiej woli, z podniesioną głową w wiecznym oporze.
+> Nieustępliwy Rycerz przekracza wodne góry i szarżuje na nas.*
+
+*Wybór:* Wysokie, potężne rżenie niesie się echem.  
+Koń rycerza przestrzega przed czymś.
+
+*Sukces:* Grzesznik ‹imię› zatrzymuje szarżę rycerza.  
+A potem... fale zaczynają hukać.  
+  
+Raz, dwa, trzy...  
+Lecz inaczej niż Noc w Zaułkach, fale nie przestają przybywać.  
+  
+*Zawsze występował przeciw falom i tak wyznaczono mu na wieki.  
+Fale zawsze będą miotać morzem, aż do dnia zatonięcia rycerza.*
+
+*Porażka:* Grzesznik ‹imię› rzuca się pod nogi rycerza i gorzko za to płaci.  
+  
+*Rycerz jedzie pod prąd fal i dotyka lądu.  
+Ląd-dom. Kłosy, co nie wykiełkowały. Jego droga lśni—nie, jest niedościgle wysoka.*  
+  
+*Na tej drodze została już tylko legenda minionych dni.  
+Nie zostanie związany, ilekroć fale na niego runą.*
 
 **Części (anatomia):**
 

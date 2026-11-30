@@ -1980,3 +1980,49 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   zostaje w wersji v33. Czytanki v22: 112 MD, `3 049 125` B, SHA-256 `4bf81ea7…4921`.
 - **Poza zakresem (bez zmian):** `TutorialMainUIText`, `TutorialMirrorDungeon`,
   starsze `TutorialDesc*`, `TutorialNewUpperSkillInfoUI`.
+
+## E-096 · 2026-11-30 · Punkty wyboru Anomalii w deploymentach; nazwy Anomalii po angielsku (K08, K09) — patch v34, Czytanki v23
+
+- **Zgłoszenie właściciela:** Jabłko Hebanowej Królowej ma fabularny „punkt
+  wyboru” („Serce porwane na tysiące strzępów musi…”), którego nie ma w
+  Czytankach. Ten tekst powinien być w karcie Anomalii w serii deploymentów.
+- **Źródło:** tekst pochodzi z `AbEvents` 800101 (`title` „백설선택지1”).
+  Każde wydarzenie ma pola `prevDesc` (zapowiedź), `eventDesc`,
+  `behaveDesc` (kto się podejmie) oraz `successDesc[]` i `failureDesc[]`, a
+  komunikaty wyniku są w `AbEventsResultLog*` (`800101_whitesnow_success_1_1`).
+  Indeksem jest StaticData: `abnormalityEventList` wiersza walki. Walka
+  `100107` (loch 1-11, Spotkanie 7) ma `[800101, 800105]`. Łącznie 38
+  wierszy walk odwołuje się do 63 wydarzeń, z czego 44 mają tekst. 800102 i
+  800104 nie mają wiersza walki, a ich zapowiedź to koreański zaślepek, więc
+  to wycięte wydarzenia.
+- **Zmiana:** `tools/build_deployments.py` (`_unit_events`,
+  `_ab_event_maps`, `_render_events`) dodaje pod opisem Anomalii sekcję
+  „Punkty wyboru (wydarzenia wyboru)”. Wydarzenie trafia do jednostki
+  `id // 100` (`800101` → `8001`) lub `// 10000` (`12880101` → `1288`),
+  a gdy jej nie ma w walce, do pierwszej Anomalii tej walki. `0` w tekście
+  to ‹imię› Grzesznika, a w komunikatach wyniku ‹…› (nazwa stanu lub części).
+  Komunikaty z niewypełnionymi zmiennymi i powtórzenia są pomijane. Tytuły są
+  ukryte, gdy to robocza etykieta KR, CamelCase albo nazwa karty. Nowe testy
+  `tests/test_build_deployments_events.py` (+4, razem 104). Sekcja pojawia
+  się w 28 kartach w 10 plikach (44 wydarzenia).
+- **Przy okazji (zasada: angielskie resztki to przeoczenie):** tytuły
+  wydarzeń i nazwy w Kompendium Anomalii zostały po angielsku.
+  - `K08` (`paczki_ai/K08_nazwy_anomalii_po_angielsku.tsv`, tryb `mapa`, 37
+    par KR+EN): 116 wpisów AI (`AbnormalityGuides*` 93, `AbEvents*` 18,
+    `ActionEvents` 5) dostało nazwę tej samej pary z `Enemies*`, np. So That
+    No One Will Cry → By Nikt Nie Płakał, Faelantern → Wróżkowa Latarnia,
+    Core → Główne Ciało, Ebony Queen's Apple → Jabłko Hebanowej Królowej.
+    Poprawki: 여우비 = Ślepy Deszcz (glosariusz Tłumacza; w `Enemies` jest
+    jeszcze „Mżawka”), „Który Zaprzecza Wszystkiemu” zamiast błędnego
+    „Wszystku”. Pary 몸통, 왼팔 i 오른팔 mają sprzeczne formy, więc są pominięte.
+  - `K09` (`paczki_ai/K09_komunikat_wyniku_talizmany.tsv`, tryb `podmiany`):
+    komunikat 804701 brzmi teraz „By Nikt Nie Płakał zyskuje 5 Ponownie
+    Naklejonych Talizmanów Klątwy” (status według `Bufs`).
+  - Oba pakiety zostają `origin: ai`, a `rebuild_store.py --check` jest
+    zgodny bajt w bajt.
+  - Do dalszej korekty zostają angielskie nazwy własne w dłuższych tekstach
+    `AbEvents*`/`AbEventsResultLog*`: Blade Lineage, Ardor Blossom Moth,
+    Butterfly of Entangled Lives, pasywki Distorted Hohenheim, Harmony Guitar.
+- **Wydanie:** patch v34 (`7 691 419` B, SHA-256 `dacfa3a5…bfa9`;
+  `114 975 / 193 309` liści). Czytanki v23 (112 MD, `3 073 295` B,
+  SHA-256 `c1e6e30d…9afd`).

@@ -6519,6 +6519,48 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 *Opis:* Główne Ciało
 
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 804801)*
+
+*Zapowiedź:* Powietrze wypełnia odurzający zapach; prawie można się nim upić.
+
+> Fairy Gentleman przemówił z wesołym śmiechem.
+> "Huhu... Nie myślałem, że wypije się tyle."
+> Słychać też krótkie czknięcie.
+> "Przyznaję, lekko mnie to zaskoczyło... Lekko."
+> Fairy Gentleman przystawia trzymany w dłoni kieliszek do ust.
+> "Ej! Ona próbuje się trzeźwić?"
+> "Musimy trzymać tego łobuzniaka w otumanieniu!"
+> …Chyba trzeba powstrzymać Fairy Gentlemana przed piciem z kieliszka.
+
+*Wybór:* Kto zabierze kieliszek dżentelmenowi?
+
+*Sukces:* Grzesznik ‹imię› stanął przed górującym brzuchem Fairy Gentlemana.  
+"Ah, tego ci nawet tobie, uprzywilejowany gościu, nie mogę się podzielić."  
+Zamiast żądać, [‹imię›] po prostu wpatruje się w Wróżkę.  
+"...Ahem."  
+Całkowita bezruch, ani mięśniem nie poruszy.  
+"...A-alright! Mogę oddać... trochę."  
+Grzesznik ‹imię› potrząsnął głową.  
+"Myślisz, że oddam ci wszystko?"  
+Grzesznik ‹imię› skinął głową.  
+"Ty..."  
+"Fu, haha. Dobrze. Poddaję się. Weź."  
+Grzesznik ‹imię› dopiero teraz uśmiechnął się lekko, odbierając kieliszek.
+
+*Porażka:* Grzesznik ‹imię› stanął przed górującym brzuchem Fairy Gentlemana.  
+"Ah, tego ci nawet tobie, uprzywilejowany gościu, nie mogę się podzielić."  
+Zamiast żądać, [‹imię›] po prostu wpatruje się w Wróżkę.  
+"...Ahem."  
+Całkowita bezruch, ani mięśniem nie poruszy.  
+"...Takie stanie nic nie zmieni w mojej odpowiedzi, wiecie?"  
+Po głośnym śmiechu Fairy Gentleman wlał zawartość kieliszka prosto do brzucha.  
+"Choćbym cię jak brata lubił, nie mogę oddać ci wszystkiego, co moje, prawda? Haha."  
+Pobity, [‹imię›] wrócił.
+
 **Części (anatomia):**
 
 ##### Tułów
@@ -6684,6 +6726,46 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 804701)*
+
+*Zapowiedź:* Przeklęty drewniany ludzik przestał się ruszać.  
+Co się dzieje?
+
+> Drewniany ludzik stanął w miejscu, jakby nic się nie działo.
+> Głowa lekko pochylona, jakby przyglądał się własnym talizmanom...
+> A może przyglądał się talizmanom Grzeszników.
+> "……."
+> Grzesznicy, jakby opętani, powoli ruszyli ku drewnianemu ludzikowi.
+> Jakby zapomnieli, że przed chwilą walczyli.
+> I zaczęli odczepiać talizmany oplecione na ich ciałach.
+> Co właściwie się dzieje?
+
+*Wybór:* Kto zbierze te talizmany i odda je?
+
+*Sukces:* Grzesznik ‹imię› zebrał odpięte talizmany i stanął przed drewnianym ludzikiem.  
+Zdaje się po cichu na niego patrzeć.  
+A może to tylko sumienie Grzesznika tak mu się wydawało.  
+Pragnienie, by oddać talizmany tam, gdzie ich miejsce.  
+Grzesznik ‹imię› wyciągnął rękę z wiązką talizmanów...  
+Jakby przyciągnięte magnesem, talizmany poleciały ku ludzikowi.  
+"By nikt już nie płakał…"  
+Wymamrotał tę frazę, po czym Grzesznik ‹imię› wrócił na swoje miejsce.
+
+*Efekt:* By Nikt Nie Płakał zyskuje 5 Ponownie Naklejonych Talizmanów Klątwy
+
+*Porażka:* Grzesznik ‹imię› zebrał odpięte talizmany i stanął przed drewnianym ludzikiem.  
+"……."  
+Skrzypnął nieco, po czym wyciągnął rękę ku Grzesznikowi ‹imię›.  
+Grzesznik, myśląc, że chce odzyskać talizmany, podał wiązkę,  
+"A!"  
+Lecz drewniana dłoń zmieniła tor i dotknęła ciała Grzesznika.  
+W tej chwili wszystkie talizmany na ciele Grzesznika ‹imię› wykręciły się i rozpłynęły w lepką krew.  
+…To nie zapowiada nic dobrego, prawda?
 
 **Części (anatomia):**
 
@@ -6921,6 +7003,39 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 | Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 804601)*
+
+*Zapowiedź:* Czy te poszarpane parasole naprawdę zdołają ochronić tego lisa?
+
+> Wokół Lisa Włóczykija ustawione były stare parasole.
+> Stare, zużyte, podziurawione parasole.
+> Wyglądają, jakby stały tam od wieków, próbując chronić lisa, lecz najwyraźniej robią to marnie.
+> "……."
+> Wtedy jeden z Grzeszników powoli ruszył w jego stronę.
+> Lisa dostrzegł zbliżającego się Grzesznika, ale nie zagrzekł ani nie rozluźnił się radośnie.
+> Po prostu trwał, pilnując swego niezmiennego miejsca.
+
+*Wybór:* Kto podeszł do lisa?
+
+*Sukces:* Grzesznik ‹imię› ruszył ku lisowi i zatrzymał się pod zużytym parasolem.  
+Mimo nazwy, przez parasol bezustannie przesączały się krople deszczu.  
+Lodowaty wiatr i wilgotne powietrze obdzierały Grzesznika spod parasola.  
+"……."  
+Lecz Grzesznik ‹imię› uniósł głowę ku niebu, z głębokim uśmiechem.  
+Jakby wiedział, że ten deszcz kiedyś minie.
+
+*Porażka:* Grzesznik ‹imię› ruszył ku lisowi i zatrzymał się pod zużytym parasolem.  
+Mimo nazwy, przez parasol bezustannie przesączały się krople deszczu.  
+Lodowaty wiatr i wilgotne powietrze obdzierały Grzesznika spod parasola.  
+"…Haah."  
+Grzesznik ‹imię› osiadł z wielkim westchneniem.  
+Z daleka może tego nie widać,  
+ale to musiała być kumulacja przygnębienia i tlącej wilgoci, którą czuł ten spod parasola.
 
 **Części (anatomia):**
 
@@ -7285,6 +7400,36 @@ wszystkie Części Drifting Fox otrzymują 2 Spętania i 1 Odłamki Parasola.
 | Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** — Shock Centipede *(`AbEvents` 804501)*
+
+*Zapowiedź:* Stonoga wije się, jakby zamierzała się zwinąć.
+
+> Ciało Stonogi Wstrząsu zaczyna zwijać się w jednym miejscu.
+> "Chyba gromadzi się elektryczność."
+> Jak zauważył Grzesznik, z centrum zwiniętego ciała tryskają iskry.
+> Chyba lepiej powstrzymać to zanim się zwinie.
+
+*Wybór:* Kto zdoła to powstrzymać?
+
+*Sukces:* Grzesznik ‹imię› zadał cios w pancerz Stonogi Wstrząsu.  
+"Ooo…!"  
+W pozornie twardej płycie pojawiła się wielka rysa.  
+Czy naprawdę zdołał zatrzymać stonogę?  
+To chyba rzadka sposobność.
+
+*Porażka:* Grzesznik ‹imię› zadał cios w pancerz Stonogi Wstrząsu.  
+A jednak...  
+Czy zgromadzona moc się uwolniła?  
+Ze stonogi, z centrum jej zwiniętego ciała, wytrysnęły lawinowe rozbryzgi iskier wraz z grzmotem.  
+Naturalnie, [‹imię›] porwał odrzut.  
+Na szczęście wypad jedynie w bok, bez większych obrażeń...  
+Lecz Stonoga wygląda na mocno rozzłoszczoną.  
+Chyba lepiej się przygotować, co?
 
 **Części (anatomia):**
 
@@ -7772,6 +7917,86 @@ podwaja posiadaną liczbę Samoładowania.
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
 
 *Opis:* Główne Ciało
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** — Postaw mu przeszkodę. *(`AbEvents` 805002)*
+
+*Wybór:* Powstrzymać Dongranga?
+
+*Sukces:* Grzesznik ‹imię› zdołał zablokować atak Dongranga.  
+  
+"Haah… Jesteście uciążliwi."  
+  
+Dongrang warknął, gdy jego broń się odbiła.  
+Pod gorzkim chichotem kryła się zimna furia.
+
+*Porażka:* Grzesznik ‹imię› próbował powstrzymać Dongranga, lecz cóż…  
+  
+"Haha, co za próżne starania."  
+  
+Chyba atak był mocniejszy, niż się spodziewał. To Grzesznika odrzuciło.  
+  
+"Haah… Jesteście uciążliwi."  
+"Znacznie wolałbym, gdybyście stali się nasionami… dla mojego osiągnięcia."  
+  
+Pod kpiącym uśmiechem kryła się zimna furia.
+
+**Punkt wyboru 2** — Postaw mu przeszkodę. *(`AbEvents` 805004)*
+
+*Wybór:* Znowu powstrzymać Dongranga?
+
+*Sukces:* [‹imię›] wbił broń głęboko w Dongranga, gdy jego uwaga błądziła gdzie indziej.  
+  
+"Kgh…"  
+  
+Wygląda na to, że atak się powiódł.  
+Przygotowane przez Dongranga uderzenie w końcu obróciło się w dym.  
+  
+"Rozumiem, co czujecie…"  
+  
+"To po prostu pozbędę się was wszystkich razem z Yi Sangiem i jego ideałem."
+
+*Porażka:* [‹imię›] wbił broń głęboko w Dongranga, gdy jego uwaga błądziła gdzie indziej.  
+  
+"Taka niekompetencja."  
+  
+Lecz ta luka w jego obronie była tylko pułapką.  
+Grzesznika odrzucił jego atak.  
+  
+"Ha, rozumiem, co czujecie…"  
+  
+"Nie zostawiacie mi wyboru. Pozbędę się was wszystkich razem z Yi Sangiem i jego ideałem."
+
+**Punkt wyboru 3** — Postaw mu przeszkodę. *(`AbEvents` 805006)*
+
+> "……."
+>
+> Yi Sang wysunął się naprzód.
+>
+> "Muszę nalegać... że to mnie przypadnie zakończyć Dongranga."
+>
+> "...Bo takie byłoby najwłaściwsze."
+
+*Wybór:* …
+
+*Sukces:* Yi Sang zdołał powstrzymać Dongranga.  
+  
+"Yi Sang..."  
+  
+"Proszę cię, zakończ to teraz... Dongrang."  
+  
+"Haha... Jakżebym mógł?"  
+  
+"W końcu ktoś... musi... rozlać łzy, prawda...?"  
+  
+Dongrang sam wbił głębiej broń tkwiącą w nim.  
+  
+"…!"  
+  
+"Zakończmy to tak... Yi Sang..."
 
 **Części (anatomia):**
 

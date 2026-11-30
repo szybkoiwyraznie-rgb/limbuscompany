@@ -2315,6 +2315,18 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 *Opis:* Główne Ciało
 
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 801201)*
+
+*Zapowiedź:* Pokonaliśmy wroga, a on znów wstaje. Co się dzieje?
+
+**Punkt wyboru 2** *(`AbEvents` 801202)*
+
+*Zapowiedź:* Celowaj w największego!
+
 **Części (anatomia):**
 
 ##### Tułów
@@ -3499,6 +3511,50 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** *(`AbEvents` 801501)*
+
+*Zapowiedź:* Pasy różowych wstążek dryfują w naszą stronę.
+
+**Punkt wyboru 2** *(`AbEvents` 801502)*
+
+*Zapowiedź:* "Ochłoń! Cokolwiek mówi, to same kłamstwa!"  
+  
+Ktoś krzyknął.  
+  
+Dzięki temu ostrzeżeniu dostrzegliśmy, że wstążki były ozdobione błyskotkami chciwości.  
+Trzeba rozpleść węzeł utkany z pragnień.
+
+> Węzeł zawiązany pragnieniami musi zostać rozpleciony.
+
+*Wybór:* Kto rozplącze węzeł?
+
+*Sukces:* "Aargh…"  
+  
+"Moja głowa wali."  
+  
+"Mmh… Dopiero zaczynało być dobrze."  
+  
+Wstążki wiążące zespół rozpadły się i rozpłynęły.  
+  
+"Wolność! Wolność!"  
+  
+Obce głosy docierają do uszu, ale na razie trzeba pomóc Grzesznikom ochłonąć.
+
+*Efekt:* Wszyscy wrogowie nie będą już stawać się [‹…›].
+
+*Porażka:* Różowe wstążki ostatecznie opłatały wszystkich.  
+Nie można znaleźć siły, by stawiać opór, ani nawet myśleć.  
+  
+Wygląda na to…  
+  
+Że już na zawsze nie uda się stąd uciec.
+
+*Efekt:* Wszyscy sojusznicy tracą ‹…› PŻ.
 
 **Części (anatomia):**
 

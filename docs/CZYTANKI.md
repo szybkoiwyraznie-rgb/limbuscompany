@@ -279,6 +279,14 @@ powtarzają między etapami):
   `Skills_Tutorial`; „(bez nazwy)” gdy danych brak), pasywki wymieniane
   tylko gdy istnieją (bez pustych sekcji); Anomalie z częściami
   (per część HP/odporności/opis/umiejętności);
+* punkty wyboru (E-096): pod opisem Anomalii sekcja „Punkty wyboru
+  (wydarzenia wyboru)” — fabularne wydarzenia `AbEvents*` (zapowiedź
+  `prevDesc`, tekst `eventDesc` jako cytat, `behaveDesc`, sukces/porażka,
+  czytelne komunikaty `AbEventsResultLog*` jako „Efekt”; `{0}` = ‹imię›
+  Grzesznika). Indeks: `abnormalityEventList` wiersza walki (`battle-ab`,
+  `battle-story`), wydarzenie → jednostka `id // 100` (lub `// 10000`),
+  inaczej pierwsza Anomalia walki; wydarzenia bez wiersza walki (wycięte,
+  np. 800102 z zapowiedzią „백설 선택지 2 뜰 예정”) się nie renderują;
 * pule jednostek: tabele StaticData `enemy` i `abnormality-unit` poza
   proceduralnymi Lustrzanymi Lochami (`mirrordungeon*`, `schema-craft`,
   `shadowenemy`); jednostki nieoczekujące w żadnym etapie lądują w puli na

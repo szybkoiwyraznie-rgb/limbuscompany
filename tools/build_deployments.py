@@ -332,6 +332,115 @@ def _uid2static(static: StaticData) -> dict[int, tuple[str, dict]]:
     return out
 
 
+HANGUL = re.compile(r"[\uac00-\ud7a3]")
+RESULT_LOG_ID = re.compile(r"^(\d+)_.*?(success|failure)_(\d+)_(\d+)$")
+
+
+def _unit_events(static: StaticData, uid2static: dict[int, tuple[str, dict]]) -> dict[int, list[int]]:
+    """unit id → id wydarzeń wyboru (``AbEvents``) w kolejności danych gry.
+
+    Indeks: ``abnormalityEventList`` wiersza walki (``battle-ab``,
+    ``battle-story``). Wydarzenie trafia do jednostki, której id to
+    ``id_wydarzenia // 100`` (``800101`` → ``8001``) lub ``// 10000``
+    (``12880101`` → ``1288``); gdy takiej jednostki w walce nie ma — do
+    pierwszej Anomalii walki."""
+    out: dict[int, list[int]] = {}
+    for folder in ("battle-ab", "battle-story"):
+        for path in static.files(folder):
+            for row in _rows_file(static, f"{folder}/{path.name}"):
+                events = row.get("abnormalityEventList") or []
+                if not events:
+                    continue
+                units: list[int] = []
+                for wave in row.get("waveList") or []:
+                    for bucket in ("unitList", "subUnitList"):
+                        for unit in wave.get(bucket) or []:
+                            uid = int(unit.get("unitID", 0) or 0)
+                            if uid and uid not in units:
+                                units.append(uid)
+                abnormal = [u for u in units if uid2static.get(u, ("",))[0] == "anomalia"] or units[:1]
+                for raw in events:
+                    try:
+                        eid = int(raw)
+                    except (TypeError, ValueError):
+                        continue
+                    targets = [u for u in units if u in (eid // 100, eid // 10000)] or abnormal[:1]
+                    for uid in targets:
+                        bucket = out.setdefault(uid, [])
+                        if eid not in bucket:
+                            bucket.append(eid)
+    return out
+
+
+def _ab_event_maps(texts: Texts) -> tuple[dict[int, dict], dict[tuple[int, str, int], list[str]]]:
+    """id → wiersz ``AbEvents*``; (id, success|failure, nr) → komunikaty
+    ``AbEventsResultLog*`` (``800101_whitesnow_success_1_1``)."""
+    events: dict[int, dict] = {}
+    for name in texts.names():
+        if "/" in name or not name.startswith("AbEvents") or name.startswith("AbEventsResultLog"):
+            continue
+        for row in texts.table(name):
+            try:
+                events.setdefault(int(row["id"]), row)
+            except (KeyError, TypeError, ValueError):
+                continue
+    logs: dict[tuple[int, str, int], list[str]] = {}
+    for row in texts.family("AbEventsResultLog"):
+        match = RESULT_LOG_ID.match(str(row.get("id", "")))
+        if match:
+            key = (int(match.group(1)), match.group(2), int(match.group(3)))
+            logs.setdefault(key, []).append(row.get("content") or "")
+    return events, logs
+
+
+def _event_text(renderer: "Renderer", text: object, lang: str) -> str:
+    out = renderer.kw(text)
+    return out.replace("{0}", "‹imię›" if lang == "pl" else "‹name›")
+
+
+def _render_events(out: list[str], renderer: "Renderer", event_ids: list[int],
+                   events: dict[int, dict], logs: dict, lang: str, heading: str,
+                   unit_name: str = "") -> None:
+    """Punkty wyboru (``AbEvents``) — fabularne wydarzenia wyboru Anomalii."""
+    rendered = [eid for eid in event_ids if eid in events]
+    if not rendered:
+        return
+    out += [f"{heading} Punkty wyboru (wydarzenia wyboru)", "",
+            "*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce,"
+            " zanim wydarzenie się zacznie.*" if lang == "pl" else
+            "*‹name› = the Sinner chosen for the check.*", ""]
+    for number, eid in enumerate(rendered, 1):
+        row = events[eid]
+        title = one_line(_event_text(renderer, row.get("title"), lang))
+        label = f"**Punkt wyboru {number}**" if lang == "pl" else f"**Choice {number}**"
+        # bez tytułów = nazwa karty, roboczych etykiet KR („백설선택지1”) i CamelCase
+        if (title and title not in ("-", unit_name) and not HANGUL.search(title)
+                and not re.fullmatch(r"[A-Z][a-z]+(?:[A-Z][a-z]+)+", title)):
+            label += f" — {title}"
+        out += [label + f" *(`AbEvents` {eid})*", ""]
+        prev = _event_text(renderer, row.get("prevDesc"), lang)
+        if prev and not HANGUL.search(prev):
+            out += [f"*Zapowiedź:* {prev}".replace("\n", "  \n"), ""]
+        desc = _event_text(renderer, row.get("eventDesc"), lang)
+        if desc:
+            out += ["\n".join(f"> {ln}".rstrip() for ln in desc.split("\n")), ""]
+        behave = _event_text(renderer, row.get("behaveDesc"), lang)
+        if behave:
+            out += [f"*Wybór:* {behave}".replace("\n", "  \n"), ""]
+        for kind, lbl in (("success", "Sukces"), ("failure", "Porażka")):
+            for i, text in enumerate(row.get(f"{kind}Desc") or [], 1):
+                body = _event_text(renderer, text, lang)
+                if not body:
+                    continue
+                out += [f"*{lbl}:* {body}".replace("\n", "  \n"), ""]
+                # w komunikatach wyniku {0} to nazwa stanu/części, nie Grzesznik
+                effects = [one_line(renderer.kw(t).replace("{0}", "‹…›")) for t in logs.get((eid, kind, i), [])]
+                # bez komunikatów z niewypełnionymi zmiennymi ({1}, %{2}…) i bez powtórzeń
+                effects = list(dict.fromkeys(e for e in effects if e and not re.search(r"\{\d+\}|%", e)))
+                if effects:
+                    out += ["*Efekt:* " + " · ".join(effects), ""]
+
+
 def _unit2nameid(static: StaticData) -> dict[int, int]:
     """unit id → ``nameID`` (id wpisu lokalizacji z nazwą)."""
     out: dict[int, int] = {}
@@ -582,6 +691,8 @@ class Context:
         self.skills_static = _skill_static(self.static)
         self.unit2nameid = _unit2nameid(self.static)
         self.uid2static = _uid2static(self.static)
+        self.unit_events = _unit_events(self.static, self.uid2static)
+        self.events_loc, self.event_logs = _ab_event_maps(texts)
         self.panic_map = _panic_map(texts.snapshot)
         self.stage_fam = _stage_fam_map(texts)
         self.waves = _all_waves(self.static, self.stage_fam)
@@ -645,6 +756,8 @@ class Context:
         desc = self.renderer.kw(_loc_row(self.enemies_loc, self.unit2nameid, uid).get("desc"))
         if desc:
             out += [f"*Opis:* {desc}", ""]
+        _render_events(out, self.renderer, self.unit_events.get(uid, []), self.events_loc,
+                       self.event_logs, self.lang, f"{heading}#", name)
         raw_parts = row.get("abnormalityPartList", []) or []
         part_ids = [int(p if isinstance(p, (int, float)) else p.get("id", 0) or 0) for p in raw_parts]
         if part_ids:
