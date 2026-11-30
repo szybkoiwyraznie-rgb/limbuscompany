@@ -4571,7 +4571,7 @@ w Panice stosuje następujące efekty:
 
 przy trafieniu uruchamia następujące efekty:
 - zyskuje 1 [Pękające Czarne Szwy]
-- jeżeli Umiejętność, którą trafiono tę jednostkę, ma **Afiniczność Cięcia**, zyskuje dodatkowo 1 [Pękające Czarne Szwy]
+- jeżeli Umiejętność, którą trafiono tę jednostkę, ma **Atrybut Cięcia**, zyskuje dodatkowo 1 [Pękające Czarne Szwy]
 - przy trafieniu Umiejętnością o **Wadze Ataku 5+** zyskuje w następnej turze [Sklejone Czarne Nici] (1 raz na turę)
 - **W Wody Dawnych Dni** — gdy **Część przechodzi w Przełamanie**, **usuwa po 1 Próg Przełamania z innych Części i kończy turę**, a następnie wszystkie Części zyskują [Kałuża Czarnej Wody] w następnej turze
 

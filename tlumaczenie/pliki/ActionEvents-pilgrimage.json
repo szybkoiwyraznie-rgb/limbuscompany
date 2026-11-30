@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=128801].desc": {
-      "pl": "<i>Pewnego dnia zasiane przez niego ziarna pszenicy nie wykiełkowały.\nPewnego dnia przestał czuć między oddechami woń życia.</i>\n\n<i>Toteż płynie pod prąd, polując na fale.\nSzuka fal, karci je i ostatecznie doprowadza do ich zguby.</i>\n\nPo tym, jak przez głębie Amiyi przesmyknęły się słabe wspomnienia,\nrycerz Seaborn wymierza wielką włócznię w wynurzone Morskie Koszmary.\n\nDrga, jakby czuł wstręt, lecz nie przestaje.\n\n\"Zagradzacie drogę i przykrywacie lądy.\"\n\"Nie wolno tak.\"\n\"To jest... ląd.\"\n\nRycerz i Morskie Koszmary nie zdają się być po tej samej stronie.\nMoże da się z nim porozmawiać?",
+      "pl": "<i>Pewnego dnia zasiane przez niego ziarna pszenicy nie wykiełkowały.\nPewnego dnia przestał czuć między oddechami woń życia.</i>\n\n<i>Toteż płynie pod prąd, polując na fale.\nSzuka fal, karci je i ostatecznie doprowadza do ich zguby.</i>\n\nPo tym, jak przez głębie Amiyi przesmyknęły się słabe wspomnienia,\nrycerz Seaborn wymierza wielką włócznię w wynurzone Sea Terrory.\n\nDrga, jakby czuł wstręt, lecz nie przestaje.\n\n\"Zagradzacie drogę i przykrywacie lądy.\"\n\"Nie wolno tak.\"\n\"To jest... ląd.\"\n\nRycerz i Sea Terrory nie zdają się być po tej samej stronie.\nMoże da się z nim porozmawiać?",
       "kr_sha256": "c40788b9b4052013ca5dfd096da539646daf9a1e5ea3bd5733b06ea6c9ad77fe",
       "en_sha256": "b2efe292d35b9ddd46b9cea9fb983410a9a625f9cb4d8a52d5d4dfb250906f71",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=129701].name": {
-      "pl": "Mayors, the Yearning Flotsam — pierwsze Zdarzenie Wyboru",
+      "pl": "Mayors, Tęskniący Dryf — pierwsze Zdarzenie Wyboru",
       "kr_sha256": "7b77d98069f05e30f2e382e287fb9966eeef0e9f541410fb341ef812423816f1",
       "en_sha256": "25bee66ef0d7551531523da858d849c89158b558d98abc3a74c81808e2650626",
       "origin": "ai"
@@ -121,19 +121,19 @@
       "origin": "ai"
     },
     "dataList[id=129702].desc": {
-      "pl": "Fale porwały okna na przeszłość Mayors, rychło pożerając je z pola widzenia.\n\nWygląda to niemal tak, jakby Mayors i dungeon głębin — nie, ocean sam w sobie — zlewały się w jedno.\n\n\"Większość Zniekształconych, które spotkała drużyna autobusu, przybrała formę ogólnie pojętej 'istoty żywej'.\"\n\n\"Lecz nie ma nic, co powstrzymałoby formę Zniekształconego przed przełamaniem tej granicy — kształt może być dowolny, według pragnień jednostki.\"\n\n\"Jeśli jej Zniekształcenie będzie się dalej pogłębiać... może w końcu skorodować tę samą przestrzeń, w której stoimy.\"\n\nGdy łapaliśmy oddech, z drżącej głębi potoczyło się na ziemię kilka małych maszyn.\n\nChyba te tajemnicze maszyny z domu Mayors, które widzieliśmy, prześwitując jej wspomnienia.\n\nMaszyny wciąż głośno buczały, jakby fale je połamały...\n\nNa gniazdach po bokach maszyn widziały się rozmaite przyrządy.\n\n\"Choć wyglądają drogo... to w jakiej obfitości.\"\n\n\"No wiecie. Może jest jak ci Fikserzy, co to oszaleli na punkcie kupowania każdego nowego sprzętu prosto z Workshop.\"\n\n\"He, tu jest napisane... \"Little Handy\".\"\n\n\"Struktura dziwnie podobna do \"Hand of the Saint\", którą przyniósł Inkwizytor.\"\n\n\"O rety! Czyż ta cudowna, tajemnicza maszyna zdoła wesprzeć nas w bitwach?!\"\n\nRhodes Island, tamująca hordy Morskich Koszmarów, na pierwszy rzut oka nie ma ani chwili wytchnienia.\n\nLepiej zabrać tylko jedną, a resztę pozostawić im.\n\nPo krótkiej naradzie z Grzesznikami postanowiliśmy zabrać zaledwie jedną maszynę.",
+      "pl": "Fale porwały okna na przeszłość Mayors, rychło pożerając je z pola widzenia.\n\nWygląda to niemal tak, jakby Mayors i Loch Umysłu — nie, ocean sam w sobie — zlewały się w jedno.\n\n\"Większość Zniekształconych, które spotkała drużyna autobusu, przybrała formę ogólnie pojętej 'istoty żywej'.\"\n\n\"Lecz nie ma nic, co powstrzymałoby formę Zniekształconego przed przełamaniem tej granicy — kształt może być dowolny, według pragnień jednostki.\"\n\n\"Jeśli jej Zniekształcenie będzie się dalej pogłębiać... może w końcu skorodować tę samą przestrzeń, w której stoimy.\"\n\nGdy łapaliśmy oddech, z drżącej głębi potoczyło się na ziemię kilka małych maszyn.\n\nChyba te tajemnicze maszyny z domu Mayors, które widzieliśmy, prześwitując jej wspomnienia.\n\nMaszyny wciąż głośno buczały, jakby fale je połamały...\n\nNa gniazdach po bokach maszyn widziały się rozmaite przyrządy.\n\n\"Choć wyglądają drogo... to w jakiej obfitości.\"\n\n\"No wiecie. Może jest jak ci Fikserzy, co to oszaleli na punkcie kupowania każdego nowego sprzętu prosto z Warsztatu.\"\n\n\"He, pod maszyną jest napisane... Pomocnik.\"\n\n\"Struktura dziwnie podobna do Dłoni Świętego, którą przyniósł Inkwizytor.\"\n\n\"O rety! Czyż ta cudowna, tajemnicza maszyna zdoła wesprzeć nas w bitwach?!\"\n\nRhodes Island, tamująca hordy Sea Terrorów, na pierwszy rzut oka nie ma ani chwili wytchnienia.\n\nLepiej zabrać tylko jedną, a resztę pozostawić im.\n\nPo krótkiej naradzie z Grzesznikami postanowiliśmy zabrać zaledwie jedną maszynę.",
       "kr_sha256": "8680c6fba2d35ba81325375a022849210b4fb37fb56ff34f3c02d94b0d5ed7d7",
       "en_sha256": "e849b908af65dfca8db7e07ad7dcfe6c8fb8115319310464a7704991e81fff3e",
       "origin": "ai"
     },
     "dataList[id=129702].name": {
-      "pl": "Mayors, the Yearning Flotsam — drugie Zdarzenie Wyboru",
+      "pl": "Mayors, Tęskniący Dryf — drugie Zdarzenie Wyboru",
       "kr_sha256": "29f9b6f028f623ce860e6206f9aeb334c61e357ea2af84055c8eb0037916a4ba",
       "en_sha256": "a5424b34871ede67c2190eb959c7f1ee3a81eb7ef740fd3558e7a5c0909b0694",
       "origin": "ai"
     },
     "dataList[id=129702].options[#0].message": {
-      "pl": "Bierzemy tę z \"Wilderness Survival Module\"",
+      "pl": "Bierzemy Pomocnika z Jednostką Przetrwania w Terenie.",
       "kr_sha256": "db3cc9bca0f421867985e7049c036e7cfb7e86db53614cb31269f8fa51f0f09d",
       "en_sha256": "1444ac96a2c91170bb90940ef5869d4b6c5b8d2034ffa1b1fb6f6dde0a8e30dc",
       "origin": "ai"
@@ -145,31 +145,31 @@
       "origin": "ai"
     },
     "dataList[id=129702].options[#0].result[#0]": {
-      "pl": "\"Wykryto Wilderness Survival Module. Aktywuję rozkaz przetrwania.\"\n\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
+      "pl": "\"Wykryto Jednostkę Przetrwania w Terenie. Aktywuję rozkaz przetrwania.\"\n\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
       "kr_sha256": "f6b2ce19a2bce1fa0b3619ca9e11620d01319681553469a9979b63b2f774145e",
       "en_sha256": "5508a7aeaf0c3421c5cb153d654f87902e1cf9931b25819b7a462742550ec253",
       "origin": "ai"
     },
     "dataList[id=129702].options[#1].message": {
-      "pl": "Bierzemy tę z \"Housekeeping Assistant Module\"",
+      "pl": "Bierzemy Pomocnika z Modułem Pomocy Domowej.",
       "kr_sha256": "c67b48102c08099d5f4064b10e3265f743931190294744a8ae93746bf0f7dc5c",
       "en_sha256": "6e75c926dd7fc0128a0e982fa4dd0c91571b4a999ed9bc988f242b97ccdc42d2",
       "origin": "ai"
     },
     "dataList[id=129702].options[#1].messageDesc": {
-      "pl": "Wzmacnia efekty Hand of the Saint",
+      "pl": "Wzmacnia efekty Dłoni Świętego",
       "kr_sha256": "e5fbcf11f49c7954a5d711a6e27c74b728e3a8d2512a215a83d3f31d9430dcbc",
       "en_sha256": "ad8015f7dab45f68a7ffcd9e89728ca86a8e2fd8438102d39ef668567819f13a",
       "origin": "ai"
     },
     "dataList[id=129702].options[#1].result[#0]": {
-      "pl": "\"Wykryto Housekeeping Assistant Module. Przełączam Hand of the Saint w tryb patrolowania.\"\n\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
+      "pl": "\"Wykryto Moduł Pomocy Domowej. Przełączam Dłoń Świętego w tryb patrolowania.\"\n\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
       "kr_sha256": "2f2b17a0697b6722365401c811530fef6604539071ca9488ca83130104a4b6e0",
       "en_sha256": "eedd8d712d4ba968e866bad313e669832b5bfc0eb378218504182d02400856b4",
       "origin": "ai"
     },
     "dataList[id=129702].options[#2].message": {
-      "pl": "Bierzemy tę z \"Incremental Motion Firmware\"",
+      "pl": "Bierzemy Pomocnika z Firmware Zwiększania Ruchu.",
       "kr_sha256": "4d270b0a33d1580bdabd4de7b2282a2f9e4bf42659af25bc6016931e09d43bf3",
       "en_sha256": "d5499715fc08f3af0c8ac76283bbfe61f7e8c3ad2c082910421ad64ed9e06e9e",
       "origin": "ai"
@@ -181,31 +181,31 @@
       "origin": "ai"
     },
     "dataList[id=129702].options[#2].result[#0]": {
-      "pl": "\"Wykryto Incremental Motion Firmware. Aktywuję rozkaz blokady.\"\n\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
+      "pl": "\"Wykryto Firmware Zwiększania Ruchu. Aktywuję rozkaz blokady.\"\n\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
       "kr_sha256": "02ef06cee31a06a976fc6030038c17197eaaa88223e29280890a564b5237ecdc",
       "en_sha256": "03091ca06d2dff7b58e62552ce76b61458d4c56274ad516ce5da292645c9939f",
       "origin": "ai"
     },
     "dataList[id=129702].options[#3].message": {
-      "pl": "Bierzemy tę z \"Mini Decontamination Kit\"",
+      "pl": "Bierzemy Pomocnika z Zestawem do Usuwania Plam.",
       "kr_sha256": "8d8c057a0a508004f00e79f1161c149cbbfc6fb2d991547710f89238c455598a",
       "en_sha256": "f5c26ca9bc04b679ae28c9a376474005581f49881db997e0536d0fbc6567d8b2",
       "origin": "ai"
     },
     "dataList[id=129702].options[#3].messageDesc": {
-      "pl": "Zdobądź efekt niweczący wpływ Nethersea Brand na Grzeszników",
+      "pl": "Zdobądź efekt niweczący wpływ Piętna Morza Otchłani na Grzeszników",
       "kr_sha256": "8d59bbe4eda8d244b4a191aec52a11bd66ab9fe675e1d998400df428b0d8e6fe",
       "en_sha256": "82e8f6d4efe66853183d1ab828437543d85e5ba70714053446519e539399eb86",
       "origin": "ai"
     },
     "dataList[id=129702].options[#3].result[#0]": {
-      "pl": "\"Wykryto Mini Decontamination Kit. Neutralizuję toksyczność Nethersea Brand.\"\n\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
+      "pl": "\"Wykryto Zestaw do Usuwania Plam. Neutralizuję toksyczność Piętna Morza Otchłani.\"\n\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
       "kr_sha256": "7ba6a480143326459dde97a8d71b648c9467fe5c0d817df76497ccf23628eb86",
       "en_sha256": "10205ac04611318ab5e8ce7fa9f7063bafec194d4b2140cf6ef6854992091e99",
       "origin": "ai"
     },
     "dataList[id=129702].options[#4].message": {
-      "pl": "Bierzemy tę z \"External Upgrade Module\"",
+      "pl": "Bierzemy Pomocnika z Zewnętrznym Urządzeniem Wzmacniającym.",
       "kr_sha256": "d0e238776870034cf12c423680ba1c458db03765af4fe33540a0658aac36f2cc",
       "en_sha256": "be7fe81c731802d0621065323d346260597b1d23dbf9b464cb73f21dd2a2bb5f",
       "origin": "ai"
@@ -217,13 +217,13 @@
       "origin": "ai"
     },
     "dataList[id=129702].options[#4].result[#0]": {
-      "pl": "\"Wykryto External Upgrade Module. Aktywuję rozkaz ataku.\"\n\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
+      "pl": "\"Wykryto Zewnętrzne Urządzenie Wzmacniające. Aktywuję rozkaz ataku.\"\n\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
       "kr_sha256": "7b565d5a26643069fe79b24bde372579db8214c43aa4917728a44beb917bdf88",
       "en_sha256": "d2183fe61411173f0039ac42cbff11aad22deb62b6170351c55492ebc8cdfe0c",
       "origin": "ai"
     },
     "dataList[id=97107401].desc": {
-      "pl": "\"Dziękuję.\"\n\n\"... Jak widzicie, pochodzę z Ægir.\"\n\n\"Od czasów Profound Silence poświęciłem się badaniom nad Seabornami i nethersea brand, by pomóc mieszkańcom lądu.\"\n\n\"Nie wiem, gdzie podziali moi współpracownicy, ale...\"\n\n\"Cóż to już dziś za różnica?\"\n\n\"Nie chcą mojej pomocy, to po co mi ją dawać?\n\nDoświadczenie z Iberii zdaje się go przygnębić.",
+      "pl": "\"Dziękuję.\"\n\n\"... Jak widzicie, pochodzę z Ægir.\"\n\n\"Od czasów Wielkiej Ciszy poświęciłem się badaniom nad Seabornami i Piętnem Morza Otchłani, by pomóc mieszkańcom lądu.\"\n\n\"Nie wiem, gdzie podziali moi współpracownicy, ale...\"\n\n\"Cóż to już dziś za różnica?\"\n\n\"Nie chcą mojej pomocy, to po co mi ją dawać?\n\nDoświadczenie z Iberii zdaje się go przygnębić.",
       "kr_sha256": "b6427e386ee54e2222ce7d023c7fb8ec2bba6a8134816e9e5fe6b52599bfa308",
       "en_sha256": "ede05a0bd807fa9eac1688de5f6ba7245ff6510e8a68a953cb8d077652476e77",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=971074].options[#1].result[#0]": {
-      "pl": "Czuję, że tłum zwraca się ku nam.\n\n\"Zły czarnoksiężnik wywołał Profound Silence.\"\n\"Udawał, że pracuje dla nas, ale w istocie pałał zazdrością o wspaniałą świetność Iberii.\"\n\"Nie próbujcie nas powstrzymywać, obcy.\"\n\"Oni też przybyli stamtąd, z tego samego morza co ów czarnoksiężnik.\"\n\nW oczach protestujących Grzeszników widziały się wygłodzone, wytarte twarze mieszkańców.\n\nMieszkaniec, czule tulący puste zawiniątko z tkaniny.\nMałe dziecko, w dłoniach trzymające laskę i kapelusz o rozmiarach zbyt wielkich na jego głowę.\n\n\"... Ci ludzie stracili coś drogocennego.\"\n\n\"A ci, którzy stracili coś drogocennego, nie widzą przed sobą nic.\"\n\n\"Nie podołaliby, gdyby nie musieli wylewać emocji.\"\n\nW ten sposób oczyszczali swój smutek.\n\nW tej wielkiej katastrofie, która pochłonęła Iberię... nie dało się odczytać żadnych emocji ani zamiaru.\n\nWięc ostrzą swoją zatratę w bezwładny gniew ku tym, którzy przyszli z tego samego morza.\n\n\"Dlatego... ktoś musi wyprostować kierunek, w który celują ich ostrza.\"\n\n<Irene?>\n\n\"Odstąpcie, obywatele.\"\n\n\"Nawet gdybyśmy uznali, że ów Ægir ma na sumieniu zbrodnie, wykonanie kary należy do jurysdykcji Inkwizycji.\"\n\n\"A jeśli Ægir jest niewinny... to zwroćcie uwagę, że wasze postępowanie jest nie do zaakceptowania.\"\n\nZdawało się, że Irene zdołała zasiać w tłumie zadumę — powoli oddalali się od Ægirianina...\n\nAż w końcu rozpłynęli się jak mgła.",
+      "pl": "Czuję, że tłum zwraca się ku nam.\n\n\"Zły czarnoksiężnik wywołał Wielką Ciszę.\"\n\"Udawał, że pracuje dla nas, ale w istocie pałał zazdrością o wspaniałą świetność Iberii.\"\n\"Nie próbujcie nas powstrzymywać, obcy.\"\n\"Oni też przybyli stamtąd, z tego samego morza co ów czarnoksiężnik.\"\n\nW oczach protestujących Grzeszników widziały się wygłodzone, wytarte twarze mieszkańców.\n\nMieszkaniec, czule tulący puste zawiniątko z tkaniny.\nMałe dziecko, w dłoniach trzymające laskę i kapelusz o rozmiarach zbyt wielkich na jego głowę.\n\n\"... Ci ludzie stracili coś drogocennego.\"\n\n\"A ci, którzy stracili coś drogocennego, nie widzą przed sobą nic.\"\n\n\"Nie podołaliby, gdyby nie musieli wylewać emocji.\"\n\nW ten sposób oczyszczali swój smutek.\n\nW tej wielkiej katastrofie, która pochłonęła Iberię... nie dało się odczytać żadnych emocji ani zamiaru.\n\nWięc ostrzą swoją zatratę w bezwładny gniew ku tym, którzy przyszli z tego samego morza.\n\n\"Dlatego... ktoś musi wyprostować kierunek, w który celują ich ostrza.\"\n\n<Irene?>\n\n\"Odstąpcie, obywatele.\"\n\n\"Nawet gdybyśmy uznali, że ów Ægir ma na sumieniu zbrodnie, wykonanie kary należy do jurysdykcji Inkwizycji.\"\n\n\"A jeśli Ægir jest niewinny... to zwroćcie uwagę, że wasze postępowanie jest nie do zaakceptowania.\"\n\nZdawało się, że Irene zdołała zasiać w tłumie zadumę — powoli oddalali się od Ægirianina...\n\nAż w końcu rozpłynęli się jak mgła.",
       "kr_sha256": "9339bd5d6a9a04585e55cff69e031a17264ba47080b18be6e80a3c919cae9b0e",
       "en_sha256": "4d557720d52f309ebd205536a40f94f60e96b4da20df42a83546294d003d6759",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=97107601].desc": {
-      "pl": "W stronę, którą wskazuje starzec, nie widać żadnej latarni.\n\nJedynie wysokie fale co chwilę uderzają o klif.\n\n\"Bardzo tęsknię za tamtymi dniami, gdy jaśnieje oświetlałem ogromny ocean.\"\n\n\"Gdy Profound Silence przyszedł i minął, Iberia stała się zbyt... cicha, zbyt ciemna.\"\n\nStarzec maca klucz w dłoni, patrząc na morze pełne tęsknoty.",
+      "pl": "W stronę, którą wskazuje starzec, nie widać żadnej latarni.\n\nJedynie wysokie fale co chwilę uderzają o klif.\n\n\"Bardzo tęsknię za tamtymi dniami, gdy jaśnieje oświetlałem ogromny ocean.\"\n\n\"Gdy Wielka Cisza przyszła i minęła, Iberia stała się zbyt... cicha, zbyt ciemna.\"\n\nStarzec maca klucz w dłoni, patrząc na morze pełne tęsknoty.",
       "kr_sha256": "d8d142445d518e378908bafaf9e8736b97d16d92e54bcb89b9ebc9b5440c1284",
       "en_sha256": "fc86b7a8861741e723af1bb98e90bfbe270993f7254dfc63be7b7337df68337f",
       "origin": "ai"
@@ -391,7 +391,7 @@
       "origin": "ai"
     },
     "dataList[id=97107601].title": {
-      "pl": "Opowieść o latarnikach i The Profound Silence — #2",
+      "pl": "Opowieść o latarnikach i Wielkiej Ciszy — #2",
       "kr_sha256": "d764a8dae7a73c8a5fe29d62d984ad641182310abf456cf139e18c45fbe9f22e",
       "en_sha256": "301c9b0b83e2723d3152adba5784c95a7cd5728dc324c35eb0f426eb1cfa1bd9",
       "origin": "ai"
@@ -439,13 +439,13 @@
       "origin": "ai"
     },
     "dataList[id=971076].title": {
-      "pl": "Opowieść o latarnikach i The Profound Silence",
+      "pl": "Opowieść o latarnikach i Wielkiej Ciszy",
       "kr_sha256": "222006f6c01b20f15742b5f1c57da32cbef92271ad829ba7eb715c578822539e",
       "en_sha256": "a5cd880c7463df9182482af52f2d8dd3b5c6f536ce49e7e3874f55648811dbe5",
       "origin": "ai"
     },
     "dataList[id=971077].desc": {
-      "pl": "Przed naprężonym budynkiem ustawia się długa kolej ludzi.\n\nW środku ludzie w kapturach wręczają przybywającym coś z sobie znanych rzeczy.\n\n\"To wszystko dzięki łasce oceanu.\"\n\n\"Nie, nie. Chcemy tylko pomóc zapełnić wasze puste brzuchy... hm?\"\n\n\"Nie widzieliśmy was tu wcześniej. Wyglądacie na przybyłych z daleka — proszę, wejdźcie.\"\n\n\"Jako nowym, prosimy wszystkich o wyrozumiałość.\"\n\nLudzie w kapturach wlekli nas do środka.\n\n\"Niewiele mamy, lecz... to powinno choć trochę zapełnić głód.\"\n\nSuszona ryba... Z ust Amiyi i Ireny — chyba to, co nazywają \"finbeasts\".",
+      "pl": "Przed naprężonym budynkiem ustawia się długa kolej ludzi.\n\nW środku ludzie w kapturach wręczają przybywającym coś z sobie znanych rzeczy.\n\n\"To wszystko dzięki łasce oceanu.\"\n\n\"Nie, nie. Chcemy tylko pomóc zapełnić wasze puste brzuchy... hm?\"\n\n\"Nie widzieliśmy was tu wcześniej. Wyglądacie na przybyłych z daleka — proszę, wejdźcie.\"\n\n\"Jako nowym, prosimy wszystkich o wyrozumiałość.\"\n\nLudzie w kapturach wlekli nas do środka.\n\n\"Niewiele mamy, lecz... to powinno choć trochę zapełnić głód.\"\n\nSuszona ryba... Według Amiyi i Ireny to chyba jedzenie nazywane łuskozwierzem.",
       "kr_sha256": "f5a0ebfe4980aa9e1a44e3e1935dc811ffaf087a934955deaf02b605cbde0ca9",
       "en_sha256": "0c802c779f0c851565fe29f2386c473a47a00eea28d0dc06b6a2ce95a00fd72a",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[id=971077].title": {
-      "pl": "Kościół Głębin rozdaje tu jedzenie z Morskich Koszmarów pod przykrywką pomocy, by zamienić Iberczyków w Morskie Koszmary",
+      "pl": "Kościół Głębin rozdaje tu jedzenie z Sea Terrorów pod przykrywką pomocy, by zamienić Iberczyków w Sea Terrory",
       "kr_sha256": "3b3a708f23c71484becab3aaeba8d45f8a15485b32d87309baf0508e4971d1c0",
       "en_sha256": "5abfef39ebdaa01e8c1bb28baaafae23cf10871d94fff6d07a24852fab29fb42",
       "origin": "ai"
@@ -523,7 +523,7 @@
       "origin": "ai"
     },
     "dataList[id=971078].title": {
-      "pl": "Inkwizytor Zaciskający Walkę z Morskimi Koszmarami",
+      "pl": "Inkwizytor Zaciskający Walkę z Sea Terrorami",
       "kr_sha256": "5f74da9e60376448565e37405a8cd0bd8a89c05bfc1af7ecd9c3d41c9e258823",
       "en_sha256": "2ed5e958a1153ccd4f8e2c9d95ebb78219a6fede4b32a74e2aa9f0ca660a3311",
       "origin": "ai"
@@ -547,7 +547,7 @@
       "origin": "ai"
     },
     "dataList[id=971079].title": {
-      "pl": "Ostatni węzeł przed walką z bossem: Distorted Mayors. Leczy i ożywia sojuszników.",
+      "pl": "Ostatni węzeł przed walką z Mayors, Tęskniącym Dryfem. Leczy i ożywia sojuszników.",
       "kr_sha256": "4e4b5bd2eb62238da321fa6a9ad5ab4985efcef72cdc8b2c7d6e38308251c542",
       "en_sha256": "00efae26165e400b5c9edca5bbceb8c99a1dcb2479d2cdda64e0b838605a9057",
       "origin": "ai"

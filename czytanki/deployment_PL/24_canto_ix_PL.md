@@ -156,7 +156,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 - **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
-### Etap 9-5 · Abikyōkan
+### Etap 9-5 · Piekło na Ziemi
 
 - **Fala 1:** Peccatulum Lenistwa ×1 (poz. 55); Peccatulum Gniewu ×1 (poz. 55); Peccatula Przygnębienia? ×1 (poz. 55); Peccatula Obżarstwa? ×1 (poz. 55); Peccatula Pychy? ×1 (poz. 55); Peccatulum Obżarstwa ×1 (poz. 55) (wsparcie); Peccatulum Lenistwa ×1 (poz. 55) (wsparcie); Peccatulum Pychy ×1 (poz. 55) (wsparcie); Peccatula Lenistwa? ×1 (poz. 55) (wsparcie); Peccatula Gniewu? ×1 (poz. 55) (wsparcie); Peccatula Rozpusty? ×1 (poz. 55) (wsparcie)
 
@@ -618,7 +618,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: blok |         10 |        +10 |      1 |    1 |
 
-### Etap 9-6 · Abikyōkan 2
+### Etap 9-6 · Piekło na Ziemi 2
 
 - **Fala 1:** Peccatulum Lenistwa ×1 (poz. 55); Peccatulum Pychy ×1 (poz. 55); Peccatula Przygnębienia? ×1 (poz. 55); Peccatula Rozpusty? ×1 (poz. 55); Peccatula Obżarstwa? ×1 (poz. 55); Peccatula Gniewu? ×1 (poz. 55); Peccatulum Gniewu ×1 (poz. 55) (wsparcie); Peccatulum Żądzy ×1 (poz. 55) (wsparcie); Peccatula Obżarstwa? ×1 (poz. 55) (wsparcie); Peccatula Pychy? ×1 (poz. 55) (wsparcie); Peccatula Lenistwa? ×1 (poz. 55) (wsparcie); Peccatula Przygnębienia? ×1 (poz. 55) (wsparcie)
 

@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=9103001].desc": {
-      "pl": "-0.5 do wszystkich Odporności Afiniczności",
+      "pl": "-0.5 do Odporności na wszystkie Atrybuty",
       "kr_sha256": "40fe98ce3c97f0353007db31516be1f39597c5a123cc4e79657c046bbbe0b5ee",
       "en_sha256": "a5888cca84f1f9087964e33b1d2542de98f65658c9356c7815f96afb8b2d20f6",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=9103201].desc": {
-      "pl": "Szybkość jednostki jest stała: 1. pojawia się w stanie nieaktywnym w walkach, w których może wystąpić [NetherseaBrandUnit].\n\ngdy [NetherseaBrandUnit] pojawi się na polu walki, jednostka staje się aktywna i podatna na obrażenia.\n- gdy HP jednostki spadnie do 1 od obrażeń, uruchamia Hand of the Saint i usuwa całe [NetherseaBrandUnit] z pola walki. po uruchomieniu tego efektu, Hand of the Saint jest nieaktywna przez następną turę.\n- jednostka otrzymuje obrażenia tylko od Umiejętności celujących głównie w tę jednostkę i nie otrzymuje żadnych innych obrażeń.\n- gdy przechodzi w stan nieaktywny, usuwa wszystkie swoje efekty i przywraca HP do maksimum",
+      "pl": "Szybkość jednostki jest stała: 1. pojawia się w stanie nieaktywnym w walkach, w których może wystąpić [NetherseaBrandUnit].\n\ngdy [NetherseaBrandUnit] pojawi się na polu walki, jednostka staje się aktywna i podatna na obrażenia.\n- gdy HP jednostki spadnie do 1 od obrażeń, uruchamia Dłoń Świętego i usuwa całe [NetherseaBrandUnit] z pola walki. po uruchomieniu tego efektu, Dłoń Świętego jest nieaktywna przez następną turę.\n- jednostka otrzymuje obrażenia tylko od Umiejętności celujących głównie w tę jednostkę i nie otrzymuje żadnych innych obrażeń.\n- gdy przechodzi w stan nieaktywny, usuwa wszystkie swoje efekty i przywraca HP do maksimum",
       "kr_sha256": "f0c5c89942c4d421c74036419683d1fb53c6aa5a490fcb1aff843c7c73d98826",
       "en_sha256": "e2f57c24a119e09da0a644cf101f14955a73aa489e1a8473d201dcdbc4833f8b",
       "origin": "ai"

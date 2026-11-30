@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=IncludeSkillAttribute].content": {
-      "pl": "z Umiejętnością ataku o Afiniczności [ATTRIBUTES]",
+      "pl": "z Umiejętnością ataku o Atrybucie [ATTRIBUTES]",
       "kr_sha256": "0b7346072ab72e6b93faeada6d4477272a576e9f92fab4b915638b845ce7de21",
       "en_sha256": "59fff1961859776d08de6685edbe2047657b2223343deb3bd0f896c2e1336059",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=NotIncludeSkillAttribute].content": {
-      "pl": "bez Umiejętności ataku o Afiniczności [ATTRIBUTES]",
+      "pl": "bez Umiejętności ataku o Atrybucie [ATTRIBUTES]",
       "kr_sha256": "8639275a6b6c7e61968224c6f69e3e35594b7d4c44a6d691f3a5e04ba357ea03",
       "en_sha256": "5a5e6475807c4246d491e32543d7e1f2a742fdb288f1bf4e93a070997f3863e2",
       "origin": "ai"

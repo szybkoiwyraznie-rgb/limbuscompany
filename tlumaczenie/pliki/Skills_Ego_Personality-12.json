@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=2120511].levelList[level=1].desc": {
-      "pl": "[BeforeAttack] przy najwyższym Rezonansie 3+ Waga Ataku +1\n[WhenUse] nakłada 1 zwiększenia zadawanych obrażeń i 1 zwiększenia Mocy Umiejętności odpowiadającego Afiniczności tego Rezonansu na (1 + najwyższy Rezonans) sojuszników\n- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego tej Afiniczności",
+      "pl": "[BeforeAttack] przy najwyższym Rezonansie 3+ Waga Ataku +1\n[WhenUse] nakłada 1 zwiększenia zadawanych obrażeń i 1 zwiększenia Mocy Umiejętności odpowiadającego Atrybucie tego Rezonansu na (1 + najwyższy Rezonans) sojuszników\n- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego temu Atrybutowi",
       "kr_sha256": "e303502f2ecd2fef4a7add29b7c45fd07b2ace803a4d94549fd3e161d7a33140",
       "en_sha256": "410459052245c4307363c59f6e8d4c1c385456c37b7c197158331cf72a341edd",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=2120511].levelList[level=3].desc": {
-      "pl": "[BeforeAttack] zyskuje (najwyższy Rezonans - 2) Wagi Ataku (maks. 2)\n[WhenUse] nakłada 1 zwiększenia zadawanych obrażeń i 1 zwiększenia Mocy Umiejętności odpowiadającego Afiniczności tego Rezonansu na (2 + najwyższy Rezonans) sojuszników\n- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego tej Afiniczności\n- przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 zwiększenia Mocy Umiejętności odpowiadającego tej Afiniczności",
+      "pl": "[BeforeAttack] zyskuje (najwyższy Rezonans - 2) Wagi Ataku (maks. 2)\n[WhenUse] nakłada 1 zwiększenia zadawanych obrażeń i 1 zwiększenia Mocy Umiejętności odpowiadającego Atrybucie tego Rezonansu na (2 + najwyższy Rezonans) sojuszników\n- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego temu Atrybutowi\n- przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 zwiększenia Mocy Umiejętności odpowiadającego temu Atrybutowi",
       "kr_sha256": "39e97a36562c1b1024bd6413e4a2797f90293d3207d4610626b1d7907e11d255",
       "en_sha256": "0863b9f3c34ecb35df57b704163406759bf9771b48d25f2fb85c1591221a9bd9",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=2120511].levelList[level=4].desc": {
-      "pl": "[BeforeAttack] zyskuje (najwyższy Rezonans - 2) Wagi Ataku (maks. 3)\n[WhenUse] nakłada 1 zwiększenia zadawanych obrażeń i 1 zwiększenia Mocy Umiejętności odpowiadającego Afiniczności tego Rezonansu na (4 + najwyższy Rezonans) sojuszników\n- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego tej Afiniczności\n- przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 zwiększenia Mocy Umiejętności odpowiadającego tej Afiniczności\n- przy odpowiednim Rezonansie Absolutnym 6+ nakłada te same efekty następnej tury",
+      "pl": "[BeforeAttack] zyskuje (najwyższy Rezonans - 2) Wagi Ataku (maks. 3)\n[WhenUse] nakłada 1 zwiększenia zadawanych obrażeń i 1 zwiększenia Mocy Umiejętności odpowiadającego Atrybucie tego Rezonansu na (4 + najwyższy Rezonans) sojuszników\n- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego temu Atrybutowi\n- przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 zwiększenia Mocy Umiejętności odpowiadającego temu Atrybutowi\n- przy odpowiednim Rezonansie Absolutnym 6+ nakłada te same efekty następnej tury",
       "kr_sha256": "af6d0948480b7759228a48cf9ba5e4700653dcb5512cb50f5b5376d5410160a8",
       "en_sha256": "3543dea0f1fb771f6a8faba1e23ccdf91f90e575a4d8bcca4fc1b03c48f91a98",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=2120521].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 Kruchości i 1 Redukcji Mocy odpowiadającej Grzechowi z najwyższym Rezonansem\n- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 Kruchości odpowiadającej tej Afiniczności",
+      "pl": "[OnSucceedAttack] nakłada 1 Kruchości i 1 Redukcji Mocy odpowiadającej Grzechowi z najwyższym Rezonansem\n- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 Kruchości odpowiadającej temu Atrybutowi",
       "kr_sha256": "eed48784d8cfd1903dfdae48fbf10563a3db061a1ef766cefc66fca5f023ce50",
       "en_sha256": "51ed90a16b0f021771c6699961ef57110dcd7dd283a32e1e6341516ab041cede",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=2120521].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 Kruchości i 1 Redukcji Mocy odpowiadającej Grzechowi z najwyższym Rezonansem\n- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 Kruchości odpowiadającej tej Afiniczności\n- przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 Redukcji Mocy odpowiadającej tej Afiniczności",
+      "pl": "[OnSucceedAttack] nakłada 1 Kruchości i 1 Redukcji Mocy odpowiadającej Grzechowi z najwyższym Rezonansem\n- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 Kruchości odpowiadającej temu Atrybutowi\n- przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 Redukcji Mocy odpowiadającej temu Atrybutowi",
       "kr_sha256": "dd60a1488ad076230af1a3c9284d382b0154b0b38cfb0f94a80f4ea3aece35d5",
       "en_sha256": "4e50a03ab400b7b35560a02e7aa34bbeb3fe31dcdb374f08fbf669323e719291",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=2120521].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 Kruchości i 1 Redukcji Mocy odpowiadającej Grzechowi z najwyższą liczbą Rezonansu\n- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 Kruchości odpowiadającej tej Afiniczności\n- przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 Redukcji Mocy odpowiadającej tej Afiniczności\n- przy odpowiednim Rezonansie Absolutnym 6+ nakłada te same efekty następnej tury",
+      "pl": "[OnSucceedAttack] nakłada 1 Kruchości i 1 Redukcji Mocy odpowiadającej Grzechowi z najwyższą liczbą Rezonansu\n- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 Kruchości odpowiadającej temu Atrybutowi\n- przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 Redukcji Mocy odpowiadającej temu Atrybutowi\n- przy odpowiednim Rezonansie Absolutnym 6+ nakłada te same efekty następnej tury",
       "kr_sha256": "a7cbff9826630240a5d9422e03fb05ec3bb4df7d7737119d0adda3f6a24bc7da",
       "en_sha256": "447d93e1d8c1a8b4e3a17ef42c8dcb8d8d0e33d15f0324913dd45ff003ba88ce",
       "origin": "ai"
@@ -697,7 +697,7 @@
       "origin": "ai"
     },
     "dataList[id=2120811].levelList[level=4].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Reduction] <style=\"highlight\">i 1 Kruchości[TabExplain] odpowiadającej Afiniczności z najwyższym Rezonansem</style>",
+      "pl": "[OnSucceedAttack] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Reduction] <style=\"highlight\">i 1 Kruchości[TabExplain] odpowiadającej Atrybutowi z najwyższym Rezonansem</style>",
       "kr_sha256": "93689d0b9b1c3c8390f2b4a8c271af144de4f290c80f950c4ba31a574b3ce8b3",
       "en_sha256": "614541bca3af2c75cd62f88bbd89758eeaa82add4ef0fc7a11f1e44a3d42326a",
       "origin": "ai"
@@ -835,7 +835,7 @@
       "origin": "ai"
     },
     "dataList[id=2120821].levelList[level=4].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Reduction] <style=\"highlight\">i 2 Kruchości[TabExplain] odpowiadającej Afiniczności z najwyższym Rezonansem</style>",
+      "pl": "[OnSucceedAttack] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Reduction] <style=\"highlight\">i 2 Kruchości[TabExplain] odpowiadającej Atrybutowi z najwyższym Rezonansem</style>",
       "kr_sha256": "21e765b9ad2c517493e04ae77eabe9f5ff6ac4514b6b4eeb74baa8902177153b",
       "en_sha256": "3473c84fb009174f524a3cd3a164952928ef753672c778f9934461dd0b0025f0",
       "origin": "ai"

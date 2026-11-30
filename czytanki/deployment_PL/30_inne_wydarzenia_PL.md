@@ -5415,9 +5415,9 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 **Pasywki:**
 
-- **Dogłębne Poznanie** — -0.5 do wszystkich Odporności Afiniczności
-- **Instynkt Rozprzestrzeniania** — po śmierci, tworzy [Piętno Głębin] na terenie jednostek sojuszniczych w następnej turze.
-- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Końcowa +1 i Moc Monety +1, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Dogłębne Poznanie** — -0.5 do Odporności na wszystkie Atrybuty
+- **Instynkt Rozprzestrzeniania** — po śmierci, tworzy [Piętno Morza Otchłani] na terenie jednostek sojuszniczych w następnej turze.
+- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Końcowa +1 i Moc Monety +1, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 #### Wydzielacz Głębin
 
@@ -5451,7 +5451,7 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 - **Utopia Piętna Morza Otchłani** — Umiejętności ataku wyznaczają najbliższego wroga jako główny cel i wybierają cele drugorzędne od przodu
 
 
-gdy jednostka znajduje się na [Piętno Głębin]...
+gdy jednostka znajduje się na [Piętno Morza Otchłani]...
 - wyznacza najdalszego wroga jako cel, a wszystkie Monety Umiejętności zmieniają się w [Moneta Niezniszczalna]y
 - zyskuje Moc Końcowa +2 i Moc Monety +2; nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
@@ -5475,10 +5475,10 @@ gdy jednostka znajduje się na [Piętno Głębin]...
 
 **Pasywki:**
 
-- **Usuwanie Gruzu** — Szybkość jednostki jest stała: 1. pojawia się w stanie nieaktywnym w walkach, w których może wystąpić [Piętno Głębin].
+- **Usuwanie Gruzu** — Szybkość jednostki jest stała: 1. pojawia się w stanie nieaktywnym w walkach, w których może wystąpić [Piętno Morza Otchłani].
 
-gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i podatna na obrażenia.
-- gdy HP jednostki spadnie do 1 od obrażeń, uruchamia Hand of the Saint i usuwa całe [Piętno Głębin] z pola walki. po uruchomieniu tego efektu, Hand of the Saint jest nieaktywna przez następną turę.
+gdy [Piętno Morza Otchłani] pojawi się na polu walki, jednostka staje się aktywna i podatna na obrażenia.
+- gdy HP jednostki spadnie do 1 od obrażeń, uruchamia Dłoń Świętego i usuwa całe [Piętno Morza Otchłani] z pola walki. po uruchomieniu tego efektu, Dłoń Świętego jest nieaktywna przez następną turę.
 - jednostka otrzymuje obrażenia tylko od Umiejętności celujących głównie w tę jednostkę i nie otrzymuje żadnych innych obrażeń.
 - gdy przechodzi w stan nieaktywny, usuwa wszystkie swoje efekty i przywraca HP do maksimum
 
@@ -12488,7 +12488,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Battō Shisei
+##### Umiejętność: Postawa Dobycia
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -12526,22 +12526,22 @@ Poczytalność nie spada poniżej 0
 w tej walce stosuje następujące efekty na Mine, Patriarsze Trzeciej Rodziny Klanu Kurokumo:
 - **w Starciu przeciwko Umiejętnościom E.G.O atrybutu Cięcia, Moc Starcia -5**
 - **otrzymuje +(150 / liczba monet)% obrażeń od Umiejętności E.G.O atrybutu Cięcia**
-- **Battōjutsu [Kurokumo]** — na początku 3. tury jednostka wyposaża „Battō Shisei” w slotach Umiejętności i używa go wielokrotnie w tej turze
+- **Sztuka Dobycia [Kurokumo]** — na początku 3. tury jednostka wyposaża „Postawę Dobycia” w slotach Umiejętności i używa jej wielokrotnie w tej turze
 - na początku tamtej tury, zyskuje (25 + (procent brakującego HP jednostki) / 2)[Rozkosz Rzeźbienia Ostrzem] (zaokrąglone w dół)
-- w tamtej turze, **gdy zostanie trafiona 1 raz Umiejętnością E.G.O Grzesznika o bazowej Wadze Ataku 1, „Battō Shisei” zostaje anulowane** i stosowane są następujące efekty (każda Umiejętność liczy się jako jedno trafienie):
+- w tamtej turze, **gdy zostanie trafiona 1 raz Umiejętnością E.G.O Grzesznika o bazowej Wadze Ataku 1, „Postawa Dobycia” zostaje anulowana** i stosowane są następujące efekty (każda Umiejętność liczy się jako jedno trafienie):
   · [Rozkosz Rzeźbienia Ostrzem] zmienia się na 0
   · zyskuje +1 wszystkich zasobów E.G.O
-  · zyskuje 5 [Wrażliwość] na następną turę; Moc Starcia „Kumogiri” i „Rend Space” -5
-- powtarza powyższe co 2 tury. **za każdym razem, gdy jednostka wchodzi w ten wzór, liczba trafień wymaganych do anulowania „Battō Shisei” rośnie o 1 (maks. +3)**
+  · zyskuje 5 [Wrażliwość] na następną turę; Moc Starcia „Kumogiri” i „Cięcia Przestrzeni” -5
+- powtarza powyższe co 2 tury. **za każdym razem, gdy jednostka wchodzi w ten wzór, liczba trafień wymaganych do anulowania „Postawy Dobycia” rośnie o 1 (maks. +3)**
 
-na początku tury: jeżeli jednostka miała wyposażone „Battō Shisei” na koniec poprzedniej tury, używa „Kumogiri”
+na początku tury: jeżeli jednostka miała wyposażoną „Postawę Dobycia” na koniec poprzedniej tury, używa „Kumogiri”
 
-gdy HP jednostki po raz pierwszy w tej walce spadnie do 50% lub mniej, tura natychmiast się kończy; następnie, jeżeli jest mniej niż 5 sojuszników z Klanu Kurokumo poza tą jednostką i Jun, przywołuje do 5 sojuszników: Adept Kurokumo Henchwoman i Tired Kurokumo Henchwoman.
+gdy HP jednostki po raz pierwszy w tej walce spadnie do 50% lub mniej, tura natychmiast się kończy; następnie, jeżeli jest mniej niż 5 sojuszników z Klanu Kurokumo poza tą jednostką i Jun, przywołuje do 5 sojuszników: Wprawna Członkini Klanu Kurokumo i Zmęczona Członkini Klanu Kurokumo.
 (wymienione jednostki pojawiają się z 30 Poczytalności)
 
 po zmianie wzoru zyskuje następujące efekty:
 - zadaje +(procent brakującego HP jednostki)% obrażeń (maks. 100%)
-- zamienia „Kumogiri” w „Rend Space”
+- zamienia „Kumogiri” w „Cięcie Przestrzeni”
 - **Mine, Patriarcha Trzeciej Rodziny Klanu Kurokumo** — sojusznicze jednostki z Klanu Kurokumo, włączając tę jednostkę, zyskują 1 [Kokuuntō] na czas walki
 - gdy HP objętej efektem jednostki po raz pierwszy w tej walce spadnie do 50% lub mniej, dodatkowo zyskuje 1 [Gotowość Bojowa]
 

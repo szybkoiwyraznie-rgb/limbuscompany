@@ -1087,7 +1087,7 @@
       "origin": "ai"
     },
     "dataList[id=956706].levelList[level=1].name": {
-      "pl": "Kalpāgni",
+      "pl": "Ogień Kalpy",
       "kr_sha256": "6dde3d8777129af80e557c7a5af412d61da129625d1bb7bf24a28e04b5e6d62b",
       "en_sha256": "18b5fb7d0f9ee51789bc08b9dadbec163b22c720081d4921d4f91fb1a04b7fa3",
       "origin": "ai"
@@ -1111,7 +1111,7 @@
       "origin": "ai"
     },
     "dataList[id=956707].levelList[level=1].name": {
-      "pl": "Anitya",
+      "pl": "Nietrwałość",
       "kr_sha256": "b28b6ad4b16a6d0c905e053577c7a65d30824fe31ce8b2f07b2647a8c8ba98af",
       "en_sha256": "ab9d3a0da62bcdf134e8b07157ddfff120ec2271fb2f0920ef23034e176ab3f7",
       "origin": "ai"
@@ -1201,7 +1201,7 @@
       "origin": "ai"
     },
     "dataList[id=956709].levelList[level=1].name": {
-      "pl": "Zgniot Złych",
+      "pl": "Odparcie Zła",
       "kr_sha256": "d43bba78c3efa40ed344ce00ebe8ba46f9b39f963ccaa7f77169ec40cce30054",
       "en_sha256": "c1917040d789bfb1680a1306056854fdc8cc5f65d8277e4b5ec88b77ec546e9a",
       "origin": "ai"
@@ -1513,7 +1513,7 @@
       "origin": "ai"
     },
     "dataList[id=956807].levelList[level=1].name": {
-      "pl": "Robienie Zamieszania",
+      "pl": "Uderzenie Pioruna [落雷]",
       "kr_sha256": "fc660c2f326cd4f7033c9759ca62d4c254256ed830de8da324c9397167839638",
       "en_sha256": "8eeb2873d9ec20b7ce2ea38df3c1956549d187690cbc9f7a2f887ffe6d8677aa",
       "origin": "ai"
@@ -1831,7 +1831,7 @@
       "origin": "ai"
     },
     "dataList[id=956908].levelList[level=1].name": {
-      "pl": "Robienie Zamieszania",
+      "pl": "Uderzenie Pioruna [落雷]",
       "kr_sha256": "fc660c2f326cd4f7033c9759ca62d4c254256ed830de8da324c9397167839638",
       "en_sha256": "8eeb2873d9ec20b7ce2ea38df3c1956549d187690cbc9f7a2f887ffe6d8677aa",
       "origin": "ai"

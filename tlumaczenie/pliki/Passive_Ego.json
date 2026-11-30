@@ -1363,7 +1363,7 @@
       "origin": "ai"
     },
     "dataList[id=2100911].desc": {
-      "pl": "na początku tury zyskuje 2 [ThatIsRhythm]\n\npo pokonaniu celu ta jednostka odzyskuje 5% HP i 5 SP (1 raz na turę)\n- jeżeli cel został pokonany Umiejętnością E.G.O „Harmonia\", ten efekt leczy podwójną ilość\n\nna koniec tury, jeżeli ta jednostka straciła SP w tej turze, odzyskuje (4 + suma Siły [Combustion] i [Laceration] wszystkich wrogów / 10) SP (maks. 10, zaokrąglone w dół)",
+      "pl": "na początku tury zyskuje 2 [ThatIsRhythm]\n\npo pokonaniu celu ta jednostka odzyskuje 5% HP i 5 SP (1 raz na turę)\n- jeżeli cel został pokonany Umiejętnością E.G.O „Harmony”, ten efekt leczy podwójną ilość\n\nna koniec tury, jeżeli ta jednostka straciła SP w tej turze, odzyskuje (4 + suma Siły [Combustion] i [Laceration] wszystkich wrogów / 10) SP (maks. 10, zaokrąglone w dół)",
       "kr_sha256": "578d6548623707a0c8e264df2ccb7b1b4a4710677dcb2e95f2be9b6246e427fd",
       "en_sha256": "b01bada78deacd11071fd17d2914a7754d5e096fd10c7474ca16639b7306902b",
       "origin": "ai"
@@ -1435,7 +1435,7 @@
       "origin": "ai"
     },
     "dataList[id=2110611].desc": {
-      "pl": "na koniec ataku tej jednostki, jeżeli cel stał się Przełamany lub został pokonany, zyskuje +1 zasobu E.G.O Pychy i +1 zasobu E.G.O 1 losowej innej Afiniczności (uruchamia się maks. 3 razy na turę)",
+      "pl": "na koniec ataku tej jednostki, jeżeli cel stał się Przełamany lub został pokonany, zyskuje +1 zasobu E.G.O Pychy i +1 zasobu E.G.O 1 losowego innego Atrybutu (uruchamia się maks. 3 razy na turę)",
       "kr_sha256": "affce7667ccd5e78875ddd90d397060a092d9a7a3e0b9dc2f8419acc8b4a6797",
       "en_sha256": "0283d52bd30b76a627abf73596bca45f13ff678b3a881dd5b7e21e3aa0bb821f",
       "origin": "ai"
@@ -1555,7 +1555,7 @@
       "origin": "ai"
     },
     "dataList[id=2120611].desc": {
-      "pl": "na koniec ataku tej jednostki, jeżeli cel został pokonany, zyskuje 1 zasobu najmniej posiadanej Afiniczności E.G.O.\ndodatkowo zyskuje 1 zasobu za każde 5 (Siła [Sinking] celu + Licznik) (maks. 3)\n(jeżeli najmniej posiadanych Afiniczności E.G.O jest 2 lub więcej, zyskuje losowo zasób 1 z nich)",
+      "pl": "na koniec ataku tej jednostki, jeżeli cel został pokonany, zyskuje 1 zasobu najmniej posiadanego Atrybutu E.G.O.\ndodatkowo zyskuje 1 zasobu za każde 5 (Siła [Sinking] celu + Licznik) (maks. 3)\n(jeżeli najmniej posiadanych Atrybutów E.G.O jest 2 lub więcej, zyskuje losowo zasób 1 z nich)",
       "kr_sha256": "22b52c5f4fbb7d3c69d9909fe7e985b1099173f14174a5b399174cf166c055c8",
       "en_sha256": "2886a989485977d8214fd79257c357135aeb701c096d5fcf6d7c81ae5df1ece9",
       "origin": "ai"

@@ -38,7 +38,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 **Pasywki:**
 
 - **Groza Otchłani** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 ### Etap 4 · Statek Masas
 
@@ -105,7 +105,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 **Pasywki:**
 
 - **Groza Otchłani** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 ### Etap 5 · Mała Fala
 
@@ -172,7 +172,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 **Pasywki:**
 
 - **Groza Otchłani** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 #### Żniwiarz Morskiej Niecki
 
@@ -219,8 +219,8 @@ zyskuje 1 [Wzrost Poziomu Ataku] za każde 10% brakującego HP (maks. 8)
 
 na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 - **Odruchy Przetrwania** — podczas Starcia z celem albo przy trafieniu Atakiem Jednostronnym, nakłada 2 [Uszkodzenie Nerwów] na cel
-- jeżeli jednostka znajduje się na [Piętno Głębin], nakłada dodatkowo 1 [Uszkodzenie Nerwów]
-- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- jeżeli jednostka znajduje się na [Piętno Morza Otchłani], nakłada dodatkowo 1 [Uszkodzenie Nerwów]
+- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 ### Etap 6 · Inkwizytor
 
@@ -549,8 +549,8 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Pasywki:**
 
-- **Zrodzony z Morza** — przy wejściu na etap, zyskuje 5 [Asymilacja Morskiego Koszmaru]
-zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Morskiego Koszmaru], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
+- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
+zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
 - **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 - **Błona Komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -1302,7 +1302,7 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 - początek walki: jeżeli jednostka ma Niskie Morale, zyskiwane [Ochrona] jest zmniejszone o połowę
 - początek walki: jeżeli jednostka jest Przełamana albo w Panice, nie zyskuje [Ochrona]
 - **Ulubione Dziecko Losu** — gdy jednostka otrzyma obrażenia sprowadzające HP do 0, niweluje je; następnie jednostka zostaje wyleczona do 100% HP i SP, a wzorzec zostaje zmieniony (1 raz na walkę)
-- **Spojrzenie na Wszelkie Życie** — gdy uruchamia się passivka „Fate's Favored Child”, uruchamia następujące efekty:
+- **Spojrzenie na Wszelkie Życie** — gdy uruchamia się Pasywka „Ulubione Dziecko Losu”, uruchamia następujące efekty:
 - na koniec tury, zyskuje 1 [Spętanie] w następnej turze
 - przy otrzymaniu trafienia, nakłada 1 [Chłód] na cel (1 raz na Umiejętność)
 - **Przeciwnik Pływów** — atakując cele z [Zamarznięcie], zadaje +175% obrażeń
@@ -1687,14 +1687,14 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 **Pasywki:**
 
-- **Zrodzony z Morza** — przy wejściu na etap, zyskuje 5 [Asymilacja Morskiego Koszmaru]
-zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Morskiego Koszmaru], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
+- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
+zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
 - **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 - **Błona Komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
-- **Wezwanie Krewniaków** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Shell Sea Runner” na pole walki
+- **Wezwanie Krewniaków** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Biegacz Wybrzeża” na pole walki
 
-na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Morskich Koszmarów
-- dodatkowo nakłada 1 [Wzrost Poziomu Ataku] za każdy Etap [Piętno Głębin]
+na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Sea Terrorów
+- dodatkowo nakłada 1 [Wzrost Poziomu Ataku] za każdy Etap [Piętno Morza Otchłani]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
@@ -1734,7 +1734,7 @@ na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [W
 **Pasywki:**
 
 - **Groza Otchłani** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 ### Etap 4 · Statek Masas
 
@@ -1801,7 +1801,7 @@ na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [W
 **Pasywki:**
 
 - **Groza Otchłani** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 ### Etap 5 · Mała Fala
 
@@ -1868,7 +1868,7 @@ na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [W
 **Pasywki:**
 
 - **Groza Otchłani** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 #### Żniwiarz Morskiej Niecki
 
@@ -1915,8 +1915,8 @@ zyskuje 1 [Wzrost Poziomu Ataku] za każde 10% brakującego HP (maks. 8)
 
 na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 - **Odruchy Przetrwania** — podczas Starcia z celem albo przy trafieniu Atakiem Jednostronnym, nakłada 2 [Uszkodzenie Nerwów] na cel
-- jeżeli jednostka znajduje się na [Piętno Głębin], nakłada dodatkowo 1 [Uszkodzenie Nerwów]
-- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- jeżeli jednostka znajduje się na [Piętno Morza Otchłani], nakłada dodatkowo 1 [Uszkodzenie Nerwów]
+- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 ### Etap 6 · Inkwizytor
 
@@ -2245,8 +2245,8 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Pasywki:**
 
-- **Zrodzony z Morza** — przy wejściu na etap, zyskuje 5 [Asymilacja Morskiego Koszmaru]
-zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Morskiego Koszmaru], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
+- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
+zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
 - **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 - **Błona Komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -2998,7 +2998,7 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 - początek walki: jeżeli jednostka ma Niskie Morale, zyskiwane [Ochrona] jest zmniejszone o połowę
 - początek walki: jeżeli jednostka jest Przełamana albo w Panice, nie zyskuje [Ochrona]
 - **Ulubione Dziecko Losu** — gdy jednostka otrzyma obrażenia sprowadzające HP do 0, niweluje je; następnie jednostka zostaje wyleczona do 100% HP i SP, a wzorzec zostaje zmieniony (1 raz na walkę)
-- **Spojrzenie na Wszelkie Życie** — gdy uruchamia się passivka „Fate's Favored Child”, uruchamia następujące efekty:
+- **Spojrzenie na Wszelkie Życie** — gdy uruchamia się Pasywka „Ulubione Dziecko Losu”, uruchamia następujące efekty:
 - na koniec tury, zyskuje 1 [Spętanie] w następnej turze
 - przy otrzymaniu trafienia, nakłada 1 [Chłód] na cel (1 raz na Umiejętność)
 - **Przeciwnik Pływów** — atakując cele z [Zamarznięcie], zadaje +175% obrażeń
@@ -3383,13 +3383,13 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 **Pasywki:**
 
-- **Zrodzony z Morza** — przy wejściu na etap, zyskuje 5 [Asymilacja Morskiego Koszmaru]
-zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Morskiego Koszmaru], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
+- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
+zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
 - **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 - **Błona Komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
-- **Wezwanie Krewniaków** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Shell Sea Runner” na pole walki
+- **Wezwanie Krewniaków** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Biegacz Wybrzeża” na pole walki
 
-na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Morskich Koszmarów
-- dodatkowo nakłada 1 [Wzrost Poziomu Ataku] za każdy Etap [Piętno Głębin]
+na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Sea Terrorów
+- dodatkowo nakłada 1 [Wzrost Poziomu Ataku] za każdy Etap [Piętno Morza Otchłani]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.

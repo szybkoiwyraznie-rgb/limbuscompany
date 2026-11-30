@@ -193,13 +193,13 @@
       "origin": "ai"
     },
     "dataList[id=910901].desc": {
-      "pl": "Wkraczamy do Dungeonu Głębin. Przypomina ulicę T Corp.\n\nPośród tłumów zapracowanych przechodniów spostrzegamy świecącą maszynę sprzedającą nieopodal.\n\nZ ulicami całkowicie pozbawionymi barwy...\n\n... świat maszyny zdaje się rezonować o wiele żywiej z naszym sercem.\n\nRozglądając się, inni przechodnie zdają się niczego niezwykłego nie zauważać.\n\nNa automacie widnieją rzędy przycisków.\n\nCo robimy?",
+      "pl": "Wkraczamy do Lochu Umysłu. Przypomina ulicę T Corp.\n\nPośród tłumów zapracowanych przechodniów spostrzegamy świecącą maszynę sprzedającą nieopodal.\n\nZ ulicami całkowicie pozbawionymi barwy...\n\n... świat maszyny zdaje się rezonować o wiele żywiej z naszym sercem.\n\nRozglądając się, inni przechodnie zdają się niczego niezwykłego nie zauważać.\n\nNa automacie widnieją rzędy przycisków.\n\nCo robimy?",
       "kr_sha256": "f16943791e6ef1baba3c899763f3077a2e5ab826341e897c75d994b84da4ec67",
       "en_sha256": "9e6de7420f2991549548d9cbae1bd2a0f9260add6d3493286e76adfc72aef136",
       "origin": "ai"
     },
     "dataList[id=910901].name": {
-      "pl": "Punkt Startowy Odnowienia Dungeonu „Czas Zabijania Czasu”",
+      "pl": "Punkt Startowy Odnowienia Lochu „Czas Zabijania Czasu”",
       "kr_sha256": "fcbde925b9aadad3ef1da104cdbc769d607c7d2e475f574c68072f9be7abb66d",
       "en_sha256": "2d3cdc376adfbb5a9d6713c6105925e4ff932945d58656bab0b575cc5af2eb93",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=910902].name": {
-      "pl": "Odnowienie Dungeonu „Czas Zabijania Czasu” — Synteza",
+      "pl": "Odnowienie Lochu „Czas Zabijania Czasu” — Synteza",
       "kr_sha256": "0a1f540823920546046397cc17fdccba8d825cd854fd98549da91d09ef9e949a",
       "en_sha256": "7a2ef063baf2c1293cacdb821fc3f1206cf7b12d6eac111762a82a631682242f",
       "origin": "ai"

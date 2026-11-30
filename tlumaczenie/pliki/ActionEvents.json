@@ -2281,13 +2281,13 @@
       "origin": "ai"
     },
     "dataList[id=910303].desc": {
-      "pl": "Stoimy na wejściu do Dungeonu Głębin.\n\nW pustej przestrzeni znajdujemy samotny automat.\n\nSkąd on ma prąd...?\n\nA poza tym, czemu to dziwne poczucie déjà vu...?\n\nStojąc przed automatem, widzimy rzędy przycisków.",
+      "pl": "Stoimy na wejściu do Lochu Umysłu.\n\nW pustej przestrzeni znajdujemy samotny automat.\n\nSkąd on ma prąd...?\n\nA poza tym, czemu to dziwne poczucie déjà vu...?\n\nStojąc przed automatem, widzimy rzędy przycisków.",
       "kr_sha256": "a1fa2dd2ae0014548fc73b4dc371a1ee047f914e436eb8dbdafb8576a8fcbb33",
       "en_sha256": "6e159f81f85cb33bb4aff5f606eeb8497bda3395b408cc68cae6ca7f4db1da20",
       "origin": "ai"
     },
     "dataList[id=910303].name": {
-      "pl": "Hell's Chicken Dungeon Renewal - Starting Point Choice",
+      "pl": "Odnowienie Lochu Hell's Chicken — wybór punktu startowego",
       "kr_sha256": "bd3ad8d4b82bd6e153be1a368ed38cc8142cf01ebbb173cee9cd1371e58682c7",
       "en_sha256": "3123d53b3cbb7755cfb79b66b2c9dd4effa031cc2a1791b26811ad09ed7a53d7",
       "origin": "ai"

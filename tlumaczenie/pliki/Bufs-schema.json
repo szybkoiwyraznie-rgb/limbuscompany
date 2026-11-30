@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=SharpSensibility].desc": {
-      "pl": "- Maks. stosów: 100\n- Przy trafieniu Monetami Umiejętności, gdy „Battō Shisei” jest wyposażone w slot, zyskuje 10 stosów (1 raz na Umiejętność)\n- Zużywana przez określone Umiejętności",
+      "pl": "- Maks. stosów: 100\n- Przy trafieniu Monetami Umiejętności, gdy „Postawa Dobycia” jest wyposażona w slot, zyskuje 10 stosów (1 raz na Umiejętność)\n- Zużywana przez określone Umiejętności",
       "kr_sha256": "098c5d2f5a9675cdd33e3c9b33dbf4c71bafdce3f797fa451d2bdd8a4a439443",
       "en_sha256": "0bd534fb4b3e56b7b03bae5cacccbd574867c602cc746a406ed9e43e374761a5",
       "origin": "ai"

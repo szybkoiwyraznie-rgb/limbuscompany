@@ -3061,7 +3061,7 @@
       "origin": "ai"
     },
     "dataList[id=마지막기사].nickName": {
-      "pl": "Zrodzony z Morza",
+      "pl": "Seaborn",
       "kr_sha256": "b3ab137f2754dd80000c7f85c797d818fc361ed357d120c46a60480b92d6ce01",
       "en_sha256": "67c0a6fa39aec076f8f2c98dd70451a062fe96db8ce8ba57aa62d9cf6cf504f5",
       "origin": "ai"
@@ -4321,7 +4321,7 @@
       "origin": "ai"
     },
     "dataList[id=시테러].name": {
-      "pl": "Morski Koszmar",
+      "pl": "Sea Terror",
       "kr_sha256": "7c6cdaa32def0966837b6f4151150a6f52707d164b7d18813997d3330ecc9e4d",
       "en_sha256": "c5e0c550aa3b052d52f1a1fc28ca3e18b2e5c80daff25933d2199f98333ca35e",
       "origin": "ai"
@@ -4333,7 +4333,7 @@
       "origin": "ai"
     },
     "dataList[id=시테러들].name": {
-      "pl": "Morski Koszmar",
+      "pl": "Sea Terror",
       "kr_sha256": "7c6cdaa32def0966837b6f4151150a6f52707d164b7d18813997d3330ecc9e4d",
       "en_sha256": "c5e0c550aa3b052d52f1a1fc28ca3e18b2e5c80daff25933d2199f98333ca35e",
       "origin": "ai"

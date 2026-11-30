@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=40001101].desc": {
-      "pl": "Początek etapu: zyskuje 1 [DimensionalBagEzraA]\n\nJeżeli ta jednostka użyła aktualnej broni warsztatowej co najmniej 1 raz, w następnej turze wymienia broń warsztatową\n\nLista broni warsztatowej:\n- Allas Workshop Gloves\n- Nester Workshop Hammer\n- Screw Atelier Drill Hammer\n- Namir Workshop Gauntlets",
+      "pl": "Początek etapu: zyskuje 1 [DimensionalBagEzraA]\n\nJeżeli ta jednostka użyła aktualnej broni warsztatowej co najmniej 1 raz, w następnej turze wymienia broń warsztatową\n\nLista broni warsztatowej:\n- Rękawice Warsztatu Allas\n- Młot Warsztatu Nester\n- Młot Wiertniczy z Atelier Screw\n- Rękawice Bojowe Warsztatu Namir",
       "kr_sha256": "65a19a2960d84083952a5ff4e4d2e7c9ac746d70b2d77ac29934e8ab8c0e82d3",
       "en_sha256": "b7e56de91e0554349d06757d1a89807ae658b03b05f29589b8ddfb74db44b6aa",
       "origin": "ai"
@@ -499,7 +499,7 @@
       "origin": "ai"
     },
     "dataList[id=40001308].desc": {
-      "pl": "Zabijając wroga z Maks. HP 1000+, zyskuje [SignAwakenSinclair] i [LimitedAwakenSinclair] (1 raz na walkę)\n- potem, używając Umiejętności o Afiniczności Pychy, Gniewu lub Zazdrości, zamienia wszystkie Monety na [SuperCoin]",
+      "pl": "Zabijając wroga z Maks. HP 1000+, zyskuje [SignAwakenSinclair] i [LimitedAwakenSinclair] (1 raz na walkę)\n- potem, używając Umiejętności o Atrybucie Pychy, Gniewu lub Zazdrości, zamienia wszystkie Monety na [SuperCoin]",
       "kr_sha256": "ffdd7b06955d45dedb20e1d4321b92097b3fa023b6809280c378f0b5736f9b5b",
       "en_sha256": "7300fe549fc6ca38a01600dd48978d44f494df481478b9039c5c43fcb4f26634",
       "origin": "ai"
@@ -589,7 +589,7 @@
       "origin": "ai"
     },
     "dataList[id=40001502].name": {
-      "pl": "Jak Piekła Avīci i Raurava [阿鼻叫喚]",
+      "pl": "Piekło na Ziemi [阿鼻叫喚]",
       "kr_sha256": "7ebb5ad3022ca5975f6562f6280036c2b0fea8690faf23b6abb4b1bf358267ad",
       "en_sha256": "e2a1027c7088ae2a2f3dbe243feae2620c972ab0bd6bf41fb60dce00e9aa7816",
       "origin": "ai"

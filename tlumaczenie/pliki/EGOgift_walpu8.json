@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=19236].name": {
-      "pl": "Harmoniki+",
+      "pl": "Harmonics+",
       "kr_sha256": "219e56dc7c18e49f5606a2d18a23a18aea2c7fe6903219d0c42d94f7790da0f2",
       "en_sha256": "deffd759f03e4c190cd4af42ca87e685995fb90629e3f4bec7dc9f2b0ea01d05",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=29236].name": {
-      "pl": "Harmoniki++",
+      "pl": "Harmonics++",
       "kr_sha256": "fdf8dc8947bba8130e504a1957e1796137380c960e7677099dc8c7c32d84cf5b",
       "en_sha256": "c916132796ee8468a6a0a0692a779d70c12eafd03e64f1fa03c354180bc62831",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=9236].name": {
-      "pl": "Harmoniki",
+      "pl": "Harmonics",
       "kr_sha256": "b03997fa8c4663b17ece5a45cc4ce24a14a3bea506e3327d99e47985ae173ade",
       "en_sha256": "adc7201334d6ba30f087660d52cae660b1fefa469661fe02c5cdc2169b4235e0",
       "origin": "ai"

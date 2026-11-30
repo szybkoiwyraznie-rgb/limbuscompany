@@ -203,15 +203,15 @@ Moneta 1: [Trafienie Krytyczne] wywołuje [Wybuch Wstrząsu]; nakłada +3 Liczni
 |          1 | Gniew  | Hit |         20 |        +11 |      1 |           −2 |    3 |
 
 *Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu  
-Moneta 1: [Koniec Ataku] nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego Afiniczności z najwyższym Rezonansem na 2 sojuszników z najniższym aktualnym SP  
+Moneta 1: [Koniec Ataku] nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego Atrybucie z najwyższym Rezonansem na 2 sojuszników z najniższym aktualnym SP  
 Moneta 1: [Koniec Ataku] odzyskuje 20 SP dla 2 sojuszników z najniższym aktualnym SP
 
 *Od ulepszenia 3:* Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu  
-Moneta 1: [Koniec Ataku] nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego Afiniczności z najwyższym Rezonansem na 3 sojuszników z najniższym aktualnym SP  
+Moneta 1: [Koniec Ataku] nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego Atrybucie z najwyższym Rezonansem na 3 sojuszników z najniższym aktualnym SP  
 Moneta 1: [Koniec Ataku] odzyskuje 20 SP dla 3 sojuszników z najniższym aktualnym SP
 
 *Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu  
-Moneta 1: [Koniec Ataku] nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego Afiniczności z najwyższym Rezonansem na 4 sojuszników z najniższym aktualnym SP  
+Moneta 1: [Koniec Ataku] nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego Atrybucie z najwyższym Rezonansem na 4 sojuszników z najniższym aktualnym SP  
 Moneta 1: [Koniec Ataku] odzyskuje 20 SP dla 4 sojuszników z najniższym aktualnym SP
 
 #### Erozja: Holiday
@@ -227,23 +227,23 @@ Atakuje losowy cel
 [Przed Atakiem] ta jednostka traci 10% HP  
 Moneta 1: [Przy Trafieniu] cel traci 10 SP  
 Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu  
-Moneta 1: [Trafienie Rewersem] nakłada 1 Kruchości odpowiadającej Afiniczności z najwyższym Rezonansem
+Moneta 1: [Trafienie Rewersem] nakłada 1 Kruchości odpowiadającej Atrybutowi z najwyższym Rezonansem
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przed Atakiem] ta jednostka traci 10% HP  
 Moneta 1: [Przy Trafieniu] cel traci 10 SP  
 Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu  
-Moneta 1: [Trafienie Rewersem] nakłada 2 Kruchości odpowiadającej Afiniczności z najwyższym Rezonansem  
-Moneta 1: [Koniec Ataku Rewersem] zyskuje 1 zwiększenia zadawanych obrażeń odpowiadającego Afiniczności z najwyższym Rezonansem
+Moneta 1: [Trafienie Rewersem] nakłada 2 Kruchości odpowiadającej Atrybutowi z najwyższym Rezonansem  
+Moneta 1: [Koniec Ataku Rewersem] zyskuje 1 zwiększenia zadawanych obrażeń odpowiadającego Atrybucie z najwyższym Rezonansem
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przed Atakiem] ta jednostka traci 10% HP  
 Moneta 1: [Przy Trafieniu] cel traci 10 SP  
 Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu  
-Moneta 1: [Przy Trafieniu] nakłada 2 Kruchości odpowiadającej Afiniczności z najwyższym Rezonansem  
-Moneta 1: [Koniec Ataku Rewersem] zyskuje 1 zwiększenia zadawanych obrażeń odpowiadającego Afiniczności z najwyższym Rezonansem
+Moneta 1: [Przy Trafieniu] nakłada 2 Kruchości odpowiadającej Atrybutowi z najwyższym Rezonansem  
+Moneta 1: [Koniec Ataku Rewersem] zyskuje 1 zwiększenia zadawanych obrażeń odpowiadającego Atrybucie z najwyższym Rezonansem
 
 ### Więzy
 
@@ -501,7 +501,7 @@ Moneta 1: [Przy Trafieniu] nakłada tyle [Czarny Płomień], ile wynosi [Zaczaro
 |          1 | Zazdrość | Slash |         12 |        +12 |      1 |           +0 |    3 |
 
 *Od ulepszenia 1:* przy ataku bez oporu: nie uruchamia efektów [Trafienie bez Pęknięcia] tej Umiejętności  
-[Wygrane Starcie] zużywa zasób E.G.O Zazdrości w ilości równej Rezonansowi Zazdrości, a za każdy zużyty zasób E.G.O zyskuje po 1 zasobu E.G.O każdej z najmniej posiadanych Afiniczności (maks. zużywanego zasobu Zazdrości: 4)  
+[Wygrane Starcie] zużywa zasób E.G.O Zazdrości w ilości równej Rezonansowi Zazdrości, a za każdy zużyty zasób E.G.O zyskuje po 1 zasobu E.G.O każdego z najmniej posiadanych Atrybutów (maks. zużywanego zasobu Zazdrości: 4)  
 [Przegrane Starcie] Moc Końcowa -4 i zyskuje Tarczę równą (Rezonans Zazdrości x 5) (maks. 20)  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Trafienie bez Pęknięcia] leczy 2 sojuszników z najniższym aktualnym procentem HP o 6% ich Maks. HP (1 raz na Umiejętność)  
@@ -510,7 +510,7 @@ Moneta 1: [Przy Trafieniu] nakłada 2 [Igła]
 Moneta 1: [Przy Trafieniu] nakłada 1 [Gwóźdź]
 
 *Od ulepszenia 3:* przy ataku bez oporu: nie uruchamia efektów [Trafienie bez Pęknięcia] tej Umiejętności  
-[Wygrane Starcie] zużywa zasób E.G.O Zazdrości w ilości równej Rezonansowi Zazdrości, a za każdy zużyty zasób E.G.O zyskuje po 1 zasobu E.G.O każdej z najmniej posiadanych Afiniczności (maks. zużywanego zasobu Zazdrości: 5)  
+[Wygrane Starcie] zużywa zasób E.G.O Zazdrości w ilości równej Rezonansowi Zazdrości, a za każdy zużyty zasób E.G.O zyskuje po 1 zasobu E.G.O każdego z najmniej posiadanych Atrybutów (maks. zużywanego zasobu Zazdrości: 5)  
 [Przegrane Starcie] Moc Końcowa -4 i zyskuje Tarczę równą (Rezonans Zazdrości x 5) (maks. 25)  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Trafienie bez Pęknięcia] leczy 2 sojuszników z najniższym aktualnym procentem HP o 8% ich Maks. HP (1 raz na Umiejętność)  
@@ -520,7 +520,7 @@ Moneta 1: [Przy Trafieniu] nakłada 1 [Klątwa]
 Moneta 1: [Przy Trafieniu] nakłada 1 [Gwóźdź]
 
 *Od ulepszenia 4:* przy ataku bez oporu: nie uruchamia efektów [Trafienie bez Pęknięcia] tej Umiejętności  
-[Wygrane Starcie] zużywa zasób E.G.O Zazdrości w ilości równej Rezonansowi Zazdrości, a za każdy zużyty zasób E.G.O zyskuje po 1 zasobu E.G.O każdej z najmniej posiadanych Afiniczności (maks. zużywanego zasobu Zazdrości: 6)  
+[Wygrane Starcie] zużywa zasób E.G.O Zazdrości w ilości równej Rezonansowi Zazdrości, a za każdy zużyty zasób E.G.O zyskuje po 1 zasobu E.G.O każdego z najmniej posiadanych Atrybutów (maks. zużywanego zasobu Zazdrości: 6)  
 [Przegrane Starcie] Moc Końcowa -4 i zyskuje Tarczę równą (Rezonans Zazdrości x 5) (maks. 30)  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Trafienie bez Pęknięcia] leczy 2 sojuszników z najniższym aktualnym procentem HP o 10% ich Maks. HP (1 raz na Umiejętność)  

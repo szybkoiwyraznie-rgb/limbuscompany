@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=2110511].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[EndSkill] nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego Afiniczności z najwyższym Rezonansem na 2 sojuszników z najniższym aktualnym SP",
+      "pl": "[EndSkill] nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego Atrybucie z najwyższym Rezonansem na 2 sojuszników z najniższym aktualnym SP",
       "kr_sha256": "627ffa50627da2b84c691a2adb88158185ec04dff6d2931ab64c0796f0e6d849",
       "en_sha256": "096c707df6b8343b923551f79c1eabb9d21492ff85d9ecd61af14582a049b35c",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=2110511].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[EndSkill] nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego Afiniczności z najwyższym Rezonansem na 3 sojuszników z najniższym aktualnym SP",
+      "pl": "[EndSkill] nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego Atrybucie z najwyższym Rezonansem na 3 sojuszników z najniższym aktualnym SP",
       "kr_sha256": "e53ec2652c85f158d8d9e8c2fba3db329d78c9ac0fb7d901b3ba18c683feea25",
       "en_sha256": "58d6ba2bff2ea83779da072a5688ff1ff3d3f225a35c30347bcb5f524f6daf87",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=2110511].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[EndSkill] nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego Afiniczności z najwyższym Rezonansem na 4 sojuszników z najniższym aktualnym SP",
+      "pl": "[EndSkill] nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego Atrybucie z najwyższym Rezonansem na 4 sojuszników z najniższym aktualnym SP",
       "kr_sha256": "a3639ff65a2e6faa557ad430ff88f4ae81c533a9ab79617c6d8ea71ce5114c21",
       "en_sha256": "3a1f3671b3c5cdffb9adbed6011c1a214eafe9244d7d33eeba41d4e92730d8d6",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=2110521].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttackTail] nakłada 1 Kruchości odpowiadającej Afiniczności z najwyższym Rezonansem",
+      "pl": "[OnSucceedAttackTail] nakłada 1 Kruchości odpowiadającej Atrybutowi z najwyższym Rezonansem",
       "kr_sha256": "ba1992bfcdca475bc82770c5c16d7353fcb955242c394a75300e8f917cc35eb1",
       "en_sha256": "41f43480dbd403878b5d7a9915f9f141e464b14890e335f23cdccf5a8da2d658",
       "origin": "ai"
@@ -145,13 +145,13 @@
       "origin": "ai"
     },
     "dataList[id=2110521].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttackTail] nakłada 2 Kruchości odpowiadającej Afiniczności z najwyższym Rezonansem",
+      "pl": "[OnSucceedAttackTail] nakłada 2 Kruchości odpowiadającej Atrybutowi z najwyższym Rezonansem",
       "kr_sha256": "9c93b1735b3024def231071936c55e9265d7ccbb08e492e59be0321b0484415d",
       "en_sha256": "435a7c17af1180b71e0b974e554390e068423dd073d52476ecf532aa137987da",
       "origin": "ai"
     },
     "dataList[id=2110521].levelList[level=3].coinlist[#0].coindescs[#3].desc": {
-      "pl": "[EndSkillTail] zyskuje 1 zwiększenia zadawanych obrażeń odpowiadającego Afiniczności z najwyższym Rezonansem",
+      "pl": "[EndSkillTail] zyskuje 1 zwiększenia zadawanych obrażeń odpowiadającego Atrybucie z najwyższym Rezonansem",
       "kr_sha256": "565789fb67b28b269f08d12c35faa0725ac436d3bc1bd47e393f3efade339129",
       "en_sha256": "86d7424e968eece2f73aa27c9e0cfd050814d4a205a457e31e2c7f6fa49ed91a",
       "origin": "ai"
@@ -187,13 +187,13 @@
       "origin": "ai"
     },
     "dataList[id=2110521].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Kruchości odpowiadającej Afiniczności z najwyższym Rezonansem",
+      "pl": "[OnSucceedAttack] nakłada 2 Kruchości odpowiadającej Atrybutowi z najwyższym Rezonansem",
       "kr_sha256": "6be1a862f9c7127342d73940e8a3a7fea3ab2b5414c89d1d3574f5e86a64aff1",
       "en_sha256": "e81bb038e2749e44316937e61f01041301b95526e561347a953afdb9895fdb7b",
       "origin": "ai"
     },
     "dataList[id=2110521].levelList[level=4].coinlist[#0].coindescs[#3].desc": {
-      "pl": "[EndSkillTail] zyskuje 1 zwiększenia zadawanych obrażeń odpowiadającego Afiniczności z najwyższym Rezonansem",
+      "pl": "[EndSkillTail] zyskuje 1 zwiększenia zadawanych obrażeń odpowiadającego Atrybucie z najwyższym Rezonansem",
       "kr_sha256": "565789fb67b28b269f08d12c35faa0725ac436d3bc1bd47e393f3efade339129",
       "en_sha256": "86d7424e968eece2f73aa27c9e0cfd050814d4a205a457e31e2c7f6fa49ed91a",
       "origin": "ai"
@@ -907,7 +907,7 @@
       "origin": "ai"
     },
     "dataList[id=2110911].levelList[level=1].desc": {
-      "pl": "przy ataku bez oporu: nie uruchamia efektów [UnBrokenCoinOnSucceedAttack] tej Umiejętności\n[WinDuel] zużywa zasób E.G.O Zazdrości w ilości równej Rezonansowi Zazdrości, a za każdy zużyty zasób E.G.O zyskuje po 1 zasobu E.G.O każdej z najmniej posiadanych Afiniczności (maks. zużywanego zasobu Zazdrości: 4)\n[DefeatDuel] Moc Końcowa -4 i zyskuje Tarczę równą (Rezonans Zazdrości x 5) (maks. 20)",
+      "pl": "przy ataku bez oporu: nie uruchamia efektów [UnBrokenCoinOnSucceedAttack] tej Umiejętności\n[WinDuel] zużywa zasób E.G.O Zazdrości w ilości równej Rezonansowi Zazdrości, a za każdy zużyty zasób E.G.O zyskuje po 1 zasobu E.G.O każdego z najmniej posiadanych Atrybutów (maks. zużywanego zasobu Zazdrości: 4)\n[DefeatDuel] Moc Końcowa -4 i zyskuje Tarczę równą (Rezonans Zazdrości x 5) (maks. 20)",
       "kr_sha256": "09ac692add231c8e41f51d2d06bf414046220dbe040b85583fb83f64dc866a45",
       "en_sha256": "14cca406c74c56b14546728fba7a54fc772102682f8512ec18fbe2d343fdea80",
       "origin": "ai"
@@ -961,7 +961,7 @@
       "origin": "ai"
     },
     "dataList[id=2110911].levelList[level=3].desc": {
-      "pl": "przy ataku bez oporu: nie uruchamia efektów [UnBrokenCoinOnSucceedAttack] tej Umiejętności\n[WinDuel] zużywa zasób E.G.O Zazdrości w ilości równej Rezonansowi Zazdrości, a za każdy zużyty zasób E.G.O zyskuje po 1 zasobu E.G.O każdej z najmniej posiadanych Afiniczności (maks. zużywanego zasobu Zazdrości: 5)\n[DefeatDuel] Moc Końcowa -4 i zyskuje Tarczę równą (Rezonans Zazdrości x 5) (maks. 25)",
+      "pl": "przy ataku bez oporu: nie uruchamia efektów [UnBrokenCoinOnSucceedAttack] tej Umiejętności\n[WinDuel] zużywa zasób E.G.O Zazdrości w ilości równej Rezonansowi Zazdrości, a za każdy zużyty zasób E.G.O zyskuje po 1 zasobu E.G.O każdego z najmniej posiadanych Atrybutów (maks. zużywanego zasobu Zazdrości: 5)\n[DefeatDuel] Moc Końcowa -4 i zyskuje Tarczę równą (Rezonans Zazdrości x 5) (maks. 25)",
       "kr_sha256": "9a8f748fc9012326c1116bdb72bce28212f54f5fed1b653a91f8cd42ca7e0795",
       "en_sha256": "279d52e0081c136ea25a2e73cc32a3dd3c8b007e18ea7e1188f2f4b8616e3cf2",
       "origin": "ai"
@@ -1015,7 +1015,7 @@
       "origin": "ai"
     },
     "dataList[id=2110911].levelList[level=4].desc": {
-      "pl": "przy ataku bez oporu: nie uruchamia efektów [UnBrokenCoinOnSucceedAttack] tej Umiejętności\n[WinDuel] zużywa zasób E.G.O Zazdrości w ilości równej Rezonansowi Zazdrości, a za każdy zużyty zasób E.G.O zyskuje po 1 zasobu E.G.O każdej z najmniej posiadanych Afiniczności (maks. zużywanego zasobu Zazdrości: 6)\n[DefeatDuel] Moc Końcowa -4 i zyskuje Tarczę równą (Rezonans Zazdrości x 5) (maks. 30)",
+      "pl": "przy ataku bez oporu: nie uruchamia efektów [UnBrokenCoinOnSucceedAttack] tej Umiejętności\n[WinDuel] zużywa zasób E.G.O Zazdrości w ilości równej Rezonansowi Zazdrości, a za każdy zużyty zasób E.G.O zyskuje po 1 zasobu E.G.O każdego z najmniej posiadanych Atrybutów (maks. zużywanego zasobu Zazdrości: 6)\n[DefeatDuel] Moc Końcowa -4 i zyskuje Tarczę równą (Rezonans Zazdrości x 5) (maks. 30)",
       "kr_sha256": "f57e5d0f0973ded0c6991f7907c7d39dd30e2b1d3d6995b9aa3767bc93cfe818",
       "en_sha256": "75922b49dd04a3414ffeb362e93db498410709b74d93d25909c1dbe0c6d714b2",
       "origin": "ai"

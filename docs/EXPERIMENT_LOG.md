@@ -2083,3 +2083,58 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
     liści — liczba bez zmian, bo zmienione wpisy już wcześniej różniły się od
     EN);
   - Czytanki v24 (112 MD, `3 073 265` B, SHA-256 `02db6130…2bb24`).
+
+## E-098 · 2026-11-30 · Nazwy ustalane z koreańskiego — zasady a/b/c (K11, D-14) — patch v36, Czytanki v25
+
+- **Polecenie właściciela** (odpowiedź na raport E-097): „We wszystkich
+  przytoczonych przez ciebie przykładach powinny zostać zachowane nadrzędne
+  zasady tłumaczenia: (a) tłumaczymy Z KOREAŃSKIEGO, nie angielskiego (b) jeśli
+  słowo koreańskie podaje zapis fonetyczny słowa angielskiego lub z innego
+  języka to w takiej formie je zostawiamy (c) jeśli słowo koreańskie
+  traktowane jest znaczeniowo, nie fonetycznie to tłumaczymy to na polski”.
+  Zapis jako `D-14`, w AGENTS.md, WORKFLOW.md i SLOWNIK.
+- **Błąd K10:** część form ustalono z EN, nie z KR (Morski Koszmar dla
+  fonetycznego 시테러; Gitara Harmonia; Kalpāgni i Battō Shisei z EN dla
+  znaczeniowych 겁화 i 발도 자세). Każdą nazwę z raportu E-097 i z audytu
+  Pielgrzymki sprawdzono w kolumnie KR.
+- **Pytanie do właściciela** (`ask_user`): 속성 → wybrany **Atrybut**
+  (zamiast kalki „Afiniczność”); zaakceptowane formy znaczeniowe poniżej.
+  „Grzech X” dla grzechów zostaje.
+- **Formy (b) — fonetyczne:** 시테러 → **Sea Terror** (l.mn. Sea Terrory,
+  Sea Terrorów; D. l.poj. nieodmienne: „Próbka Sea Terror”, „Asymilacja Sea
+  Terror”); 시본 → **Seaborn** (pasywka i słowo kluczowe „Zrodzony z Morza”);
+  하모니 → **Harmony**; 하모닉스 → **Harmonics**; 하모니 기타 → **Gitara
+  Harmony** (기타 to zwykłe zapożyczenie — jak 던전 → loch u Tłumacza);
+  Kumogiri i Hell’s Chicken bez zmian.
+- **Formy (c) — znaczeniowe:**
+  - 명흔 → **Piętno Morza Otchłani** (dawniej Piętno Głębin / Nethersea Brand);
+  - 고요함(대침묵) → **Wielka Cisza**;
+  - 조력자 → **Pomocnik**; moduły z KR: Jednostka Przetrwania w Terenie,
+    Moduł Pomocy Domowej, Firmware Zwiększania Ruchu, Zestaw do Usuwania Plam,
+    Zewnętrzne Urządzenie Wzmacniające (także opcje i wyniki zdarzenia 129702);
+  - 성도의 손 → **Dłoń Świętego** (zamiast Ręka Świętego / Hand of the Saint);
+  - 심상 던전 → **Loch Umysłu**; 거울 던전 po angielsku → **Lochy Lustra**;
+    공방 → **Warsztat** (lista broni warsztatowej z KR);
+  - 겁화 → **Ogień Kalpy**; 파사 → **Odparcie Zła**; 무상 → **Nietrwałość**;
+    낙뢰 → **Uderzenie Pioruna [落雷]** (było błędne „Robienie Zamieszania”);
+  - 발도 자세 → **Postawa Dobycia**; 발도술[쿠로쿠모] → **Sztuka Dobycia
+    [Kurokumo]**; 공간참 → **Cięcie Przestrzeni** (literówka „samoł”);
+  - 아비규환 → **Piekło na Ziemi** (jak u Tłumacza);
+  - 나생접::나비/고치 → **::Motyl** / **::Kokon**;
+  - wrogowie Pielgrzymki w opisach po polsku (Biegacz Wybrzeża, Ślizgacz
+    Morskiej Niziny, Założyciel/Wydzielacz Głębin, Żniwiarz Morskiej Niecki,
+    Wyznawca Głębin, Mayors, Tęskniący Dryf), pasywka „Fototaktyczny Pochód”,
+    umiejętność „Zanim dobroć, w którą wierzą, straci wartość.”, członkowie
+    Klanu Kurokumo w pasywkach Schema; 린수 → łuskozwierz;
+  - 강인환 → **Bolus Wytrwałości** (ujednolicone).
+- **Pakiet:** `paczki_ai/K11_zasady_kr_nazwy.tsv` (115 reguł `podmiany`,
+  baza bez K11), zwrotka `zwrotki/ai/K11_zasady_kr_nazwy` (25 rodzin, 262
+  adresy), `origin: ai`. Kontrola: 262 zmienione wpisy, wszystkie AI→AI, 0
+  wpisów Tłumacza; skan po zmianie — 0 resztek starych form.
+- **Do rozważenia później:** około stu cytowanych angielskich nazw
+  umiejętności i pasywek w opisach AI (np. „Cry of the Cocoon”, „Jeanne
+  Sartre, the Sartorial Tailor”) — ta sama zasada (a), osobna korekta.
+- **Wydanie:**
+  - patch v36 (`7 691 260` B, SHA-256 `c2f0fe3e…9d6a`; `114 975 / 193 309`
+    liści — bez zmian);
+  - Czytanki v25 (112 MD, `3 073 161` B, SHA-256 `7a882b55…51b8`).

@@ -98,6 +98,8 @@ zabronione, a `rebuild_store.py --check` w CI wykrywa każdy taki zapis.
    do `zwrotki/ai/Bnn_<slug>/`.
 3. **Przekład:** agent wpisuje wyłącznie linie `PL:` (kanon Tłumacza ma
    pierwszeństwo — przed pracą sprawdź jego wybory dla tych samych KR).
+   Nazwy ustala z kolumny KR według D-14: (a) z koreańskiego, nie z EN;
+   (b) zapis fonetyczny obcego słowa → obca forma; (c) znaczeniowe → polski.
 4. **Korekta istniejących wpisów AI:** `export_zwrotka_ai.py --tryb ai
    --pliki …` → zmień `PL:` → zostaw tylko zmienione elementy → nowa zwrotka
    `Knn_<slug>/`.

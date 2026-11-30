@@ -1,14 +1,14 @@
 # Status
 
-Stan na **2026-11-30** (E-097).
+Stan na **2026-11-30** (E-098).
 
 ## Gdzie jesteśmy
 
-- **Paczka do gry — patch v35:** `LCB_PL_Polski_26917622.zip` (`7 691 501` B,
-  SHA-256 `c0f44a5b…98c4`, build Steam **`26917622`**): `2 422` pliki JSON,
+- **Paczka do gry — patch v36:** `LCB_PL_Polski_26917622.zip` (`7 691 260` B,
+  SHA-256 `c2f0fe3e…9d6a`, build Steam **`26917622`**): `2 422` pliki JSON,
   **`114 975 / 193 309` = `59,48%`** liści po polsku, fallback EN dla reszty,
   0 znaczników diagnostycznych. Zbudowana z repozytorium (`build_lang.py`).
-- **Czytanki PL v24:** `LCB_Czytanki_PL_2026-11-30_v24.zip` — 112 plików MD w
+- **Czytanki PL v25:** `LCB_Czytanki_PL_2026-11-30_v25.zip` — 112 plików MD w
   6 seriach (fabuła, plik ID, E.G.O, META, Historie Grzeszników, deploymenty),
   jedno polecenie `build_czytanki.py`. W Gicie także fabuła i plik ID EN/KR.
 - **Magazyn przekładów (`tlumaczenie/`):** `1 552` pliki, **`11 934` wpisy
@@ -17,7 +17,7 @@ Stan na **2026-11-30** (E-097).
   Grzeszników, widoki rozdziałów/interfejsu, kwestie Tożsamości) i
   **`95 781` wpisów AI** (`"origin": "ai"`), `197` mówców/tytułów/miejsc.
   Magazyn jest **pochodną `zwrotki/REJESTR.json`** (`P01-P50`, `LC_PL1`–`4`,
-  `R01`, `K01`–`K05`, `B01`, `B02`, `K06`–`K10`) — CI sprawdza zgodność bajt w bajt (D-13).
+  `R01`, `K01`–`K05`, `B01`, `B02`, `K06`–`K11`) — CI sprawdza zgodność bajt w bajt (D-13).
 - **Nomenklatura Tłumacza (E-090):** wpisy AI ujednolicone z jego archiwum
   roboczym `stan_pracy.zip` — `K03` nazwy R1 (882 adresy), `K04` przecieki
   etykiet (1 587), `K05` terminy (3 549: Przełamanie, Przygnębienie,
@@ -57,6 +57,13 @@ Stan na **2026-11-30** (E-097).
   Płomienia, Morskie Koszmary, Zniekształconego Hohenheima i jego pasywki,
   Peccatula Zazdrości, Wstrząsową Stonogę itd.; Mżawka → Ślepy Deszcz. Teksty
   Tłumacza nietknięte.
+- **Nazwy z koreańskiego — zasady a/b/c (E-098, D-14):** `K11` (262 adresy AI,
+  tabela `paczki_ai/K11_zasady_kr_nazwy.tsv`) poprawia formy K10 i starsze:
+  zapis fonetyczny → obca forma (Sea Terror, Seaborn, Harmony), znaczeniowe →
+  polski (Piętno Morza Otchłani, Wielka Cisza, Pomocnik, Dłoń Świętego, Loch
+  Umysłu, Ogień Kalpy, Postawa Dobycia, Cięcie Przestrzeni, Piekło na Ziemi,
+  ::Motyl/::Kokon); 속성 = Atrybut zamiast „Afiniczności”. Teksty Tłumacza
+  nietknięte.
 - **AI-tymczasowe:** paczki `P01`–`P87` (D-11) i fala 4 (D-13: komentatorzy,
   piosenki, dymki, dzienniki obserwacji, zdarzenia Anomalii, kwestie E.G.O,
   lore Notatek Dantego, RPGSystem 6 742/6 742, kwestie 76 Tożsamości do
@@ -69,19 +76,20 @@ Stan na **2026-11-30** (E-097).
 - **Pakiety dla Tłumacza na Dysku:** bazowy `plik_dla_tlumacza_v2.zip`
   (`26652290`, E-008) i przyrostowy
   `pakiet_przyrostowy_26652290_do_26917622.zip` (E-013).
-- **Repozytorium:** decyzje `D-01`…`D-13` (otwarta `O-08`), 104/104 testy,
+- **Repozytorium:** decyzje `D-01`…`D-14` (otwarta `O-08`), 104/104 testy,
   CI Ubuntu + Windows × Python 3.11/3.12 (kontrola indeksu, testy, zgodność
   magazynu z rejestrem). Jedyna lista narzędzi: [WORKFLOW.md](WORKFLOW.md).
 
 ## Następny krok
 
 1. **Właściciel:**
-   - zainstalować i przetestować w grze patch v35 (wobec v34: polskie nazwy własne w tekstach wydarzeń i pasywek — E-097;
+   - zainstalować i przetestować w grze patch v36 (wobec v35: nazwy ustalone z koreańskiego według zasad a/b/c — Sea Terror, Atrybut, Pomocnik, Postawa Dobycia… — E-098;
+     wobec v34: polskie nazwy własne w tekstach wydarzeń i pasywek — E-097;
      wobec v33: polskie nazwy Anomalii w Kompendium — E-096;
      wobec v32 kwestie komentatorów bez nadmiarowego „ — E-094; wobec v31 także 1 199
      nazw i opisów przeciwników i umiejętności po polsku — E-092, 1 937
      tekstów AI z formami Tłumacza i bez przecieków etykiet — E-093) i
-     przeczytać Czytanki v24 (nowości: tutoriale lochu 1-11 w „Tekstach z
+     przeczytać Czytanki v25 (nowości: tutoriale lochu 1-11 w „Tekstach z
      misji” — E-095, punkty wyboru Anomalii w deploymentach — E-096);
    - przekazywać kolejne zwrotki Tłumacza (`LC_PL5`…);
    - gdy zechce — zdecydować `O-08` (kwestie Tożsamości po Canto V).

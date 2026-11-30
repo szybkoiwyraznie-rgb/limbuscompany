@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=150302].desc": {
-      "pl": "Umiejętności tej jednostki, Niski Moral oraz Panika nakładają [TangleBlackYarn] na wroga\n※ [TangleBlackYarn] można zmniejszyć, <color=#ff6000><mark color=#ff000040><b><u>używając Umiejętności obrony lub przez określone Umiejętności tej jednostki</u></b></mark></color>\n\nprzy trafieniu uruchamia następujące efekty:\n- zyskuje 1 [SickBlackYarn]\n- jeżeli Umiejętność, którą trafiono tę jednostkę, ma <color=#ff6000><mark color=#ff000040><b><u>Afiniczność Cięcia</u></b></mark></color>, zyskuje dodatkowo 1 [SickBlackYarn]\n- przy trafieniu Umiejętnością o <color=#ff6000><mark color=#ff000040><b><u>Wadze Ataku 5+</u></b></mark></color> zyskuje w następnej turze [HeavyBlackYarn] (1 raz na turę)",
+      "pl": "Umiejętności tej jednostki, Niski Moral oraz Panika nakładają [TangleBlackYarn] na wroga\n※ [TangleBlackYarn] można zmniejszyć, <color=#ff6000><mark color=#ff000040><b><u>używając Umiejętności obrony lub przez określone Umiejętności tej jednostki</u></b></mark></color>\n\nprzy trafieniu uruchamia następujące efekty:\n- zyskuje 1 [SickBlackYarn]\n- jeżeli Umiejętność, którą trafiono tę jednostkę, ma <color=#ff6000><mark color=#ff000040><b><u>Atrybut Cięcia</u></b></mark></color>, zyskuje dodatkowo 1 [SickBlackYarn]\n- przy trafieniu Umiejętnością o <color=#ff6000><mark color=#ff000040><b><u>Wadze Ataku 5+</u></b></mark></color> zyskuje w następnej turze [HeavyBlackYarn] (1 raz na turę)",
       "kr_sha256": "0ec8045c93233387296f3e01b9f6f001c95621786ca6bb75547570611e1f9483",
       "en_sha256": "defce3dd2f5943ad8471323bb8a88ccb18a9c57f9a68c0a90190f8638f479502",
       "origin": "ai"

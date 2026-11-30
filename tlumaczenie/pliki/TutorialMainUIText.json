@@ -1351,13 +1351,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P11_D1].content": {
-      "pl": "Po zwycięstwie w walce masz niewielką szansę na zdobycie [Lśniącej Próbki Morskiego Koszmaru], która automatycznie zamienia się na 20 [Próbek Morskiego Koszmaru].",
+      "pl": "Po zwycięstwie w walce masz niewielką szansę na zdobycie [Lśniącej Próbki Sea Terror], która automatycznie zamienia się na 20 [Próbek Sea Terror].",
       "kr_sha256": "fa529c10d0a95b8adfa642cdc50213eaed049f6573db31c4377d3862d4dcc6e5",
       "en_sha256": "0f490f0959a3ee9cce1d116c021976d0f955d814bfb9234a8216253acc4bb05c",
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P11_T1].content": {
-      "pl": "Lśniąca Próbka Morskiego Koszmaru",
+      "pl": "Lśniąca Próbka Sea Terror",
       "kr_sha256": "3feb1627d669d12ed1e6c1f0c1caf8b80f5f071490cec19639ab95f8c7b94609",
       "en_sha256": "3f076d93cf98674f6a7ce11690889d72485a2ec735b265199ac1b7a4efbd628d",
       "origin": "ai"
@@ -1393,7 +1393,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P2_D1].content": {
-      "pl": "Tutaj widnieje czas trwania wydarzenia Pielgrzymka dobrej woli. W trakcie wydarzenia ukończenie etapów wydarzenia, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Próbki Morskiego Koszmaru].\n※ [Próbek Morskiego Koszmaru] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
+      "pl": "Tutaj widnieje czas trwania wydarzenia Pielgrzymka dobrej woli. W trakcie wydarzenia ukończenie etapów wydarzenia, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Próbki Sea Terror].\n※ [Próbek Sea Terror] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
       "kr_sha256": "d93053b04631ef46e3e5133bfbf244a99657875dd74b583385f392d573a40f8a",
       "en_sha256": "72c2211be62ee7dd6caf9e85d0893706a4a43c3400ad28c08f79ec2fd689e6a8",
       "origin": "ai"
@@ -1411,7 +1411,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P3_D1].content": {
-      "pl": "Wydarzenie Pielgrzymka dobrej woli obejmuje łącznie 14 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Próbki Morskiego Koszmaru] za pierwsze ukończenie każdego etapu (1 raz na walkę).",
+      "pl": "Wydarzenie Pielgrzymka dobrej woli obejmuje łącznie 14 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Próbki Sea Terror] za pierwsze ukończenie każdego etapu (1 raz na walkę).",
       "kr_sha256": "a4da643c7f0f70f8c74aa6b22fc9d1aafd1b17716e8c6a0f23fbdf62998c87bd",
       "en_sha256": "db09db81a5dcf6748dc8a2a3c2ae9bcfa98b6e5deab612021c35c4687ea1cced",
       "origin": "ai"
@@ -1423,7 +1423,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P4_D1].content": {
-      "pl": "Wystawienie premiowanych E.G.O wydarzenia zwiększa liczbę [Próbek Morskiego Koszmaru] zdobywanych na etapach i w Lochach Lustra.",
+      "pl": "Wystawienie premiowanych E.G.O wydarzenia zwiększa liczbę [Próbek Sea Terror] zdobywanych na etapach i w Lochach Lustra.",
       "kr_sha256": "3f7c32a0d1b55217028738be947a762d23e89c3029b6c2888e1263aa3812d9c0",
       "en_sha256": "4c70158e98d96d44c3ca3e760290835be3879bd43e2cb95f11b5bac24eb97613",
       "origin": "ai"
@@ -1435,7 +1435,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P5_D1].content": {
-      "pl": "Wydawaj zdobyte [Próbki Morskiego Koszmaru] w [Wymianie nagród], aby odbierać rozmaite nagrody.",
+      "pl": "Wydawaj zdobyte [Próbki Sea Terror] w [Wymianie nagród], aby odbierać rozmaite nagrody.",
       "kr_sha256": "b91956244cbf07d48e45f51911e0e4fbf9034c16952a56c6aaeff5ca6dc1ed74",
       "en_sha256": "aa0849c120c363fe09a047432684cde110e61cc733a74e53413e9c129f71133c",
       "origin": "ai"

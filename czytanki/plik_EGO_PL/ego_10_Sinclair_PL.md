@@ -22,7 +22,7 @@
 | Głuche Zawodzenie     | Wyłączny Sprzęt E.G.O Sinclair   |
 | Gwóźdź Klątwy         | Wyłączny Sprzęt E.G.O Sinclair   |
 | Łzy Skażonej Krwi     | Wyłączny Sprzęt E.G.O Sinclair   |
-| Harmonia              | Wyłączny Sprzęt E.G.O Sinclair   |
+| Harmony               | Wyłączny Sprzęt E.G.O Sinclair   |
 
 ## Karty
 
@@ -482,11 +482,11 @@ Moneta 2: zadaje +1% obrażeń za każde 2% brakującego HP (maks. 40%)
 Moneta 2: [Przy Trafieniu] jeżeli aktualne HP tej jednostki jest poniżej 30% Maks. HP albo [Igła Pogrzebania Kwiatów [埋花針]] wynosi 20, ponownie używa tej Monety (1 raz na Umiejętność)  
 Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawać +20% obrażeń tą Monetą (1 raz na turę)
 
-### Harmonia
+### Harmony
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 
-#### Przebudzenie: Harmonia
+#### Przebudzenie: Harmony
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -537,7 +537,7 @@ Moneta 3: [Przy Trafieniu] Nakłada 1 [Podpalenie]
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 ~ 3 [Rytm] (1 raz na Monetę)
 
-#### Erozja: Harmonia
+#### Erozja: Harmony
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |

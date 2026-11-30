@@ -1123,25 +1123,25 @@
       "origin": "ai"
     },
     "dataList[id=20036].desc": {
-      "pl": "Służy do zakupu różnorodnych nagród w oknie wymiany.\n\n<color=#a16a3b>Odrywki ciała Morskiego Koszmaru, pobrane do badań. Przez złowieszcze, rozlewające się błękitne światło ledwo dochodzi szum spokojnych fal.</color>",
+      "pl": "Służy do zakupu różnorodnych nagród w oknie wymiany.\n\n<color=#a16a3b>Odrywki ciała Sea Terror, pobrane do badań. Przez złowieszcze, rozlewające się błękitne światło ledwo dochodzi szum spokojnych fal.</color>",
       "kr_sha256": "304d49376690146bfe86689846e9555d6e1d05bf8bfa3f24f738c27b239291b2",
       "en_sha256": "79bfdb2fb1f858ea0e641fb528378a2ae3166f8583fbc1d0fe330cfc04ccf64d",
       "origin": "ai"
     },
     "dataList[id=20036].name": {
-      "pl": "Próbka Morskiego Koszmaru",
+      "pl": "Próbka Sea Terror",
       "kr_sha256": "896df209071bceeab6447ee62c6af8ad194a6cedf6cce1d33a04b6ebcec85996",
       "en_sha256": "87aaa8fb54636b3fbac9a96428c02e7a51d98937bdc36c5573ceacaaf8fe4906",
       "origin": "ai"
     },
     "dataList[id=20037].desc": {
-      "pl": "Występuje rzadko; tuż po zdobyciu zamienia się w 20 Próbek Morskiego Koszmaru.\n\n<color=#a16a3b>Okaz Morskiego Koszmaru, pobrany do badań. W dłoni, co rozcięła życie, na które jej właściciel kiedyś patrzył z bojaźnią, nie było zawahania. Głębić niegasnące światło trzeba, by ewoluować. To nieunikniony krok.</color>",
+      "pl": "Występuje rzadko; tuż po zdobyciu zamienia się w 20 Próbek Sea Terror.\n\n<color=#a16a3b>Okaz Sea Terror, pobrany do badań. W dłoni, co rozcięła życie, na które jej właściciel kiedyś patrzył z bojaźnią, nie było zawahania. Głębić niegasnące światło trzeba, by ewoluować. To nieunikniony krok.</color>",
       "kr_sha256": "b8556e30f388ed10b40a8ddf53f4fbb5c8431e9d05ea4828a052b3bea359ad15",
       "en_sha256": "f6e587ed6a0b76248723866172279319ab1dc4ff57e2a84d5e0411393106132e",
       "origin": "ai"
     },
     "dataList[id=20037].name": {
-      "pl": "Świecąca Próbka Morskiego Koszmaru",
+      "pl": "Lśniąca Próbka Sea Terror",
       "kr_sha256": "3feb1627d669d12ed1e6c1f0c1caf8b80f5f071490cec19639ab95f8c7b94609",
       "en_sha256": "3f076d93cf98674f6a7ce11690889d72485a2ec735b265199ac1b7a4efbd628d",
       "origin": "ai"

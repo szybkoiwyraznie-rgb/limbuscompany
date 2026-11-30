@@ -27,6 +27,11 @@ własnych tłumaczeń** ([FEASIBILITY.md](docs/FEASIBILITY.md)).
   `tools/rebuild_store.py --write` (importer z wszystkimi bramkami). Żadnych
   skryptów zapisujących `tlumaczenie/` bezpośrednio — CI
   (`rebuild_store.py --check`) to wykrywa ([WORKFLOW.md](docs/WORKFLOW.md)).
+- **Zasady nazw (właściciel, [`D-14`](docs/DECYZJE.md)):** (a) tłumaczymy
+  **z koreańskiego**, nie z angielskiego; (b) słowo KR będące zapisem
+  fonetycznym słowa obcego (시테러, 시본, 하모니) zostaje w tej obcej formie
+  (Sea Terror, Seaborn, Harmony); (c) słowo KR użyte znaczeniowo tłumaczymy
+  na polski (명흔 → Piętno Morza Otchłani). Formę ustala kolumna KR, nigdy EN.
 - **Tłumacz zewnętrzny** (wyspecjalizowany) ma bezwzględny priorytet w całym
   projekcie i jest wyłącznym autorem przekładu całej fabuły; w pozostałych
   działach jego przekład zawsze zastępuje tymczasowy przekład AI, a AI idzie

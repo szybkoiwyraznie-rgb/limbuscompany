@@ -178,22 +178,22 @@ Moneta 1: [Przy Trafieniu] nakłada 15 [Wyładowanie Prądu] i +7 Licznika [Ład
 |          1 | Żądza  | Slash |         20 |        +10 |      1 |           +0 |    4 |
 
 *Od ulepszenia 1:* [Przed Atakiem] przy najwyższym Rezonansie 3+ Waga Ataku +1  
-[Przy Użyciu] nakłada 1 zwiększenia zadawanych obrażeń i 1 zwiększenia Mocy Umiejętności odpowiadającego Afiniczności tego Rezonansu na (1 + najwyższy Rezonans) sojuszników  
-- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego tej Afiniczności  
+[Przy Użyciu] nakłada 1 zwiększenia zadawanych obrażeń i 1 zwiększenia Mocy Umiejętności odpowiadającego Atrybucie tego Rezonansu na (1 + najwyższy Rezonans) sojuszników  
+- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego temu Atrybutowi  
 Moneta 1: [Koniec Ataku] leczy 1 sojusznika z najniższym aktualnym procentem HP o 15% jego Maks. HP  
 - leczy (najwyższy Rezonans - 2) dodatkowych sojuszników (maks. 3)
 
 *Od ulepszenia 3:* [Przed Atakiem] zyskuje (najwyższy Rezonans - 2) Wagi Ataku (maks. 2)  
-[Przy Użyciu] nakłada 1 zwiększenia zadawanych obrażeń i 1 zwiększenia Mocy Umiejętności odpowiadającego Afiniczności tego Rezonansu na (2 + najwyższy Rezonans) sojuszników  
-- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego tej Afiniczności  
-- przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 zwiększenia Mocy Umiejętności odpowiadającego tej Afiniczności  
+[Przy Użyciu] nakłada 1 zwiększenia zadawanych obrażeń i 1 zwiększenia Mocy Umiejętności odpowiadającego Atrybucie tego Rezonansu na (2 + najwyższy Rezonans) sojuszników  
+- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego temu Atrybutowi  
+- przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 zwiększenia Mocy Umiejętności odpowiadającego temu Atrybutowi  
 Moneta 1: [Koniec Ataku] leczy 2 sojuszników z najniższym aktualnym procentem HP o 18% ich Maks. HP  
 - leczy (najwyższy Rezonans - 2) dodatkowych sojuszników (maks. 3)
 
 *Od ulepszenia 4:* [Przed Atakiem] zyskuje (najwyższy Rezonans - 2) Wagi Ataku (maks. 3)  
-[Przy Użyciu] nakłada 1 zwiększenia zadawanych obrażeń i 1 zwiększenia Mocy Umiejętności odpowiadającego Afiniczności tego Rezonansu na (4 + najwyższy Rezonans) sojuszników  
-- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego tej Afiniczności  
-- przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 zwiększenia Mocy Umiejętności odpowiadającego tej Afiniczności  
+[Przy Użyciu] nakłada 1 zwiększenia zadawanych obrażeń i 1 zwiększenia Mocy Umiejętności odpowiadającego Atrybucie tego Rezonansu na (4 + najwyższy Rezonans) sojuszników  
+- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego temu Atrybutowi  
+- przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 zwiększenia Mocy Umiejętności odpowiadającego temu Atrybutowi  
 - przy odpowiednim Rezonansie Absolutnym 6+ nakłada te same efekty następnej tury  
 Moneta 1: [Koniec Ataku] leczy 4 sojuszników z najniższym aktualnym procentem HP o 22% ich Maks. HP  
 - leczy (najwyższy Rezonans - 2) dodatkowych sojuszników (maks. 3)
@@ -209,23 +209,23 @@ Atakuje losowy cel
 [Przed Atakiem] przy najwyższym Rezonansie 3+ Waga Ataku +1  
 Moneta 1: [Przy Trafieniu] nakłada 1 [Spadek Obrażeń]. następnej tury nakłada 2 [Spętanie].  
 Moneta 1: [Przy Trafieniu] nakłada 1 Kruchości i 1 Redukcji Mocy odpowiadającej Grzechowi z najwyższym Rezonansem  
-- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 Kruchości odpowiadającej tej Afiniczności
+- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 Kruchości odpowiadającej temu Atrybutowi
 
 *Od ulepszenia 3:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przed Atakiem] zyskuje (najwyższy Rezonans - 2) Wagi Ataku (maks. 2)  
 Moneta 1: [Przy Trafieniu] nakłada 1 [Spadek Obrażeń]. następnej tury nakłada 2 [Spętanie]  
 Moneta 1: [Przy Trafieniu] nakłada 1 Kruchości i 1 Redukcji Mocy odpowiadającej Grzechowi z najwyższym Rezonansem  
-- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 Kruchości odpowiadającej tej Afiniczności  
-- przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 Redukcji Mocy odpowiadającej tej Afiniczności
+- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 Kruchości odpowiadającej temu Atrybutowi  
+- przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 Redukcji Mocy odpowiadającej temu Atrybutowi
 
 *Od ulepszenia 4:* [Bez Rozróżnienia]  
 Atakuje losowy cel  
 [Przed Atakiem] zyskuje (najwyższy Rezonans - 2) Wagi Ataku (maks. 3)  
 Moneta 1: [Przy Trafieniu] nakłada 1 [Spadek Obrażeń]. następnej tury nakłada 2 [Spętanie]  
 Moneta 1: [Przy Trafieniu] nakłada 1 Kruchości i 1 Redukcji Mocy odpowiadającej Grzechowi z najwyższą liczbą Rezonansu  
-- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 Kruchości odpowiadającej tej Afiniczności  
-- przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 Redukcji Mocy odpowiadającej tej Afiniczności  
+- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 Kruchości odpowiadającej temu Atrybutowi  
+- przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 Redukcji Mocy odpowiadającej temu Atrybutowi  
 - przy odpowiednim Rezonansie Absolutnym 6+ nakłada te same efekty następnej tury
 
 ### Minione Dni
@@ -381,7 +381,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 5 [Wstrząs]
 Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
 Moneta 2: [Przy Trafieniu] leczy własne brakujące HP o (3 + najwyższy Rezonans)% (maks. 30% na Umiejętność)  
 Moneta 2: [Przy Trafieniu] nakłada 4 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku] i 1 Kruchości odpowiadającej Afiniczności z najwyższym Rezonansem
+Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku] i 1 Kruchości odpowiadającej Atrybutowi z najwyższym Rezonansem
 
 #### Erozja: Świąteczny Koszmar
 
@@ -418,7 +418,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 5 [Wstrząs]
 Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1  
 Moneta 2: [Przy Trafieniu] leczy własne brakujące HP o (3 + najwyższy Rezonans)% (maks. 30% na Umiejętność)  
 Moneta 2: [Przy Trafieniu] nakłada 4 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku] i 2 Kruchości odpowiadającej Afiniczności z najwyższym Rezonansem
+Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku] i 2 Kruchości odpowiadającej Atrybutowi z najwyższym Rezonansem
 
 ### Nieolśniewająca Chwała
 

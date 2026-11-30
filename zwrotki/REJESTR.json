@@ -149,6 +149,14 @@
     "zwrotki/ai/K10_angielskie_nazwy_w_tekstach"
    ],
    "opis": "Korekta (E-097): Mżawka → Ślepy Deszcz (Enemies 8043, glosariusz Tłumacza 여우비) oraz angielskie nazwy własne pozostawione w tekstach AI (AbEvents, AbEventsResultLog, ActionEvents, Passives, Skills, BattleKeywords/Bufs, AbDlg, BattleAnnouncer, StoryTheater) w odmienionych formach: Ród Ostrza, Klan Kurokumo, Motyl Splątanych Żywotów, Ćma Szkarłatnego Płomienia, Morski Koszmar, Zniekształcony Hohenheim i jego pasywki, Peccatula Zazdrości, Wstrząsowa Stonoga, Fabryka Ulepszeń w Ruchu, Umiejętność ataku o Afiniczności, Gitara Harmonia, Bolus Mao, Zgniot Złych. 203 adresy. Tabela paczki_ai/K10_angielskie_nazwy_w_tekstach.tsv, tools/korekta_ai.py podmiany (czyta wyłącznie wpisy origin: ai — teksty Tłumacza nietknięte). Wpisy zostają origin: ai."
+  },
+  {
+   "id": "K11",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K11_zasady_kr_nazwy"
+   ],
+   "opis": "Korekta (E-098) według zasad Właściciela: (a) tłumaczymy z KR, nie z EN; (b) KR fonetyczny zapis obcego słowa → obca forma; (c) KR znaczeniowy → polski. Poprawia formy K10 i starsze formy AI: 시테러 = Sea Terror (zamiast Morski Koszmar), 시본 = Seaborn, 하모니 = Harmony, 하모니 기타 = Gitara Harmony, 하모닉스 = Harmonics; 명흔 = Piętno Morza Otchłani, 고요함(대침묵) = Wielka Cisza, 조력자 = Pomocnik (+ nazwy modułów z KR), 성도의 손 = Dłoń Świętego, 심상 던전 = Loch Umysłu, 거울 던전 = Lochy Lustra, 공방 = Warsztat, 겁화 = Ogień Kalpy, 파사 = Odparcie Zła, 무상 = Nietrwałość, 발도 자세 = Postawa Dobycia, 발도술 = Sztuka Dobycia, 공간참 = Cięcie Przestrzeni, 아비규환 = Piekło na Ziemi, 나생접::나비/고치 = ::Motyl/::Kokon, 속성 = Atrybut (zamiast Afiniczność), wrogowie Pielgrzymki po polsku w opisach. 262 adresy. Tabela paczki_ai/K11_zasady_kr_nazwy.tsv, tools/korekta_ai.py podmiany (czyta wyłącznie wpisy origin: ai — teksty Tłumacza nietknięte). Wpisy zostają origin: ai."
   }
  ]
 }

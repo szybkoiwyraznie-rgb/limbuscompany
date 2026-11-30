@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=ExternalUpgradeModule].name": {
-      "pl": "Little Handy - Moduł Zewnętrznych Ulepszeń",
+      "pl": "Pomocnik - Zewnętrzne Urządzenie Wzmacniające",
       "kr_sha256": "db73524e94979db341a9f04e9504dca1376d83b04702bdc54cb9a3b28bca2026",
       "en_sha256": "1d8941853119350cd390f5ad925cd25ef8e07b5758aaec8619fcd9cac67b5e26",
       "origin": "ai"
@@ -199,19 +199,19 @@
       "origin": "ai"
     },
     "dataList[id=HousekeepingAssistantModule].desc": {
-      "pl": "- Przy aktywacji Ręki Świętego aktywuje się ponownie raz w następnej turze\n- Na początku tury zyskuje Wzrost Poziomu Ataku i Wzrost Poziomu Obrony równy liczbie usunięć Piętna Głębin przez Rękę Świętego w tej walce (każdy maks. 4)",
+      "pl": "- Przy aktywacji Dłoni Świętego aktywuje się ponownie raz w następnej turze\n- Na początku tury zyskuje Wzrost Poziomu Ataku i Wzrost Poziomu Obrony równy liczbie usunięć Piętna Morza Otchłani przez Dłoń Świętego w tej walce (każdy maks. 4)",
       "kr_sha256": "8ac041418a8a07ea5430ca91bd2764a3ebe19b5e84d7a7e49bc0154bed2c0cda",
       "en_sha256": "324fe830a14696b78c1df259182fbfa6bae8025647e226171433714557b8e25e",
       "origin": "ai"
     },
     "dataList[id=HousekeepingAssistantModule].name": {
-      "pl": "Little Handy - Moduł Pomocy Gospodarczej",
+      "pl": "Pomocnik - Moduł Pomocy Domowej",
       "kr_sha256": "b8e241972537fd61c8840efa0578bbfb8f1cd4ce5d1b75a90eac5203e4d24319",
       "en_sha256": "0d56e6194efb62b9a4dd9f1e8882ddb3a5f24a1264bc9f7630d3f70cfee5a8f3",
       "origin": "ai"
     },
     "dataList[id=HousekeepingAssistantModule].summary": {
-      "pl": "Przy aktywacji Ręki Świętego aktywuje się ponownie raz w następnej turze\nZyskuje Wzrost Poziomu Ataku i Wzrost Poziomu Obrony równy liczbie usunięć Piętna Głębin",
+      "pl": "Przy aktywacji Dłoni Świętego aktywuje się ponownie raz w następnej turze\nZyskuje Wzrost Poziomu Ataku i Wzrost Poziomu Obrony równy liczbie usunięć Piętna Morza Otchłani",
       "kr_sha256": "1b90bc089f920bbb163f216889da10252900e46fca61efa5af18270225f1c938",
       "en_sha256": "3e122a659ae0c39cfcde9f28fdc83fc15ab4b6534d0ad74131f52ab441da0732",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=IncrementalMotionFirmware].name": {
-      "pl": "Little Handy - Firmware Przyrostowego Ruchu",
+      "pl": "Pomocnik - Firmware Zwiększania Ruchu",
       "kr_sha256": "3f514e1535b6059634d442b5051e8d4e426bdfc56ba379cfffd2af9ff695e05e",
       "en_sha256": "283aec35c1c02a07fbf890e95102e78f15d0958096fd3b52fb146907a225f74a",
       "origin": "ai"
@@ -253,19 +253,19 @@
       "origin": "ai"
     },
     "dataList[id=MiniDecontaminationKit].desc": {
-      "pl": "- Piętno Głębin nie zadaje już sojusznikom obrażeń ani nie nakłada Uszkodzeń Nerwów",
+      "pl": "- Piętno Morza Otchłani nie zadaje już sojusznikom obrażeń ani nie nakłada Uszkodzeń Nerwów",
       "kr_sha256": "7ddc0d0ebb325e521d3093f546a23aea4edb0a9848258b1bccb4621aba8d26e5",
       "en_sha256": "8a7e36d9e2188d2d9663c8a71ae3416130c5bae22122ef07a7faa6d897ae24ed",
       "origin": "ai"
     },
     "dataList[id=MiniDecontaminationKit].name": {
-      "pl": "Little Handy - Mini Zestaw Odkażający",
+      "pl": "Pomocnik - Zestaw do Usuwania Plam",
       "kr_sha256": "8841fe2d1b771d8d73962831310ec11d81e7a279c40d3ebbd43a7d78d175fe6a",
       "en_sha256": "a631b3058a05179c5cca9dcda6a29da5e27a9e3847cfc0b5b991ae6a1e982f17",
       "origin": "ai"
     },
     "dataList[id=MiniDecontaminationKit].summary": {
-      "pl": "Piętno Głębin nie zadaje już sojusznikom obrażeń ani nie nakłada Uszkodzeń Nerwów",
+      "pl": "Piętno Morza Otchłani nie zadaje już sojusznikom obrażeń ani nie nakłada Uszkodzeń Nerwów",
       "kr_sha256": "8c245e276f9fcc0598eb30272b842595ea0056f73fcb1ae6044efdb22ca9ae78",
       "en_sha256": "696d5a56d381cf1702a2692da88fb4b2bbe1f72a2cfcf470d735e48d34da4a04",
       "origin": "ai"
@@ -289,37 +289,37 @@
       "origin": "ai"
     },
     "dataList[id=NetherseaBrandUnit].desc": {
-      "pl": "- Grzesznicy na Piętnie Głębin na koniec tury otrzymują obrażenia stałe równe 5% HP i zyskują 3 Uszkodzenia Nerwów\n- Morskie Koszmary na Piętnie Głębin znacznie zwiększają nakładane na Grzeszników Uszkodzenia Nerwów\n- Z każdą turą wpływy Piętna Głębin rozszerzają się na Grzeszników\n· 1. stopień: terytorium Morskich Koszmarów\n· 2. stopień: 2 Grzeszników z przodu\n· 3. stopień: 5 Grzeszników z przodu\n· 4. stopień: wszyscy Grzesznicy",
+      "pl": "- Grzesznicy na Piętnie Morza Otchłani na koniec tury otrzymują obrażenia stałe równe 5% HP i zyskują 3 Uszkodzenia Nerwów\n- Sea Terrory na Piętnie Morza Otchłani znacznie zwiększają nakładane na Grzeszników Uszkodzenia Nerwów\n- Z każdą turą wpływy Piętna Morza Otchłani rozszerzają się na Grzeszników\n· 1. stopień: terytorium Sea Terrorów\n· 2. stopień: 2 Grzeszników z przodu\n· 3. stopień: 5 Grzeszników z przodu\n· 4. stopień: wszyscy Grzesznicy",
       "kr_sha256": "b025919e26908a0412da1e82e37bc288629917ebf09417aedbdf8ce352c37b7e",
       "en_sha256": "903d914d0399d0bc105831a9b42759ff32b7a703fffa27df8a060cf6f56e6642",
       "origin": "ai"
     },
     "dataList[id=NetherseaBrandUnit].name": {
-      "pl": "Piętno Głębin",
+      "pl": "Piętno Morza Otchłani",
       "kr_sha256": "6292d870e169a2e9d6e91d2a365fea59a72b2018b75c1e5455ee6a6dc4f68888",
       "en_sha256": "9f2c8598313e6abfb13dda6d681f4033266c4a5080df6a78481fb13ced44b07c",
       "origin": "ai"
     },
     "dataList[id=NetherseaBrandUnit].summary": {
-      "pl": "Sojusznicy na Piętnie Głębin otrzymują obrażenia stałe i zyskują Uszkodzenia Nerwów.\nWrogowie na Piętnie Głębin znacznie zwiększają nakładane na sojuszników Uszkodzenia Nerwów",
+      "pl": "Sojusznicy na Piętnie Morza Otchłani otrzymują obrażenia stałe i zyskują Uszkodzenia Nerwów.\nWrogowie na Piętnie Morza Otchłani znacznie zwiększają nakładane na sojuszników Uszkodzenia Nerwów",
       "kr_sha256": "d9f710273af716aaaddca8baba6ace602bb59ee361ea8b4330f8cdd609a40399",
       "en_sha256": "167b1009f62ef12884d7fa16f19f156d9fbe7a248ecf2efe4fc23b037e9eb6e1",
       "origin": "ai"
     },
     "dataList[id=NetherseaBrand].desc": {
-      "pl": "Z każdą turą wpływy Piętna Głębin rozszerzają się na Grzeszników.\n- 1. stopień: terytorium Morskich Koszmarów\n- 2. stopień: 2 Grzeszników z przodu\n- 3. stopień: 5 Grzeszników z przodu\n- 4. stopień: wszyscy Grzesznicy",
+      "pl": "Z każdą turą wpływy Piętna Morza Otchłani rozszerzają się na Grzeszników.\n- 1. stopień: terytorium Sea Terrorów\n- 2. stopień: 2 Grzeszników z przodu\n- 3. stopień: 5 Grzeszników z przodu\n- 4. stopień: wszyscy Grzesznicy",
       "kr_sha256": "faa986596e433213c03ec93435f25452e08608257e739bbd4c141cdb30ad5c8d",
       "en_sha256": "a50fff8fd228978a0b2defbad61904a30a3fe1256b28ec1eaa87d05d7ec12fad",
       "origin": "ai"
     },
     "dataList[id=NetherseaBrand].name": {
-      "pl": "Piętno Głębin",
+      "pl": "Piętno Morza Otchłani",
       "kr_sha256": "6292d870e169a2e9d6e91d2a365fea59a72b2018b75c1e5455ee6a6dc4f68888",
       "en_sha256": "9f2c8598313e6abfb13dda6d681f4033266c4a5080df6a78481fb13ced44b07c",
       "origin": "ai"
     },
     "dataList[id=NetherseaBrand].summary": {
-      "pl": "Piętno Głębin rozszerza się z każdą turą",
+      "pl": "Piętno Morza Otchłani rozszerza się z każdą turą",
       "kr_sha256": "b5de9ff4e05b838101ef8ae2b8f80e6a9a7173e5d66a623f481689d6bf6a477c",
       "en_sha256": "0cff40384e723fb1a58b4db1eeffed65427b01b69c514e6f8024680fa91c15b6",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=SeaTerrorCell].name": {
-      "pl": "Asymilacja Morskiego Koszmaru",
+      "pl": "Asymilacja Sea Terror",
       "kr_sha256": "634b1c43e6d90450c2f92e818f6ace4dbac56242d6c7a50b60312e12595114c9",
       "en_sha256": "58a3b6d3caa24812352a155d6ff6938f997ad60afc73a3c326c2a3a84d55aaa4",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=WildernessSurvivalModule].name": {
-      "pl": "Little Handy - Moduł Przetrwania w Terenie",
+      "pl": "Pomocnik - Jednostka Przetrwania w Terenie",
       "kr_sha256": "679a376ecb542339c50ede51dff83f1dceaa48e7a9949109942c4444ba243258",
       "en_sha256": "de9641c810611f58220c175ec3672aaf13b14cdedc28ee56cac58895c69bf2dd",
       "origin": "ai"

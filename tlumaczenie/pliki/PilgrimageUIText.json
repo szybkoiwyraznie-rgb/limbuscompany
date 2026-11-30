@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=pilgrimage_bonusUI_Desc].content": {
-      "pl": "W okresie wydarzenia, mając w składzie wskazane E.G.O, zwiększasz zdobywanie <color=#acb2ff>[Próbek Morskiego Koszmaru]</color>.\nSuma wzrostu zdobyczy może osiągnąć maksymalnie <color=#acb2ff>120%</color>.",
+      "pl": "W okresie wydarzenia, mając w składzie wskazane E.G.O, zwiększasz zdobywanie <color=#acb2ff>[Próbek Sea Terror]</color>.\nSuma wzrostu zdobyczy może osiągnąć maksymalnie <color=#acb2ff>120%</color>.",
       "kr_sha256": "34539f8ba00f5e61a056a2a9de48bbe3b210c7ce4e4c4785e33e8cf34f8fdf1f",
       "en_sha256": "a5abf9179e7abd4ab346eb030e79e46238144f6f53fee4ca03dcb91648a7cb91",
       "origin": "ai"
@@ -31,13 +31,13 @@
       "origin": "ai"
     },
     "dataList[id=pilgrimage_reward_popup_desc].content": {
-      "pl": "Zdobądź <color=#acb2ff>[Próbkę Morskiego Koszmaru]</color> przez:\npierwsze ukończenia etapów i lochów wydarzenia,\netapów Głównej Opowieści oraz Lochy Lustra.\n\nW oknie <color=#acb2ff>[Wymiany nagród]</color> możesz kupić różne nagrody\nza zebrane <color=#acb2ff>[Próbki Morskiego Koszmaru]</color>.",
+      "pl": "Zdobądź <color=#acb2ff>[Próbkę Sea Terror]</color> przez:\npierwsze ukończenia etapów i lochów wydarzenia,\netapów Głównej Opowieści oraz Lochy Lustra.\n\nW oknie <color=#acb2ff>[Wymiany nagród]</color> możesz kupić różne nagrody\nza zebrane <color=#acb2ff>[Próbki Sea Terror]</color>.",
       "kr_sha256": "c9d28c2fa42ffc854d899189a45c3106a3558afd6b600bcce06723911c0ae28e",
       "en_sha256": "2f09c63338c7e47f0f08af9cd0bd70a4b04f65ea4b022dc30ac3a6f44bc09ca3",
       "origin": "ai"
     },
     "dataList[id=pilgrimage_rewardpage_desc].content": {
-      "pl": "Ukończoną każdą etap wydarzenia, zdobywasz <color=#acb2ff>[Próbkę Morskiego Koszmaru]</color>. Zdobędziesz ją także za pierwsze ukończenia etapów Głównej Opowieści albo Lochy Lustra.\n\nUkończywszy etapy wydarzenia lub Głównej Opowieści albo Lochy Lustra, z pewnym prawdopodobieństwem zdobędziesz <color=#acb2ff>[Lśniącą Próbkę Morskiego Koszmaru]</color>, która od razu zamienia się na 20 <color=#acb2ff>[Próbek Morskiego Koszmaru]</color>.\n\nW oknie <color=#acb2ff>[Wymiany nagród]</color> możesz kupić różne nagrody za zebrane <color=#acb2ff>[Próbki Morskiego Koszmaru]</color>.",
+      "pl": "Ukończoną każdą etap wydarzenia, zdobywasz <color=#acb2ff>[Próbkę Sea Terror]</color>. Zdobędziesz ją także za pierwsze ukończenia etapów Głównej Opowieści albo Lochy Lustra.\n\nUkończywszy etapy wydarzenia lub Głównej Opowieści albo Lochy Lustra, z pewnym prawdopodobieństwem zdobędziesz <color=#acb2ff>[Lśniącą Próbkę Sea Terror]</color>, która od razu zamienia się na 20 <color=#acb2ff>[Próbek Sea Terror]</color>.\n\nW oknie <color=#acb2ff>[Wymiany nagród]</color> możesz kupić różne nagrody za zebrane <color=#acb2ff>[Próbki Sea Terror]</color>.",
       "kr_sha256": "5aaf1c2df0cccbbe6152ed43a5f0de64dc49bbf1919c4be3db56614727ca17b8",
       "en_sha256": "9541263ac7fd12d4d1dfd86940bd4dfd86257c7cc84811c9db6b1cf85a0697da",
       "origin": "ai"

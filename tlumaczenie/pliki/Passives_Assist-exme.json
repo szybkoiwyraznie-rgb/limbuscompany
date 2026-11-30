@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=40003901].desc": {
-      "pl": "Początek etapu: zyskuje 1 [DimensionalBagEzraA]\n\nJeżeli ta jednostka użyła aktualnej broni warsztatowej co najmniej 1 raz, w następnej turze wymienia broń warsztatową\n\nLista broni warsztatowej:\n- Allas Workshop Gloves\n- Nester Workshop Hammer\n- Screw Atelier Drill Hammer\n- Namir Workshop Gauntlets\n- YuRia Atelier Axe",
+      "pl": "Początek etapu: zyskuje 1 [DimensionalBagEzraA]\n\nJeżeli ta jednostka użyła aktualnej broni warsztatowej co najmniej 1 raz, w następnej turze wymienia broń warsztatową\n\nLista broni warsztatowej:\n- Rękawice Warsztatu Allas\n- Młot Warsztatu Nester\n- Młot Wiertniczy z Atelier Screw\n- Rękawice Bojowe Warsztatu Namir\n- Topór Warsztatu YuRia",
       "kr_sha256": "92048193b2ab623d8b2770d6665bb4cc54b7c21c3c72259860f828f009b7efba",
       "en_sha256": "f9dcc5e63c38e7584002dcaa8919ee92c516d9edad88f7c6f845eb16ae81e131",
       "origin": "ai"

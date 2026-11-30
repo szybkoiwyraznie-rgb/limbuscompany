@@ -252,6 +252,25 @@ dotąd tylko w `local/fala4/RESUME.md`) oraz napraw z audytu E-085:
 - Prywatne identyfikatory plików Dysku nie trafiają do repozytorium (test
   dokumentacji); wydania opisuje nazwa pliku, rozmiar i SHA-256.
 
+### D-14 · 2026-11-30 · Nazwy w przekładzie AI ustalane z koreańskiego (zasady a/b/c)
+
+Polecenie właściciela po E-097 („Proste i jednoznaczne”):
+
+- **(a)** tłumaczymy **z koreańskiego**, nie z angielskiego — EN służy tylko
+  do kontroli znaczenia;
+- **(b)** jeżeli słowo KR jest zapisem fonetycznym słowa angielskiego lub z
+  innego języka, zostawiamy tę obcą formę (시테러 → Sea Terror, 시본 →
+  Seaborn, 하모니 → Harmony, 헬스 치킨 → Hell’s Chicken, 쿠모기리 → Kumogiri);
+  zwykłe zapożyczenia pospolite tłumaczymy jak Tłumacz (던전 → loch, 유닛 →
+  jednostka, 기타 → gitara);
+- **(c)** jeżeli słowo KR jest użyte znaczeniowo, tłumaczymy je na polski
+  (명흔 → Piętno Morza Otchłani, 고요함 → Wielka Cisza, 조력자 → Pomocnik,
+  겁화 → Ogień Kalpy, 발도 자세 → Postawa Dobycia, 아비규환 → Piekło na Ziemi).
+- **속성 = Atrybut** (wybór właściciela; zastępuje kalkę „Afiniczność”).
+- Kanon Tłumacza nadal ma pierwszeństwo; korekty dotyczą wyłącznie wpisów
+  `origin: ai` i zostają `origin: ai`. Wykonanie: zwrotka `K11` (E-098),
+  tabela form w `paczki_ai/SLOWNIK_TERMINOW.md`.
+
 ## Otwarte (decyduje właściciel; agent przygotowuje opcje)
 
 Wszystkie `O-01` … `O-07` rozstrzygnięte. Otwarta jest jedna sprawa

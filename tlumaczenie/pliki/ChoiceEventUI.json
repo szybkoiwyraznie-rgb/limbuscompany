@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=all_attribute].content": {
-      "pl": "Wszystkie Afiniczności",
+      "pl": "Wszystkie Atrybuty",
       "kr_sha256": "48628547012bfac2e1c7e2c5715e86c127c3c6bb27651565a9bcc33bcaa22371",
       "en_sha256": "2fd2156ff0c3a155bb3a74e4c4f3ba4e883d9edd50449ff0e3a78e192063ff8d",
       "origin": "ai"

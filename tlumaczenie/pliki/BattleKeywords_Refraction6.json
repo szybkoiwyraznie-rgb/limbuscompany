@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=HeatedWingScalesExplain].desc": {
-      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątany Żywot - Regres' Motyla Splątanych Żywotów::Poczwarki",
+      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątany Żywot - Regres' Motyla Splątanych Żywotów::Kokonu",
       "kr_sha256": "100a2c7e8577236c49c688aa660c51d696d0e2f991d7a006805ca4c37c993328",
       "en_sha256": "fa98a4c88f6c3cd7b0cfedd3735aa1730b76b7e1df55be4eea06ace08867e385",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=HeatedWingScales].desc": {
-      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z 'Splątany Żywot - Regres' Motyla Splątanych Żywotów::Poczwarki",
+      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z 'Splątany Żywot - Regres' Motyla Splątanych Żywotów::Kokonu",
       "kr_sha256": "c87292fe9e980515ed383323a9d01a11d4ab903bbaa72735bbcb13ef43e1cc3a",
       "en_sha256": "fa98a4c88f6c3cd7b0cfedd3735aa1730b76b7e1df55be4eea06ace08867e385",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=RustedWingScalesExplain].desc": {
-      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątany Żywot - Nadejście' Motyla Splątanych Żywotów::Poczwarki",
+      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątany Żywot - Nadejście' Motyla Splątanych Żywotów::Kokonu",
       "kr_sha256": "0c513d58cf6a10f911f842134a258c398180f4d4ec38ac557ce6efec803741b1",
       "en_sha256": "b4fa917605407e401aedef5a282eeac2454314d021d4b7ffc15f9b32eb964825",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=RustedWingScales].desc": {
-      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątany Żywot - Nadejście' Motyla Splątanych Żywotów::Poczwarki",
+      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątany Żywot - Nadejście' Motyla Splątanych Żywotów::Kokonu",
       "kr_sha256": "0c513d58cf6a10f911f842134a258c398180f4d4ec38ac557ce6efec803741b1",
       "en_sha256": "b4fa917605407e401aedef5a282eeac2454314d021d4b7ffc15f9b32eb964825",
       "origin": "ai"
@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[id=TransparentWingScalesExplain].desc": {
-      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątany Żywot - Manifestacja' Motyla Splątanych Żywotów::Poczwarki",
+      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątany Żywot - Manifestacja' Motyla Splątanych Żywotów::Kokonu",
       "kr_sha256": "f796ad436f0bbafe218d22ebe5f097f28516480eb77fd64d7e4b7d10f08bc585",
       "en_sha256": "986ff86ad3a55f5e53b782d0b21de4590afe0926925cac70f14c24a975e0a0ab",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=TransparentWingScales].desc": {
-      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z 'Splątany Żywot - Manifestacja' Motyla Splątanych Żywotów::Poczwarki",
+      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z 'Splątany Żywot - Manifestacja' Motyla Splątanych Żywotów::Kokonu",
       "kr_sha256": "bb8c4e459b49e8ad138d05aa55857d0226bf0a1d35a6fe7f05f8407323085961",
       "en_sha256": "986ff86ad3a55f5e53b782d0b21de4590afe0926925cac70f14c24a975e0a0ab",
       "origin": "ai"

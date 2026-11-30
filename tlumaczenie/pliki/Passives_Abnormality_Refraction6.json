@@ -499,7 +499,7 @@
       "origin": "ai"
     },
     "dataList[id=9567010].desc": {
-      "pl": "gdy aktywny jest [StackPastActivate], zyskuje następujące efekty:\n- za każdym razem gdy otrzymuje trafienie od Grzesznika, nakłada na atakującego Grzesznika 1 [Combustion] i zwiększa Licznik [Combustion] o 1\n- Umiejętność „Kalpāgni\" zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu zadaje (Stos [StackPastActivate]/2) obrażeń Poczytalności (zaokrąglone w dół)\"\n- na początku tury nakłada 5 [TakeHpHealReduce] i 3 [CrimsonTakeDamageUp] na wszystkich Grzeszników z sumą (Moc [Combustion] + Licznik [Combustion]) 10 lub wyższą",
+      "pl": "gdy aktywny jest [StackPastActivate], zyskuje następujące efekty:\n- za każdym razem gdy otrzymuje trafienie od Grzesznika, nakłada na atakującego Grzesznika 1 [Combustion] i zwiększa Licznik [Combustion] o 1\n- Umiejętność „Ogień Kalpy” zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu zadaje (Stos [StackPastActivate]/2) obrażeń Poczytalności (zaokrąglone w dół)\"\n- na początku tury nakłada 5 [TakeHpHealReduce] i 3 [CrimsonTakeDamageUp] na wszystkich Grzeszników z sumą (Moc [Combustion] + Licznik [Combustion]) 10 lub wyższą",
       "kr_sha256": "08c26114037a5cd08163bb3228d5cb19998913225e1b1cf5e21350ed56716127",
       "en_sha256": "0f5c25828abbc4da9d54977baa5165c8c8b3a1b2567dc406b5b2f9b5fa324188",
       "origin": "ai"
@@ -511,7 +511,7 @@
       "origin": "ai"
     },
     "dataList[id=9567011].desc": {
-      "pl": "gdy aktywny jest [StackPastActivate], zyskuje następujące efekty:\n<mark=#000000AA>- <color=#ff9000><s></color>za każdym razem gdy otrzymuje trafienie od Grzesznika, nakłada na atakującego\nGrzesznika 1 [Combustion] i zwiększa Licznik [Combustion] o 1<color=#ff0000></s></color></mark>\n- Umiejętność „Kalpāgni\" zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu zadaje (Stos [StackPastActivate]/2) obrażeń Poczytalności (zaokrąglone w dół)\"\n- na początku tury nakłada 5 [TakeHpHealReduce] i 3 [CrimsonTakeDamageUp] na wszystkich Grzeszników z sumą (Moc [Combustion] + Licznik [Combustion]) 10 lub wyższą",
+      "pl": "gdy aktywny jest [StackPastActivate], zyskuje następujące efekty:\n<mark=#000000AA>- <color=#ff9000><s></color>za każdym razem gdy otrzymuje trafienie od Grzesznika, nakłada na atakującego\nGrzesznika 1 [Combustion] i zwiększa Licznik [Combustion] o 1<color=#ff0000></s></color></mark>\n- Umiejętność „Ogień Kalpy” zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu zadaje (Stos [StackPastActivate]/2) obrażeń Poczytalności (zaokrąglone w dół)\"\n- na początku tury nakłada 5 [TakeHpHealReduce] i 3 [CrimsonTakeDamageUp] na wszystkich Grzeszników z sumą (Moc [Combustion] + Licznik [Combustion]) 10 lub wyższą",
       "kr_sha256": "6f371a84be70e1613d3e3360aa47474c8a4673fdbd7b1de23ad97c6bdf954802",
       "en_sha256": "6cc0782d70668c1539ae5bdb4893bee7e4f8d6614a9cfd9702966d4496026034",
       "origin": "ai"
@@ -523,7 +523,7 @@
       "origin": "ai"
     },
     "dataList[id=9567012].desc": {
-      "pl": "gdy aktywny jest [StackPastActivate], zyskuje następujące efekty:\n- za każdym razem gdy otrzymuje trafienie od Grzesznika, nakłada na atakującego Grzesznika 1 [Combustion] i zwiększa Licznik [Combustion] o 1\n<mark=#000000AA>- <color=#ff9000><s></color>Umiejętność „Kalpāgni\" zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu zadaje (Stos\n[StackPastActivate]/2) obrażeń Poczytalności (zaokrąglone w dół)\"<color=#ff0000></s></color></mark>\n- na początku tury nakłada 5 [TakeHpHealReduce] i 3 [CrimsonTakeDamageUp] na wszystkich Grzeszników z sumą (Moc [Combustion] + Licznik [Combustion]) 10 lub wyższą",
+      "pl": "gdy aktywny jest [StackPastActivate], zyskuje następujące efekty:\n- za każdym razem gdy otrzymuje trafienie od Grzesznika, nakłada na atakującego Grzesznika 1 [Combustion] i zwiększa Licznik [Combustion] o 1\n<mark=#000000AA>- <color=#ff9000><s></color>Umiejętność „Ogień Kalpy” zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu zadaje (Stos\n[StackPastActivate]/2) obrażeń Poczytalności (zaokrąglone w dół)\"<color=#ff0000></s></color></mark>\n- na początku tury nakłada 5 [TakeHpHealReduce] i 3 [CrimsonTakeDamageUp] na wszystkich Grzeszników z sumą (Moc [Combustion] + Licznik [Combustion]) 10 lub wyższą",
       "kr_sha256": "574d0ae5b184267bea2125d89068a05d315557a45434d9137489389f68f6a93a",
       "en_sha256": "b8482c8fb45610cb4c549bbbad441e94921606be5723960d207f46b1fd52f440",
       "origin": "ai"
@@ -535,7 +535,7 @@
       "origin": "ai"
     },
     "dataList[id=9567013].desc": {
-      "pl": "gdy aktywny jest [StackPastActivate], zyskuje następujące efekty:\n- za każdym razem gdy otrzymuje trafienie od Grzesznika, nakłada na atakującego Grzesznika 1 [Combustion] i zwiększa Licznik [Combustion] o 1\n- Umiejętność „Kalpāgni\" zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu zadaje (Stos [StackPastActivate]/2) obrażeń Poczytalności (zaokrąglone w dół)\"\n<mark=#000000AA>- <color=#ff9000><s></color>na początku tury nakłada 5 [TakeHpHealReduce] i 3 [CrimsonTakeDamageUp] na wszystkich Grzeszników z sumą (Moc [Combustion] + Licznik\n[Combustion]) 10 lub wyższą<color=#ff0000></s></color></mark>",
+      "pl": "gdy aktywny jest [StackPastActivate], zyskuje następujące efekty:\n- za każdym razem gdy otrzymuje trafienie od Grzesznika, nakłada na atakującego Grzesznika 1 [Combustion] i zwiększa Licznik [Combustion] o 1\n- Umiejętność „Ogień Kalpy” zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu zadaje (Stos [StackPastActivate]/2) obrażeń Poczytalności (zaokrąglone w dół)\"\n<mark=#000000AA>- <color=#ff9000><s></color>na początku tury nakłada 5 [TakeHpHealReduce] i 3 [CrimsonTakeDamageUp] na wszystkich Grzeszników z sumą (Moc [Combustion] + Licznik\n[Combustion]) 10 lub wyższą<color=#ff0000></s></color></mark>",
       "kr_sha256": "cf50ffcad836e3e2c118432fd3c89824de7d7c64f14a459e9c1dd2e3a0140324",
       "en_sha256": "dd48edf7c101f63f30884cd0473fa020bfe8dced19f7b19fe250159637b4f450",
       "origin": "ai"
@@ -547,7 +547,7 @@
       "origin": "ai"
     },
     "dataList[id=9567020].desc": {
-      "pl": "gdy aktywny jest [StackPresentActivate], zyskuje następujące efekty:\n- przy trafieniu krytycznym nie traci Liczników [Breath]; na początku tury zyskuje (2 + liczba Grzeszników) [Breath] i zwiększa Licznik [Breath]\n- Umiejętność „Zgniot Złych” zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu podnosi Próg Przełamania o (Stos [StackPresentActivate]/2) (zaokrąglone w dół)\"\n- przy trafieniu krytycznym zadaje +((Moc [Breath] na sobie + Licznik [Breath] na sobie) x 2)% obrażeń (maks. 120%; w razie przegranej Starcia stosowana jest tylko 1/3 pełnej wartości efektu)",
+      "pl": "gdy aktywny jest [StackPresentActivate], zyskuje następujące efekty:\n- przy trafieniu krytycznym nie traci Liczników [Breath]; na początku tury zyskuje (2 + liczba Grzeszników) [Breath] i zwiększa Licznik [Breath]\n- Umiejętność „Odparcie Zła” zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu podnosi Próg Przełamania o (Stos [StackPresentActivate]/2) (zaokrąglone w dół)\"\n- przy trafieniu krytycznym zadaje +((Moc [Breath] na sobie + Licznik [Breath] na sobie) x 2)% obrażeń (maks. 120%; w razie przegranej Starcia stosowana jest tylko 1/3 pełnej wartości efektu)",
       "kr_sha256": "ba419061db4a4b8e48ff2851831c54787f6e8121d2a8b252b2f7d3fade512670",
       "en_sha256": "f66828b9cd19b39ae55a44ddf881ed170390d33712d4b589b950ea4787d37c53",
       "origin": "ai"
@@ -559,7 +559,7 @@
       "origin": "ai"
     },
     "dataList[id=9567021].desc": {
-      "pl": "gdy aktywny jest [StackPresentActivate], zyskuje następujące efekty:\n<mark=#000000AA>- <color=#e5e5e5><s></color>przy trafieniu krytycznym nie traci Liczników [Breath]; na początku tury zyskuje (2 + liczba Grzeszników) [Breath] i zwiększa Licznik [Breath]<color=#ff0000></s></color></mark>\n- Umiejętność „Zgniot Złych” zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu podnosi Próg Przełamania o (Stos [StackPresentActivate]/2) (zaokrąglone w dół)\"\n- przy trafieniu krytycznym zadaje +((Moc [Breath] na sobie + Licznik [Breath] na sobie) x 2)% obrażeń (maks. 120%; w razie przegranej Starcia stosowana jest tylko 1/3 pełnej wartości efektu)",
+      "pl": "gdy aktywny jest [StackPresentActivate], zyskuje następujące efekty:\n<mark=#000000AA>- <color=#e5e5e5><s></color>przy trafieniu krytycznym nie traci Liczników [Breath]; na początku tury zyskuje (2 + liczba Grzeszników) [Breath] i zwiększa Licznik [Breath]<color=#ff0000></s></color></mark>\n- Umiejętność „Odparcie Zła” zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu podnosi Próg Przełamania o (Stos [StackPresentActivate]/2) (zaokrąglone w dół)\"\n- przy trafieniu krytycznym zadaje +((Moc [Breath] na sobie + Licznik [Breath] na sobie) x 2)% obrażeń (maks. 120%; w razie przegranej Starcia stosowana jest tylko 1/3 pełnej wartości efektu)",
       "kr_sha256": "ac4eda99064da5c654d5b4daedea3b3c39a1c42619950e085d27b17015e6b2b3",
       "en_sha256": "673d077a67fd313a67e8475cda9dcb6a0463f6c9ffefe69b75a8d03c4929ca24",
       "origin": "ai"
@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=9567022].desc": {
-      "pl": "gdy aktywny jest [StackPresentActivate], zyskuje następujące efekty:\n- przy trafieniu krytycznym nie traci Liczników [Breath]; na początku tury zyskuje (2 + liczba Grzeszników) [Breath] i zwiększa Licznik [Breath]\n<mark=#000000AA>- <color=#e5e5e5><s></color>Umiejętność „Zgniot Złych” zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu podnosi Próg Przełamania o (Stos [StackPresentActivate]/2) (zaokrąglone w dół)\"<color=#ff0000></s></color></mark>\n- przy trafieniu krytycznym zadaje +((Moc [Breath] na sobie + Licznik [Breath] na sobie) x 2)% obrażeń (maks. 120%; w razie przegranej Starcia stosowana jest tylko 1/3 pełnej wartości efektu)",
+      "pl": "gdy aktywny jest [StackPresentActivate], zyskuje następujące efekty:\n- przy trafieniu krytycznym nie traci Liczników [Breath]; na początku tury zyskuje (2 + liczba Grzeszników) [Breath] i zwiększa Licznik [Breath]\n<mark=#000000AA>- <color=#e5e5e5><s></color>Umiejętność „Odparcie Zła” zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu podnosi Próg Przełamania o (Stos [StackPresentActivate]/2) (zaokrąglone w dół)\"<color=#ff0000></s></color></mark>\n- przy trafieniu krytycznym zadaje +((Moc [Breath] na sobie + Licznik [Breath] na sobie) x 2)% obrażeń (maks. 120%; w razie przegranej Starcia stosowana jest tylko 1/3 pełnej wartości efektu)",
       "kr_sha256": "8eff6bb149029357c85839c62935ecdb80c88b471c34c69e1c7d7627daef1f03",
       "en_sha256": "e75ffb8bc7da82f0998f4ebf35a81716096a22386528f9f3c769afc2f8164a51",
       "origin": "ai"
@@ -583,7 +583,7 @@
       "origin": "ai"
     },
     "dataList[id=9567023].desc": {
-      "pl": "gdy aktywny jest [StackPresentActivate], zyskuje następujące efekty:\n- przy trafieniu krytycznym nie traci Liczników [Breath]; na początku tury zyskuje (2 + liczba Grzeszników) [Breath] i zwiększa Licznik [Breath]\n- Umiejętność „Zgniot Złych” zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu podnosi Próg Przełamania o (Stos [StackPresentActivate]/2) (zaokrąglone w dół)\"\n<mark=#000000AA>- <color=#e5e5e5><s></color>przy trafieniu krytycznym zadaje +((Moc [Breath] na sobie + Licznik [Breath] na sobie) x 2)% obrażeń (maks. 120%; w razie przegranej Starcia stosowana jest tylko 1/3 pełnej wartości efektu)<color=#ff0000></s></color></mark>",
+      "pl": "gdy aktywny jest [StackPresentActivate], zyskuje następujące efekty:\n- przy trafieniu krytycznym nie traci Liczników [Breath]; na początku tury zyskuje (2 + liczba Grzeszników) [Breath] i zwiększa Licznik [Breath]\n- Umiejętność „Odparcie Zła” zyskuje Moc Końcową +2, a jej ostatnia moneta zyskuje efekt „przy trafieniu podnosi Próg Przełamania o (Stos [StackPresentActivate]/2) (zaokrąglone w dół)\"\n<mark=#000000AA>- <color=#e5e5e5><s></color>przy trafieniu krytycznym zadaje +((Moc [Breath] na sobie + Licznik [Breath] na sobie) x 2)% obrażeń (maks. 120%; w razie przegranej Starcia stosowana jest tylko 1/3 pełnej wartości efektu)<color=#ff0000></s></color></mark>",
       "kr_sha256": "71dd9bc3e07ed38919ee97ed1b345130864650c9523d0d76c27984eaa3947d3b",
       "en_sha256": "e2a8dd61b09357ee38e439cdf5f313f4c27ef92504c0306b2a07d2df7e16c397",
       "origin": "ai"
@@ -643,7 +643,7 @@
       "origin": "ai"
     },
     "dataList[id=956704].desc": {
-      "pl": "przy 10+ Starciach z tym samym celem, w Starciu Moc Starcia losowo rośnie lub maleje o (liczba Starć/10) (zaokrąglone w dół)\n\nna początku walki:\n- rozpoczyna walkę z HP równym HP Motyla[TabExplain] Splątanych Żywotów::Poczwarka (bez Tarczy)\n- zyskuje po 10 Stosów [StackPastActivate] / [StackPresentActivate] / [StackFutureActivate]\n\nprzy poniżej 66%/33% HP zyskuje nowe wzorce slotów\n- gdy HP tej jednostki po raz pierwszy w tej walce spadnie <color=#ff6000><mark=#ff000040><b><u>poniżej 66%/33%</u></b></mark></color>, w następnej turze <color=#ff6000><mark=#ff000040><b><u>zyskuje po 10 Stosów [StackPastActivate], [StackPresentActivate] i [StackFutureActivate]</u></b></mark></color>",
+      "pl": "przy 10+ Starciach z tym samym celem, w Starciu Moc Starcia losowo rośnie lub maleje o (liczba Starć/10) (zaokrąglone w dół)\n\nna początku walki:\n- rozpoczyna walkę z HP równym HP Motyla[TabExplain] Splątanych Żywotów::Kokon (bez Tarczy)\n- zyskuje po 10 Stosów [StackPastActivate] / [StackPresentActivate] / [StackFutureActivate]\n\nprzy poniżej 66%/33% HP zyskuje nowe wzorce slotów\n- gdy HP tej jednostki po raz pierwszy w tej walce spadnie <color=#ff6000><mark=#ff000040><b><u>poniżej 66%/33%</u></b></mark></color>, w następnej turze <color=#ff6000><mark=#ff000040><b><u>zyskuje po 10 Stosów [StackPastActivate], [StackPresentActivate] i [StackFutureActivate]</u></b></mark></color>",
       "kr_sha256": "bb3f7e711839fe8fb1649e189fb23e839a42af3ec70def7f42e14e1f5e7bd0f3",
       "en_sha256": "a524bcbbd26aebaba6daebf09e1690291789bbc3cf13f849115dd216955a7946",
       "origin": "ai"
@@ -655,7 +655,7 @@
       "origin": "ai"
     },
     "dataList[id=956705].desc": {
-      "pl": "na początku tury <color=#ff6000><mark=#ff000040><b><u>aktywuje się stan czasu o najwyższej wartości</u></b></mark></color> spośród [StackPastActivate], [StackPresentActivate] i [StackFutureActivate], a jednostka używa specjalnej Umiejętności\n- jeżeli kilka stanów czasu ma najwyższą wartość, aktywny stan czasu pozostaje bez zmian\n- nieaktywne stany czasu zmieniają się odpowiednio w [StackPast], [StackPresent] lub [StackFuture]\n- gdy <color=#ff6000><mark=#ff000040><b><u>aktywny stan czasu ulegnie zmianie</u></b></mark></color>, zyskuje 1 [TimeGap]\n\n<color=#ff6000><mark=#ff000040><b><u>za każdym razem gdy Iluzoryczny Motyl[TabExplain] Splątanych Żywotów::Przeszłość / Teraźniejszość / Przyszłość zostaną trafione jako główne cele</u></b></mark></color>, Motyl[TabExplain] Splątanych Żywotów::Imago traci Stos [StackPastActivate] / [StackPresentActivate] / [StackFutureActivate]\n\n<color=#ff6000><mark=#ff000040><b><u>wyższe Stosy [StackPastActivate] / [StackPresentActivate] / [StackFutureActivate]</u></b></mark></color> sprawiają, że Moc Umiejętności i obrażenia Motyla[TabExplain] Splątanych Żywotów::Imago stają się <color=#ff6000><mark=#ff000040><b><u>znacznie większe</u></b></mark></color>, a <color=#ff6000><mark=#ff000040><b><u>nakładane i otrzymywane wartości statusów znacznie rosną</u></b></mark></color>",
+      "pl": "na początku tury <color=#ff6000><mark=#ff000040><b><u>aktywuje się stan czasu o najwyższej wartości</u></b></mark></color> spośród [StackPastActivate], [StackPresentActivate] i [StackFutureActivate], a jednostka używa specjalnej Umiejętności\n- jeżeli kilka stanów czasu ma najwyższą wartość, aktywny stan czasu pozostaje bez zmian\n- nieaktywne stany czasu zmieniają się odpowiednio w [StackPast], [StackPresent] lub [StackFuture]\n- gdy <color=#ff6000><mark=#ff000040><b><u>aktywny stan czasu ulegnie zmianie</u></b></mark></color>, zyskuje 1 [TimeGap]\n\n<color=#ff6000><mark=#ff000040><b><u>za każdym razem gdy Iluzoryczny Motyl[TabExplain] Splątanych Żywotów::Przeszłość / Teraźniejszość / Przyszłość zostaną trafione jako główne cele</u></b></mark></color>, Motyl[TabExplain] Splątanych Żywotów::Motyl traci Stos [StackPastActivate] / [StackPresentActivate] / [StackFutureActivate]\n\n<color=#ff6000><mark=#ff000040><b><u>wyższe Stosy [StackPastActivate] / [StackPresentActivate] / [StackFutureActivate]</u></b></mark></color> sprawiają, że Moc Umiejętności i obrażenia Motyla[TabExplain] Splątanych Żywotów::Motyl stają się <color=#ff6000><mark=#ff000040><b><u>znacznie większe</u></b></mark></color>, a <color=#ff6000><mark=#ff000040><b><u>nakładane i otrzymywane wartości statusów znacznie rosną</u></b></mark></color>",
       "kr_sha256": "996044d355eb356d64e686dafff29e3eb97f9bd8781b6ad58a65b6e5e2dd18d6",
       "en_sha256": "4b88f89b06e90be7647c56fbbf9c6ba49524b42156725d40b0e300ce04c65188",
       "origin": "ai"
@@ -859,7 +859,7 @@
       "origin": "ai"
     },
     "dataList[id=957201].desc": {
-      "pl": "wyświetla aktualny Stos [StackPastActivate] jednostki Motyla[TabExplain] Splątanych Żywotów::Imago\n\nza każdym razem gdy ta jednostka zostanie <color=#ff6000><mark=#ff000040><b><u>trafiona jako główny cel</u></b></mark></color>:\n- Motyl[TabExplain] Splątanych Żywotów::Imago traci 1 Stos [StackPastActivate] (1 raz na monetę)\n- Grzesznik, który zaatakował tę jednostkę, przywraca 10 Poczytalności (1 raz na turę na Grzesznika)\n\njeżeli w tej turze ta jednostka <color=#ff6000><mark=#ff000040><b><u>nie została trafiona jako główny cel</u></b></mark></color>, na koniec walki Motyl[TabExplain] Splątanych Żywotów::Imago zyskuje 5 Stosów [StackPastActivate]\n- jeżeli Motyl[TabExplain] Splątanych Żywotów::Imago jest przełamany, ten efekt nie aktywuje się",
+      "pl": "wyświetla aktualny Stos [StackPastActivate] jednostki Motyla[TabExplain] Splątanych Żywotów::Motyl\n\nza każdym razem gdy ta jednostka zostanie <color=#ff6000><mark=#ff000040><b><u>trafiona jako główny cel</u></b></mark></color>:\n- Motyl[TabExplain] Splątanych Żywotów::Motyl traci 1 Stos [StackPastActivate] (1 raz na monetę)\n- Grzesznik, który zaatakował tę jednostkę, przywraca 10 Poczytalności (1 raz na turę na Grzesznika)\n\njeżeli w tej turze ta jednostka <color=#ff6000><mark=#ff000040><b><u>nie została trafiona jako główny cel</u></b></mark></color>, na koniec walki Motyl[TabExplain] Splątanych Żywotów::Motyl zyskuje 5 Stosów [StackPastActivate]\n- jeżeli Motyl[TabExplain] Splątanych Żywotów::Motyl jest przełamany, ten efekt nie aktywuje się",
       "kr_sha256": "e5956c42de33114b2e36909cfdde7da3b8f75ec2c98f686589605bc44e38b1ca",
       "en_sha256": "dfbfd0bbf887d2f67c4116a4e3e5ddbb1406624faab946cf2a30413ee3fe609c",
       "origin": "ai"
@@ -871,7 +871,7 @@
       "origin": "ai"
     },
     "dataList[id=957202].desc": {
-      "pl": "Szybkość tej jednostki jest stała (1); HP tej jednostki nie spada poniżej 1\n\ngdy ta jednostka otrzymuje obrażenia HP, połowa otrzymanych obrażeń przenosi się na Motyla[TabExplain] Splątanych Żywotów::Imago (zaokrąglone w dół)",
+      "pl": "Szybkość tej jednostki jest stała (1); HP tej jednostki nie spada poniżej 1\n\ngdy ta jednostka otrzymuje obrażenia HP, połowa otrzymanych obrażeń przenosi się na Motyla[TabExplain] Splątanych Żywotów::Motyl (zaokrąglone w dół)",
       "kr_sha256": "f841ab299c4201bf40ab2be0f030bd6da20dca9fdb6345343735aab162815e64",
       "en_sha256": "7d69fd85d875e74050b2b26229ff4788697a2ab873e31d959269a424a3729dbf",
       "origin": "ai"
@@ -883,7 +883,7 @@
       "origin": "ai"
     },
     "dataList[id=957301].desc": {
-      "pl": "wyświetla aktualny Stos [StackPresentActivate] jednostki Motyla[TabExplain] Splątanych Żywotów::Imago\n\nza każdym razem gdy ta jednostka zostanie <color=#ff6000><mark=#ff000040><b><u>trafiona jako główny cel</u></b></mark></color>:\n- Motyl[TabExplain] Splątanych Żywotów::Imago traci 1 Stos [StackPresentActivate] (1 raz na monetę)\n- Grzesznik, który zaatakował tę jednostkę, przywraca 10 Poczytalności (1 raz na turę na Grzesznika)\n\njeżeli w tej turze ta jednostka <color=#ff6000><mark=#ff000040><b><u>nie została trafiona jako główny cel</u></b></mark></color>, na koniec walki Motyl[TabExplain] Splątanych Żywotów::Imago zyskuje 5 Stosów [StackPresentActivate]\n- jeżeli Motyl[TabExplain] Splątanych Żywotów::Imago jest przełamany, ten efekt nie aktywuje się",
+      "pl": "wyświetla aktualny Stos [StackPresentActivate] jednostki Motyla[TabExplain] Splątanych Żywotów::Motyl\n\nza każdym razem gdy ta jednostka zostanie <color=#ff6000><mark=#ff000040><b><u>trafiona jako główny cel</u></b></mark></color>:\n- Motyl[TabExplain] Splątanych Żywotów::Motyl traci 1 Stos [StackPresentActivate] (1 raz na monetę)\n- Grzesznik, który zaatakował tę jednostkę, przywraca 10 Poczytalności (1 raz na turę na Grzesznika)\n\njeżeli w tej turze ta jednostka <color=#ff6000><mark=#ff000040><b><u>nie została trafiona jako główny cel</u></b></mark></color>, na koniec walki Motyl[TabExplain] Splątanych Żywotów::Motyl zyskuje 5 Stosów [StackPresentActivate]\n- jeżeli Motyl[TabExplain] Splątanych Żywotów::Motyl jest przełamany, ten efekt nie aktywuje się",
       "kr_sha256": "f7c22ce1eeec3df8c995fe908a0c076e3a0614e439df0bd7f619a92084300952",
       "en_sha256": "399202e925199664b2209b5129cc9f834158f412722c1f63edbe47ce6a8e5c6f",
       "origin": "ai"
@@ -895,7 +895,7 @@
       "origin": "ai"
     },
     "dataList[id=957302].desc": {
-      "pl": "Szybkość tej jednostki jest stała (1); HP tej jednostki nie spada poniżej 1\n\ngdy ta jednostka otrzymuje obrażenia HP, połowa otrzymanych obrażeń przenosi się na Motyla[TabExplain] Splątanych Żywotów::Imago (zaokrąglone w dół)",
+      "pl": "Szybkość tej jednostki jest stała (1); HP tej jednostki nie spada poniżej 1\n\ngdy ta jednostka otrzymuje obrażenia HP, połowa otrzymanych obrażeń przenosi się na Motyla[TabExplain] Splątanych Żywotów::Motyl (zaokrąglone w dół)",
       "kr_sha256": "f841ab299c4201bf40ab2be0f030bd6da20dca9fdb6345343735aab162815e64",
       "en_sha256": "7d69fd85d875e74050b2b26229ff4788697a2ab873e31d959269a424a3729dbf",
       "origin": "ai"
@@ -907,7 +907,7 @@
       "origin": "ai"
     },
     "dataList[id=957401].desc": {
-      "pl": "wyświetla aktualny Stos [StackFutureActivate] jednostki Motyla[TabExplain] Splątanych Żywotów::Imago\n\nza każdym razem gdy ta jednostka zostanie <color=#ff6000><mark=#ff000040><b><u>trafiona jako główny cel</u></b></mark></color>:\n- Motyl[TabExplain] Splątanych Żywotów::Imago traci 1 Stos [StackFutureActivate] (1 raz na monetę)\n- Grzesznik, który zaatakował tę jednostkę, przywraca 10 Poczytalności (1 raz na turę na Grzesznika)\n\njeżeli w tej turze ta jednostka <color=#ff6000><mark=#ff000040><b><u>nie została trafiona jako główny cel</u></b></mark></color>, na koniec walki Motyl[TabExplain] Splątanych Żywotów::Imago zyskuje 5 Stosów [StackFutureActivate]\n- jeżeli Motyl[TabExplain] Splątanych Żywotów::Imago jest przełamany, ten efekt nie aktywuje się",
+      "pl": "wyświetla aktualny Stos [StackFutureActivate] jednostki Motyla[TabExplain] Splątanych Żywotów::Motyl\n\nza każdym razem gdy ta jednostka zostanie <color=#ff6000><mark=#ff000040><b><u>trafiona jako główny cel</u></b></mark></color>:\n- Motyl[TabExplain] Splątanych Żywotów::Motyl traci 1 Stos [StackFutureActivate] (1 raz na monetę)\n- Grzesznik, który zaatakował tę jednostkę, przywraca 10 Poczytalności (1 raz na turę na Grzesznika)\n\njeżeli w tej turze ta jednostka <color=#ff6000><mark=#ff000040><b><u>nie została trafiona jako główny cel</u></b></mark></color>, na koniec walki Motyl[TabExplain] Splątanych Żywotów::Motyl zyskuje 5 Stosów [StackFutureActivate]\n- jeżeli Motyl[TabExplain] Splątanych Żywotów::Motyl jest przełamany, ten efekt nie aktywuje się",
       "kr_sha256": "f69be0d53a227910ebfe48b37f6aa08e927c49e8e6ac69c5701423c3ea327e2c",
       "en_sha256": "ddbe05db4badffa4022402524afaab2ce68a5fc600419ba84006d61ce937a16a",
       "origin": "ai"
@@ -919,7 +919,7 @@
       "origin": "ai"
     },
     "dataList[id=957402].desc": {
-      "pl": "Szybkość tej jednostki jest stała (1); HP tej jednostki nie spada poniżej 1\n\ngdy ta jednostka otrzymuje obrażenia HP, połowa otrzymanych obrażeń przenosi się na Motyla[TabExplain] Splątanych Żywotów::Imago (zaokrąglone w dół)",
+      "pl": "Szybkość tej jednostki jest stała (1); HP tej jednostki nie spada poniżej 1\n\ngdy ta jednostka otrzymuje obrażenia HP, połowa otrzymanych obrażeń przenosi się na Motyla[TabExplain] Splątanych Żywotów::Motyl (zaokrąglone w dół)",
       "kr_sha256": "f841ab299c4201bf40ab2be0f030bd6da20dca9fdb6345343735aab162815e64",
       "en_sha256": "7d69fd85d875e74050b2b26229ff4788697a2ab873e31d959269a424a3729dbf",
       "origin": "ai"

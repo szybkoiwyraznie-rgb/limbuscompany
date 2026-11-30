@@ -25,13 +25,13 @@
       "origin": "ai"
     },
     "dataList[id=Choice_90100101].content": {
-      "pl": "Tożsamości bez <color=#a0392b>Umiejętności ataku o Afiniczności Gniewu</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>16 HP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "Tożsamości bez <color=#a0392b>Umiejętności ataku o Atrybucie Gniewu</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>16 HP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "e2e3dfb8e6ce50d2a3f858b050bcef670db9482bd5a80a214cf823cc9aad2a04",
       "en_sha256": "d03d1907b8879079313e426e7f36804172b16ad0e8a9e4a83e7f5c18ce2167d5",
       "origin": "ai"
     },
     "dataList[id=Choice_901001].content": {
-      "pl": "<color=#ebcaa2>Na początku walki</color> Tożsamości bez <color=#a0392b>Umiejętności ataku o Afiniczności Gniewu</color> otrzymują <color=#e30000>5 obrażeń Gniewu</color>",
+      "pl": "<color=#ebcaa2>Na początku walki</color> Tożsamości bez <color=#a0392b>Umiejętności ataku o Atrybucie Gniewu</color> otrzymują <color=#e30000>5 obrażeń Gniewu</color>",
       "kr_sha256": "1fd7a956d7a3380a2e1fd55d153e797b1ad2481f97caa57106bc678f13137439",
       "en_sha256": "206441d88e36e199ec6f35dbb5d7e9de96029159660e7fc5bc2e1747e3bf78cf",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=Choice_901004].content": {
-      "pl": "Tożsamości z <color=#a0392b>Umiejętnością ataku o Afiniczności Gniewu</color> <color=#ebcaa2>przywracają</color> <color=#f8c200>15 HP.</color>",
+      "pl": "Tożsamości z <color=#a0392b>Umiejętnością ataku o Atrybucie Gniewu</color> <color=#ebcaa2>przywracają</color> <color=#f8c200>15 HP.</color>",
       "kr_sha256": "faf46f1843fe55df77ba531cadd4e534c4d5207a85dc2d63314811ba50bdd339",
       "en_sha256": "311cdff1241351ba02d69ea83847b395547322fd6f8ed523dc03c4aeacea8b84",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=Choice_90100701].content": {
-      "pl": "<color=#ebcaa2>Tożsamości z</color> <color=#bb521f>Umiejętnością ataku o Afiniczności Żądzy</color> </color=#ebcaa2>przywracają</color> <color=#80c9ff>SP.</color>",
+      "pl": "<color=#ebcaa2>Tożsamości z</color> <color=#bb521f>Umiejętnością ataku o Atrybucie Żądzy</color> </color=#ebcaa2>przywracają</color> <color=#80c9ff>SP.</color>",
       "kr_sha256": "1663e6b04205559f5f9ec46227089f72f90915e8208887bfe669e2af23a24d44",
       "en_sha256": "3b834b952dc06dc06724704b8538b933ca60f3ca0c8edc7c6fab774be985449d",
       "origin": "ai"
@@ -67,13 +67,13 @@
       "origin": "ai"
     },
     "dataList[id=Choice_901008].content": {
-      "pl": "Tożsamości z <color=#bb521f>Umiejętnością ataku o Afiniczności Żądzy</color> <color=#ebcaa2>przywracają</color> <color=#f8c200>10 HP.</color>",
+      "pl": "Tożsamości z <color=#bb521f>Umiejętnością ataku o Atrybucie Żądzy</color> <color=#ebcaa2>przywracają</color> <color=#f8c200>10 HP.</color>",
       "kr_sha256": "5ee0387740e4e1b3a3cfcc3d8fc2eb4054780a9561e4623034fda6a796bceb67",
       "en_sha256": "22af302a5b4acdd0caef9f517e14e0a5f8b0061f8d5eba487c004c9acc81c9e5",
       "origin": "ai"
     },
     "dataList[id=Choice_90100901].content": {
-      "pl": "Tożsamości bez <color=#bb521f>Umiejętności ataku o Afiniczności Żądzy</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>20 SP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "Tożsamości bez <color=#bb521f>Umiejętności ataku o Atrybucie Żądzy</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>20 SP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "1e7d8cdcb40affa7a5113ffccb3571365e460ad2e0cbe9d4d2fdb0953450ddd0",
       "en_sha256": "8ccbaca494d289c78eb87b2edd4e174c3fd2c204455ac9cbbd4c2e0999b0b1c7",
       "origin": "ai"
@@ -85,13 +85,13 @@
       "origin": "ai"
     },
     "dataList[id=Choice_90101001].content": {
-      "pl": "Tożsamości bez <color=#bb521f>Umiejętności ataku o Afiniczności Żądzy</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>10 SP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "Tożsamości bez <color=#bb521f>Umiejętności ataku o Atrybucie Żądzy</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>10 SP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "47859bd8f33bb20d9401219cf1508cbbda3170e1d61b18104de4ef32872ee2c1",
       "en_sha256": "cf52de36b2b0fa3f5bc27ed47386155197cd49f03a6d355385cd113aaf2503b1",
       "origin": "ai"
     },
     "dataList[id=Choice_901010].content": {
-      "pl": "<color=#ebcaa2>Na początku walki</color> Tożsamości bez <color=#bb521f>Umiejętności ataku o Afiniczności Żądzy</color> <color=#ebcaa2>zaczynają w stanie Przełamania</color>",
+      "pl": "<color=#ebcaa2>Na początku walki</color> Tożsamości bez <color=#bb521f>Umiejętności ataku o Atrybucie Żądzy</color> <color=#ebcaa2>zaczynają w stanie Przełamania</color>",
       "kr_sha256": "72f0d39ff64e8b03e236cc2c2209fde33ac178fe8c14119080e18e0da627abd5",
       "en_sha256": "15f65bb5f6e52ee8861aba0b6f0845d49d6dd53727303bf1e7524358f3a37997",
       "origin": "ai"
@@ -103,19 +103,19 @@
       "origin": "ai"
     },
     "dataList[id=Choice_90101401].content": {
-      "pl": "Tożsamości bez <color=#e48801>Umiejętności ataku o Afiniczności Lenistwa</color> <color=#fe4b48>otrzymują 12 HP</color> <color=#ebcaa2>obrażeń i</color> <color=#fe4b48>SP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "Tożsamości bez <color=#e48801>Umiejętności ataku o Atrybucie Lenistwa</color> <color=#fe4b48>otrzymują 12 HP</color> <color=#ebcaa2>obrażeń i</color> <color=#fe4b48>SP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "9a239051ca3fefaea4e5e065b6fb6fdbe3f91d6d50902809cc4f436b4364ca56",
       "en_sha256": "f793d521a98e4a34c81d1b1b66488394c432c4045ea248210192820a3ccdc450",
       "origin": "ai"
     },
     "dataList[id=Choice_901014].content": {
-      "pl": "Tożsamości bez <color=#e48801>Umiejętności ataku o Afiniczności Lenistwa</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>20 HP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "Tożsamości bez <color=#e48801>Umiejętności ataku o Atrybucie Lenistwa</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>20 HP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "c84c63280f6f41586b6c37752d5261076ea85a24ffba915b42413147a147efb6",
       "en_sha256": "130233f017f3e97386191396f5c9533eef19e81e4fb28ba58d520cbb631235db",
       "origin": "ai"
     },
     "dataList[id=Choice_90101601].content": {
-      "pl": "<color=#ebcaa2>Tożsamości z</color> <color=#61822b>Umiejętnością ataku o Afiniczności Obżarstwa</color> </color=#ebcaa2>przywracają</color> <color=#80c9ff>SP.</color>",
+      "pl": "<color=#ebcaa2>Tożsamości z</color> <color=#61822b>Umiejętnością ataku o Atrybucie Obżarstwa</color> </color=#ebcaa2>przywracają</color> <color=#80c9ff>SP.</color>",
       "kr_sha256": "d36cf0dd63d23a02afac1dfd9a36346b69fb9ddb7f97e9e00d13d2f8eb4f891b",
       "en_sha256": "cfaa7cc16f15bab1e63ae9417acfd9732b62c6b5bcbb1e751fee085c578ebbee",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=Choice_901018].content": {
-      "pl": "1 losowa Tożsamość bez <color=#a0392b>Umiejętności ataku o Afiniczności Gniewu</color> <color=#ebcaa2>otrzymuje</color> <color=#fe4b48>10 HP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "1 losowa Tożsamość bez <color=#a0392b>Umiejętności ataku o Atrybucie Gniewu</color> <color=#ebcaa2>otrzymuje</color> <color=#fe4b48>10 HP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "42924e8d5ad1b278db451c908b0695fe1f139f62700a03738c150f97130ef1a7",
       "en_sha256": "85c343117e7a210a2bbc6f86227128645947b69f2f7b7c4bbc225a4666449d0f",
       "origin": "ai"
@@ -157,97 +157,97 @@
       "origin": "ai"
     },
     "dataList[id=Choice_90102001].content": {
-      "pl": "Tożsamości bez <color=#61822b>Umiejętności ataku o Afiniczności Obżarstwa</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>5 HP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "Tożsamości bez <color=#61822b>Umiejętności ataku o Atrybucie Obżarstwa</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>5 HP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "ee267b401cab41c6c5871abfea2442f14cb4d630e3ec9ad2ec2b2ee613af2144",
       "en_sha256": "a3711723c27bfba1b9ce2933c2f2c26950cb5057ed3ed0f38821ec6790762435",
       "origin": "ai"
     },
     "dataList[id=Choice_90102002].content": {
-      "pl": "Tożsamości bez <color=#61822b>Umiejętności ataku o Afiniczności Obżarstwa</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>10 HP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "Tożsamości bez <color=#61822b>Umiejętności ataku o Atrybucie Obżarstwa</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>10 HP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "451f4dc25255bea8f2428262fdb94afe9c174b02fb1c59662bbf15c7ac315a6b",
       "en_sha256": "c7cfb0fa46dc9c3ae395f4276e63f0fc05e5f2c6e527051851dd53eb1709c336",
       "origin": "ai"
     },
     "dataList[id=Choice_901021].content": {
-      "pl": "Tożsamości bez <color=#306471>Umiejętności ataku o Afiniczności Przygnębienia</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>10 HP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "Tożsamości bez <color=#306471>Umiejętności ataku o Atrybucie Przygnębienia</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>10 HP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "2019fc67297f26d12d86c16c1a732bcbbcbb86c5357e095f3eda82645f5172b4",
       "en_sha256": "e3b4c40e37d1a9f5b948dd3c987d6979987cb0103430ac8854710f62d27d2bb4",
       "origin": "ai"
     },
     "dataList[id=Choice_90102201].content": {
-      "pl": "Tożsamości bez <color=#306471>Umiejętności ataku o Afiniczności Przygnębienia</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>13 HP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "Tożsamości bez <color=#306471>Umiejętności ataku o Atrybucie Przygnębienia</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>13 HP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "ffc114ba1784745197edae9619a777888d60fdd68f5bc95ea938627f8d5e6af5",
       "en_sha256": "98a1c4bd493291dbb14eb05f35030f8d93cb4104fe15f5230127a3f57753b0b7",
       "origin": "ai"
     },
     "dataList[id=Choice_90102301].content": {
-      "pl": "1 losowa Tożsamość bez <color=#306471>Umiejętności ataku o Afiniczności Przygnębienia</color> <color=#ebcaa2>otrzymuje</color> <color=#fe4b48>10 SP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "1 losowa Tożsamość bez <color=#306471>Umiejętności ataku o Atrybucie Przygnębienia</color> <color=#ebcaa2>otrzymuje</color> <color=#fe4b48>10 SP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "3281a469b3d3633a613827555b5afb43d8e615d62f19a8489d559ef2aa231793",
       "en_sha256": "f2e99f4fe8d17cec859d14be57422ce0ed55b0e5a70a16a68676b4e99ffc31c3",
       "origin": "ai"
     },
     "dataList[id=Choice_901023].content": {
-      "pl": "Tożsamości bez <color=#306471>Umiejętności ataku o Afiniczności Przygnębienia</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>9 SP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "Tożsamości bez <color=#306471>Umiejętności ataku o Atrybucie Przygnębienia</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>9 SP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "6ac588a17ab1068b566b672ebe0187df70a3876925770bdd3520238aac6fcbca",
       "en_sha256": "3094c423043408f8f2556cc5ad976132fbeed57a37e79dc35e2972dec47a04b7",
       "origin": "ai"
     },
     "dataList[id=Choice_901024].content": {
-      "pl": "<color=#ebcaa2>Tożsamość z najniższą Poczytalnością, posiadająca</color> <color=#306471>Umiejętność ataku o Afiniczności Przygnębienia</color> </color=#ebcaa2>przywraca</color> <color=#f8c200>pełne HP.</color>",
+      "pl": "<color=#ebcaa2>Tożsamość z najniższą Poczytalnością, posiadająca</color> <color=#306471>Umiejętność ataku o Atrybucie Przygnębienia</color> </color=#ebcaa2>przywraca</color> <color=#f8c200>pełne HP.</color>",
       "kr_sha256": "f012a4810c37c94f7ddea6be6ee191e960cff7be7ada985d590881554a904625",
       "en_sha256": "e576366f65a9659173b7d9202aa82c7e08e81953054c14dde65fd5fedf16dab7",
       "origin": "ai"
     },
     "dataList[id=Choice_90102501].content": {
-      "pl": "Tożsamości z <color=#306471>Umiejętnością ataku o Afiniczności Przygnębienia</color> <color=#ebcaa2>przywracają</color> <color=#f8c200>20 HP.</color>",
+      "pl": "Tożsamości z <color=#306471>Umiejętnością ataku o Atrybucie Przygnębienia</color> <color=#ebcaa2>przywracają</color> <color=#f8c200>20 HP.</color>",
       "kr_sha256": "ca49b3d5a12b7691c9387f03f372c73f6454653ef6b030713fa04c099e81de43",
       "en_sha256": "7516ed6d6d6729a8b116e55ec4504d170dd9e5cb9da44e2d949fcfb901b53207",
       "origin": "ai"
     },
     "dataList[id=Choice_901025].content": {
-      "pl": "Tożsamości bez <color=#306471>Umiejętności ataku o Afiniczności Przygnębienia</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>20 HP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "Tożsamości bez <color=#306471>Umiejętności ataku o Atrybucie Przygnębienia</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>20 HP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "3f60445303d289956da5df478eabec62263df65eafa6943b5c85456278184b78",
       "en_sha256": "8e4541b15c5c5d36fde8e71b9ea8ba9490bf27aff506aee2f81f756ca3ea987b",
       "origin": "ai"
     },
     "dataList[id=Choice_90102601].content": {
-      "pl": "Tożsamości z <color=#185188>Umiejętnością ataku o Afiniczności Pychy</color> <color=#ebcaa2>przywracają</color> <color=#f8c200>10 HP.</color>",
+      "pl": "Tożsamości z <color=#185188>Umiejętnością ataku o Atrybucie Pychy</color> <color=#ebcaa2>przywracają</color> <color=#f8c200>10 HP.</color>",
       "kr_sha256": "72534ee7fba090b6b904dc49e16f2906f5ec6951817b325162fd77f114f599b8",
       "en_sha256": "05c670d82ec3136afc34196c6737954036e67f45be4e197a99fa82915b350e31",
       "origin": "ai"
     },
     "dataList[id=Choice_901026].content": {
-      "pl": "Tożsamości bez <color=#185188>Umiejętności ataku o Afiniczności Pychy</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>10 HP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "Tożsamości bez <color=#185188>Umiejętności ataku o Atrybucie Pychy</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>10 HP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "70bbf04a67394a9735a26c4d40be1b3f890d4175aea0f6a70625e25786542be8",
       "en_sha256": "84310b18fddb7573091f847e791e41d0e85378fa139ca8ee77821b05eb1949dd",
       "origin": "ai"
     },
     "dataList[id=Choice_90102701].content": {
-      "pl": "Tożsamości bez <color=#185188>Umiejętności ataku o Afiniczności Pychy</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>25 HP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "Tożsamości bez <color=#185188>Umiejętności ataku o Atrybucie Pychy</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>25 HP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "03136c4e40e15c6e1ba21dcd998f0b3d8c5cf7a06907cfe6be98fce70108e464",
       "en_sha256": "a920c6811822b5f8fb4514aaa2dcfb0524e2ce737adf56cf99aef43caf8dad7d",
       "origin": "ai"
     },
     "dataList[id=Choice_901027].content": {
-      "pl": "Tożsamości bez <color=#185188>Umiejętności ataku o Afiniczności Pychy</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>25 HP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "Tożsamości bez <color=#185188>Umiejętności ataku o Atrybucie Pychy</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>25 HP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "03136c4e40e15c6e1ba21dcd998f0b3d8c5cf7a06907cfe6be98fce70108e464",
       "en_sha256": "a920c6811822b5f8fb4514aaa2dcfb0524e2ce737adf56cf99aef43caf8dad7d",
       "origin": "ai"
     },
     "dataList[id=Choice_90102801].content": {
-      "pl": "Tożsamości z <color=#185188>Umiejętnością ataku o Afiniczności Pychy</color> <color=#ebcaa2>przywracają</color> <color=#f8c200>15 HP.</color>",
+      "pl": "Tożsamości z <color=#185188>Umiejętnością ataku o Atrybucie Pychy</color> <color=#ebcaa2>przywracają</color> <color=#f8c200>15 HP.</color>",
       "kr_sha256": "ba8ce1aa1ed5b0c029f78cf2d9132a252375cdff279e10a59c430a81309ad0b5",
       "en_sha256": "3cee2b8d8eda03890fa8caa29b1811fa4f5ff85734a2fc0725d18f17a649a84f",
       "origin": "ai"
     },
     "dataList[id=Choice_901028].content": {
-      "pl": "Tożsamości bez <color=#185188>Umiejętności ataku o Afiniczności Pychy</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>5 HP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "Tożsamości bez <color=#185188>Umiejętności ataku o Atrybucie Pychy</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>5 HP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "3dc3fe35307debda592179886848c5245045ebaa997547b30d287b2b4db03330",
       "en_sha256": "9810992fba71ccf7da515492b373e18ec1545ec5e9ed6a592059d4f0ea6511c0",
       "origin": "ai"
     },
     "dataList[id=Choice_901032].content": {
-      "pl": "Tożsamości bez <color=#7d4e94>Umiejętności ataku o Afiniczności Zazdrości</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>20 SP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "Tożsamości bez <color=#7d4e94>Umiejętności ataku o Atrybucie Zazdrości</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>20 SP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "9cf30b6b1ba5fbe2bea3de8be15c349cdfee9c831e6fa95b6f22a834e0108e81",
       "en_sha256": "5c4a7a43e2495a1f2a71616fbc8f67faf220299a82be73781418a605e2ad1b98",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=Choice_90103302].content": {
-      "pl": "Tożsamości bez <color=#7d4e94>Umiejętności ataku o Afiniczności Zazdrości</color> <color=#ebcaa2>otrzymują</color> <color=#e30000>15 HP</color> i <color=#fe4b48>SP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "Tożsamości bez <color=#7d4e94>Umiejętności ataku o Atrybucie Zazdrości</color> <color=#ebcaa2>otrzymują</color> <color=#e30000>15 HP</color> i <color=#fe4b48>SP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "93a0e178d6105133b8e65d8caeefeee03bb9a2cd0fd4c6c5c9672eb7d36bb2c6",
       "en_sha256": "21435281ba41944c34e8fa38f48145f64883fbc3545d3a52b8177c928d119956",
       "origin": "ai"
@@ -271,19 +271,19 @@
       "origin": "ai"
     },
     "dataList[id=Choice_901034].content": {
-      "pl": "Tożsamości bez <color=#7d4e94>Umiejętności ataku o Afiniczności Zazdrości</color> <color=#ebcaa2>otrzymują</color> <color=#e30000>15 HP</color> i <color=#fe4b48>SP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "Tożsamości bez <color=#7d4e94>Umiejętności ataku o Atrybucie Zazdrości</color> <color=#ebcaa2>otrzymują</color> <color=#e30000>15 HP</color> i <color=#fe4b48>SP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "93a0e178d6105133b8e65d8caeefeee03bb9a2cd0fd4c6c5c9672eb7d36bb2c6",
       "en_sha256": "21435281ba41944c34e8fa38f48145f64883fbc3545d3a52b8177c928d119956",
       "origin": "ai"
     },
     "dataList[id=Choice_90103501].content": {
-      "pl": "Tożsamości z <color=#7d4e94>Umiejętnością ataku o Afiniczności Zazdrości</color> <color=#ebcaa2>przywracają</color> <color=#f8c200>15 HP.</color>",
+      "pl": "Tożsamości z <color=#7d4e94>Umiejętnością ataku o Atrybucie Zazdrości</color> <color=#ebcaa2>przywracają</color> <color=#f8c200>15 HP.</color>",
       "kr_sha256": "e874457576a1ae31f7ff43f0e3da655bab8ef06910b0dc281eabd5188c2d21fb",
       "en_sha256": "3a878521a41e9ff157c95f024f1d29031fe1407cb749d35af79182eec893fc46",
       "origin": "ai"
     },
     "dataList[id=Choice_901035].content": {
-      "pl": "Tożsamości bez <color=#7d4e94>Umiejętności ataku o Afiniczności Zazdrości</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>12 HP</color> <color=#ebcaa2>obrażeń!</color>",
+      "pl": "Tożsamości bez <color=#7d4e94>Umiejętności ataku o Atrybucie Zazdrości</color> <color=#ebcaa2>otrzymują</color> <color=#fe4b48>12 HP</color> <color=#ebcaa2>obrażeń!</color>",
       "kr_sha256": "8ba99b970630e0c5620c2746718ed409d504406599557c1689600ce430661e5c",
       "en_sha256": "ef0d93cfca23e0c0077d49259fa69cba8c7c8b3e18929e8f80b13f76dfe24322",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=Choice_90104001].content": {
-      "pl": "<color=#ebcaa2>Następną walkę rozpoczynasz z</color> <color=#f8c200>2 zasobami E.G.O</color> <color=#ebcaa2>każdej Afiniczności</color>",
+      "pl": "<color=#ebcaa2>Następną walkę rozpoczynasz z</color> <color=#f8c200>2 zasobami E.G.O</color> <color=#ebcaa2>każdego Atrybutu</color>",
       "kr_sha256": "e7abd8257687ee0e53cd5ece8ec0e522d4347873ccac83d2609a264ce14810d3",
       "en_sha256": "9423f1723370d9f387585e9163db3b13c83e1cb2a3c0caf2ef244f174413b683",
       "origin": "ai"

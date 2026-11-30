@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=129101].levelList[level=1].desc": {
-      "pl": "Moc Monety +1 za każde 6 [Sinking] celu (maks. 2)\n[StartBattle] nakłada 2 [Agility] w następnej turze na sojuszniczego Cultist of the Deep z najniższą Szybkością",
+      "pl": "Moc Monety +1 za każde 6 [Sinking] celu (maks. 2)\n[StartBattle] nakłada 2 [Agility] w następnej turze na sojuszniczego Wyznawcę Głębin z najniższą Szybkością",
       "kr_sha256": "d7eca11dadc57eabef9eb2802a0dbc6ac7b4b7f594ccd368e1b9f8bb798ebdcd",
       "en_sha256": "761185c627d488b02262fe66981f60f2b24b9c8293f2ee4e8f701b7e019aa08f",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=129102].levelList[level=1].desc": {
-      "pl": "Moc Monety +1 za każde 6 [Sinking] celu (maks. 2)\n[StartBattle] nakłada 2 [Enhancement] w następnej turze na sojuszniczego Cultist of the Deep z najwyższą Szybkością",
+      "pl": "Moc Monety +1 za każde 6 [Sinking] celu (maks. 2)\n[StartBattle] nakłada 2 [Enhancement] w następnej turze na sojuszniczego Wyznawcę Głębin z najwyższą Szybkością",
       "kr_sha256": "2ebd348c936909db74a4841293e58892024ff8341970095adab7c31cf6e234af",
       "en_sha256": "1b41b41c285f6e42522fa5ecda7ffb25cd5c03ee89bb5617b9f9f5e0d7bc728a",
       "origin": "ai"
