@@ -7,13 +7,13 @@
       "origin": "ai"
     },
     "dataList[id=1050601].failureDesc[#0]": {
-      "pl": "\"Cholera...\"\n\n\"Co się, u licha, stało?! Myślałem, że przegoniliśmy ich wszystkich!\"\n\nPo morderczej walce {0} i Aeng-du zdołali powalić lub przegonić ludzi Kurokumo Clan. Lecz...\n\n\"... Ach.\"\n\nByć może Aeng-du nie wyzdrowiała jeszcze do końca. W wyniku starcia poniosła pewne obrażenia.\n\n{0} również zdaje się dostał kilka ciosów, osłaniając ranną Aeng-du.\n\n\"Przepraszam...\"\n\nAeng-du wymamrotała przez zaciśnięte zęby. W jej głosie brzmiała szczypta wstydu.",
+      "pl": "\"Cholera...\"\n\n\"Co się, u licha, stało?! Myślałem, że przegoniliśmy ich wszystkich!\"\n\nPo morderczej walce {0} i Aeng-du zdołali powalić lub przegonić ludzi Klanu Kurokumo. Lecz...\n\n\"... Ach.\"\n\nByć może Aeng-du nie wyzdrowiała jeszcze do końca. W wyniku starcia poniosła pewne obrażenia.\n\n{0} również zdaje się dostał kilka ciosów, osłaniając ranną Aeng-du.\n\n\"Przepraszam...\"\n\nAeng-du wymamrotała przez zaciśnięte zęby. W jej głosie brzmiała szczypta wstydu.",
       "kr_sha256": "8d98337a5bb2ce9c6a8d5002e3e6d769fbb4babe533dc09b8deba68b3eddf80f",
       "en_sha256": "b2fae333b55434377468b1470a1f0cd41f3a591a4c54abd31cebd7330931ff73",
       "origin": "ai"
     },
     "dataList[id=1050601].successDesc[#0]": {
-      "pl": "\"Cholera...\"\n\n\"Co się, u licha, stało?! Myślałem, że przegoniliśmy ich wszystkich!\"\n\nPo morderczej walce {0} i Aeng-du zdołali powalić lub przegonić ludzi Kurokumo Clan.\n\n\"... Dziękuję. Cieszę się, że mogliśmy im trochę pomóc.\"",
+      "pl": "\"Cholera...\"\n\n\"Co się, u licha, stało?! Myślałem, że przegoniliśmy ich wszystkich!\"\n\nPo morderczej walce {0} i Aeng-du zdołali powalić lub przegonić ludzi Klanu Kurokumo.\n\n\"... Dziękuję. Cieszę się, że mogliśmy im trochę pomóc.\"",
       "kr_sha256": "7b5d69efcbf0183e9d5b38ca4d2d97f349939f22ee977fa49072061906c8496f",
       "en_sha256": "346125679eebfb3e5815309a90a903a2364be3d0a929330642ac5a4ba258f335",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=1050603].failureDesc[#0]": {
-      "pl": "\"... Ale psota z was, drodzy~\"\n\nMoże {0} zabrzmiał niezgrabnie, gdy wykręcił się, że pochodzi z Blade Lineage. Łuk brewy cywila drgnął przez ułamek sekundy, po czym wybuchnął śmiechem.\n\n\"Czemu mieliby kręcić się tu, na tej ulicy?\"\n\n\"Dokładnie, dokładnie. Poza tym po co mieliby pomagać nam, którzy przymykaliśmy na nich oko, gdy—\"\n\n\"No już! Ciii, pilnuj języka!\"\n\n\"Ach!\"\n\nPo tej wymianie, której kontekstu nikt z nas nie pojął, nagle otrząsnęli się, jakby spostrzegli, że wciąż stoimy tuż obok.\n\n\"N-no... Mimo wszystko dziękujemy za pomoc!\"\n\n\"Ale nawet w żartach takich rzeczy nie mówcie! Nigdy nie wiadomo, co może się stać...\"\n\nPo tych słowach mieszkańcy pośpiesznie oddalili się.\n\nNic z tego nie wyszło, poza gorszym nastrojem, co nie...",
+      "pl": "\"... Ale psota z was, drodzy~\"\n\nMoże {0} zabrzmiał niezgrabnie, gdy wykręcił się, że pochodzi z Rodu Ostrza. Łuk brewy cywila drgnął przez ułamek sekundy, po czym wybuchnął śmiechem.\n\n\"Czemu mieliby kręcić się tu, na tej ulicy?\"\n\n\"Dokładnie, dokładnie. Poza tym po co mieliby pomagać nam, którzy przymykaliśmy na nich oko, gdy—\"\n\n\"No już! Ciii, pilnuj języka!\"\n\n\"Ach!\"\n\nPo tej wymianie, której kontekstu nikt z nas nie pojął, nagle otrząsnęli się, jakby spostrzegli, że wciąż stoimy tuż obok.\n\n\"N-no... Mimo wszystko dziękujemy za pomoc!\"\n\n\"Ale nawet w żartach takich rzeczy nie mówcie! Nigdy nie wiadomo, co może się stać...\"\n\nPo tych słowach mieszkańcy pośpiesznie oddalili się.\n\nNic z tego nie wyszło, poza gorszym nastrojem, co nie...",
       "kr_sha256": "66a08f82c7df3958c520586fa594f8331d3113361e4b12fa01613a148a54a893",
       "en_sha256": "ef78b65ded487d0d5fd51377fdc0e14b79bb5c5c484f1abff06f27a7c118c122",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=1050603].title": {
-      "pl": "Czarna Księga Wybór - Powiedz, że jesteście z Blade Lineage.",
+      "pl": "Czarna Księga Wybór - Powiedz, że jesteście z Rodu Ostrza.",
       "kr_sha256": "6d16c83c691398b3baed52bd96c31b79ee82df16122ee19f4aafa5e7da8a9578",
       "en_sha256": "eb378f254a2725aeaab7e3d4852593d2c56a42621f99d88d861fad4c00a3e16c",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=1050901].successDesc[#0]": {
-      "pl": "\"Ha!\"\n\nMężczyzna z mieczem przy boku chichocze.\n\n\"Odpowiadasz mądrością na głupie pytanie. Takie rozważania mają niewielkie znaczenie w Mieście, to prawda.\"\n\nŚmieje się nieco głośniej, tym razem z zapałem, po czym odrywa z broni czerwoną kitę i wręcza ją.\n\n\"Podobała mi się twoja odpowiedź. Gdybyś miał się nieprzyjemnie zderzyć z ludźmi Blade Lineage, pokaż im tę kitę.\"\n\n\"Przyda ci się, ręczę.\"\n\nPo tych słowach pomachali dłońmi i oddalili się w inną stronę.",
+      "pl": "\"Ha!\"\n\nMężczyzna z mieczem przy boku chichocze.\n\n\"Odpowiadasz mądrością na głupie pytanie. Takie rozważania mają niewielkie znaczenie w Mieście, to prawda.\"\n\nŚmieje się nieco głośniej, tym razem z zapałem, po czym odrywa z broni czerwoną kitę i wręcza ją.\n\n\"Podobała mi się twoja odpowiedź. Gdybyś miał się nieprzyjemnie zderzyć z ludźmi z Rodu Ostrza, pokaż im tę kitę.\"\n\n\"Przyda ci się, ręczę.\"\n\nPo tych słowach pomachali dłońmi i oddalili się w inną stronę.",
       "kr_sha256": "94ae917924e658929fa92489514c22b4929218de30aef4039cb9df0b7fafa35c",
       "en_sha256": "af974e36564095f17bd6335ae813842716499fcbdba677c696e0391b67ecc31d",
       "origin": "ai"

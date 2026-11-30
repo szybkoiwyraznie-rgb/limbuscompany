@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=128801].desc": {
-      "pl": "<i>Pewnego dnia zasiane przez niego ziarna pszenicy nie wykiełkowały.\nPewnego dnia przestał czuć między oddechami woń życia.</i>\n\n<i>Toteż płynie pod prąd, polując na fale.\nSzuka fal, karci je i ostatecznie doprowadza do ich zguby.</i>\n\nPo tym, jak przez głębie Amiyi przesmyknęły się słabe wspomnienia,\nrycerz Seaborn wymierza wielką włócznię w wynurzone Sea Terrors.\n\nDrga, jakby czuł wstręt, lecz nie przestaje.\n\n\"Zagradzacie drogę i przykrywacie lądy.\"\n\"Nie wolno tak.\"\n\"To jest... ląd.\"\n\nRycerz i Sea Terrors nie zdają się być po tej samej stronie.\nMoże da się z nim porozmawiać?",
+      "pl": "<i>Pewnego dnia zasiane przez niego ziarna pszenicy nie wykiełkowały.\nPewnego dnia przestał czuć między oddechami woń życia.</i>\n\n<i>Toteż płynie pod prąd, polując na fale.\nSzuka fal, karci je i ostatecznie doprowadza do ich zguby.</i>\n\nPo tym, jak przez głębie Amiyi przesmyknęły się słabe wspomnienia,\nrycerz Seaborn wymierza wielką włócznię w wynurzone Morskie Koszmary.\n\nDrga, jakby czuł wstręt, lecz nie przestaje.\n\n\"Zagradzacie drogę i przykrywacie lądy.\"\n\"Nie wolno tak.\"\n\"To jest... ląd.\"\n\nRycerz i Morskie Koszmary nie zdają się być po tej samej stronie.\nMoże da się z nim porozmawiać?",
       "kr_sha256": "c40788b9b4052013ca5dfd096da539646daf9a1e5ea3bd5733b06ea6c9ad77fe",
       "en_sha256": "b2efe292d35b9ddd46b9cea9fb983410a9a625f9cb4d8a52d5d4dfb250906f71",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=129702].desc": {
-      "pl": "Fale porwały okna na przeszłość Mayors, rychło pożerając je z pola widzenia.\n\nWygląda to niemal tak, jakby Mayors i dungeon głębin — nie, ocean sam w sobie — zlewały się w jedno.\n\n\"Większość Zniekształconych, które spotkała drużyna autobusu, przybrała formę ogólnie pojętej 'istoty żywej'.\"\n\n\"Lecz nie ma nic, co powstrzymałoby formę Zniekształconego przed przełamaniem tej granicy — kształt może być dowolny, według pragnień jednostki.\"\n\n\"Jeśli jej Zniekształcenie będzie się dalej pogłębiać... może w końcu skorodować tę samą przestrzeń, w której stoimy.\"\n\nGdy łapaliśmy oddech, z drżącej głębi potoczyło się na ziemię kilka małych maszyn.\n\nChyba te tajemnicze maszyny z domu Mayors, które widzieliśmy, prześwitując jej wspomnienia.\n\nMaszyny wciąż głośno buczały, jakby fale je połamały...\n\nNa gniazdach po bokach maszyn widziały się rozmaite przyrządy.\n\n\"Choć wyglądają drogo... to w jakiej obfitości.\"\n\n\"No wiecie. Może jest jak ci Fikserzy, co to oszaleli na punkcie kupowania każdego nowego sprzętu prosto z Workshop.\"\n\n\"He, tu jest napisane... \"Little Handy\".\"\n\n\"Struktura dziwnie podobna do \"Hand of the Saint\", którą przyniósł Inkwizytor.\"\n\n\"O rety! Czyż ta cudowna, tajemnicza maszyna zdoła wesprzeć nas w bitwach?!\"\n\nRhodes Island, tamująca hordy Sea Terrors, na pierwszy rzut oka nie ma ani chwili wytchnienia.\n\nLepiej zabrać tylko jedną, a resztę pozostawić im.\n\nPo krótkiej naradzie z Grzesznikami postanowiliśmy zabrać zaledwie jedną maszynę.",
+      "pl": "Fale porwały okna na przeszłość Mayors, rychło pożerając je z pola widzenia.\n\nWygląda to niemal tak, jakby Mayors i dungeon głębin — nie, ocean sam w sobie — zlewały się w jedno.\n\n\"Większość Zniekształconych, które spotkała drużyna autobusu, przybrała formę ogólnie pojętej 'istoty żywej'.\"\n\n\"Lecz nie ma nic, co powstrzymałoby formę Zniekształconego przed przełamaniem tej granicy — kształt może być dowolny, według pragnień jednostki.\"\n\n\"Jeśli jej Zniekształcenie będzie się dalej pogłębiać... może w końcu skorodować tę samą przestrzeń, w której stoimy.\"\n\nGdy łapaliśmy oddech, z drżącej głębi potoczyło się na ziemię kilka małych maszyn.\n\nChyba te tajemnicze maszyny z domu Mayors, które widzieliśmy, prześwitując jej wspomnienia.\n\nMaszyny wciąż głośno buczały, jakby fale je połamały...\n\nNa gniazdach po bokach maszyn widziały się rozmaite przyrządy.\n\n\"Choć wyglądają drogo... to w jakiej obfitości.\"\n\n\"No wiecie. Może jest jak ci Fikserzy, co to oszaleli na punkcie kupowania każdego nowego sprzętu prosto z Workshop.\"\n\n\"He, tu jest napisane... \"Little Handy\".\"\n\n\"Struktura dziwnie podobna do \"Hand of the Saint\", którą przyniósł Inkwizytor.\"\n\n\"O rety! Czyż ta cudowna, tajemnicza maszyna zdoła wesprzeć nas w bitwach?!\"\n\nRhodes Island, tamująca hordy Morskich Koszmarów, na pierwszy rzut oka nie ma ani chwili wytchnienia.\n\nLepiej zabrać tylko jedną, a resztę pozostawić im.\n\nPo krótkiej naradzie z Grzesznikami postanowiliśmy zabrać zaledwie jedną maszynę.",
       "kr_sha256": "8680c6fba2d35ba81325375a022849210b4fb37fb56ff34f3c02d94b0d5ed7d7",
       "en_sha256": "e849b908af65dfca8db7e07ad7dcfe6c8fb8115319310464a7704991e81fff3e",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[id=971077].title": {
-      "pl": "Kościół Głębin rozdaje tu jedzenie z Sea Terrorów pod przykrywką pomocy, by zamienić Iberczyków w Sea Terrory",
+      "pl": "Kościół Głębin rozdaje tu jedzenie z Morskich Koszmarów pod przykrywką pomocy, by zamienić Iberczyków w Morskie Koszmary",
       "kr_sha256": "3b3a708f23c71484becab3aaeba8d45f8a15485b32d87309baf0508e4971d1c0",
       "en_sha256": "5abfef39ebdaa01e8c1bb28baaafae23cf10871d94fff6d07a24852fab29fb42",
       "origin": "ai"
@@ -523,7 +523,7 @@
       "origin": "ai"
     },
     "dataList[id=971078].title": {
-      "pl": "Inkwizytor Zaciskający Walkę z Sea Terrors",
+      "pl": "Inkwizytor Zaciskający Walkę z Morskimi Koszmarami",
       "kr_sha256": "5f74da9e60376448565e37405a8cd0bd8a89c05bfc1af7ecd9c3d41c9e258823",
       "en_sha256": "2ed5e958a1153ccd4f8e2c9d95ebb78219a6fede4b32a74e2aa9f0ca660a3311",
       "origin": "ai"

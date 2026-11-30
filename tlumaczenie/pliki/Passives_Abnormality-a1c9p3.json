@@ -1243,7 +1243,7 @@
       "origin": "ai"
     },
     "dataList[id=137806].desc": {
-      "pl": "gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Adaptation”\n\nzyskuje 1 Siły [Breath] za każdym razem, gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowe 1 Siły [Breath] przy każdym trafieniu, ale zmniejsza [ObservedPerson] celu o 3\n\nzyskuje 1 Licznika [Breath] za każdym razem, gdy otrzymuje obrażenia od efektów Umiejętności ataku Grzesznika (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowe 1 Licznika [Breath] przy każdym otrzymanym trafieniu, ale zmniejsza [ObservedPerson] celu o 3\n\nobrażenia krytyczne nie rosną ani nie maleją",
+      "pl": "gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Adaptacja”\n\nzyskuje 1 Siły [Breath] za każdym razem, gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowe 1 Siły [Breath] przy każdym trafieniu, ale zmniejsza [ObservedPerson] celu o 3\n\nzyskuje 1 Licznika [Breath] za każdym razem, gdy otrzymuje obrażenia od efektów Umiejętności ataku Grzesznika (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowe 1 Licznika [Breath] przy każdym otrzymanym trafieniu, ale zmniejsza [ObservedPerson] celu o 3\n\nobrażenia krytyczne nie rosną ani nie maleją",
       "kr_sha256": "d311824a8a4b40a1df14bcc8b154534b8d25c97eea1f6034406a004c0dbc1952",
       "en_sha256": "51788faa5d4b9067c060f7b215d95de5c10785abf5d603f5bb87ecb262471baa",
       "origin": "ai"
@@ -1255,7 +1255,7 @@
       "origin": "ai"
     },
     "dataList[id=137807].desc": {
-      "pl": "gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Defense Mechanism”\n\nna Początku tury zyskuje Tarczę równą 15% brakującego HP (HP Tarczy nie może przekroczyć 5% Maks. HP)\n- jeżeli jednostka ma [Combustion], traci ([Combustion] Licznik x 2)% HP Tarczy\n- Tarcza otrzymuje +150% obrażeń od efektów [Burst]\n\nna koniec tury, jeżeli Tarcza zyskana dzięki temu efektowi została zniszczona, przez resztę tej walki na Początku tury zyskuje 2 [DefenseDown] za każde jej zniszczenie (maks. 10)",
+      "pl": "gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Mechanizm obronny”\n\nna Początku tury zyskuje Tarczę równą 15% brakującego HP (HP Tarczy nie może przekroczyć 5% Maks. HP)\n- jeżeli jednostka ma [Combustion], traci ([Combustion] Licznik x 2)% HP Tarczy\n- Tarcza otrzymuje +150% obrażeń od efektów [Burst]\n\nna koniec tury, jeżeli Tarcza zyskana dzięki temu efektowi została zniszczona, przez resztę tej walki na Początku tury zyskuje 2 [DefenseDown] za każde jej zniszczenie (maks. 10)",
       "kr_sha256": "4417e4f0434e4cb820df0ee0cccc07bc723b3e3d7f37d69fbe9d03a00f9e35d4",
       "en_sha256": "1b3846945b55be1aff8b0c8bf8214671142f7b6ef56cdec958e28aee41c5b6c6",
       "origin": "ai"
@@ -1267,7 +1267,7 @@
       "origin": "ai"
     },
     "dataList[id=137808].desc": {
-      "pl": "gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Confirmation Bias”\n\nna Początku tury <color=#ff6000><mark=#ff000040><b><u>zyskuje 3 [Vulnerable]</u></b></mark></color> i traci 15 SP\nna koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 cele; w kolejności od najwyższego SP; nie kumuluje się na tym samym celu)\n(nie uruchamia się, gdy Hohenheim jest w Panice)",
+      "pl": "gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Efekt potwierdzenia”\n\nna Początku tury <color=#ff6000><mark=#ff000040><b><u>zyskuje 3 [Vulnerable]</u></b></mark></color> i traci 15 SP\nna koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 cele; w kolejności od najwyższego SP; nie kumuluje się na tym samym celu)\n(nie uruchamia się, gdy Hohenheim jest w Panice)",
       "kr_sha256": "b5577bd1eae77580e82c65374adcd2694ead71c6af800e858fb94e156b0f5637",
       "en_sha256": "2b5d5679676da909767bce4b5888a85e29b04ade5b21f51ef1bc6b38a761c91c",
       "origin": "ai"
@@ -1303,7 +1303,7 @@
       "origin": "ai"
     },
     "dataList[id=137811].desc": {
-      "pl": "gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Adaptation”\n\nzyskuje 1 Siły [Breath] za każdym razem, gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowe 1 Siły [Breath] przy każdym trafieniu, ale zmniejsza [ObservedPerson] celu o 3\n\nzyskuje 1 Licznika [Breath] za każdym razem, gdy otrzymuje obrażenia od efektów Umiejętności ataku Grzesznika (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowe 1 Licznika [Breath] przy każdym otrzymanym trafieniu, ale zmniejsza [ObservedPerson] celu o 3\n\nobrażenia krytyczne nie rosną ani nie maleją",
+      "pl": "gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Adaptacja”\n\nzyskuje 1 Siły [Breath] za każdym razem, gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowe 1 Siły [Breath] przy każdym trafieniu, ale zmniejsza [ObservedPerson] celu o 3\n\nzyskuje 1 Licznika [Breath] za każdym razem, gdy otrzymuje obrażenia od efektów Umiejętności ataku Grzesznika (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowe 1 Licznika [Breath] przy każdym otrzymanym trafieniu, ale zmniejsza [ObservedPerson] celu o 3\n\nobrażenia krytyczne nie rosną ani nie maleją",
       "kr_sha256": "d311824a8a4b40a1df14bcc8b154534b8d25c97eea1f6034406a004c0dbc1952",
       "en_sha256": "51788faa5d4b9067c060f7b215d95de5c10785abf5d603f5bb87ecb262471baa",
       "origin": "ai"

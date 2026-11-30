@@ -3691,9 +3691,9 @@ Nie trzeba mówić, że wnet świat ognia spadł na Grzeszników.
 przy użyciu „Ardor Blossom Star” z liczbą [Ognik] równą 0, dodatkowo używa „Stoke the Flames”
 - **Zazębujący się Szkarłatny Płomień** — jeżeli ta jednostka ma [Ognik], przekształca liczbę Umiejętności niebędących Gniewem równą Licznikowi [Ognik] w Umiejętności Gniewu
 
-przy trafieniu nakłada [Podpalenie] równy (liczba Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze)
+przy trafieniu nakłada [Podpalenie] równy (liczba Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze)
 
-przy trafieniu przywraca HP równe (liczba Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze x 2)
+przy trafieniu przywraca HP równe (liczba Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze x 2)
 - **Ostatni Ognik** — przy 30% HP lub mniej, zyskuje o 1 więcej [Ognik]
 - **Płonący Ognik** — przekształca liczbę Umiejętności innych Gniewu równą Licznikowi [Ognik] w Umiejętności Gniewu
 - **Płonące Skrzydła - Częściowe Zwolnienie Tłumienia** — nie otrzymuje obrażeń od [Podpalenie]
@@ -4724,9 +4724,9 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 przy użyciu „Ardor Blossom Star” z liczbą [Ognik] równą 0, dodatkowo używa „Stoke the Flames”
 - **Zazębujący się Szkarłatny Płomień** — jeżeli ta jednostka ma [Ognik], przekształca liczbę Umiejętności niebędących Gniewem równą Licznikowi [Ognik] w Umiejętności Gniewu
 
-przy trafieniu nakłada [Podpalenie] równy (liczba Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze)
+przy trafieniu nakłada [Podpalenie] równy (liczba Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze)
 
-przy trafieniu przywraca HP równe (liczba Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze x 2)
+przy trafieniu przywraca HP równe (liczba Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze x 2)
 - **Ostatni Ognik** — przy 30% HP lub mniej, zyskuje o 1 więcej [Ognik]
 - **Płonący Ognik** — przekształca liczbę Umiejętności innych Gniewu równą Licznikowi [Ognik] w Umiejętności Gniewu
 

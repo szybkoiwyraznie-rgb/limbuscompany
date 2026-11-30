@@ -79,25 +79,25 @@
       "origin": "ai"
     },
     "dataList[id=132004].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada Licznika [Combustion] równy liczbie Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze",
+      "pl": "[OnSucceedAttack] nakłada Licznika [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze",
       "kr_sha256": "d25bc88bc94685ba420fe02135a840108dd353b8e1d1575bbaa0fa8d7999f223",
       "en_sha256": "4d2fce37d1b9f81d9e5f4248c3803afab193a198c86175ed7bc3298806a7e6c1",
       "origin": "ai"
     },
     "dataList[id=132004].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] wrogowi z najniższą Szybkością nakłada Licznika [Combustion] równy liczbie Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze",
+      "pl": "[OnSucceedAttackHead] wrogowi z najniższą Szybkością nakłada Licznika [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze",
       "kr_sha256": "4ee58d1ba311dd428402e77e416615fa2f8203305499dc797e50c889477658ce",
       "en_sha256": "c8537cda90afcd6033c07397335c259812c7dec15f49598090e514f5950e146c",
       "origin": "ai"
     },
     "dataList[id=132004].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada [Combustion] równy liczbie Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze",
+      "pl": "[OnSucceedAttack] nakłada [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze",
       "kr_sha256": "3fce0dce3fcf2489fa3bf9252fbc306c01f325860cd7d6e1bcbfd189f92dc8f6",
       "en_sha256": "7d962663993bcbaf0f2ee2bcb6439f965bcc4fc75aa66b75c029260eec801186",
       "origin": "ai"
     },
     "dataList[id=132004].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] wrogowi z najniższą Szybkością nakłada [Combustion] równy liczbie Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze",
+      "pl": "[OnSucceedAttackHead] wrogowi z najniższą Szybkością nakłada [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze",
       "kr_sha256": "33d8c91461880b9ab170f2e539ab07bb34f7443549bde12ec49cdf7b808401e2",
       "en_sha256": "f3560bc4648889fdcf47ab513b0e15b402dd8e56eb0f657b0a57dbbdd9d65475",
       "origin": "ai"
@@ -121,13 +121,13 @@
       "origin": "ai"
     },
     "dataList[id=132005].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada [Combustion] równy liczbie Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze",
+      "pl": "[OnSucceedAttack] nakłada [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze",
       "kr_sha256": "3fce0dce3fcf2489fa3bf9252fbc306c01f325860cd7d6e1bcbfd189f92dc8f6",
       "en_sha256": "7d962663993bcbaf0f2ee2bcb6439f965bcc4fc75aa66b75c029260eec801186",
       "origin": "ai"
     },
     "dataList[id=132005].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] wrogowi z najniższą Szybkością nakłada [Combustion] i Licznik [Combustion] równy liczbie Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze",
+      "pl": "[UnBrokenCoinOnSucceedAttack] wrogowi z najniższą Szybkością nakłada [Combustion] i Licznik [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze",
       "kr_sha256": "12de5dd691cf24099507a249dc4200bcd8638a0ee9da5ee0178cece5bab5d759",
       "en_sha256": "33e0d3534d579db946582e0d57adb982f15fb70d08930a4e2cbd215f3196d8ba",
       "origin": "ai"
@@ -139,13 +139,13 @@
       "origin": "ai"
     },
     "dataList[id=132005].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada [Combustion] równy liczbie Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze",
+      "pl": "[OnSucceedAttack] nakłada [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze",
       "kr_sha256": "3fce0dce3fcf2489fa3bf9252fbc306c01f325860cd7d6e1bcbfd189f92dc8f6",
       "en_sha256": "7d962663993bcbaf0f2ee2bcb6439f965bcc4fc75aa66b75c029260eec801186",
       "origin": "ai"
     },
     "dataList[id=132005].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] wrogowi z najniższą Szybkością nakłada [Combustion] i Licznik [Combustion] równy liczbie Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze",
+      "pl": "[UnBrokenCoinOnSucceedAttack] wrogowi z najniższą Szybkością nakłada [Combustion] i Licznik [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze",
       "kr_sha256": "12de5dd691cf24099507a249dc4200bcd8638a0ee9da5ee0178cece5bab5d759",
       "en_sha256": "33e0d3534d579db946582e0d57adb982f15fb70d08930a4e2cbd215f3196d8ba",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=132005].levelList[level=1].desc": {
-      "pl": "zyskuje Moc Starcia równą (liczba Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze x 2)\n[WhenUse] nakłada (# Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze x 2) [Combustion] wszystkim wrogom\n[DefeatDuel] zyskuje następujące efekty:\n- ta Umiejętność ataku zadaje 0 obrażeń\n- usuwa [Combustion] wszystkich celów\n- ilość nakładanych przez tę Umiejętność [Combustion] i Liczników [Combustion] maleje o połowę",
+      "pl": "zyskuje Moc Starcia równą (liczba Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze x 2)\n[WhenUse] nakłada (# Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze x 2) [Combustion] wszystkim wrogom\n[DefeatDuel] zyskuje następujące efekty:\n- ta Umiejętność ataku zadaje 0 obrażeń\n- usuwa [Combustion] wszystkich celów\n- ilość nakładanych przez tę Umiejętność [Combustion] i Liczników [Combustion] maleje o połowę",
       "kr_sha256": "82ec9674049262ef03c248f7334d7e1289e4abc062db923b7687bb5a6dc8a17b",
       "en_sha256": "792e8147d4e13652308bf53a12e1a4f4b031a30c41ccea0dfc963280ef3840fd",
       "origin": "ai"
@@ -1105,13 +1105,13 @@
       "origin": "ai"
     },
     "dataList[id=877205].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada [Combustion] równy liczbie Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze",
+      "pl": "[OnSucceedAttack] nakłada [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze",
       "kr_sha256": "3fce0dce3fcf2489fa3bf9252fbc306c01f325860cd7d6e1bcbfd189f92dc8f6",
       "en_sha256": "7d962663993bcbaf0f2ee2bcb6439f965bcc4fc75aa66b75c029260eec801186",
       "origin": "ai"
     },
     "dataList[id=877205].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] wrogowi z najniższą Szybkością nakłada [Combustion] i Licznik [Combustion] równy liczbie Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze",
+      "pl": "[UnBrokenCoinOnSucceedAttack] wrogowi z najniższą Szybkością nakłada [Combustion] i Licznik [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze",
       "kr_sha256": "12de5dd691cf24099507a249dc4200bcd8638a0ee9da5ee0178cece5bab5d759",
       "en_sha256": "33e0d3534d579db946582e0d57adb982f15fb70d08930a4e2cbd215f3196d8ba",
       "origin": "ai"
@@ -1123,13 +1123,13 @@
       "origin": "ai"
     },
     "dataList[id=877205].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada [Combustion] równy liczbie Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze",
+      "pl": "[OnSucceedAttack] nakłada [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze",
       "kr_sha256": "3fce0dce3fcf2489fa3bf9252fbc306c01f325860cd7d6e1bcbfd189f92dc8f6",
       "en_sha256": "7d962663993bcbaf0f2ee2bcb6439f965bcc4fc75aa66b75c029260eec801186",
       "origin": "ai"
     },
     "dataList[id=877205].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] wrogowi z najniższą Szybkością nakłada [Combustion] i Licznik [Combustion] równy liczbie Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze",
+      "pl": "[UnBrokenCoinOnSucceedAttack] wrogowi z najniższą Szybkością nakłada [Combustion] i Licznik [Combustion] równy liczbie Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze",
       "kr_sha256": "12de5dd691cf24099507a249dc4200bcd8638a0ee9da5ee0178cece5bab5d759",
       "en_sha256": "d4ed12f213a1db1c048e85de6005a47ddb5595a825b8f6400a179566d1af1eac",
       "origin": "ai"
@@ -1153,7 +1153,7 @@
       "origin": "ai"
     },
     "dataList[id=877205].levelList[level=1].desc": {
-      "pl": "zyskuje Moc Starcia równą (liczba Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze x 2)\n[WhenUse] nakłada (# Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze x 2) [Combustion] wszystkim wrogom\n[DefeatDuel] zyskuje następujące efekty:\n- ta Umiejętność ataku zadaje 0 obrażeń\n- usuwa [Combustion] wszystkich celów\n- ilość nakładanych przez tę Umiejętność [Combustion] i Liczników [Combustion] maleje o połowę",
+      "pl": "zyskuje Moc Starcia równą (liczba Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze x 2)\n[WhenUse] nakłada (# Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze x 2) [Combustion] wszystkim wrogom\n[DefeatDuel] zyskuje następujące efekty:\n- ta Umiejętność ataku zadaje 0 obrażeń\n- usuwa [Combustion] wszystkich celów\n- ilość nakładanych przez tę Umiejętność [Combustion] i Liczników [Combustion] maleje o połowę",
       "kr_sha256": "82ec9674049262ef03c248f7334d7e1289e4abc062db923b7687bb5a6dc8a17b",
       "en_sha256": "792e8147d4e13652308bf53a12e1a4f4b031a30c41ccea0dfc963280ef3840fd",
       "origin": "ai"

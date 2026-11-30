@@ -141,6 +141,14 @@
     "zwrotki/ai/K09_komunikat_wyniku_talizmany"
    ],
    "opis": "Korekta (E-096): komunikat wyniku punktu wyboru 804701 (AbEventsResultLog) — „So That No One Will Cry zyskuje 5 Reattached Curse Talisman” → „By Nikt Nie Płakał zyskuje 5 Ponownie Naklejonych Talizmanów Klątwy” (nazwy z Enemies i Bufs). Tabela paczki_ai/K09_komunikat_wyniku_talizmany.tsv, tools/korekta_ai.py podmiany. Wpis zostaje origin: ai."
+  },
+  {
+   "id": "K10",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K10_angielskie_nazwy_w_tekstach"
+   ],
+   "opis": "Korekta (E-097): Mżawka → Ślepy Deszcz (Enemies 8043, glosariusz Tłumacza 여우비) oraz angielskie nazwy własne pozostawione w tekstach AI (AbEvents, AbEventsResultLog, ActionEvents, Passives, Skills, BattleKeywords/Bufs, AbDlg, BattleAnnouncer, StoryTheater) w odmienionych formach: Ród Ostrza, Klan Kurokumo, Motyl Splątanych Żywotów, Ćma Szkarłatnego Płomienia, Morski Koszmar, Zniekształcony Hohenheim i jego pasywki, Peccatula Zazdrości, Wstrząsowa Stonoga, Fabryka Ulepszeń w Ruchu, Umiejętność ataku o Afiniczności, Gitara Harmonia, Bolus Mao, Zgniot Złych. 203 adresy. Tabela paczki_ai/K10_angielskie_nazwy_w_tekstach.tsv, tools/korekta_ai.py podmiany (czyta wyłącznie wpisy origin: ai — teksty Tłumacza nietknięte). Wpisy zostają origin: ai."
   }
  ]
 }

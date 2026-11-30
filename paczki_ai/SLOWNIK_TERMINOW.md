@@ -28,6 +28,10 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 | Don Kichot(a) | **Don Quixote** (nieodmienne, r. żeński) | terminologia.md |
 | Ishmaela, Charonowi, Hong Lua… | **Ishmael**, **Charon**, **Hong Lu** — nieodmienne | terminologia.md |
 | Piekielny Kurczak | **Hell’s Chicken** (bez tłumaczenia, WIĄŻĄCE) | glossary 헬스 치킨 |
+| Mżawka (여우비) | **Ślepy Deszcz** | glossary 여우비 (K08, K10) |
+| Sea Terror (bez tłumaczenia), Postrach Mórz | **Morski Koszmar** (l.mn. **Morskie Koszmary**; „Asymilacja Morskiego Koszmaru”) | lock krmap P37, większość magazynu (K10, E-097) |
+| Wykrzywiony / Distorted Hohenheim | **Zniekształcony Hohenheim** (D. Zniekształconego Hohenheima) | glossary 뒤틀림 (K10) |
+| Motyl Splątanego Żywotu / Splątanych Życiów / Splecionych Żywotów | **Motyl Splątanych Żywotów** | P22 (K10) |
 | Gang/Szajka Tieqiu, 콩콩이파 | **Ekipa Tieqiu**, **Gang Tingtang** | glossary R1 |
 | Naznaczające Zło, Rozdzierające Serca, Koniec Snu, Nierozerwalne, Pod Spojrzeniem | **Uznana za zło**, **Rozdarty**, **Przebudzona**, **Nierozerwana**, **Obserwowany**; także **Niezmienny**, **Skazany na patrzenie** | terminologia.md (tytuły Canto IV–X) |
 | Oddam Ciało, by Złamać Ich Kości; Czas Zabijania Czasu; Okresowe Badania LCB; Nocne Sprzątanie; Wiosenny Szlif; Pielgrzymka Współczucia; Splatanie Pasm; Pamięć Doświadczenia | **Poświęcić ciało, by zmiażdżyć kości**; **Czas zabijania czasu**; **Okresowe badania LCB**; **Nocne zamiatanie**; **Wiosenne szlify**; **Pielgrzymka dobrej woli**; **Splatanie nici**; **Pamięć doświadczeń** | glossary (tytuły Intervallo) |

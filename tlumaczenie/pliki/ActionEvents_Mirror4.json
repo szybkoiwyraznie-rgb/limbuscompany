@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=97101202].desc": {
-      "pl": "„Dziękujemy, wielkie dzięki...”\n\nMieszkańcy, oswobodzeni od groźby Kurokumo Clan, po kolei kłaniają się i dziękują nam.\n\n„Lecz... Nie wyglądacie na miejscowych.”\n\n„Jeśli nie przeszkadza to naszemu pytaniu... kimże jesteście?”",
+      "pl": "„Dziękujemy, wielkie dzięki...”\n\nMieszkańcy, oswobodzeni od groźby Klanu Kurokumo, po kolei kłaniają się i dziękują nam.\n\n„Lecz... Nie wyglądacie na miejscowych.”\n\n„Jeśli nie przeszkadza to naszemu pytaniu... kimże jesteście?”",
       "kr_sha256": "0b0500640df7847a588006d8dbb0077fab425480d0385d877e39e981e82f2963",
       "en_sha256": "67a86e750fdcb6baa4165605329b4dc34454d98825f688e5907f1e4eba097923",
       "origin": "ai"
@@ -151,13 +151,13 @@
       "origin": "ai"
     },
     "dataList[id=97101202].options[#0].result[#0]": {
-      "pl": "„Eee...?”\n\nMieszkańcy wyglądają na zdezorientowanych.\n\n„Po prostu... „przechodzi pan obok” z taką gromadą ludzi za sobą?”\n\nMoże powinienem był się bardziej zastanowić, zanim odpowiem...\n\n„Po co pan nam pomaga, skoro nie ma nic do czynienia z Kurokumo Clan...?”\n\nSpojrzeli na siebie, wyraźnie zdezorientowani.\n\n„N-niemniej dziękujemy.”\n\n„U-udanych dalszych przechadzek!”\n\nPo tych słowach pośpiesznie oddalili się z miejsca.",
+      "pl": "„Eee...?”\n\nMieszkańcy wyglądają na zdezorientowanych.\n\n„Po prostu... „przechodzi pan obok” z taką gromadą ludzi za sobą?”\n\nMoże powinienem był się bardziej zastanowić, zanim odpowiem...\n\n„Po co pan nam pomaga, skoro nie ma nic do czynienia z Klanem Kurokumo...?”\n\nSpojrzeli na siebie, wyraźnie zdezorientowani.\n\n„N-niemniej dziękujemy.”\n\n„U-udanych dalszych przechadzek!”\n\nPo tych słowach pośpiesznie oddalili się z miejsca.",
       "kr_sha256": "786030d54e313193b5588c464071341cb626304e487baa88bdce5399364c64c8",
       "en_sha256": "c712671eda9ece04a98dee7a9244616332ab5f33239c1f4717456127093c69ba",
       "origin": "ai"
     },
     "dataList[id=97101202].options[#1].message": {
-      "pl": "Mówimy, że jesteśmy z Blade Lineage.",
+      "pl": "Mówimy, że jesteśmy z Rodu Ostrza.",
       "kr_sha256": "d3c709be107646c095276014bebe46591cea8c430e2da8c1457b1b59d26289de",
       "en_sha256": "edb2ef524570b956a612665bfebf90f84e8302928f4a454f84dd00164b40806e",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=971012].desc": {
-      "pl": "„To teren Kurokumo Clan od tej pory.”\n\n„Trudno wam zrozumieć, że za korzystanie z naszej drogi trzeba płacić myto? Co?”\n\nLudzie w szatach Kurokumo Clan zasłaniają drogę nieuzbrojonym mieszkańcom, strasząc ich.\n\n„... Widocznie ta wymówka wystarczyła im, by dotlić i nasz teren.”\n\nAeng-du nie ukrywa swojej oburzenia. Zgrzyta zębami.\n\nCo z nimi zrobimy?",
+      "pl": "„To teren Klanu Kurokumo od tej pory.”\n\n„Trudno wam zrozumieć, że za korzystanie z naszej drogi trzeba płacić myto? Co?”\n\nLudzie w szatach Klanu Kurokumo zasłaniają drogę nieuzbrojonym mieszkańcom, strasząc ich.\n\n„... Widocznie ta wymówka wystarczyła im, by dotlić i nasz teren.”\n\nAeng-du nie ukrywa swojej oburzenia. Zgrzyta zębami.\n\nCo z nimi zrobimy?",
       "kr_sha256": "ffafe2bce120c8e7bd6ae076dbb21ab6b1129c3a73bd1f2fe410c2a0cdece153",
       "en_sha256": "365bf6406d38263105eab529507ec5a923bbdff06def78533ecde8e2cecf454e",
       "origin": "ai"
@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=971016].desc": {
-      "pl": "Wzdłuż kamiennej płoty dobiegają głosy dwóch wędrowców. Oboje noszą przy boku klingi.\n\n„Żal mi tu ludzi...”\n\n„Cóż, decyzja Skrzydła jest dla jego piór ostateczna. Mało mogą zrobić.”\n\nUbiór jednego z nich wyraźnie odstaje — może to nie stąd.\n\n„Jednak to, że pozwolili Kurokumo Clan wejść tak głęboko, to już przesada.”\n\n„Skrzydło zajęte jest innym: furkotaniem skrzydeł. Reszta staje się nieistotna.”\n\nBrzmi jak rozmowa o obecnym S Corp.\n\n„Kolejni obcy. Jak wygodnie.”\n\nPara zatrzymuje się i odwraca do nas twarze.\n\n„Kurokumo Clan... nie. Nie nosicie ich szat. Nie wyglądacie też na chłopów łaknących zysku w chaosie Zaułków...”\n\n„No cóż. Co wy, obcy, sądzicie o obecnym klimacie?”\n\nCo na to odpowiedzieć?",
+      "pl": "Wzdłuż kamiennej płoty dobiegają głosy dwóch wędrowców. Oboje noszą przy boku klingi.\n\n„Żal mi tu ludzi...”\n\n„Cóż, decyzja Skrzydła jest dla jego piór ostateczna. Mało mogą zrobić.”\n\nUbiór jednego z nich wyraźnie odstaje — może to nie stąd.\n\n„Jednak to, że pozwolili Klanowi Kurokumo wejść tak głęboko, to już przesada.”\n\n„Skrzydło zajęte jest innym: furkotaniem skrzydeł. Reszta staje się nieistotna.”\n\nBrzmi jak rozmowa o obecnym S Corp.\n\n„Kolejni obcy. Jak wygodnie.”\n\nPara zatrzymuje się i odwraca do nas twarze.\n\n„Klan Kurokumo... nie. Nie nosicie ich szat. Nie wyglądacie też na chłopów łaknących zysku w chaosie Zaułków...”\n\n„No cóż. Co wy, obcy, sądzicie o obecnym klimacie?”\n\nCo na to odpowiedzieć?",
       "kr_sha256": "3c8c7d647b204cf953308d28c57c787d0226da907e18e200f243f21b481d2b42",
       "en_sha256": "6fb46f3c0450f5ae7a145c5e5c003f6f954e8d6e94ce603017da2197f4974f8e",
       "origin": "ai"

@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=857702].desc": {
-      "pl": "przy trafieniu, nakłada [Combustion] w liczbie równej liczbie Umiejętności Atrybutu Gniewu, których Ardor Blossom Moth użyje w tej turze.\nprzy trafieniu, przywraca HP równe (liczba Umiejętności Atrybutu Gniewu, których Ardor Blossom Moth użyje w tej turze x 2).",
+      "pl": "przy trafieniu, nakłada [Combustion] w liczbie równej liczbie Umiejętności Atrybutu Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze.\nprzy trafieniu, przywraca HP równe (liczba Umiejętności Atrybutu Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze x 2).",
       "kr_sha256": "6d11b01e611c92cfe6fb17accbbc25537834d49112b0d06f5d0b042dbfb5ca54",
       "en_sha256": "46c67ed864feec92544c3e05b7284d28b14ac4354705e3248dc47baa67df1edf",
       "origin": "ai"

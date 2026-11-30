@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=971045].desc": {
-      "pl": "Wewnątrz jednostki izolacyjnej widzimy Ardor Blossom Moth.\n\nMałe, karmazynowe cząstki płomienia otaczają ją jak aura.\n\nPłonące skrzydła gasną na jedną chwilę, by w następnej wrzać z pełną siłą...\n\nNieustająca próba podpalenia wszystkiego wokół niej.\n\n„Cóż za piękny okaz, ten Ardor Blossom Moth. Skończyliście obserwacje?”\n\n„Niedawno nauczyliśmy się bardzo dużo o tej Anomalii.”\n\n„Wciąż jest wiele nieznajomych, lecz i tak.”\n\n„Nawiasem mówiąc, pytanie na gorąco. Jaki podarunek E.G.O można zdobyć z Ardor Blossom Moth?”",
+      "pl": "Wewnątrz jednostki izolacyjnej widzimy Ćmę Szkarłatnego Płomienia.\n\nMałe, karmazynowe cząstki płomienia otaczają ją jak aura.\n\nPłonące skrzydła gasną na jedną chwilę, by w następnej wrzać z pełną siłą...\n\nNieustająca próba podpalenia wszystkiego wokół niej.\n\n„Cóż za piękny okaz, ta Ćma Szkarłatnego Płomienia. Skończyliście obserwacje?”\n\n„Niedawno nauczyliśmy się bardzo dużo o tej Anomalii.”\n\n„Wciąż jest wiele nieznajomych, lecz i tak.”\n\n„Nawiasem mówiąc, pytanie na gorąco. Jaki podarunek E.G.O można zdobyć z Ćmy Szkarłatnego Płomienia?”",
       "kr_sha256": "0eef1e56fe4e768bc5990003ee86daf244ab42b50bc9c884fec6d7e9f83cd6ce",
       "en_sha256": "5f9be3fc801e98cce8e14c069fc542055f45992dc172638a43e476ce102eca41",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=971045].options[#1].result[#0]": {
-      "pl": "„To była właśnie ta nazwa. Znacie Ardor Blossom Moth bardzo dobrze.”\n\n„Lecz to nie wszystko. Niedawno zaczęła też wydawać te rzeczy.”\n\n„Weźcie to ze sobą. Po prostu cieszę się, że spotkałem pokrewną duszę.”\n\nOtrzymujecie płonący, migoczący płomień. Zdaje się pochodzić bezpośrednio od samej Ardor Blossom Moth.",
+      "pl": "„To była właśnie ta nazwa. Znacie Ćmę Szkarłatnego Płomienia bardzo dobrze.”\n\n„Lecz to nie wszystko. Niedawno zaczęła też wydawać te rzeczy.”\n\n„Weźcie to ze sobą. Po prostu cieszę się, że spotkałem pokrewną duszę.”\n\nOtrzymujecie płonący, migoczący płomień. Zdaje się pochodzić bezpośrednio od samej Ćmy Szkarłatnego Płomienia.",
       "kr_sha256": "1093d0ae5b7fa38b9a2bd576a69afe8b2f270fbf0cf1913b5673e67dd8884c71",
       "en_sha256": "6d83495948ce418dff0d7d79847a92373cd4021c8745d3fb1fa932ddfb266170",
       "origin": "ai"

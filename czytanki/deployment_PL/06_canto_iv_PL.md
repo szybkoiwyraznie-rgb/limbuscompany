@@ -5356,9 +5356,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Etap 4-47 · Sala Projekcyjna
 
-- **Fala 1:** Lobotomy E.G.O::Mżawka - Dongbaek ×1 (poz. 35); Stary Parasol ×4 (poz. 34) (wsparcie)
+- **Fala 1:** Lobotomy E.G.O::Ślepy Deszcz - Dongbaek ×1 (poz. 35); Stary Parasol ×4 (poz. 34) (wsparcie)
 
-#### Lobotomy E.G.O::Mżawka - Dongbaek
+#### Lobotomy E.G.O::Ślepy Deszcz - Dongbaek
 
 *Wystąpienia: ×1 (poz. 35).*
 
@@ -7405,7 +7405,7 @@ wszystkie Części Drifting Fox otrzymują 2 Spętania i 1 Odłamki Parasola.
 
 *‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1** — Shock Centipede *(`AbEvents` 804501)*
+**Punkt wyboru 1** *(`AbEvents` 804501)*
 
 *Zapowiedź:* Stonoga wije się, jakby zamierzała się zwinąć.
 

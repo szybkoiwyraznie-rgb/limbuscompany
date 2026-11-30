@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=956401].name": {
-      "pl": "Iluzoryczny Motyl Splątanego Żywotu::Wydarzenie Wyboru — Przeszłość",
+      "pl": "Iluzoryczny Motyl Splątanych Żywotów::Wydarzenie Wyboru — Przeszłość",
       "kr_sha256": "904dd0045d9d4c10ab812cef1f24773d278536008477b68a3ec8dd5d93198c79",
       "en_sha256": "94e6c5ff576a68e79828ccce1a5f90709d6d00806a1e43ea3e894b5370500eef",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=956401].options[#0].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywnego \"Past\":\n\"Gdy zostaje trafiona przez Grzesznika, Butterfly of Entangled Lives nakłada na tego Grzesznika Poparzenie i Licznik Poparzenia\"",
+      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Imago w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywu „Przeszłość”:\n„Gdy Motyl Splątanych Żywotów zostaje trafiony przez Grzesznika, nakłada na niego Podpalenie i Licznik Podpalenia”",
       "kr_sha256": "de5a6976814a30289cfb0fb6e775ad2862a6c10c9464fb99d68d975bc91d4f85",
       "en_sha256": "469c3c8881dd35e7246d10cc3fc7e116956c29cbc1a46a733ec7289af4f96705",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=956401].options[#1].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywnego \"Past\":\n\"Umiejętność 'Kalpāgni', ekskluzywna dla stanu 'In the Past' Butterfly of Entangled Lives, zyskuje Moc Końcową, a jej ostatnia Moneta zadaje obrażenia Poczytalności przy trafieniu\"",
+      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywu „Przeszłość”:\n„Umiejętność »Kalpāgni«, dostępna wyłącznie w Stanie Przeszłości Motyla Splątanych Żywotów, zyskuje Moc Końcową, a jej ostatnia Moneta zadaje obrażenia Poczytalności przy trafieniu”",
       "kr_sha256": "37fe570987fdc4e0bca829707f13428e85ce6cb62a4f5b85d322291dcb78d8ea",
       "en_sha256": "7af72cfdf162b9efdb08d2e8664433dc5fdeb7acefff4ccb0d9cd3113350e8b6",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=956401].options[#2].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje trzeci efekt Pasywnego \"Past\":\n\"Butterfly of Entangled Lives nakłada Spadek Wydajności Leczenia PŻ i Kruchość Gniewu na Grzeszników posiadających dostateczną ilość Poparzenia\"",
+      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Imago w Sekcji 5 wyłączony zostaje trzeci efekt Pasywu „Przeszłość”:\n„Motyl Splątanych Żywotów nakłada Spadek Wydajności Leczenia PŻ i Kruchość Gniewu na Grzeszników z dostatecznym Podpaleniem”",
       "kr_sha256": "f931f6c3b51b78840af8d182ceb26ab7422c6c168c8aeac9826d625fd401d567",
       "en_sha256": "16f2721084e8a18133010dad9237e586a6e6d8e88a56c8a3c0f7cbb35fc9a5a0",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=956501].name": {
-      "pl": "Iluzoryczny Motyl Splątanego Żywotu::Wydarzenie Wyboru — Teraźniejszość",
+      "pl": "Iluzoryczny Motyl Splątanych Żywotów::Wydarzenie Wyboru — Teraźniejszość",
       "kr_sha256": "221b41f0f4cea6ef1129c87a48d7bca50392f4547be53f85647519808ffa4f70",
       "en_sha256": "f35bfbe5dc2977c9c3c8bf2c2c3f9fa1b86a083a7e1403aef54c2994881af530",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=956501].options[#0].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywnego \"Present\":\n\"Gdy Butterfly of Entangled Lives trafia krytycznie, nie traci Licznika Oddechu; na początku tury zyskuje dużą ilość Mocy i Licznika Oddechu\"",
+      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Imago w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywu „Teraźniejszość”:\n„Gdy Motyl Splątanych Żywotów trafia krytycznie, nie traci Licznika Oddechu; na początku tury zyskuje dużo Siły i Licznika Oddechu”",
       "kr_sha256": "a934fc25f1ec47073221af36072af52fee8403cbf1e72b4155de15c561a38bcb",
       "en_sha256": "7b43d49fb7f5d2cbba35c89f6721402b44e389dd87c0f37c1d195b954874647a",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=956501].options[#1].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywnego \"Present\":\n\"Umiejętność 'Smite the Wicked', ekskluzywna dla stanu 'In the Present' Butterfly of Entangled Lives, zyskuje Moc Końcową, a jej ostatnia Moneta podnosi próg Przełamania przy trafieniu\"",
+      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywu „Teraźniejszość”:\n„Umiejętność »Zgniot Złych«, dostępna wyłącznie w Stanie Teraźniejszości Motyla Splątanych Żywotów, zyskuje Moc Końcową, a jej ostatnia Moneta podnosi próg Przełamania przy trafieniu”",
       "kr_sha256": "01b4c2bb52ff369368c840e48b58a297042673c94e658e85832ba86a5c147e58",
       "en_sha256": "4010d08fd2edaa4009f8371469379f309eb5a8cdddc66f851da54ccd74bdc37b",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=956501].options[#2].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje trzeci efekt Pasywnego \"Present\":\n\"Butterfly of Entangled Lives zadaje większe obrażenia przy trafieniu krytycznym w zależności od swojej Mocy i Licznika Oddechu\"",
+      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Imago w Sekcji 5 wyłączony zostaje trzeci efekt Pasywu „Teraźniejszość”:\n„Motyl Splątanych Żywotów zadaje większe obrażenia przy trafieniu krytycznym w zależności od swojej Siły i Licznika Oddechu”",
       "kr_sha256": "988721d54a1a4a792ad550246cf4b04d08f8630bbb98e22925fb526874072172",
       "en_sha256": "59712913e85fd90255c880b14143df9b3ce8b7ca326450b688c2f727f5cbb6c7",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=956601].name": {
-      "pl": "Iluzoryczny Motyl Splątanego Żywotu::Wydarzenie Wyboru — Przyszłość",
+      "pl": "Iluzoryczny Motyl Splątanych Żywotów::Wydarzenie Wyboru — Przyszłość",
       "kr_sha256": "c1932708f674f2be5ff55a245b7928b1889595446c0009676a683a9288c84087",
       "en_sha256": "dac53fa2878ff726ba904b843c2504a57a215d948c531a15ff5d3dde7d1cfc5d",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=956601].options[#0].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywnego \"Future\":\n\"Początek tury: Grzesznicy zyskują Licznik Krwawienia\"",
+      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Imago w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywu „Przyszłość”:\n„Początek tury: Grzesznicy zyskują Licznik Krwawienia”",
       "kr_sha256": "de630d013dab652332effb4667ce49a344a30ead08aad3cb2625b8a47bef479f",
       "en_sha256": "1ce2e223f58d7a07c3b13330224d784e4ab6a0740c713a4d44433297dc41b99c",
       "origin": "ai"
@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=956601].options[#1].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywnego \"Future\":\n\"Umiejętność 'Bloodflower', ekskluzywna dla stanu 'In the Future' Butterfly of Entangled Lives, zyskuje Moc Końcową; przy trafieniu jej ostatnia Moneta przywraca jej PŻ\"",
+      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywu „Przyszłość”:\n„Umiejętność »Krwisty Kwiat«, dostępna wyłącznie w Stanie Przyszłości Motyla Splątanych Żywotów, zyskuje Moc Końcową; przy trafieniu jej ostatnia Moneta przywraca mu PŻ”",
       "kr_sha256": "49f30a8bc37a8fa8302860b31f49bfc3420be48e92ec219a002e402ddcf55c3f",
       "en_sha256": "e22d1be3efc90293e54f5c994806f71b376c52449eda6119de2c436df57a66dc",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=956601].options[#2].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje trzeci efekt Pasywnego \"Future\":\n\"Butterfly of Entangled Lives przywraca PŻ za każdym razem, gdy Krwawienie zostaje aktywowane na niej lub Grzesznikach\"",
+      "pl": "W Spotkaniu z Motylem Splątanych Żywotów::Imago w Sekcji 5 wyłączony zostaje trzeci efekt Pasywu „Przyszłość”:\n„Motyl Splątanych Żywotów przywraca PŻ za każdym razem, gdy Krwawienie zostaje aktywowane na nim lub na Grzesznikach”",
       "kr_sha256": "5746df171912ac992d258ffb154d138a5b1401898af29f0b71fbf3683907914b",
       "en_sha256": "10d3b6aeff249a9dd6b1492a89eb78a5967dcd135985a8738c05b21dd05d964a",
       "origin": "ai"

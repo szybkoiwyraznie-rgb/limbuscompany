@@ -389,7 +389,7 @@ Może pociąg dojechał do jednego z tych światów.
 
 - Kolejka światła fioletowego. Była opisana jako „Linia 5”.
 
-- Podobnie jak na naszej ostatniej kolejce, łańcuchy bitew ciągnęły się przez kolejne stacje, a nawet zmierzyliśmy się z większą liczbą Peccatulum Invidiae. Niektóre zdawały się odbijać też stosunkowo nowe możliwości… Zastanawiam się, jak działają?
+- Podobnie jak na naszej ostatniej kolejce, łańcuchy bitew ciągnęły się przez kolejne stacje, a nawet zmierzyliśmy się z większą liczbą Peccatula Zazdrości. Niektóre zdawały się odbijać też stosunkowo nowe możliwości… Zastanawiam się, jak działają?
 
 - Ta kolej zaczynała się od dwóch sekcji, spotykała się w połowie i zlewała w jedną. Dość irytujące było to, że byłem zablokowany względem Kart Tożsamości, których użyłem już w drugiej Sekcji.
 
@@ -1271,7 +1271,7 @@ Zleceń nie mają zbyt wielu, więc organizują podobno także takie wydarzenia 
 
 - Aeng-du jest jedyną, która pozostała przy nim do końca. A teraz stała się oficjalną członkinią LCD.
 
-- Mentor wciąż żyje, ale nazywanie Ródu Ostrza zorganizowanym Syndykatem może być teraz odrobiną na wyrost.
+- Mentor wciąż żyje, ale nazywanie Rodu Ostrza zorganizowanym Syndykatem może być teraz odrobiną na wyrost.
 
 ## Klan Kurokumo
 

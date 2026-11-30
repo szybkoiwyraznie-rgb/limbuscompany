@@ -1,13 +1,13 @@
 {
   "entries": {
     "dataList[id=10711].desc": {
-      "pl": "Chyba zarządzanie bezpieczeństwem jednostki izolacyjnej rozluźniało się.\nArdor Blossom Moth dryfuje leniwie wzdłuż korytarza, ciągnąc za sobą klaster jaskrawoczerwonych żarów i płomieni.\n\nWkrótce system ogłoszeń obiektu wybucha ostrzeżeniami o naruszeniu izolacji. Badacze wbiegają korytarzem, rwąc się, by zareagować.\n\nCzy przyłaczymy się do tłumienia i pomożemy badaczom stłumić Anomalię, czy zostawimy im to i ruszymy w drogę?",
+      "pl": "Chyba zarządzanie bezpieczeństwem jednostki izolacyjnej rozluźniało się.\nĆma Szkarłatnego Płomienia dryfuje leniwie wzdłuż korytarza, ciągnąc za sobą klaster jaskrawoczerwonych żarów i płomieni.\n\nWkrótce system ogłoszeń obiektu wybucha ostrzeżeniami o naruszeniu izolacji. Badacze wbiegają korytarzem, rwąc się, by zareagować.\n\nCzy przyłaczymy się do tłumienia i pomożemy badaczom stłumić Anomalię, czy zostawimy im to i ruszymy w drogę?",
       "kr_sha256": "15299f629356a18af1ad83683e8ca8c5d7b15ce3c75efa44eb2ab4461467c9e9",
       "en_sha256": "41758babefcdb4fd1025e3e6176c79d9e66b33ea6bac5b4fcc15e88a9a284a83",
       "origin": "ai"
     },
     "dataList[id=10711].name": {
-      "pl": "Ardor Blossom Moth — Naruszenie Izolacji",
+      "pl": "Ćma Szkarłatnego Płomienia — Naruszenie Izolacji",
       "kr_sha256": "7524652750a21964d924088351dcc644cec05c19ebcd8efca71d4821171548cb",
       "en_sha256": "b6f1cd23b1995bc410d3ce470eac22d2f2dfa32511a51f041317cd1582a89027",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=10713].desc": {
-      "pl": "Po szkle jednostki izolacyjnej widzimy Shock Centipede.\n\n„Ah, pośrodku badania jest, jak Shock Centipede staje się efektywnie „nieśmiertelny” na krótką chwilę tuż przed stłumieniem.”\n\n„Zobaczcie, praca naukowa naszego zespołu skupia się na odkrywaniu potencjalnych źródeł energii, pozwalających na wysoce wydajne sprzęty ładujące.”\n\n„Wierzę, że wszyscy jesteście świadomi nazwy podarunku E.G.O wydobywanego z tej Anomalii?”\n\n... Co to było znowu?",
+      "pl": "Po szkle jednostki izolacyjnej widzimy Wstrząsową Stonogę.\n\n„Ah, pośrodku badania jest, jak Wstrząsowa Stonoga staje się efektywnie „nieśmiertelna” na krótką chwilę tuż przed stłumieniem.”\n\n„Zobaczcie, praca naukowa naszego zespołu skupia się na odkrywaniu potencjalnych źródeł energii, pozwalających na wysoce wydajne sprzęty ładujące.”\n\n„Wierzę, że wszyscy jesteście świadomi nazwy podarunku E.G.O wydobywanego z tej Anomalii?”\n\n... Co to było znowu?",
       "kr_sha256": "db909c04a44cdfed059fc2312302bb2452a0c767f7b204002ffb26c0a9f1114a",
       "en_sha256": "31ce238bf545b7095b8cbfc5260c097d46a1c294fda07177143982d0c7aac111",
       "origin": "ai"
@@ -193,13 +193,13 @@
       "origin": "ai"
     },
     "dataList[id=971100].desc": {
-      "pl": "Chyba zarządzanie bezpieczeństwem jednostki izolacyjnej rozluźniało się.\nArdor Blossom Moth dryfuje leniwie wzdłuż korytarza, ciągnąc za sobą klaster jaskrawoczerwonych żarów i płomieni.\n\nWkrótce system ogłoszeń obiektu wybucha ostrzeżeniami o naruszeniu izolacji. Badacze wbiegają korytarzem, rwąc się, by zareagować.\n\nCzy przyłaczymy się do tłumienia i pomożemy badaczom stłumić Anomalię, czy zostawimy im to i ruszymy w drogę?",
+      "pl": "Chyba zarządzanie bezpieczeństwem jednostki izolacyjnej rozluźniało się.\nĆma Szkarłatnego Płomienia dryfuje leniwie wzdłuż korytarza, ciągnąc za sobą klaster jaskrawoczerwonych żarów i płomieni.\n\nWkrótce system ogłoszeń obiektu wybucha ostrzeżeniami o naruszeniu izolacji. Badacze wbiegają korytarzem, rwąc się, by zareagować.\n\nCzy przyłaczymy się do tłumienia i pomożemy badaczom stłumić Anomalię, czy zostawimy im to i ruszymy w drogę?",
       "kr_sha256": "15299f629356a18af1ad83683e8ca8c5d7b15ce3c75efa44eb2ab4461467c9e9",
       "en_sha256": "41758babefcdb4fd1025e3e6176c79d9e66b33ea6bac5b4fcc15e88a9a284a83",
       "origin": "ai"
     },
     "dataList[id=971100].name": {
-      "pl": "Ardor Blossom Moth — Naruszenie Izolacji",
+      "pl": "Ćma Szkarłatnego Płomienia — Naruszenie Izolacji",
       "kr_sha256": "7524652750a21964d924088351dcc644cec05c19ebcd8efca71d4821171548cb",
       "en_sha256": "b6f1cd23b1995bc410d3ce470eac22d2f2dfa32511a51f041317cd1582a89027",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=971102].desc": {
-      "pl": "Po szkle jednostki izolacyjnej widzimy Shock Centipede.\n\n„Ah, pośrodku badania jest, jak Shock Centipede staje się efektywnie „nieśmiertelny” na krótką chwilę tuż przed stłumieniem.”\n\n„Zobaczcie, praca naukowa naszego zespołu skupia się na odkrywaniu potencjalnych źródeł energii, pozwalających na wysoce wydajne sprzęty ładujące.”\n\n„Wierzę, że wszyscy jesteście świadomi nazwy podarunku E.G.O wydobywanego z tej Anomalii?”\n\n... Co to było znowu?",
+      "pl": "Po szkle jednostki izolacyjnej widzimy Wstrząsową Stonogę.\n\n„Ah, pośrodku badania jest, jak Wstrząsowa Stonoga staje się efektywnie „nieśmiertelna” na krótką chwilę tuż przed stłumieniem.”\n\n„Zobaczcie, praca naukowa naszego zespołu skupia się na odkrywaniu potencjalnych źródeł energii, pozwalających na wysoce wydajne sprzęty ładujące.”\n\n„Wierzę, że wszyscy jesteście świadomi nazwy podarunku E.G.O wydobywanego z tej Anomalii?”\n\n... Co to było znowu?",
       "kr_sha256": "db909c04a44cdfed059fc2312302bb2452a0c767f7b204002ffb26c0a9f1114a",
       "en_sha256": "31ce238bf545b7095b8cbfc5260c097d46a1c294fda07177143982d0c7aac111",
       "origin": "ai"

@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=9553].name": {
-      "pl": "Załamany Distorted Hohenheim",
+      "pl": "Załamany Zniekształcony Hohenheim",
       "kr_sha256": "61c0e997a962b793efbd03389f9d5e280fceb26c0840a77e493de88cc02a6d5a",
       "en_sha256": "00ba9a026a05f7d1c6e1da2279ee6110048f69aff51330160588369685ece8e6",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=9563].name": {
-      "pl": "Załamany Motyl Splątanego Żywotu::Poczwarka",
+      "pl": "Załamany Motyl Splątanych Żywotów::Poczwarka",
       "kr_sha256": "0920e01127431b376e27e0d8f12b9f5cd9baa277a50a89c0a20315467e676895",
       "en_sha256": "529a6eb01d643ccf47043d28ede05da10fa4863f341a809f3cbd72daae77415e",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=9564].name": {
-      "pl": "Załamany Iluzoryczny Motyl Splątanego Żywotu::Przeszłość",
+      "pl": "Załamany Iluzoryczny Motyl Splątanych Żywotów::Przeszłość",
       "kr_sha256": "6bab98fd191f41fba541902048d4df6ca694b890aed471417a4c3127f6b3f804",
       "en_sha256": "ee2e61aec2a537030d384133132ea5d7475f8b3fb8a1d89cb7d5b51cf6ba3586",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=9565].name": {
-      "pl": "Załamany Iluzoryczny Motyl Splątanego Żywotu::Teraźniejszość",
+      "pl": "Załamany Iluzoryczny Motyl Splątanych Żywotów::Teraźniejszość",
       "kr_sha256": "7ba309d6cc1b1a31a345661a0995f47ef676684557a1f17a41fe6814f7440ba8",
       "en_sha256": "1445a608c5f45ffa9aefe9809c16aafb6aa4347cc172065414315be03f463376",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=9566].name": {
-      "pl": "Załamany Iluzoryczny Motyl Splątanego Żywotu::Przyszłość",
+      "pl": "Załamany Iluzoryczny Motyl Splątanych Żywotów::Przyszłość",
       "kr_sha256": "454b19fd8eaadfe25d9d4e71cd0937f9618e4970fe7a7e40cf4b9ebb00753319",
       "en_sha256": "c3287c4ab2645516a08e7785597197cdc7a02153315287ae24a5dc7b4234c343",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=9567].name": {
-      "pl": "Załamany Motyl Splątanego Żywotu::Imago",
+      "pl": "Załamany Motyl Splątanych Żywotów::Imago",
       "kr_sha256": "db2e9242acf20c964f3b5c8557433d38d66531a91b73b114cdd66bdc6a613170",
       "en_sha256": "e1a6eb402f6533985a94b71499a4a07e9d12140cd16ccf21595e672d37518120",
       "origin": "ai"

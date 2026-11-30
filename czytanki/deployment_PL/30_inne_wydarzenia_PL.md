@@ -8759,7 +8759,7 @@ zyskuje 1 Licznika [Oddech] za każdym razem, gdy otrzymuje obrażenia od efekt�
 
 **na Początku tury nakłada 3 [Spadek Mocy] i 5 [Obiekt Obserwacji] Grzesznikowi, który zadał tej jednostce najwięcej obrażeń w poprzedniej turze
 - jeżeli cel ma 30 [Obiekt Obserwacji], zamiast tego nakłada 5 [Spadek Mocy]**
-- **Nieprzystosowanie** — gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Adaptation”
+- **Nieprzystosowanie** — gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Adaptacja”
 
 zyskuje 1 Siły [Oddech] za każdym razem, gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)
 - jeżeli cel ma 15+ [Obiekt Obserwacji], zyskuje dodatkowe 1 Siły [Oddech] przy każdym trafieniu, ale zmniejsza [Obiekt Obserwacji] celu o 3
@@ -8773,7 +8773,7 @@ obrażenia krytyczne nie rosną ani nie maleją
 - Tarcza otrzymuje +100% obrażeń od efektów [Rozdarcie]
 
 na koniec tury, jeżeli Tarcza zyskana dzięki temu efektowi została zniszczona, przez resztę tej walki na Początku tury zyskuje 1 [Spadek Poziomu Obrony] za każde jej zniszczenie (maks. 5)
-- **Nieudolny mechanizm obronny** — gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Defense Mechanism”
+- **Nieudolny mechanizm obronny** — gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Mechanizm obronny”
 
 na Początku tury zyskuje Tarczę równą 15% brakującego HP (HP Tarczy nie może przekroczyć 5% Maks. HP)
 - jeżeli jednostka ma [Podpalenie], traci ([Podpalenie] Licznik x 2)% HP Tarczy
@@ -8784,7 +8784,7 @@ na koniec tury, jeżeli Tarcza zyskana dzięki temu efektowi została zniszczona
 (nie uruchamia się, gdy Hohenheim jest w Panice)
 
 **SP tej jednostki nie spada poniżej 15**
-- **Zwątpienie w siebie** — gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Confirmation Bias”
+- **Zwątpienie w siebie** — gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Efekt potwierdzenia”
 
 na Początku tury **zyskuje 3 [Wrażliwość]** i traci 15 SP
 na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 cele; w kolejności od najwyższego SP; nie kumuluje się na tym samym celu)
@@ -12536,16 +12536,16 @@ w tej walce stosuje następujące efekty na Mine, Patriarsze Trzeciej Rodziny Kl
 
 na początku tury: jeżeli jednostka miała wyposażone „Battō Shisei” na koniec poprzedniej tury, używa „Kumogiri”
 
-gdy HP jednostki po raz pierwszy w tej walce spadnie do 50% lub mniej, tura natychmiast się kończy; następnie, jeżeli jest mniej niż 5 sojuszników „Kurokumo Clan” poza tą jednostką i Jun, przywołuje do 5 sojuszników: Adept Kurokumo Henchwoman i Tired Kurokumo Henchwoman.
+gdy HP jednostki po raz pierwszy w tej walce spadnie do 50% lub mniej, tura natychmiast się kończy; następnie, jeżeli jest mniej niż 5 sojuszników z Klanu Kurokumo poza tą jednostką i Jun, przywołuje do 5 sojuszników: Adept Kurokumo Henchwoman i Tired Kurokumo Henchwoman.
 (wymienione jednostki pojawiają się z 30 Poczytalności)
 
 po zmianie wzoru zyskuje następujące efekty:
 - zadaje +(procent brakującego HP jednostki)% obrażeń (maks. 100%)
 - zamienia „Kumogiri” w „Rend Space”
-- **Mine, Patriarcha Trzeciej Rodziny Klanu Kurokumo** — sojusznicze jednostki „Kurokumo Clan”, włączając tę jednostkę, zyskują 1 [Kokuuntō] na czas walki
+- **Mine, Patriarcha Trzeciej Rodziny Klanu Kurokumo** — sojusznicze jednostki z Klanu Kurokumo, włączając tę jednostkę, zyskują 1 [Kokuuntō] na czas walki
 - gdy HP objętej efektem jednostki po raz pierwszy w tej walce spadnie do 50% lub mniej, dodatkowo zyskuje 1 [Gotowość Bojowa]
 
-**za każdym razem, gdy sojusznicza jednostka „Kurokumo Clan” zostaje pokonana, Minimalna i Maksymalna Szybkość Mine, Patriarchy Trzeciej Rodziny Klanu Kurokumo +1 (każda maks. +5)**
+**za każdym razem, gdy sojusznicza jednostka z Klanu Kurokumo zostaje pokonana, Minimalna i Maksymalna Szybkość Mine, Patriarchy Trzeciej Rodziny Klanu Kurokumo +1 (każda maks. +5)**
 
 #### Jun, Kapitan Klanu Kurokumo
 
@@ -12605,7 +12605,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Konstrukcja Schematów** — w tej walce stosuje następujące efekty na Kurokumo Clan Captain Jun:
+- **Konstrukcja Schematów** — w tej walce stosuje następujące efekty na Juna, Kapitana Klanu Kurokumo:
 - Maks. HP +75%, usunięcie jednego Progu Przełamania (30%)
 - **otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)**
 

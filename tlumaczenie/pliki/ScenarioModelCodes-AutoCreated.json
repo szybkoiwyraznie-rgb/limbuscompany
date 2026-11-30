@@ -913,7 +913,7 @@
       "origin": "ai"
     },
     "dataList[id=검계조직원1].name": {
-      "pl": "Członek Ródu Ostrza 1",
+      "pl": "Członek Rodu Ostrza 1",
       "kr_sha256": "60d1d1fd117b89a5ad75da51d3d6ca8e5d6a252cf31de84dd7f012178a0755cc",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
@@ -2401,7 +2401,7 @@
       "origin": "ai"
     },
     "dataList[id=뒤틀린검계1].nickName": {
-      "pl": "Salsu Ródu Ostrza",
+      "pl": "Salsu Rodu Ostrza",
       "kr_sha256": "b6b01a54661a16a9c4cda4025881027595e05bfb4584cc58e84c699da7ad79d0",
       "en_sha256": "868115206a754d7cf8431094681ed228318980899d35f6bc95defa851a99b88b",
       "origin": "ai"
@@ -2413,7 +2413,7 @@
       "origin": "ai"
     },
     "dataList[id=뒤틀린검계2].nickName": {
-      "pl": "Salsu Ródu Ostrza",
+      "pl": "Salsu Rodu Ostrza",
       "kr_sha256": "b6b01a54661a16a9c4cda4025881027595e05bfb4584cc58e84c699da7ad79d0",
       "en_sha256": "868115206a754d7cf8431094681ed228318980899d35f6bc95defa851a99b88b",
       "origin": "ai"
@@ -4321,7 +4321,7 @@
       "origin": "ai"
     },
     "dataList[id=시테러].name": {
-      "pl": "Postrach Mórz",
+      "pl": "Morski Koszmar",
       "kr_sha256": "7c6cdaa32def0966837b6f4151150a6f52707d164b7d18813997d3330ecc9e4d",
       "en_sha256": "c5e0c550aa3b052d52f1a1fc28ca3e18b2e5c80daff25933d2199f98333ca35e",
       "origin": "ai"
@@ -4333,7 +4333,7 @@
       "origin": "ai"
     },
     "dataList[id=시테러들].name": {
-      "pl": "Postrach Mórz",
+      "pl": "Morski Koszmar",
       "kr_sha256": "7c6cdaa32def0966837b6f4151150a6f52707d164b7d18813997d3330ecc9e4d",
       "en_sha256": "c5e0c550aa3b052d52f1a1fc28ca3e18b2e5c80daff25933d2199f98333ca35e",
       "origin": "ai"

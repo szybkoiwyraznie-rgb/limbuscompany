@@ -2026,3 +2026,60 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Wydanie:** patch v34 (`7 691 419` B, SHA-256 `dacfa3a5…bfa9`;
   `114 975 / 193 309` liści). Czytanki v23 (112 MD, `3 073 295` B,
   SHA-256 `c1e6e30d…9afd`).
+
+## E-097 · 2026-11-30 · Angielskie nazwy własne w tekstach AI; Mżawka → Ślepy Deszcz (K10) — patch v35, Czytanki v24
+
+- **Polecenie właściciela** (odpowiedź na pytanie z E-096): „zajmij się jednym
+  i drugim. Nie poprawiaj tylko tego, co już przełożył Tłumacz”. Chodziło o
+  dwie rzeczy. Pierwsza to „Mżawka” w nazwie przeciwnika, która ma brzmieć
+  „Ślepy Deszcz”. Druga to angielskie nazwy własne w dłuższych tekstach
+  `AbEvents*`/`AbEventsResultLog*` i tych samych nazwach w innych plikach.
+- **Zakres:** skan magazynu (wpisy AI, w których PL zawiera angielską nazwę
+  własną z EN). Żadna ze znalezionych nazw nie występuje we wpisie Tłumacza.
+  `korekta_ai.py` i tak czyta wyłącznie wpisy `origin: ai`. Kontrola po
+  `rebuild_store --write`: 203 zmienione wpisy, wszystkie AI→AI, 0 wpisów
+  Tłumacza.
+- **Formy** (z SLOWNIK §1, glosariusza Tłumacza albo istniejącej nazwy AI tej
+  samej pary KR w `Enemies`/`Passives`/`Skills`):
+  - 검계 Blade Lineage → **Ród Ostrza** („z Rodu Ostrza”, „wojna z Rodem
+    Ostrza”, „Tacy właśnie są członkowie Rodu Ostrza”, kwestie „Outis/Sinclair
+    z Rodu Ostrza”); literówka „Ródu” poprawiona.
+  - 흑운회 Kurokumo Clan → **Klan Kurokumo** („groźby Klanu Kurokumo”,
+    „pozwolili Klanowi Kurokumo”, „na Juna, Kapitana Klanu Kurokumo”).
+  - 나생접 → **Motyl Splątanych Żywotów**. 18 opisów punktów wyboru
+    Refraction6 przepisano w całości: Pasyw „Przeszłość/Teraźniejszość/
+    Przyszłość”, Stan Przeszłości…, »Kalpāgni«, »Zgniot Złych«, »Krwisty
+    Kwiat«, Podpalenie, Siła i Licznik Oddechu. Warianty „Splątanego Żywotu”,
+    „Splątanych Życiów” i „Splecionych Żywotów” ujednolicone.
+  - 홍염나방 → **Ćma Szkarłatnego Płomienia** (np. „stłumić Ćmę…”, „skrzydeł
+    zbiegłej Ćmy…”).
+  - 시테러 Sea Terror → **Morski Koszmar** (lock krmap P37, większość magazynu;
+    „Postrach Mórz” i dawna uwaga „bez tłumaczenia” wycofane).
+  - 뒤틀린 호엔하임 → **Zniekształcony Hohenheim** i nazwy pasywek
+    (Adaptacja/Nieprzystosowanie, Mechanizm obronny/Nieudolny mechanizm
+    obronny, Efekt potwierdzenia/Zwątpienie w siebie) w komunikatach wyniku,
+    opcjach i opisach.
+  - Pozostałe nazwy:
+    - Peccatula/Peccatulum **Zazdrości**;
+    - **Wstrząsowa Stonoga** (5 tytułów i nazw w Kompendium oraz opis);
+    - **Fabryka Ulepszeń w Ruchu**;
+    - „Tożsamości z %Umiejętnością ataku o Afiniczności {0}/%” (8
+      komunikatów; również „Persony” → Tożsamości);
+    - **Gitara Harmonia**;
+    - **Bolus Mao**;
+    - „Zgniot Złych” w pasywkach.
+  - Mżawka → **Ślepy Deszcz** (`Enemies` 8043). Teraz wszystkie 22 wpisy
+    여우비 brzmią tak samo.
+- **Zostają 1:1:** imiona postaci, Kalpāgni, nazwy jednostek z kolaboracji
+  (Shell Sea Runner, Nethersea Founder), Battō Shisei. Zostaje też „Rend Space”,
+  bo tej umiejętności nie ma w magazynie.
+- **Pakiet:** `paczki_ai/K10_angielskie_nazwy_w_tekstach.tsv` (76 reguł
+  `podmiany`, odmiana według kontekstu). Zwrotka
+  `zwrotki/ai/K10_angielskie_nazwy_w_tekstach` (14 rodzin, 203 adresy)
+  zostaje `origin: ai`. `rebuild_store.py --check` jest zgodny bajt w bajt, a
+  SLOWNIK ma nowe wiersze w tabeli form wycofanych.
+- **Wydanie:**
+  - patch v35 (`7 691 501` B, SHA-256 `c0f44a5b…98c4`; `114 975 / 193 309`
+    liści — liczba bez zmian, bo zmienione wpisy już wcześniej różniły się od
+    EN);
+  - Czytanki v24 (112 MD, `3 073 265` B, SHA-256 `02db6130…2bb24`).

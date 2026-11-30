@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=NetherseaBrandUnit].desc": {
-      "pl": "- Grzesznicy na Piętnie Głębin na koniec tury otrzymują obrażenia stałe równe 5% HP i zyskują 3 Uszkodzenia Nerwów\n- Sea Terror na Piętnie Głębin znacznie zwiększa nakładane na Grzeszników Uszkodzenia Nerwów\n- Z każdą turą wpływy Piętna Głębin rozszerzają się na Grzeszników\n· 1. stopień: terytorium Sea Terror\n· 2. stopień: 2 Grzeszników z przodu\n· 3. stopień: 5 Grzeszników z przodu\n· 4. stopień: wszyscy Grzesznicy",
+      "pl": "- Grzesznicy na Piętnie Głębin na koniec tury otrzymują obrażenia stałe równe 5% HP i zyskują 3 Uszkodzenia Nerwów\n- Morskie Koszmary na Piętnie Głębin znacznie zwiększają nakładane na Grzeszników Uszkodzenia Nerwów\n- Z każdą turą wpływy Piętna Głębin rozszerzają się na Grzeszników\n· 1. stopień: terytorium Morskich Koszmarów\n· 2. stopień: 2 Grzeszników z przodu\n· 3. stopień: 5 Grzeszników z przodu\n· 4. stopień: wszyscy Grzesznicy",
       "kr_sha256": "b025919e26908a0412da1e82e37bc288629917ebf09417aedbdf8ce352c37b7e",
       "en_sha256": "903d914d0399d0bc105831a9b42759ff32b7a703fffa27df8a060cf6f56e6642",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=NetherseaBrand].desc": {
-      "pl": "Z każdą turą wpływy Piętna Głębin rozszerzają się na Grzeszników.\n- 1. stopień: terytorium Sea Terror\n- 2. stopień: 2 Grzeszników z przodu\n- 3. stopień: 5 Grzeszników z przodu\n- 4. stopień: wszyscy Grzesznicy",
+      "pl": "Z każdą turą wpływy Piętna Głębin rozszerzają się na Grzeszników.\n- 1. stopień: terytorium Morskich Koszmarów\n- 2. stopień: 2 Grzeszników z przodu\n- 3. stopień: 5 Grzeszników z przodu\n- 4. stopień: wszyscy Grzesznicy",
       "kr_sha256": "faa986596e433213c03ec93435f25452e08608257e739bbd4c141cdb30ad5c8d",
       "en_sha256": "a50fff8fd228978a0b2defbad61904a30a3fe1256b28ec1eaa87d05d7ec12fad",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=SeaTerrorCell].name": {
-      "pl": "Asymilacja Sea Terror",
+      "pl": "Asymilacja Morskiego Koszmaru",
       "kr_sha256": "634b1c43e6d90450c2f92e818f6ace4dbac56242d6c7a50b60312e12595114c9",
       "en_sha256": "58a3b6d3caa24812352a155d6ff6938f997ad60afc73a3c326c2a3a84d55aaa4",
       "origin": "ai"

@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=600202].desc": {
-      "pl": "na początku 3. tury jednostka wyposaża „Battō Shisei” w slotach Umiejętności i używa go wielokrotnie w tej turze\n- na początku tamtej tury, zyskuje (25 + (procent brakującego HP jednostki) / 2)[SharpSensibility] (zaokrąglone w dół)\n- w tamtej turze, <color=#ff6000><mark=#ff000040><b><u>gdy zostanie trafiona 1 raz Umiejętnością E.G.O Grzesznika o bazowej Wadze Ataku 1, „Battō Shisei” zostaje anulowane</u></b></mark></color> i stosowane są następujące efekty (każda Umiejętność liczy się jako jedno trafienie):\n  · [SharpSensibility] zmienia się na 0\n  · zyskuje +1 wszystkich zasobów E.G.O\n  · zyskuje 5 [Vulnerable] na następną turę; Moc Starcia „Kumogiri” i „Rend Space” -5\n- powtarza powyższe co 2 tury. <color=#ff6000><mark=#ff000040><b><u>za każdym razem, gdy jednostka wchodzi w ten wzór, liczba trafień wymaganych do anulowania „Battō Shisei” rośnie o 1 (maks. +3)</u></b></mark></color>\n\nna początku tury: jeżeli jednostka miała wyposażone „Battō Shisei” na koniec poprzedniej tury, używa „Kumogiri”\n\ngdy HP jednostki po raz pierwszy w tej walce spadnie do 50% lub mniej, tura natychmiast się kończy; następnie, jeżeli jest mniej niż 5 sojuszników „Kurokumo Clan” poza tą jednostką i Jun, przywołuje do 5 sojuszników: Adept Kurokumo Henchwoman i Tired Kurokumo Henchwoman.\n(wymienione jednostki pojawiają się z 30 Poczytalności)\n\npo zmianie wzoru zyskuje następujące efekty:\n- zadaje +(procent brakującego HP jednostki)% obrażeń (maks. 100%)\n- zamienia „Kumogiri” w „Rend Space”",
+      "pl": "na początku 3. tury jednostka wyposaża „Battō Shisei” w slotach Umiejętności i używa go wielokrotnie w tej turze\n- na początku tamtej tury, zyskuje (25 + (procent brakującego HP jednostki) / 2)[SharpSensibility] (zaokrąglone w dół)\n- w tamtej turze, <color=#ff6000><mark=#ff000040><b><u>gdy zostanie trafiona 1 raz Umiejętnością E.G.O Grzesznika o bazowej Wadze Ataku 1, „Battō Shisei” zostaje anulowane</u></b></mark></color> i stosowane są następujące efekty (każda Umiejętność liczy się jako jedno trafienie):\n  · [SharpSensibility] zmienia się na 0\n  · zyskuje +1 wszystkich zasobów E.G.O\n  · zyskuje 5 [Vulnerable] na następną turę; Moc Starcia „Kumogiri” i „Rend Space” -5\n- powtarza powyższe co 2 tury. <color=#ff6000><mark=#ff000040><b><u>za każdym razem, gdy jednostka wchodzi w ten wzór, liczba trafień wymaganych do anulowania „Battō Shisei” rośnie o 1 (maks. +3)</u></b></mark></color>\n\nna początku tury: jeżeli jednostka miała wyposażone „Battō Shisei” na koniec poprzedniej tury, używa „Kumogiri”\n\ngdy HP jednostki po raz pierwszy w tej walce spadnie do 50% lub mniej, tura natychmiast się kończy; następnie, jeżeli jest mniej niż 5 sojuszników z Klanu Kurokumo poza tą jednostką i Jun, przywołuje do 5 sojuszników: Adept Kurokumo Henchwoman i Tired Kurokumo Henchwoman.\n(wymienione jednostki pojawiają się z 30 Poczytalności)\n\npo zmianie wzoru zyskuje następujące efekty:\n- zadaje +(procent brakującego HP jednostki)% obrażeń (maks. 100%)\n- zamienia „Kumogiri” w „Rend Space”",
       "kr_sha256": "6a8cbdc762d6056609abc5b1f5ee19a19a0b3930766079ca8a3821f144035e94",
       "en_sha256": "2b2d4b77bbc8a9fa6244993c3fb67e3323b0a03d00f23eb1791c371476fb9bba",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=600203].desc": {
-      "pl": "sojusznicze jednostki „Kurokumo Clan”, włączając tę jednostkę, zyskują 1 [BlackCloudBladeEnemy] na czas walki\n- gdy HP objętej efektem jednostki po raz pierwszy w tej walce spadnie do 50% lub mniej, dodatkowo zyskuje 1 [EngageToBattleEnemy]\n\n<color=#ff6000><mark=#ff000040><b><u>za każdym razem, gdy sojusznicza jednostka „Kurokumo Clan” zostaje pokonana, Minimalna i Maksymalna Szybkość Mine, Patriarchy Trzeciej Rodziny Klanu Kurokumo +1 (każda maks. +5)</u></b></mark></color>",
+      "pl": "sojusznicze jednostki z Klanu Kurokumo, włączając tę jednostkę, zyskują 1 [BlackCloudBladeEnemy] na czas walki\n- gdy HP objętej efektem jednostki po raz pierwszy w tej walce spadnie do 50% lub mniej, dodatkowo zyskuje 1 [EngageToBattleEnemy]\n\n<color=#ff6000><mark=#ff000040><b><u>za każdym razem, gdy sojusznicza jednostka z Klanu Kurokumo zostaje pokonana, Minimalna i Maksymalna Szybkość Mine, Patriarchy Trzeciej Rodziny Klanu Kurokumo +1 (każda maks. +5)</u></b></mark></color>",
       "kr_sha256": "4990e5623d94809e59fd75d44473c8e09286c88cbe886e0760f07355e9ece0da",
       "en_sha256": "970cc083fd5d0277be7a8aebc865f9dae98a499add50a1a1abc513255524a3ac",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=600405].desc": {
-      "pl": "w tej walce stosuje następujące efekty na Kurokumo Clan Captain Jun:\n- Maks. HP +75%, usunięcie jednego Progu Przełamania (30%)\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>\n- gdy HP jednostki po raz pierwszy spadnie do 50% lub mniej, tura natychmiast się kończy;\njeżeli na polu jest mniej niż 5 sojuszników „Kurokumo Clan” (poza tą jednostką), przywołuje do 5 sojuszników (łącznie <noparse>Determined</noparse> Kurokumo Henchmen i Tense Kurokumo Henchmen; nowo przywołane jednostki wchodzą na pole z 30 Poczytalności)",
+      "pl": "w tej walce stosuje następujące efekty na Juna, Kapitana Klanu Kurokumo:\n- Maks. HP +75%, usunięcie jednego Progu Przełamania (30%)\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>\n- gdy HP jednostki po raz pierwszy spadnie do 50% lub mniej, tura natychmiast się kończy;\njeżeli na polu jest mniej niż 5 sojuszników z Klanu Kurokumo (poza tą jednostką), przywołuje do 5 sojuszników (łącznie <noparse>Determined</noparse> Kurokumo Henchmen i Tense Kurokumo Henchmen; nowo przywołane jednostki wchodzą na pole z 30 Poczytalności)",
       "kr_sha256": "6971d23c49db608430b4d3b8bed23c04e82a556aecfd1c80e80a24e6344aecbc",
       "en_sha256": "524ef6d46a883c8683762da9d021876fc8dc5b0197ae814484520c052b9c7826",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=601305].desc": {
-      "pl": "w tej walce stosuje następujące efekty na Kurokumo Clan Captain Jun:\n- Maks. HP +75%, usunięcie jednego Progu Przełamania (30%)\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>",
+      "pl": "w tej walce stosuje następujące efekty na Juna, Kapitana Klanu Kurokumo:\n- Maks. HP +75%, usunięcie jednego Progu Przełamania (30%)\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>",
       "kr_sha256": "61bd5015dd3d8a9f9625e9ef3e7ae0a905fa7accad9082d09de7032821abd33e",
       "en_sha256": "a5e1ba0e5b09ba79dd3e753ed371e6f2647dda6547bccd1c9d9f55d289331d3d",
       "origin": "ai"

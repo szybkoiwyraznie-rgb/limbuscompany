@@ -549,8 +549,8 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Pasywki:**
 
-- **Zrodzony z Morza** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
-zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
+- **Zrodzony z Morza** — przy wejściu na etap, zyskuje 5 [Asymilacja Morskiego Koszmaru]
+zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Morskiego Koszmaru], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
 - **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 - **Błona Komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -1687,13 +1687,13 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 **Pasywki:**
 
-- **Zrodzony z Morza** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
-zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
+- **Zrodzony z Morza** — przy wejściu na etap, zyskuje 5 [Asymilacja Morskiego Koszmaru]
+zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Morskiego Koszmaru], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
 - **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 - **Błona Komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
 - **Wezwanie Krewniaków** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Shell Sea Runner” na pole walki
 
-na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Sea Terror
+na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Morskich Koszmarów
 - dodatkowo nakłada 1 [Wzrost Poziomu Ataku] za każdy Etap [Piętno Głębin]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
@@ -2245,8 +2245,8 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Pasywki:**
 
-- **Zrodzony z Morza** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
-zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
+- **Zrodzony z Morza** — przy wejściu na etap, zyskuje 5 [Asymilacja Morskiego Koszmaru]
+zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Morskiego Koszmaru], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
 - **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 - **Błona Komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -3383,13 +3383,13 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 **Pasywki:**
 
-- **Zrodzony z Morza** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
-zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
+- **Zrodzony z Morza** — przy wejściu na etap, zyskuje 5 [Asymilacja Morskiego Koszmaru]
+zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Morskiego Koszmaru], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
 - **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 - **Błona Komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
 - **Wezwanie Krewniaków** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Shell Sea Runner” na pole walki
 
-na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Sea Terror
+na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Morskich Koszmarów
 - dodatkowo nakłada 1 [Wzrost Poziomu Ataku] za każdy Etap [Piętno Głębin]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.

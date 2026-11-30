@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=108201].options[#0].messageDesc": {
-      "pl": "Osłabia Pasyw Poise 「Adaptation」 na to Spotkanie",
+      "pl": "Osłabia Pasyw Oddechu 「Adaptacja」 na to Spotkanie",
       "kr_sha256": "6801aface85448dbc983ab6c2b086b94c99eceb00e04244a9d2b8660323d6ab4",
       "en_sha256": "141b687b704a3e437296f6ef9d44c872a7c35df58e0460eb49af41890f148713",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=108201].options[#1].messageDesc": {
-      "pl": "Osłabia Pasyw Tarczy 「Defense Mechanism」 na to Spotkanie",
+      "pl": "Osłabia Pasyw Tarczy 「Mechanizm obronny」 na to Spotkanie",
       "kr_sha256": "fa2132800f73c265d82de34ad64caa587ad0065008977b4a72a88cf227c926ae",
       "en_sha256": "0eeb907dcb853cdf4bcfc45b7264410cbe1bdad47990ffed9f2d4df461f08a85",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=108201].options[#2].messageDesc": {
-      "pl": "Osłabia Pasyw Poczytalności 「Confirmation Bias」 na to Spotkanie",
+      "pl": "Osłabia Pasyw Poczytalności 「Efekt potwierdzenia」 na to Spotkanie",
       "kr_sha256": "c50d900cc46246d87a45526e5556d9a6315dbf8ead0ebd2d6bb5fa7c278de829",
       "en_sha256": "74372e70dcd6d6f8bbe8b7f22a7380bb3a558e406af0d70f492246e6e02e5f3a",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=108202].options[#0].messageDesc": {
-      "pl": "Osłabia Pasyw Poise 「Adaptation」 na to Spotkanie",
+      "pl": "Osłabia Pasyw Oddechu 「Adaptacja」 na to Spotkanie",
       "kr_sha256": "6801aface85448dbc983ab6c2b086b94c99eceb00e04244a9d2b8660323d6ab4",
       "en_sha256": "141b687b704a3e437296f6ef9d44c872a7c35df58e0460eb49af41890f148713",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=108202].options[#1].messageDesc": {
-      "pl": "Osłabia Pasyw Tarczy 「Defense Mechanism」 na to Spotkanie",
+      "pl": "Osłabia Pasyw Tarczy 「Mechanizm obronny」 na to Spotkanie",
       "kr_sha256": "fa2132800f73c265d82de34ad64caa587ad0065008977b4a72a88cf227c926ae",
       "en_sha256": "0eeb907dcb853cdf4bcfc45b7264410cbe1bdad47990ffed9f2d4df461f08a85",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=108202].options[#2].messageDesc": {
-      "pl": "Osłabia Pasyw Poczytalności 「Confirmation Bias」 na to Spotkanie",
+      "pl": "Osłabia Pasyw Poczytalności 「Efekt potwierdzenia」 na to Spotkanie",
       "kr_sha256": "c50d900cc46246d87a45526e5556d9a6315dbf8ead0ebd2d6bb5fa7c278de829",
       "en_sha256": "74372e70dcd6d6f8bbe8b7f22a7380bb3a558e406af0d70f492246e6e02e5f3a",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=108203].options[#0].messageDesc": {
-      "pl": "Osłabia Pasyw Poise 「Adaptation」 na to Spotkanie",
+      "pl": "Osłabia Pasyw Oddechu 「Adaptacja」 na to Spotkanie",
       "kr_sha256": "6801aface85448dbc983ab6c2b086b94c99eceb00e04244a9d2b8660323d6ab4",
       "en_sha256": "141b687b704a3e437296f6ef9d44c872a7c35df58e0460eb49af41890f148713",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=108203].options[#1].messageDesc": {
-      "pl": "Osłabia Pasyw Tarczy 「Defense Mechanism」 na to Spotkanie",
+      "pl": "Osłabia Pasyw Tarczy 「Mechanizm obronny」 na to Spotkanie",
       "kr_sha256": "fa2132800f73c265d82de34ad64caa587ad0065008977b4a72a88cf227c926ae",
       "en_sha256": "0eeb907dcb853cdf4bcfc45b7264410cbe1bdad47990ffed9f2d4df461f08a85",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=108203].options[#2].messageDesc": {
-      "pl": "Osłabia Pasyw Poczytalności 「Confirmation Bias」 na to Spotkanie",
+      "pl": "Osłabia Pasyw Poczytalności 「Efekt potwierdzenia」 na to Spotkanie",
       "kr_sha256": "c50d900cc46246d87a45526e5556d9a6315dbf8ead0ebd2d6bb5fa7c278de829",
       "en_sha256": "74372e70dcd6d6f8bbe8b7f22a7380bb3a558e406af0d70f492246e6e02e5f3a",
       "origin": "ai"

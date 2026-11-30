@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=801202_reinforcedHuman_1_2_2].content": {
-      "pl": "<color=#ebcaa2>Wszystkie Cyborgi</color> <color=#e30000>straciły</color> <color=#ebcaa2>swoje Pasywne [Upgrade Factory at Work]!</color>",
+      "pl": "<color=#ebcaa2>Wszystkie Cyborgi</color> <color=#e30000>straciły</color> <color=#ebcaa2>swoje Pasywki [Fabryka Ulepszeń w Ruchu]!</color>",
       "kr_sha256": "158ff2b599bb81fc6818c26e5e8459a52e46f1a8f8fb50864dbfbba56f177ae4",
       "en_sha256": "b458506a4680487f8f32a0a5e03e7d2fb3b47186d0124e2764e71c1887954290",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=801202_reinforcedHuman_2_2].content": {
-      "pl": "<color=#ebcaa2>Wszyscy wrogowie</color> <color=#e30000>stracili</color> <color=#ebcaa2>swoje Pasywne [Upgrade Factory at Work]!</color>",
+      "pl": "<color=#ebcaa2>Wszyscy wrogowie</color> <color=#e30000>stracili</color> <color=#ebcaa2>swoje Pasywki [Fabryka Ulepszeń w Ruchu]!</color>",
       "kr_sha256": "158ff2b599bb81fc6818c26e5e8459a52e46f1a8f8fb50864dbfbba56f177ae4",
       "en_sha256": "f5d80abbd74e4bc764f1b72090e98de9831b6b4ede1139e537ca2f09f589f94c",
       "origin": "ai"
@@ -667,49 +667,49 @@
       "origin": "ai"
     },
     "dataList[id=ally_not_own_skill_attribute_hp_decrease].content": {
-      "pl": "<color=#ebcaa2>Persony bez</color> %{0} Affinity Attack Skill/% <color=#ebcaa2>otrzymują</color> <color=#e30000>{1} obrażeń PŻ.</color>",
+      "pl": "<color=#ebcaa2>Tożsamości bez</color> %Umiejętności ataku o Afiniczności {0}/% <color=#ebcaa2>otrzymują</color> <color=#e30000>{1} obrażeń PŻ.</color>",
       "kr_sha256": "01d84d3aeee7d8813e7ffc98ff7fbd36b62ca651e1eea14e68d3cf7c9995a17f",
       "en_sha256": "57f9737e192d7ff5e8be6a715c041c094df7d73b7fe95848540e63c6bc9ecea9",
       "origin": "ai"
     },
     "dataList[id=ally_not_own_skill_attribute_hp_increase].content": {
-      "pl": "<color=#ebcaa2>Persony bez</color> %{0} Affinity Attack Skill/% <color=#ebcaa2>odzyskują</color> <color=#00ff9c>{1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>Tożsamości bez</color> %Umiejętności ataku o Afiniczności {0}/% <color=#ebcaa2>odzyskują</color> <color=#00ff9c>{1} PŻ.</color>",
       "kr_sha256": "448007f4676a6ef97c4951c10ec84254eb83ad86940aa4f9573f8adbfa002e47",
       "en_sha256": "f4ca3d00affe69670cf9fe8f3f0d652c42094a45a106a0dd3fa080f0511d03a6",
       "origin": "ai"
     },
     "dataList[id=ally_not_own_skill_attribute_mp_decrease].content": {
-      "pl": "<color=#ebcaa2>Persony bez</color> %{0} Affinity Attack Skill/% <color=#ebcaa2>otrzymują</color> <color=#fe4b48>{1} obrażeń Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>Tożsamości bez</color> %Umiejętności ataku o Afiniczności {0}/% <color=#ebcaa2>otrzymują</color> <color=#fe4b48>{1} obrażeń Poczytalności.</color>",
       "kr_sha256": "12c01ff85803dafb9c3ea2789865977a8b45afe28d4d1830e68bcbe1aa58d922",
       "en_sha256": "afdefd0a65768a6ec651e4122901e7a25b78c8ef316016497959d151ccc79d41",
       "origin": "ai"
     },
     "dataList[id=ally_not_own_skill_attribute_mp_increase].content": {
-      "pl": "<color=#ebcaa2>Persony bez</color> %{0} Affinity Attack Skill/% <color=#ebcaa2>odzyskują</color> <color=#80c9ff>{1} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>Tożsamości bez</color> %Umiejętności ataku o Afiniczności {0}/% <color=#ebcaa2>odzyskują</color> <color=#80c9ff>{1} Poczytalności.</color>",
       "kr_sha256": "9e9b6db4f00527249596f2f5332ec3cf37811cbf3ead85002f00f8839b0a786e",
       "en_sha256": "448fd07bdd4f5601da244a4b6b800943eee07e9decb7c1b9abc7edf2c78950e9",
       "origin": "ai"
     },
     "dataList[id=ally_own_skill_attribute_hp_decrease].content": {
-      "pl": "<color=#ebcaa2>Persony z</color> %{0} Affinity Attack Skill/% <color=#ebcaa2>otrzymują</color> <color=#e30000>{1} obrażeń PŻ.</color>",
+      "pl": "<color=#ebcaa2>Tożsamości z</color> %Umiejętnością ataku o Afiniczności {0}/% <color=#ebcaa2>otrzymują</color> <color=#e30000>{1} obrażeń PŻ.</color>",
       "kr_sha256": "6232b3373c6401a7419bfeb7e9d3d0d98fb495b20e30da9e038e8b8cdea79eb4",
       "en_sha256": "11d729acbf967cef41a420638240966d7ed29a3c83715cafec63f28f92bc841c",
       "origin": "ai"
     },
     "dataList[id=ally_own_skill_attribute_hp_increase].content": {
-      "pl": "<color=#ebcaa2>Persony z</color> %{0} Affinity Attack Skill/% <color=#ebcaa2>odzyskują</color> <color=#00ff9c>{1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>Tożsamości z</color> %Umiejętnością ataku o Afiniczności {0}/% <color=#ebcaa2>odzyskują</color> <color=#00ff9c>{1} PŻ.</color>",
       "kr_sha256": "b6d388a4b8a5d7320650d05a3efe516c2179995eeb9e1ab28f3a9ec41d24b922",
       "en_sha256": "c3d41d9c95bce99095d6d02973312200b189c4c6b9a430ae87b9128b6d8b8524",
       "origin": "ai"
     },
     "dataList[id=ally_own_skill_attribute_mp_decrease].content": {
-      "pl": "<color=#ebcaa2>Persony z</color> %{0} Affinity Attack Skill/% <color=#ebcaa2>otrzymują</color> <color=#fe4b48>{1} obrażeń Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>Tożsamości z</color> %Umiejętnością ataku o Afiniczności {0}/% <color=#ebcaa2>otrzymują</color> <color=#fe4b48>{1} obrażeń Poczytalności.</color>",
       "kr_sha256": "41377377ee11b171d37fd0cd45e62bbb60398c64e2a4f7c43f58e4467ae93690",
       "en_sha256": "56db0e5019170c6edb19c71d670b17a8e6197e3385583fb1eee92d62b870e480",
       "origin": "ai"
     },
     "dataList[id=ally_own_skill_attribute_mp_increase].content": {
-      "pl": "<color=#ebcaa2>Persony z</color> %{0} Affinity Attack Skill/% <color=#ebcaa2>odzyskują</color> <color=#80c9ff>{1} Poczytalności.</color>",
+      "pl": "<color=#ebcaa2>Tożsamości z</color> %Umiejętnością ataku o Afiniczności {0}/% <color=#ebcaa2>odzyskują</color> <color=#80c9ff>{1} Poczytalności.</color>",
       "kr_sha256": "5931a698c368c0b1b9c58445739c8f7f02ec754f70c16c294184eb96d3e18d64",
       "en_sha256": "74a45dbc965f5eddc3e191b0389547ef69b7fecb2e644737085110ffc258b510",
       "origin": "ai"

@@ -1,14 +1,14 @@
 # Status
 
-Stan na **2026-11-30** (E-096).
+Stan na **2026-11-30** (E-097).
 
 ## Gdzie jesteśmy
 
-- **Paczka do gry — patch v34:** `LCB_PL_Polski_26917622.zip` (`7 691 419` B,
-  SHA-256 `dacfa3a5…bfa9`, build Steam **`26917622`**): `2 422` pliki JSON,
+- **Paczka do gry — patch v35:** `LCB_PL_Polski_26917622.zip` (`7 691 501` B,
+  SHA-256 `c0f44a5b…98c4`, build Steam **`26917622`**): `2 422` pliki JSON,
   **`114 975 / 193 309` = `59,48%`** liści po polsku, fallback EN dla reszty,
   0 znaczników diagnostycznych. Zbudowana z repozytorium (`build_lang.py`).
-- **Czytanki PL v23:** `LCB_Czytanki_PL_2026-11-30_v23.zip` — 112 plików MD w
+- **Czytanki PL v24:** `LCB_Czytanki_PL_2026-11-30_v24.zip` — 112 plików MD w
   6 seriach (fabuła, plik ID, E.G.O, META, Historie Grzeszników, deploymenty),
   jedno polecenie `build_czytanki.py`. W Gicie także fabuła i plik ID EN/KR.
 - **Magazyn przekładów (`tlumaczenie/`):** `1 552` pliki, **`11 934` wpisy
@@ -17,7 +17,7 @@ Stan na **2026-11-30** (E-096).
   Grzeszników, widoki rozdziałów/interfejsu, kwestie Tożsamości) i
   **`95 781` wpisów AI** (`"origin": "ai"`), `197` mówców/tytułów/miejsc.
   Magazyn jest **pochodną `zwrotki/REJESTR.json`** (`P01-P50`, `LC_PL1`–`4`,
-  `R01`, `K01`–`K05`, `B01`, `B02`, `K06`–`K09`) — CI sprawdza zgodność bajt w bajt (D-13).
+  `R01`, `K01`–`K05`, `B01`, `B02`, `K06`–`K10`) — CI sprawdza zgodność bajt w bajt (D-13).
 - **Nomenklatura Tłumacza (E-090):** wpisy AI ujednolicone z jego archiwum
   roboczym `stan_pracy.zip` — `K03` nazwy R1 (882 adresy), `K04` przecieki
   etykiet (1 587), `K05` terminy (3 549: Przełamanie, Przygnębienie,
@@ -51,6 +51,12 @@ Stan na **2026-11-30** (E-096).
   mają sekcję „Punkty wyboru” (`AbEvents`, indeks `abnormalityEventList`);
   `K08` daje 116 nazwom w Kompendium Anomalii i tytułach wydarzeń polską nazwę
   z `Enemies`, a `K09` poprawia komunikat wyniku 804701.
+- **Angielskie nazwy własne w tekstach AI (E-097):** `K10` (203 adresy AI,
+  tabela `paczki_ai/K10_angielskie_nazwy_w_tekstach.tsv`) wstawia w odmienionych
+  formach Ród Ostrza, Klan Kurokumo, Motyl Splątanych Żywotów, Ćmę Szkarłatnego
+  Płomienia, Morskie Koszmary, Zniekształconego Hohenheima i jego pasywki,
+  Peccatula Zazdrości, Wstrząsową Stonogę itd.; Mżawka → Ślepy Deszcz. Teksty
+  Tłumacza nietknięte.
 - **AI-tymczasowe:** paczki `P01`–`P87` (D-11) i fala 4 (D-13: komentatorzy,
   piosenki, dymki, dzienniki obserwacji, zdarzenia Anomalii, kwestie E.G.O,
   lore Notatek Dantego, RPGSystem 6 742/6 742, kwestie 76 Tożsamości do
@@ -70,11 +76,12 @@ Stan na **2026-11-30** (E-096).
 ## Następny krok
 
 1. **Właściciel:**
-   - zainstalować i przetestować w grze patch v34 (wobec v33: polskie nazwy Anomalii w Kompendium — E-096;
+   - zainstalować i przetestować w grze patch v35 (wobec v34: polskie nazwy własne w tekstach wydarzeń i pasywek — E-097;
+     wobec v33: polskie nazwy Anomalii w Kompendium — E-096;
      wobec v32 kwestie komentatorów bez nadmiarowego „ — E-094; wobec v31 także 1 199
      nazw i opisów przeciwników i umiejętności po polsku — E-092, 1 937
      tekstów AI z formami Tłumacza i bez przecieków etykiet — E-093) i
-     przeczytać Czytanki v23 (nowości: tutoriale lochu 1-11 w „Tekstach z
+     przeczytać Czytanki v24 (nowości: tutoriale lochu 1-11 w „Tekstach z
      misji” — E-095, punkty wyboru Anomalii w deploymentach — E-096);
    - przekazywać kolejne zwrotki Tłumacza (`LC_PL5`…);
    - gdy zechce — zdecydować `O-08` (kwestie Tożsamości po Canto V).

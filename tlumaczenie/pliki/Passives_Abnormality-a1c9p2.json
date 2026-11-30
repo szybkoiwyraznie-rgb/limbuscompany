@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=132004].desc": {
-      "pl": "jeżeli ta jednostka ma [MRcAiBa], przekształca liczbę Umiejętności niebędących Gniewem równą Licznikowi [MRcAiBa] w Umiejętności Gniewu\n\nprzy trafieniu nakłada [Combustion] równy (liczba Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze)\n\nprzy trafieniu przywraca HP równe (liczba Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze x 2)",
+      "pl": "jeżeli ta jednostka ma [MRcAiBa], przekształca liczbę Umiejętności niebędących Gniewem równą Licznikowi [MRcAiBa] w Umiejętności Gniewu\n\nprzy trafieniu nakłada [Combustion] równy (liczba Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze)\n\nprzy trafieniu przywraca HP równe (liczba Umiejętności Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze x 2)",
       "kr_sha256": "0c741b01322cc23974e0d55692efcfcca7b115f9b11f4d91ecaa08998e6f6aed",
       "en_sha256": "08725f5d7ab95d6aa17e1458010e884bf55ee9b136357ff64b227b802ac190ec",
       "origin": "ai"

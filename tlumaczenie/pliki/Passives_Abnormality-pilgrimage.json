@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=129104].desc": {
-      "pl": "na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Shell Sea Runner” na pole walki\n\nna koniec tury, jeżeli [NetherseaBrandUnit] istnieje na tym etapie, nakłada 2 [Enhancement] w następnej turze wszystkim jednostkom Sea Terror\n- dodatkowo nakłada 1 [AttackUp] za każdy Etap [NetherseaBrandUnit]",
+      "pl": "na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Shell Sea Runner” na pole walki\n\nna koniec tury, jeżeli [NetherseaBrandUnit] istnieje na tym etapie, nakłada 2 [Enhancement] w następnej turze wszystkim jednostkom Morskich Koszmarów\n- dodatkowo nakłada 1 [AttackUp] za każdy Etap [NetherseaBrandUnit]",
       "kr_sha256": "94fcfd1518bf05642db7046c2dec924861bc0c7263280f05ff6f0d60e762fcdd",
       "en_sha256": "e6f195ea93be9a0ae4e57e0f428fe574619d881727fe8c4b1ae2afe56781735e",
       "origin": "ai"
@@ -145,13 +145,13 @@
       "origin": "ai"
     },
     "dataList[id=129104].summary": {
-      "pl": "jeżeli istnieje [NetherseaBrandUnit] na polu walki, nakłada buff ofensywny w następnej turze wszystkim jednostkom Sea Terror",
+      "pl": "jeżeli istnieje [NetherseaBrandUnit] na polu walki, nakłada buff ofensywny w następnej turze wszystkim jednostkom Morskich Koszmarów",
       "kr_sha256": "e47ae361df2bf836006691561e562f71a43aea275f9d448e9520d16d947141e7",
       "en_sha256": "02ba3630f0795f5b2448085cc4ab7ce3f5fb1fca2c00c015a8edaf941e781662",
       "origin": "ai"
     },
     "dataList[id=129701].desc": {
-      "pl": "otrzymuje o 90% mniej obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]\nna początku tury, zyskuje 10 [Protection]\n\nna koniec tury, zużywa [AbyssalVitality], by przywołać hordę Sea Terror\n- jeżeli na polu walki jest mniej niż 3 jednostek Shell Sea Runner albo Deep Sea Slider, losowo przywołuje jedną z tych jednostek, aż ich suma wyniesie 3 w następnej turze, i zużywa (liczba przywołanych jednostek x 4) [AbyssalVitality]\n- jeżeli Nethersea Founder nie ma na polu walki, zużywa 8 [AbyssalVitality], by przywołać go w następnej turze\n- jeżeli Nethersea Spewer nie ma na polu walki, zużywa 12 [AbyssalVitality], by przywołać go w następnej turze\n- jeżeli Basin Sea Reaper nie ma na polu walki, zużywa 20 [AbyssalVitality], by przywołać go w następnej turze",
+      "pl": "otrzymuje o 90% mniej obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]\nna początku tury, zyskuje 10 [Protection]\n\nna koniec tury, zużywa [AbyssalVitality], by przywołać hordę Morskich Koszmarów\n- jeżeli na polu walki jest mniej niż 3 jednostek Shell Sea Runner albo Deep Sea Slider, losowo przywołuje jedną z tych jednostek, aż ich suma wyniesie 3 w następnej turze, i zużywa (liczba przywołanych jednostek x 4) [AbyssalVitality]\n- jeżeli Nethersea Founder nie ma na polu walki, zużywa 8 [AbyssalVitality], by przywołać go w następnej turze\n- jeżeli Nethersea Spewer nie ma na polu walki, zużywa 12 [AbyssalVitality], by przywołać go w następnej turze\n- jeżeli Basin Sea Reaper nie ma na polu walki, zużywa 20 [AbyssalVitality], by przywołać go w następnej turze",
       "kr_sha256": "c0e8d906626938505201b6d600e72e5d7f4aa3a5ccb2d72687b5fd549902cf8f",
       "en_sha256": "a580a6fdb9baa2418eefa61c71d21323c56c035d03682b5d54f05f97ba886cda",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=129702].desc": {
-      "pl": "za każdym razem, gdy przywołany przez jednostkę Sea Terror zginie, jednostka otrzymuje stałe obrażenia HP równe Maks. HP tej jednostki",
+      "pl": "za każdym razem, gdy przywołany przez tę jednostkę Morski Koszmar zginie, jednostka otrzymuje stałe obrażenia HP równe Maks. HP tej jednostki",
       "kr_sha256": "a36797d78819efbae05f5c174f5e11bc12d1c4ff085702b4632e5997cb43e091",
       "en_sha256": "662e7db5de0df6d5263fb2aac08b49008f4c844a29b98841dd65b8ec23654b16",
       "origin": "ai"
