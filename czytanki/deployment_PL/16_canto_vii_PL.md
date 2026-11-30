@@ -1,6 +1,6 @@
 # Limbus Company — Canto VII: Przebudzona — deploymenty misji
 
-Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Walki z Anomaliami bez przypisanego etapu (lochy) → sekcja „Spotkania z Anomalią”.
+Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Canto VII · część 1 (`a1c7p1`)
 
@@ -5487,297 +5487,52 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ## Część: Canto VII · część 3 (`a1c7p3`)
 
-## Pula Canto VII · część 3 (`a1c7p3`) — jednostki bez przypisanego etapu
+### Etap 7-36 · Opowieść o Wielkim Fikserze, Który Sięgnął po Marzenie
 
-#### Pączkujący Worek Krwi
+**Loch — walki**
 
-*Wystąpienia: ×0 (poz. —).*
+*Walki lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden; pozostałe mogą być też wydarzeniami). Karty wszystkich przeciwników lochu — poniżej.*
 
-| Parametr          | Wartość                                                                                                                                                                                  |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 1                                                                                                                                                                                        |
-| HP                | 65 (+2,24 za poziom)                                                                                                                                                                     |
-| Szybkość          | 1–4                                                                                                                                                                                      |
-| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                                                                                 |
-| Progi przełamania | 70% / 30% / 0%                                                                                                                                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                           |
-| Typ paniki        | Wzburzenie Krwi                                                                                                                                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×1,5; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×1,25; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Przeciw celom bez [Krwawienie]: Moc Starcia -1; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
-**Efekt Paniki:** Przeciw celom z [Krwawienie]: Moc Starcia +2; przeciw celom bez [Krwawienie]: Moc Starcia -2; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
-
-*Opis:* jednostka
-
-##### Umiejętność: Dźgnięcie z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Cięcie z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          8 |         +7 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          2 |         +9 |      1 |    1 |
-
-**Pasywki:**
-
-- **Carmilla** — Początek tury: zadaje losowemu wrogowi stałe obrażenia równe 5% jego HP.
-- **Kropla Pożywienia** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
-- przy 100% HP zyskuje 2 [Wzrost Poziomu Ataku] w następnej turze. (do 2 razy)
-w zależności od procentu przywróconego HP kumuluje następujące efekty:
-- przy wartości 1+: zyskuje 3 Wzrost Poziomu Obrony na każdym Początku tury
-- przy wartości 2+: zyskuje 3 [Wzrost Poziomu Ataku] na każdym Początku tury
-- przy wartości 3+: Min. i Maks. Szybkość +2
-- przy wartości 5+: zyskuje 3 [Wzrost Mocy Ataku] na każdym Początku tury
-- **Jeden Duszący Kwiat** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
-jeżeli cel ma [Krwawienie], po zakończeniu Ataku nakłada dodatkowo 1 [Mała Carmilla]
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
-zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
-
-#### Pączkujący Krwiożerca
-
-*Wystąpienia: ×0 (poz. —).*
-
-| Parametr          | Wartość                                                                                                                                                                                 |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 1                                                                                                                                                                                       |
-| HP                | 68 (+2,34 za poziom)                                                                                                                                                                    |
-| Szybkość          | 2–5                                                                                                                                                                                     |
-| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                                                                                |
-| Progi przełamania | 60% / 20% / -10%                                                                                                                                                                        |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                          |
-| Typ paniki        | Wzburzenie Krwi                                                                                                                                                                         |
-| Odporności        | Cięcie ×0,5; Obuch ×1,5; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×1,25; Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Przeciw celom bez [Krwawienie]: Moc Starcia -1; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
-**Efekt Paniki:** Przeciw celom z [Krwawienie]: Moc Starcia +2; przeciw celom bez [Krwawienie]: Moc Starcia -2; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
-
-*Opis:* jednostka
-
-##### Umiejętność: Festiwal, Festiwal!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Przebiorę Cię
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          7 |         +5 |      1 |    1 |
-
-##### Umiejętność: Mamy dla Was Event!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          6 |         +5 |      2 |    1 |
-
-##### Umiejętność: Nie Pędź Mnie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |         10 |         +3 |      3 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Carmilla** — Początek tury: zadaje losowemu wrogowi stałe obrażenia równe 5% jego HP.
-- **Kropla Pożywienia** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
-- przy 100% HP zyskuje 2 [Wzrost Poziomu Ataku] w następnej turze. (do 2 razy)
-w zależności od procentu przywróconego HP kumuluje następujące efekty:
-- przy wartości 1+: zyskuje 3 Wzrost Poziomu Obrony na każdym Początku tury
-- przy wartości 2+: zyskuje 3 [Wzrost Poziomu Ataku] na każdym Początku tury
-- przy wartości 3+: Min. i Maks. Szybkość +2
-- przy wartości 5+: zyskuje 3 [Wzrost Mocy Ataku] na każdym Początku tury
-- **Jeden Duszący Kwiat** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
-jeżeli cel ma [Krwawienie], po zakończeniu Ataku nakłada dodatkowo 1 [Mała Carmilla]
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
-- Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
-- Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
-gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-
-#### Rozwinięty Krwiożerca
-
-*Wystąpienia: ×0 (poz. —).*
-
-| Parametr          | Wartość                                                                                                                                                                                 |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 1                                                                                                                                                                                       |
-| HP                | 74 (+2,55 za poziom)                                                                                                                                                                    |
-| Szybkość          | 2–6                                                                                                                                                                                     |
-| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                                                                                |
-| Progi przełamania | 70% / 30% / 0%                                                                                                                                                                          |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                          |
-| Typ paniki        | Wzburzenie Krwi                                                                                                                                                                         |
-| Odporności        | Cięcie ×0,5; Obuch ×1,5; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×1,25; Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Przeciw celom bez [Krwawienie]: Moc Starcia -1; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
-**Efekt Paniki:** Przeciw celom z [Krwawienie]: Moc Starcia +2; przeciw celom bez [Krwawienie]: Moc Starcia -2; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
-
-*Opis:* jednostka
-
-##### Umiejętność: Proszę odpowiedzieć na ankietę.
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Nie! Nie Przerywaj Mi!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         +7 |      1 |    1 |
-
-##### Umiejętność: Zblakła Cierpliwość
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          6 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **Carmilla** — Początek tury: zadaje losowemu wrogowi stałe obrażenia równe 5% jego HP.
-- **Kropla Pożywienia** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
-- przy 100% HP zyskuje 2 [Wzrost Poziomu Ataku] w następnej turze. (do 2 razy)
-w zależności od procentu przywróconego HP kumuluje następujące efekty:
-- przy wartości 1+: zyskuje 3 Wzrost Poziomu Obrony na każdym Początku tury
-- przy wartości 2+: zyskuje 3 [Wzrost Poziomu Ataku] na każdym Początku tury
-- przy wartości 3+: Min. i Maks. Szybkość +2
-- przy wartości 5+: zyskuje 3 [Wzrost Mocy Ataku] na każdym Początku tury
-- **Jeden Duszący Kwiat** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
-jeżeli cel ma [Krwawienie], po zakończeniu Ataku nakłada dodatkowo 1 [Mała Carmilla]
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
-- Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
-- Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
-gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-
-#### Rozkwitły Krwiożerca
-
-*Wystąpienia: ×0 (poz. —).*
-
-| Parametr          | Wartość                                                                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 1                                                                                                                                                                                           |
-| HP                | 102 (+3,52 za poziom)                                                                                                                                                                       |
-| Szybkość          | 2–6                                                                                                                                                                                         |
-| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                                                                                    |
-| Progi przełamania | 70% / 30% / 0%                                                                                                                                                                              |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                              |
-| Typ paniki        | Wzburzenie Krwi                                                                                                                                                                             |
-| Odporności        | Cięcie ×0,5; Obuch ×1,5; Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,25; Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
-|                   |   (Zabójcza)                                                                                                                                                                                |
-
-**Efekt Niskiego Morale:** Przeciw celom bez [Krwawienie]: Moc Starcia -1; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
-**Efekt Paniki:** Przeciw celom z [Krwawienie]: Moc Starcia +2; przeciw celom bez [Krwawienie]: Moc Starcia -2; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
-
-*Opis:* jednostka
-
-##### Umiejętność: Witajcie na Festiwalu Czarów!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Dołącz do Radosnej Parady!
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zakwitnij Uśmiechami Radości!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: unik |          3 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Carmilla** — Początek tury: zadaje losowemu wrogowi stałe obrażenia równe 5% jego HP.
-- **Kropla Pożywienia** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
-- przy 100% HP zyskuje 2 [Wzrost Poziomu Ataku] w następnej turze. (do 2 razy)
-w zależności od procentu przywróconego HP kumuluje następujące efekty:
-- przy wartości 1+: zyskuje 3 Wzrost Poziomu Obrony na każdym Początku tury
-- przy wartości 2+: zyskuje 3 [Wzrost Poziomu Ataku] na każdym Początku tury
-- przy wartości 3+: Min. i Maks. Szybkość +2
-- przy wartości 5+: zyskuje 3 [Wzrost Mocy Ataku] na każdym Początku tury
-- **Jeden Duszący Kwiat** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
-jeżeli cel ma [Krwawienie], po zakończeniu Ataku nakłada dodatkowo 1 [Mała Carmilla]
-- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
-
-Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
-Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
-Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
-
-Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
-- Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
-- Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
-gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-
-## Spotkania z Anomalią — Canto VII
-
-Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkania; dane nie wskazują, przy której misji lub na którym piętrze lochu każde występuje.
-
-### Spotkanie 1
+**Spotkanie 1 · Walka z Anomalią** (sektor 1) — *Żałosna Klęska*
 
 - **Fala 1:** Peccatulum Pychy ×2 (poz. 46); Peccatulum Żądzy ×2 (poz. 46)
 - **Fala 2:** Peccatula Rozpusty? ×2 (poz. 46); Peccatula Pychy? ×2 (poz. 46)
+
+**Spotkanie 2 · Walka z bossem** (sektor 1) — *Żałosna Klęska*
+
+- **Fala 1:** Cierpiący Miś ×1 (poz. 48)
+
+**Spotkanie 3 · Walka z bossem** (sektor 1) — *Wielka Przygoda*
+
+- **Fala 1:** Łowca Róż ×1 (poz. 49); Kolczasta Pętla ×1 (poz. 49) (wsparcie)
+
+**Spotkanie 4 · Walka** (sektor 1) — *Izolatorium Tych, Którzy Nie Porzucili Pragnienia*
+
+- **Fala 1:** Pączkujący Worek Krwi ×3 (poz. 47); Pączkujący Krwiożerca ×1 (poz. 63); Rozwinięty Krwiożerca ×1 (poz. 63); Rozkwitły Krwiożerca ×1 (poz. 63)
+
+**Spotkanie 5 · Walka** (sektor 1) — *Izolatorium Tych, Którzy Nie Porzucili Pragnienia*
+
+- **Fala 1:** Pączkujący Worek Krwi ×3 (poz. 47); Rozwinięty Krwiożerca ×1 (poz. 63); Rozkwitły Krwiożerca ×1 (poz. 63); Pączkujący Krwiożerca ×1 (poz. 63) (wsparcie); Pączkujący Krwiożerca ×1 (poz. 63) (wsparcie); Rozwinięty Krwiożerca ×1 (poz. 63) (wsparcie); Rozkwitły Krwiożerca ×1 (poz. 63) (wsparcie)
+
+**Spotkanie 6 · Walka z bossem** (sektor 1) — *Izolatorium Tych, Którzy Nie Porzucili Pragnienia*
+
+- **Fala 1:** Pączkujący Fikser Zachodniego Cinq ×1 (poz. 50); Pączkujący Fikser Zwei ×1 (poz. 50)
+
+**Spotkanie 7 · Walka** (sektor 1) — *200 Lat po Zniknięciu*
+
+- **Fala 1:** Upiorny Worek Krwi ×1 (poz. 45); Złowrogi Worek Krwi ×1 (poz. 45); Elegancki Worek Krwi ×1 (poz. 45); Przystrojony Worek Krwi ×1 (poz. 45); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60); Krwiożerca „Duch” Modlitw ×1 (poz. 60); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Worek Krwi z Bolesnej Parady ×1 (poz. 45) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 45) (wsparcie); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63) (wsparcie); Krwiożerca z Radosnej Parady ×1 (poz. 63) (wsparcie); Krwiożerca „Duch” Modlitw ×1 (poz. 60) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63) (wsparcie); Krwiożerca z Radosnej Parady ×1 (poz. 63) (wsparcie); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie)
+
+**Spotkanie 8 · Walka z bossem** (sektor 1) — *Los Dotkniętych Chorobą*
+
+- **Fala 1:** Ksiądz ×1 (poz. 70); Golibroda ×1 (poz. 70); Dulcynea ×1 (poz. 85)
+
+**Spotkanie 9 · Walka z bossem** (sektor 1) — *Karuzela*
+
+- **Fala 1:** Sancho ×1 (poz. 85)
+
+**Spotkanie 10 · Walka z bossem** (sektor 1) — *Śniący La Manchaland*
+
+- **Fala 1:** Don Quixote ×1 (poz. 90); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Elegancki Worek Krwi ×1 (poz. 45) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Złowrogi Worek Krwi ×1 (poz. 45) (wsparcie); Krwiożerca „Duch” Modlitw ×1 (poz. 60) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 45) (wsparcie); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63) (wsparcie); Don Quixote ×1 (poz. 90) (wsparcie); Skrzepnięty Sen ×1 (poz. 45) (wsparcie); Przebijająca Włócznia ×1 (poz. 45) (wsparcie); Wspomnienia Śnionej Przygody ×1 (poz. 45) (wsparcie)
 
 #### Peccatulum Pychy
 
@@ -5959,10 +5714,6 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: kontra |          6 |         +7 |      1 |    1 |
 
-### Spotkanie 2
-
-- **Fala 1:** Cierpiący Miś ×1 (poz. 48)
-
 #### Cierpiący Miś
 
 *Wystąpienia: ×1 (poz. 48).*
@@ -5978,26 +5729,26 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
-*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+*Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1** *(`AbEvents` 837901)*
+**Punkt wyboru 1**
 
 *Zapowiedź:* Miś z pluszu spogląda na nas smutnym spojrzeniem. Kilka ostrych gwoździ przebija jego ciało.
 
-**Punkt wyboru 2** *(`AbEvents` 837902)*
+**Punkt wyboru 2**
 
 *Wybór:* Co robimy?
 
-*Sukces:* Grzesznik ‹imię› przytulił pluszowego misia.  
-  
-Mimo że jego gwoździe wbijają się w skórę ‹imię›...  
-  
+*Sukces:* Grzesznik przytulił pluszowego misia.
+
+Mimo że jego gwoździe wbijają się w skórę Grzesznika...
+
 ... wesoło podskakujący miś zdaje się ukajać uczucia Grzesznika.
 
-*Porażka:* Grzesznik ‹imię› przytulił pluszowego misia.  
-  
-Szczególnie tępy gwóźdź wbija się w skórę ‹imię›...  
-  
+*Porażka:* Grzesznik przytulił pluszowego misia.
+
+Szczególnie tępy gwóźdź wbija się w skórę Grzesznika...
+
 ... ale wesoło podskakujący miś zdaje się ukajać uczucia Grzesznika.
 
 **Części (anatomia):**
@@ -6056,10 +5807,6 @@ Szczególnie tępy gwóźdź wbija się w skórę ‹imię›...
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Kłucie |          6 |         +6 |      2 |    6 |
 
-### Spotkanie 3
-
-- **Fala 1:** Łowca Róż ×1 (poz. 49); Kolczasta Pętla ×1 (poz. 49) (wsparcie)
-
 #### Łowca Róż
 
 *Wystąpienia: ×1 (poz. 49).*
@@ -6075,31 +5822,27 @@ Szczególnie tępy gwóźdź wbija się w skórę ‹imię›...
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
-*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+*Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1** *(`AbEvents` 837601)*
+**Punkt wyboru 1**
 
 *Zapowiedź:* Łowca Róż mistrzowsko kręci Kolczastą Pętlą nad własną głową.
 
-> Pętla celuje prosto w nas...
->
-> Pętla, napędzana ruchami łowcy, pędzi prosto na nas.
+Pętla celuje prosto w nas...
+
+Pętla, napędzana ruchami łowcy, pędzi prosto na nas.
 
 *Wybór:* Kto wysunie się naprzód?
 
-*Sukces:* Grzesznik ‹imię›, z odruchem szybkim jak błyskawica, odbija kolczaste lasso w bok.  
-  
-Odbite lasso pędzi w przeciwnym kierunku.  
-  
+*Sukces:* Grzesznik, z odruchem szybkim jak błyskawica, odbija kolczaste lasso w bok.
+
+Odbite lasso pędzi w przeciwnym kierunku.
+
 Łowca Róż na moment przystaje, zaskoczony obrotem spraw.
 
-*Efekt:* Łowca Róż zyskuje 3 Spadki Poziomu Ataku i 3 Spadki Poziomu Obrony
+*Porażka:* Kolczaste lasso trafiło Grzesznika z całej siły.
 
-*Porażka:* Kolczaste lasso trafiło Grzesznika ‹imię› z całej siły.  
-  
 Widok wijącego się w bólu Grzesznika zdaje się rozpędzać Łowcę Róż.
-
-*Efekt:* Łowca Róż zyskuje 3 Wzrosty Poziomu Ataku i 3 Wzrosty Poziomu Obrony
 
 **Części (anatomia):**
 
@@ -6202,9 +5945,286 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 - **Kolczasta Pętla** — przy śmierci [Kolczasta Pętla] wroga związanego z tą jednostką znika
 
-### Spotkanie 6
+#### Pączkujący Worek Krwi
 
-- **Fala 1:** Pączkujący Fikser Zachodniego Cinq ×1 (poz. 50); Pączkujący Fikser Zwei ×1 (poz. 50)
+*Wystąpienia: ×6 (poz. 47).*
+
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                                                                                                                        |
+| HP                | 65 (+2,24 za poziom)                                                                                                                                                                     |
+| Szybkość          | 1–4                                                                                                                                                                                      |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                                                                                 |
+| Progi przełamania | 70% / 30% / 0%                                                                                                                                                                           |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                           |
+| Typ paniki        | Wzburzenie Krwi                                                                                                                                                                          |
+| Odporności        | Cięcie ×0,75; Obuch ×1,5; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×1,25; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Przeciw celom bez [Krwawienie]: Moc Starcia -1; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
+**Efekt Paniki:** Przeciw celom z [Krwawienie]: Moc Starcia +2; przeciw celom bez [Krwawienie]: Moc Starcia -2; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
+
+*Opis:* jednostka
+
+##### Umiejętność: Dźgnięcie z Twardej Krwi
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
+
+##### Umiejętność: Cięcie z Twardej Krwi
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
+
+##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          8 |         +7 |      2 |    1 |
+
+##### Umiejętność: Kontra
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | obrona: kontra |          2 |         +9 |      1 |    1 |
+
+**Pasywki:**
+
+- **Carmilla** — Początek tury: zadaje losowemu wrogowi stałe obrażenia równe 5% jego HP.
+- **Kropla Pożywienia** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
+- przy 100% HP zyskuje 2 [Wzrost Poziomu Ataku] w następnej turze. (do 2 razy)
+w zależności od procentu przywróconego HP kumuluje następujące efekty:
+- przy wartości 1+: zyskuje 3 Wzrost Poziomu Obrony na każdym Początku tury
+- przy wartości 2+: zyskuje 3 [Wzrost Poziomu Ataku] na każdym Początku tury
+- przy wartości 3+: Min. i Maks. Szybkość +2
+- przy wartości 5+: zyskuje 3 [Wzrost Mocy Ataku] na każdym Początku tury
+- **Jeden Duszący Kwiat** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
+jeżeli cel ma [Krwawienie], po zakończeniu Ataku nakłada dodatkowo 1 [Mała Carmilla]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
+jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
+
+#### Pączkujący Krwiożerca
+
+*Wystąpienia: ×3 (poz. 63) · też jako wsparcie.*
+
+| Parametr          | Wartość                                                                                                                                                                                 |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                                                                                                                       |
+| HP                | 68 (+2,34 za poziom)                                                                                                                                                                    |
+| Szybkość          | 2–5                                                                                                                                                                                     |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                                                                                |
+| Progi przełamania | 60% / 20% / -10%                                                                                                                                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                          |
+| Typ paniki        | Wzburzenie Krwi                                                                                                                                                                         |
+| Odporności        | Cięcie ×0,5; Obuch ×1,5; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×1,25; Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Przeciw celom bez [Krwawienie]: Moc Starcia -1; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
+**Efekt Paniki:** Przeciw celom z [Krwawienie]: Moc Starcia +2; przeciw celom bez [Krwawienie]: Moc Starcia -2; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
+
+*Opis:* jednostka
+
+##### Umiejętność: Festiwal, Festiwal!
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Cięcie |          3 |         +4 |      2 |    1 |
+
+##### Umiejętność: Przebiorę Cię
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Cięcie |          7 |         +5 |      1 |    1 |
+
+##### Umiejętność: Mamy dla Was Event!
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Kłucie |          6 |         +5 |      2 |    1 |
+
+##### Umiejętność: Nie Pędź Mnie
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |         10 |         +3 |      3 |    1 |
+
+##### Umiejętność: Kontra
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
+
+**Pasywki:**
+
+- **Carmilla** — Początek tury: zadaje losowemu wrogowi stałe obrażenia równe 5% jego HP.
+- **Kropla Pożywienia** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
+- przy 100% HP zyskuje 2 [Wzrost Poziomu Ataku] w następnej turze. (do 2 razy)
+w zależności od procentu przywróconego HP kumuluje następujące efekty:
+- przy wartości 1+: zyskuje 3 Wzrost Poziomu Obrony na każdym Początku tury
+- przy wartości 2+: zyskuje 3 [Wzrost Poziomu Ataku] na każdym Początku tury
+- przy wartości 3+: Min. i Maks. Szybkość +2
+- przy wartości 5+: zyskuje 3 [Wzrost Mocy Ataku] na każdym Początku tury
+- **Jeden Duszący Kwiat** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
+jeżeli cel ma [Krwawienie], po zakończeniu Ataku nakłada dodatkowo 1 [Mała Carmilla]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
+- Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
+- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+
+#### Rozwinięty Krwiożerca
+
+*Wystąpienia: ×3 (poz. 63) · też jako wsparcie.*
+
+| Parametr          | Wartość                                                                                                                                                                                 |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                                                                                                                       |
+| HP                | 74 (+2,55 za poziom)                                                                                                                                                                    |
+| Szybkość          | 2–6                                                                                                                                                                                     |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                                                                                |
+| Progi przełamania | 70% / 30% / 0%                                                                                                                                                                          |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                          |
+| Typ paniki        | Wzburzenie Krwi                                                                                                                                                                         |
+| Odporności        | Cięcie ×0,5; Obuch ×1,5; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×1,25; Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Przeciw celom bez [Krwawienie]: Moc Starcia -1; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
+**Efekt Paniki:** Przeciw celom z [Krwawienie]: Moc Starcia +2; przeciw celom bez [Krwawienie]: Moc Starcia -2; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
+
+*Opis:* jednostka
+
+##### Umiejętność: Proszę odpowiedzieć na ankietę.
+
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |         +3 |      2 |    1 |
+
+##### Umiejętność: Nie! Nie Przerywaj Mi!
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Obuch |          6 |         +7 |      1 |    1 |
+
+##### Umiejętność: Zblakła Cierpliwość
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Obuch |          4 |         +5 |      2 |    1 |
+
+##### Umiejętność: Kontra
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | obrona: kontra |          6 |         +6 |      1 |    1 |
+
+**Pasywki:**
+
+- **Carmilla** — Początek tury: zadaje losowemu wrogowi stałe obrażenia równe 5% jego HP.
+- **Kropla Pożywienia** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
+- przy 100% HP zyskuje 2 [Wzrost Poziomu Ataku] w następnej turze. (do 2 razy)
+w zależności od procentu przywróconego HP kumuluje następujące efekty:
+- przy wartości 1+: zyskuje 3 Wzrost Poziomu Obrony na każdym Początku tury
+- przy wartości 2+: zyskuje 3 [Wzrost Poziomu Ataku] na każdym Początku tury
+- przy wartości 3+: Min. i Maks. Szybkość +2
+- przy wartości 5+: zyskuje 3 [Wzrost Mocy Ataku] na każdym Początku tury
+- **Jeden Duszący Kwiat** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
+jeżeli cel ma [Krwawienie], po zakończeniu Ataku nakłada dodatkowo 1 [Mała Carmilla]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
+- Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+
+#### Rozkwitły Krwiożerca
+
+*Wystąpienia: ×3 (poz. 63) · też jako wsparcie.*
+
+| Parametr          | Wartość                                                                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                                                                                                                           |
+| HP                | 102 (+3,52 za poziom)                                                                                                                                                                       |
+| Szybkość          | 2–6                                                                                                                                                                                         |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                                                                                    |
+| Progi przełamania | 70% / 30% / 0%                                                                                                                                                                              |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                              |
+| Typ paniki        | Wzburzenie Krwi                                                                                                                                                                             |
+| Odporności        | Cięcie ×0,5; Obuch ×1,5; Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,25; Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
+|                   |   (Zabójcza)                                                                                                                                                                                |
+
+**Efekt Niskiego Morale:** Przeciw celom bez [Krwawienie]: Moc Starcia -1; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
+**Efekt Paniki:** Przeciw celom z [Krwawienie]: Moc Starcia +2; przeciw celom bez [Krwawienie]: Moc Starcia -2; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
+
+*Opis:* jednostka
+
+##### Umiejętność: Witajcie na Festiwalu Czarów!
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Kłucie |          4 |         +6 |      1 |    1 |
+
+##### Umiejętność: Dołącz do Radosnej Parady!
+
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          3 |         +4 |      2 |    1 |
+
+##### Umiejętność: Zakwitnij Uśmiechami Radości!
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Kłucie |          3 |         +3 |      3 |    1 |
+
+##### Umiejętność: Unik
+
+| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | obrona: unik |          3 |         +7 |      1 |    1 |
+
+**Pasywki:**
+
+- **Carmilla** — Początek tury: zadaje losowemu wrogowi stałe obrażenia równe 5% jego HP.
+- **Kropla Pożywienia** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
+- przy 100% HP zyskuje 2 [Wzrost Poziomu Ataku] w następnej turze. (do 2 razy)
+w zależności od procentu przywróconego HP kumuluje następujące efekty:
+- przy wartości 1+: zyskuje 3 Wzrost Poziomu Obrony na każdym Początku tury
+- przy wartości 2+: zyskuje 3 [Wzrost Poziomu Ataku] na każdym Początku tury
+- przy wartości 3+: Min. i Maks. Szybkość +2
+- przy wartości 5+: zyskuje 3 [Wzrost Mocy Ataku] na każdym Początku tury
+- **Jeden Duszący Kwiat** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
+jeżeli cel ma [Krwawienie], po zakończeniu Ataku nakłada dodatkowo 1 [Mała Carmilla]
+- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+
+Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
+Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
+Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
+
+Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
+- Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Pączkujący Fikser Zachodniego Cinq
 
@@ -6330,9 +6350,683 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
 
-### Spotkanie 8
+#### Upiorny Worek Krwi
 
-- **Fala 1:** Ksiądz ×1 (poz. 70); Golibroda ×1 (poz. 70); Dulcynea ×1 (poz. 85)
+*Wystąpienia: ×1 (poz. 45).*
+
+| Parametr          | Wartość                                                                                                                                                                           |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                                                                                                                 |
+| HP                | 93 (+3,21 za poziom)                                                                                                                                                              |
+| Szybkość          | 1–3                                                                                                                                                                               |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                                                                          |
+| Progi przełamania | 70% / 30% / 0%                                                                                                                                                                    |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                    |
+| Typ paniki        | Żądza Krwi                                                                                                                                                                        |
+| Odporności        | Obuch ×0,8; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×1,5 (Słaba); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
+**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
+
+*Opis:* jednostka
+
+##### Umiejętność: Smagnięcie z Twardej Krwi
+
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |         +7 |      1 |    1 |
+
+##### Umiejętność: Wymach z Twardej Krwi
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Obuch |          3 |         +3 |      3 |    1 |
+
+##### Umiejętność: Kontra
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | obrona: kontra |          6 |         +6 |      1 |    1 |
+
+**Pasywki:**
+
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
+jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
+
+#### Złowrogi Worek Krwi
+
+*Wystąpienia: ×1 (poz. 45).*
+
+| Parametr          | Wartość                                                                                                                                                                           |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                                                                                                                 |
+| HP                | 93 (+3,21 za poziom)                                                                                                                                                              |
+| Szybkość          | 1–3                                                                                                                                                                               |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                                                                          |
+| Progi przełamania | 70% / 30% / 0%                                                                                                                                                                    |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                    |
+| Typ paniki        | Żądza Krwi                                                                                                                                                                        |
+| Odporności        | Obuch ×0,8; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×1,5 (Słaba); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
+**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
+
+*Opis:* jednostka
+
+##### Umiejętność: Smagnięcie z Twardej Krwi
+
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |         +7 |      1 |    1 |
+
+##### Umiejętność: Wymach z Twardej Krwi
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Obuch |          3 |         +3 |      3 |    1 |
+
+##### Umiejętność: Kontra
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | obrona: kontra |          6 |         +6 |      1 |    1 |
+
+**Pasywki:**
+
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
+jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
+
+#### Elegancki Worek Krwi
+
+*Wystąpienia: ×1 (poz. 45).*
+
+| Parametr          | Wartość                                                                                                                                                                         |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                                                                                                               |
+| HP                | 65 (+2,24 za poziom)                                                                                                                                                            |
+| Szybkość          | 1–4                                                                                                                                                                             |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                                                                        |
+| Progi przełamania | 70% / 30% / 0%                                                                                                                                                                  |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                  |
+| Typ paniki        | Żądza Krwi                                                                                                                                                                      |
+| Odporności        | Cięcie ×0,8; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
+**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
+
+*Opis:* jednostka
+
+##### Umiejętność: Dźgnięcie z Twardej Krwi
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
+
+##### Umiejętność: Cięcie z Twardej Krwi
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
+
+##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          8 |         +7 |      2 |    1 |
+
+##### Umiejętność: Kontra
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | obrona: kontra |          2 |         +9 |      1 |    1 |
+
+**Pasywki:**
+
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
+jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
+
+#### Przystrojony Worek Krwi
+
+*Wystąpienia: ×1 (poz. 45).*
+
+| Parametr          | Wartość                                                                                                                                                                         |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                                                                                                               |
+| HP                | 65 (+2,24 za poziom)                                                                                                                                                            |
+| Szybkość          | 1–4                                                                                                                                                                             |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                                                                        |
+| Progi przełamania | 70% / 30% / 0%                                                                                                                                                                  |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                  |
+| Typ paniki        | Żądza Krwi                                                                                                                                                                      |
+| Odporności        | Cięcie ×0,8; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
+**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
+
+*Opis:* jednostka
+
+##### Umiejętność: Klin z Twardej Krwi
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
+
+##### Umiejętność: Rąbnięcie z Twardej Krwi
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
+
+##### Umiejętność: Wzmocnione Rąbnięcie z Twardej Krwi
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |         10 |         +5 |      2 |    1 |
+
+##### Umiejętność: Kontra
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | obrona: kontra |          4 |         +5 |      1 |    1 |
+
+**Pasywki:**
+
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
+Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
+jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
+
+#### Krwiożerca „Duch” Nieudanej Pokuty
+
+*Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
+
+| Parametr          | Wartość                                                                                                                                                                          |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                                                                                                                |
+| HP                | 74 (+2,55 za poziom)                                                                                                                                                             |
+| Szybkość          | 2–6                                                                                                                                                                              |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                                                                         |
+| Progi przełamania | 70% / 30% / 0%                                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                   |
+| Typ paniki        | Żądza Krwi                                                                                                                                                                       |
+| Odporności        | Obuch ×0,8; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Przygnębienie ×1,5 (Słaba); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
+**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
+
+*Opis:* jednostka
+
+##### Umiejętność: Proszę odpowiedzieć na ankietę.
+
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |         +3 |      2 |    1 |
+
+##### Umiejętność: Nie! Nie Przerywaj Mi!
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Obuch |          6 |         +7 |      1 |    1 |
+
+##### Umiejętność: Zblakła Cierpliwość
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Obuch |          4 |         +5 |      2 |    1 |
+
+##### Umiejętność: Kontra
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | obrona: kontra |          6 |         +6 |      1 |    1 |
+
+**Pasywki:**
+
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
+- Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+
+#### Krwiożerca „Duch” Modlitw
+
+*Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
+
+| Parametr          | Wartość                                                                                                                                                                          |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                                                                                                                |
+| HP                | 74 (+2,55 za poziom)                                                                                                                                                             |
+| Szybkość          | 2–6                                                                                                                                                                              |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                                                                         |
+| Progi przełamania | 70% / 30% / 0%                                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                   |
+| Typ paniki        | Żądza Krwi                                                                                                                                                                       |
+| Odporności        | Obuch ×0,8; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Przygnębienie ×1,5 (Słaba); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
+**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
+
+*Opis:* jednostka
+
+##### Umiejętność: Proszę odpowiedzieć na ankietę.
+
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |         +3 |      2 |    1 |
+
+##### Umiejętność: Nie! Nie Przerywaj Mi!
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Obuch |          6 |         +7 |      1 |    1 |
+
+##### Umiejętność: Zblakła Cierpliwość
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Obuch |          4 |         +5 |      2 |    1 |
+
+##### Umiejętność: Kontra
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | obrona: kontra |          6 |         +6 |      1 |    1 |
+
+**Pasywki:**
+
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
+- Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+
+#### Obłąkany Krwiożerca Modniś
+
+*Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
+
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | 1                                                                                                                                                                              |
+| HP                | 68 (+2,34 za poziom)                                                                                                                                                           |
+| Szybkość          | 2–5                                                                                                                                                                            |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                                                                       |
+| Progi przełamania | 60% / 20% / -10%                                                                                                                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                 |
+| Typ paniki        | Żądza Krwi                                                                                                                                                                     |
+| Odporności        | Cięcie ×0,8; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
+**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
+
+*Opis:* jednostka
+
+##### Umiejętność: Festiwal, Festiwal!
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Cięcie |          3 |         +4 |      2 |    1 |
+
+##### Umiejętność: Przebiorę Cię
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Cięcie |          7 |         +5 |      1 |    1 |
+
+##### Umiejętność: Mamy dla Was Event!
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Kłucie |          6 |         +5 |      2 |    1 |
+
+##### Umiejętność: Nie Pędź Mnie
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |         10 |         +3 |      3 |    1 |
+
+##### Umiejętność: Kontra
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
+
+**Pasywki:**
+
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
+- Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
+- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+
+#### Szalony Krwiożerca Modniś
+
+*Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
+
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | 1                                                                                                                                                                              |
+| HP                | 74 (+2,55 za poziom)                                                                                                                                                           |
+| Szybkość          | 4–6                                                                                                                                                                            |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                                                                       |
+| Progi przełamania | 60% / 20% / -10%                                                                                                                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                 |
+| Typ paniki        | Żądza Krwi                                                                                                                                                                     |
+| Odporności        | Cięcie ×0,8; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
+**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
+
+*Opis:* jednostka
+
+##### Umiejętność: Więcej, Przybywajcie!
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Cięcie |          2 |         +5 |      2 |    1 |
+
+##### Umiejętność: Zjem Jeszcze Trochę
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Cięcie |          6 |         +8 |      1 |    1 |
+
+##### Umiejętność: Raj w Ustach!
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Kłucie |          6 |         +5 |      2 |    1 |
+
+##### Umiejętność: Z Ciebie Szczurzy Zwynd!
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          8 |         +4 |      3 |    1 |
+
+##### Umiejętność: Kontra
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
+
+**Pasywki:**
+
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
+- Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
+- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+
+#### Worek Krwi z Bolesnej Parady
+
+*Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
+
+| Parametr          | Wartość                                                                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                                                                                                                     |
+| HP                | 72 (+2,48 za poziom)                                                                                                                                                                  |
+| Szybkość          | 1–3                                                                                                                                                                                   |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                                                                              |
+| Progi przełamania | 70% / 35% / 0%                                                                                                                                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                        |
+| Typ paniki        | Żądza Krwi                                                                                                                                                                            |
+| Odporności        | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
+**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
+
+*Opis:* jednostka
+
+##### Umiejętność: Cięcie w Dół z Twardej Krwi
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
+
+##### Umiejętność: Struganie z Twardej Krwi
+
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          3 |         +4 |      2 |    1 |
+
+##### Umiejętność: Unik
+
+| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | obrona: unik |          2 |         +7 |      1 |    1 |
+
+**Pasywki:**
+
+- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+
+Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
+Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
+
+Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
+Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
+jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
+
+#### Worek Krwi z Tylnej Parady
+
+*Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
+
+| Parametr          | Wartość                                                                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 1                                                                                                                                                                                     |
+| HP                | 69 (+2,499 za poziom)                                                                                                                                                                 |
+| Szybkość          | 2–3                                                                                                                                                                                   |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                                                                              |
+| Progi przełamania | 70% / 35% / 0%                                                                                                                                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                        |
+| Typ paniki        | Żądza Krwi                                                                                                                                                                            |
+| Odporności        | Kłucie ×0,8; Gniew ×1,25; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
+**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
+
+*Opis:* jednostka
+
+##### Umiejętność: Wymach z Twardej Krwi
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
+
+##### Umiejętność: Dzikie Dźganie z Twardej Krwi
+
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          3 |         +4 |      2 |    1 |
+
+##### Umiejętność: Unik
+
+| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | obrona: unik |          2 |         +7 |      1 |    1 |
+
+**Pasywki:**
+
+- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+
+Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
+Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
+
+Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
+Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
+jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
+
+#### Krwiożerca ze Szczęśliwej Parady
+
+*Wystąpienia: ×2 (poz. 63) · też jako wsparcie.*
+
+| Parametr          | Wartość                                                                                                                                                                              |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | 1                                                                                                                                                                                    |
+| HP                | 72 (+2,598 za poziom)                                                                                                                                                                |
+| Szybkość          | 2–4                                                                                                                                                                                  |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                                                                             |
+| Progi przełamania | 65% / 30% / 0%                                                                                                                                                                       |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                       |
+| Typ paniki        | Żądza Krwi                                                                                                                                                                           |
+| Odporności        | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
+**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
+
+*Opis:* jednostka
+
+##### Umiejętność: Witajcie na Festiwalu Czarów!
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Kłucie |          4 |         +6 |      1 |    1 |
+
+##### Umiejętność: Dołącz do Radosnej Parady!
+
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          3 |         +4 |      2 |    1 |
+
+##### Umiejętność: Zakwitnij Uśmiechami Radości!
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Kłucie |          3 |         +3 |      3 |    1 |
+
+##### Umiejętność: Unik
+
+| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | obrona: unik |          3 |         +7 |      1 |    1 |
+
+**Pasywki:**
+
+- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+
+Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
+Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
+Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
+
+Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
+- Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+
+#### Krwiożerca z Radosnej Parady
+
+*Wystąpienia: ×2 (poz. 63) · też jako wsparcie.*
+
+| Parametr          | Wartość                                                                                                                                                                              |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | 1                                                                                                                                                                                    |
+| HP                | 69 (+2,531 za poziom)                                                                                                                                                                |
+| Szybkość          | 2–5                                                                                                                                                                                  |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                                                                             |
+| Progi przełamania | 65% / 30% / 0%                                                                                                                                                                       |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                       |
+| Typ paniki        | Żądza Krwi                                                                                                                                                                           |
+| Odporności        | Kłucie ×0,8; Gniew ×1,25; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Przygnębienie ×1,25; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
+**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
+
+*Opis:* jednostka
+
+##### Umiejętność: Witajcie na Festiwalu Czarów!
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Kłucie |          4 |         +6 |      1 |    1 |
+
+##### Umiejętność: Wszyscy do Tańca w Rytm!
+
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Cięcie |          3 |         +4 |      2 |    1 |
+
+##### Umiejętność: Zanurkuj w Śpiewie!
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Kłucie |          3 |         +3 |      3 |    1 |
+
+##### Umiejętność: Unik
+
+| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | obrona: unik |          3 |         +7 |      1 |    1 |
+
+**Pasywki:**
+
+- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+
+Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
+Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
+Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
+
+Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
+- Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
+- Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Ksiądz
 
@@ -6594,10 +7288,6 @@ po zmianie wzorca:
 - **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki. gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypełnia powierzchnię.
 - **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
 
-### Spotkanie 9
-
-- **Fala 1:** Sancho ×1 (poz. 85)
-
 #### Sancho
 
 *Wystąpienia: ×1 (poz. 85).*
@@ -6702,10 +7392,6 @@ po zmianie wzorca:
 po zmianie wzorca dochodzi do siebie z Przełamania, a Szybkość w następnej turze wynosi 10
 - **We Śnie** — Początek walki: zyskuje [Senne Wahanie].
 Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększając [Krwawa Uczta] o 400.
-
-### Spotkanie 10
-
-- **Fala 1:** Don Quixote ×1 (poz. 90); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Elegancki Worek Krwi ×1 (poz. 45) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Złowrogi Worek Krwi ×1 (poz. 45) (wsparcie); Krwiożerca „Duch” Modlitw ×1 (poz. 60) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 45) (wsparcie); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63) (wsparcie); Don Quixote ×1 (poz. 90) (wsparcie); Skrzepnięty Sen ×1 (poz. 45) (wsparcie); Przebijająca Włócznia ×1 (poz. 45) (wsparcie); Wspomnienia Śnionej Przygody ×1 (poz. 45) (wsparcie)
 
 #### Don Quixote
 
@@ -7721,6 +8407,10 @@ następnie sojusznik przebit przez tę jednostkę otrzymuje stałe obrażenia r�
 - **Wspomnienia Minionych Podróży** — na każdym Początku tury wszyscy Grzesznicy przywracają 5 SP.
 nakłada specjalny efekt na Grzesznika Don Quixote
 - **Przypomnienie o Determinacji** — gdy zostaje pokonana przez Don Quixote: Don Quixote zyskuje 3 [Spadek Mocy Ataku] w tej turze i następnej.
+
+## Spotkania z Anomalią — Canto VII
+
+Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkania; dane nie wskazują, przy której misji lub na którym piętrze lochu każde występuje.
 
 ### Spotkanie 11
 

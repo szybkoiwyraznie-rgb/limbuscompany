@@ -102,6 +102,21 @@
     "pliki": 10,
     "bajty": 24681,
     "sha256": "3146571898dbc42702c4cf2c6c39ebb1706557a8a5cfa6c7ad611add0e05ee81"
+   },
+   "battle-dungeon": {
+    "pliki": 19,
+    "bajty": 204071,
+    "sha256": "f4ac15a33224dfc05c51f14de4fe9c620f408754e7b307fedb9202edea32f832"
+   },
+   "dungeon": {
+    "pliki": 10,
+    "bajty": 7120,
+    "sha256": "e23fe20d5d1b6ca05a0b743f0d6304b0c4fa6c88990e9d3b80c1ca8eea31d6e9"
+   },
+   "dungeonMap": {
+    "pliki": 8,
+    "bajty": 228519,
+    "sha256": "ac4aa3f258eba8e94f2b97d1dc65096d24eb768e90634a83638b131446dc16b0"
    }
   }
  }

@@ -9,11 +9,14 @@ Pliki grupują etapy według kolejności fabuły (Prolog → Canto I–X → Int
 → Noce Walpurgii → pozostałe wydarzenia), jak seria ``fabula_<LANG>``. Pule
 jednostek części etapów pochodzą z tabel ``enemy``/``abnormality-unit`` (poza
 proceduralnymi Lustrzanymi Lochami); fale z tabel ``battle-story`` (walka
-fabularna). Wiersze ``battle-ab`` (walki z Anomaliami) NIE używają id misji —
-ich id to podrozdział + porządkowy numer spotkania, więc trafiają do sekcji
-„Spotkania z Anomalią” danego rozdziału (poza zakotwiczonymi skryptem
-``TutorialRenewal_*``, np. Loch D-02 = etap 1-11). Nazwy i opisy z
-``Localize`` (mapowanie przez pole ``nameID``); wersja PL z fallbackiem EN.
+fabularna). Lochy (E-099) z map ``dungeonMap``: walki węzłów z
+``battle-dungeon`` (zwykli przeciwnicy) i ``battle-ab`` (Anomalie, bossowie),
+wg pięter i sektorów, w etapie lochu (np. Loch D-02 = etap 1-11). Pozostałe
+wiersze ``battle-ab`` rozdziałów głównych NIE używają id misji — ich id to
+podrozdział + porządkowy numer spotkania, więc trafiają do sekcji „Spotkania
+z Anomalią” danego rozdziału. Nazwy i opisy z ``Localize`` (mapowanie przez
+pole ``nameID``); wersja PL z fallbackiem EN. Wydarzenia wyboru Anomalii —
+tylko narracja (E-099).
 
 Wiersze walk rozdziału 1 są przesunięte o +1 względem id misji (wiersz 10101 =
 misja 1-2) — mapowanie przez kotwice skryptów ``TutorialRenewal_C_N``.
@@ -196,9 +199,12 @@ def _stage_fam_map(texts: Texts) -> dict[int, str]:
     return out
 
 
-def _all_waves(static: StaticData, stage_fam: dict[int, str]) -> dict[int, dict]:
-    """misja → ``{"waves": [...], "fam": …, "encounters": [...]}``; spotkania
-    z Anomaliami głównych rozdziałów idą do osobnych pul (``_ab_pools``)."""
+def _all_waves(static: StaticData, stage_fam: dict[int, str],
+               dungeon_ab: frozenset[int] = frozenset()) -> dict[int, dict]:
+    """misja → ``{"waves": [...], "fam": …, "dungeons": [...]}``; spotkania
+    z Anomaliami głównych rozdziałów idą do lochów (``_dungeons``) albo do
+    osobnych pul (``_ab_pools``). ``dungeon_ab`` = wiersze ``battle-ab``
+    użyte na mapach lochów — bez własnego etapu nie tworzą pseudo-etapu."""
     out: dict[int, dict] = {}
     remap = _story_mission_remap(static)
     # 1) walki fabularne: id wiersza = id misji (rozdział 1: przesunięte o +1)
@@ -211,48 +217,36 @@ def _all_waves(static: StaticData, stage_fam: dict[int, str]) -> dict[int, dict]
                 continue
             sid = remap.get(int(row["id"]), int(row["id"]))
             rec = out.setdefault(sid, {"waves": [], "fam": stage_fam.get(sid, fam),
-                                       "encounters": []})
+                                       "dungeons": []})
             rec["waves"] += row["waveList"]
-    # 2) walki z Anomaliami: wydarzenia przypisane po id etapu (jak dotąd),
-    #    rozdziały główne — tylko zakotwiczone skryptem; reszta do pul.
+    # 2) walki z Anomaliami wydarzeń: przypisane po id etapu (jak dotąd);
+    #    rozdziały główne — lochy (mapy) albo pule rozdziałów.
     for path in static.files("battle-ab"):
         fam = _family_of(path.stem, "abbattle")
         rows = [r for r in _rows_file(static, f"battle-ab/{path.name}")
                 if r.get("waveList") and r.get("id") is not None]
-        dungeon_mission = None
-        for row in rows:
-            pairs = _row_anchors(row)
-            if pairs:
-                dungeon_mission = _anchor_mission(*pairs[0])
-                break
         for row in rows:
             sid = int(row["id"])
-            ch = _ab_chapter(sid)
-            if ch is None:
-                if sid in out:  # walka fabularna wygrywa
-                    continue
-                out[sid] = {"waves": row["waveList"],
-                            "fam": stage_fam.get(sid, fam), "encounters": []}
-            elif dungeon_mission is not None:
-                rec = out.setdefault(dungeon_mission, {"waves": [], "fam": CHAPTER_FAM[ch],
-                                                       "encounters": []})
-                rec["encounters"].append({"ord": sid % 100, "waves": row["waveList"]})
+            if _ab_chapter(sid) is not None or sid in out:  # walka fabularna wygrywa
+                continue
+            if sid in dungeon_ab and sid not in stage_fam:  # tylko węzeł lochu
+                continue
+            out[sid] = {"waves": row["waveList"],
+                        "fam": stage_fam.get(sid, fam), "dungeons": []}
     return out
 
 
-def _ab_pools(static: StaticData) -> dict[int, list]:
-    """rozdział → nieprzypisane spotkania z Anomaliami (kolejność wg id)."""
+def _ab_pools(static: StaticData, dungeon_ab: frozenset[int] = frozenset()) -> dict[int, list]:
+    """rozdział → spotkania z Anomaliami spoza map lochów (kolejność wg id)."""
     pools: dict[int, list] = {}
     for path in static.files("battle-ab"):
         rows = [r for r in _rows_file(static, f"battle-ab/{path.name}")
                 if r.get("waveList") and r.get("id") is not None]
-        has_dungeon_mission = any(_row_anchors(r) for r in rows
-                                  if _ab_chapter(int(r["id"])) is not None)
         for row in rows:
             sid = int(row["id"])
             ch = _ab_chapter(sid)
-            if ch is None or has_dungeon_mission:
-                continue  # wydarzenia i loch rozdz. 1 obsłuży _all_waves
+            if ch is None or sid in dungeon_ab:
+                continue  # wydarzenia → _all_waves; węzły map → _dungeons
             pools.setdefault(ch, []).append(
                 {"ord": sid % 100, "waves": row["waveList"],
                  "fam": CHAPTER_FAM[ch]})
@@ -317,6 +311,147 @@ def _story_mission_remap(static: StaticData) -> dict[int, int]:
             for rid, mission in anchored:
                 remap[rid] = mission
     return remap
+
+
+# Węzły map lochów z walką: typ węzła → (tabela walk, etykieta). Zwykłe i trudne
+# walki = ``battle-dungeon``; Anomalie i bossowie = ``battle-ab``.
+DUNGEON_BATTLES = {
+    "battle": ("battle-dungeon", "Walka"),
+    "hard_battle": ("battle-dungeon", "Trudna walka"),
+    "ab_battle": ("battle-ab", "Walka z Anomalią"),
+    "hard_ab_battle": ("battle-ab", "Trudna walka z Anomalią"),
+    "boss": ("battle-ab", "Walka z bossem"),
+}
+ENTRANCE_RE = re.compile(r"^S(\d)(\d\d)B$")
+# Lochy wydarzeń, których id (``91XXYY``) wskazuje inną część niż ta, do której
+# należą (nazwy z ``DungeonName_Event``): 911501 = loch 5.5 (trudny),
+# 911801 = powtórka lochu 6.5.
+DUNGEON_FAM = {911501: "91-7", 911801: "tkt-re"}
+
+
+def _battle_rows(static: StaticData, folder: str) -> dict[int, dict]:
+    out: dict[int, dict] = {}
+    for path in static.files(folder):
+        for row in _rows_file(static, f"{folder}/{path.name}"):
+            if row.get("id") is not None:
+                out.setdefault(int(row["id"]), row)
+    return out
+
+
+def _dungeon_maps(static: StaticData) -> list[tuple[str, dict]]:
+    """(plik, wiersz ``dungeonMap``) — każdy loch raz, kolejność plików."""
+    seen: set[int] = set()
+    out = []
+    for path in static.files("dungeonMap"):
+        for row in _rows_file(static, f"dungeonMap/{path.name}"):
+            did = int(row.get("id", 0) or 0)
+            if did and did not in seen and row.get("floors"):
+                seen.add(did)
+                out.append((path.stem, row))
+    return out
+
+
+def _dungeon_ab_ids(static: StaticData) -> frozenset[int]:
+    """Id wierszy ``battle-ab`` użytych jako węzły map lochów."""
+    out = set()
+    for _, row in _dungeon_maps(static):
+        for floor in row["floors"]:
+            for sector in floor.get("sectors") or []:
+                for node in sector.get("nodes") or []:
+                    kind = str(node.get("encounter", "")).lower()
+                    if DUNGEON_BATTLES.get(kind, ("",))[0] == "battle-ab":
+                        out.add(int(node.get("encounterId", 0) or 0))
+    return frozenset(out)
+
+
+def _dungeon_node_titles(texts: Texts) -> dict[int, dict[str, str]]:
+    """loch → {id węzła → nazwa pomieszczenia} z ``DungeonNode*``."""
+    out: dict[int, dict[str, str]] = {}
+    for row in texts.family("DungeonNode"):
+        try:
+            did = int(row["id"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        titles = out.setdefault(did, {})
+        for node in row.get("stageList") or []:
+            title = one_line(to_markdown(node.get("title")))
+            if title and node.get("id") is not None:
+                titles.setdefault(str(node["id"]), title)
+    return out
+
+
+def _dungeon_host(static: StaticData, texts: Texts, stage_fam: dict[int, str],
+                  meta: dict, did: int, map_stem: str) -> tuple[int | None, str]:
+    """Etap, w którym rozgrywa się loch (albo None), i część etapów.
+
+    1) ``entranceStory`` ``S<rozdział><nr>B`` → etap ``1RRNN`` (1-11, 2-19…);
+    2) loch rozdziału głównego, a część z nazwy pliku mapy ma jeden etap
+       (``a1c7p3`` → 7-36);
+    3) etap części z miejscem „…던전” (KR ``StageNode``, np. 5.5-12)."""
+    match = ENTRANCE_RE.match(str(meta.get("entranceStory") or ""))
+    if match:
+        sid = (100 + int(match.group(1))) * 100 + int(match.group(2))
+        if sid in stage_fam:
+            return sid, stage_fam[sid]
+    leaf = _family_of(map_stem, "dungeonMap")
+    stages = sorted(sid for sid, fam in stage_fam.items() if fam == leaf)
+    if did < 900000 and len(stages) == 1:
+        return stages[0], leaf
+    text = str(did)
+    fam = DUNGEON_FAM.get(did) or (f"91-{int(text[2:4])}" if len(text) == 6 and text.startswith("91")
+                                   else leaf)
+    if "kr" in texts.snapshot.files:
+        kr = Texts(texts.snapshot, "kr")
+        for row in _stage_rows(kr, fam):
+            if "던전" in str(row.get("place") or ""):
+                sid = int(row.get("id", 0) or 0)
+                if sid in stage_fam:
+                    return sid, stage_fam[sid]
+    return None, fam
+
+
+def _dungeons(static: StaticData, texts: Texts, stage_fam: dict[int, str]) -> list[dict]:
+    """Lochy z map ``dungeonMap``: walki węzłów (piętro, sektor, typ, fale)."""
+    meta = _battle_rows(static, "dungeon")
+    tables = {folder: _battle_rows(static, folder) for folder in ("battle-dungeon", "battle-ab")}
+    titles = _dungeon_node_titles(texts)
+    names = {}
+    for row in texts.family("DungeonName"):
+        try:
+            names[int(row["id"])] = one_line(to_markdown(row.get("name")))
+        except (KeyError, TypeError, ValueError):
+            continue
+    out = []
+    for stem, row in _dungeon_maps(static):
+        did = int(row["id"])
+        floors = row["floors"]
+        battles = []
+        for fi, floor in enumerate(floors, 1):
+            for sector in floor.get("sectors") or []:
+                nodes = list(sector.get("nodes") or [])
+                ids = {str(n.get("id")) for n in nodes}
+                # węzły sektora połączone ze sobą = łańcuch (po kolei), nie wybór
+                chain = any(str(a.get("nodeId")) in ids for n in nodes
+                            for a in n.get("adjacentNode") or [])
+                for vi, node in enumerate(nodes, 1):
+                    kind = str(node.get("encounter", "")).lower()
+                    if kind not in DUNGEON_BATTLES:
+                        continue
+                    folder, label = DUNGEON_BATTLES[kind]
+                    battle = tables[folder].get(int(node.get("encounterId", 0) or 0))
+                    if not battle or not battle.get("waveList"):
+                        continue
+                    battles.append({"floor": fi, "floors": len(floors),
+                                    "sector": int(sector.get("sectorNumber", 0) or 0),
+                                    "variant": (1, 1) if chain else (vi, len(nodes)), "label": label,
+                                    "title": titles.get(did, {}).get(str(node.get("id"))),
+                                    "waves": battle["waveList"]})
+        if not battles:
+            continue
+        host, fam = _dungeon_host(static, texts, stage_fam, meta.get(did, {}), did, stem)
+        out.append({"id": did, "host": host, "fam": fam, "name": names.get(did, ""),
+                    "battles": battles})
+    return out
 
 
 def _uid2static(static: StaticData) -> dict[int, tuple[str, dict]]:
@@ -393,22 +528,88 @@ def _ab_event_maps(texts: Texts) -> tuple[dict[int, dict], dict[tuple[int, str, 
     return events, logs
 
 
+SINNER_MARK = re.compile(r"\[\{0\}\]|\{0\}")
+# Odmiana „Grzesznik” w miejscu ``{0}`` (heurystyka po sąsiednich słowach).
+SINNER = {"M": "Grzesznik", "D": "Grzesznika", "C": "Grzesznikowi", "Ms": "Grzeszniku"}
+SINNER_PREP = {"ku": "C", "po": "Ms", "przy": "Ms", "o": "Ms"}
+SINNER_PREP_GEN = {"na", "do", "od", "dla", "u", "w", "z", "ze", "przez", "poza", "bez", "obok",
+                   "wokół", "koło", "spod", "zza", "wobec", "naprzeciw"}
+SINNER_DATIVE_PREV = {"wręczył", "wręcza", "wręczając", "wręczyła", "oddaje", "oddał", "nalewa",
+                      "nalał", "pomagając", "kazaliśmy", "kazał", "dał", "daje", "podał",
+                      "powiedzieliśmy", "się", "go", "ją", "je"}
+SINNER_NOM_PREV = {"gdy", "że", "ale", "lecz", "a", "i", "czy", "może", "końcu", "potem", "wreszcie",
+                   "ledwie", "ledwo", "nim", "naturalnie", "cudem", "jakby", "zanim", "kiedy", "bo",
+                   "więc", "to", "chwili", "nagle", "wtedy", "też", "również", "tymczasem"}
+SINNER_VERB = re.compile(r"^[a-ząćęłńóśźż]+(ł|ła|ło|li|ły|uje|ują|aje|ają|a|i|ie|y)$")
+
+
+def _sinner_case(before: str, after: str) -> str:
+    """Przypadek dla ``{0}``: mianownik po granicy zdania/spójniku, inaczej
+    dopełniacz (biernik ma tę samą formę), celownik/miejscownik po
+    przyimkach i czasownikach z listy."""
+    prev_m = re.search(r"([\wąćęłńóśźżĄĆĘŁŃÓŚŹŻ]+)\W*$", before)
+    if not before.strip() or re.search(r"[.!?…\"'”“„:;\-—]\s*$", before) or re.search(r",\s*$", before):
+        return "M"
+    prev = prev_m.group(1).lower() if prev_m else ""
+    if prev in SINNER_PREP:
+        return SINNER_PREP[prev]
+    if prev in SINNER_PREP_GEN:
+        return "D"
+    if prev in SINNER_DATIVE_PREV:
+        return "C"
+    if prev in SINNER_NOM_PREV:
+        return "M"
+    if prev.endswith("emu"):
+        return "C"
+    if prev.endswith("ego"):
+        return "D"
+    next_m = re.match(r"\s*([^\s.,;:!?…]+)", after)
+    nxt = next_m.group(1) if next_m else ""
+    if len(nxt) >= 4 and SINNER_VERB.match(nxt) and not nxt.endswith(("nie", "wie")):
+        return "M"
+    return "D"
+
+
+def _sinner_text(text: str) -> str:
+    """``{0}`` → „Grzesznik” bez imienia; „Grzesznik(a) {0}” → „Grzesznik(a)”."""
+    text = re.sub(r"(Grzesznik(?:a|owi|iem|u)?)\s+(?:\[\{0\}\]|\{0\})", r"\1", text)
+    out, last = [], 0
+    for match in SINNER_MARK.finditer(text):
+        before = text[:match.start()]
+        word = SINNER[_sinner_case(before, text[match.end():])]
+        out += [text[last:match.start()], word]
+        last = match.end()
+    out.append(text[last:])
+    return "".join(out)
+
+
 def _event_text(renderer: "Renderer", text: object, lang: str) -> str:
+    """Tekst wydarzenia; ``{0}`` (Grzesznik wybrany do testu) → „Grzesznik”
+    w odpowiedniej formie, bez znacznika imienia (E-099)."""
     out = renderer.kw(text)
-    return out.replace("{0}", "‹imię›" if lang == "pl" else "‹name›")
+    return _sinner_text(out) if lang == "pl" else SINNER_MARK.sub("the Sinner", out)
+
+
+def _narration(text: str) -> str:
+    """Akapity bez cytatu „>”; pojedyncze złamania wiersza zachowane."""
+    paragraphs = [p.strip("\n") for p in re.split(r"\n\s*\n", text)]
+    return "\n\n".join("  \n".join(ln.rstrip() for ln in p.split("\n")) for p in paragraphs if p.strip())
 
 
 def _render_events(out: list[str], renderer: "Renderer", event_ids: list[int],
                    events: dict[int, dict], logs: dict, lang: str, heading: str,
                    unit_name: str = "") -> None:
-    """Punkty wyboru (``AbEvents``) — fabularne wydarzenia wyboru Anomalii."""
+    """Punkty wyboru (``AbEvents``) — fabularne wydarzenia wyboru Anomalii.
+
+    Tylko narracja (decyzja właściciela, E-099): bez id technicznych, bez
+    cytatów „>”, „Grzesznik” zamiast znacznika imienia, bez komunikatów
+    efektów sukcesu/porażki (``AbEventsResultLog``)."""
     rendered = [eid for eid in event_ids if eid in events]
     if not rendered:
         return
     out += [f"{heading} Punkty wyboru (wydarzenia wyboru)", "",
-            "*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce,"
-            " zanim wydarzenie się zacznie.*" if lang == "pl" else
-            "*‹name› = the Sinner chosen for the check.*", ""]
+            "*Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*"
+            if lang == "pl" else "*The omen appears in battle before the event starts.*", ""]
     for number, eid in enumerate(rendered, 1):
         row = events[eid]
         title = one_line(_event_text(renderer, row.get("title"), lang))
@@ -417,28 +618,21 @@ def _render_events(out: list[str], renderer: "Renderer", event_ids: list[int],
         if (title and title not in ("-", unit_name) and not HANGUL.search(title)
                 and not re.fullmatch(r"[A-Z][a-z]+(?:[A-Z][a-z]+)+", title)):
             label += f" — {title}"
-        out += [label + f" *(`AbEvents` {eid})*", ""]
+        out += [label, ""]
         prev = _event_text(renderer, row.get("prevDesc"), lang)
         if prev and not HANGUL.search(prev):
-            out += [f"*Zapowiedź:* {prev}".replace("\n", "  \n"), ""]
+            out += ["*Zapowiedź:* " + _narration(prev), ""]
         desc = _event_text(renderer, row.get("eventDesc"), lang)
         if desc:
-            out += ["\n".join(f"> {ln}".rstrip() for ln in desc.split("\n")), ""]
+            out += [_narration(desc), ""]
         behave = _event_text(renderer, row.get("behaveDesc"), lang)
         if behave:
-            out += [f"*Wybór:* {behave}".replace("\n", "  \n"), ""]
+            out += ["*Wybór:* " + _narration(behave), ""]
         for kind, lbl in (("success", "Sukces"), ("failure", "Porażka")):
-            for i, text in enumerate(row.get(f"{kind}Desc") or [], 1):
+            for text in row.get(f"{kind}Desc") or []:
                 body = _event_text(renderer, text, lang)
-                if not body:
-                    continue
-                out += [f"*{lbl}:* {body}".replace("\n", "  \n"), ""]
-                # w komunikatach wyniku {0} to nazwa stanu/części, nie Grzesznik
-                effects = [one_line(renderer.kw(t).replace("{0}", "‹…›")) for t in logs.get((eid, kind, i), [])]
-                # bez komunikatów z niewypełnionymi zmiennymi ({1}, %{2}…) i bez powtórzeń
-                effects = list(dict.fromkeys(e for e in effects if e and not re.search(r"\{\d+\}|%", e)))
-                if effects:
-                    out += ["*Efekt:* " + " · ".join(effects), ""]
+                if body:
+                    out += [f"*{lbl}:* " + _narration(body), ""]
 
 
 def _unit2nameid(static: StaticData) -> dict[int, int]:
@@ -695,18 +889,30 @@ class Context:
         self.events_loc, self.event_logs = _ab_event_maps(texts)
         self.panic_map = _panic_map(texts.snapshot)
         self.stage_fam = _stage_fam_map(texts)
-        self.waves = _all_waves(self.static, self.stage_fam)
-        self.pools = _ab_pools(self.static)
+        dungeon_ab = _dungeon_ab_ids(self.static)
+        self.waves = _all_waves(self.static, self.stage_fam, dungeon_ab)
+        self.pools = _ab_pools(self.static, dungeon_ab)
+        # lochy: w etapie-gospodarzu albo jako osobny blok części
+        self.loose_dungeons: dict[str, list[dict]] = {}
+        for dungeon in _dungeons(self.static, texts, self.stage_fam):
+            if dungeon["host"] is not None:
+                rec = self.waves.setdefault(dungeon["host"], {"waves": [], "fam": dungeon["fam"],
+                                                              "dungeons": []})
+                rec["dungeons"].append(dungeon)
+            else:
+                self.loose_dungeons.setdefault(dungeon["fam"], []).append(dungeon)
         self.families = _families(self.static)
         for rec in self.waves.values():
             self.families.setdefault(rec["fam"], {}).setdefault("waves", True)
+        for fam in self.loose_dungeons:
+            self.families.setdefault(fam, {}).setdefault("waves", True)
         for recs in self.pools.values():
             for rec in recs:
                 self.families.setdefault(rec["fam"], {}).setdefault("waves", True)
         self.used_uids: set[int] = set()
-        all_waves = [w for rec in self.waves.values() for w in rec["waves"]]
-        all_waves += [w for rec in self.waves.values()
-                      for enc in rec["encounters"] for w in enc["waves"]]
+        all_waves = [w for rec in self.waves.values() for w in _block_waves(rec)]
+        all_waves += [w for recs in self.loose_dungeons.values()
+                      for d in recs for b in d["battles"] for w in b["waves"]]
         all_waves += [w for recs in self.pools.values()
                       for rec in recs for w in rec["waves"]]
         for wave in all_waves:
@@ -815,23 +1021,62 @@ def _stage_block(ctx: Context, out: list[str], sid: int) -> None:
         if title:
             heading += f" · {title}"
     out += [heading, ""]
-    all_waves = list(rec["waves"])
     for wi, wave in enumerate(rec["waves"], 1):
         line = _wave_line(ctx.enemies_loc, ctx.unit2nameid, wave)
         out += [f"- **Fala {wi}:** {line}"]
     if rec["waves"]:
         out.append("")
-    if rec["encounters"]:
-        out += ["Spotkania z Anomaliami (loch; kolejność wg danych gry):", ""]
-        for enc in rec["encounters"]:
-            out += [f"**Spotkanie {enc['ord']}**", ""]
-            for wi, wave in enumerate(enc["waves"], 1):
-                line = _wave_line(ctx.enemies_loc, ctx.unit2nameid, wave)
-                out += [f"- **Fala {wi}:** {line}"]
-            out.append("")
-            all_waves += enc["waves"]
-    for uid, occ in _occurrences(ctx, all_waves).items():
+    for dungeon in rec.get("dungeons") or []:
+        _dungeon_lines(ctx, out, dungeon)
+    for uid, occ in _occurrences(ctx, _block_waves(rec)).items():
         ctx.card(out, uid, occ)
+
+
+def _block_waves(rec: dict) -> list[dict]:
+    """Fale etapu razem z falami wszystkich walk jego lochów."""
+    waves = list(rec["waves"])
+    for dungeon in rec.get("dungeons") or []:
+        for battle in dungeon["battles"]:
+            waves += battle["waves"]
+    return waves
+
+
+DUNGEON_INTRO = ("Walki lochu wg mapy gry: piętra i sektory po kolei."
+                 " „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz"
+                 " wybiera jeden; pozostałe mogą być też wydarzeniami)."
+                 " Karty wszystkich przeciwników lochu — poniżej.")
+
+
+def _dungeon_lines(ctx: Context, out: list[str], dungeon: dict) -> None:
+    """Lista walk lochu (zwykłe, trudne, z Anomaliami, bossowie) z falami."""
+    title = f"**{dungeon['name']} — walki**" if dungeon["name"] else "**Loch — walki**"
+    out += [title, "", f"*{DUNGEON_INTRO}*", ""]
+    for number, battle in enumerate(dungeon["battles"], 1):
+        where = f"sektor {battle['sector']}"
+        if battle["floors"] > 1:
+            where = f"piętro {battle['floor']}, {where}"
+        line = f"**Spotkanie {number} · {battle['label']}** ({where}"
+        vi, vn = battle["variant"]
+        if vn > 1:
+            line += f"; ścieżka {vi} z {vn}"
+        line += ")"
+        if battle["title"]:
+            line += f" — *{battle['title']}*"
+        out += [line, ""]
+        for wi, wave in enumerate(battle["waves"], 1):
+            out += [f"- **Fala {wi}:** {_wave_line(ctx.enemies_loc, ctx.unit2nameid, wave)}"]
+        out.append("")
+
+
+def _loose_dungeon_block(ctx: Context, out: list[str], dungeon: dict) -> int:
+    """Loch bez etapu-gospodarza (wydarzenia) → liczba kart."""
+    out += [f"### {dungeon['name'] or 'Loch ' + str(dungeon['id'])}", ""]
+    _dungeon_lines(ctx, out, dungeon)
+    waves = [w for b in dungeon["battles"] for w in b["waves"]]
+    occ = _occurrences(ctx, waves)
+    for uid, rec in occ.items():
+        ctx.card(out, uid, rec)
+    return len(occ)
 
 
 def _fam_section(ctx: Context, out: list[str], fam: str) -> tuple[int, int]:
@@ -844,27 +1089,32 @@ def _fam_section(ctx: Context, out: list[str], fam: str) -> tuple[int, int]:
     cards = 0
     pool = [int(row["id"]) for rel, _ in ctx._fam_tables(fam)
             for row in ctx._rows(rel) if int(row["id"]) not in ctx.used_uids]
-    if not wave_ids and not pool:
+    loose = ctx.loose_dungeons.get(fam, [])
+    if not wave_ids and not pool and not loose:
         return 0, 0
     out += [f"## Część: {_fam_label(fam)}", ""]
     for sid in sorted(wave_ids):
         _stage_block(ctx, out, sid)
-        cards += len(_occurrences(ctx, ctx.waves[sid]["waves"]))
+        cards += len(_occurrences(ctx, _block_waves(ctx.waves[sid])))
+    for dungeon in loose:
+        cards += _loose_dungeon_block(ctx, out, dungeon)
     # pula części: jednostki tej rodziny, które nie występują w żadnym etapie
     if pool:
         out += [f"## Pula {_fam_label(fam)} — jednostki bez przypisanego etapu", ""]
         for uid in sorted(pool):
             ctx.card(out, uid, {"count": 0, "levels": set(), "support": False})
             cards += 1
-    return len(wave_ids), cards
+    return len(wave_ids) + len(loose), cards
 
 
 INTRO = ("Dla każdego etapu: fale przeciwników, a pod nimi pełne karty"
          " (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z"
          " częściami). Dane celowo powtarzają się między etapami. „poz.” ="
          " poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca;"
-         " „×N” = liczba sztuk. Wartości bazowe z StaticData. Walki z Anomaliami"
-         " bez przypisanego etapu (lochy) → sekcja „Spotkania z Anomalią”.")
+         " „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy:"
+         " wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami,"
+         " bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów"
+         " → sekcja „Spotkania z Anomalią”.")
 
 POOL_INTRO = ("Walki z Anomaliami tego rozdziału wg danych gry — numer to"
               " porządek spotkania; dane nie wskazują, przy której misji lub"

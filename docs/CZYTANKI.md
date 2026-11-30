@@ -267,9 +267,21 @@ powtarzają między etapami):
   `TutorialRenewal_C_N` z E-025; etapy czysto fabularne jak 1-1 nie mają
   wiersza i nie renderują się wcale), uzupełniająco `battle-ab` — jego id NIE
   są id misji (podrozdział + porządkowy numer spotkania): pliki wydarzeń
-  przypisywane po id etapu jak dotąd, rozdziały główne tylko zakotwiczone
-  skryptem (Loch D-02 = etap 1-11 jako „Spotkanie N”), reszta → sekcja
-  „Spotkania z Anomalią — Canto N” na końcu pliku rozdziału (E-025);
+  przypisywane po id etapu jak dotąd (poza wierszami będącymi wyłącznie
+  węzłami map lochów);
+* lochy (E-099): mapy `dungeonMap` (piętra → sektory → węzły) z walkami
+  `battle-dungeon` (węzły `battle`/`hard_battle` — zwykli przeciwnicy) i
+  `battle-ab` (`ab_battle`/`hard_ab_battle`/`boss`). Etap lochu:
+  `entranceStory` `S<rozdział><nr>B` z tabeli `dungeon` (1-11, 2-19, 3-22,
+  4-54, 5-39, 8-20), jedyny etap części pliku mapy (7-36) albo etap
+  wydarzenia z miejscem „…던전” (5.5-12, 6.5-15); lochy wydarzeń bez etapu
+  → osobny blok „### <nazwa z `DungeonName_Event`>” w części. W etapie:
+  „Loch — walki” — „Spotkanie N · Walka / Trudna walka / Walka z Anomalią /
+  Walka z bossem (piętro, sektor; ścieżka i z n)” z nazwą pomieszczenia
+  (`DungeonNode*`) i falami, pod spodem karty wszystkich przeciwników lochu.
+  Sektor, którego węzły łączą się ze sobą, to łańcuch (bez „ścieżki”).
+  Spotkania z Anomaliami rozdziałów głównych spoza map → sekcja „Spotkania
+  z Anomalią — Canto N” na końcu pliku rozdziału (E-025);
 * karty bez technicznych identyfikatorów (E-023): nagłówki „Nazwa” zamiast
   „Nazwa — id NNN”; statystyki (poziom, HP z przyrostem, szybkość, sloty
   akcji, progi oszołomienia, poczytalność z progami Niskiego
@@ -279,11 +291,17 @@ powtarzają między etapami):
   `Skills_Tutorial`; „(bez nazwy)” gdy danych brak), pasywki wymieniane
   tylko gdy istnieją (bez pustych sekcji); Anomalie z częściami
   (per część HP/odporności/opis/umiejętności);
-* punkty wyboru (E-096): pod opisem Anomalii sekcja „Punkty wyboru
-  (wydarzenia wyboru)” — fabularne wydarzenia `AbEvents*` (zapowiedź
-  `prevDesc`, tekst `eventDesc` jako cytat, `behaveDesc`, sukces/porażka,
-  czytelne komunikaty `AbEventsResultLog*` jako „Efekt”; `{0}` = ‹imię›
-  Grzesznika). Indeks: `abnormalityEventList` wiersza walki (`battle-ab`,
+* punkty wyboru (E-096, E-099): pod opisem Anomalii sekcja „Punkty wyboru
+  (wydarzenia wyboru)” — fabularne wydarzenia `AbEvents*`, **tylko
+  narracja** (decyzja właściciela E-099): zapowiedź `prevDesc`, tekst
+  `eventDesc` zwykłymi akapitami (bez cytatu „>”), `behaveDesc`,
+  sukces/porażka; bez id technicznych i bez komunikatów efektów
+  (`AbEventsResultLog*` nie trafia do Czytanki). `{0}` (Grzesznik wybrany do
+  testu) → „Grzesznik” bez imienia: „Grzesznik {0}”/„Grzesznika {0}” → samo
+  słowo, samodzielne `{0}` odmieniane heurystycznie (mianownik po granicy
+  zdania/spójniku, celownik/miejscownik po przyimkach i czasownikach z
+  listy, inaczej dopełniacz = biernik). Indeks: `abnormalityEventList`
+  wiersza walki (`battle-ab`,
   `battle-story`), wydarzenie → jednostka `id // 100` (lub `// 10000`),
   inaczej pierwsza Anomalia walki; wydarzenia bez wiersza walki (wycięte,
   np. 800102 z zapowiedzią „백설 선택지 2 뜰 예정”) się nie renderują;

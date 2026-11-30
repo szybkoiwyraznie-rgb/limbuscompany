@@ -1,6 +1,6 @@
 # Limbus Company — Canto I: Nieprzynależny — deploymenty misji
 
-Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Walki z Anomaliami bez przypisanego etapu (lochy) → sekcja „Spotkania z Anomalią”.
+Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Canto I (`1-1`)
 
@@ -1107,56 +1107,270 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 1-11 · Filia D-02
 
-Spotkania z Anomaliami (loch; kolejność wg danych gry):
+**Loch — walki**
 
-**Spotkanie 1**
+*Walki lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden; pozostałe mogą być też wydarzeniami). Karty wszystkich przeciwników lochu — poniżej.*
+
+**Spotkanie 1 · Walka** (piętro 1, sektor 1; ścieżka 1 z 3) — *Hol Zespołu Kontroli*
+
+- **Fala 1:** Zmroczony Rozbity Żołnierz ×1 (poz. 4); Zacięty Rozbity Żołnierz ×2 (poz. 4)
+
+**Spotkanie 2 · Walka** (piętro 1, sektor 1; ścieżka 2 z 3) — *Strefa izolatek Zespołu Kontroli*
+
+- **Fala 1:** Zmroczony Rozbity Żołnierz ×2 (poz. 4); Zacięty Rozbity Żołnierz ×1 (poz. 4)
+
+**Spotkanie 3 · Walka** (piętro 1, sektor 1; ścieżka 3 z 3) — *Strefa izolatek Zespołu Kontroli*
+
+- **Fala 1:** Umocniony Rozbity Żołnierz ×1 (poz. 4); Brudnojęzyczny Rozbity Żołnierz ×1 (poz. 4); Naostrzony Rozbity Żołnierz ×1 (poz. 4)
+
+**Spotkanie 4 · Walka z Anomalią** (piętro 1, sektor 2) — *Korytarz izolatek 1*
 
 - **Fala 1:** Peccatulum Obżarstwa ×4 (poz. 5)
 - **Fala 2:** Peccatulum Obżarstwa ×2 (poz. 5); Peccatulum Obżarstwa ×2 (poz. 5)
 
-**Spotkanie 2**
+**Spotkanie 5 · Walka z Anomalią** (piętro 1, sektor 3; ścieżka 1 z 2) — *Korytarz izolatek 2*
 
 - **Fala 1:** Peccatulum Lenistwa ×2 (poz. 4); Peccatulum Obżarstwa ×2 (poz. 4)
 
-**Spotkanie 3**
+**Spotkanie 6 · Walka z Anomalią** (piętro 1, sektor 3; ścieżka 2 z 2) — *Korytarz izolatek 2*
 
 - **Fala 1:** Peccatulum Gniewu ×2 (poz. 4); Peccatulum Obżarstwa ×2 (poz. 4)
 
-**Spotkanie 4**
-
-- **Fala 1:** Peccatulum Obżarstwa ×2 (poz. 6); Peccatulum Lenistwa ×2 (poz. 6); Peccatulum Gniewu ×1 (poz. 6)
-
-**Spotkanie 5**
-
-- **Fala 1:** Lalka z Gliny Zagłady ×3 (poz. 5)
-
-**Spotkanie 6**
-
-- **Fala 1:** Lalka z Gliny Zagłady ×2 (poz. 5); Peccatulum Gniewu ×2 (poz. 5)
-
-**Spotkanie 7**
+**Spotkanie 7 · Walka z bossem** (piętro 1, sektor 5) — *Łącznik Zespołu Informacji*
 
 - **Fala 1:** Jabłko Hebanowej Królowej ×1 (poz. 6)
 
-**Spotkanie 8**
+**Spotkanie 8 · Trudna walka** (piętro 2, sektor 1) — *Poczekalnia dla personelu*
+
+- **Fala 1:** Umocniony Rozbity Żołnierz ×1 (poz. 5); Zmroczony Rozbity Żołnierz ×1 (poz. 5); Zacięty Rozbity Żołnierz ×1 (poz. 5); Były Szef Wydziału G Corp. ×1 (poz. 5)
+
+**Spotkanie 9 · Walka z Anomalią** (piętro 2, sektor 2; ścieżka 1 z 2) — *Korytarz izolatek 5*
+
+- **Fala 1:** Lalka z Gliny Zagłady ×2 (poz. 5); Peccatulum Gniewu ×2 (poz. 5)
+
+**Spotkanie 10 · Walka z Anomalią** (piętro 2, sektor 2; ścieżka 2 z 2) — *Korytarz izolatek 4*
+
+- **Fala 1:** Lalka z Gliny Zagłady ×3 (poz. 5)
+
+**Spotkanie 11 · Walka z bossem** (piętro 2, sektor 5) — *Blok Anomalii krytycznych*
 
 - **Fala 1:** Kalendarz Zagłady ×1 (poz. 6); Lalka z Gliny Zagłady ×2 (poz. 6); Lalka z Gliny Zagłady ×3 (poz. 6) (wsparcie); Płonąca Lalka z Gliny Zagłady ×4 (poz. 6) (wsparcie); Płonąca Lalka z Gliny Zagłady ×4 (poz. 6) (wsparcie)
 
-**Spotkanie 9**
+**Spotkanie 12 · Walka** (piętro 3, sektor 1; ścieżka 1 z 3) — *Linia obrony 23-7, 11:00*
 
-- **Fala 1:** Złociste Jabłko ×1 (poz. 8)
+- **Fala 1:** Rozpaczający Żołnierz Ze Wspomnień ×2 (poz. 6); Zacięty Rozbity Żołnierz ×2 (poz. 6)
 
-**Spotkanie 10**
+**Spotkanie 13 · Walka** (piętro 3, sektor 1; ścieżka 2 z 3) — *Linia obrony 23-7, 11:00*
+
+- **Fala 1:** Zdeformowany Żołnierz Ze Wspomnień ×1 (poz. 6); Rozpaczający Żołnierz Ze Wspomnień ×2 (poz. 6); Skorodowany Żołnierz Ze Wspomnień ×1 (poz. 6)
+
+**Spotkanie 14 · Walka** (piętro 3, sektor 1; ścieżka 3 z 3) — *Linia obrony 23-7, 11:00*
+
+- **Fala 1:** Zdeformowany Żołnierz Ze Wspomnień ×1 (poz. 6); Rozpaczający Żołnierz Ze Wspomnień ×2 (poz. 6); Skorodowany Żołnierz Ze Wspomnień ×1 (poz. 6)
+
+**Spotkanie 15 · Walka** (piętro 3, sektor 2; ścieżka 2 z 2) — *Linia obrony 23-7, 13:00*
+
+- **Fala 1:** Zdeformowany Żołnierz Ze Wspomnień ×2 (poz. 6); Umocniony Rozbity Żołnierz ×2 (poz. 6)
+
+**Spotkanie 16 · Walka z Anomalią** (piętro 3, sektor 4; ścieżka 1 z 3) — *Linia obrony 23-7, 13:00*
+
+- **Fala 1:** Peccatulum Obżarstwa ×2 (poz. 6); Peccatulum Lenistwa ×2 (poz. 6); Peccatulum Gniewu ×1 (poz. 6)
+
+**Spotkanie 17 · Walka z Anomalią** (piętro 3, sektor 4; ścieżka 2 z 3) — *Linia obrony 23-7, 13:00*
 
 - **Fala 1:** Peccatulum Gniewu ×3 (poz. 6); Peccatulum Obżarstwa ×2 (poz. 6)
 
-**Spotkanie 11**
+**Spotkanie 18 · Trudna walka** (piętro 3, sektor 5; ścieżka 1 z 2) — *Linia obrony 23-7, 13:00*
+
+- **Fala 1:** Zdeformowany Żołnierz Ze Wspomnień ×1 (poz. 6); Rozpaczający Żołnierz Ze Wspomnień ×1 (poz. 6); Skorodowany Żołnierz Ze Wspomnień ×2 (poz. 6); Szef Wydziału G Corp. Ze Wspomnień — Zgniły ×1 (poz. 6)
+
+**Spotkanie 19 · Walka z Anomalią** (piętro 3, sektor 5; ścieżka 2 z 2) — *Linia obrony 23-7, 15:36*
 
 - **Fala 1:** Peccatulum Lenistwa ×3 (poz. 6); Peccatulum Gniewu ×2 (poz. 6)
 
-**Spotkanie 12**
+**Spotkanie 20 · Walka z bossem** (piętro 3, sektor 7) — *Linia obrony 23-7, 15:36*
 
-- **Fala 1:** Lalka z Gliny Zagłady ×3 (poz. 7)
+- **Fala 1:** Złociste Jabłko ×1 (poz. 8)
+
+#### Zmroczony Rozbity Żołnierz
+
+*Wystąpienia: ×4 (poz. 4, 5).*
+
+| Parametr          | Wartość                                                |
+| ----------------- | ------------------------------------------------------ |
+| Poziom            | 4                                                      |
+| HP                | 27 (+0,93 za poziom)                                   |
+| Szybkość          | 3–5                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                 |
+| Progi przełamania | 60%                                                    |
+| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -45         |
+| Typ paniki        | Skurczenie                                             |
+| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
+**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+
+*Opis:* Zwykły Wróg
+
+##### Umiejętność: Pchnięcie (×3)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Kłucie |          2 |         +7 |      1 |    1 |
+
+##### Umiejętność: Seria Pchnięć
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Kłucie |          2 |         +2 |      3 |    1 |
+
+**Pasywki:**
+
+- **Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+
+#### Zacięty Rozbity Żołnierz
+
+*Wystąpienia: ×6 (poz. 4, 5, 6).*
+
+| Parametr          | Wartość                                                |
+| ----------------- | ------------------------------------------------------ |
+| Poziom            | 4                                                      |
+| HP                | 32 (+1,1 za poziom)                                    |
+| Szybkość          | 2–6                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                 |
+| Progi przełamania | 50%                                                    |
+| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -45         |
+| Typ paniki        | Skurczenie                                             |
+| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
+**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+
+*Opis:* Zwykły Wróg
+
+##### Umiejętność: Zamach (×2)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          3 |         +2 |      2 |    1 |
+
+##### Umiejętność: Rozcięcie
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          3 |         +9 |      1 |    1 |
+
+**Pasywki:**
+
+- **Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+
+#### Umocniony Rozbity Żołnierz
+
+*Wystąpienia: ×4 (poz. 4, 5, 6).*
+
+| Parametr          | Wartość                                                |
+| ----------------- | ------------------------------------------------------ |
+| Poziom            | 4                                                      |
+| HP                | 40 (+1,38 za poziom)                                   |
+| Szybkość          | 1–2                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                 |
+| Progi przełamania | 40%                                                    |
+| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -45         |
+| Typ paniki        | Skurczenie                                             |
+| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
+**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+
+*Opis:* Zwykły Wróg
+
+##### Umiejętność: Zmiatanie (×3)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          2 |         +3 |      2 |    1 |
+
+##### Umiejętność: Garda
+
+| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Neutral | obrona: blok |          5 |         +2 |      1 |    1 |
+
+**Pasywki:**
+
+- **Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+
+#### Brudnojęzyczny Rozbity Żołnierz
+
+*Wystąpienia: ×1 (poz. 4).*
+
+| Parametr          | Wartość                                                |
+| ----------------- | ------------------------------------------------------ |
+| Poziom            | 3                                                      |
+| HP                | 25 (+0,86 za poziom)                                   |
+| Szybkość          | 3–5                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                 |
+| Progi przełamania | 60%                                                    |
+| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -45         |
+| Typ paniki        | Skurczenie                                             |
+| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
+**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+
+*Opis:* Zwykły Wróg
+
+##### Umiejętność: Pchnięcie (×3)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Kłucie |          2 |         +6 |      1 |    1 |
+
+##### Umiejętność: Seria Pchnięć
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Kłucie |          2 |         +1 |      3 |    1 |
+
+**Pasywki:**
+
+- **Ranne Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
+
+#### Naostrzony Rozbity Żołnierz
+
+*Wystąpienia: ×1 (poz. 4).*
+
+| Parametr          | Wartość                                                |
+| ----------------- | ------------------------------------------------------ |
+| Poziom            | 3                                                      |
+| HP                | 30 (+1,03 za poziom)                                   |
+| Szybkość          | 2–6                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                 |
+| Progi przełamania | 50%                                                    |
+| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -45         |
+| Typ paniki        | Skurczenie                                             |
+| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
+**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+
+*Opis:* Zwykły Wróg
+
+##### Umiejętność: Zamach (×2)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          3 |         +2 |      2 |    1 |
+
+##### Umiejętność: Rozcięcie
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          3 |         +8 |      1 |    1 |
+
+**Pasywki:**
+
+- **Ranne Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
 
 #### Peccatulum Obżarstwa
 
@@ -1341,44 +1555,6 @@ Spotkania z Anomaliami (loch; kolejność wg danych gry):
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Lalka z Gliny Zagłady
-
-*Wystąpienia: ×13 (poz. 5, 6, 7) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 6                     |
-| HP          | 35 (+0,89 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Głowa
-
-| Parametr   | Wartość                                                                                                                                          |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                |
-| HP         | 35 (+0,89 za poziom)                                                                                                                             |
-| Szybkość   | 1–4                                                                                                                                              |
-| Odporności | Obuch ×2; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Pchnięcie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          2 |         +6 |      1 |    1 |
-
-##### Umiejętność: Clawing
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          1 |         +3 |      2 |    1 |
-
 #### Jabłko Hebanowej Królowej
 
 *Wystąpienia: ×1 (poz. 6).*
@@ -1393,76 +1569,68 @@ Spotkania z Anomaliami (loch; kolejność wg danych gry):
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
-*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+*Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1** *(`AbEvents` 800101)*
+**Punkt wyboru 1**
 
 *Zapowiedź:* Pnącza rosnące po ziemi są uciążliwe.  
 Może jest szansa, by się ich pozbyć?
 
-> Serce porwane na tysiące strzępów musi być schowane przed wszystkimi oczami, więc wcisnęło się w ziemię i splątało.
->
-> Lecz ktoś musi wyciągnąć te cierniste korzenie,
-> bo nie ma rany, która mogłaby zostać niewykopana.
->
-> Grzesznicy spojrzeli na siebie nawzajem.
-> Być oplecionym kłującym, ostrym bólem nie chciałby nawet we śnie.
+Serce porwane na tysiące strzępów musi być schowane przed wszystkimi oczami, więc wcisnęło się w ziemię i splątało.
+
+Lecz ktoś musi wyciągnąć te cierniste korzenie,  
+bo nie ma rany, która mogłaby zostać niewykopana.
+
+Grzesznicy spojrzeli na siebie nawzajem.  
+Być oplecionym kłującym, ostrym bólem nie chciałby nawet we śnie.
 
 *Wybór:* Należy przekopać wyschłą ziemię.  
 Który Grzesznik był na to gotów?
 
-*Sukces:* Grzesznik ‹imię› szedł drżącym krokiem.  
-Gołymi rękami wykopał korzenie.  
-  
+*Sukces:* Grzesznik szedł drżącym krokiem.  
+Gołymi rękami wykopał korzenie.
+
 W jego dłoniach były zwątpienia innych.  
-Grzesznik pojął…  
-  
+Grzesznik pojął…
+
 Że choć rana się zagoi, nieufność może zapaść głęboko w jego serce.
 
-*Efekt:* Efekty [‹…›] wygasły.
+*Porażka:* Grzesznik nie zdołał niczego wykopać.  
+To nie było łatwe zadanie — tak ciasno splątane, że głowy ani ogona nie dostrzeżesz.
 
-*Porażka:* Grzesznik ‹imię› nie zdołał niczego wykopać.  
-To nie było łatwe zadanie — tak ciasno splątane, że głowy ani ogona nie dostrzeżesz.  
-  
 Ściskając się, wytrwała sieć włókien wciąż się rozrastała,  
 a Grzesznicy będą cierpieć dalej.
 
-*Efekt:* Nic się nie stało.
-
-**Punkt wyboru 2** *(`AbEvents` 800105)*
+**Punkt wyboru 2**
 
 *Zapowiedź:* Owoc znów zrodził się na nowo.  
 Może to szansa, by zniszczyć go raz na zawsze?
 
-> Grzesznicy wpatrywali się w jego twarz.
-> Przyglądali się zwietrzałym wspomnieniom w niej…
->
-> Aż po dziury po szkodnikach.
->
-> Jabłko nie dochodzi do zenitu, gdy dojrzeje do błyszczącej czerwieni.
-> Gdy jabłko brązowieje, pęka, marszczy się i przyciąga liche istoty…
-> Wtedy jabłko spotyka swoją złotą rozkosz.
->
-> Grzesznicy wiedzieli, że nadszedł czas, by strącić jabłko na ziemię.
+Grzesznicy wpatrywali się w jego twarz.  
+Przyglądali się zwietrzałym wspomnieniom w niej…
+
+Aż po dziury po szkodnikach.
+
+Jabłko nie dochodzi do zenitu, gdy dojrzeje do błyszczącej czerwieni.  
+Gdy jabłko brązowieje, pęka, marszczy się i przyciąga liche istoty…  
+Wtedy jabłko spotyka swoją złotą rozkosz.
+
+Grzesznicy wiedzieli, że nadszedł czas, by strącić jabłko na ziemię.
 
 *Wybór:* Jabłko jest odsłonięte na atak.  
 Który Grzesznik strąci jabłko w chwili jego rozkoszy?
 
-*Sukces:* Grzesznik ‹imię› strącił jabłko na ziemię.  
-Upadek brzmiał tępo.  
-  
+*Sukces:* Grzesznik strącił jabłko na ziemię.  
+Upadek brzmiał tępo.
+
 Owoc pozbawiony był życiodajnej krwi od dawna; została tylko próżność.  
 Ten atak dał Grzesznikom choć na chwilę oddech.
 
-*Efekt:* Część [‹…›] została zniszczona! · [‹…›] wpada w Przełamanie!
+*Porażka:* Grzesznik nie zdołał strącić jabłka.  
+Z pewnością chwiejne serce Grzesznika sprawiło, że się zachwiał.
 
-*Porażka:* Grzesznik ‹imię› nie zdołał strącić jabłka.  
-Z pewnością chwiejne serce Grzesznika sprawiło, że się zachwiał.  
-  
 Umysł to tak płytkie rzeczy.  
 W każdym umyśle znajdziesz poczucie niższości, co lubi umniejszać samego siebie.
-
-*Efekt:* Nic się nie stało.
 
 **Części (anatomia):**
 
@@ -1548,6 +1716,92 @@ W każdym umyśle znajdziesz poczucie niższości, co lubi umniejszać samego si
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          4 |         +3 |      1 |    1 |
 
+#### Były Szef Wydziału G Corp.
+
+*Wystąpienia: ×1 (poz. 5).*
+
+| Parametr          | Wartość                                                              |
+| ----------------- | -------------------------------------------------------------------- |
+| Poziom            | 6                                                                    |
+| HP                | 68 (+2,34 za poziom)                                                 |
+| Szybkość          | 4–6                                                                  |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                               |
+| Progi przełamania | 60% / 30%                                                            |
+| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45                       |
+| Typ paniki        | Wzburzenie                                                           |
+| Odporności        | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
+**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+
+*Opis:* Wróg-Boss
+
+##### Umiejętność: Rozdźwięk (×3)
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Obuch |          3 |         +1 |      2 |    1 |
+
+##### Umiejętność: Rozkaz Obrony
+
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
+
+##### Umiejętność: Rozkaz Natarcia
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Obuch |          4 |         +8 |      1 |    1 |
+
+##### Umiejętność: Wytrzymałość (×2)
+
+| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Neutral | obrona: blok |          6 |         +2 |      1 |    1 |
+
+**Pasywki:**
+
+- **Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+
+#### Lalka z Gliny Zagłady
+
+*Wystąpienia: ×10 (poz. 5, 6) · też jako wsparcie.*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Poziom      | 6                     |
+| HP          | 35 (+0,89 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Głowa
+
+| Parametr   | Wartość                                                                                                                                          |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom     | —                                                                                                                                                |
+| HP         | 35 (+0,89 za poziom)                                                                                                                             |
+| Szybkość   | 1–4                                                                                                                                              |
+| Odporności | Obuch ×2; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Pchnięcie (×2)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          2 |         +6 |      1 |    1 |
+
+##### Umiejętność: Clawing
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          1 |         +3 |      2 |    1 |
+
 #### Kalendarz Zagłady
 
 *Wystąpienia: ×1 (poz. 6).*
@@ -1562,43 +1816,43 @@ W każdym umyśle znajdziesz poczucie niższości, co lubi umniejszać samego si
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
-*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+*Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1** *(`AbEvents` 800201)*
+**Punkt wyboru 1**
 
 *Zapowiedź:* Anomalia wygląda na zdenerwowaną.  
 Chyba czegoś pragnie — co jej dać?
 
-**Punkt wyboru 2** *(`AbEvents` 800202)*
+**Punkt wyboru 2**
 
-> Chyba jeden z Grzeszników będzie musiał wypełnić rolę glinianej lalki.
+Chyba jeden z Grzeszników będzie musiał wypełnić rolę glinianej lalki.
 
 *Wybór:* Kto ukoi Anomalię?
 
-*Sukces:* Wygląda na to, że krew Grzesznika ‹imię› była wystarczająco świeża.  
+*Sukces:* Wygląda na to, że krew Grzesznika była wystarczająco świeża.  
 Nasycona, Anomalia na chwilę się uspokoiła.
 
-*Porażka:* Chyba nie spodobała mu się krew Grzesznika ‹imię›.  
+*Porażka:* Chyba nie spodobała mu się krew Grzesznika.  
 Anomalia wygląda na jeszcze bardziej oszalałą niż wcześniej.
 
-**Punkt wyboru 3** *(`AbEvents` 800203)*
+**Punkt wyboru 3**
 
 *Zapowiedź:* Gorąco Anomalii męczy wszystkich.  
 By ukojić jej gniew, trzeba złożyć ofiarę.
 
-**Punkt wyboru 4** *(`AbEvents` 800204)*
+**Punkt wyboru 4**
 
-> Chyba jeden z Grzeszników będzie musiał wypełnić rolę glinianej lalki.
+Chyba jeden z Grzeszników będzie musiał wypełnić rolę glinianej lalki.
 
 *Wybór:* Czyje serce jest wśród nich najzimniejsze?
 
-*Sukces:* Grzesznik ‹imię› zdołał ostudzić żar Anomalii.  
+*Sukces:* Grzesznik zdołał ostudzić żar Anomalii.  
 Płomień skurczył się do drobnego drgania.
 
-*Porażka:* Chyba Grzesznik ‹imię› był cieplejszy, niż myśleliśmy.  
+*Porażka:* Chyba Grzesznik był cieplejszy, niż myśleliśmy.  
 Anomalia zieje teraz jeszcze gwałtowniejszym płomieniem.
 
-**Punkt wyboru 5** *(`AbEvents` 800205)*
+**Punkt wyboru 5**
 
 *Zapowiedź:* Czujesz niebezpieczny blask.
 
@@ -1606,24 +1860,20 @@ Anomalia zieje teraz jeszcze gwałtowniejszym płomieniem.
 Gdy zaiskrzą, odbiorą nam wszystkim wzrok.  
 Jaki podarunek lubią gwiazdy?
 
-**Punkt wyboru 6** *(`AbEvents` 800206)*
+**Punkt wyboru 6**
 
-> Chyba jeden z Grzeszników będzie musiał wypełnić rolę glinianej lalki.
+Chyba jeden z Grzeszników będzie musiał wypełnić rolę glinianej lalki.
 
 *Wybór:* Czyj głos mógłby uśpić gwiazdy?
 
-*Sukces:* Kołysanka Grzesznika ‹imię› wprawiła gwiazdy w głęboki sen.  
+*Sukces:* Kołysanka Grzesznika wprawiła gwiazdy w głęboki sen.  
 Ich światło na jakiś czas zostawi nas w spokoju.
 
-*Efekt:* Wszyscy Grzesznicy tracą ‹…› Poczytalności. · Anomalię stłumiono!
+*Porażka:* Kołysanka Grzesznika ostatecznie obudziła gwiazdy.  
+Chyba zamierzają nas ukarać.
 
-*Porażka:* Kołysanka Grzesznika ‹imię› ostatecznie obudziła gwiazdy.  
-Chyba zamierzają nas ukarać.  
-  
 Niewyobrażalnie jasny błysk spali nam wszystkim oczy.  
 Może przed naszą opaloną oczodołami rozpostre się kosmos.
-
-*Efekt:* Wszyscy Grzesznicy tracą ‹…› Poczytalności.
 
 ##### Umiejętności
 
@@ -1677,6 +1927,168 @@ Może przed naszą opaloną oczodołami rozpostre się kosmos.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          1 |         +4 |      2 |    1 |
 
+#### Rozpaczający Żołnierz Ze Wspomnień
+
+*Wystąpienia: ×7 (poz. 6).*
+
+| Parametr          | Wartość                                                             |
+| ----------------- | ------------------------------------------------------------------- |
+| Poziom            | 5                                                                   |
+| HP                | 33 (+1,14 za poziom)                                                |
+| Szybkość          | 3–5                                                                 |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
+| Progi przełamania | 60%                                                                 |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
+| Typ paniki        | Skurczenie                                                          |
+| Odporności        | Kłucie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
+**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+
+*Opis:* Zwykły Wróg
+
+##### Umiejętność: Pchnięcie (×3)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Kłucie |          2 |         +9 |      1 |    1 |
+
+##### Umiejętność: Seria Pchnięć
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Kłucie |          2 |         +1 |      4 |    1 |
+
+**Pasywki:**
+
+- **Skorodowane Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+
+#### Zdeformowany Żołnierz Ze Wspomnień
+
+*Wystąpienia: ×5 (poz. 6).*
+
+| Parametr          | Wartość                                                             |
+| ----------------- | ------------------------------------------------------------------- |
+| Poziom            | 5                                                                   |
+| HP                | 50 (+1,72 za poziom)                                                |
+| Szybkość          | 1–2                                                                 |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
+| Progi przełamania | 40%                                                                 |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
+| Typ paniki        | Skurczenie                                                          |
+| Odporności        | Kłucie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
+**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+
+*Opis:* Zwykły Wróg
+
+##### Umiejętność: Zmiatanie (×3)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Cięcie |          2 |         +4 |      2 |    1 |
+
+##### Umiejętność: Blok Seryjny
+
+| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Neutral | obrona: blok |          5 |         +3 |      1 |    1 |
+
+**Pasywki:**
+
+- **Skorodowane Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+
+#### Skorodowany Żołnierz Ze Wspomnień
+
+*Wystąpienia: ×4 (poz. 6).*
+
+| Parametr          | Wartość                                                             |
+| ----------------- | ------------------------------------------------------------------- |
+| Poziom            | 5                                                                   |
+| HP                | 40 (+1,38 za poziom)                                                |
+| Szybkość          | 2–6                                                                 |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
+| Progi przełamania | 50%                                                                 |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
+| Typ paniki        | Skurczenie                                                          |
+| Odporności        | Kłucie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
+**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+
+*Opis:* Zwykły Wróg
+
+##### Umiejętność: Zamach (×2)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Cięcie |          3 |         +3 |      2 |    1 |
+
+##### Umiejętność: Rozcięcie
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Cięcie |          3 |        +10 |      1 |    1 |
+
+**Pasywki:**
+
+- **Skorodowane Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+
+#### Szef Wydziału G Corp. Ze Wspomnień — Zgniły
+
+*Wystąpienia: ×1 (poz. 6).*
+
+| Parametr          | Wartość                                                            |
+| ----------------- | ------------------------------------------------------------------ |
+| Poziom            | 7                                                                  |
+| HP                | 84 (+2,9 za poziom)                                                |
+| Szybkość          | 4–6                                                                |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                             |
+| Progi przełamania | 60% / 30%                                                          |
+| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45                     |
+| Typ paniki        | Wzburzenie                                                         |
+| Odporności        | Kłucie ×0,5; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
+**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+
+*Opis:* Wróg-Boss
+
+##### Umiejętność: Rozdźwięk (×3)
+
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          3 |         +1 |      2 |    1 |
+
+##### Umiejętność: Rozkaz Natarcia (×2)
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Obuch |          2 |         +8 |      1 |    1 |
+
+##### Umiejętność: Fala Psychiczna
+
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          4 |        +10 |      1 |    2 |
+
+##### Umiejętność: Rozkaz Obrony
+
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
+
+##### Umiejętność: Wytrzymałość (×2)
+
+| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Neutral | obrona: blok |          6 |         +3 |      1 |    1 |
+
+**Pasywki:**
+
+- **Skorodowane Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+
 #### Złociste Jabłko
 
 *Wystąpienia: ×1 (poz. 8).*
@@ -1691,43 +2103,39 @@ Może przed naszą opaloną oczodołami rozpostre się kosmos.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
-*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+*Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1** *(`AbEvents` 800801)*
+**Punkt wyboru 1**
 
 *Zapowiedź:* Może Złota Gałąź skrywa się w jabłku?
 
-> Ciało jabłka pękło, a szalejący owoc wciąż rósł.
-> Naprawdę Złota Gałąź tam jest?
->
-> "Idę sprawdzić!"
-> Yuri oznajmiła pozostałym.
->
-> Grzesznik z ręką owada wygląda na podnieconego.
-> Może chce iść z nią razem?
+Ciało jabłka pękło, a szalejący owoc wciąż rósł.  
+Naprawdę Złota Gałąź tam jest?
+
+"Idę sprawdzić!"  
+Yuri oznajmiła pozostałym.
+
+Grzesznik z ręką owada wygląda na podnieconego.  
+Może chce iść z nią razem?
 
 *Wybór:* Nie można po prostu wysłać Yuri tam samej.  
 Który Grzesznik zdoła ją ochronić?
 
-*Sukces:* Pęknięta skorupa owocu nagle zadrżała, jakby miała w każdej chwili skoczyć.  
-  
-Grzesznik ‹imię› zdołał uciec, ale chyba Yuri już nie.  
-Miąższ owocu rozpuścił się, tworząc nowe ciało.  
-  
+*Sukces:* Pęknięta skorupa owocu nagle zadrżała, jakby miała w każdej chwili skoczyć.
+
+Grzesznik zdołał uciec, ale chyba Yuri już nie.  
+Miąższ owocu rozpuścił się, tworząc nowe ciało.
+
 Nie czuj się zbyt winny. Jedno stracone życie to lepiej niż dwa.
 
-*Efekt:* Złote Jabłko utworzyło nowe ciało!
+*Porażka:* Pęknięta skorupa owocu nagle zadrżała, jakby miała w każdej chwili skoczyć.
 
-*Porażka:* Pęknięta skorupa owocu nagle zadrżała, jakby miała w każdej chwili skoczyć.  
-  
-Grzesznik ‹imię› był zajęty zbyt bardzo, by dostrzec to na czas.  
-Zdołał uciec, ale wyszedł ranny.  
-  
-Yuri zauważyła jeszcze później. Miąższ owocu zdążył już rozpuścić się z nią, tworząc nowe ciało.  
-  
+Grzesznik był zajęty zbyt bardzo, by dostrzec to na czas.  
+Zdołał uciec, ale wyszedł ranny.
+
+Yuri zauważyła jeszcze później. Miąższ owocu zdążył już rozpuścić się z nią, tworząc nowe ciało.
+
 Nieszczęście, ale nic nie poradzimy. Ranny jest już jeden z naszych.
-
-*Efekt:* Złote Jabłko utworzyło nowe ciało!
 
 **Części (anatomia):**
 
@@ -1764,3 +2172,49 @@ Nieszczęście, ale nic nie poradzimy. Ranny jest już jeden z naszych.
 **Pasywki:**
 
 - **Pęknięte Złoto** — przywraca HP co turę proporcjonalnie do wartości Złotego Blasku.
+
+## Spotkania z Anomalią — Canto I
+
+Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkania; dane nie wskazują, przy której misji lub na którym piętrze lochu każde występuje.
+
+### Spotkanie 12
+
+- **Fala 1:** Lalka z Gliny Zagłady ×3 (poz. 7)
+
+#### Lalka z Gliny Zagłady
+
+*Wystąpienia: ×3 (poz. 7).*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Poziom      | 6                     |
+| HP          | 35 (+0,89 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Głowa
+
+| Parametr   | Wartość                                                                                                                                          |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom     | —                                                                                                                                                |
+| HP         | 35 (+0,89 za poziom)                                                                                                                             |
+| Szybkość   | 1–4                                                                                                                                              |
+| Odporności | Obuch ×2; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Pchnięcie (×2)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          2 |         +6 |      1 |    1 |
+
+##### Umiejętność: Clawing
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          1 |         +3 |      2 |    1 |

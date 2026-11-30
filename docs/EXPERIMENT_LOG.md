@@ -2138,3 +2138,53 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   - patch v36 (`7 691 260` B, SHA-256 `c2f0fe3e…9d6a`; `114 975 / 193 309`
     liści — bez zmian);
   - Czytanki v25 (112 MD, `3 073 161` B, SHA-256 `7a882b55…51b8`).
+
+## E-099 · 2026-11-30 · Deploymenty: wszystkie walki lochów i karty zwykłych przeciwników; wydarzenia Anomalii jako sama narracja — Czytanki v26
+
+- **Polecenie właściciela:** „(1) Jestem w etapie 1-11 Canto I. Dungeon. Tam
+  jest wiele spotkań z walkami. Ale w pliku deplyment opisujesz tylko
+  anomalie. A tam jest też sporo walk ze zwykłymi przeciwnikami. Nie ma ani
+  ich Spotkań/fal ani opisów samych przeciwników i ich zdolności. (2)
+  Czytanka deployment. Events anomalii. Prosiłbym o: (a) usunięcie dopisków
+  czysto ID-technicznych […] (b) Usunięcie poprzedzania treści eventów
+  znakami „>” (c) usunięcie znaczników ‹imię› z treści eventów. Niech
+  zostanie Grzesznik, bez imienia. (d) całkowite usunięcie opisu efektów
+  sukcesu/porażki […]. Zostaw tylko narrację.”
+- **Przyczyna (1):** walki ze zwykłymi przeciwnikami w lochach są w tabeli
+  StaticData `battle-dungeon`, której nie było w `index/`; spotkania z
+  Anomaliami lochu 1-11 były dołączane po kotwicy skryptu
+  `TutorialRenewal_1_11`, a w pozostałych rozdziałach lądowały w pulach
+  „Spotkania z Anomalią” bez miejsca w lochu.
+- **Dane:** `import_data.py` importuje dodatkowo `battle-dungeon` (19
+  plików), `dungeon` (10) i `dungeonMap` (8) z tego samego lustra OpenLethe
+  `281f0bf9` (pozostałe tabele bajt w bajt bez zmian; MANIFEST uzupełniony).
+- **Lochy w deploymentach:** mapa `dungeonMap` (piętra → sektory → węzły);
+  węzły `battle`/`hard_battle` → `battle-dungeon`, `ab_battle`/
+  `hard_ab_battle`/`boss` → `battle-ab`. Etap lochu z `entranceStory`
+  `S<rozdział><nr>B` (1-11, 2-19, 3-22, 4-54, 5-39, 8-20), jedynego etapu części
+  pliku mapy (7-36) albo miejsca „…던전” w KR `StageNode` (5.5-12, 6.5-15);
+  lochy wydarzeń bez etapu (Hell’s Chicken, wersje trudne, Okresowe badania
+  LCB, Pielgrzymka, Pamięć doświadczeń) → blok z nazwą `DungeonName_Event`.
+  Każda walka: „Spotkanie N · Walka / Trudna walka / Walka z Anomalią /
+  Trudna walka z Anomalią / Walka z bossem (piętro, sektor; ścieżka i z n)”
+  + nazwa pomieszczenia (`DungeonNode*`) + fale; karty wszystkich
+  przeciwników lochu pod listą. Sektor o węzłach połączonych ze sobą
+  (Canto VII) to łańcuch, nie wybór. Razem 21 lochów, 275 walk: 105 zwykłych,
+  20 trudnych, 92 z Anomaliami, 13 trudnych z Anomaliami, 45 z bossami.
+  Wiersze `battle-ab` użyte na mapach znikają z pul „Spotkania z Anomalią”
+  (zostają tylko spoza map, np. 100112) i nie tworzą pseudo-etapów wydarzeń.
+  Kotwica `TutorialRenewal_1_11` w deploymentach zbędna (nadal używa jej
+  `build_meta.py` dla tutoriali).
+- **Wydarzenia Anomalii (2):** bez `*(AbEvents NNN)*`, eventDesc zwykłymi
+  akapitami (bez „>”), bez komunikatów `AbEventsResultLog` („*Efekt:*”);
+  zostają zapowiedź, narracja, pytanie wyboru i narracja sukcesu/porażki.
+  `{0}` → „Grzesznik” bez imienia: „Grzesznik {0}”/„Grzesznika {0}” → samo
+  słowo; samodzielne `{0}`/`[{0}]` odmieniane heurystycznie (mianownik po
+  granicy zdania, przecinku i spójniku; celownik po „ku” i czasownikach
+  dawania; miejscownik po „po/przy/o”; inaczej dopełniacz = biernik). Tylko
+  Czytanka — paczka do gry zachowuje `{0}`.
+- **Testy:** `tests/test_build_deployments_events.py` (+3: mapa lochu,
+  wyłączenie z pul, „Grzesznik” bez imienia; zaktualizowane oczekiwania
+  narracji) — razem 107.
+- **Wydanie:** Czytanki v26 (112 MD, `3 093 980` B, SHA-256
+  `52c1f0d6…3aff`); patch v36 bez zmian.

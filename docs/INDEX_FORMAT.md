@@ -16,6 +16,7 @@ index/
 └── static-data/                     tabele struktury (nie tekst do przekładu)
     ├── storytheater-main/ storytheater-other/ storytheater-personality/ storytheater-mirrorworld/
     ├── story/ battle-story/ battle-ab/ RPGSystem/  etapy, walki, trasy
+    ├── battle-dungeon/ dungeon/ dungeonMap/    lochy: walki węzłów, mapy pięter (E-099)
     └── personality/ skill/ personality-passive/ passive/   Identity, umiejętności, pasywki
 ```
 

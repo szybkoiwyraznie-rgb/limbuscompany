@@ -1,4 +1,5 @@
-"""Tests for the choice events (``AbEvents``) in the deployment Czytanka (E-096).
+"""Tests for the deployment Czytanka: choice events (``AbEvents``, E-096/E-099)
+and dungeon maps (``dungeonMap`` + ``battle-dungeon``, E-099).
 
 Invented Localize/StaticData in the game's layout; every string is made up
 (``Synthetic …``) so no game text leaks into the test suite.
@@ -13,7 +14,8 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from tools.build_deployments import Renderer, _ab_event_maps, _render_events, _uid2static, _unit_events
+from tools.build_deployments import (Renderer, _ab_event_maps, _all_waves, _ab_pools, _dungeon_ab_ids,
+                                     _dungeons, _render_events, _sinner_text, _uid2static, _unit_events)
 from tools.lcb_text import Texts
 from tools.localize import Snapshot
 from tools.static_data import StaticData
@@ -32,11 +34,15 @@ class DeploymentEventTests(unittest.TestCase):
                 {"id": 900101, "title": "합성선택지1", "prevDesc": "Synthetic omen",
                  "eventDesc": "Synthetic event line one\\n\\nline two",
                  "behaveDesc": "Synthetic who will act?",
-                 "successDesc": ["Synthetic {0} succeeded"], "failureDesc": ["Synthetic {0} failed"]},
+                 "successDesc": ["{0} succeeded"], "failureDesc": ["Synthetic Grzesznik {0} failed"]},
                 {"id": 900102, "title": "Synthetic Unit", "prevDesc": "합성 선택지 2 예정",
                  "eventDesc": "Synthetic unreferenced", "behaveDesc": "", "successDesc": [], "failureDesc": []},
                 {"id": 700101, "title": "Synthetic Titled Choice", "eventDesc": "Synthetic fallback event",
                  "successDesc": [], "failureDesc": []},
+            ]),
+            "DungeonNode1-1.json": _doc([
+                {"id": 10101, "stageList": [{"id": 10, "title": "Synthetic Hall"},
+                                            {"id": 20, "title": "Synthetic Corridor"}]},
             ]),
             "AbEventsResultLog.json": _doc([
                 {"id": "900101_syn_success_1_1", "content": "<color=#ebcaa2>[{0}] broke</color>"},
@@ -61,6 +67,31 @@ class DeploymentEventTests(unittest.TestCase):
             {"id": 100108, "abnormalityEventList": [700101, 6],
              "waveList": [{"unitList": [{"unitID": 1234}, {"unitID": 9002}]}]},
         ]}), encoding="utf-8")
+        (static / "battle-dungeon").mkdir(parents=True)
+        (static / "battle-dungeon" / "dungeonbattle1-1.json").write_text(json.dumps({"list": [
+            {"id": 10110, "waveList": [{"unitList": [{"unitID": 5001, "unitCount": 2}]}]},
+            {"id": 10111, "waveList": [{"unitList": [{"unitID": 5002, "unitCount": 1}]}]},
+        ]}), encoding="utf-8")
+        (static / "dungeon").mkdir(parents=True)
+        (static / "dungeon" / "dungeon.json").write_text(json.dumps({"list": [
+            {"id": 10101, "entranceStory": "S111B"}]}), encoding="utf-8")
+        (static / "dungeonMap").mkdir(parents=True)
+        (static / "dungeonMap" / "dungeonMap.json").write_text(json.dumps({"list": [
+            {"id": 10101, "floors": [
+                {"count": 0, "sectors": [
+                    {"sectorNumber": 0, "nodes": [{"id": "0", "encounter": "start", "encounterId": 0}]},
+                    {"sectorNumber": 1, "nodes": [
+                        {"id": "10", "encounter": "battle", "encounterId": 10110},
+                        {"id": "11", "encounter": "battle", "encounterId": 10111}]},
+                    {"sectorNumber": 2, "nodes": [{"id": "20", "encounter": "ab_battle", "encounterId": 100107}]},
+                ]},
+                {"count": 1, "sectors": [
+                    {"sectorNumber": 1, "nodes": [{"id": "110", "encounter": "boss", "encounterId": 100108,
+                                                   "adjacentNode": [{"nodeId": "111"}]},  # chain
+                                                  {"id": "111", "encounter": "event", "encounterId": 5}]},
+                ]},
+            ]},
+        ]}), encoding="utf-8")
         self.snapshot = Snapshot.open(base)
         self.texts = Texts(self.snapshot, "en")
         self.static = StaticData(static)
@@ -82,30 +113,61 @@ class DeploymentEventTests(unittest.TestCase):
                        "Synthetic Unit")
         text = "\n".join(out)
         self.assertIn("##### Punkty wyboru (wydarzenia wyboru)", text)
-        self.assertIn("**Punkt wyboru 1** *(`AbEvents` 900101)*", text)  # Korean dev title hidden
+        self.assertIn("**Punkt wyboru 1**\n", text)  # Korean dev title hidden
         self.assertIn("*Zapowiedź:* Synthetic omen", text)
-        self.assertIn("> Synthetic event line one\n>\n> line two", text)
+        # narration only (E-099): no ids, no blockquotes, no name marker, no effects
+        self.assertIn("\nSynthetic event line one\n\nline two\n", text)
         self.assertIn("*Wybór:* Synthetic who will act?", text)
-        self.assertIn("*Sukces:* Synthetic ‹imię› succeeded", text)
-        self.assertIn("*Efekt:* [‹…›] broke", text)  # {0} in result logs is not the Sinner
-        self.assertNotIn("{1}", text)
-        self.assertIn("*Porażka:* Synthetic ‹imię› failed", text)
-        self.assertIn("*Efekt:* Synthetic nothing", text)
+        self.assertIn("*Sukces:* Grzesznik succeeded", text)
+        self.assertIn("*Porażka:* Synthetic Grzesznik failed", text)
+        for gone in ("AbEvents", "\n>", "‹", "{0}", "{1}", "*Efekt:*", "broke", "Synthetic nothing"):
+            self.assertNotIn(gone, text)
         # second rendered event: title equal to the unit name and Korean omen are hidden
-        self.assertIn("**Punkt wyboru 2** *(`AbEvents` 900102)*", text)
+        self.assertIn("**Punkt wyboru 2**\n", text)
         self.assertNotIn("합성", text)
 
     def test_title_shown_when_meaningful(self) -> None:
         events, logs = _ab_event_maps(self.texts)
         out: list[str] = []
         _render_events(out, Renderer(self.texts, "pl"), [700101], events, logs, "pl", "#####", "Other")
-        self.assertIn("**Punkt wyboru 1** — Synthetic Titled Choice *(`AbEvents` 700101)*", "\n".join(out))
+        self.assertIn("**Punkt wyboru 1** — Synthetic Titled Choice\n", "\n".join(out) + "\n")
 
     def test_no_section_without_localized_events(self) -> None:
         events, logs = _ab_event_maps(self.texts)
         out: list[str] = []
         _render_events(out, Renderer(self.texts, "pl"), [6], events, logs, "pl", "#####")
         self.assertEqual(out, [])
+
+    def test_sinner_without_name(self) -> None:
+        self.assertEqual(_sinner_text("Grzesznik {0} podszedł. Krew Grzesznika [{0}] była świeża."),
+                         "Grzesznik podszedł. Krew Grzesznika była świeża.")
+        self.assertEqual(_sinner_text("[{0}] wrócił."), "Grzesznik wrócił.")
+        self.assertEqual(_sinner_text("Twarz {0} się rozjaśnia, gdy {0} czyta."),
+                         "Twarz Grzesznika się rozjaśnia, gdy Grzesznik czyta.")
+        self.assertEqual(_sinner_text("Instruktor wręczył {0} radio. Pędzą ku {0}."),
+                         "Instruktor wręczył Grzesznikowi radio. Pędzą ku Grzesznikowi.")
+
+    def test_dungeon_map_battles(self) -> None:
+        stage_fam = {10111: "1-1"}
+        dungeons = _dungeons(self.static, self.texts, stage_fam)
+        self.assertEqual(len(dungeons), 1)
+        dungeon = dungeons[0]
+        self.assertEqual((dungeon["id"], dungeon["host"], dungeon["fam"]), (10101, 10111, "1-1"))
+        rows = [(b["floor"], b["sector"], b["variant"], b["label"], b["title"]) for b in dungeon["battles"]]
+        self.assertEqual(rows, [
+            (1, 1, (1, 2), "Walka", "Synthetic Hall"),
+            (1, 1, (2, 2), "Walka", None),
+            (1, 2, (1, 1), "Walka z Anomalią", "Synthetic Corridor"),
+            (2, 1, (1, 1), "Walka z bossem", None),
+        ])
+        self.assertEqual(dungeon["battles"][0]["waves"][0]["unitList"][0]["unitID"], 5001)
+
+    def test_dungeon_ab_rows_leave_pools(self) -> None:
+        used = _dungeon_ab_ids(self.static)
+        self.assertEqual(used, frozenset({100107, 100108}))
+        self.assertEqual(_ab_pools(self.static, used), {})
+        self.assertEqual(len(_ab_pools(self.static)[1]), 2)
+        self.assertEqual(_all_waves(self.static, {}, used), {})
 
 
 if __name__ == "__main__":

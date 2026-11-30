@@ -1,6 +1,6 @@
 # Limbus Company — Canto II: Niekochająca — deploymenty misji
 
-Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Walki z Anomaliami bez przypisanego etapu (lochy) → sekcja „Spotkania z Anomalią”.
+Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Canto II (`1-2`)
 
@@ -1690,142 +1690,342 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na początku tury.
 - **Se Acabó la Fiesta** — gdy ta jednostka zostaje pokonana, wszyscy jej sojusznicy tracą 45 Poczytalności.
 
-## Spotkania z Anomalią — Canto II
+### Etap 2-19 · Filia J-03
 
-Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkania; dane nie wskazują, przy której misji lub na którym piętrze lochu każde występuje.
+**Loch — walki**
 
-### Spotkanie 1
+*Walki lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden; pozostałe mogą być też wydarzeniami). Karty wszystkich przeciwników lochu — poniżej.*
+
+**Spotkanie 1 · Walka z Anomalią** (piętro 1, sektor 1) — *Wejście do wyrobiska*
 
 - **Fala 1:** Peccatulum Gniewu ×3 (poz. 12)
 
-#### Peccatulum Gniewu
+**Spotkanie 2 · Walka** (piętro 1, sektor 2; ścieżka 1 z 3) — *Wyrobisko 1*
 
-*Wystąpienia: ×3 (poz. 12).*
+- **Fala 1:** Niewolnik ×2 (poz. 12); Sztywny Ochroniarz Kasyna ×1 (poz. 12)
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+**Spotkanie 3 · Walka** (piętro 1, sektor 2; ścieżka 2 z 3) — *Wyrobisko 2*
 
-*Opis:* Główne Ciało
+- **Fala 1:** Niewolnik ×2 (poz. 12); Pewny Siebie Ochroniarz Kasyna ×1 (poz. 12)
 
-**Części (anatomia):**
+**Spotkanie 4 · Walka** (piętro 1, sektor 2; ścieżka 3 z 3) — *Wyrobisko 3*
 
-##### Tułów
+- **Fala 1:** Niewolnik ×2 (poz. 12); Skupiony Ochroniarz Kasyna ×1 (poz. 12)
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+**Spotkanie 5 · Trudna walka** (piętro 1, sektor 3; ścieżka 1 z 2) — *Wyrobisko 4*
 
-*Opis:* Część
+- **Fala 1:** Szef Ochroniarzy Kasyna ×3 (poz. 12)
 
-##### Umiejętność: Wypalanie (×3)
+**Spotkanie 6 · Trudna walka** (piętro 1, sektor 3; ścieżka 2 z 2) — *Skład materiałów wybuchowych*
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
+- **Fala 1:** Niewolnik ×3 (poz. 12)
+- **Fala 2:** Sztywny Ochroniarz Kasyna ×1 (poz. 12); Pewny Siebie Ochroniarz Kasyna ×1 (poz. 12); Szef Ochroniarzy Kasyna ×1 (poz. 12)
 
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-### Spotkanie 7
+**Spotkanie 7 · Walka z Anomalią** (piętro 1, sektor 5) — *Brama podziemnej fabryki*
 
 - **Fala 1:** Peccatulum Lenistwa ×2 (poz. 13); Peccatulum Gniewu ×2 (poz. 13)
 
-#### Peccatulum Lenistwa
-
-*Wystąpienia: ×2 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                            |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                         |
-| Szybkość          | 1–2                                                                                                                                                          |
-| Progi przełamania | 30%                                                                                                                                                          |
-| Odporności        | Obuch ×2; Lenistwo ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przetaczanie (×3)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         −1 |      1 |    1 |
-
-##### Umiejętność: Leniwy Uścisk
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +1 |      1 |    1 |
-
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×2 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-### Spotkanie 9
+**Spotkanie 8 · Walka z Anomalią** (piętro 2, sektor 1; ścieżka 1 z 3) — *Linia produkcyjna 1*
 
 - **Fala 1:** Peccatulum Lenistwa ×2 (poz. 13); Czy Zostałem Silniejszy? Naprawdę? ×2 (poz. 13)
 
+**Spotkanie 9 · Walka z Anomalią** (piętro 2, sektor 1; ścieżka 2 z 3) — *Linia produkcyjna 2*
+
+- **Fala 1:** Peccatulum Gniewu ×2 (poz. 13); Zrobiłem Się Mocny! Serio? ×2 (poz. 13)
+
+**Spotkanie 10 · Walka z Anomalią** (piętro 2, sektor 1; ścieżka 3 z 3) — *Linia produkcyjna 3*
+
+- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×4 (poz. 13)
+
+**Spotkanie 11 · Walka z Anomalią** (piętro 2, sektor 2; ścieżka 1 z 2) — *Hala wtryskarek*
+
+- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×2 (poz. 13); Zrobiłem Się Mocny! Serio? ×2 (poz. 13)
+
+**Spotkanie 12 · Walka z bossem** (piętro 2, sektor 3) — *Montownia podzespołów*
+
+- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×1 (poz. 13); Zrobiłem Się Mocny! Serio? ×1 (poz. 13); Chcesz oberwać? Mocno? ×1 (poz. 13)
+
+**Spotkanie 13 · Walka** (piętro 2, sektor 5) — *Agregaty awaryjne*
+
+- **Fala 1:** Niewolnik ×4 (poz. 13)
+
+**Spotkanie 14 · Walka z Anomalią** (piętro 2, sektor 6; ścieżka 1 z 2) — *Testy bezpieczeństwa*
+
+- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×1 (poz. 13); Zrobiłem Się Mocny! Serio? ×1 (poz. 13); Urzekające Różowe Buciki ×2 (poz. 13)
+
+**Spotkanie 15 · Walka z Anomalią** (piętro 2, sektor 6; ścieżka 2 z 2) — *Kontrola jakości*
+
+- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×1 (poz. 13); Zrobiłem Się Mocny! Serio? ×1 (poz. 13); Urzekające Różowe Buciki ×1 (poz. 13); Opętane Różowe Buciki ×1 (poz. 13)
+
+**Spotkanie 16 · Walka z Anomalią** (piętro 2, sektor 7; ścieżka 1 z 2) — *Obróbka końcowa*
+
+- **Fala 1:** Peccatulum Przygnębienia ×1 (poz. 13); Peccatulum Gniewu ×1 (poz. 13); Urzekające Różowe Buciki ×1 (poz. 13); Opętane Różowe Buciki ×1 (poz. 13)
+
+**Spotkanie 17 · Walka z Anomalią** (piętro 2, sektor 7; ścieżka 2 z 2) — *Składowisko Odpadów*
+
+- **Fala 1:** Urzekające Różowe Buciki ×2 (poz. 13); Opętane Różowe Buciki ×2 (poz. 13)
+
+**Spotkanie 18 · Walka z bossem** (piętro 2, sektor 9) — *Wysunięta baza*
+
+- **Fala 1:** Urzekające Różowe Buciki ×2 (poz. 14); Opętane Różowe Buciki ×1 (poz. 14); Stuk-stuk? Marsz! ×1 (poz. 14)
+
+**Spotkanie 19 · Walka z Anomalią** (piętro 3, sektor 1; ścieżka 1 z 2) — *Pola zamieci*
+
+- **Fala 1:** Peccatulum Przygnębienia ×4 (poz. 14)
+
+**Spotkanie 20 · Walka z Anomalią** (piętro 3, sektor 1; ścieżka 2 z 2) — *Pola zamieci*
+
+- **Fala 1:** Peccatulum Lenistwa ×2 (poz. 14); Peccatulum Przygnębienia ×2 (poz. 14)
+
+**Spotkanie 21 · Walka z Anomalią** (piętro 3, sektor 2; ścieżka 1 z 2) — *Zamarznięte ruiny*
+
+- **Fala 1:** Peccatulum Przygnębienia ×2 (poz. 14); Zamierający z Zimna Niewolnik Kopalni ×1 (poz. 14); Dygotający Niewolnik Kopalni ×1 (poz. 14)
+
+**Spotkanie 22 · Walka z Anomalią** (piętro 3, sektor 2; ścieżka 2 z 2) — *Zasypana kryjówka*
+
+- **Fala 1:** Peccatulum Lenistwa ×2 (poz. 14); Zamierający z Zimna Niewolnik Kopalni ×1 (poz. 14); Dygotający Niewolnik Kopalni ×1 (poz. 14)
+
+**Spotkanie 23 · Walka z Anomalią** (piętro 3, sektor 3; ścieżka 1 z 2) — *Pola zamieci*
+
+- **Fala 1:** Zamierający z Zimna Niewolnik Kopalni ×2 (poz. 14); Dygotający Niewolnik Kopalni ×1 (poz. 14)
+
+**Spotkanie 24 · Walka z Anomalią** (piętro 3, sektor 3; ścieżka 2 z 2) — *Pola zamieci*
+
+- **Fala 1:** Zamierający z Zimna Niewolnik Kopalni ×1 (poz. 14); Dygotający Niewolnik Kopalni ×2 (poz. 14)
+
+**Spotkanie 25 · Walka z bossem** (piętro 3, sektor 5) — *Lodowy zamek, w którym śpią sąsiedzi*
+
+- **Fala 1:** Sąsiad Zbudzony ze Snu ×2 (poz. 15); Sąsiad Powstały Ponownie ×1 (poz. 15)
+- **Fala 2:** Sąsiad Zbudzony ze Snu ×2 (poz. 15); Sąsiad Powstały Ponownie ×2 (poz. 15)
+- **Fala 3:** Sąsiad Zbudzony ze Snu ×2 (poz. 15); Sąsiad Powstały Ponownie ×1 (poz. 15); Zamierający z Zimna Niewolnik Kopalni ×2 (poz. 15)
+- **Fala 4:** Zamierający z Zimna Niewolnik Kopalni ×2 (poz. 15); Dygotający Niewolnik Kopalni ×3 (poz. 15)
+
+#### Peccatulum Gniewu
+
+*Wystąpienia: ×8 (poz. 12, 13).*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Poziom      | 5                     |
+| HP          | 33 (+0,79 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
+| Szybkość          | 2–5                                                                                                                                                      |
+| Progi przełamania | 60%                                                                                                                                                      |
+| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Wypalanie (×3)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
+
+##### Umiejętność: Wybuchowy Gniew
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
+
+#### Niewolnik
+
+*Wystąpienia: ×13 (poz. 12, 13).*
+
+| Parametr          | Wartość                                                              |
+| ----------------- | -------------------------------------------------------------------- |
+| Poziom            | 2                                                                    |
+| HP                | 40 (+1,38 za poziom)                                                 |
+| Szybkość          | 2–6                                                                  |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                               |
+| Progi przełamania | 50%                                                                  |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                       |
+| Typ paniki        | Skurczenie                                                           |
+| Odporności        | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
+**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+
+*Opis:* Zwykły Wróg
+
+##### Umiejętność: Ściągnięcie (×4)
+
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Obuch |          3 |         +5 |      1 |    1 |
+
+##### Umiejętność: Linia Śmierci (×2)
+
+| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Kłucie |          2 |        +10 |      1 |    1 |
+
+#### Sztywny Ochroniarz Kasyna
+
+*Wystąpienia: ×2 (poz. 12).*
+
+| Parametr          | Wartość                                                             |
+| ----------------- | ------------------------------------------------------------------- |
+| Poziom            | 4                                                                   |
+| HP                | 47 (+1,62 za poziom)                                                |
+| Szybkość          | 3–5                                                                 |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
+| Progi przełamania | 60% / 30%                                                           |
+| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45                      |
+| Typ paniki        | Przytłoczenie                                                       |
+| Odporności        | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
+**Efekt Paniki:** Nie wykonuje działań w tej turze.
+
+*Opis:* Zwykły Wróg
+
+##### Umiejętność: Wykryto Intruza! (×3)
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
+
+##### Umiejętność: Ni z ruszenia! (×2)
+
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Obuch |          3 |         +7 |      1 |    1 |
+
+##### Umiejętność: Będzie Boleć!
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Obuch |          2 |         +2 |      3 |    1 |
+
+#### Pewny Siebie Ochroniarz Kasyna
+
+*Wystąpienia: ×2 (poz. 12).*
+
+| Parametr          | Wartość                                                             |
+| ----------------- | ------------------------------------------------------------------- |
+| Poziom            | 4                                                                   |
+| HP                | 47 (+1,62 za poziom)                                                |
+| Szybkość          | 3–5                                                                 |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
+| Progi przełamania | 60% / 30%                                                           |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
+| Typ paniki        | Przytłoczenie                                                       |
+| Odporności        | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
+**Efekt Paniki:** Nie wykonuje działań w tej turze.
+
+*Opis:* Zwykły Wróg
+
+##### Umiejętność: Wykryto Intruza! (×3)
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
+
+##### Umiejętność: Ani kroku! (×2)
+
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Obuch |          3 |         +2 |      2 |    1 |
+
+##### Umiejętność: Będzie Boleć!
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Obuch |          2 |         +2 |      3 |    1 |
+
+#### Skupiony Ochroniarz Kasyna
+
+*Wystąpienia: ×1 (poz. 12).*
+
+| Parametr          | Wartość                                                             |
+| ----------------- | ------------------------------------------------------------------- |
+| Poziom            | 4                                                                   |
+| HP                | 47 (+1,62 za poziom)                                                |
+| Szybkość          | 3–5                                                                 |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
+| Progi przełamania | 60% / 30%                                                           |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
+| Typ paniki        | Przytłoczenie                                                       |
+| Odporności        | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
+**Efekt Paniki:** Nie wykonuje działań w tej turze.
+
+*Opis:* Zwykły Wróg
+
+##### Umiejętność: Wykryto Intruza! (×3)
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
+
+##### Umiejętność: Będzie Boleć! (×2)
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Obuch |          2 |         +2 |      3 |    1 |
+
+#### Szef Ochroniarzy Kasyna
+
+*Wystąpienia: ×4 (poz. 12).*
+
+| Parametr          | Wartość                                                             |
+| ----------------- | ------------------------------------------------------------------- |
+| Poziom            | 4                                                                   |
+| HP                | 78 (+2,69 za poziom)                                                |
+| Szybkość          | 1–4                                                                 |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
+| Progi przełamania | 40% / 20%                                                           |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
+| Typ paniki        | Wzburzenie                                                          |
+| Odporności        | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
+**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+
+*Opis:* Zwykły Wróg
+
+##### Umiejętność: Intruz Namierzony (×2)
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Obuch |          2 |         +1 |      3 |    1 |
+
+##### Umiejętność: Wykluczone (×2)
+
+| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | obrona: kontra |          3 |         +7 |      1 |    1 |
+
+##### Umiejętność: Uważne Powstrzymywanie
+
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
+
+##### Umiejętność: Aresztowanie na Oślep
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Obuch |          3 |         +2 |      3 |    1 |
+
 #### Peccatulum Lenistwa
 
-*Wystąpienia: ×2 (poz. 13).*
+*Wystąpienia: ×8 (poz. 13, 14).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1864,223 +2064,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 #### Czy Zostałem Silniejszy? Naprawdę?
 
-*Wystąpienia: ×2 (poz. 13).*
-
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                      |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                            |
-| HP                | 40 (+0,96 za poziom)                                                                                                                                                         |
-| Szybkość          | 2–5                                                                                                                                                                          |
-| Progi przełamania | 50%                                                                                                                                                                          |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Pycha ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Mocno Pracuj! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +9 |      1 |    1 |
-
-##### Umiejętność: Do Pracy…
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         −1 |      2 |    1 |
-
-##### Umiejętność: Zajęty...
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
-
-##### Umiejętność: A-L-A-R-M!!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
-
-### Spotkanie 10
-
-- **Fala 1:** Peccatulum Gniewu ×2 (poz. 13); Zrobiłem Się Mocny! Serio? ×2 (poz. 13)
-
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×2 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Zrobiłem Się Mocny! Serio?
-
-*Wystąpienia: ×2 (poz. 13).*
-
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                      |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                            |
-| HP                | 40 (+0,96 za poziom)                                                                                                                                                         |
-| Szybkość          | 2–5                                                                                                                                                                          |
-| Progi przełamania | 50%                                                                                                                                                                          |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Pycha ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Najlepiej Skończyć z Tym… (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         −1 |      2 |    1 |
-
-##### Umiejętność: Sumiennie!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +2 |      3 |    1 |
-
-##### Umiejętność: Zajęty...
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
-
-##### Umiejętność: A-L-A-R-M!!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
-
-### Spotkanie 11
-
-- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×4 (poz. 13)
-
-#### Czy Zostałem Silniejszy? Naprawdę?
-
-*Wystąpienia: ×4 (poz. 13).*
-
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                      |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                            |
-| HP                | 40 (+0,96 za poziom)                                                                                                                                                         |
-| Szybkość          | 2–5                                                                                                                                                                          |
-| Progi przełamania | 50%                                                                                                                                                                          |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Pycha ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Mocno Pracuj! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +9 |      1 |    1 |
-
-##### Umiejętność: Do Pracy…
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         −1 |      2 |    1 |
-
-##### Umiejętność: Zajęty...
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
-
-##### Umiejętność: A-L-A-R-M!!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
-
-### Spotkanie 12
-
-- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×2 (poz. 13); Zrobiłem Się Mocny! Serio? ×2 (poz. 13)
-
-#### Czy Zostałem Silniejszy? Naprawdę?
-
-*Wystąpienia: ×2 (poz. 13).*
+*Wystąpienia: ×11 (poz. 13).*
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
@@ -2135,121 +2119,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 #### Zrobiłem Się Mocny! Serio?
 
-*Wystąpienia: ×2 (poz. 13).*
-
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                      |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                            |
-| HP                | 40 (+0,96 za poziom)                                                                                                                                                         |
-| Szybkość          | 2–5                                                                                                                                                                          |
-| Progi przełamania | 50%                                                                                                                                                                          |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Pycha ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Najlepiej Skończyć z Tym… (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         −1 |      2 |    1 |
-
-##### Umiejętność: Sumiennie!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +2 |      3 |    1 |
-
-##### Umiejętność: Zajęty...
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
-
-##### Umiejętność: A-L-A-R-M!!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
-
-### Spotkanie 13
-
-- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×1 (poz. 13); Zrobiłem Się Mocny! Serio? ×1 (poz. 13); Chcesz oberwać? Mocno? ×1 (poz. 13)
-
-#### Czy Zostałem Silniejszy? Naprawdę?
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                      |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                            |
-| HP                | 40 (+0,96 za poziom)                                                                                                                                                         |
-| Szybkość          | 2–5                                                                                                                                                                          |
-| Progi przełamania | 50%                                                                                                                                                                          |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Pycha ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Mocno Pracuj! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +9 |      1 |    1 |
-
-##### Umiejętność: Do Pracy…
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         −1 |      2 |    1 |
-
-##### Umiejętność: Zajęty...
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
-
-##### Umiejętność: A-L-A-R-M!!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
-
-#### Zrobiłem Się Mocny! Serio?
-
-*Wystąpienia: ×1 (poz. 13).*
+*Wystąpienia: ×7 (poz. 13).*
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
@@ -2317,13 +2187,13 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
-*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+*Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1** *(`AbEvents` 801201)*
+**Punkt wyboru 1**
 
 *Zapowiedź:* Pokonaliśmy wroga, a on znów wstaje. Co się dzieje?
 
-**Punkt wyboru 2** *(`AbEvents` 801202)*
+**Punkt wyboru 2**
 
 *Zapowiedź:* Celowaj w największego!
 
@@ -2380,6 +2250,442 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 **Pasywki:**
 
 - **Musisz Stać się Silny** — na początku tury zyskuje 2 Ochrony.
+
+#### Urzekające Różowe Buciki
+
+*Wystąpienia: ×8 (poz. 13, 14).*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Poziom      | 10                    |
+| HP          | 68 (+1,88 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 68 (+1,88 za poziom)                                                                                                                                                   |
+| Szybkość          | 2–5                                                                                                                                                                    |
+| Progi przełamania | 50%                                                                                                                                                                    |
+| Odporności        | Cięcie ×2; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Stłumiony Gest
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Obuch |          2 |         +1 |      3 |    1 |
+
+##### Umiejętność: Ściskające Pożądania
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
+
+##### Umiejętność: Różowy Taniec
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Obuch |          3 |         +2 |      2 |    1 |
+
+**Pasywki:**
+
+- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+
+#### Opętane Różowe Buciki
+
+*Wystąpienia: ×5 (poz. 13, 14).*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Poziom      | 10                    |
+| HP          | 68 (+1,88 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 68 (+1,88 za poziom)                                                                                                                                                   |
+| Szybkość          | 2–5                                                                                                                                                                    |
+| Progi przełamania | 50%                                                                                                                                                                    |
+| Odporności        | Cięcie ×2; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Stłumiony Gest
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Obuch |          2 |         +1 |      2 |    1 |
+
+##### Umiejętność: Ściskające Pożądania
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
+
+##### Umiejętność: Różowy Taniec
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Obuch |          3 |        +12 |      1 |    1 |
+
+**Pasywki:**
+
+- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+
+#### Peccatulum Przygnębienia
+
+*Wystąpienia: ×9 (poz. 13, 14).*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Poziom      | 10                    |
+| HP          | 33 (+0,67 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
+| Szybkość          | 4–6                                                                                                                                                        |
+| Progi przełamania | 60%                                                                                                                                                        |
+| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Strzelanie Serią
+
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
+
+##### Umiejętność: Wybuchająca Przygnębienie
+
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
+
+#### Stuk-stuk? Marsz!
+
+*Wystąpienia: ×1 (poz. 14).*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Poziom      | 10                    |
+| HP          | 129 (+5,33 za poziom) |
+| Sloty akcji | start: 1 · maks. 4    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+*Opis:* Główne Ciało
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1**
+
+*Zapowiedź:* Pasy różowych wstążek dryfują w naszą stronę.
+
+**Punkt wyboru 2**
+
+*Zapowiedź:* "Ochłoń! Cokolwiek mówi, to same kłamstwa!"
+
+Ktoś krzyknął.
+
+Dzięki temu ostrzeżeniu dostrzegliśmy, że wstążki były ozdobione błyskotkami chciwości.  
+Trzeba rozpleść węzeł utkany z pragnień.
+
+Węzeł zawiązany pragnieniami musi zostać rozpleciony.
+
+*Wybór:* Kto rozplącze węzeł?
+
+*Sukces:* "Aargh…"
+
+"Moja głowa wali."
+
+"Mmh… Dopiero zaczynało być dobrze."
+
+Wstążki wiążące zespół rozpadły się i rozpłynęły.
+
+"Wolność! Wolność!"
+
+Obce głosy docierają do uszu, ale na razie trzeba pomóc Grzesznikom ochłonąć.
+
+*Porażka:* Różowe wstążki ostatecznie opłatały wszystkich.  
+Nie można znaleźć siły, by stawiać opór, ani nawet myśleć.
+
+Wygląda na to…
+
+Że już na zawsze nie uda się stąd uciec.
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                            |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                  |
+| HP                | 64 (+2,67 za poziom)                                                                                                                               |
+| Szybkość          | 1–2                                                                                                                                                |
+| Progi przełamania | 40%                                                                                                                                                |
+| Odporności        | Kłucie ×1,5; Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Pycha ×1,5 (Słaba); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Czas Zarobić!
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Obuch |          9 |         −7 |      1 |    1 |
+
+##### Umiejętność: Zarobić!
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Obuch |         13 |        −10 |      1 |    1 |
+
+##### Umiejętność: Cóż za Rozrywka!!
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Obuch |          6 |         −2 |      2 |    1 |
+
+##### Umiejętność: Błysk☆Błysk Obrot!?
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Obuch |         13 |         −5 |      2 |    1 |
+
+**Pasywki:**
+
+- **Musisz Stać się Silny** — na początku tury zyskuje 2 Ochrony.
+- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+
+#### Zamierający z Zimna Niewolnik Kopalni
+
+*Wystąpienia: ×9 (poz. 14, 15).*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Poziom      | 10                    |
+| HP          | 29 (+0,81 za poziom)  |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                                           |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                 |
+| HP                | 29 (+0,81 za poziom)                                                                                                                                              |
+| Szybkość          | 2–5                                                                                                                                                               |
+| Progi przełamania | 50%                                                                                                                                                               |
+| Odporności        | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Dziobanie
+
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          3 |         +5 |      1 |    1 |
+
+##### Umiejętność: Plucie Lodem
+
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          2 |        +10 |      1 |    1 |
+
+##### Umiejętność: Rozbicie Dzioba
+
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         −1 |      2 |    1 |
+
+**Pasywki:**
+
+- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
+
+#### Dygotający Niewolnik Kopalni
+
+*Wystąpienia: ×8 (poz. 14, 15).*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Poziom      | 10                    |
+| HP          | 29 (+0,81 za poziom)  |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                                           |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                 |
+| HP                | 29 (+0,81 za poziom)                                                                                                                                              |
+| Szybkość          | 2–5                                                                                                                                                               |
+| Progi przełamania | 50%                                                                                                                                                               |
+| Odporności        | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Dziobanie
+
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          3 |         +5 |      1 |    1 |
+
+##### Umiejętność: Plucie Lodem
+
+| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Obuch |          2 |        +10 |      1 |    1 |
+
+##### Umiejętność: Rozbicie Dzioba
+
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         −1 |      2 |    1 |
+
+**Pasywki:**
+
+- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
+
+#### Sąsiad Zbudzony ze Snu
+
+*Wystąpienia: ×6 (poz. 15).*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Poziom      | 10                    |
+| HP          | 29 (+0,81 za poziom)  |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                                        |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                              |
+| HP                | 29 (+0,81 za poziom)                                                                                                                                           |
+| Szybkość          | 1–4                                                                                                                                                            |
+| Progi przełamania | 50%                                                                                                                                                            |
+| Odporności        | Kłucie ×0,75; Obuch ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Pycha ×1,5 (Słaba); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Klucie Dziobem
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Cięcie |          3 |         +5 |      1 |    1 |
+
+##### Umiejętność: Cięcie Klapsm
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Cięcie |          2 |         +2 |      2 |    1 |
+
+##### Umiejętność: Kopniak
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Obuch |         11 |         −9 |      1 |    1 |
+
+**Pasywki:**
+
+- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
+
+#### Sąsiad Powstały Ponownie
+
+*Wystąpienia: ×4 (poz. 15).*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Poziom      | 10                    |
+| HP          | 29 (+0,81 za poziom)  |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                                        |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                              |
+| HP                | 29 (+0,81 za poziom)                                                                                                                                           |
+| Szybkość          | 1–4                                                                                                                                                            |
+| Progi przełamania | 50%                                                                                                                                                            |
+| Odporności        | Kłucie ×0,75; Obuch ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Pycha ×1,5 (Słaba); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Klucie Dziobem
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Cięcie |          3 |         +5 |      1 |    1 |
+
+##### Umiejętność: Cięcie Klapsm
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Cięcie |          2 |         +2 |      2 |    1 |
+
+##### Umiejętność: Kopniak
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Obuch |         11 |         −9 |      1 |    1 |
+
+**Pasywki:**
+
+- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
+
+## Spotkania z Anomalią — Canto II
+
+Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkania; dane nie wskazują, przy której misji lub na którym piętrze lochu każde występuje.
 
 ### Spotkanie 14
 
@@ -2494,170 +2800,6 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 **Pasywki:**
 
 - **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
-
-### Spotkanie 15
-
-- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×1 (poz. 13); Zrobiłem Się Mocny! Serio? ×1 (poz. 13); Urzekające Różowe Buciki ×2 (poz. 13)
-
-#### Czy Zostałem Silniejszy? Naprawdę?
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                      |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                            |
-| HP                | 40 (+0,96 za poziom)                                                                                                                                                         |
-| Szybkość          | 2–5                                                                                                                                                                          |
-| Progi przełamania | 50%                                                                                                                                                                          |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Pycha ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Mocno Pracuj! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +9 |      1 |    1 |
-
-##### Umiejętność: Do Pracy…
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         −1 |      2 |    1 |
-
-##### Umiejętność: Zajęty...
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
-
-##### Umiejętność: A-L-A-R-M!!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
-
-#### Zrobiłem Się Mocny! Serio?
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                      |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                            |
-| HP                | 40 (+0,96 za poziom)                                                                                                                                                         |
-| Szybkość          | 2–5                                                                                                                                                                          |
-| Progi przełamania | 50%                                                                                                                                                                          |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Pycha ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Najlepiej Skończyć z Tym… (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         −1 |      2 |    1 |
-
-##### Umiejętność: Sumiennie!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +2 |      3 |    1 |
-
-##### Umiejętność: Zajęty...
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
-
-##### Umiejętność: A-L-A-R-M!!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
-
-#### Urzekające Różowe Buciki
-
-*Wystąpienia: ×2 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                      |
-| HP                | 68 (+1,88 za poziom)                                                                                                                                                   |
-| Szybkość          | 2–5                                                                                                                                                                    |
-| Progi przełamania | 50%                                                                                                                                                                    |
-| Odporności        | Cięcie ×2; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      3 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +2 |      2 |    1 |
-
-**Pasywki:**
-
-- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
 ### Spotkanie 16
 
@@ -2894,1525 +3036,6 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 - **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
 - **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-### Spotkanie 18
-
-- **Fala 1:** Peccatulum Przygnębienia ×1 (poz. 13); Peccatulum Gniewu ×1 (poz. 13); Urzekające Różowe Buciki ×1 (poz. 13); Opętane Różowe Buciki ×1 (poz. 13)
-
-#### Peccatulum Przygnębienia
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
-| Szybkość          | 4–6                                                                                                                                                        |
-| Progi przełamania | 60%                                                                                                                                                        |
-| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Strzelanie Serią
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Wybuchająca Przygnębienie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
-
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Urzekające Różowe Buciki
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                      |
-| HP                | 68 (+1,88 za poziom)                                                                                                                                                   |
-| Szybkość          | 2–5                                                                                                                                                                    |
-| Progi przełamania | 50%                                                                                                                                                                    |
-| Odporności        | Cięcie ×2; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      3 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +2 |      2 |    1 |
-
-**Pasywki:**
-
-- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-#### Opętane Różowe Buciki
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                      |
-| HP                | 68 (+1,88 za poziom)                                                                                                                                                   |
-| Szybkość          | 2–5                                                                                                                                                                    |
-| Progi przełamania | 50%                                                                                                                                                                    |
-| Odporności        | Cięcie ×2; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |        +12 |      1 |    1 |
-
-**Pasywki:**
-
-- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-### Spotkanie 19
-
-- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×1 (poz. 13); Zrobiłem Się Mocny! Serio? ×1 (poz. 13); Urzekające Różowe Buciki ×1 (poz. 13); Opętane Różowe Buciki ×1 (poz. 13)
-
-#### Czy Zostałem Silniejszy? Naprawdę?
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                      |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                            |
-| HP                | 40 (+0,96 za poziom)                                                                                                                                                         |
-| Szybkość          | 2–5                                                                                                                                                                          |
-| Progi przełamania | 50%                                                                                                                                                                          |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Pycha ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Mocno Pracuj! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +9 |      1 |    1 |
-
-##### Umiejętność: Do Pracy…
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         −1 |      2 |    1 |
-
-##### Umiejętność: Zajęty...
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
-
-##### Umiejętność: A-L-A-R-M!!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
-
-#### Zrobiłem Się Mocny! Serio?
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                      |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                            |
-| HP                | 40 (+0,96 za poziom)                                                                                                                                                         |
-| Szybkość          | 2–5                                                                                                                                                                          |
-| Progi przełamania | 50%                                                                                                                                                                          |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Pycha ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Najlepiej Skończyć z Tym… (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         −1 |      2 |    1 |
-
-##### Umiejętność: Sumiennie!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +2 |      3 |    1 |
-
-##### Umiejętność: Zajęty...
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
-
-##### Umiejętność: A-L-A-R-M!!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
-
-#### Urzekające Różowe Buciki
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                      |
-| HP                | 68 (+1,88 za poziom)                                                                                                                                                   |
-| Szybkość          | 2–5                                                                                                                                                                    |
-| Progi przełamania | 50%                                                                                                                                                                    |
-| Odporności        | Cięcie ×2; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      3 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +2 |      2 |    1 |
-
-**Pasywki:**
-
-- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-#### Opętane Różowe Buciki
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                      |
-| HP                | 68 (+1,88 za poziom)                                                                                                                                                   |
-| Szybkość          | 2–5                                                                                                                                                                    |
-| Progi przełamania | 50%                                                                                                                                                                    |
-| Odporności        | Cięcie ×2; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |        +12 |      1 |    1 |
-
-**Pasywki:**
-
-- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-### Spotkanie 20
-
-- **Fala 1:** Urzekające Różowe Buciki ×2 (poz. 13); Opętane Różowe Buciki ×2 (poz. 13)
-
-#### Urzekające Różowe Buciki
-
-*Wystąpienia: ×2 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                      |
-| HP                | 68 (+1,88 za poziom)                                                                                                                                                   |
-| Szybkość          | 2–5                                                                                                                                                                    |
-| Progi przełamania | 50%                                                                                                                                                                    |
-| Odporności        | Cięcie ×2; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      3 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +2 |      2 |    1 |
-
-**Pasywki:**
-
-- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-#### Opętane Różowe Buciki
-
-*Wystąpienia: ×2 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                      |
-| HP                | 68 (+1,88 za poziom)                                                                                                                                                   |
-| Szybkość          | 2–5                                                                                                                                                                    |
-| Progi przełamania | 50%                                                                                                                                                                    |
-| Odporności        | Cięcie ×2; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |        +12 |      1 |    1 |
-
-**Pasywki:**
-
-- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-### Spotkanie 21
-
-- **Fala 1:** Urzekające Różowe Buciki ×2 (poz. 14); Opętane Różowe Buciki ×1 (poz. 14); Stuk-stuk? Marsz! ×1 (poz. 14)
-
-#### Urzekające Różowe Buciki
-
-*Wystąpienia: ×2 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                      |
-| HP                | 68 (+1,88 za poziom)                                                                                                                                                   |
-| Szybkość          | 2–5                                                                                                                                                                    |
-| Progi przełamania | 50%                                                                                                                                                                    |
-| Odporności        | Cięcie ×2; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      3 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +2 |      2 |    1 |
-
-**Pasywki:**
-
-- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-#### Opętane Różowe Buciki
-
-*Wystąpienia: ×1 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                      |
-| HP                | 68 (+1,88 za poziom)                                                                                                                                                   |
-| Szybkość          | 2–5                                                                                                                                                                    |
-| Progi przełamania | 50%                                                                                                                                                                    |
-| Odporności        | Cięcie ×2; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |        +12 |      1 |    1 |
-
-**Pasywki:**
-
-- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-#### Stuk-stuk? Marsz!
-
-*Wystąpienia: ×1 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 129 (+5,33 za poziom) |
-| Sloty akcji | start: 1 · maks. 4    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-##### Punkty wyboru (wydarzenia wyboru)
-
-*‹imię› = Grzesznik wybrany do testu; zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
-
-**Punkt wyboru 1** *(`AbEvents` 801501)*
-
-*Zapowiedź:* Pasy różowych wstążek dryfują w naszą stronę.
-
-**Punkt wyboru 2** *(`AbEvents` 801502)*
-
-*Zapowiedź:* "Ochłoń! Cokolwiek mówi, to same kłamstwa!"  
-  
-Ktoś krzyknął.  
-  
-Dzięki temu ostrzeżeniu dostrzegliśmy, że wstążki były ozdobione błyskotkami chciwości.  
-Trzeba rozpleść węzeł utkany z pragnień.
-
-> Węzeł zawiązany pragnieniami musi zostać rozpleciony.
-
-*Wybór:* Kto rozplącze węzeł?
-
-*Sukces:* "Aargh…"  
-  
-"Moja głowa wali."  
-  
-"Mmh… Dopiero zaczynało być dobrze."  
-  
-Wstążki wiążące zespół rozpadły się i rozpłynęły.  
-  
-"Wolność! Wolność!"  
-  
-Obce głosy docierają do uszu, ale na razie trzeba pomóc Grzesznikom ochłonąć.
-
-*Efekt:* Wszyscy wrogowie nie będą już stawać się [‹…›].
-
-*Porażka:* Różowe wstążki ostatecznie opłatały wszystkich.  
-Nie można znaleźć siły, by stawiać opór, ani nawet myśleć.  
-  
-Wygląda na to…  
-  
-Że już na zawsze nie uda się stąd uciec.
-
-*Efekt:* Wszyscy sojusznicy tracą ‹…› PŻ.
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 64 (+2,67 za poziom)                                                                                                                               |
-| Szybkość          | 1–2                                                                                                                                                |
-| Progi przełamania | 40%                                                                                                                                                |
-| Odporności        | Kłucie ×1,5; Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Pycha ×1,5 (Słaba); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Czas Zarobić!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          9 |         −7 |      1 |    1 |
-
-##### Umiejętność: Zarobić!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |         13 |        −10 |      1 |    1 |
-
-##### Umiejętność: Cóż za Rozrywka!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          6 |         −2 |      2 |    1 |
-
-##### Umiejętność: Błysk☆Błysk Obrot!?
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |         13 |         −5 |      2 |    1 |
-
-**Pasywki:**
-
-- **Musisz Stać się Silny** — na początku tury zyskuje 2 Ochrony.
-- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-### Spotkanie 22
-
-- **Fala 1:** Peccatulum Przygnębienia ×4 (poz. 14)
-
-#### Peccatulum Przygnębienia
-
-*Wystąpienia: ×4 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
-| Szybkość          | 4–6                                                                                                                                                        |
-| Progi przełamania | 60%                                                                                                                                                        |
-| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Strzelanie Serią
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Wybuchająca Przygnębienie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
-
-### Spotkanie 23
-
-- **Fala 1:** Peccatulum Lenistwa ×2 (poz. 14); Peccatulum Przygnębienia ×2 (poz. 14)
-
-#### Peccatulum Lenistwa
-
-*Wystąpienia: ×2 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                            |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                         |
-| Szybkość          | 1–2                                                                                                                                                          |
-| Progi przełamania | 30%                                                                                                                                                          |
-| Odporności        | Obuch ×2; Lenistwo ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przetaczanie (×3)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         −1 |      1 |    1 |
-
-##### Umiejętność: Leniwy Uścisk
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +1 |      1 |    1 |
-
-#### Peccatulum Przygnębienia
-
-*Wystąpienia: ×2 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
-| Szybkość          | 4–6                                                                                                                                                        |
-| Progi przełamania | 60%                                                                                                                                                        |
-| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Strzelanie Serią
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Wybuchająca Przygnębienie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
-
-### Spotkanie 24
-
-- **Fala 1:** Peccatulum Przygnębienia ×2 (poz. 14); Zamierający z Zimna Niewolnik Kopalni ×1 (poz. 14); Dygotający Niewolnik Kopalni ×1 (poz. 14)
-
-#### Peccatulum Przygnębienia
-
-*Wystąpienia: ×2 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
-| Szybkość          | 4–6                                                                                                                                                        |
-| Progi przełamania | 60%                                                                                                                                                        |
-| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Strzelanie Serią
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Wybuchająca Przygnębienie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
-
-#### Zamierający z Zimna Niewolnik Kopalni
-
-*Wystąpienia: ×1 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                           |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                 |
-| HP                | 29 (+0,81 za poziom)                                                                                                                                              |
-| Szybkość          | 2–5                                                                                                                                                               |
-| Progi przełamania | 50%                                                                                                                                                               |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziobanie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Plucie Lodem
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Rozbicie Dzioba
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         −1 |      2 |    1 |
-
-**Pasywki:**
-
-- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-#### Dygotający Niewolnik Kopalni
-
-*Wystąpienia: ×1 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                           |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                 |
-| HP                | 29 (+0,81 za poziom)                                                                                                                                              |
-| Szybkość          | 2–5                                                                                                                                                               |
-| Progi przełamania | 50%                                                                                                                                                               |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziobanie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Plucie Lodem
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Rozbicie Dzioba
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         −1 |      2 |    1 |
-
-**Pasywki:**
-
-- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-### Spotkanie 25
-
-- **Fala 1:** Peccatulum Lenistwa ×2 (poz. 14); Zamierający z Zimna Niewolnik Kopalni ×1 (poz. 14); Dygotający Niewolnik Kopalni ×1 (poz. 14)
-
-#### Peccatulum Lenistwa
-
-*Wystąpienia: ×2 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                            |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                         |
-| Szybkość          | 1–2                                                                                                                                                          |
-| Progi przełamania | 30%                                                                                                                                                          |
-| Odporności        | Obuch ×2; Lenistwo ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przetaczanie (×3)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         −1 |      1 |    1 |
-
-##### Umiejętność: Leniwy Uścisk
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +1 |      1 |    1 |
-
-#### Zamierający z Zimna Niewolnik Kopalni
-
-*Wystąpienia: ×1 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                           |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                 |
-| HP                | 29 (+0,81 za poziom)                                                                                                                                              |
-| Szybkość          | 2–5                                                                                                                                                               |
-| Progi przełamania | 50%                                                                                                                                                               |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziobanie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Plucie Lodem
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Rozbicie Dzioba
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         −1 |      2 |    1 |
-
-**Pasywki:**
-
-- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-#### Dygotający Niewolnik Kopalni
-
-*Wystąpienia: ×1 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                           |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                 |
-| HP                | 29 (+0,81 za poziom)                                                                                                                                              |
-| Szybkość          | 2–5                                                                                                                                                               |
-| Progi przełamania | 50%                                                                                                                                                               |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziobanie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Plucie Lodem
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Rozbicie Dzioba
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         −1 |      2 |    1 |
-
-**Pasywki:**
-
-- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-### Spotkanie 26
-
-- **Fala 1:** Zamierający z Zimna Niewolnik Kopalni ×2 (poz. 14); Dygotający Niewolnik Kopalni ×1 (poz. 14)
-
-#### Zamierający z Zimna Niewolnik Kopalni
-
-*Wystąpienia: ×2 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                           |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                 |
-| HP                | 29 (+0,81 za poziom)                                                                                                                                              |
-| Szybkość          | 2–5                                                                                                                                                               |
-| Progi przełamania | 50%                                                                                                                                                               |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziobanie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Plucie Lodem
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Rozbicie Dzioba
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         −1 |      2 |    1 |
-
-**Pasywki:**
-
-- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-#### Dygotający Niewolnik Kopalni
-
-*Wystąpienia: ×1 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                           |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                 |
-| HP                | 29 (+0,81 za poziom)                                                                                                                                              |
-| Szybkość          | 2–5                                                                                                                                                               |
-| Progi przełamania | 50%                                                                                                                                                               |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziobanie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Plucie Lodem
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Rozbicie Dzioba
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         −1 |      2 |    1 |
-
-**Pasywki:**
-
-- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-### Spotkanie 27
-
-- **Fala 1:** Zamierający z Zimna Niewolnik Kopalni ×1 (poz. 14); Dygotający Niewolnik Kopalni ×2 (poz. 14)
-
-#### Zamierający z Zimna Niewolnik Kopalni
-
-*Wystąpienia: ×1 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                           |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                 |
-| HP                | 29 (+0,81 za poziom)                                                                                                                                              |
-| Szybkość          | 2–5                                                                                                                                                               |
-| Progi przełamania | 50%                                                                                                                                                               |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziobanie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Plucie Lodem
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Rozbicie Dzioba
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         −1 |      2 |    1 |
-
-**Pasywki:**
-
-- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-#### Dygotający Niewolnik Kopalni
-
-*Wystąpienia: ×2 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                           |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                 |
-| HP                | 29 (+0,81 za poziom)                                                                                                                                              |
-| Szybkość          | 2–5                                                                                                                                                               |
-| Progi przełamania | 50%                                                                                                                                                               |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziobanie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Plucie Lodem
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Rozbicie Dzioba
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         −1 |      2 |    1 |
-
-**Pasywki:**
-
-- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-### Spotkanie 28
-
-- **Fala 1:** Sąsiad Zbudzony ze Snu ×2 (poz. 15); Sąsiad Powstały Ponownie ×1 (poz. 15)
-- **Fala 2:** Sąsiad Zbudzony ze Snu ×2 (poz. 15); Sąsiad Powstały Ponownie ×2 (poz. 15)
-- **Fala 3:** Sąsiad Zbudzony ze Snu ×2 (poz. 15); Sąsiad Powstały Ponownie ×1 (poz. 15); Zamierający z Zimna Niewolnik Kopalni ×2 (poz. 15)
-- **Fala 4:** Zamierający z Zimna Niewolnik Kopalni ×2 (poz. 15); Dygotający Niewolnik Kopalni ×3 (poz. 15)
-
-#### Sąsiad Zbudzony ze Snu
-
-*Wystąpienia: ×6 (poz. 15).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                        |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                              |
-| HP                | 29 (+0,81 za poziom)                                                                                                                                           |
-| Szybkość          | 1–4                                                                                                                                                            |
-| Progi przełamania | 50%                                                                                                                                                            |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Pycha ×1,5 (Słaba); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Klucie Dziobem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Cięcie Klapsm
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +2 |      2 |    1 |
-
-##### Umiejętność: Kopniak
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |         11 |         −9 |      1 |    1 |
-
-**Pasywki:**
-
-- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-#### Sąsiad Powstały Ponownie
-
-*Wystąpienia: ×4 (poz. 15).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                        |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                              |
-| HP                | 29 (+0,81 za poziom)                                                                                                                                           |
-| Szybkość          | 1–4                                                                                                                                                            |
-| Progi przełamania | 50%                                                                                                                                                            |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Pycha ×1,5 (Słaba); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Klucie Dziobem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Cięcie Klapsm
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +2 |      2 |    1 |
-
-##### Umiejętność: Kopniak
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |         11 |         −9 |      1 |    1 |
-
-**Pasywki:**
-
-- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-#### Zamierający z Zimna Niewolnik Kopalni
-
-*Wystąpienia: ×4 (poz. 15).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                           |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                 |
-| HP                | 29 (+0,81 za poziom)                                                                                                                                              |
-| Szybkość          | 2–5                                                                                                                                                               |
-| Progi przełamania | 50%                                                                                                                                                               |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziobanie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Plucie Lodem
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Rozbicie Dzioba
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         −1 |      2 |    1 |
-
-**Pasywki:**
-
-- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-#### Dygotający Niewolnik Kopalni
-
-*Wystąpienia: ×3 (poz. 15).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                           |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                 |
-| HP                | 29 (+0,81 za poziom)                                                                                                                                              |
-| Szybkość          | 2–5                                                                                                                                                               |
-| Progi przełamania | 50%                                                                                                                                                               |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziobanie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Plucie Lodem
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Rozbicie Dzioba
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         −1 |      2 |    1 |
-
-**Pasywki:**
-
-- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
 
 ### Spotkanie 29
 
