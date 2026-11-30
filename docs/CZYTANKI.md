@@ -226,7 +226,11 @@ zbiera teksty spoza fabuły, kart Tożsamości i kart E.G.O:
 
 * `01_teksty_z_misji_PL` — teksty tutoriali bojowych pogrupowane po etapach
   (`Etap 0-1 · …` z tytułami z `StageNode`; źródła `TutorialRenewalDesc`
-  i `TutorialRenewalMainUIDesc` [fragment `tuto_10108`]), poradniki poza
+  i `TutorialRenewalMainUIDesc` [fragment `tuto_10108`]; kolejność z danych
+  gry, tytuły paneli `*_title` pogrubione, okienka `*_popup_*`; loch 1-11
+  z podtytułami „Spotkanie N · Anomalia” wg skryptu walki
+  `stageScriptList: TutorialRenewal_1_11_<Skrypt>` w `battle-ab` — E-095),
+  poradniki poza
   misjami (Lochy Wydobywcze, lobby, Lustrzane Lochy, przegląd Tożsamości
   i E.G.O), wskazówki w walce (`BattleHint*`) i okna pop-up tutoriali
   (`TutorialPopUpDesc`);

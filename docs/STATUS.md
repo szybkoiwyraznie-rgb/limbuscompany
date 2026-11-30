@@ -1,6 +1,6 @@
 # Status
 
-Stan na **2026-11-30** (E-094).
+Stan na **2026-11-30** (E-095).
 
 ## Gdzie jesteśmy
 
@@ -8,7 +8,7 @@ Stan na **2026-11-30** (E-094).
   SHA-256 `51d354e1…811b`, build Steam **`26917622`**): `2 422` pliki JSON,
   **`114 975 / 193 309` = `59,48%`** liści po polsku, fallback EN dla reszty,
   0 znaczników diagnostycznych. Zbudowana z repozytorium (`build_lang.py`).
-- **Czytanki PL v21:** `LCB_Czytanki_PL_2026-11-30_v21.zip` — 112 plików MD w
+- **Czytanki PL v22:** `LCB_Czytanki_PL_2026-11-30_v22.zip` — 112 plików MD w
   6 seriach (fabuła, plik ID, E.G.O, META, Historie Grzeszników, deploymenty),
   jedno polecenie `build_czytanki.py`. W Gicie także fabuła i plik ID EN/KR.
 - **Magazyn przekładów (`tlumaczenie/`):** `1 552` pliki, **`11 934` wpisy
@@ -59,7 +59,7 @@ Stan na **2026-11-30** (E-094).
 - **Pakiety dla Tłumacza na Dysku:** bazowy `plik_dla_tlumacza_v2.zip`
   (`26652290`, E-008) i przyrostowy
   `pakiet_przyrostowy_26652290_do_26917622.zip` (E-013).
-- **Repozytorium:** decyzje `D-01`…`D-13` (otwarta `O-08`), 99/99 testów,
+- **Repozytorium:** decyzje `D-01`…`D-13` (otwarta `O-08`), 100/100 testów,
   CI Ubuntu + Windows × Python 3.11/3.12 (kontrola indeksu, testy, zgodność
   magazynu z rejestrem). Jedyna lista narzędzi: [WORKFLOW.md](WORKFLOW.md).
 
@@ -70,7 +70,8 @@ Stan na **2026-11-30** (E-094).
      nadmiarowego „ — E-094; wobec v31 także 1 199
      nazw i opisów przeciwników i umiejętności po polsku — E-092, 1 937
      tekstów AI z formami Tłumacza i bez przecieków etykiet — E-093) i
-     przeczytać Czytanki v21;
+     przeczytać Czytanki v22 (nowość: tutoriale lochu 1-11 w „Tekstach z
+     misji” — E-095);
    - przekazywać kolejne zwrotki Tłumacza (`LC_PL5`…);
    - gdy zechce — zdecydować `O-08` (kwestie Tożsamości po Canto V).
 2. **Agenci:** po każdej zwrotce Tłumacza: `zwrotki/tlumacz/LC_PLn/` → wpis w

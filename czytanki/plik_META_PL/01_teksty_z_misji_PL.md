@@ -34,6 +34,8 @@ Spróbujemy jeszcze raz?
 
 Połącz umiejętności na panelu dowodzenia po kolei od lewej do prawej, aby wydać rozkaz.
 
+**Panel dowodzenia**
+
 Panel dowodzenia służy do kierowania walką.  
   
 Chwyć lewą zębatkę, przeprowadź łańcuch przez kolejne umiejętności aż do prawej zębatki, aby rozpocząć starcie.
@@ -52,6 +54,8 @@ Wybierz i połącz jedną z umiejętności
 w pierwszej kolumnie panelu dowodzenia.
 
 Wybrana przez Kierownika umiejętność zostaje umieszczona w slocie umiejętności.
+
+**Sloty umiejętności**
 
 Wybrane umiejętności pojawiają się w slotach umiejętności nad głowami Grzeszników.  
   
@@ -87,6 +91,12 @@ Tutaj wyświetlana jest liczba Monet umiejętności.
 Oznacza ona liczbę szans w „Starciu” oraz liczbę zadawanych ciosów.
 
 Obie postacie rzucają Monetami i za każdy wyrzucony awers dodają do Mocy Bazowej wartość Mocy Monety.
+
+**Obliczanie Mocy Końcowej**
+
+Dodanie do Mocy Bazowej wartości Mocy Monety za każdą Monetę z awersem wyznacza Moc Końcową.  
+  
+Monety z awersem świecą jasno, a Monety z rewersem są przyciemnione.
 
 Tutaj widnieje końcowa wyliczona Moc umiejętności.  
   
@@ -147,6 +157,8 @@ W ten sam sposób możesz sprawdzić także informacje o wrogach.
 Każda postać ma określone odporności.  
 Tutaj sprawdzisz, na jakie ataki jest podatna.
 
+**Typy ataków i grzechy**
+
 Umiejętności dzielą się na 3 typy ataków oraz 7 grzechów.  
 Zadawane obrażenia zależą od odporności celu na te kategorie.
 
@@ -159,6 +171,8 @@ Z każdą kolejną turą począwszy od sojuszników z najniższym numerem rozsta
 Te przyciski powierzają Grzesznikom automatyczny dobór umiejętności.
 
 Pozostawienie decyzji osądowi Grzeszników bez rozkazów Kierownika może jednak skutkować nieoptymalną walką — wybór należy do ciebie.
+
+**Prognoza Starcia**
 
 Szansa wygrania Starcia daną umiejętnością w bieżącej sytuacji obliczana jest automatycznie i wyświetlana w tych dwóch miejscach.  
   
@@ -178,10 +192,16 @@ Utwórz „Rezonans Absolutny”.
 
 Aktywacja „Rezonansu” oraz „Rezonansu Absolutnego” zapewnia korzystne efekty, takie jak niewielki wzrost Mocy objętych nim umiejętności.
 
+**Rezonans**
+
 Użycie w jednej turze co najmniej 2 umiejętności tego samego grzechu wywołuje „Rezonans”.
+
+**Rezonans Absolutny**
 
 Połączenie w jednej turze co najmniej 3 sąsiadujących umiejętności tego samego grzechu  
 wywołuje „Rezonans Absolutny”.
+
+**Efekty Rezonansu**
 
 Umiejętności objęte „Rezonansem” zostają wzmocnione proporcjonalnie do liczby umiejętności w Rezonansie, przy czym umiejętności dalej po prawej zyskują silniejszą premię.  
   
@@ -223,6 +243,8 @@ Grzesznicy nieuczestniczący bezpośrednio w walce wspierają walczących poprze
   
 „Pasywki wsparcia” sprawdzisz w tym miejscu.
 
+**Pasywki wsparcia**
+
 Odpowiednio rozwinięci Grzesznicy niebiorący udziału w starciu wspierają sojuszników swoimi „pasywkami wsparcia”.  
 Podobnie jak zwykłe pasywki, aktywuje się je poprzez „Rezonans” lub „Posiadanie”.
 
@@ -241,11 +263,17 @@ Teraz dotknij portretu Faust, aby wygenerować umiejętność „Uniku”.
 
 Na koniec dotknij portretu Heathcliffa, aby wygenerować umiejętność „Kontry”.
 
+**Umiejętności obrony — Garda**
+
 „Garda” zapewnia Tarczę równą jej Mocy.  
 Przy otrzymywaniu obrażeń w pierwszej kolejności pochłania je Tarcza zamiast PŻ.
 
+**Umiejętności obrony — Unik**
+
 Jeśli Moc Końcowa „Uniku” jest równa lub wyższa od Mocy umiejętności wroga, całkowicie unika on ataku.  
 Test powtarzany jest dla każdej Monety ataku wroga; jeśli Moc Końcowa okaże się niższa od wroga, Unik nie zadziała.
+
+**Umiejętności obrony — Kontra**
 
 „Kontra” po otrzymaniu trafienia wyprowadza atak jednostronny w agresora.  
 Uwaga: jeśli postać ulegnie Przełamaniu od ciosu wroga, nie wykona Kontry.
@@ -265,9 +293,13 @@ Pamiętaj też, że Grzesznicy nie użyją „umiejętności obrony” bez bezpo
 
 *Miejsce: Gdzieś w Zaułkach Dystryktu 4*
 
+**Gęstość informacji na ekranie walki**
+
 W prawym górnym rogu ekranu walki znajduje się przycisk regulujący ilość wyświetlanych informacji.  
   
 Przyciski ustawiają odpowiednio minimalną / średnią / maksymalną ilość informacji.
+
+**MAX**
 
 Konfiguracja maksymalnej ilości informacji.  
   
@@ -277,11 +309,15 @@ Pokazuje więcej szczegółów niż ustawienia średnie i minimalne.
   
 Wyświetla także opisy słów kluczowych używanych w umiejętnościach.
 
+**MID**
+
 Konfiguracja średniej ilości informacji.  
   
 W odróżnieniu od ustawienia maksymalnego ukrywa opisy słów kluczowych w umiejętnościach.  
   
 Poza tym wyświetla te same informacje co ustawienie maksymalne.
+
+**MIN**
 
 Konfiguracja minimalnej ilości informacji.  
   
@@ -410,16 +446,153 @@ Przytrzymaj kartę E.G.O, aby przełączyć ją w stan „Przeciążenia E.G.O�
 
 Jeśli masz dość zasobów na Przeciążenie, nastąpi Stabilne Przeciążenie, a w przeciwnym razie — Niestabilne Przeciążenie.
 
+**Stabilne Przeciążenie**
+
 „Stabilne Przeciążenie” zużywa 1,5 raza więcej zasobów (w tym PP), lecz nie atakuje sojuszników.  
 Uważaj jednak: przy niskich PP nawet Przeciążenie może wpędzić w stan Korozji.
+
+**Niestabilne Przeciążenie**
 
 Gdy przy „Przeciążeniu E.G.O” brakuje zasobów,  
 uruchamiane jest „Niestabilne Przeciążenie”.  
 Tak jak przy Korozji nie odróżnia ono swoich od wrogów, a brakujące zasoby E.G.O spadają poniżej zera.
 
+### Etap 1-11 · Filia D-02
+
+*Miejsce: Dystrykt 4 - gdzieś w filii L Corp.*
+
+#### Spotkanie 1 · Peccatulum Obżarstwa
+
+*(skrypt `TutorialRenewal_1_11_Peccatulum`)*
+
+W Lochach napotkasz istoty zwane Anomaliami.
+
+Walki z Anomaliami przebiegają w innym trybie niż dotychczasowe starcia.
+
+Ten tryb walki nazywa się starciem skupionym — wyjaśnię teraz jego zasady.
+
+Każda Anomalia posiada jedną lub więcej części.
+
+Każdej części przypisywane są osobne sloty umiejętności oraz Szybkość.
+
+**Części Anomalii**
+
+Każda Anomalia składa się z co najmniej 1 części.  
+  
+Każda część ma własne sloty umiejętności, a jej Szybkość losowana jest co turę.
+
+W starciu skupionym musisz wybrać umiejętność sojusznika i bezpośrednio połączyć ją ze slotem umiejętności Anomalii.
+
+Wybierz umiejętność Grzesznika z pierwszej kolumny panelu dowodzenia.
+
+Połącz wybraną umiejętność sojusznika ze wskazanym slotem umiejętności wroga.
+
+Bezpośrednie łączenie umiejętności sojuszników ze slotami umiejętności wrogów to podstawa starcia skupionego.
+
+Jeśli chcesz oddalić kamerę, aby ogarnąć wzrokiem całe pole bitwy, naciśnij lewą zębatkę.
+
+Naciśnięcie lewej zębatki przy przybliżonym widoku  
+przywraca domyślną kamerę z początku walki.
+
+Aby rozpocząć fazę walki, musisz połączyć wszystkie umiejętności sojuszników z panelu dowodzenia.
+
+Połącz umiejętności wszystkich Grzeszników ze slotami wroga i wydaj rozkaz do walki.
+
+Starcie skupione przebiega w kolejności Szybkości.
+
+Szybkość każdej jednostki w bieżącej turze widnieje obok jej slotów umiejętności.
+
+Szybkość sojuszników sprawdzisz również na panelu dowodzenia.
+
+W starciu skupionym musisz w ten właśnie sposób  
+samodzielnie wskazywać cele ataków.
+
+Zobaczmy teraz, jak radzić sobie, gdy wrogowie skupiają ataki na jednym sojuszniku.  
+Sprawdź ten slot ataku.
+
+Jeśli sojusznik jest szybszy od wroga, może przekierować jego cel ataku na siebie i wywołać „Starcie”.
+
+Wskaż umiejętność szybszego Grzesznika przeciw temu wrogowi.
+
+Wskaż umiejętność szybszego Grzesznika przeciw temu wrogowi.
+
+Gdy sojusznik ma wyższą Szybkość od wroga, możesz w ten sposób korzystnie przekierowywać ataki.
+
+**Gdy Szybkość jest wyższa**
+
+Gdy sojusznik jest szybszy od wroga, może zmienić cel ataku wroga na siebie.  
+  
+Dochodzi wówczas do Starcia.
+
+Grzesznik będący pierwotnym celem może stoczyć z tym wrogiem Starcie niezależnie od Szybkości.
+
+Wyznacz umiejętności jeszcze raz.
+
+Wyznacz umiejętności jeszcze raz.
+
+**Gdy sojusznik jest celem umiejętności**
+
+Sojusznik będący celem ataku wroga może wejść w Starcie niezależnie od Szybkości.
+
+Gdy Szybkość jest równa lub niższa i nie można przejąć Starcia,  
+może dojść do ataku jednostronnego.
+
+**Gdy Szybkość jest równa lub niższa**
+
+Gdy sojusznik ma Szybkość równą lub niższą od wroga, nie może zmienić celu jego ataku.  
+Zamiast Starcia następuje wówczas atak jednostronny (niebieska strzałka).  
+  
+Atak jednostronny pomija Starcie i od razu wyprowadza uderzenie.
+
+Gdy kilka umiejętności celuje w ten sam slot, poza umiejętnością w Starciu pozostałe wykonują atak jednostronny.  
+Czasem warto przyjąć obrażenia i zamiast Starcia rozkazać zmasowany atak jednostronny  
+w jednego groźnego przeciwnika.
+
+#### Spotkanie 7 · Jabłko Hebanowej Królowej
+
+*(skrypt `TutorialRenewal_1_11_SnowWhite`)*
+
+Pojawiła się nowa Anomalia. Sprawdźmy jej wpis w Kompendium Anomalii.
+
+**Kompendium Anomalii**
+
+W Kompendium Anomalii zapisywane są informacje o Anomaliach.  
+Kompendium uzupełnia się stopniowo podczas walk z Anomalią.  
+  
+Wielokrotne spotkania i walki podnoszą Poziom Obserwacji, co nieznacznie zwiększa obrażenia zadawane danej Anomalii.
+
+W Lochach spotkasz też Anomalie posiadające wiele części.  
+Każda część może mieć inne odporności, umiejętności oraz pasywki.
+
+Ustalono, że słabym punktem tej Anomalii jest część Owocu.  
+Zaatakuj część Owocu.
+
+Część Anomalii została zniszczona. Sprawdźmy ponownie informacje w Kompendium.
+
+Część Owocu została zniszczona.
+
+Odporności fizyczne zniszczonej części zmieniają się na Podatność.  
+Uwaga: części oznaczonych jako Odcinane nie można atakować po zniszczeniu, dopóki się nie zregenerują.
+
+W miarę postępów walki odblokowują się informacje o pasywkach wroga.  
+Dla skutecznej walki wyrób sobie nawyk sprawdzania odkrytych informacji o wrogu.
+
+Kontynuuj tłumienie tej Anomalii.
+
+Czasem dochodzi do wydarzenia „Wyboru” wymagającego decyzji Kierownika.  
+Przebieg bitwy może się diametralnie zmienić zależnie od decyzji, więc wybieraj rozważnie.
+
+**Wydarzenia wyboru**
+
+Każda opcja wyboru wymaga określonego grzechu oraz progu wartości.  
+Grzesznik posiadający umiejętności premiowanego grzechu ma większą szansę powodzenia.  
+Wynik zależy od tego, czy test zakończy się sukcesem.
+
 ### Etap 2-12 · Porywający taniec
 
 *Miejsce: Kasyno - poziom 2*
+
+Zobaczmy teraz, jak poziom Tożsamości wpływa na walkę i umiejętności. Połącz jedną umiejętność.
 
 Każda umiejętność posiada Poziom Ataku oraz Poziom Obrony.
 
@@ -644,6 +817,10 @@ Przeciągnięcie umiejętności sojusznika o „wyższej Szybkości” na slot u
 
 ### tutorial_dungeon_entry
 
+Twoim celem jest dotarcie do ostatniej komnaty najniższego piętra i odzyskanie Złotej Gałęzi.  
+Loch składa się z wielu pięter pełnych wydarzeń oraz starć.  
+Ukończenie ostatniej komnaty piętra przenosi na kolejne piętro.
+
 Od każdej komnaty Lochu odchodzi jedna lub więcej ścieżek.  
 Kliknij dowolną komnatę połączoną z bieżącą, aby się do niej przemieścić.  
 Możesz swobodnie wracać po własnych śladach, więc bez obaw wybieraj kierunek eksploracji.
@@ -651,10 +828,6 @@ Możesz swobodnie wracać po własnych śladach, więc bez obaw wybieraj kierune
 Po walkach w Lochu PŻ ani PP Grzeszników nie odnawiają się samoczynnie.  
 Grzesznik z 0 PŻ nie może walczyć, więc uważnie śledź stan drużyny.  
 PŻ oraz PP odnowisz w punktach zapisu na piętrze.
-
-Twoim celem jest dotarcie do ostatniej komnaty najniższego piętra i odzyskanie Złotej Gałęzi.  
-Loch składa się z wielu pięter pełnych wydarzeń oraz starć.  
-Ukończenie ostatniej komnaty piętra przenosi na kolejne piętro.
 
 W razie porażki walka dobiega końca, a jeśli pozostali przy życiu inni Grzesznicy, możesz spróbować ponownie od początku starcia.
 
@@ -673,7 +846,14 @@ Na końcu każdego rozdziału czeka dawna placówka oddziału L Corp., którą m
 Wybierz Tożsamości Grzeszników, które wyruszą do Lochu.  
 Po wejściu nie będzie można zmienić składu, więc dokonaj wyboru rozważnie.
 
+Po zakończeniu układania składu naciśnij tutaj przycisk [Wejdź].
+
 ### Punkty zapisu
+
+W różnych miejscach Lochu znajdują się punkty zapisu.  
+Wejście do punktu zapisu w pełni odnawia PŻ i resetuje PP Grzeszników.  
+Gdy zginą wszyscy Grzesznicy, drużyna odrodzi się w ostatnim punkcie zapisu.  
+Pamiętaj jednak, że postępy poczynione za tym punktem zapisu zostaną zresetowane.
 
 W różnych miejscach Lochu znajdują się punkty zapisu.  
 Dotarcie do punktu zapisu w pełni odnawia PŻ i PP Grzeszników oraz zapisuje postęp.  
@@ -710,46 +890,46 @@ W zwykłych starciach przeciągnij łańcuch od lewej zębatki do prawej na pane
 
 ### ui_tutorial_2
 
-Dlatego zależnie od sytuacji na polu bitwy wskażę ci optymalną liczbę uczestników.  
-W tym starciu najlepiej sprawdzi się 5 Grzeszników.
-
-Doskonale.  
-Teraz wybierz po kolei pozostałych Grzeszników do walki.
-
 Można by wysłać do boju wszystkich Grzeszników naraz, lecz jednoczesne dowodzenie tak licznym oddziałem nie byłoby łatwym zadaniem.
 
-Naciśnij przycisk rozpoczęcia walki, aby wyruszyć do boju z wybranymi Grzesznikami.
-
-Najpierw wybierz Grzesznika Yi Sanga.
+Dlatego zależnie od sytuacji na polu bitwy wskażę ci optymalną liczbę uczestników.  
+W tym starciu najlepiej sprawdzi się 5 Grzeszników.
 
 Wybierz 5 Grzeszników do tej walki.  
 Kliknij dolną część karty Grzesznika, aby wystawić go do starcia.
 
-### ui_tutorial_3
+Najpierw wybierz Grzesznika Yi Sanga.
 
-Naciśnij przycisk rozpoczęcia walki.
+Doskonale.  
+Teraz wybierz po kolei pozostałych Grzeszników do walki.
+
+Naciśnij przycisk rozpoczęcia walki, aby wyruszyć do boju z wybranymi Grzesznikami.
+
+### ui_tutorial_3
 
 Skład z poprzedniego starcia zostaje zapamiętany, więc nie musisz za każdym razem wybierać Grzeszników od nowa.
 
-### ui_tutorial_4
+Naciśnij przycisk rozpoczęcia walki.
 
-Kliknij górną część karty Grzesznika, aby zmienić jego Tożsamość.
+### ui_tutorial_4
 
 Mephistopheles dysponuje funkcją zwaną Ekstrakcją.  
 Dzięki Ekstrakcji możesz zdobywać rozmaite Tożsamości oraz E.G.O.
 
 Naciśnij przycisk Ekstrakcji.
 
-Tutaj możesz wybrać jedną ze zdobytych w Ekstrakcji Tożsamości, aby wystawić ją do boju.  
-Wybierz nowo zdobytą Tożsamość Ishmael.
+Zdobyto nową Tożsamość.  
+Pozyskiwanie nowych Tożsamości i E.G.O przez Ekstrakcję wydatnie wzmocni naszą siłę bojową.
 
 Wróćmy teraz do walki.  
 Do starć przejdziesz za pomocą przycisku Jazdy.
 
+Kliknij górną część karty Grzesznika, aby zmienić jego Tożsamość.
+
 Wybierz Grzeszniczkę Ishmael.
 
-Zdobyto nową Tożsamość.  
-Pozyskiwanie nowych Tożsamości i E.G.O przez Ekstrakcję wydatnie wzmocni naszą siłę bojową.
+Tutaj możesz wybrać jedną ze zdobytych w Ekstrakcji Tożsamości, aby wystawić ją do boju.  
+Wybierz nowo zdobytą Tożsamość Ishmael.
 
 Świetna robota. Dobieranie Tożsamości dopasowanych do specyfiki starcia to najkrótsza droga do zwycięstwa.  
 Naciśnij teraz przycisk rozpoczęcia walki.

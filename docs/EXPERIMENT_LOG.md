@@ -1947,3 +1947,36 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Wydanie:** patch v33 (`7 691 492` B, SHA-256 `51d354e1…811b`;
   `114 975 / 193 309` liści, bez zmian). Czytanki bez zmian (v21, ten sam
   SHA-256 — komentatorów w nich nie ma).
+
+## E-095 · 2026-11-30 · Tutoriale lochu 1-11 w Czytance „Teksty z misji” — Czytanki v22
+
+- **Zgłoszenie właściciela:** w pierwszym lochu gra pokazuje teksty
+  tutoriala, których brakuje w `czytanki/plik_META_PL/01_teksty_z_misji_PL.md`,
+  np. „Pojawiła się nowa Anomalia. Sprawdźmy jej wpis w Kompendium
+  Anomalii.”, „W Kompendium Anomalii zapisywane są informacje…” oraz wcześniejsze
+  teksty o walkach z Anomaliami.
+- **Przyczyna:** `tools/build_meta.py` brał z `TutorialRenewalDesc` tylko id
+  `tuto_CC_SS_NN_NN`. Pominął w ten sposób 68 ze 198 wpisów (wszystkie miały
+  już przekład AI): 48 wpisów lochu 1-11 (42 teksty i 6 tytułów; grupy
+  `abbattle_01/02`, `snow_white_01–03`), 17 tytułów paneli `*_title` w
+  innych etapach, okienko
+  `tuto_00_02_03_05_popup_*` (Obliczanie Mocy Końcowej) i
+  `tuto_02_12_01_01_start`. W `TutorialPopUpDesc` brakowało 2 wpisów
+  (`tutorial_dungeon_formation_start_button`, `tutorial_dungeon_saveroom`).
+- **Indeks:** StaticData `battle-ab/abbattle1-1.json` wiąże tutoriale ze
+  spotkaniami w lochu przez `stageScriptList`. `TutorialRenewal_1_11_Peccatulum`
+  należy do walki `100101` (Spotkanie 1 · Peccatulum Obżarstwa), a
+  `TutorialRenewal_1_11_SnowWhite` do walki `100107` (Spotkanie 7 · Jabłko
+  Hebanowej Królowej). Numeracja jest taka sama jak w serii deploymentów.
+- **Zmiana:** `build_meta.py` przyjmuje każde id `tuto_CC_SS_…` w kolejności
+  z danych gry. Tytuły paneli są pogrubione przed swoim tekstem, a grupy
+  lochu mają podtytuły `#### Spotkanie N · <Anomalia>` z nazwą skryptu
+  (`TUTORIAL_GROUP_SCRIPT`). Okna pop-up idą w kolejności z gry (dawniej
+  alfabetycznie po treści). Wpisy bez sufiksu liczbowego trafiają do swojej
+  grupy, a powtórzenia są pomijane. Test
+  `tests/test_build_meta.py` (+1, razem 100).
+- **Wynik:** `01_teksty_z_misji_PL.md` ma 322 wpisy (dawniej 252), w tym nową
+  sekcję „Etap 1-11 · Filia D-02”. Przekład się nie zmienił, więc patch
+  zostaje w wersji v33. Czytanki v22: 112 MD, `3 049 125` B, SHA-256 `4bf81ea7…4921`.
+- **Poza zakresem (bez zmian):** `TutorialMainUIText`, `TutorialMirrorDungeon`,
+  starsze `TutorialDesc*`, `TutorialNewUpperSkillInfoUI`.

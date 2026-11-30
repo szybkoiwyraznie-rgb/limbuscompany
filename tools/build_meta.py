@@ -3,7 +3,11 @@
 Czytanka groups (fabula / plik ID / plik E.G.O):
 
 * in-mission tutorial texts (``TutorialRenewalDesc`` grouped by the stage that
-  shows them, ``TutorialRenewalMainUIDesc`` stage ``10108`` → Etap 1-8);
+  shows them, in game-data order, with panel titles ``*_title`` / pop-ups
+  ``*_popup_*``; named groups of the Dungeon 1-11 — ``abbattle``,
+  ``snow_white`` — get sub-headings from the battle that runs their script
+  ``stageScriptList: TutorialRenewal_1_11_<Script>`` in ``battle-ab``;
+  ``TutorialRenewalMainUIDesc`` stage ``10108`` → Etap 1-8);
 * UI tutorials shown outside missions (EXP dungeons, lobby, Mirror Dungeon,
   Identity/E.G.O info tour);
 * in-battle hints (``BattleHint``, ``BattleHint_NormalBattle``,
@@ -29,7 +33,7 @@ import sys
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from tools.lcb_text import Texts, stage_label, to_markdown
+from tools.lcb_text import Texts, one_line, stage_label, to_markdown
 from tools.localize import Snapshot
 from tools.md_table_align import align_markdown_tables
 from tools.static_data import StaticData
@@ -44,7 +48,11 @@ TOUR_NAMES = {
     "tuto_mirror_dungeon": "Lochy Lustra",
     "tuto_personality_ego_info": "Tożsamości i E.G.O — przegląd informacji",
 }
-RENEWAL_ID = re.compile(r"^tuto_(\d+)_(\d+)_(\d+)_(\d+)$")
+RENEWAL_ID = re.compile(r"^tuto_(\d+)_(\d+)_(.+)$")
+RENEWAL_GROUP = re.compile(r"^([a-z][a-z_]*?)_\d+_\d+")
+# named tutorial group (id ``tuto_CC_SS_<group>_…``) → stage script suffix
+# (``TutorialRenewal_C_S_<suffix>`` in ``battle-ab`` ``stageScriptList``)
+TUTORIAL_GROUP_SCRIPT = {"abbattle": "Peccatulum", "snow_white": "SnowWhite"}
 MAINUI_STAGE_ID = re.compile(r"^tuto_(\d+)_(\d+)$")
 HINT_FILES = [
     ("BattleHint.json", "Ogólne"),
@@ -62,6 +70,8 @@ L = {
         "missions": "Teksty pokazywane w misjach",
         "place": "Miejsce",
         "ui_in_stage": "*(opisy interfejsu pokazywane w tym etapie)*",
+        "encounter": "Spotkanie {n}",
+        "group_script": "*(skrypt `{script}`)*",
         "tours": "Poradniki poza misjami",
         "hints": "Wskazówki w walce",
         "popups": "Okna pop-up tutoriali",
@@ -90,6 +100,8 @@ L = {
         "missions": "Texts shown during missions",
         "place": "Place",
         "ui_in_stage": "*(interface descriptions shown in this stage)*",
+        "encounter": "Encounter {n}",
+        "group_script": "*(script `{script}`)*",
         "tours": "Tutorials outside missions",
         "hints": "In-battle hints",
         "popups": "Tutorial pop-up windows",
@@ -153,7 +165,10 @@ def _rows(texts: Texts, name: str) -> list[dict]:
 
 
 def _mission_groups(texts: Texts) -> dict[int, dict[str, list[tuple[str, str]]]]:
-    """Stage node → ``{"stage": [(id, content)], "ui": [(id, content)]}``."""
+    """Stage node → ``{"stage": [(rest, content)], "ui": [(id, content)]}``.
+
+    ``stage`` keeps game-data order (a panel title ``…_title`` precedes its
+    text); ``rest`` is the id after ``tuto_CC_SS_``."""
     nodes: dict[int, dict[str, list[tuple[str, str]]]] = {}
     for row in _rows(texts, "TutorialRenewalDesc.json"):
         match = RENEWAL_ID.match(str(row.get("id", "")))
@@ -162,7 +177,7 @@ def _mission_groups(texts: Texts) -> dict[int, dict[str, list[tuple[str, str]]]]
         chapter, stage = int(match.group(1)), int(match.group(2))
         node = 10000 + chapter * 100 + stage
         nodes.setdefault(node, {"stage": [], "ui": []})["stage"].append(
-            (str(row.get("id")), to_markdown(row.get("content"), texts.keywords)))
+            (match.group(3), to_markdown(row.get("content"), texts.keywords)))
     for row in _rows(texts, "TutorialRenewalMainUIDesc.json"):
         match = MAINUI_STAGE_ID.match(str(row.get("id", "")))
         if not match:
@@ -175,7 +190,42 @@ def _mission_groups(texts: Texts) -> dict[int, dict[str, list[tuple[str, str]]]]
     return nodes
 
 
-def build_mission_file(texts: Texts, lang: str) -> tuple[str, int]:
+def _tutorial_encounters(texts: Texts, static: StaticData | None) -> dict[tuple[int, int, str], tuple[int, str]]:
+    """``(chapter, stage, script suffix)`` → ``(encounter no., enemy names)`` for
+    battles in ``battle-ab`` whose ``stageScriptList`` runs
+    ``TutorialRenewal_C_S_<suffix>`` (the index tying tutorial groups to the
+    Dungeon encounter that shows them; numbering as in the deployment series)."""
+    if static is None:
+        try:
+            static = StaticData(ROOT / "index" / "static-data")
+        except FileNotFoundError:
+            return {}
+    from tools.build_deployments import _enemy_text_maps, _rows_file, _unit2nameid, _unit_name
+
+    enemies_loc = _enemy_text_maps(texts)[0]
+    unit2nameid = _unit2nameid(static)
+    out: dict[tuple[int, int, str], tuple[int, str]] = {}
+    for path in static.files("battle-ab"):
+        for row in _rows_file(static, f"battle-ab/{path.name}"):
+            scripts = row.get("stageScriptList") or []
+            if isinstance(scripts, str):
+                scripts = [scripts]
+            for script in scripts:
+                match = re.fullmatch(r"TutorialRenewal_(\d+)_(\d+)_(\w+)", str(script))
+                if not match or row.get("id") is None:
+                    continue
+                names: list[str] = []
+                for wave in (row.get("waveList") or [])[:1]:
+                    for unit in wave.get("unitList", []) or []:
+                        name = _unit_name(enemies_loc, unit2nameid, int(unit.get("unitID", 0) or 0))
+                        if name not in names:
+                            names.append(name)
+                key = (int(match.group(1)), int(match.group(2)), match.group(3))
+                out[key] = (int(row["id"]) % 100, ", ".join(names))
+    return out
+
+
+def build_mission_file(texts: Texts, lang: str, static: StaticData | None = None) -> tuple[str, int]:
     lbl = _t(texts, lang)
     out = [
         f"# {GAME} — Teksty z misji (tutorial bojowy)",
@@ -192,6 +242,7 @@ def build_mission_file(texts: Texts, lang: str) -> tuple[str, int]:
     ]
     stages = texts.by_id("StageNode")
     groups = _mission_groups(texts)
+    encounters: dict | None = None
     for node in sorted(groups):
         data = groups[node]
         stage = stages.get(str(node), {})
@@ -203,8 +254,28 @@ def build_mission_file(texts: Texts, lang: str) -> tuple[str, int]:
         place = to_markdown(stage.get("place"))
         if place:
             out += [f"*{lbl['place']}: {place}*", ""]
-        for _, content in sorted(data["stage"]):
-            if content:
+        current_group = None
+        for rest, content in data["stage"]:
+            group = RENEWAL_GROUP.match(rest)
+            group_name = group.group(1) if group else None
+            if group_name != current_group:
+                current_group = group_name
+                script = TUTORIAL_GROUP_SCRIPT.get(group_name or "")
+                if script:
+                    if encounters is None:
+                        encounters = _tutorial_encounters(texts, static)
+                    chapter, number = (node // 100) % 100, node % 100
+                    enc = encounters.get((chapter, number, script))
+                    sub = lbl["encounter"].format(n=enc[0]) if enc else script
+                    if enc and enc[1]:
+                        sub += f" · {enc[1]}"
+                    out += [f"#### {sub}", "",
+                            lbl["group_script"].format(script=f"TutorialRenewal_{chapter}_{number}_{script}"), ""]
+            if not content:
+                continue
+            if rest.endswith("_title"):
+                out += [f"**{one_line(content)}**", ""]
+            else:
                 out += [_para(content), ""]
         if data["ui"]:
             out += [lbl["ui_in_stage"], ""]
@@ -237,23 +308,32 @@ def build_mission_file(texts: Texts, lang: str) -> tuple[str, int]:
             if content:
                 out += [_para(content), ""]
     popups: dict[str, dict[str, list[str]]] = {}
-    for row in _rows(texts, "TutorialPopUpDesc.json"):
+    popup_rows = _rows(texts, "TutorialPopUpDesc.json")
+    stems = {m.group(1) for m in (re.match(r"^(.*?)_(title|\d+)$", str(r.get("id", ""))) for r in popup_rows) if m}
+    for row in popup_rows:
         key = str(row.get("id", ""))
         match = re.match(r"^(.*?)_(title|\d+)$", key)
-        if not match:
-            continue
+        if match:
+            stem, kind = match.group(1), match.group(2)
+        else:
+            # e.g. ``tutorial_dungeon_formation_start_button`` → longest known stem;
+            # ``tutorial_dungeon_saveroom`` (= ``…_saveroom_1``) → its own stem
+            prefixes = [st for st in stems if key == st or key.startswith(st + "_")]
+            stem, kind = (max(prefixes, key=len) if prefixes else key), "item"
         content = to_markdown(row.get("content"), texts.keywords)
         if not content:
             continue
-        popups.setdefault(match.group(1), {"title": [], "items": []})
-        popups[match.group(1)]["title" if match.group(2) == "title" else "items"].append(content)
+        group = popups.setdefault(stem, {"title": [], "items": []})
+        bucket = group["title" if kind == "title" else "items"]
+        if content not in bucket:
+            bucket.append(content)
     if popups:
         out += [f"## {lbl['popups']}", ""]
         for stem in sorted(popups):
             group = popups[stem]
             title = group["title"][0] if group["title"] else stem
             out += [f"### {title}", ""]
-            for item in sorted(group["items"]):
+            for item in group["items"]:
                 out += [_para(item), ""]
     count = (sum(len(g["stage"]) + len(g["ui"]) for g in groups.values())
              + sum(len(v) for v in tours.values())
