@@ -50,7 +50,7 @@
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50% / 20%                                                      |
 | Grzech wyróżniony         | Lenistwo                                                       |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Przynależność             | Limbus Company, LCB                                            |
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -154,7 +154,7 @@ Na początku walki przy HP poniżej 50% zyskuje 1 Ochrony
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Liu                                                            |
+| Przynależność             | Stowarzyszenie Liu                                             |
 | Słowa kluczowe            | Podpalenie                                                     |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -268,7 +268,7 @@ Przy trafieniu nakłada 1 Podpalenia na losowego wroga. (maks. 4 razy)
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Zazdrość                                                       |
-| Przynależność             | W_Corp                                                         |
+| Przynależność             | Korp. W                                                        |
 | Słowa kluczowe            | Ładowanie, Rozdarcie                                           |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -397,7 +397,7 @@ po przegranej w Starciu, zyskuje +1 Licznik Ładowania. (do 6 razy, liczone niez
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                          |
+| Przynależność             | Korp. N, Fanatyk Korp. N                                       |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20230309                                                       |
 
@@ -514,7 +514,7 @@ Na początku walki przy HP poniżej 50% usuwa 1 negatywny efekt i zyskuje 1 Fana
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | Trouble_Shooter                                                |
+| Przynależność             | Warsztat Różanego Klucza                                       |
 | Słowa kluczowe            | Wstrząs, Ładowanie                                             |
 | Data aktualizacji         | 20230601                                                       |
 
@@ -639,7 +639,7 @@ Gdy wydobywa się z Przełamania, odzyskuje 5% Maks. HP.
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 40%                                                            |
 | Grzech wyróżniony         | Zazdrość                                                       |
-| Przynależność             | R_Corp                                                         |
+| Przynależność             | Korp. R                                                        |
 | Słowa kluczowe            | Ładowanie, Krwawienie                                          |
 | Data aktualizacji         | 20230713                                                       |
 
@@ -778,7 +778,7 @@ Na koniec tury 1 Sojusznik z najwyższym Licznikiem Ładowania zyskuje Maks. Szy
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55% / 20%                                                      |
 | Grzech wyróżniony         | Zazdrość                                                       |
-| Przynależność             | Middle_Finger                                                  |
+| Przynależność             | Środkowy                                                       |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20231123                                                       |
 
@@ -911,7 +911,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 80% / 20%                                                      |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Blade_Lineage                                                  |
+| Przynależność             | Ród Ostrza                                                     |
 | Słowa kluczowe            | Oddech                                                         |
 | Data aktualizacji         | 20240222                                                       |
 
@@ -1146,7 +1146,7 @@ Na początku walki 1 Sojusznik z największą liczbą [Oddech] zadaje +15% obra�
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Dead_Rabbits                                                   |
+| Przynależność             | Martwe Króliki                                                 |
 | Słowa kluczowe            | Rozdarcie                                                      |
 | Data aktualizacji         | 20240328                                                       |
 
@@ -1278,7 +1278,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z 3+ [Rozdarcie], nakład
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Dieci                                                          |
+| Przynależność             | Stowarzyszenie Dieci                                           |
 | Słowa kluczowe            | Zatonięcie                                                     |
 | Data aktualizacji         | 20240711                                                       |
 
@@ -1414,7 +1414,7 @@ Jeżeli ma [Zgłębiona Wiedza], wartość Tarczy mnoży się x 1.5
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Cinq                                                           |
+| Przynależność             | Stowarzyszenie Cinq                                            |
 | Słowa kluczowe            | Rozdarcie, Oddech                                              |
 | Data aktualizacji         | 20241010                                                       |
 
@@ -1586,7 +1586,7 @@ Najszybszy sojusznik przy wygranej Starciu zyskuje w następnej turze 1 [Pośpie
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65%                                                            |
 | Grzech wyróżniony         | Lenistwo                                                       |
-| Przynależność             | Thumb_Finger                                                   |
+| Przynależność             | Kciuk                                                          |
 | Słowa kluczowe            | Podpalenie, Wstrząs                                            |
 | Data aktualizacji         | 20250619                                                       |
 
@@ -1865,7 +1865,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością użyje Umiejętności zużywającej [
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65%                                                            |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | La_Mancha_Land                                                 |
+| Przynależność             | La Manchaland                                                  |
 | Słowa kluczowe            | Krwawienie, Rozdarcie                                          |
 | Data aktualizacji         | 20251030                                                       |
 
@@ -2154,7 +2154,7 @@ W tej turze [Krwawa Uczta] tworzy się x 1.5 (2 razy na spotkanie; zaokrąglone 
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | L_Corp                                                         |
+| Przynależność             | Korp. L                                                        |
 | Słowa kluczowe            | Podpalenie, Krwawienie                                         |
 | Data aktualizacji         | 20260305                                                       |
 
@@ -2409,7 +2409,7 @@ Stosuje poniższe efekty w tej turze (maks. 2 razy na spotkanie)
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40%                                                      |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | Ring_Finger, Ring_Finger_Fauvism                               |
+| Przynależność             | Serdeczny, Szkoła Fowizmu                                      |
 | Słowa kluczowe            | Krwawienie, Zatonięcie                                         |
 | Data aktualizacji         | 20260416                                                       |
 

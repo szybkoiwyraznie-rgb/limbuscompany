@@ -978,12 +978,22 @@ def _render_skills(out: list[str], renderer: Renderer, ids_numbers: list[dict],
         out += [f"{heading} Umiejętności", "", "*Brak danych o umiejętnościach.*", ""]
 
 
+# robocze notatki KR w danych gry przy pasywkach, których gra nie pokazuje:
+# „나오면 안되는 텍스트 (번역 x)” (tekst, który nie powinien się pojawić — nie
+# tłumaczyć), „(미사용 패시브)” (nieużywana pasywka) — pomijane (E-101)
+DEV_NOTE = re.compile(r"나오면 안되는|미사용|번역 x")
+
+
 def _render_passives(out: list[str], renderer: Renderer, passive_ids: list,
                      passives_loc: dict[int, dict]) -> None:
     lines = []
+    hidden = 0
     for pid in passive_ids or []:
         row = passives_loc.get(int(pid))
         if not row:
+            continue
+        if DEV_NOTE.search(f"{row.get('name') or ''} {row.get('desc') or ''}"):
+            hidden += 1
             continue
         name = one_line(to_markdown(row.get("name")))
         desc = renderer.kw(row.get("desc"))
@@ -992,7 +1002,7 @@ def _render_passives(out: list[str], renderer: Renderer, passive_ids: list,
         out += ["**Pasywki:**", ""]
         out += lines
         out.append("")
-    elif passive_ids:
+    elif passive_ids and len(passive_ids) > hidden:
         out += ["**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*", ""]
 
 

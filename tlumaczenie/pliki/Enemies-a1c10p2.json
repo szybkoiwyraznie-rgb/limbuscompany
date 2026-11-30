@@ -30,6 +30,12 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
       "origin": "ai"
     },
+    "dataList[id=1501].desc": {
+      "pl": "Boss 4. piętra",
+      "kr_sha256": "6ef5ecbdfecdba833e5fe4a84146c0ebb2ef62cd98dea1757e81fb9fbdd72fb3",
+      "en_sha256": "6ef5ecbdfecdba833e5fe4a84146c0ebb2ef62cd98dea1757e81fb9fbdd72fb3",
+      "origin": "ai"
+    },
     "dataList[id=1501].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
@@ -42,10 +48,22 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
       "origin": "ai"
     },
+    "dataList[id=1502].desc": {
+      "pl": "Boss 4. piętra",
+      "kr_sha256": "6ef5ecbdfecdba833e5fe4a84146c0ebb2ef62cd98dea1757e81fb9fbdd72fb3",
+      "en_sha256": "6ef5ecbdfecdba833e5fe4a84146c0ebb2ef62cd98dea1757e81fb9fbdd72fb3",
+      "origin": "ai"
+    },
     "dataList[id=1502].name": {
       "pl": "Ten, Który Wyłonił się z Ziemi",
       "kr_sha256": "82d25188cf52a9d5280eabb75318f3903e003d7e0cdfa045fc6f3cd8664e1bdd",
       "en_sha256": "01e4b2d2089294cfafea40b48c1f35993e3bbaca3927061237909d5785060ba7",
+      "origin": "ai"
+    },
+    "dataList[id=150301].desc": {
+      "pl": "Część potwora Czarnej Nici",
+      "kr_sha256": "ad76247132476df3712d0f94d3ea1a4a04d1bdf489928fffaffa14defad67cff",
+      "en_sha256": "ad76247132476df3712d0f94d3ea1a4a04d1bdf489928fffaffa14defad67cff",
       "origin": "ai"
     },
     "dataList[id=150301].name": {
@@ -54,16 +72,34 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
       "origin": "ai"
     },
+    "dataList[id=150302].desc": {
+      "pl": "Część potwora Czarnej Nici",
+      "kr_sha256": "ad76247132476df3712d0f94d3ea1a4a04d1bdf489928fffaffa14defad67cff",
+      "en_sha256": "ad76247132476df3712d0f94d3ea1a4a04d1bdf489928fffaffa14defad67cff",
+      "origin": "ai"
+    },
     "dataList[id=150302].name": {
       "pl": "Lewe Ramie",
       "kr_sha256": "a6fdeb0f44714c5ce972713abba097e6413dce7a8e295e68ca3cab9f894b5065",
       "en_sha256": "d78b75f4f1e8812f57cd420f8850e3a4a586f555a420408329d7ab954e4dcd25",
       "origin": "ai"
     },
+    "dataList[id=150303].desc": {
+      "pl": "Część potwora Czarnej Nici",
+      "kr_sha256": "ad76247132476df3712d0f94d3ea1a4a04d1bdf489928fffaffa14defad67cff",
+      "en_sha256": "ad76247132476df3712d0f94d3ea1a4a04d1bdf489928fffaffa14defad67cff",
+      "origin": "ai"
+    },
     "dataList[id=150303].name": {
       "pl": "Prawe Ramie",
       "kr_sha256": "8116b8da30fa2cc1bec1c2fb72e2cd67a48e5185f45d5e10a59891ef2a68072d",
       "en_sha256": "8cb8d6a5b7c972ad8557416121363052a28150337f83df29b535c11661098520",
+      "origin": "ai"
+    },
+    "dataList[id=1503].desc": {
+      "pl": "Boss piętra B3",
+      "kr_sha256": "9abd3273c0bb8f28afbf852fbf8fff4a094c9a56ee283a81b34978f349cb2c38",
+      "en_sha256": "9abd3273c0bb8f28afbf852fbf8fff4a094c9a56ee283a81b34978f349cb2c38",
       "origin": "ai"
     },
     "dataList[id=1503].name": {
@@ -112,6 +148,12 @@
       "pl": "Korpus",
       "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
+      "origin": "ai"
+    },
+    "dataList[id=1519].desc": {
+      "pl": "Boss piętra B2",
+      "kr_sha256": "f423473be5d1e2f297a5522ae774ac546dcbe807e0d59ccbb4ea7a978972f291",
+      "en_sha256": "f423473be5d1e2f297a5522ae774ac546dcbe807e0d59ccbb4ea7a978972f291",
       "origin": "ai"
     },
     "dataList[id=1519].name": {

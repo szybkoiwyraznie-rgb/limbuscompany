@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=2041].desc": {
-      "pl": "Gdy sojusznik z Umiejętnością ataku (poza Umiejętnościami E.G.O) nakładającą Moc [Vibration], Licznik [Vibration] lub 'Szczególny Wstrząs' wygrywa starcie z wrogiem, nakłada 2 Moc [Vibration] i +2 Licznika [Vibration] (2 razy na turę).\n\nTożsamości Yurodivy: efekt jest wzmocniony i nakładają 3 Moc [Vibration] i +3 Licznika [Vibration] (3 razy na turę).\n\nGdy ta Tożsamość prowadzi starcie z wrogiem o wyższym Poziomie Ataku, zyskuje Moc Starcia +2, a gdy atakuje po wygranej w starciu, zadaje +20% obrażeń.",
+      "pl": "Gdy sojusznik z Umiejętnością ataku (poza Umiejętnościami E.G.O) nakładającą Moc [Vibration], Licznik [Vibration] lub 'Szczególny Wstrząs' wygrywa starcie z wrogiem, nakłada 2 Moc [Vibration] i +2 Licznika [Vibration] (2 razy na turę).\n\nTożsamości Jurodiwych: efekt jest wzmocniony i nakładają 3 Moc [Vibration] i +3 Licznika [Vibration] (3 razy na turę).\n\nGdy ta Tożsamość prowadzi starcie z wrogiem o wyższym Poziomie Ataku, zyskuje Moc Starcia +2, a gdy atakuje po wygranej w starciu, zadaje +20% obrażeń.",
       "kr_sha256": "e2409e4ec3e3d5e0d0dc033a2389a35482f47d728e84c5455dbb2a4c5049cfd9",
       "en_sha256": "836e4e8a2b809aa183c030280e5baa8ba00d3c4fc67f7222ea850992508ca780",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=2045].desc": {
-      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Vibration], Liczniki [Vibration] lub Szczególny Wstrząs, Dar ten uruchamia się na całą walkę (poza Umiejętnościami E.G.O; z pominięciem jednostek zapasowych)\n\nUmiejętności 3 sojuszników nakładających Moc [Vibration], Liczniki [Vibration] lub Szczególny Wstrząs zyskują Moc Monet +2 i zadają +25% obrażeń.\n\nJeżeli Tożsamość należy do Jurodiwi, efekt jest wzmocniony: Umiejętność 3 zyskuje Moc Monet +2 i zadaje +(25 + suma Mocy [Vibration] i Liczników [Vibration] celu, maks. 100)% obrażeń.\n\nTożsamości Jurodiwi zwiększają na początku tury własne Liczniki [Vibration] o 3.",
+      "pl": "Na początku tury, jeżeli co najmniej 5 Tożsamości ma Umiejętności ataku nakładające Moc [Vibration], Liczniki [Vibration] lub Szczególny Wstrząs, Dar ten uruchamia się na całą walkę (poza Umiejętnościami E.G.O; z pominięciem jednostek zapasowych)\n\nUmiejętności 3 sojuszników nakładających Moc [Vibration], Liczniki [Vibration] lub Szczególny Wstrząs zyskują Moc Monet +2 i zadają +25% obrażeń.\n\nJeżeli Tożsamość należy do Jurodiwych, efekt jest wzmocniony: Umiejętność 3 zyskuje Moc Monet +2 i zadaje +(25 + suma Mocy [Vibration] i Liczników [Vibration] celu, maks. 100)% obrażeń.\n\nTożsamości Jurodiwych zwiększają na początku tury własne Liczniki [Vibration] o 3.",
       "kr_sha256": "b2bc3706e5bdc630ef76e01d8c8313cac38640588563c815c4b35be7601033ca",
       "en_sha256": "bc18d572f00c956ff58c4da6a345e36da8ba23fa5180994f20063da51cd8b812",
       "origin": "ai"

@@ -77,6 +77,9 @@ Liczby pochodzą z tabel `StaticData` (lustro OpenLethe, tylko lokalnie — D-06
 opisy z `Localize`. Kolejne ulepszenia nadpisują tylko zmienione pola, więc
 narzędzie składa je kumulatywnie i pokazuje tylko wiersze, w których coś się
 zmienia.
+„Przynależność” to nazwy z `UnitKeyword_<KOD>` (np. Jurodiwi, Stowarzyszenie
+Seven) zamiast surowych kodów `associationList`; kod bez wpisu `X_CORP` →
+„Korp. X” (E-101).
 
 ## Układ pliku E.G.O
 
@@ -302,7 +305,9 @@ powtarzają między etapami):
   Morale i Paniki, opis, umiejętności (grzech/typ/moc bazowa/moc
   monety/monety/cele per poziom; nazwy PL po E-022, także z
   `Skills_Tutorial`; „(bez nazwy)” gdy danych brak), pasywki wymieniane
-  tylko gdy istnieją (bez pustych sekcji); Anomalie z częściami
+  tylko gdy istnieją (bez pustych sekcji; E-101: bez pasywek z roboczymi
+  notatkami KR „나오면 안되는 텍스트 (번역 x)”/„(미사용 패시브)”, których gra nie
+  pokazuje); Anomalie z częściami
   (per część HP/odporności/opis/umiejętności);
 * punkty wyboru (E-096, E-099): pod opisem Anomalii sekcja „Punkty wyboru
   (wydarzenia wyboru)” — fabularne wydarzenia `AbEvents*`, **tylko

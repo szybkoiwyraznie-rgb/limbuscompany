@@ -57,7 +57,7 @@
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Przynależność             | Limbus Company, LCB                                            |
 | Słowa kluczowe            | Zatonięcie, Rozdarcie                                          |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -163,7 +163,7 @@ Na początku walki 1 Sojusznik z najniższą Poczytalnością odzyskuje 6 Poczyt
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Black_Cloud                                                    |
+| Przynależność             | Klan Kurokumo                                                  |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -271,7 +271,7 @@ Ostatnia moneta ostatniej Umiejętności w łańcuchu łączonej Winy nakłada 3
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Zazdrość                                                       |
-| Przynależność             | Kong_Kong                                                      |
+| Przynależność             | Gang Tingtang                                                  |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -388,7 +388,7 @@ Odzyskuje na początku następnej tury Poczytalność równą (Rezonans Obżarst
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 30%                                                      |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | Liu                                                            |
+| Przynależność             | Stowarzyszenie Liu                                             |
 | Słowa kluczowe            | Podpalenie                                                     |
 | Data aktualizacji         | 20230406                                                       |
 
@@ -496,7 +496,7 @@ Przy 30+ Poczytalności podstawowe Umiejętności ataku nakładają o 1 więcej 
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | K_Corp                                                         |
+| Przynależność             | Korp. K                                                        |
 | Słowa kluczowe            | Rozdarcie                                                      |
 | Data aktualizacji         | 20230629                                                       |
 
@@ -618,7 +618,7 @@ Na początku walki daje 2 Ampułki Korp. K 1 Sojusznikowi z najniższym procente
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 55% / 20%                                                      |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | W_Corp                                                         |
+| Przynależność             | Korp. W                                                        |
 | Słowa kluczowe            | Rozdarcie, Ładowanie                                           |
 | Data aktualizacji         | 20230824                                                       |
 
@@ -748,7 +748,7 @@ Sojusznik z najniższą Szybkością zyskuje 2 Pośpiechu w następnej turze, je
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Hook_Office                                                    |
+| Przynależność             | Biuro Haka                                                     |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20231026                                                       |
 
@@ -875,7 +875,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością pokonuje wroga z Krwawieniem, zyskuje
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 30%                                                      |
 | Grzech wyróżniony         | Lenistwo                                                       |
-| Przynależność             | Dieci                                                          |
+| Przynależność             | Stowarzyszenie Dieci                                           |
 | Słowa kluczowe            | Zatonięcie                                                     |
 | Data aktualizacji         | 20240125                                                       |
 
@@ -1004,7 +1004,7 @@ Gdy 1 Sojusznik z najniższą Poczytalnością Przełamuje albo pokonuje cel na 
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | Yurodivy                                                       |
+| Przynależność             | Jurodiwi                                                       |
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20240613                                                       |
 
@@ -1140,7 +1140,7 @@ Gdy Tożsamość przydzielona na 1. pozycji wywołuje [Wybuch Wstrząsu] efektam
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Fang_Hunt                                                      |
+| Przynależność             | Biuro Łowców Kłów                                              |
 | Słowa kluczowe            | Rozdarcie                                                      |
 | Data aktualizacji         | 20241017                                                       |
 
@@ -1278,7 +1278,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafia wroga z [Rozdarcie], nakłada 
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 30%                                                      |
 | Grzech wyróżniony         | Lenistwo                                                       |
-| Przynależność             | Full_Stop                                                      |
+| Przynależność             | Biuro Kropki                                                   |
 | Słowa kluczowe            | Oddech                                                         |
 | Data aktualizacji         | 20250109                                                       |
 
@@ -1576,7 +1576,7 @@ Tożsamość sojusznika z największą liczbą [Amunicja] zadaje +10% obrażeń 
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | R_Corp                                                         |
+| Przynależność             | Korp. R                                                        |
 | Słowa kluczowe            | Ładowanie, Zatonięcie                                          |
 | Data aktualizacji         | 20250430                                                       |
 
@@ -1758,7 +1758,7 @@ Gdy 1 Sojusznik z najwyższym [Ładowanie] użyje podstawowej Umiejętności ata
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | H_Corp, Family_Ga_Canceled                                     |
+| Przynależność             | Korp. H, Ród Jia                                               |
 | Słowa kluczowe            | Rozdarcie, Oddech                                              |
 | Data aktualizacji         | 20250814                                                       |
 
@@ -2034,7 +2034,7 @@ Tożsamość z najniższym procentem obecnego HP zadaje +(rodzaje Obrzędów Śm
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Ring_Finger_Physical, Ring_Finger, Spider_House                |
+| Przynależność             | Szkoła Korporyzmu, Serdeczny, Dom Pająków                      |
 | Słowa kluczowe            | Krwawienie, Ładowanie                                          |
 | Data aktualizacji         | 20260402                                                       |
 
@@ -2461,7 +2461,7 @@ Na koniec tury nakłada w następnej turze 2 [Spadek Poziomu Ataku] i zwiększa 
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 55% / 20%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | S_Corp                                                         |
+| Przynależność             | Korp. S                                                        |
 | Słowa kluczowe            | Krwawienie, Oddech                                             |
 | Data aktualizacji         | 20260611                                                       |
 
@@ -2660,7 +2660,7 @@ Gdy 1 Sojusznik przydzielony najwcześniej na pozycji atakuje wroga z [Spętanie
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | Cinq                                                           |
+| Przynależność             | Stowarzyszenie Cinq                                            |
 | Słowa kluczowe            | Oddech, Podpalenie                                             |
 | Data aktualizacji         | 20260820                                                       |
 
@@ -2879,7 +2879,7 @@ Gdy Sojusznik z najwyższą Szybkością wygrywa starcie z wrogiem mającym [Pod
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 45%                                                            |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | Le_Noir, Sisyphe                                               |
+| Przynależność             | Le Noir, Sisyphe                                               |
 | Słowa kluczowe            | Ładowanie, Wstrząs                                             |
 | Data aktualizacji         | 20261029                                                       |
 

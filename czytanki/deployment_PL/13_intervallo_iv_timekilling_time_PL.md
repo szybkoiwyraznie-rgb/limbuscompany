@@ -1350,7 +1350,7 @@ Nie mogą się ruszać, a nie da się ich fizycznie dotknąć.
 
 **Wydarzenie · Tajna kryjówka Jurodiwych** (sektor 7; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
 
-Tajna kryjówka Yurodiviye. Yurodivy z zapałem recytuje teksty, które przekazał im Święty.
+Tajna kryjówka Jurodiwych. Jurodiwy z zapałem recytuje teksty, które przekazał im Święty.
 
 „Staliśmy się niczym więcej niż trybikami w maszynie, która istnieje wyłącznie dla przemysłowców, burżuazji i Skrzydeł.”
 
@@ -1362,13 +1362,13 @@ Tajna kryjówka Yurodiviye. Yurodivy z zapałem recytuje teksty, które przekaza
 
 „Więc wzniecimy się przeciw prawom Gniazda! Pokażemy im gniew nieposiadających!”
 
-„Yurodiviye nie ma do stracenia nic prócz naszych łańcuchów; a do zdobycia — świat, w którym nikt nie zna głodu!”
+„Jurodiwi nie mają do stracenia nic prócz łańcuchów; a do zdobycia — świat, w którym nikt nie zna głodu!”
 
-Yurodivy nagle wskazuje w naszą stronę.
+Jurodiwy nagle wskazuje w naszą stronę.
 
 Wygląda na to, że będziemy musieli coś odpowiedzieć.
 
-**Wybór 1:** Y-Yurodiviye Miasta, zjednoczcie się!
+**Wybór 1:** J-Jurodiwi Miasta, zjednoczcie się!
 
 *Dalej: ciąg dalszy poniżej.*
 
@@ -1376,17 +1376,17 @@ Wygląda na to, że będziemy musieli coś odpowiedzieć.
 
 Ledwie Grzesznik kończy, w pokoju natychmiast robi się zimno i cicho.
 
-Yurodivy wyglądający na przywódcę wskazuje na drzwi i daje znak, byście wyszli.
+Jurodiwy wyglądający na przywódcę wskazuje na drzwi i daje znak, byście wyszli.
 
 Opuszczacie miejsce, zanim coś się stanie.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Y-Yurodiviye Miasta, zjednoczcie się!”)*
+**Ciąg dalszy wydarzenia** *(po wyborze „J-Jurodiwi Miasta, zjednoczcie się!”)*
 
 *Wybór:* Kto to zaniesie?
 
 *Sukces:* ZJEDNOCZCIE SIĘ!
 
-Yurodivy wyciąga kilka butelek alkoholu skradzionych bogaczom i nalewa go na stertę pucharów, nie przestając wykrzykiwać hasła.
+Jurodiwy wyciąga kilka butelek alkoholu skradzionych bogaczom i nalewa go na stertę pucharów, nie przestając wykrzykiwać hasła.
 
 Alkohol przelewa się z najwyższego pucharu, spływając i napełniając puchary niższe.
 
@@ -3369,7 +3369,7 @@ Widząc, że stoimy zdezorientowani, nie wiedząc, co począć, wskazuje w bok i
 
 "Cóż, ostatnio w T Corp. nie brakuje kłopotliwych spraw. Chętnie przyjmiemy pomoc z zewnątrz."
 
-"Między innymi od Yurodiviye — ogłosili manifest czy coś tam, że zamierzają tutaj urządzić zamieszanie. Wyeliminujcie ich, a wręczymy wam odznakę bez przechodzenia procedury osobnej przepustki." Jak na zawołanie, otoczyła nas grupa ludzi w jaskrawych szalach.
+"Między innymi od Jurodiwych — ogłosili manifest czy coś tam, że zamierzają tutaj urządzić zamieszanie. Wyeliminujcie ich, a wręczymy wam odznakę bez przechodzenia procedury osobnej przepustki." Jak na zawołanie, otoczyła nas grupa ludzi w jaskrawych szalach.
 
 *Walka po tym wyborze:*
 
@@ -3479,7 +3479,7 @@ Nie mogą się ruszać, a nie da się ich fizycznie dotknąć.
 
 **Wydarzenie · Tajna kryjówka Jurodiwych** (sektor 8; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
-Tajna kryjówka Yurodiviye. Yurodivy z zapałem recytuje teksty, które przekazał im Święty.
+Tajna kryjówka Jurodiwych. Jurodiwy z zapałem recytuje teksty, które przekazał im Święty.
 
 „Staliśmy się niczym więcej niż trybikami w maszynie, która istnieje wyłącznie dla przemysłowców, burżuazji i Skrzydeł.”
 
@@ -3491,13 +3491,13 @@ Tajna kryjówka Yurodiviye. Yurodivy z zapałem recytuje teksty, które przekaza
 
 „Więc wzniecimy się przeciw prawom Gniazda! Pokażemy im gniew nieposiadających!”
 
-„Yurodiviye nie ma do stracenia nic prócz naszych łańcuchów; a do zdobycia — świat, w którym nikt nie zna głodu!”
+„Jurodiwi nie mają do stracenia nic prócz łańcuchów; a do zdobycia — świat, w którym nikt nie zna głodu!”
 
-Yurodivy nagle wskazuje w naszą stronę.
+Jurodiwy nagle wskazuje w naszą stronę.
 
 Wygląda na to, że będziemy musieli coś odpowiedzieć.
 
-**Wybór 1:** Y-Yurodiviye Miasta, zjednoczcie się!
+**Wybór 1:** J-Jurodiwi Miasta, zjednoczcie się!
 
 *Dalej: ciąg dalszy poniżej.*
 
@@ -3505,17 +3505,17 @@ Wygląda na to, że będziemy musieli coś odpowiedzieć.
 
 Ledwie Grzesznik kończy, w pokoju natychmiast robi się zimno i cicho.
 
-Yurodivy wyglądający na przywódcę wskazuje na drzwi i daje znak, byście wyszli.
+Jurodiwy wyglądający na przywódcę wskazuje na drzwi i daje znak, byście wyszli.
 
 Opuszczacie miejsce, zanim coś się stanie.
 
-**Ciąg dalszy wydarzenia** *(po wyborze „Y-Yurodiviye Miasta, zjednoczcie się!”)*
+**Ciąg dalszy wydarzenia** *(po wyborze „J-Jurodiwi Miasta, zjednoczcie się!”)*
 
 *Wybór:* Kto to zaniesie?
 
 *Sukces:* ZJEDNOCZCIE SIĘ!
 
-Yurodivy wyciąga kilka butelek alkoholu skradzionych bogaczom i nalewa go na stertę pucharów, nie przestając wykrzykiwać hasła.
+Jurodiwy wyciąga kilka butelek alkoholu skradzionych bogaczom i nalewa go na stertę pucharów, nie przestając wykrzykiwać hasła.
 
 Alkohol przelewa się z najwyższego pucharu, spływając i napełniając puchary niższe.
 
@@ -3599,7 +3599,7 @@ Zawracamy za róg i natykamy się na dość topornie namalowany plakat.
 
 Na plakacie krótka treść obok małej notki z drogowskazem.
 
-'Czas ci siada na karku, a w środku tylko frustracja? Przyłącz się do Yurodiviye.
+'Czas ci siada na karku, a w środku tylko frustracja? Przyłącz się do Jurodiwych.
 
 Zgadzasz się żyć, pozwoliwszy bezprawiu deptać cię po twarzy?
 
@@ -3617,7 +3617,7 @@ Pod *** zaułkiem, twarzą do *** drogi, idź w tempie 120 km na dzień. Sam.'
 
 **Wybór 2:** Ignorujemy plakat.
 
-Ciekawi mnie, do czego Yurodiviye rekrutują, lecz trwonić tu czas wydaje się stratą.
+Ciekawi mnie, do czego Jurodiwi rekrutują, lecz trwonić tu czas wydaje się stratą.
 
 Odrywam wzrok od plakatu i spieszymy dalej z Grzesznikami.
 

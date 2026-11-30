@@ -17,7 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from types import SimpleNamespace
 
 from tools.build_deployments import (Renderer, _ab_event_maps, _action_event_map, _all_waves, _ab_pools,
-                                     _dungeon_ab_ids, _dungeon_lines, _dungeons, _render_events, _sinner_text, _uid2static, _unit_events)
+                                     _dungeon_ab_ids, _dungeon_lines, _dungeons, _render_passives, _render_events, _sinner_text, _uid2static, _unit_events)
 from tools.lcb_text import Texts
 from tools.localize import Snapshot
 from tools.static_data import StaticData
@@ -221,6 +221,19 @@ class DeploymentEventTests(unittest.TestCase):
         self.assertLess(text.index("Walka z bossem"), text.index("Wydarzenie · Synthetic"))
         for gone in ("101001", "Synthetic effect gain", "messageDesc", "{0}", "\n>", "뭘까"):
             self.assertNotIn(gone, text)
+
+
+    def test_dev_note_passives_hidden(self) -> None:
+        """E-101: KR dev placeholders of passives the game never shows are skipped."""
+        loc = {1: {"name": "나오면 안되는 텍스트 (번역 x)", "desc": "나오면 안되는 텍스트 (번역 x)"},
+               2: {"name": "", "desc": "(미사용 패시브)"},
+               3: {"name": "Synthetic Passive", "desc": "Synthetic effect"}}
+        out: list[str] = []
+        _render_passives(out, Renderer(self.texts, "pl"), [1, 2, 3], loc)
+        self.assertEqual(out, ["**Pasywki:**", "", "- **Synthetic Passive** — Synthetic effect", ""])
+        out = []
+        _render_passives(out, Renderer(self.texts, "pl"), [1, 2], loc)
+        self.assertEqual(out, [])
 
 
 if __name__ == "__main__":

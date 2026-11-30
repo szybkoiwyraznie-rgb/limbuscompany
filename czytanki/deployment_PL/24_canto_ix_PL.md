@@ -5692,7 +5692,6 @@ na koniec tury, przy mniej niż 3 [Dostałam Pochwałę!], [Ostrza Termiczne - O
 
 **Pasywki:**
 
-- **132218** — (미사용 패시브)
 - **Nałożony Powidok** — Początek walki: zyskuje [Splot Powideł IV]
 na Początku pierwszej tury każdego wzorca zyskuje [Dysocjacja] równy (Etap [Splot Powideł] x 400) (1 raz na Etap [Splot Powideł])
 

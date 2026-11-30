@@ -109,6 +109,8 @@ class Library:
         self.sins = {k: one_line(to_markdown(v.get("name"))) for k, v in texts.by_id("AttributeText").items()}
         self.ui = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("BattleUIText").items()}
         self.resists = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("ResistText").items()}
+        # przynależność: kod ``associationList`` → nazwa z ``UnitKeyword_<KOD>`` (E-101)
+        self.associations = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("UnitKeyword").items()}
         self.voices: dict[int, list[dict]] = {}
         for logical in texts.names():
             path = PurePosixPath(logical)
@@ -125,6 +127,16 @@ class Library:
 
     def attack(self, key: object) -> str:
         return self.ui.get(ATTACK_UI.get(str(key), ""), "") or ATTACK_FALLBACK.get(str(key), str(key).title())
+
+    def association(self, code: object) -> str:
+        """Kod przynależności → nazwa z ``UnitKeyword``; bez wpisu: ``X_CORP`` → „Korp. X” (EN/KR: „X Corp.”)."""
+        name = self.associations.get(f"UnitKeyword_{code}")
+        if name:
+            return name
+        match = re.fullmatch(r"([A-Z])_CORP", str(code))
+        if match:
+            return f"Korp. {match[1]}" if self.texts.lang == "pl" else f"{match[1]} Corp."
+        return str(code).replace("_", " ").title()
 
     def identity_name(self, pid: int) -> tuple[str, str]:
         row = self.names.get(str(pid), {})
@@ -194,7 +206,7 @@ class Library:
             ("Odporności", resist or "—"),
             ("Progi Przełamania (HP)", stagger or "—"),
             ("Grzech wyróżniony", self.sin(row.get("uniqueAttribute"))),
-            ("Przynależność", ", ".join(str(a).title() for a in row.get("associationList", [])) or "—"),
+            ("Przynależność", ", ".join(self.association(a) for a in row.get("associationList", [])) or "—"),
             ("Słowa kluczowe", ", ".join(self.texts.keywords.get(k, k) for k in row.get("skillKeywordList", []))
              or "—"),
             ("Data aktualizacji", str(row.get("updatedDate", "—"))),

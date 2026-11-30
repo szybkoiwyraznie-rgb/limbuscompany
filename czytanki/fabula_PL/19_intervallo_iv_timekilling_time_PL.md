@@ -780,21 +780,21 @@ Some time later...
 
 After matching various pieces of information we found from the defeated Yurodiviye members together...
 ... we managed to track them down to a run-down building that appeared to be their hideout.
-**Yurodiviye Captain:** You've finally managed to track us down, haven't you... Filthy watch chains of T Corp.! And you... you clock!
+**Kapitan Jurodiwych:** You've finally managed to track us down, haven't you... Filthy watch chains of T Corp.! And you... you clock!
 **Dante:** "'You clock", he says...
 **Rodion:** It's only elementary. Because I am... an ace detective.
 Rodya exclaimed triumphantly as she flicked her hair back, but I sensed the smallest hint of uncertainty in her voice.
 **Hong Lu:** Yep, we're all ace detectives.
-**Yurodiviye Captain:** Tsk... I'll admit, we shouldn't have let you track us down. ... But you don't look too strong.
-**Yurodiviye Captain:** It is a foolish move to fight a lion in his den... I hope you've prepared yourselves.
+**Kapitan Jurodiwych:** Tsk... I'll admit, we shouldn't have let you track us down. ... But you don't look too strong.
+**Kapitan Jurodiwych:** It is a foolish move to fight a lion in his den... I hope you've prepared yourselves.
 **Rodion:** Don'tcha worry about our butts. We've got a Class 5 with us, y'know!
-**Yurodiviye Captain:** Hm, I can deduce a few things about you. One. That man's outfit... that aloof look on his face... I see. It's likely that you're not lying that he really is a Class 5 Staff member.
-**Yurodiviye Captain:** Two. You are absolutely shameless for bringing a Class 5 watch chain to a run-down hideout like this.
+**Kapitan Jurodiwych:** Hm, I can deduce a few things about you. One. That man's outfit... that aloof look on his face... I see. It's likely that you're not lying that he really is a Class 5 Staff member.
+**Kapitan Jurodiwych:** Two. You are absolutely shameless for bringing a Class 5 watch chain to a run-down hideout like this.
 **Rodion:** Why does this have anything to do with shame...?
 **Hong Lu:** I don't know about shame, but this place sure is run-down.
 **Assistant** (*T Corp.*): Right, how about this? I'll sit this one out just for the sake of fairness.
 **Assistant:** It'll be like cheating if I were to take part in this fight, yeah?
-**Yurodiviye Captain:** That is... a fair proposal. Fine, I accept your offer.
+**Kapitan Jurodiwych:** That is... a fair proposal. Fine, I accept your offer.
 **Dante:** Do we not get a say in any of this...?
 
 ### Etap 10 · Tajemnica Jurodiwych
@@ -806,69 +806,69 @@ Rodya exclaimed triumphantly as she flicked her hair back, but I sensed the smal
 #### Yurodiviye Hideout
 
 We quickly moved our conversation into the hideout after defeating the Yurodiviye members.
-**Yurodiviye Captain:** Gah...!
+**Kapitan Jurodiwych:** Gah...!
 **Ryōshū:** Surrender and confess.
 **Ryōshū:** Starting to run low on patience. Might kill you soon.
 **Dante:** Ah, no... Looks like Ryōshū's getting tired of playing detective...
-**Yurodiviye Captain:** We've surrendered already. Not sure what you want us to confess, either. What, would you like for us to confess that we're the Yurodiviye or something?
+**Kapitan Jurodiwych:** We've surrendered already. Not sure what you want us to confess, either. What, would you like for us to confess that we're the Yurodiviye or something?
 We hesitated, unsure if he really was clueless or not. That's when Rodya confidently strode forward and pointed an accusatory finger at the Yurodiviye Captain.
 **Rodion:** Right, questioning time! You've always hated this Nest's state of affairs, am I right?
-**Yurodiviye Captain:** … Must you really ask?
+**Kapitan Jurodiwych:** … Must you really ask?
 **Rodion:** You like inventing stuff and not registering them to the Tech Agency, don'tcha?
-**Yurodiviye Captain:** Again... must you really inquire about something you could discern simply by looking around?
+**Kapitan Jurodiwych:** Again... must you really inquire about something you could discern simply by looking around?
 **Assistant** (*T Corp.*): Ooh, mind if I take a gander at these inventions?
-**Yurodiviye Captain:** Wait, don't just go around touching—
+**Kapitan Jurodiwych:** Wait, don't just go around touching—
 **Assistant:** Hm, I see. This hedgehog toy is a time bomb disguised as a stuffie. It scans the palm as soon as it enters within a certain proximity range, and if it doesn't recognize the palm as an authorized individual's, it'll shoot out its spines to penetrate the intruder.
 **Assistant:** But you've screwed the parts too tightly down here. You'll do well to remember that mechanical engineering isn't all about tightening the screws as hard as you can; sometimes you need a slightly loose screw or two to make things fit better. And another thing: if I were you, I would've made the spine holes hexagon-shaped, not circular.
-**Yurodiviye Captain:** ... You could tell all that from a quick look? You are certainly no common employee.
-**Yurodiviye Captain:** Either way, most of those are experiments, incomplete products. In truth...
+**Kapitan Jurodiwych:** ... You could tell all that from a quick look? You are certainly no common employee.
+**Kapitan Jurodiwych:** Either way, most of those are experiments, incomplete products. In truth...
 **Rodion:** ... In truth, ya like making more dangerous, destructive inventions too, right?
-**Yurodiviye Captain:** You really are a persistent one, aren't you? What are you getting at?
+**Kapitan Jurodiwych:** You really are a persistent one, aren't you? What are you getting at?
 **Rodion:** And I'm sure these violent inventions eventually led to something that can completely rip someone's time away.
-**Yurodiviye Captain:** Wait, I'm... what?
+**Kapitan Jurodiwych:** Wait, I'm... what?
 **Rodion:** The culprit behind 'The Case of Timekilling Time'...
 **Rodion:** ... it's you guys, right?
 **Rodion:** It's what you do, isn't it? Ya see something that rubs ya the wrong way, so you go ahead and smash it to bits.
-**Yurodiviye Captain:** That's a bit of a logical leap, isn't it? Who do you think we Yurodiviye are?
+**Kapitan Jurodiwych:** That's a bit of a logical leap, isn't it? Who do you think we Yurodiviye are?
 **Assistant:** Sounds like this pal of yours in the Yurodiviye really messed up big time in the past, hmm? Did he do something drastically violent?
 **Rodion:** No, Sonya... he...
 **Rodion:** He always knew how to say the right things. Things to get people to agree with him, to convince them to join his cause.
 **Rodion:** His words filled me with this... confidence. That we could really change the world, that it really was as effortless as letting candy slowly melt away in my mouth.
 **Rodion:** But... what could he possibly do to change the world? He doesn't even do anything, not like these guys. I bet the T Corp. Yurodiviye are nothing more than knockoffs who just found themselves inspired by stories coming out of J Corp. Or—
-**Yurodiviye Captain:** It's absolutely baffling how you failed to correctly deduce a single thing. No, we're not 'knockoffs'. Besides, the Saint has already brought many changes to this world. Changes that you mere detectives can't even dream of.
+**Kapitan Jurodiwych:** It's absolutely baffling how you failed to correctly deduce a single thing. No, we're not 'knockoffs'. Besides, the Saint has already brought many changes to this world. Changes that you mere detectives can't even dream of.
 **Rodion:** The Saint...?
-**Yurodiviye Captain:** Indeed. Saint Sonya was the one who really sparked the fire of the Yurodiviye in every Nest. Well, that isn't the only reason they call him the Saint, but that's besides the point.
+**Kapitan Jurodiwych:** Indeed. Saint Sonya was the one who really sparked the fire of the Yurodiviye in every Nest. Well, that isn't the only reason they call him the Saint, but that's besides the point.
 **Rodion:** Yurodiviye... in every Nest...? Sonya did that?
-**Yurodiviye Captain:** …….
-**Yurodiviye Captain:** Since you claim to be Saint Sonya's friend, allow me to say it in no uncertain terms. The Yurodiviye has nothing to do with your case.
+**Kapitan Jurodiwych:** …….
+**Kapitan Jurodiwych:** Since you claim to be Saint Sonya's friend, allow me to say it in no uncertain terms. The Yurodiviye has nothing to do with your case.
 **Rodion:** Sonya... he...
 **Ryōshū:** Hah, are we supposed to take you at your word?
-**Yurodiviye Captain:** First, we don't have this 'time killing' technology. We can steal time or timepieces, but it's practically impossible to kill time. Making something so absurd would surely catch the Tech Agency's attention.
-**Yurodiviye Captain:** And that is trouble that I am not willing to invite.
+**Kapitan Jurodiwych:** First, we don't have this 'time killing' technology. We can steal time or timepieces, but it's practically impossible to kill time. Making something so absurd would surely catch the Tech Agency's attention.
+**Kapitan Jurodiwych:** And that is trouble that I am not willing to invite.
 **Assistant:** Why? You've certainly been causing a ruckus here. Isn't that what the Yurodiviye wants? Chaos?
-**Yurodiviye Captain:** Please, don't compare us to the likes of Backstreets gangs. Though there are those among us who want that chaos, of course.
-**Yurodiviye Captain:** One of our former members insisted that we must take the abundance of time in T Corp. for ourselves and have our comrades divide it equally among us.
-**Yurodiviye Captain:** But such drastic action would also hurt the have-nots, those who do not deserve such pain. So we must adhere to the Saint's teachings. To truly tear out the throats of the rich, we must wait for the right moment.
+**Kapitan Jurodiwych:** Please, don't compare us to the likes of Backstreets gangs. Though there are those among us who want that chaos, of course.
+**Kapitan Jurodiwych:** One of our former members insisted that we must take the abundance of time in T Corp. for ourselves and have our comrades divide it equally among us.
+**Kapitan Jurodiwych:** But such drastic action would also hurt the have-nots, those who do not deserve such pain. So we must adhere to the Saint's teachings. To truly tear out the throats of the rich, we must wait for the right moment.
 **Rodion:** The right moment... haah, so it really was Sonya...
-**Yurodiviye Captain:** … So, I've been wondering. Are you really the Saint's friend?
+**Kapitan Jurodiwych:** … So, I've been wondering. Are you really the Saint's friend?
 **Hong Lu:** Of course she is~ He even invited her to join his journey!
 **Dante:** Why don't we leave for now? We can always come back here once we uncover more evidence.
 **Hong Lu:** Dante says "let's leave for now".
 **Assistant:** Hm? Are we not arresting them? Didn't one of you give me a whole lecture about how it's my job to arrest them?
 **Rodion:** …….
 Rodya ignored the Assistant's question and turned around to leave the hideout, wearing a dark expression—something I had never seen from her before. The Assistant shrugged, and we were about to leave the hideout as well... but the Yurodiviye Captain stopped us.
-**Yurodiviye Captain:** Wait. If you really are a friend of the Saint, then I can't let you leave without giving you some advice as the more experienced detective. I was able to establish a few things from this conversation, so allow me to share them with you.
+**Kapitan Jurodiwych:** Wait. If you really are a friend of the Saint, then I can't let you leave without giving you some advice as the more experienced detective. I was able to establish a few things from this conversation, so allow me to share them with you.
 **Assistant:** Ohh~ Right! You dabble in detective work from time to time as well, yes? Is this a common thing that you Yurodiviye get up to?
-**Yurodiviye Captain:** No, only the Yurodiviye branch in District 20 do. Anyway, if I were you... I would start by looking for a common thread that ties all victims together. Find out what they have in common.
+**Kapitan Jurodiwych:** No, only the Yurodiviye branch in District 20 do. Anyway, if I were you... I would start by looking for a common thread that ties all victims together. Find out what they have in common.
 **Rodion:** ... Why?
-**Yurodiviye Captain:** The T Corp. Collections Agency knows everything about time. Where it comes from, where it goes. But not with this case.
+**Kapitan Jurodiwych:** The T Corp. Collections Agency knows everything about time. Where it comes from, where it goes. But not with this case.
 **Hong Lu:** But... if they know everything about comings and goings of time, how are you avoiding their eyes?
-**Yurodiviye Captain:** ... Not all of us do. I can't tell you more, however. Just know that we have an ace up our sleeve that lets us continue our guerilla activities in this Nest.
-**Yurodiviye Captain:** Anyways... does it not strike you as odd that, for someone with such impressive technology that can quite literally rip away time without a trace, the killer seems unusually passive?
-**Yurodiviye Captain:** This tells me that there is a condition they must first meet to use their powers. Another possibility is that they have a certain creed, or a belief system that they follow... but ideologically motivated culprits usually leave behind more obvious evidence that points to their beliefs.
+**Kapitan Jurodiwych:** ... Not all of us do. I can't tell you more, however. Just know that we have an ace up our sleeve that lets us continue our guerilla activities in this Nest.
+**Kapitan Jurodiwych:** Anyways... does it not strike you as odd that, for someone with such impressive technology that can quite literally rip away time without a trace, the killer seems unusually passive?
+**Kapitan Jurodiwych:** This tells me that there is a condition they must first meet to use their powers. Another possibility is that they have a certain creed, or a belief system that they follow... but ideologically motivated culprits usually leave behind more obvious evidence that points to their beliefs.
 **Hong Lu:** Ooh... I think that adds up nicely! Wanna join our squad of ace detectives?
-**Yurodiviye Captain:** ... Who the hell hired this bumbling team of amateur detective wannabes?
-**Yurodiviye Captain:** Haah... never mind. Now, would you kindly leave this place?
+**Kapitan Jurodiwych:** ... Who the hell hired this bumbling team of amateur detective wannabes?
+**Kapitan Jurodiwych:** Haah... never mind. Now, would you kindly leave this place?
 **Dante:** Well, we now know where the Yurodiviye are. We can always come back here if we ever need anything else.
 
 ### Etap 11 · Osobliwa Recenzja
@@ -916,7 +916,7 @@ Rodya ignored the Assistant's question and turned around to leave the hideout, w
 **Rodion:** ... I'm not 'most people'.
 **Rodion:** I'm...
 From the distance, loud, rapid footsteps broke through Rodya's quiet whispers.
-**Yurodiviye Captain:** Gah!!
+**Kapitan Jurodiwych:** Gah!!
 **Ryōshū:** ... They're here. Won't give them the slip this time.
 **Hong Lu:** Okay, let's go! Maybe you'll catch them this time if you learn to breathe like Meursault, Ryōshū~
 **Dante:** Rodya, let's—
@@ -1297,7 +1297,7 @@ The City...
 **T Corp. Watch Factory Owner** (*T Corp.*): I can't wait for them to finally complete my portrait-uh~ I hope they captured the little upward flick at the tip of my moustache-ah... It's supposed to look like a bird's wings, yes-uh...? Ugh, it's so tedious, waiting for it to be finished-ah!
 **Class 2 Collection Staff** (*T Corp.*): Yaaaawn... Still 3 in the afternoon? This is one long shift... When'll this tedious busywork end...?
 ... has too many people who so indifferently kill time.
-**Yurodiviye Captain:** Our time will come, just like the Saint said. I know it's tedious, but everyone feels the same way. Stop pestering me about it, yeah? You think I'm happy with this small-time stuff? I'm just as tired as you are of punching those bloody Collectors and running away!
+**Kapitan Jurodiwych:** Our time will come, just like the Saint said. I know it's tedious, but everyone feels the same way. Stop pestering me about it, yeah? You think I'm happy with this small-time stuff? I'm just as tired as you are of punching those bloody Collectors and running away!
 I was ignorant. I lacked the time.
 If only I had the time they killed. If only... my brother had the time they killed.
 He would still be alive.

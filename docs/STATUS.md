@@ -1,14 +1,14 @@
 # Status
 
-Stan na **2026-11-30** (E-100).
+Stan na **2026-11-30** (E-101).
 
 ## Gdzie jesteśmy
 
-- **Paczka do gry — patch v36:** `LCB_PL_Polski_26917622.zip` (`7 691 260` B,
-  SHA-256 `c2f0fe3e…9d6a`, build Steam **`26917622`**): `2 422` pliki JSON,
-  **`114 975 / 193 309` = `59,48%`** liści po polsku, fallback EN dla reszty,
+- **Paczka do gry — patch v37:** `LCB_PL_Polski_26917622.zip` (`7 691 214` B,
+  SHA-256 `5e343ab1…ba16`, build Steam **`26917622`**): `2 422` pliki JSON,
+  **`114 982 / 193 309` = `59,48%`** liści po polsku, fallback EN dla reszty,
   0 znaczników diagnostycznych. Zbudowana z repozytorium (`build_lang.py`).
-- **Czytanki PL v26:** `LCB_Czytanki_PL_2026-11-30_v26.zip` — 112 plików MD w
+- **Czytanki PL v28:** `LCB_Czytanki_PL_2026-11-30_v28.zip` — 112 plików MD w
   6 seriach (fabuła, plik ID, E.G.O, META, Historie Grzeszników, deploymenty),
   jedno polecenie `build_czytanki.py`. W Gicie także fabuła i plik ID EN/KR.
 - **Magazyn przekładów (`tlumaczenie/`):** `1 552` pliki, **`11 934` wpisy
@@ -76,6 +76,11 @@ Stan na **2026-11-30** (E-100).
   99 z testem monet) wplecione w przebieg lochu w miejscu na mapie — narracja,
   wybory, ich skutki fabularne, walki wynikające z wyboru (29) z falami
   (np. 1-11, piętro II, „Ludzka Ofiara”).
+- **Jurodiwi i koreańskie notatki (E-101):** `K12` — 유로지비 według kanonu
+  Tłumacza (Jurodiwi / Jurodiwy / Jurodiwych) zamiast Yurodiviye/Yurodivy w 28
+  tekstach AI; `B03` — 4 opisy przeciwników Canto X pokazywane przez grę po
+  koreańsku (Boss 4. piętra, Boss piętra B2/B3, Część potwora Czarnej Nici);
+  Czytanki bez pasywek-zaślepek z notatką KR i z przynależnością z `UnitKeyword`.
 - **AI-tymczasowe:** paczki `P01`–`P87` (D-11) i fala 4 (D-13: komentatorzy,
   piosenki, dymki, dzienniki obserwacji, zdarzenia Anomalii, kwestie E.G.O,
   lore Notatek Dantego, RPGSystem 6 742/6 742, kwestie 76 Tożsamości do
@@ -88,20 +93,20 @@ Stan na **2026-11-30** (E-100).
 - **Pakiety dla Tłumacza na Dysku:** bazowy `plik_dla_tlumacza_v2.zip`
   (`26652290`, E-008) i przyrostowy
   `pakiet_przyrostowy_26652290_do_26917622.zip` (E-013).
-- **Repozytorium:** decyzje `D-01`…`D-14` (otwarta `O-08`), 108/108 testów,
+- **Repozytorium:** decyzje `D-01`…`D-14` (otwarta `O-08`), 109/109 testów,
   CI Ubuntu + Windows × Python 3.11/3.12 (kontrola indeksu, testy, zgodność
   magazynu z rejestrem). Jedyna lista narzędzi: [WORKFLOW.md](WORKFLOW.md).
 
 ## Następny krok
 
 1. **Właściciel:**
-   - zainstalować i przetestować w grze patch v36 (wobec v35: nazwy ustalone z koreańskiego według zasad a/b/c — Sea Terror, Atrybut, Pomocnik, Postawa Dobycia… — E-098;
+   - zainstalować i przetestować w grze patch v37 (wobec v36: Jurodiwi/Jurodiwy zamiast Yurodiviye/Yurodivy, opisy bossów Canto X po polsku — E-101; wobec v35: nazwy ustalone z koreańskiego według zasad a/b/c — Sea Terror, Atrybut, Pomocnik, Postawa Dobycia… — E-098;
      wobec v34: polskie nazwy własne w tekstach wydarzeń i pasywek — E-097;
      wobec v33: polskie nazwy Anomalii w Kompendium — E-096;
      wobec v32 kwestie komentatorów bez nadmiarowego „ — E-094; wobec v31 także 1 199
      nazw i opisów przeciwników i umiejętności po polsku — E-092, 1 937
      tekstów AI z formami Tłumacza i bez przecieków etykiet — E-093) i
-     przeczytać Czytanki v27 (nowości: wydarzenia fabularne lochów w miejscu
+     przeczytać Czytanki v28 (nowości: Jurodiwi, bez koreańskich notatek z danych gry, przynależność Tożsamości po polsku — E-101; wydarzenia fabularne lochów w miejscu
      na mapie — E-100; wszystkie walki lochów ze zwykłymi
      przeciwnikami i ich karty, wydarzenia Anomalii jako sama narracja — E-099;
      tutoriale lochu 1-11 w „Tekstach z misji” — E-095);

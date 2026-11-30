@@ -8097,10 +8097,6 @@ podwaja posiadaną liczbę Samoładowania.
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |         10 |         +4 |      1 |    3 |
 
-**Pasywki:**
-
-- **나오면 안되는 텍스트 (번역 x)** — 나오면 안되는 텍스트 (번역 x)
-
 #### Drzewo Próżności
 
 *Wystąpienia: ×4 (poz. 35) · też jako wsparcie.*

@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201003019].content": {
-      "pl": "Ukończ Lochy Lustra na piętrze {2} lub wyższym, mając w składzie {0} Tożsamości T Corp. i {1} Tożsamości Jurodiwi w momencie ukończenia (nieosiągalne przy składzie wypożyczonym)",
+      "pl": "Ukończ Lochy Lustra na piętrze {2} lub wyższym, mając w składzie {0} Tożsamości T Corp. i {1} Tożsamości Jurodiwych w momencie ukończenia (nieosiągalne przy składzie wypożyczonym)",
       "kr_sha256": "f441b62abf2c6709ad6e9674840d18ec405f49d8d252907838a9b3024c09132a",
       "en_sha256": "367b3f68d8d505c8ac030434b0bc5b6678dcf74545b8ff8a663a29f60325ed1e",
       "origin": "ai"

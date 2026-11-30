@@ -2217,3 +2217,42 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Testy:** +1 (`test_dungeon_narrative_event_in_place`) — razem 108.
 - **Wydanie:** Czytanki v27 (112 MD, `3 207 596` B, SHA-256
   `b63c14e4…f631`); patch v36 bez zmian.
+
+## E-101 · 2026-11-30 · Jurodiwi zamiast Yurodiviye (K12), koreańskie notatki z danych gry (B03, Czytanki) — patch v37, Czytanki v28
+
+- **Polecenie właściciela:** „Popraw to” — dwie uwagi zgłoszone po E-100:
+  „Yurodiviye” w tekście wydarzenia Intervallo IV przy „Jurodiwy” w nazwach
+  przeciwników; koreańskie notatki z danych gry w opisach przeciwników
+  Canto IV, IX i X.
+- **Jurodiwi (K12):** kanon Tłumacza (StoryData 2D306A/B, S203B, S216B, S217B,
+  `DanteNoteDetail_118`): organizacja 유로지비 = **Jurodiwi** (Jurodiwych,
+  Jurodiwym), członek = **Jurodiwy**. W tekstach AI zostały angielskie
+  Yurodiviye (19) i Yurodivy (14). Tabela `paczki_ai/K12_jurodiwi.tsv`
+  (12 reguł `podmiany` z odmianą: „od/do/w Jurodiwych”, „Tajna kryjówka
+  Jurodiwych”, „Kapitan Jurodiwych”, „Członek Jurodiwych”, „Jurodiwi z
+  Dystryktu 20”, „J-Jurodiwi Miasta, zjednoczcie się!”, „Jurodiwi nie mają
+  do stracenia nic prócz łańcuchów” (KR 유로지비가 … 잃을 것이라고는 사슬뿐),
+  „ludzie z Jurodiwych”; „Tożsamości/należy do Jurodiwi” → dopełniacz
+  „Jurodiwych”). Zwrotka `zwrotki/ai/K12_jurodiwi`: 28 adresów w 13 plikach,
+  wszystkie AI→AI, 0 wpisów Tłumacza; w magazynie 0 „Yurodiv” poza kluczami.
+  W Czytankach „Yurodiviye” zostaje tylko w nieprzetłumaczonych tekstach
+  (fallback EN): fabuła Intervallo IV i kwestie Tożsamości — dla Tłumacza.
+- **Notatki KR w opisach przeciwników (B03):** 4 teksty `Enemies-a1c10p2`
+  (EN = KR, gra pokazuje je po koreańsku) przełożone z KR: 4층 보스 = „Boss
+  4. piętra”, B3 보스 = „Boss piętra B3”, B2층 보스 = „Boss piętra B2”, 검은 실
+  괴물 부위 = „Część potwora Czarnej Nici” (jak nazwa „Czarna Nić Dawnego
+  Morza”). Zwrotka `zwrotki/ai/B03_opisy_przeciwnikow_z_kr` (7 adresów,
+  `export_zwrotka_ai.py --tryb puste`).
+- **Zaślepki pasywek (Czytanki):** „나오면 안되는 텍스트 (번역 x)” (tekst,
+  który nie powinien się pojawić — nie tłumaczyć; 804901/804902, Canto IV)
+  i „(미사용 패시브)” (nieużywana pasywka; 132217/132218, Canto IX) to
+  notatki twórców przy pasywkach, których gra nie pokazuje — nie tłumaczone,
+  `build_deployments.py` je pomija (`DEV_NOTE`). Deploymenty PL: 0 linii z
+  Hangul.
+- **Przynależność w pliku ID:** zamiast surowego kodu (`Yurodivy`, `L_Corp`)
+  nazwa z `UnitKeyword_<KOD>` (Jurodiwi, Stowarzyszenie Seven…); `L_CORP`
+  bez wpisu → „Korp. L”.
+- **Testy:** +1 (`test_dev_note_passives_hidden`) — razem 109.
+- **Wydanie:** patch v37 (`7 691 214` B, SHA-256 `5e343ab1…ba16`; `114 982 /
+  193 309` liści, +7 z B03); Czytanki v28 (112 MD, `3 206 977` B, SHA-256
+  `68aba946…a2fc`).

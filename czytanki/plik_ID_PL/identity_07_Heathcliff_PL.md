@@ -58,7 +58,7 @@
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Zazdrość                                                       |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Przynależność             | Limbus Company, LCB                                            |
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -154,7 +154,7 @@ Jeżeli cel ma wyższe Maks. HP niż ta jednostka, zadaje +10% obrażeń
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 80% / 60%                                                      |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Shi                                                            |
+| Przynależność             | Stowarzyszenie Shi                                             |
 | Słowa kluczowe            | Oddech                                                         |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -263,7 +263,7 @@ Gdy w tej turze otrzyma obrażenia od ataku, zadaje +10% obrażeń.
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | R_Corp                                                         |
+| Przynależność             | Korp. R                                                        |
 | Słowa kluczowe            | Ładowanie, Krwawienie, Rozdarcie                               |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -390,7 +390,7 @@ Zawsze aktywne: na początku etapu, zyskuje +3 Amunicji.
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                          |
+| Przynależność             | Korp. N, Fanatyk Korp. N                                       |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20230323                                                       |
 
@@ -503,7 +503,7 @@ jeżeli w drużynie, włącznie z tą jednostką, przetrwa 4 lub więcej Fanatyk
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55% / 20%                                                      |
 | Grzech wyróżniony         | Zazdrość                                                       |
-| Przynależność             | Atl                                                            |
+| Przynależność             | Sojusz Wyzwolenia Technologii                                  |
 | Słowa kluczowe            | Zatonięcie, Rozdarcie                                          |
 | Data aktualizacji         | 20230608                                                       |
 
@@ -634,7 +634,7 @@ Przy trafieniu zyskuje 1 Wzrostu Obrażeń Uderzenia w następnej turze (maks. 3
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Seven                                                          |
+| Przynależność             | Stowarzyszenie Seven                                           |
 | Słowa kluczowe            | Rozdarcie                                                      |
 | Data aktualizacji         | 20230907                                                       |
 
@@ -768,7 +768,7 @@ Jeżeli takim sojusznikiem jest Fikser Stowarzyszenia Seven, powyższy efekt nak
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 80%                                                            |
 | Grzech wyróżniony         | Zazdrość                                                       |
-| Przynależność             | Pequod_Crew                                                    |
+| Przynależność             | Załoga Pequoda                                                 |
 | Słowa kluczowe            | Oddech, Krwawienie                                             |
 | Data aktualizacji         | 20231207                                                       |
 
@@ -918,7 +918,7 @@ Zadaje więcej obrażeń w zależności od brakującego HP.
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Zazdrość                                                       |
-| Przynależność             | Oufi                                                           |
+| Przynależność             | Stowarzyszenie Öufi                                            |
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20240321                                                       |
 
@@ -1042,7 +1042,7 @@ Gdy przekształca [Wstrząs] w [Wstrząs - Rozpad] efektami własnych Umiejętno
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Zazdrość                                                       |
-| Przynależność             | Multi_Crack                                                    |
+| Przynależność             | Biuro MultiCrack                                               |
 | Słowa kluczowe            | Ładowanie                                                      |
 | Data aktualizacji         | 20240808                                                       |
 
@@ -1181,7 +1181,7 @@ Licznik [Ładowanie] Sojusznika przydzielonego na 1. pozycji +5
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 20%                                                |
 | Grzech wyróżniony         | Zazdrość                                                       |
-| Przynależność             | Wild_Hunt, Wuthering_Heights                                   |
+| Przynależność             | Dziki Gon, Wichrowe Wzgórza                                    |
 | Słowa kluczowe            | Zatonięcie                                                     |
 | Data aktualizacji         | 20240822                                                       |
 
@@ -1481,7 +1481,7 @@ Dla celów bez Poczytalności ten sojusznik nakłada o 1 więcej Mocy i Licznika
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | Full_Stop                                                      |
+| Przynależność             | Biuro Kropki                                                   |
 | Słowa kluczowe            | Oddech                                                         |
 | Data aktualizacji         | 20250109                                                       |
 
@@ -1740,7 +1740,7 @@ Gdy 1 Sojusznik z najmniejszą liczbą [Amunicja] używa Umiejętności zużywaj
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | Black_Cloud                                                    |
+| Przynależność             | Klan Kurokumo                                                  |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20250206                                                       |
 
@@ -1956,7 +1956,7 @@ Jeżeli wróg zabił innego sojusznika albo HP zaatakowanego sojusznika jest pon
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | W_Corp                                                         |
+| Przynależność             | Korp. W                                                        |
 | Słowa kluczowe            | Ładowanie, Rozdarcie                                           |
 | Data aktualizacji         | 20251023                                                       |
 
@@ -2121,7 +2121,7 @@ Moneta 1: [Moneta Niezniszczalna]
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70%                                                            |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | H_Corp, Black_Beast_Chicken                                    |
+| Przynależność             | Korp. H, Wataha Heishou - Gałąź You                            |
 | Słowa kluczowe            | Rozdarcie, Podpalenie                                          |
 | Data aktualizacji         | 20251120                                                       |
 
@@ -2375,7 +2375,7 @@ Na koniec tury, jeżeli Sojusznik z najniższym procentem obecnego HP ma mniej n
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Zazdrość                                                       |
-| Przynależność             | Middle_Finger                                                  |
+| Przynależność             | Środkowy                                                       |
 | Słowa kluczowe            | Krwawienie, Podpalenie                                         |
 | Data aktualizacji         | 20260430                                                       |
 
@@ -2647,7 +2647,7 @@ Gdy Tożsamość sojusznika frakcji Środkowego ginie podczas walki, wszystkie T
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 55% / 20%                                                      |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | Thumb_Finger, Spider_House                                     |
+| Przynależność             | Kciuk, Dom Pająków                                             |
 | Słowa kluczowe            | Wstrząs, Podpalenie                                            |
 | Data aktualizacji         | 20260625                                                       |
 
@@ -2927,7 +2927,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością wygrywa starcie podstawową Umiejętn
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 50% / 30%                                                      |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Le_Rouge, Sisyphe                                              |
+| Przynależność             | Le Rouge, Sisyphe                                              |
 | Słowa kluczowe            | Krwawienie, Ładowanie                                          |
 | Data aktualizacji         | 20261029                                                       |
 

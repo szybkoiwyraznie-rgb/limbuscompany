@@ -157,6 +157,22 @@
     "zwrotki/ai/K11_zasady_kr_nazwy"
    ],
    "opis": "Korekta (E-098) według zasad Właściciela: (a) tłumaczymy z KR, nie z EN; (b) KR fonetyczny zapis obcego słowa → obca forma; (c) KR znaczeniowy → polski. Poprawia formy K10 i starsze formy AI: 시테러 = Sea Terror (zamiast Morski Koszmar), 시본 = Seaborn, 하모니 = Harmony, 하모니 기타 = Gitara Harmony, 하모닉스 = Harmonics; 명흔 = Piętno Morza Otchłani, 고요함(대침묵) = Wielka Cisza, 조력자 = Pomocnik (+ nazwy modułów z KR), 성도의 손 = Dłoń Świętego, 심상 던전 = Loch Umysłu, 거울 던전 = Lochy Lustra, 공방 = Warsztat, 겁화 = Ogień Kalpy, 파사 = Odparcie Zła, 무상 = Nietrwałość, 발도 자세 = Postawa Dobycia, 발도술 = Sztuka Dobycia, 공간참 = Cięcie Przestrzeni, 아비규환 = Piekło na Ziemi, 나생접::나비/고치 = ::Motyl/::Kokon, 속성 = Atrybut (zamiast Afiniczność), wrogowie Pielgrzymki po polsku w opisach. 262 adresy. Tabela paczki_ai/K11_zasady_kr_nazwy.tsv, tools/korekta_ai.py podmiany (czyta wyłącznie wpisy origin: ai — teksty Tłumacza nietknięte). Wpisy zostają origin: ai."
+  },
+  {
+   "id": "B03",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/B03_opisy_przeciwnikow_z_kr"
+   ],
+   "opis": "Przekład z KR (E-101) 4 opisów przeciwników Canto X, które gra pokazuje po koreańsku (EN = KR): 4층 보스 = Boss 4. piętra, B3 보스 = Boss piętra B3, B2층 보스 = Boss piętra B2, 검은 실 괴물 부위 = Część potwora Czarnej Nici. 7 adresów w Enemies-a1c10p2.json; export_zwrotka_ai.py --tryb puste."
+  },
+  {
+   "id": "K12",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K12_jurodiwi"
+   ],
+   "opis": "Korekta (E-101): 유로지비 według kanonu Tłumacza — organizacja Jurodiwi (l.mn.: Jurodiwych, Jurodiwym), członek Jurodiwy — zamiast angielskich Yurodiviye/Yurodivy w tekstach AI (wydarzenia lochu T Corp. i Lochów Lustra, Kompendium, podarunki E.G.O, model postaci, komentator); przy okazji „Tożsamości/należy do Jurodiwi” → dopełniacz „Jurodiwych”. 28 adresów. Tabela paczki_ai/K12_jurodiwi.tsv, tools/korekta_ai.py podmiany (tylko origin: ai — teksty Tłumacza nietknięte). Wpisy zostają origin: ai."
   }
  ]
 }

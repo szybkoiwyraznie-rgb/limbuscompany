@@ -3326,7 +3326,7 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 | Sloty akcji | start: 7 · maks. 7    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
-*Opis:* 4층 보스
+*Opis:* Boss 4. piętra
 
 **Części (anatomia):**
 
@@ -3423,7 +3423,7 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 One Who E
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
-*Opis:* 4층 보스
+*Opis:* Boss 4. piętra
 
 **Części (anatomia):**
 
@@ -4470,7 +4470,7 @@ przy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpion
 - Przy Użyciu Umiejętności: **jeśli głównym celem jest Pwie, Moc Starcia +6, Moc Bazowa +4**
 - Przy otrzymaniu trafienia: nałóż 1 [Splątanie] (6 razy na umiejętność)
 
-*Opis:* B3 보스
+*Opis:* Boss piętra B3
 
 **Części (anatomia):**
 
@@ -4484,7 +4484,7 @@ przy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpion
 | Progi przełamania | 65% / 25%                                                                                                                                                                                   |
 | Odporności        | Cięcie ×0,8; Kłucie ×1,2; Obuch ×0,8; Gniew ×1,2; Żądza ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Pycha ×1,2; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* 검은 실 괴물 부위
+*Opis:* Część potwora Czarnej Nici
 
 ##### Lewe Ramie
 
@@ -4496,7 +4496,7 @@ przy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpion
 | Progi przełamania | 65% / 25%                                                                                                                                                                                   |
 | Odporności        | Cięcie ×0,8; Kłucie ×1,2; Obuch ×0,8; Gniew ×1,2; Żądza ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Pycha ×1,2; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* 검은 실 괴물 부위
+*Opis:* Część potwora Czarnej Nici
 
 ##### Prawe Ramie
 
@@ -4508,7 +4508,7 @@ przy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpion
 | Progi przełamania | 75% / 25%                                                                                                                                                                                   |
 | Odporności        | Cięcie ×0,8; Kłucie ×1,2; Obuch ×0,8; Gniew ×1,2; Żądza ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Pycha ×1,2; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* 검은 실 괴물 부위
+*Opis:* Część potwora Czarnej Nici
 
 ##### Umiejętność: Oddaj To...
 
@@ -4607,7 +4607,7 @@ Koniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0
 **Efekt Niskiego Morale:** Umiejętności zadają -5% obrażeń celom o niższej Szybkości od tej jednostki
 **Efekt Paniki:** Umiejętności zadają -10% obrażeń celom o niższej Szybkości od tej jednostki
 
-*Opis:* B2층 보스
+*Opis:* Boss piętra B2
 
 **Części (anatomia):**
 

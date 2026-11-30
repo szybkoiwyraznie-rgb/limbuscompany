@@ -57,7 +57,7 @@
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 60% / 30% / 15%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Przynależność             | Limbus Company, LCB                                            |
 | Słowa kluczowe            | —                                                              |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -152,7 +152,7 @@ Zadaje +10% obrażeń celom z negatywnymi efektami
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Zazdrość                                                       |
-| Przynależność             | W_Corp                                                         |
+| Przynależność             | Korp. W                                                        |
 | Słowa kluczowe            | Ładowanie                                                      |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -266,7 +266,7 @@ po zakończeniu ataku, losowy sojusznik zyskuje +1 Licznik [Ładowanie]
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | L_Corp                                                         |
+| Przynależność             | Korp. L                                                        |
 | Słowa kluczowe            | Rozdarcie, Oddech                                              |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -375,7 +375,7 @@ Na początku następnej tury przy 4+ Liczniku Oddechu zyskuje 2 Pośpiechu
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                          |
+| Przynależność             | Korp. N, Fanatyk Korp. N                                       |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20230323                                                       |
 
@@ -507,7 +507,7 @@ jeżeli sojusznik jest Fanatykiem Korp. N, nakłada 2 [Fanatyzm]
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55% / 20%                                                      |
 | Grzech wyróżniony         | Zazdrość                                                       |
-| Przynależność             | Zwei                                                           |
+| Przynależność             | Stowarzyszenie Zwei                                            |
 | Słowa kluczowe            | —                                                              |
 | Data aktualizacji         | 20230810                                                       |
 
@@ -639,7 +639,7 @@ Jeżeli jego HP jest poniżej 50%, nakłada dodatkowo 2 Wzrosty Poziomu Obrony
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Seven                                                          |
+| Przynależność             | Stowarzyszenie Seven                                           |
 | Słowa kluczowe            | Rozdarcie                                                      |
 | Data aktualizacji         | 20230907                                                       |
 
@@ -767,7 +767,7 @@ Jeżeli sojusznik, który otrzymał ten efekt, jest Fikserem Stowarzyszenia Seve
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | L_Corp                                                         |
+| Przynależność             | Korp. L                                                        |
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20231026                                                       |
 
@@ -919,7 +919,7 @@ Gdy 1 Sojusznik z najniższą Szybkością prowadzi Starcie, jeżeli jego cel ma
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Blade_Lineage                                                  |
+| Przynależność             | Ród Ostrza                                                     |
 | Słowa kluczowe            | Oddech, Krwawienie                                             |
 | Data aktualizacji         | 20240222                                                       |
 
@@ -1056,7 +1056,7 @@ Gdy sojusznik z pierwszą kolejnością przydziału trafi krytycznie Umiejętno�
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Wuthering_Heights                                              |
+| Przynależność             | Wichrowe Wzgórza                                               |
 | Słowa kluczowe            | Zatonięcie                                                     |
 | Data aktualizacji         | 20240404                                                       |
 
@@ -1182,7 +1182,7 @@ Gdy 1 Sojusznik z najniższą Poczytalnością trafi wroga z 5+ [Zatonięcie], o
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | Multi_Crack                                                    |
+| Przynależność             | Biuro MultiCrack                                               |
 | Słowa kluczowe            | Ładowanie                                                      |
 | Data aktualizacji         | 20240808                                                       |
 
@@ -1322,7 +1322,7 @@ Gdy 1 Sojusznik z najniższym Licznikiem [Ładowanie] zabije wroga, zyskuje 3 Li
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50% / 20%                                                      |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | Limbus_Company, Limbus_Company_Lce                             |
+| Przynależność             | Limbus Company, LCE                                            |
 | Słowa kluczowe            | Podpalenie                                                     |
 | Data aktualizacji         | 20250123                                                       |
 
@@ -1537,7 +1537,7 @@ Gdy 1 Sojusznik z najniższą Poczytalnością nakłada [Podpalenie] efektem tra
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Black_Beast_Rabbit, H_Corp                                     |
+| Przynależność             | Wataha Heishou - Gałąź Mao, Korp. H                            |
 | Słowa kluczowe            | Rozdarcie                                                      |
 | Data aktualizacji         | 20250522                                                       |
 
@@ -1799,7 +1799,7 @@ Gdy sojusznik z najwyższą Szybkością zadaje obrażenia [Rozdarcie], zyskuje 
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 50% / 20%                                                |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | Shi                                                            |
+| Przynależność             | Stowarzyszenie Shi                                             |
 | Słowa kluczowe            | Krwawienie, Oddech                                             |
 | Data aktualizacji         | 20251009                                                       |
 
@@ -2045,7 +2045,7 @@ Na koniec tury nakłada w następnej turze 1 [Wzrost Obrażeń Przebicia] na soj
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Lenistwo                                                       |
-| Przynależność             | Index_Finger                                                   |
+| Przynależność             | Wskaziciel                                                     |
 | Słowa kluczowe            | Oddech, Zatonięcie                                             |
 | Data aktualizacji         | 20251231                                                       |
 
@@ -2259,7 +2259,7 @@ Na początku walki, jeżeli inni sojusznicy namierzyli ten sam slot wroga, co sk
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50% / 30%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Ring_Finger_Physical, Ring_Finger, Spider_House                |
+| Przynależność             | Szkoła Korporyzmu, Serdeczny, Dom Pająków                      |
 | Słowa kluczowe            | Krwawienie, Ładowanie                                          |
 | Data aktualizacji         | 20260402                                                       |
 
@@ -2651,7 +2651,7 @@ Gdy w tej turze sojusznik z wyposażoną Umiejętnością obrony zostanie trafio
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 55% / 25%                                                      |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Dawn                                                           |
+| Przynależność             | Biuro Świtu                                                    |
 | Słowa kluczowe            | Podpalenie, Wstrząs                                            |
 | Data aktualizacji         | 20260709                                                       |
 

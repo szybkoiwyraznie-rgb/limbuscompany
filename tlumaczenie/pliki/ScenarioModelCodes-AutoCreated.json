@@ -1945,13 +1945,13 @@
       "origin": "ai"
     },
     "dataList[id=다친유로지비대장].name": {
-      "pl": "Yurodiviye Captain",
+      "pl": "Kapitan Jurodiwych",
       "kr_sha256": "bd3a1cbbb4823ebd7e1605704fbeb806dc626e9c96de454086e3d5b8339351b3",
       "en_sha256": "8ccc32ad294c182244a4569a88e3b4c5794c31d9025bee679f7f6be7a9bed238",
       "origin": "ai"
     },
     "dataList[id=다친유로지비대장].nickName": {
-      "pl": "Dystrykt 20 Yurodivy",
+      "pl": "Jurodiwi z Dystryktu 20",
       "kr_sha256": "22848231c9ec0c8cb680049b6d67fbcff6fd2d1690ebcee88e3314dae73f8362",
       "en_sha256": "b629403260d0f2afdcb3be47faf1df60f5a0e928c5e91caa797f845ac93420a5",
       "origin": "ai"
@@ -5731,25 +5731,25 @@
       "origin": "ai"
     },
     "dataList[id=유로지비대장].name": {
-      "pl": "Yurodiviye Captain",
+      "pl": "Kapitan Jurodiwych",
       "kr_sha256": "bd3a1cbbb4823ebd7e1605704fbeb806dc626e9c96de454086e3d5b8339351b3",
       "en_sha256": "8ccc32ad294c182244a4569a88e3b4c5794c31d9025bee679f7f6be7a9bed238",
       "origin": "ai"
     },
     "dataList[id=유로지비대장].nickName": {
-      "pl": "Dystrykt 20 Yurodivy",
+      "pl": "Jurodiwi z Dystryktu 20",
       "kr_sha256": "22848231c9ec0c8cb680049b6d67fbcff6fd2d1690ebcee88e3314dae73f8362",
       "en_sha256": "b629403260d0f2afdcb3be47faf1df60f5a0e928c5e91caa797f845ac93420a5",
       "origin": "ai"
     },
     "dataList[id=유로지비멤버1].name": {
-      "pl": "Członek Yurodiviye",
+      "pl": "Członek Jurodiwych",
       "kr_sha256": "713f211c65d84784b8754887e39f7e538d87910577e9570891098e17b997c2e3",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
     },
     "dataList[id=유로지비멤버2].name": {
-      "pl": "Członek Yurodiviye",
+      "pl": "Członek Jurodiwych",
       "kr_sha256": "713f211c65d84784b8754887e39f7e538d87910577e9570891098e17b997c2e3",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"

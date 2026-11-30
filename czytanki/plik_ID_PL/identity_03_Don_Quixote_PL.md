@@ -57,7 +57,7 @@
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Przynależność             | Limbus Company, LCB                                            |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -158,7 +158,7 @@ Po wygranym Starciu zadaje +10% obrażeń tą Umiejętnością
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Lenistwo                                                       |
-| Przynależność             | W_Corp                                                         |
+| Przynależność             | Korp. W                                                        |
 | Słowa kluczowe            | Ładowanie, Rozdarcie                                           |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -266,7 +266,7 @@ Na początku walki zwiększa w tej turze Licznik Ładowania o (Rezonans Przygnę
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 80% / 60%                                                      |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | Shi                                                            |
+| Przynależność             | Stowarzyszenie Shi                                             |
 | Słowa kluczowe            | Oddech                                                         |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -373,7 +373,7 @@ Zyskuje w następnej turze [Pośpiech] w liczbie (Rezonans Gniewu / 3)
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                          |
+| Przynależność             | Korp. N, Fanatyk Korp. N                                       |
 | Słowa kluczowe            | Wstrząs, Krwawienie                                            |
 | Data aktualizacji         | 20230504                                                       |
 
@@ -493,7 +493,7 @@ Sojusznik z najniższą Poczytalnością wśród posiadających Fanatyzm zadaje 
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Cinq                                                           |
+| Przynależność             | Stowarzyszenie Cinq                                            |
 | Słowa kluczowe            | —                                                              |
 | Data aktualizacji         | 20230720                                                       |
 
@@ -611,7 +611,7 @@ Jeżeli Szybkość wszystkich sojuszników przewyższa Szybkość wszystkich wro
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50% / 20%                                                      |
 | Grzech wyróżniony         | Zazdrość                                                       |
-| Przynależność             | Middle_Finger                                                  |
+| Przynależność             | Środkowy                                                       |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20231123                                                       |
 
@@ -776,7 +776,7 @@ Moneta 4: [Koniec Ataku] Jeżeli cel ginie, 1 Sojusznik z najniższą Poczytalno
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50% / 20%                                                      |
 | Grzech wyróżniony         | Zazdrość                                                       |
-| Przynależność             | L_Corp                                                         |
+| Przynależność             | Korp. L                                                        |
 | Słowa kluczowe            | Rozdarcie                                                      |
 | Data aktualizacji         | 20240111                                                       |
 
@@ -918,7 +918,7 @@ Odzyskuje 6 HP za każde trafienie wroga, który w fazie rozkazów namierzył t�
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Lenistwo                                                       |
-| Przynależność             | Blade_Lineage                                                  |
+| Przynależność             | Ród Ostrza                                                     |
 | Słowa kluczowe            | Oddech                                                         |
 | Data aktualizacji         | 20240222                                                       |
 
@@ -1056,7 +1056,7 @@ Sojusznik z najmniejszym [Oddech] zyskuje o 1 więcej Mocy [Oddech], gdy sam zys
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | T_Corp                                                         |
+| Przynależność             | Korp. T                                                        |
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20240627                                                       |
 
@@ -1199,7 +1199,7 @@ Gdy 1 Sojusznik z najniższą Szybkością otrzymuje obrażenia od wrogów z [Ws
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 40% / 20%                                                |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | La_Mancha_Land                                                 |
+| Przynależność             | La Manchaland                                                  |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20241212                                                       |
 
@@ -1550,7 +1550,7 @@ Na początku walki 1 Sojusznik z najmniejszym HP zyskuje 1 [Wzrost Obrażeń] za
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Cinq                                                           |
+| Przynależność             | Stowarzyszenie Cinq                                            |
 | Słowa kluczowe            | Oddech, Podpalenie                                             |
 | Data aktualizacji         | 20250306                                                       |
 
@@ -1729,7 +1729,7 @@ Zadaje +(Moc [Podpalenie] celu)% obrażeń przy trafieniu krytycznym (maks. 15%)
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 15%                                                |
 | Grzech wyróżniony         | Zazdrość                                                       |
-| Przynależność             | L_Corp                                                         |
+| Przynależność             | Korp. L                                                        |
 | Słowa kluczowe            | Ładowanie, Rozdarcie, Zatonięcie                               |
 | Data aktualizacji         | 20250717                                                       |
 
@@ -2047,7 +2047,7 @@ Gdy 1 Sojusznik z najmniejszym Licznikiem [Ładowanie] wśród zyskujących Licz
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Black_Beast_Sheep, H_Corp                                      |
+| Przynależność             | Wataha Heishou - Gałąź Wei, Korp. H                            |
 | Słowa kluczowe            | Rozdarcie, Zatonięcie                                          |
 | Data aktualizacji         | 20251120                                                       |
 
@@ -2251,7 +2251,7 @@ Sojusznik z najwyższą Szybkością: przy trafieniu podstawową Umiejętności�
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Index_Finger, Spider_House                                     |
+| Przynależność             | Wskaziciel, Dom Pająków                                        |
 | Słowa kluczowe            | Oddech, Zatonięcie                                             |
 | Data aktualizacji         | 20260108                                                       |
 
@@ -2625,7 +2625,7 @@ Na początku walki odzyskuje 15 Poczytalności sojusznika z najniższą Poczytal
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 40%                                                            |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Le_Noir, Sisyphe                                               |
+| Przynależność             | Le Noir, Sisyphe                                               |
 | Słowa kluczowe            | Ładowanie, Wstrząs                                             |
 | Data aktualizacji         | 20261001                                                       |
 
@@ -3005,7 +3005,7 @@ Na początku walki za każdego 1 Sojusznika [Tożsamość Ładowania] na polu ws
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Lenistwo                                                       |
-| Przynależność             | Wedge                                                          |
+| Przynależność             | Biuro Klina                                                    |
 | Słowa kluczowe            | Oddech, Wstrząs                                                |
 | Data aktualizacji         | 20261112                                                       |
 

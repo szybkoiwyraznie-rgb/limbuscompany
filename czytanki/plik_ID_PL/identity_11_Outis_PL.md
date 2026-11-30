@@ -57,7 +57,7 @@
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Lenistwo                                                       |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Przynależność             | Limbus Company, LCB                                            |
 | Słowa kluczowe            | Rozdarcie                                                      |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -158,7 +158,7 @@ Gdy Poczytalność celu jest poniżej 0, zadaje +10% obrażeń
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | Blade_Lineage                                                  |
+| Przynależność             | Ród Ostrza                                                     |
 | Słowa kluczowe            | Oddech                                                         |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -265,7 +265,7 @@ Zadaje +20% obrażeń celom z HP poniżej 25%
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Lenistwo                                                       |
-| Przynależność             | G_Corp                                                         |
+| Przynależność             | Korp. G                                                        |
 | Słowa kluczowe            | Zatonięcie                                                     |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -372,7 +372,7 @@ W następnej turze nakłada 2 [Pośpiech] na siebie i Sojuszników przylegający
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 60%                                                            |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Seven                                                          |
+| Przynależność             | Stowarzyszenie Seven                                           |
 | Słowa kluczowe            | Rozdarcie                                                      |
 | Data aktualizacji         | 20230406                                                       |
 
@@ -497,7 +497,7 @@ Przy ataku słabą lub śmiertelną dla celu stroną zadaje +10% obrażeń
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Lenistwo                                                       |
-| Przynależność             | Molar                                                          |
+| Przynależność             | Biuro Trzonowca                                                |
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20231004                                                       |
 
@@ -631,7 +631,7 @@ Przy wywołaniu Wybuchu Wstrząsu u wroga zadaje obrażenia Lenistwa równe 30% 
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Cinq                                                           |
+| Przynależność             | Stowarzyszenie Cinq                                            |
 | Słowa kluczowe            | Oddech                                                         |
 | Data aktualizacji         | 20231221                                                       |
 
@@ -776,7 +776,7 @@ Jeżeli ten sojusznik jest Fikserem Stowarzyszenia Cinq, zadaje +10% obrażeń P
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | L_Corp                                                         |
+| Przynależność             | Korp. L                                                        |
 | Słowa kluczowe            | Podpalenie                                                     |
 | Data aktualizacji         | 20240111                                                       |
 
@@ -923,7 +923,7 @@ Jeżeli Umiejętność E.G.O zużywa 7+ zasobów E.G.O, zadaje dodatkowo +5% obr
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Wuthering_Heights                                              |
+| Przynależność             | Wichrowe Wzgórza                                               |
 | Słowa kluczowe            | Zatonięcie                                                     |
 | Data aktualizacji         | 20240328                                                       |
 
@@ -1051,7 +1051,7 @@ Moneta 4: [Przy Trafieniu] Jeżeli cel ma [Echa Rezydencji], zadaje obrażenia P
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Ring_Finger_Pointillism, Ring_Finger                           |
+| Przynależność             | Szkoła Pointylizmu, Serdeczny                                  |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20240516                                                       |
 
@@ -1211,7 +1211,7 @@ Odzyskuje dodatkowo 1 za każdy rodzaj negatywnego efektu posiadanego przez cel.
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | W_Corp                                                         |
+| Przynależność             | Korp. W                                                        |
 | Słowa kluczowe            | Ładowanie, Rozdarcie                                           |
 | Data aktualizacji         | 20240725                                                       |
 
@@ -1358,7 +1358,7 @@ Na koniec tury nakłada 1 [Wzrost Mocy Starcia] w następnej turze na ([Ładowan
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | La_Mancha_Land                                                 |
+| Przynależność             | La Manchaland                                                  |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20241017                                                       |
 
@@ -1560,7 +1560,7 @@ Przy trafieniu zadaje +0.5% obrażeń za każde 1 [Krwawienie] celu (maks. 10%)
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Lenistwo                                                       |
-| Przynależność             | Black_Beast_Rabbit, H_Corp                                     |
+| Przynależność             | Wataha Heishou - Gałąź Mao, Korp. H                            |
 | Słowa kluczowe            | Rozdarcie                                                      |
 | Data aktualizacji         | 20250320                                                       |
 
@@ -1709,7 +1709,7 @@ Zyskuje 1 [Pośpiech] w następnej turze (maks. 1 raz na turę)
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | T_Corp                                                         |
+| Przynależność             | Korp. T                                                        |
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20250731                                                       |
 
@@ -1878,7 +1878,7 @@ Jeżeli ma [Pożyczony Czas], jej Umiejętności zyskują Moc Końcowa +1
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Limbus_Company, Limbus_Company_Lca                             |
+| Przynależność             | Limbus Company, LCA                                            |
 | Słowa kluczowe            | Wstrząs, Zatonięcie                                            |
 | Data aktualizacji         | 20251231                                                       |
 
@@ -2084,7 +2084,7 @@ Na początku walki nakłada 1 [Ochrona] w następnej turze na 1 Sojusznika z naj
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 75%                                                            |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Spider_House, Middle_Finger                                    |
+| Przynależność             | Dom Pająków, Środkowy                                          |
 | Słowa kluczowe            | Podpalenie, Krwawienie                                         |
 | Data aktualizacji         | 20260528                                                       |
 
@@ -2642,7 +2642,7 @@ Na początku walki nakłada 1 [Wzrost Obrażeń] i 1 [Ochrona] na sojuszników w
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 55%                                                            |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Wedge                                                          |
+| Przynależność             | Biuro Klina                                                    |
 | Słowa kluczowe            | Wstrząs, Oddech                                                |
 | Data aktualizacji         | 20261112                                                       |
 

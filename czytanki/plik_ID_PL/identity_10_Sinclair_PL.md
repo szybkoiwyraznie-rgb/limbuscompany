@@ -58,7 +58,7 @@
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Przynależność             | Limbus Company, LCB                                            |
 | Słowa kluczowe            | Rozdarcie                                                      |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -157,7 +157,7 @@ Jeżeli w tej turze ginie sojusznik, zyskuje 1 Wzrost Mocy Ataku w następnej tu
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Blade_Lineage                                                  |
+| Przynależność             | Ród Ostrza                                                     |
 | Słowa kluczowe            | Oddech, Krwawienie                                             |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -284,7 +284,7 @@ za każdym razem, gdy sojusznik inny niż ta jednostka zyskuje Licznik Poise, ta
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55% / 20%                                                      |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | Zwei                                                           |
+| Przynależność             | Stowarzyszenie Zwei                                            |
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -399,7 +399,7 @@ Na początku walki nakłada 2 Wzrost Mocy Obrony i 1 Ochrony na postacie przyleg
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Lenistwo                                                       |
-| Przynależność             | Mariachi                                                       |
+| Przynależność             | Los Mariachis                                                  |
 | Słowa kluczowe            | Oddech, Zatonięcie                                             |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -516,7 +516,7 @@ Po skutecznym uniku, z szansą (Rezonans Przygnębienia x 5)%, Obniża Próg Prz
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 30%                                                      |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                          |
+| Przynależność             | Korp. N, Fanatyk Korp. N                                       |
 | Słowa kluczowe            | Krwawienie, Podpalenie                                         |
 | Data aktualizacji         | 20230504                                                       |
 
@@ -649,7 +649,7 @@ Jeżeli Poczytalność tego sojusznika jest poniżej 0, im niższa Poczytalnoś�
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 30%                                                      |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Atl                                                            |
+| Przynależność             | Sojusz Wyzwolenia Technologii                                  |
 | Słowa kluczowe            | Rozdarcie                                                      |
 | Data aktualizacji         | 20230629                                                       |
 
@@ -765,7 +765,7 @@ Przy trafieniu, jeżeli cel ma [Rozdarcie], zyskuje 1 Talizmanu
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | Molar                                                          |
+| Przynależność             | Biuro Trzonowca                                                |
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20230727                                                       |
 
@@ -883,7 +883,7 @@ Przy trafieniu awersem przy 10+ Licznika Wstrząsu, efekty monet nakładają o 1
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Cinq                                                           |
+| Przynależność             | Stowarzyszenie Cinq                                            |
 | Słowa kluczowe            | Oddech                                                         |
 | Data aktualizacji         | 20231221                                                       |
 
@@ -1013,7 +1013,7 @@ Na początku walki, jeżeli Szybkość wszystkich sojuszników jest wyższa niż
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | Dawn                                                           |
+| Przynależność             | Biuro Świtu                                                    |
 | Słowa kluczowe            | Podpalenie                                                     |
 | Data aktualizacji         | 20240502                                                       |
 
@@ -1242,7 +1242,7 @@ Gdy Sojusznik przydzielony na 1. pozycji trafi awersem, nakłada 1 Licznika [Pod
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 60%                                                            |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Zwei                                                           |
+| Przynależność             | Stowarzyszenie Zwei                                            |
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20241010                                                       |
 
@@ -1388,7 +1388,7 @@ Na koniec tury nakłada 1 [Pośpiech] i 3 [Wzrost Poziomu Obrony] w następnej t
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Devyat                                                         |
+| Przynależność             | Stowarzyszenie Diewiat'                                        |
 | Słowa kluczowe            | Rozdarcie                                                      |
 | Data aktualizacji         | 20241128                                                       |
 
@@ -1579,7 +1579,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z [Rozdarcie], nakłada 1
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50% / 20%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Middle_Finger                                                  |
+| Przynależność             | Środkowy                                                       |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20250403                                                       |
 
@@ -1764,7 +1764,7 @@ Na początku walki 1 Sojusznik z najniższym procentem obecnego HP zyskuje 2 [Wz
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | Thumb_Finger                                                   |
+| Przynależność             | Kciuk                                                          |
 | Słowa kluczowe            | Podpalenie, Wstrząs                                            |
 | Data aktualizacji         | 20250619                                                       |
 
@@ -1979,7 +1979,7 @@ Gdy zakończy atak 1 Sojusznik przydzielony najwcześniej na pozycji wśród To�
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Black_Beast_Chicken, H_Corp                                    |
+| Przynależność             | Wataha Heishou - Gałąź You, Korp. H                            |
 | Słowa kluczowe            | Rozdarcie, Podpalenie                                          |
 | Data aktualizacji         | 20250828                                                       |
 
@@ -2165,7 +2165,7 @@ Gdy Sojusznik z najwyższą Szybkością nakłada Moc [Podpalenie] albo [Rozdarc
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | Spider_House                                                   |
+| Przynależność             | Dom Pająków                                                    |
 | Słowa kluczowe            | Oddech, Krwawienie                                             |
 | Data aktualizacji         | 20260205                                                       |
 
@@ -2364,7 +2364,7 @@ Na koniec walki, przy Mocy [Oddech] 20+, zwiększa własny Licznik [Oddech] o 1
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 55%                                                            |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Le_Rouge, Sisyphe                                              |
+| Przynależność             | Le Rouge, Sisyphe                                              |
 | Słowa kluczowe            | Ładowanie, Krwawienie                                          |
 | Data aktualizacji         | 20261015                                                       |
 
@@ -2954,7 +2954,7 @@ Na koniec ataku Umiejętnością ataku ten sojusznik odzyskuje 5% Maks. HP (min.
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Wedge                                                          |
+| Przynależność             | Biuro Klina                                                    |
 | Słowa kluczowe            | Oddech, Wstrząs                                                |
 | Data aktualizacji         | 20261112                                                       |
 

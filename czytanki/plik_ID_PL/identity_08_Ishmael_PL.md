@@ -57,7 +57,7 @@
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Przynależność             | Limbus Company, LCB                                            |
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -156,7 +156,7 @@ Sojusznik z najniższym HP poniżej 50% Maks. HP zyskuje Moc Starcia +1 w starci
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 30%                                                      |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | R_Corp                                                         |
+| Przynależność             | Korp. R                                                        |
 | Słowa kluczowe            | Ładowanie, Zatonięcie                                          |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -297,7 +297,7 @@ jeżeli jednostka nie zada obrażeń w tej turze, traci 15 Poczytalności na kon
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 80% / 60%                                                      |
 | Grzech wyróżniony         | Zazdrość                                                       |
-| Przynależność             | Shi                                                            |
+| Przynależność             | Stowarzyszenie Shi                                             |
 | Słowa kluczowe            | Oddech                                                         |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -411,7 +411,7 @@ Przy HP poniżej 50% zyskuje o 1 więcej Oddechu z efektów Umiejętności
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55% / 20%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcc                             |
+| Przynależność             | Limbus Company, LCC                                            |
 | Słowa kluczowe            | Wstrząs, Rozdarcie                                             |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -535,7 +535,7 @@ Po wygranej w starciu każde trafienie nakłada 1 Wstrząsu
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 50% / 20%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Atl                                                            |
+| Przynależność             | Sojusz Wyzwolenia Technologii                                  |
 | Słowa kluczowe            | Wstrząs, Rozdarcie                                             |
 | Data aktualizacji         | 20230615                                                       |
 
@@ -656,7 +656,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Wstrząsu], nakład
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Liu                                                            |
+| Przynależność             | Stowarzyszenie Liu                                             |
 | Słowa kluczowe            | Podpalenie                                                     |
 | Data aktualizacji         | 20230706                                                       |
 
@@ -778,7 +778,7 @@ Zadaje +10% obrażeń Uderzenia za każde 3 Licznika Podpalenia celu (maks. 30%)
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Lenistwo                                                       |
-| Przynależność             | Molar                                                          |
+| Przynależność             | Biuro Trzonowca                                                |
 | Słowa kluczowe            | Zatonięcie, Wstrząs                                            |
 | Data aktualizacji         | 20230727                                                       |
 
@@ -907,7 +907,7 @@ Gdy Sojusznik z najniższym Maks. HP trafi awersem i efektem monety nakłada Lic
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Pequod_Crew                                                    |
+| Przynależność             | Załoga Pequoda                                                 |
 | Słowa kluczowe            | Krwawienie, Podpalenie, Oddech                                 |
 | Data aktualizacji         | 20240208                                                       |
 
@@ -1073,7 +1073,7 @@ Gdy 1 Sojusznik z najwyższą Poczytalnością zabił cel swoim atakiem, zyskuje
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Linton                                                         |
+| Przynależność             | Ród Edgarów                                                    |
 | Słowa kluczowe            | Oddech, Zatonięcie                                             |
 | Data aktualizacji         | 20240418                                                       |
 
@@ -1212,7 +1212,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością atakuje cel z [Zatonięcie], zadaje +
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55%                                                            |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Zwei                                                           |
+| Przynależność             | Stowarzyszenie Zwei                                            |
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20241003                                                       |
 
@@ -1389,7 +1389,7 @@ Na początku walki nakłada 2 [Wzrost Poziomu Obrony] na Tożsamość, której H
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Zazdrość                                                       |
-| Przynależność             | Black_Cloud                                                    |
+| Przynależność             | Klan Kurokumo                                                  |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20250206                                                       |
 
@@ -1564,7 +1564,7 @@ Na początku walki nakłada 1 [Czarna Chmura] na Tożsamości Klanu Kurokumo prz
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 15%                                                |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | Family_Ga, H_Corp                                              |
+| Przynależność             | Ród Jia, Korp. H                                               |
 | Słowa kluczowe            | Rozdarcie, Oddech                                              |
 | Data aktualizacji         | 20250605                                                       |
 
@@ -1785,7 +1785,7 @@ Na początku walki Tożsamość z HP równym 50% Maks. HP lub niższym, która u
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                      |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | Jeong_Office, Oufi_Coop                                        |
+| Przynależność             | Biuro Jeonga, Biuro Współpracujące - Öufi                      |
 | Słowa kluczowe            | Wstrząs, Zatonięcie                                            |
 | Data aktualizacji         | 20251106                                                       |
 
@@ -2020,7 +2020,7 @@ Na początku walki, gdy 1 Sojusznik z najniższą Poczytalnością trafi awersem
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50% / 30%                                                      |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Middle_Finger, Spider_House                                    |
+| Przynależność             | Środkowy, Dom Pająków                                          |
 | Słowa kluczowe            | Krwawienie, Podpalenie                                         |
 | Data aktualizacji         | 20260122                                                       |
 
@@ -2217,7 +2217,7 @@ Przy Pełnym Rezonansie Zazdrości, podstawowe Umiejętności Tożsamości przyd
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 40%                                                            |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcd, Blade_Lineage              |
+| Przynależność             | Limbus Company, LCD, Ród Ostrza                                |
 | Słowa kluczowe            | Krwawienie, Oddech                                             |
 | Data aktualizacji         | 20260611                                                       |
 
@@ -2555,7 +2555,7 @@ Na koniec Umiejętności zyskuje 1 [Warsztat Mook - Ye [銳] II Dobycie Ostrza] 
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | Le_Rouge, Sisyphe                                              |
+| Przynależność             | Le Rouge, Sisyphe                                              |
 | Słowa kluczowe            | Krwawienie, Ładowanie                                          |
 | Data aktualizacji         | 20260917                                                       |
 

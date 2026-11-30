@@ -58,7 +58,7 @@
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 30%                                                      |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Przynależność             | Limbus Company, LCB                                            |
 | Słowa kluczowe            | Rozdarcie                                                      |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -161,7 +161,7 @@ Na początku fazy walki 1 Sojusznik z najniższym HP odzyskuje 5 HP
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | Liu                                                            |
+| Przynależność             | Stowarzyszenie Liu                                             |
 | Słowa kluczowe            | Podpalenie                                                     |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -282,7 +282,7 @@ Monety od 3. włącznie nakładają 1 Podpalenia przy trafieniu
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | G_Corp                                                         |
+| Przynależność             | Korp. G                                                        |
 | Słowa kluczowe            | Rozdarcie                                                      |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -396,7 +396,7 @@ Przy HP poniżej 25% odzyskuje 5% Maks. HP przy wygranej w starciu
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 30%                                                      |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Backstreet_Cook                                                |
+| Przynależność             | R.P.M.                                                         |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20230420                                                       |
 
@@ -509,7 +509,7 @@ Zwiększa leczenie pasywki „Ruch Kuchenny” Szef Kuchni Ryōshū R.B.O.P. o 5
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Trouble_Shooter                                                |
+| Przynależność             | Warsztat Różanego Klucza                                       |
 | Słowa kluczowe            | Ładowanie, Wstrząs, Rozdarcie                                  |
 | Data aktualizacji         | 20230608                                                       |
 
@@ -630,7 +630,7 @@ Nakłada +1 Rozdarcia na cele posiadające [Wstrząs]
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Lenistwo                                                       |
-| Przynależność             | Zwei                                                           |
+| Przynależność             | Stowarzyszenie Zwei                                            |
 | Słowa kluczowe            | —                                                              |
 | Data aktualizacji         | 20230810                                                       |
 
@@ -759,7 +759,7 @@ Jeżeli 1 Sojusznik z najwyższym Maks. HP jest celem 2 lub więcej ataków, zys
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Dual_Hook_Pirate                                               |
+| Przynależność             | Piraci Podwójnego Haka                                         |
 | Słowa kluczowe            | Oddech, Krwawienie                                             |
 | Data aktualizacji         | 20231116                                                       |
 
@@ -904,7 +904,7 @@ Gdy 1 Sojusznik z największą liczbą Oddechu pokona wroga, zyskuje 1 Wzrostu O
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Black_Cloud                                                    |
+| Przynależność             | Klan Kurokumo                                                  |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20240222                                                       |
 
@@ -1039,7 +1039,7 @@ Gdy 1 Sojusznik z najniższą Szybkością trafi wroga z 7+ [Krwawienie], nakła
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | Linton                                                         |
+| Przynależność             | Ród Edgarów                                                    |
 | Słowa kluczowe            | Zatonięcie                                                     |
 | Data aktualizacji         | 20240404                                                       |
 
@@ -1181,7 +1181,7 @@ Na początku walki 1 Sojusznik z najniższą Poczytalnością traci 5 Poczytalno
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 80%                                                            |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | La_Mancha_Land                                                 |
+| Przynależność             | La Manchaland                                                  |
 | Słowa kluczowe            | Krwawienie, Rozdarcie                                          |
 | Data aktualizacji         | 20241031                                                       |
 
@@ -1385,7 +1385,7 @@ W tym spotkaniu, gdy otrzymuje obrażenia sprowadzające HP do 0, nie otrzymuje 
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 0%                                                       |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Firepunch_Office                                               |
+| Przynależność             | Biuro Ognistej Pięści                                          |
 | Słowa kluczowe            | Podpalenie                                                     |
 | Data aktualizacji         | 20250306                                                       |
 
@@ -1552,7 +1552,7 @@ Przy 1+ [Paliwo Dystryktu 12] lub [Przegrzane Paliwo], gdy Przełamuje albo poko
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Black_Beast_Snake, H_Corp                                      |
+| Przynależność             | Wataha Heishou - Gałąź Si, Korp. H                             |
 | Słowa kluczowe            | Rozdarcie, Oddech                                              |
 | Data aktualizacji         | 20250515                                                       |
 
@@ -1711,7 +1711,7 @@ Jeżeli ginie w tym spotkaniu: każdej tury na początku walki nakłada 2 [Oddec
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Lenistwo                                                       |
-| Przynależność             | Nightstiletto                                                  |
+| Przynależność             | Nocne Szydła                                                   |
 | Słowa kluczowe            | Wstrząs, Krwawienie                                            |
 | Data aktualizacji         | 20251106                                                       |
 
@@ -1951,7 +1951,7 @@ Na koniec ataku podstawową Umiejętnością sojusznika, jeżeli wróg (Rdzeń) 
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 40%                                                            |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | Limbus_Company, Limbus_Company_Lce                             |
+| Przynależność             | Limbus Company, LCE                                            |
 | Słowa kluczowe            | Zatonięcie, Podpalenie                                         |
 | Data aktualizacji         | 20260205                                                       |
 
@@ -2203,7 +2203,7 @@ Na koniec tury stosuje poniższe efekty na sojusznika z najwcześniejszą kolejn
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Zazdrość                                                       |
-| Przynależność             | Limbus_Company, Limbus_Company_Lce                             |
+| Przynależność             | Limbus Company, LCE                                            |
 | Słowa kluczowe            | Ładowanie, Rozdarcie                                           |
 | Data aktualizacji         | 20260319                                                       |
 
@@ -2492,7 +2492,7 @@ Na koniec tury 3 sojuszników z najwcześniejszą kolejnością Przydziału każ
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 55%                                                            |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | Dawn                                                           |
+| Przynależność             | Biuro Świtu                                                    |
 | Słowa kluczowe            | Podpalenie, Wstrząs                                            |
 | Data aktualizacji         | 20260709                                                       |
 
@@ -2839,7 +2839,7 @@ Jeżeli Biuro Świtu Fikser Sinclair jest na polu bitwy, przy trafieniu dodatkow
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 50% / 30%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Le_Rouge, Sisyphe                                              |
+| Przynależność             | Le Rouge, Sisyphe                                              |
 | Słowa kluczowe            | Krwawienie, Ładowanie                                          |
 | Data aktualizacji         | 20261126                                                       |
 

@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[id=971024].desc": {
-      "pl": "Tajna kryjówka Yurodiviye. Yurodivy z zapałem recytuje teksty, które przekazał im Święty.\n\n„Staliśmy się niczym więcej niż trybikami w maszynie, która istnieje wyłącznie dla przemysłowców, burżuazji i Skrzydeł.”\n\n„Cóż innego, jakie inne ludzkie więzi pozostały między Obywatelami poza wąskim własnym interesem i bezdusznymi więzami tworzonymi przez kapitał?\n\n„Wobec tego odrzucimy zimny, pozbawiony uczuć metal, który nazywamy monetą; zamiast tego wymieniać się będziemy ciepłem, którego wzajemnie potrzebujemy!”\n\n„Dla mających prawa Gniazd są tarczami chroniącymi ich przywileje; dla nieposiadających są natomiast łańcuchami, które nas kują!”\n\n„Więc wzniecimy się przeciw prawom Gniazda! Pokażemy im gniew nieposiadających!”\n\n„Yurodiviye nie ma do stracenia nic prócz naszych łańcuchów; a do zdobycia — świat, w którym nikt nie zna głodu!”\n\nYurodivy nagle wskazuje w naszą stronę.\n\nWygląda na to, że będziemy musieli coś odpowiedzieć.",
+      "pl": "Tajna kryjówka Jurodiwych. Jurodiwy z zapałem recytuje teksty, które przekazał im Święty.\n\n„Staliśmy się niczym więcej niż trybikami w maszynie, która istnieje wyłącznie dla przemysłowców, burżuazji i Skrzydeł.”\n\n„Cóż innego, jakie inne ludzkie więzi pozostały między Obywatelami poza wąskim własnym interesem i bezdusznymi więzami tworzonymi przez kapitał?\n\n„Wobec tego odrzucimy zimny, pozbawiony uczuć metal, który nazywamy monetą; zamiast tego wymieniać się będziemy ciepłem, którego wzajemnie potrzebujemy!”\n\n„Dla mających prawa Gniazd są tarczami chroniącymi ich przywileje; dla nieposiadających są natomiast łańcuchami, które nas kują!”\n\n„Więc wzniecimy się przeciw prawom Gniazda! Pokażemy im gniew nieposiadających!”\n\n„Jurodiwi nie mają do stracenia nic prócz łańcuchów; a do zdobycia — świat, w którym nikt nie zna głodu!”\n\nJurodiwy nagle wskazuje w naszą stronę.\n\nWygląda na to, że będziemy musieli coś odpowiedzieć.",
       "kr_sha256": "e09cd9ba3c198f887dad7498f6fdcc78778c7d9c89117b8f61a9eae71af062c1",
       "en_sha256": "99a57e2dea8e249e9b7c14772b89ce9bdee5e039ca471623dcfbe87bed68fd0c",
       "origin": "ai"
@@ -493,7 +493,7 @@
       "origin": "ai"
     },
     "dataList[id=971024].options[#0].message": {
-      "pl": "Y-Yurodiviye Miasta, zjednoczcie się!",
+      "pl": "J-Jurodiwi Miasta, zjednoczcie się!",
       "kr_sha256": "3f7876fcbe089875d39a841a3facd1d645199b35f2f2c146a763a49334ee0bdd",
       "en_sha256": "6bc8f60039e76ac14420d932b8f8f10839b820c924a74c2994834e77ecf5429e",
       "origin": "ai"
@@ -511,7 +511,7 @@
       "origin": "ai"
     },
     "dataList[id=971024].options[#1].result[#0]": {
-      "pl": "Ledwie Grzesznik kończy, w pokoju natychmiast robi się zimno i cicho.\n\nYurodivy wyglądający na przywódcę wskazuje na drzwi i daje znak, byście wyszli.\n\nOpuszczacie miejsce, zanim coś się stanie.",
+      "pl": "Ledwie Grzesznik kończy, w pokoju natychmiast robi się zimno i cicho.\n\nJurodiwy wyglądający na przywódcę wskazuje na drzwi i daje znak, byście wyszli.\n\nOpuszczacie miejsce, zanim coś się stanie.",
       "kr_sha256": "0e494c4806c3a1d542e2658549a5be0f5c136926c3c5c912686b0d04a71fe4db",
       "en_sha256": "21ace796d7bab845acb27970028b11118c20fc6562e8a1a7783c999091a25b4f",
       "origin": "ai"

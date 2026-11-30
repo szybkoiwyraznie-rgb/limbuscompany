@@ -57,7 +57,7 @@
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                             |
+| Przynależność             | Limbus Company, LCB                                            |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -164,7 +164,7 @@ Przy trafieniu 50% szansy na nałożenie 1 Krwawienia.
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | Black_Cloud                                                    |
+| Przynależność             | Klan Kurokumo                                                  |
 | Słowa kluczowe            | Krwawienie, Oddech                                             |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -299,7 +299,7 @@ Przy 5+ [Oddech] Kontra używa Umiejętności 3
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcc                             |
+| Przynależność             | Limbus Company, LCC                                            |
 | Słowa kluczowe            | —                                                              |
 | Data aktualizacji         | 20230227                                                       |
 
@@ -408,7 +408,7 @@ Zadaje +10% obrażeń wrogom, którzy w tej turze użyli Umiejętności obrony.
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                          |
+| Przynależność             | Korp. N, Fanatyk Korp. N                                       |
 | Słowa kluczowe            | Krwawienie                                                     |
 | Data aktualizacji         | 20230309                                                       |
 
@@ -520,7 +520,7 @@ Gdy wróg ginie, Sojusznik z najwyższą Poczytalnością zyskuje w następnej t
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Trouble_Shooter                                                |
+| Przynależność             | Warsztat Różanego Klucza                                       |
 | Słowa kluczowe            | Wstrząs, Ładowanie                                             |
 | Data aktualizacji         | 20230601                                                       |
 
@@ -650,7 +650,7 @@ Gdy 1 Sojusznik z najniższą Szybkością wywołuje [Wybuch Wstrząsu], zwięks
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×1 (Zwykła), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55% / 20%                                                      |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | Zwei                                                           |
+| Przynależność             | Stowarzyszenie Zwei                                            |
 | Słowa kluczowe            | Oddech                                                         |
 | Data aktualizacji         | 20230713                                                       |
 
@@ -764,7 +764,7 @@ Na początku walki Sojusznik z najniższym procentem HP zyskuje 1 Tarczy za każ
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Gniew                                                          |
-| Przynależność             | Dieci                                                          |
+| Przynależność             | Stowarzyszenie Dieci                                           |
 | Słowa kluczowe            | Zatonięcie                                                     |
 | Data aktualizacji         | 20230921                                                       |
 
@@ -897,7 +897,7 @@ Na koniec tury przy 3 [Zgłębiona Wiedza] usuwa 1 negatywny efekt nałożony na
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Lenistwo                                                       |
-| Przynależność             | Liu                                                            |
+| Przynależność             | Stowarzyszenie Liu                                             |
 | Słowa kluczowe            | Podpalenie                                                     |
 | Data aktualizacji         | 20240307                                                       |
 
@@ -1036,7 +1036,7 @@ Na początku walki, jeżeli wszyscy wrogowie mają 6+ Mocy [Podpalenie], nakład
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×2 (Zabójcza), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                |
 | Grzech wyróżniony         | Zazdrość                                                       |
-| Przynależność             | T_Corp                                                         |
+| Przynależność             | Korp. T                                                        |
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20240627                                                       |
 
@@ -1181,7 +1181,7 @@ Przy otrzymaniu obrażeń od wrogów posiadających [Zawieszenie Czasu] otrzymuj
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Żądza                                                          |
-| Przynależność             | Devyat                                                         |
+| Przynależność             | Stowarzyszenie Diewiat'                                        |
 | Słowa kluczowe            | Rozdarcie                                                      |
 | Data aktualizacji         | 20240919                                                       |
 
@@ -1370,7 +1370,7 @@ Przy Odwrócie nakłada 1 [Wzrost Mocy Starcia] w następnej turze na 2 sojuszni
 | Odporności                | Cięcie ×2 (Zabójcza), Kłucie ×0,5 (Odporna), Obuch ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 30%                                                      |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | La_Mancha_Land                                                 |
+| Przynależność             | La Manchaland                                                  |
 | Słowa kluczowe            | Krwawienie, Rozdarcie                                          |
 | Data aktualizacji         | 20241114                                                       |
 
@@ -1603,7 +1603,7 @@ Na koniec tury zmniejsza Moc [Krwawienie] do 6 u 1 Sojusznika z najwyższą Moc�
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                |
 | Grzech wyróżniony         | Pycha                                                          |
-| Przynależność             | Black_Beast_Snake, H_Corp                                      |
+| Przynależność             | Wataha Heishou - Gałąź Si, Korp. H                             |
 | Słowa kluczowe            | Rozdarcie, Oddech                                              |
 | Data aktualizacji         | 20250515                                                       |
 
@@ -1757,7 +1757,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością zada wrogowi obrażenia [Rozdarcie], 
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×0,5 (Odporna), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50%                                                            |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | L_Corp                                                         |
+| Przynależność             | Korp. L                                                        |
 | Słowa kluczowe            | Ładowanie, Zatonięcie                                          |
 | Data aktualizacji         | 20250717                                                       |
 
@@ -2150,7 +2150,7 @@ Przy Poczytalności -30 lub niższej zamiast tego Monet Minus zyskują Moc Końc
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 35%                                                      |
 | Grzech wyróżniony         | Przygnębienie                                                  |
-| Przynależność             | R_Corp                                                         |
+| Przynależność             | Korp. R                                                        |
 | Słowa kluczowe            | Ładowanie, Zatonięcie                                          |
 | Data aktualizacji         | 20251218                                                       |
 
@@ -2322,7 +2322,7 @@ Przy HP poniżej 35% podstawowe Umiejętności ataku zyskują Moc Końcowa +1
 | Odporności                | Cięcie ×1 (Zwykła), Kłucie ×2 (Zabójcza), Obuch ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 60% / 30%                                                      |
 | Grzech wyróżniony         | Obżar.                                                         |
-| Przynależność             | Ring_Finger, Ring_Finger_Fauvism                               |
+| Przynależność             | Serdeczny, Szkoła Fowizmu                                      |
 | Słowa kluczowe            | Krwawienie, Zatonięcie                                         |
 | Data aktualizacji         | 20260416                                                       |
 
@@ -2614,7 +2614,7 @@ Nakłada poniższe efekty na Tożsamość przydzieloną najwcześniej na pozycji
 | Odporności                | Cięcie ×0,5 (Odporna), Kłucie ×1 (Zwykła), Obuch ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60%                                                            |
 | Grzech wyróżniony         | Lenistwo                                                       |
-| Przynależność             | Thumb_Finger, Spider_House, Sevenfamilies_Canceled             |
+| Przynależność             | Kciuk, Dom Pająków, Siedem Rodzin                              |
 | Słowa kluczowe            | Podpalenie, Wstrząs                                            |
 | Data aktualizacji         | 20260625                                                       |
 
