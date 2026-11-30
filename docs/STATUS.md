@@ -17,8 +17,10 @@ interfejsu głównego, `197` mówców/tytułów/miejsc) oraz tymczasowy przekła
 - **Fala 4 (tur ciągły, 2026-12-01): ZAKOŃCZONA.** Announcer 1979/1979, BgmLyrics
   506/506, StoryTheater-lore 134/134, AbEvents 3122/3122, EGOvoice 375/375,
   SpeechBubbles/AbnoGuides pełne, **RPGSystem 6742/6742 KOMPLETNE**
-  (E-034…E-083, parts_81..130; realny koniec serii = seq 19405, seqy 19406+
-  w pool — wykluczone; stary szacunek „977 do ≈19950" błędny). Resztki
+  (E-034…E-083, parts_81..130; scope = 6880 rekordów, koniec serii na
+  seq 19405 — powyżej brak danych; 138 seqów pokryte `pool.json`, realna
+  robota = 6742; stary szacunek „977 do ≈19950” = pomieszanie liści par
+  z seqami). Resztki
   PersonVoice/StoryTheater dociągnięte (E-084). Pozostałość: **PV 2895 seq
   bez PL** = odłożona decyzja właściciela („PV post-Canto V — osobna decyzja”).
   Patch v28 na Dysku (`1vf7BIr2ExkV57nQvyAR0OCyCG06momtO`), starsze wersje

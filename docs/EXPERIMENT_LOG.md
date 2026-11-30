@@ -1562,12 +1562,16 @@ fetch+reset --hard origin skuteczna):
   z apply idempotentnego — WSZYSTKIE famy fali 4 = 0 braków poza **PV 2895
   seq bez PL** (odłożona decyzja usera: „PV post-Canto V — osobna decyzja”).
 
-**Odkrycie strukturalne**: RPGSystem realnie kończy się na **19405** —
-seqy 19406+ (138 szt.) są w pool (wykluczone); stary szacunek „missing 977,
-koniec ≈19950” był błędny. Total do tłumaczenia = scope minus pool =
-**6742** → **6742/6742 DONE**. Progress-licznik „5765/6043/6182” liczył
-liście par, nie seqy — mylący; prawdziwy stan weryfikowany dry-runem
-(`pomijam 15` po parts_129).
+**Odkrycie strukturalne (korekta po pytaniu właściciela)**: scope RPGSystem
+ma 6880 rekordów i kończy się na seq **19405** — powyżej NIE MA seqów w danych
+gry. 138 seqów serii (12534–19374, m.in. krótkie etykiety: Nail→Gwóźdź,
+Hammer→Młotek) było już przetłumaczonych przed parts pipeline i leży w
+`pool.json` — builder je pomija, apply wypełnia je z pool. Realna robota =
+6880 − 138 = **6742** → **6742/6742 DONE**. Stary szacunek „missing 977,
+koniec ≈19950” powstał z pomieszania jednostek: licznik „5765” liczył
+liście par (multi-addr), nie seqy; faktyczny brak od 18971 = 435 seqów
+(431 novel + 4 z pool). Stan weryfikowany dry-runem (`pomijam 15` po
+parts_129).
 
 **Patch v28:** 7 695 807 B, SHA-256
 `3607a0bef899c4d08ee07c8277de065ed7e3b0a4708bb72b0d71b3e7c1da77ff`;
