@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=9020501].name": {
-      "pl": "Experiment Goal - Maturation",
+      "pl": "Cel Eksperymentu - Dojrzewanie",
       "kr_sha256": "051b2c0011053f7e23f29601a7a94dc4d16e1afe571644207523deaa5dab8703",
       "en_sha256": "910244ea9057f3a37cf799615001cca05baa8b951a83ea55a5b9c7be055fbfbd",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=9020601].name": {
-      "pl": "Experiment Goal - Germination",
+      "pl": "Cel Eksperymentu - Kiełkowanie",
       "kr_sha256": "12874f02587a8fcfb459bd217104a2398cd22b00fb2b43560861442ac91dc742",
       "en_sha256": "a46f77be430129988efea744548aacc0a586287417d9d1686413143960b94ac6",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=9020701].name": {
-      "pl": "Experiment Goal - Blossom",
+      "pl": "Cel Eksperymentu - Rozkwit",
       "kr_sha256": "fff149af6104645f11df655be52f306c07d91cf4d1243c29c64684360a386d4a",
       "en_sha256": "cca517394a20c1d95933ddb6b6ae1a3c400a4f8f6a0564c42c5dbe3c11a52e0d",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=9020801].name": {
-      "pl": "Talisman Sorcerer",
+      "pl": "Czarownik Talizmanów",
       "kr_sha256": "c60d1fe9cd47fd0f781376d0086af1f23b09d5d25fabb6e36733e62051083eec",
       "en_sha256": "18e9a89553903aa0a41ec2c29acd7e33bf0ecd5b8c84b92b4ffd79ac8a982f71",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=9020802].name": {
-      "pl": "Proliferating Misfortune",
+      "pl": "Rozprzestrzeniające się Nieszczęście",
       "kr_sha256": "cbcf67c55442f5a35d5feb57c86735a18354ff6b1b3948cb583dd5357b67dc12",
       "en_sha256": "df128f176934a24d201d7f81e40b874272bc99c8a54ae9e501f9679dd7302dd0",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=9020803].name": {
-      "pl": "Wicked Energy",
+      "pl": "Nikczemna Energia",
       "kr_sha256": "fcf287c1be89fa985ebea1299dcefe5402f0a682668a415cf0996e467e56f009",
       "en_sha256": "7e60445dfb549c1972b2c3eedcc436d6a0732934fd1a0bd129baf77481e45a9f",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=9020901].name": {
-      "pl": "Skilled Talisman Sorcerer",
+      "pl": "Biegły Czarownik Talizmanów",
       "kr_sha256": "e684017ca6c850a1d9f9398a1253ad2e80bdd12f382d60c4b29bf1212e0a8570",
       "en_sha256": "b955f0d50bc9a122d9f2231c3d0feaad7db90f67af6a4d7052d12bd807e56dd3",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=9020902].name": {
-      "pl": "Soul Siphon Technique",
+      "pl": "Technika Wysysania Dusz",
       "kr_sha256": "3ebf93e4d52cdcc6ca2902fe53aab84dec8a94d6b6a5fa54d07636f9850e30a4",
       "en_sha256": "1ece09fa33d4113b1dbba198755d73b309bae89bf2ac0fb7f154b4139c09a113",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=9020903].name": {
-      "pl": "Wicked Energy",
+      "pl": "Nikczemna Energia",
       "kr_sha256": "fcf287c1be89fa985ebea1299dcefe5402f0a682668a415cf0996e467e56f009",
       "en_sha256": "7e60445dfb549c1972b2c3eedcc436d6a0732934fd1a0bd129baf77481e45a9f",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=9021001].name": {
-      "pl": "Rival Candidate",
+      "pl": "Rywalizujący Kandydat",
       "kr_sha256": "a4f05e8277e55d5acbe082e4d8eacb9b57fc1a27f534c117c0d91dbf86b6a5dd",
       "en_sha256": "e9a68884bcee301e387d937c4f83f1eeefe211705e7a728bfdd22ae84e9db51d",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=9021002].name": {
-      "pl": "Shi(史) Family Charge Circuitry",
+      "pl": "Obwody Ładowania Rodu Shi (史)",
       "kr_sha256": "da0419ff3dc1829c0dc9e8a404ced0496030cd57b569c859d2db3b61f1bf4ba1",
       "en_sha256": "04038fc06541f22769f4ebec90a31489a3575a2d7bc9ff205a19aec6816e1d2e",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=9021003].name": {
-      "pl": "Charge Circuitry Activation",
+      "pl": "Aktywacja Obwodów Ładowania",
       "kr_sha256": "7146c20e3054b9aaffb1a399c126ef8659a3e7a4edc9118032b3b124fc56fc79",
       "en_sha256": "a549b9725616ad8874c7610d9c95ebbd38e716de7dec7f41a95e374e91cf8490",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=9021004].name": {
-      "pl": "Overload",
+      "pl": "Przeciążenie",
       "kr_sha256": "9fd698ba5d34442f097bf678d8a2b0659ab225d585c2727b77b80bc698d341f6",
       "en_sha256": "3b782428828dd6d141cd5eb1e5ef18bf693db784f3ef6a647e072ab86edf9172",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=9021201].name": {
-      "pl": "Severe Overload",
+      "pl": "Poważne Przeciążenie",
       "kr_sha256": "0225f9cae8c0ca504df8016803b01750382a877936c60c264fe47c7fc967a0a4",
       "en_sha256": "e66191d85aa1177d25ae70087db450a805ebfeee76a1495eb84ebe72ef141126",
       "origin": "ai"

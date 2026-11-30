@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=148502].name": {
-      "pl": "Hallowed Candles of Retribution",
+      "pl": "Uświęcone Świece Odwetu",
       "kr_sha256": "6514233c06fe671fb5ae0d15915ab6fd0b04f4690a5cd94e6ed7b24eec56144d",
       "en_sha256": "87e24428f60ac3848813351c79f6264ba6010a992724db0e6240a3aec5fd4f1f",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=148503].name": {
-      "pl": "Tears shall soak the cloth",
+      "pl": "Łzy nasączą płótno",
       "kr_sha256": "3bdf1679062a3890f9148b3c034a533ac56aa12940036d2a01a0e5dc3338f4b3",
       "en_sha256": "ab8f3aa3d753f33a5760c71a12e2ec50cf36a44ed9c0d29bf07716d2d099ff46",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=148504].name": {
-      "pl": "Perfect Conservation",
+      "pl": "Doskonałe Zachowanie",
       "kr_sha256": "3158b6e1fe0733a1f5fa9c0572780d8e50b13ef47f29513e95a63515c402be35",
       "en_sha256": "470b9bd63f5531b0e7ec57642081ae3f5066b23ee224f3d9a933be5b0059f5b0",
       "origin": "ai"
@@ -97,13 +97,13 @@
       "origin": "ai"
     },
     "dataList[id=148511].flavor": {
-      "pl": "\"That which betokeneth stillness and change... is reserved for none but God...!!\"",
+      "pl": "„To, co wyobraża bezruch i przemianę… należy jeno do Boga…!!”",
       "kr_sha256": "94db580bce7771d44132cfb518340bd87bb67fede8ca81ed518363713be61ed4",
       "en_sha256": "84a9498162e0c705e52e08374bef23c5f3283e29cd4e8c56220e487d84f58eb5",
       "origin": "ai"
     },
     "dataList[id=148511].name": {
-      "pl": "... Impossible!",
+      "pl": "…Niemożliwe!",
       "kr_sha256": "758e61edf9a05f1f1c09102a4c164cdb47bf92ba5ba8c3bec116f4c8df77c74b",
       "en_sha256": "4da0dc23a8ab789ab3acacf6ace75a1b965f8173bd9f60838d4c1aa143d6f6d4",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=148601].name": {
-      "pl": "As Ordained by the Rule of Conservation",
+      "pl": "Jak Nakazuje Zasada Zachowania",
       "kr_sha256": "ed015bcce3f518c6cd72420b1fe0ad7fc5e866b27a5db2e1f102fcfb81d7133c",
       "en_sha256": "47117fbc040793f030cce6f8e4459d58172aa006d259e4f773c89dd121d29cec",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=148603].name": {
-      "pl": "Tears shall soak the cloth, cloth shall close about the throat...",
+      "pl": "Łzy nasączą płótno, płótno zaciśnie się na gardle…",
       "kr_sha256": "eb669e422e10297fb664c8ecea8408467d0715959e7c2b130891bd69c6577863",
       "en_sha256": "740024d29943cccb09e85128e2d1823af5b63d37a3eabc1a3801aa4cc5b54297",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=148604].name": {
-      "pl": "Perfect Conservation",
+      "pl": "Doskonałe Zachowanie",
       "kr_sha256": "3158b6e1fe0733a1f5fa9c0572780d8e50b13ef47f29513e95a63515c402be35",
       "en_sha256": "470b9bd63f5531b0e7ec57642081ae3f5066b23ee224f3d9a933be5b0059f5b0",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=148605].name": {
-      "pl": "Implements of Confession",
+      "pl": "Narzędzia Spowiedzi",
       "kr_sha256": "9318ecee88b233ce5bacbfdec06229479ac42c86129f3c3a486b24d092f5ea1f",
       "en_sha256": "31f818b5f2bba5c839c7c3308008d3886fb2b436fa19616b5c12c37cc5e9ac5f",
       "origin": "ai"
@@ -223,13 +223,13 @@
       "origin": "ai"
     },
     "dataList[id=148611].flavor": {
-      "pl": "\"That which betokeneth stillness and change... is reserved for none but God...!!\"",
+      "pl": "„To, co wyobraża bezruch i przemianę… należy jeno do Boga…!!”",
       "kr_sha256": "94db580bce7771d44132cfb518340bd87bb67fede8ca81ed518363713be61ed4",
       "en_sha256": "84a9498162e0c705e52e08374bef23c5f3283e29cd4e8c56220e487d84f58eb5",
       "origin": "ai"
     },
     "dataList[id=148611].name": {
-      "pl": "... Impossible!",
+      "pl": "…Niemożliwe!",
       "kr_sha256": "758e61edf9a05f1f1c09102a4c164cdb47bf92ba5ba8c3bec116f4c8df77c74b",
       "en_sha256": "4da0dc23a8ab789ab3acacf6ace75a1b965f8173bd9f60838d4c1aa143d6f6d4",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=148701].name": {
-      "pl": "\"As Ordained by the Rule of Conservation\"",
+      "pl": "„Jak Nakazuje Zasada Zachowania”",
       "kr_sha256": "f8e606ee8cccb1e05f88ecf69c9f84912ed74fb677f4cbada91c3a20608d1123",
       "en_sha256": "0e3d94456d751c86d17467b79624f768311eb848a3e0c5022ddb1b295495f8bd",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=148702].name": {
-      "pl": "\"Dies Irae\"",
+      "pl": "„Dies Irae”",
       "kr_sha256": "e120f00923a19bf15837e63b1b9a3b9c8697c0d7b3097cb8637f34ea875db2bc",
       "en_sha256": "87e84c8a0c06cbcdbf573495523071b2fc7fbbeb896e04d1d130da1308dc1214",
       "origin": "ai"
@@ -289,13 +289,13 @@
       "origin": "ai"
     },
     "dataList[id=148703].flavor": {
-      "pl": "“About time you started 'praying,' don't you think?”",
+      "pl": "„Nie sądzisz, że czas zacząć się »modlić«?”",
       "kr_sha256": "a9c5fb59953ade2205bfe6e76b3564019ec4a0f35af0f25e068114ca007c9ded",
       "en_sha256": "05c0020525840d2e05572afff14f36e456c229eae967c8339cd3bc0188c364b9",
       "origin": "ai"
     },
     "dataList[id=148703].name": {
-      "pl": "Tears shall soak the cloth, cloth shall close about the throat... now I can't even remember what's next.",
+      "pl": "Łzy nasączą płótno, płótno zaciśnie się na gardle… nie pamiętam już, co dalej.",
       "kr_sha256": "82ea55879a8181ad82592e12499c28de6831d794dcee06ff6d7845c6a7d8a9ca",
       "en_sha256": "89fb56e0d16b35e3b69716272f6b8af01730111171cf6bd8c9caf01a97aafafd",
       "origin": "ai"
@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[id=148704].name": {
-      "pl": "Perfect Conservation",
+      "pl": "Doskonałe Zachowanie",
       "kr_sha256": "3158b6e1fe0733a1f5fa9c0572780d8e50b13ef47f29513e95a63515c402be35",
       "en_sha256": "470b9bd63f5531b0e7ec57642081ae3f5066b23ee224f3d9a933be5b0059f5b0",
       "origin": "ai"
@@ -337,13 +337,13 @@
       "origin": "ai"
     },
     "dataList[id=148705].flavor": {
-      "pl": "\"According to the manual... when this happens, everything has to be readjusted. It's all been laid out in the regulations already. You can see it right here in the manual... ah. Right. You can't see this from where you are.\"",
+      "pl": "„Według instrukcji… w takiej sytuacji trzeba wszystko wyregulować od nowa. Wszystko jest już w przepisach. Widać to tutaj, w instrukcji… ach. No tak. Ze swojego miejsca tego nie zobaczysz.”",
       "kr_sha256": "3ce97d8c96d4654816d7531d606a37e62bfbe045e4a59f4b45139f5c66077b28",
       "en_sha256": "84d8cf2f7c6f2302089309d8614f1fbd805f22196a35686b5d7e5e504a1f2b3e",
       "origin": "ai"
     },
     "dataList[id=148705].name": {
-      "pl": "Sisyphe System Maintenance Tool",
+      "pl": "Narzędzie Serwisowe Systemu Sisyphe",
       "kr_sha256": "6876906da95aee1fae099a48a7e1474a84e6247579383bdbe73c609f44b85921",
       "en_sha256": "5810d38491f96520ca20f4bb22735dc6807bbc8ed790fc6539cdd01762579450",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=148706].name": {
-      "pl": "All right. Time to clock out.",
+      "pl": "No dobra. Czas kończyć zmianę.",
       "kr_sha256": "f68e954cfac34dde5bd39bd7ec2ea7a078217ef3c087e420d05db9c417649857",
       "en_sha256": "3ce4150b5decb5b28a884bf0d4e861d7e60aa109f6ccd9d78b3ec6a33cafa061",
       "origin": "ai"
@@ -385,13 +385,13 @@
       "origin": "ai"
     },
     "dataList[id=148711].flavor": {
-      "pl": "\"No system's glitch-free all the time, of course, but a bug this bad...? Tsk. Looks like I'll have to call maintenance.\"",
+      "pl": "„Żaden system nie działa zawsze bez zarzutu, jasne, ale tak poważny błąd…? Tsk. Chyba muszę wezwać serwis.”",
       "kr_sha256": "afaf5a8a29ed2150e4ea3b33496db2e3364041e122d789236725af2c608eac0d",
       "en_sha256": "83e23ba90fd6fbb13fa886f9cb7d7d08af787fae3766e8e8827558e195367dde",
       "origin": "ai"
     },
     "dataList[id=148711].name": {
-      "pl": "Goddammit. How did you manage to find a glitch like that?",
+      "pl": "Cholera. Jak udało ci się znaleźć taki błąd?",
       "kr_sha256": "9f668849675aae9ac761826d6470852e1cdf4d0c1c97095f4e8a59eb1f857395",
       "en_sha256": "a29426d90ee0f1673f42945f0481058b94ba7fd041ed54b5e504988380aaefa4",
       "origin": "ai"
@@ -559,13 +559,13 @@
       "origin": "ai"
     },
     "dataList[id=151708].flavor": {
-      "pl": "Keep teaching me things... I wanna go with you...",
+      "pl": "Ucz mnie dalej… Chcę iść z tobą…",
       "kr_sha256": "829b863d011dd6d100855906388f2b21d486e75be219edbc24a2c81277998535",
       "en_sha256": "fc70a23e763bf8591a56c9ae5bdf0bc853fb5c86e6b8e74bb16d8846e98c6334",
       "origin": "ai"
     },
     "dataList[id=151708].name": {
-      "pl": "Time to Answer",
+      "pl": "Czas na Odpowiedź",
       "kr_sha256": "7ebf59e0404c7be52532122e99936318f1fed5d92e97533f33a3cf91210be980",
       "en_sha256": "b128e1d2a026c5f32440e82d7b11455f374cd368b07bf4d7e81d8798c1cb0891",
       "origin": "ai"
@@ -577,13 +577,13 @@
       "origin": "ai"
     },
     "dataList[id=151709].flavor": {
-      "pl": "Will you still... hold my hand?",
+      "pl": "Czy nadal… potrzymasz mnie za rękę?",
       "kr_sha256": "ade061b3ee3d037b0460e2b75a58045f4859aff23529334f9c05f7a19c6bf397",
       "en_sha256": "13c17a5e2bad506b543aa57b6ed1a203e5d8a404294e3116f12a05baa990861d",
       "origin": "ai"
     },
     "dataList[id=151709].name": {
-      "pl": "The hand they could neither push away nor hold",
+      "pl": "Dłoń, której nie mogli ani odepchnąć, ani utrzymać",
       "kr_sha256": "1a96132686583be648deff97db7195ad134ae41bcec081a2d066198e967f34ef",
       "en_sha256": "dfcf8c6281d434aa5709eb2bbe142be1c8422ad8aa2df0660b96d92f83a6c55d",
       "origin": "ai"
@@ -601,7 +601,7 @@
       "origin": "ai"
     },
     "dataList[id=151801].name": {
-      "pl": "Body Forced to Live Again",
+      "pl": "Ciało Zmuszone do Ponownego Życia",
       "kr_sha256": "6fceb8c81f77128dc17fe8ef0d7904c758893fc76e1c91c7050b8db317357374",
       "en_sha256": "34cabd315f6f04a808411a12159cfede227c5d4ea19dea2a1ef91eb83f8561e0",
       "origin": "ai"
@@ -613,7 +613,7 @@
       "origin": "ai"
     },
     "dataList[id=151802].name": {
-      "pl": "Flesh Gummed to the Ground",
+      "pl": "Ciało Przywarte do Ziemi",
       "kr_sha256": "b61b6a3c9ccd0a5456a8ec97372ef18c2c63c652b4f92e61c5bcefbf2a4350a0",
       "en_sha256": "f2f58a88f96a07d54479c774dbe4debf104494ae5946b148fdde91906f576cf7",
       "origin": "ai"
@@ -631,7 +631,7 @@
       "origin": "ai"
     },
     "dataList[id=152001].name": {
-      "pl": "Chastening Bonds",
+      "pl": "Karzące Więzy",
       "kr_sha256": "1c9f21d145bef1aada5181190c6a904ac46799723191f96244e187ed6324b186",
       "en_sha256": "46e6e857d992e0447b9161d15b54c0acd9667be953705bb9b5dd257f2e17ccdc",
       "origin": "ai"
@@ -649,7 +649,7 @@
       "origin": "ai"
     },
     "dataList[id=152002].name": {
-      "pl": "Sin Aflame",
+      "pl": "Płonący Grzech",
       "kr_sha256": "689558e74d23395d205c2792cb984a9791b465f994d0e13baf84bd94a7d516f3",
       "en_sha256": "6bd45647d366dfeaef4d480ab82f259c91bb60f83f91341911d433869cfe60a6",
       "origin": "ai"
@@ -667,7 +667,7 @@
       "origin": "ai"
     },
     "dataList[id=152101].name": {
-      "pl": "Emptiness Begets Satiation",
+      "pl": "Pustka Rodzi Sytość",
       "kr_sha256": "2799ab455941e91cc30f8a8f9f6f1067cddeb317a1f25acd62d94ea31df1cdc6",
       "en_sha256": "2cba5276be1a5649025fff5f1992aa282033e8f69f316b53d8fb3f1cfc74ca2e",
       "origin": "ai"
@@ -691,7 +691,7 @@
       "origin": "ai"
     },
     "dataList[id=152102].name": {
-      "pl": "The Sickle Seeks the Slow",
+      "pl": "Sierp Szuka Powolnych",
       "kr_sha256": "60ed26fce7bbe02d4eaae3a79555c617aa7863718999190ebb8ff50fab009a80",
       "en_sha256": "c3a5c047c62f705f9cc8b57767b60ccf2fc2178c13cf3b46aaac4c9b0dcb1a12",
       "origin": "ai"
@@ -709,7 +709,7 @@
       "origin": "ai"
     },
     "dataList[id=152103].name": {
-      "pl": "Persistent Pulsation Beside The Cherished One",
+      "pl": "Nieustająca Pulsacja u Boku Ukochanej",
       "kr_sha256": "af977063338740e62eefdba9180d821e8923ec7bf98f2bdd9bf6b97c09993c72",
       "en_sha256": "ed64f96b5152b75dc0063c6657f95124bb8014e03e6c34558e0e70624cca9e20",
       "origin": "ai"
@@ -727,7 +727,7 @@
       "origin": "ai"
     },
     "dataList[id=152104].name": {
-      "pl": "Traces of Life",
+      "pl": "Ślady Życia",
       "kr_sha256": "4b7ee08fa679069044d69382581d3c8ff84a52ef98b1d51d098dc93ab1fa1ed3",
       "en_sha256": "c605527aab408886f78a5527f20c5f01759260748730391100810cbd165b26ae",
       "origin": "ai"
@@ -745,7 +745,7 @@
       "origin": "ai"
     },
     "dataList[id=152105].name": {
-      "pl": "Blessings Upon the Flesh",
+      "pl": "Błogosławieństwa dla Ciała",
       "kr_sha256": "1e0125ca714d7c7e228bad21c89e93048e13c5a9d82aecc14506256bb5f8f0ce",
       "en_sha256": "87eb59dadb5715f81763d6d2af7bf32876d7c35aad9489360e9f04b105fb95a1",
       "origin": "ai"
@@ -775,13 +775,13 @@
       "origin": "ai"
     },
     "dataList[id=152202].flavor": {
-      "pl": "It was a shared experience, wasn't it?",
+      "pl": "Przeżyliśmy to razem, prawda?",
       "kr_sha256": "53c4f2164b91f6a0f1c731a67ea200d7f7ca0249dc830a2b09691a4e298e2ce4",
       "en_sha256": "ee0b39117d25be3eade4bcfefb8baf152f57eba2518bb820de761b33f57cfb88",
       "origin": "ai"
     },
     "dataList[id=152202].name": {
-      "pl": "Remember the rhythm of the waltz?",
+      "pl": "Pamiętasz rytm walca?",
       "kr_sha256": "b54760b28c33129dad0a94d1e916490981e909658f2cff49cfdd29375cf2f087",
       "en_sha256": "981830f463515f648e5e4dd39484f19a649c515bd0eebedd0f28c353e5642aa0",
       "origin": "ai"
@@ -817,7 +817,7 @@
       "origin": "ai"
     },
     "dataList[id=152204].name": {
-      "pl": "You know, I...",
+      "pl": "Wiesz, ja…",
       "kr_sha256": "ef5a896303d876d52d67d23e9cb70f95f9ac62a763dab81abf0967dda4c51e5b",
       "en_sha256": "c29c94fd14d018cd6cb5ac5baa00776eb7131815b2a0e74a3925bf796e456b5d",
       "origin": "ai"
@@ -829,13 +829,13 @@
       "origin": "ai"
     },
     "dataList[id=152301].flavor": {
-      "pl": "That waltz in your memory—let's re-experience it.",
+      "pl": "Ten walc z twoich wspomnień — przeżyjmy go znowu.",
       "kr_sha256": "77555765463a0eb09c7f61e47bbeea1b15bbcf60c8466f55165312db2ea19c6f",
       "en_sha256": "180b3c74dc47cc7fc80d52fe90817556626c99e03c9785acb0bfe7f3c407e919",
       "origin": "ai"
     },
     "dataList[id=152301].name": {
-      "pl": "Remember the experience of the waltz?",
+      "pl": "Pamiętasz, jak przeżywaliśmy walca?",
       "kr_sha256": "d09207c6302aed19e1e348ee40aab1eee4d8549967691984084e3d463a9da598",
       "en_sha256": "3ed2cf0debe1884cb9790806e96caa979ee9ea45f9ad74127ab4c313168e8f91",
       "origin": "ai"
@@ -847,7 +847,7 @@
       "origin": "ai"
     },
     "dataList[id=152302].flavor": {
-      "pl": "Feeling dizzy? But the climax comes next.",
+      "pl": "Kręci ci się w głowie? Ale kulminacja dopiero nadejdzie.",
       "kr_sha256": "ddc9782a79d9ece45a296da92574e04bab5a0fc05a650ab5212dd38a9dfc1f54",
       "en_sha256": "3748feeb7401b6cc31e9c441e835add5886634e8c9f6a1e9cdef1bab54678b7d",
       "origin": "ai"
@@ -889,7 +889,7 @@
       "origin": "ai"
     },
     "dataList[id=152402].name": {
-      "pl": "Gaze: Grand Magasin Sisyphe",
+      "pl": "Spojrzenie: Grand Magasin Sisyphe",
       "kr_sha256": "7fa807e6d979901e2988deabbbf802b599c07f91cabd229040c0c394d0ed3772",
       "en_sha256": "c1b1fb26099ba2f54d4faa605e8966419d321f08f1ac1e56e38a7fdc73d23045",
       "origin": "ai"
@@ -901,13 +901,13 @@
       "origin": "ai"
     },
     "dataList[id=152501].flavor": {
-      "pl": "This is the department store's blueprint.",
+      "pl": "Oto projekt domu towarowego.",
       "kr_sha256": "fc04fbe258ba7a4cb2d0e8aa09a8d4ef595c46881888b45085900a29d4998c34",
       "en_sha256": "74a957e0581fee96b4d0694c7a1926043d1018ad47e5079b01b93cdb8ef04e41",
       "origin": "ai"
     },
     "dataList[id=152501].name": {
-      "pl": "Outfit Ensemble Blueprint",
+      "pl": "Projekt Kompletu Stroju",
       "kr_sha256": "73073ea9bf174dc9e9fa0db6372bffbc19a7baa480cf70082a42fc654c1d9c7d",
       "en_sha256": "0a59ae72da993533f5039aae74f9f4f7b7989c9d3abc606649bd3c21ac25ad37",
       "origin": "ai"
@@ -919,13 +919,13 @@
       "origin": "ai"
     },
     "dataList[id=152502].flavor": {
-      "pl": "Undesigned design.",
+      "pl": "Niezaprojektowany projekt.",
       "kr_sha256": "d8fa67c3a04d0e37a2ff0ec8f1f5ee3b2b5aea077e6417446c73d83b0e69eaf7",
       "en_sha256": "fac64855743e44647075d1d567105771a06cd698b70ba89aa64794a4c76a2b16",
       "origin": "ai"
     },
     "dataList[id=152502].name": {
-      "pl": "Blueprint of the Self",
+      "pl": "Projekt Jaźni",
       "kr_sha256": "4412ef765f7f074391d6ad3f4ccf54abe8dba976bed8e666188552447f3058c2",
       "en_sha256": "f6b8a1df51c59cf8cbffb93150978029bfbfa5f3520bac99cc4f0d59fb4107a3",
       "origin": "ai"
@@ -937,7 +937,7 @@
       "origin": "ai"
     },
     "dataList[id=152601].name": {
-      "pl": "Pattern: Grand Magasin Sisyphe",
+      "pl": "Wzór: Grand Magasin Sisyphe",
       "kr_sha256": "767cd50fab3bcb7975975c7cdbae466bd0863393f637f018868f9fbd984fb2a0",
       "en_sha256": "3ee52320101d14724a0e19428f5b51e8acbe5f412a48d405fb15a1fe06a76f80",
       "origin": "ai"
@@ -955,7 +955,7 @@
       "origin": "ai"
     },
     "dataList[id=152602].name": {
-      "pl": "Metabolic Action and Reaction",
+      "pl": "Przemiana Materii",
       "kr_sha256": "2726e5cd67a73e950da46c7344bc2b2966a2fb78ba15bec44fa60f2fa32e61ec",
       "en_sha256": "d5f977c5a66eb5fcb6a9ae860659866a38379bf154bfe7f67452deebdbc0c99d",
       "origin": "ai"
@@ -973,7 +973,7 @@
       "origin": "ai"
     },
     "dataList[id=152701].name": {
-      "pl": "Conservation",
+      "pl": "Zachowanie",
       "kr_sha256": "cb5195070b54c5ad248fe736df48dc198352051f04a57ce223980e1141befa68",
       "en_sha256": "e43f60bbc4e69bac962d92f4e903eb284d459dd45574a3cdc7d767b5943fb26d",
       "origin": "ai"

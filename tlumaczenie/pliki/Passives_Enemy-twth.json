@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=9103401].name": {
-      "pl": "Prescript Delivered on Paper Slips",
+      "pl": "Nakaz Przekazany na Karteczce",
       "kr_sha256": "5cc238c156e88617be9632b7657c15cf487a8bd3ca6e91d31fe11991ff04129c",
       "en_sha256": "27368683c61f993bfaa58db866f793055d8b7478f758e9c2156174dc07675abd",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=9103402].name": {
-      "pl": "Will of the Prescript",
+      "pl": "Wola Nakazu",
       "kr_sha256": "2772e5e7cbf4ee6e6747944190daf44aa09359a070c901d502d6d5212b3b5e5a",
       "en_sha256": "ad0cc32ff55317bd14b8197758b565a04a576c7f633e4a969bb8a8c633a3a8e7",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=9103403].name": {
-      "pl": "Proselyte's Blade",
+      "pl": "Ostrze Prozelity",
       "kr_sha256": "9379365659173c630829ddf8a3c06452a50f9ef9dc58e09031c021b61d20edd1",
       "en_sha256": "42cd8dfa9fc6441f4b19338186689474607cc41a65c6c7a68d7b2beadfef0a6c",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=9104301].name": {
-      "pl": "Intense Primary Color - Rouge",
+      "pl": "Intensywny Kolor Podstawowy - Rouge",
       "kr_sha256": "03cebc9bc077a131ec261850950e25fbcdc0c12de3f038fa7ae02606ed47b1da",
       "en_sha256": "fd4be6693f92e952cc526f113b27aea345a38b2d9f574b0330fe83e4cb51d499",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=9104303].name": {
-      "pl": "Welling Inspiration",
+      "pl": "Rosnąca Inspiracja",
       "kr_sha256": "5dc892ff9b105a52b468051830f1fac6f4acebaef1f252b8cd7870f0f4368c7a",
       "en_sha256": "f755616e924c509d035ca9b8c2d8e2bf429dfdf6d8a180da20a46c851e030d88",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=9104304].name": {
-      "pl": "Final Brushstroke",
+      "pl": "Ostatnie Pociągnięcie Pędzla",
       "kr_sha256": "ddb757d5af101a0f02a3c941496dcbf089bd98a79316d1cb0b355d0a946e658f",
       "en_sha256": "cfa0d226b8e5349785672bc0330bfc0c71c3d99a00a03da19ceeb0749086573b",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=9104501].name": {
-      "pl": "Intense Primary Color - Bleu",
+      "pl": "Intensywny Kolor Podstawowy - Bleu",
       "kr_sha256": "b66c09703d1dd2e15c2a43a36fe402a9609c1ea3ecbac7bea30bd223c7b214ca",
       "en_sha256": "22c82a8d55dbe08bebfb223a775706f746e0a3a0fe19acc571281ce796a19b53",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=9104503].name": {
-      "pl": "Alacritous Expression",
+      "pl": "Żwawa Ekspresja",
       "kr_sha256": "bb2d1cd1af5790e0b88fa40abe0dd6ae42490945350a0a0994792258c0892c60",
       "en_sha256": "f7d2272a375cea66a180772f44d7b0a31885c20f9213a1940402dc30afb7df50",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=9104504].name": {
-      "pl": "Final Brushstroke",
+      "pl": "Ostatnie Pociągnięcie Pędzla",
       "kr_sha256": "ddb757d5af101a0f02a3c941496dcbf089bd98a79316d1cb0b355d0a946e658f",
       "en_sha256": "cfa0d226b8e5349785672bc0330bfc0c71c3d99a00a03da19ceeb0749086573b",
       "origin": "ai"

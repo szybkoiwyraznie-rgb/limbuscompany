@@ -16,7 +16,11 @@ Tryby:
      nazwy E.G.O, pasywek, umiejętności z surowych przekładów Tłumacza),
   2. tytuły wiążące z glosariusza Tłumacza (Canto, Intervallo) dla identycznego KR,
   3. reguły terminów z ``glossary_pl.tsv`` (``REGULY``), każda ograniczona do
-     wpisów, których KR (albo EN) zawiera dany termin.
+     wpisów, których KR (albo EN) zawiera dany termin;
+* ``mapa`` — uzupełnia wpisy AI, które zostały po angielsku (PL = EN), jawną tabelą
+  ``--mapa`` (TSV: KR, EN, PL, źródło; ``\n`` = łamanie wiersza) dla identycznej pary
+  KR + EN, np. ``paczki_ai/B01_nazwy_pasywek.tsv`` (E-091). Wiersze z PL = EN to
+  świadome decyzje 1:1 i niczego nie zmieniają.
 
 Wpisy zwrotek ``--chronione`` (domyślnie te same co ``--nazwy``) nie są nigdy
 zmieniane — to teksty Tłumacza. Wpisy Tłumacza (bez ``origin``) nie są czytane.
@@ -26,6 +30,8 @@ Użycie::
     python tools/korekta_ai.py artefakty --id K04 --out zwrotki/ai/K04_artefakty_etykiet
     python tools/korekta_ai.py terminy --id K05 --nazwy zwrotki/ai/K03_nomenklatura_tlumacza \\
         --out zwrotki/ai/K05_terminy_tlumacza
+    python tools/korekta_ai.py mapa --id B01 --mapa paczki_ai/B01_nazwy_pasywek.tsv \\
+        --nazwy zwrotki/ai/K03_nomenklatura_tlumacza --out zwrotki/ai/B01_nazwy_pasywek
 """
 from __future__ import annotations
 
@@ -290,6 +296,23 @@ def apply_rules(pl: str, kr: str, en: str, counts: collections.Counter) -> str:
 
 
 # --------------------------------------------------------------------------- wspólne
+def load_map(path: Path) -> dict[tuple[str, str], str]:
+    """TSV KR/EN/PL/źródło → {(KR, EN): PL}; tylko wiersze z PL różnym od EN."""
+    out: dict[tuple[str, str], str] = {}
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not line or line.startswith("#"):
+            continue
+        cols = [c.replace("\\n", "\n") for c in line.split("\t")]
+        if len(cols) < 3:
+            raise ValueError(f"{path}: za mało kolumn: {line[:60]!r}")
+        kr, en, pl = cols[0].strip(), cols[1].strip(), cols[2]
+        if pl.strip() and pl.strip() != en:
+            if out.get((kr, en), pl) != pl:
+                raise ValueError(f"{path}: sprzeczne PL dla {kr!r} / {en!r}")
+            out[(kr, en)] = pl
+    return out
+
+
 def parse_return_addresses(paths: list[Path]) -> set[tuple[str, str]]:
     out: set[tuple[str, str]] = set()
     for root in paths:
@@ -315,7 +338,8 @@ def load_sources(snapshot: Snapshot, logical: str) -> tuple[dict, dict]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("tryb", choices=("artefakty", "terminy"))
+    parser.add_argument("tryb", choices=("artefakty", "terminy", "mapa"))
+    parser.add_argument("--mapa", type=Path, default=None, help="TSV KR/EN/PL dla trybu mapa")
     parser.add_argument("--id", required=True)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--tytul", default=None)
@@ -327,6 +351,9 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--raport", type=Path, default=None, help="opcjonalny raport JSON z liczbą zmian")
     args = parser.parse_args(argv)
 
+    if args.tryb == "mapa" and not args.mapa:
+        parser.error("tryb mapa wymaga --mapa")
+    mapping = load_map(args.mapa) if args.tryb == "mapa" else {}
     protected = parse_return_addresses(args.chronione if args.chronione is not None else args.nazwy)
     if args.work.exists():
         shutil.rmtree(args.work)
@@ -357,7 +384,12 @@ def main(argv: list[str] | None = None) -> int:
                 if kr_map is None:
                     kr_map, en_map = load_sources(snapshot, logical)
                 kr, en, pl = kr_map.get(addr, ""), en_map.get(addr, ""), entry["pl"]
-                if args.tryb == "artefakty":
+                if args.tryb == "mapa":
+                    new = pl
+                    if pl.strip() == en.strip() and (kr.strip(), en.strip()) in mapping:
+                        new = mapping[(kr.strip(), en.strip())]
+                        counts["mapa"] += 1
+                elif args.tryb == "artefakty":
                     new = fix_artifacts(pl, kr, en)
                     if new != pl:
                         counts["artefakt"] += 1
@@ -397,7 +429,13 @@ def main(argv: list[str] | None = None) -> int:
                                           ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     if not changed:
         return 1
-    if args.tryb == "artefakty":
+    if args.tryb == "mapa":
+        title = args.tytul or f"uzupełnienie wpisów AI po angielsku według {args.mapa.name}"
+        opis = ("Uzupełnienie: wpisy AI, które zostały 1:1 po angielsku (PL = EN), przełożone według jawnej tabeli"
+                f" `{args.mapa.name}` (KR + EN → PL; glosariusz Tłumacza i istniejące przekłady tego samego KR"
+                " mają pierwszeństwo, nazwy obce zostają 1:1). Wygenerowano `tools/korekta_ai.py mapa`;"
+                " import wyłącznie przez `tools/import_zwrotki.py --ai`.")
+    elif args.tryb == "artefakty":
         title = args.tytul or "usunięcie przecieków etykiet pakietu z tekstów AI"
         opis = ("Korekta: z tekstów AI usunięto przecieki etykiet elementów pakietu (`— nazwa] `, `— opis] `,"
                 " `(ulepszenie N) — moneta N, efekt N — opis] `), które trafiały do gry. Pozostała treść bez zmian."

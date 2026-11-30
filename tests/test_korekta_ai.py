@@ -12,7 +12,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from tools.korekta_ai import apply_rules, fix_artifacts
+import tempfile
+
+from tools.korekta_ai import apply_rules, fix_artifacts, load_map
 
 
 def fix(pl: str, kr: str, en: str = "") -> str:
@@ -49,6 +51,33 @@ class TermTests(unittest.TestCase):
 
     def test_event_title_hells_chicken(self) -> None:
         self.assertEqual(fix("Piekielny Kurczak", "헬스 치킨"), "Hell’s Chicken")
+
+
+class MapTests(unittest.TestCase):
+    def test_map_skips_comments_and_one_to_one_rows(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "mapa.tsv"
+            path.write_text(
+                "# komentarz\n"
+                "칼\tBlade\tOstrze\tB01\n"
+                "축제\tHora de Fiesta\tHora de Fiesta\tB01\n"
+                "줄\tA\\nB\tX\\nY\tB01\n",
+                encoding="utf-8",
+            )
+            self.assertEqual(load_map(path), {("칼", "Blade"): "Ostrze", ("줄", "A\nB"): "X\nY"})
+
+    def test_map_conflict_rejected(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "mapa.tsv"
+            path.write_text("칼\tBlade\tOstrze\tB01\n칼\tBlade\tKlinga\tB01\n", encoding="utf-8")
+            with self.assertRaises(ValueError):
+                load_map(path)
+
+    def test_b01_table_loads(self) -> None:
+        table = Path(__file__).resolve().parent.parent / "paczki_ai" / "B01_nazwy_pasywek.tsv"
+        mapping = load_map(table)
+        self.assertGreater(len(mapping), 1000)
+        self.assertEqual(mapping[("살수", "Slayer")], "Salsu")
 
 
 if __name__ == "__main__":

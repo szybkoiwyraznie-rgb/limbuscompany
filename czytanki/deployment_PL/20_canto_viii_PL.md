@@ -54,7 +54,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Easy Money** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
+- **Łatwy Zarobek** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 jeżeli celem jest Hong Lu, dodatkowo zyskuje 1 [Wzrost Mocy Starcia] i 1 [Wzrost Obrażeń] w następnej turze
 - **oh no** — po przegranej w Starciu traci 5 SP
 w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
@@ -105,7 +105,7 @@ w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
 **Pasywki:**
 
-- **Easy Money** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
+- **Łatwy Zarobek** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 jeżeli celem jest Hong Lu, dodatkowo zyskuje 1 [Wzrost Mocy Starcia] i 1 [Wzrost Obrażeń] w następnej turze
 - **oh no** — po przegranej w Starciu traci 5 SP
 w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
@@ -160,7 +160,7 @@ w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
 **Pasywki:**
 
-- **Easy Money** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
+- **Łatwy Zarobek** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 jeżeli celem jest Hong Lu, dodatkowo zyskuje 1 [Wzrost Mocy Starcia] i 1 [Wzrost Obrażeń] w następnej turze
 - **oh no** — po przegranej w Starciu traci 5 SP
 w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
@@ -211,7 +211,7 @@ w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
 **Pasywki:**
 
-- **Easy Money** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
+- **Łatwy Zarobek** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 jeżeli celem jest Hong Lu, dodatkowo zyskuje 1 [Wzrost Mocy Starcia] i 1 [Wzrost Obrażeń] w następnej turze
 - **oh no** — po przegranej w Starciu traci 5 SP
 w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
@@ -266,7 +266,7 @@ w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
 **Pasywki:**
 
-- **Easy Money** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
+- **Łatwy Zarobek** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 jeżeli celem jest Hong Lu, dodatkowo zyskuje 1 [Wzrost Mocy Starcia] i 1 [Wzrost Obrażeń] w następnej turze
 - **oh no** — po przegranej w Starciu traci 5 SP
 w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
@@ -317,7 +317,7 @@ w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
 **Pasywki:**
 
-- **Easy Money** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
+- **Łatwy Zarobek** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 jeżeli celem jest Hong Lu, dodatkowo zyskuje 1 [Wzrost Mocy Starcia] i 1 [Wzrost Obrażeń] w następnej turze
 - **oh no** — po przegranej w Starciu traci 5 SP
 w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
@@ -367,9 +367,9 @@ w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
 **Pasywki:**
 
-- **Upgradable Training Dummy** — Koniec tury: jeżeli ta jednostka nie trafiła Umiejętnością, zyskuje [Wzrost Mocy Starcia] w następnej turze równy liczbie tur bez trafienia
+- **Ulepszalny Manekin Treningowy** — Koniec tury: jeżeli ta jednostka nie trafiła Umiejętnością, zyskuje [Wzrost Mocy Starcia] w następnej turze równy liczbie tur bez trafienia
 przy trafieniu wroga Umiejętnością powyższa liczba się resetuje
-- **Remember the Basics** — Koniec tury: jeżeli ta jednostka otrzymała trafienia od 4 lub więcej Umiejętności ataku, nakłada 1 [Wzrost Obrażeń] w następnej turze wszystkim wrogom, którzy ją zaatakowali, za każdą turę otrzymywania trafień
+- **Pamiętaj o Podstawach** — Koniec tury: jeżeli ta jednostka otrzymała trafienia od 4 lub więcej Umiejętności ataku, nakłada 1 [Wzrost Obrażeń] w następnej turze wszystkim wrogom, którzy ją zaatakowali, za każdą turę otrzymywania trafień
 jeżeli otrzymała trafienia od 3 lub mniej Umiejętności ataku, powyższa liczba się resetuje
 
 ### Etap 8-9 · Plac Ćwiczeń
@@ -417,9 +417,9 @@ jeżeli otrzymała trafienia od 3 lub mniej Umiejętności ataku, powyższa licz
 
 **Pasywki:**
 
-- **Upgradable Training Dummy** — Koniec tury: jeżeli ta jednostka nie trafiła Umiejętnością, zyskuje [Wzrost Mocy Starcia] w następnej turze równy liczbie tur bez trafienia
+- **Ulepszalny Manekin Treningowy** — Koniec tury: jeżeli ta jednostka nie trafiła Umiejętnością, zyskuje [Wzrost Mocy Starcia] w następnej turze równy liczbie tur bez trafienia
 przy trafieniu wroga Umiejętnością powyższa liczba się resetuje
-- **Remember the Basics** — Koniec tury: jeżeli ta jednostka otrzymała trafienia od 4 lub więcej Umiejętności ataku, nakłada 1 [Wzrost Obrażeń] w następnej turze wszystkim wrogom, którzy ją zaatakowali, za każdą turę otrzymywania trafień
+- **Pamiętaj o Podstawach** — Koniec tury: jeżeli ta jednostka otrzymała trafienia od 4 lub więcej Umiejętności ataku, nakłada 1 [Wzrost Obrażeń] w następnej turze wszystkim wrogom, którzy ją zaatakowali, za każdą turę otrzymywania trafień
 jeżeli otrzymała trafienia od 3 lub mniej Umiejętności ataku, powyższa liczba się resetuje
 
 ### Etap 8-11 · N Corp.
@@ -467,8 +467,8 @@ jeżeli otrzymała trafienia od 3 lub mniej Umiejętności ataku, powyższa licz
 
 **Pasywki:**
 
-- **Off-mark Curse** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
-- **Jar-haunting Curse** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
+- **Chybiona Klątwa** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
+- **Klątwa Nawiedzająca Dzban** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
 #### Nailed Jar Monster
@@ -512,8 +512,8 @@ jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
 **Pasywki:**
 
-- **Off-mark Curse** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
-- **Jar-haunting Curse** — przy trafieniu Umiejętnością: jeżeli cel ma 1 pozostałego Licznika [Rozdarcie], nakłada 1 Licznika [Rozdarcie] (2 razy na turę)
+- **Chybiona Klątwa** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
+- **Klątwa Nawiedzająca Dzban** — przy trafieniu Umiejętnością: jeżeli cel ma 1 pozostałego Licznika [Rozdarcie], nakłada 1 Licznika [Rozdarcie] (2 razy na turę)
 przy trafieniu: jeżeli cel ma 1 pozostałe [Rozdarcie], nakłada 2 [Rozdarcie] (2 razy na turę)
 jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarcie] wszystkim wrogom
 
@@ -558,9 +558,9 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarc
 
 **Pasywki:**
 
-- **Off-mark Curse** — gdy ta jednostka przechodzi w Przełamanie, eliminuje Siłę [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu
-- **Cursed Spirit Jar** — przy trafieniu, jeżeli (Siła [Rozdarcie] celu + Licznik [Rozdarcie] celu) wynosi 5 lub więcej, nakłada 1 [Spadek Poziomu Obrony] (do 5 razy na turę)
-- **Jar-haunting Curse** — Koniec tury: nakłada [Trucizna] wszystkim wrogom równy liczbie tur od dołączenia tej jednostki do walki (maks. 5)
+- **Chybiona Klątwa** — gdy ta jednostka przechodzi w Przełamanie, eliminuje Siłę [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu
+- **Dzban Przeklętego Ducha** — przy trafieniu, jeżeli (Siła [Rozdarcie] celu + Licznik [Rozdarcie] celu) wynosi 5 lub więcej, nakłada 1 [Spadek Poziomu Obrony] (do 5 razy na turę)
+- **Klątwa Nawiedzająca Dzban** — Koniec tury: nakłada [Trucizna] wszystkim wrogom równy liczbie tur od dołączenia tej jednostki do walki (maks. 5)
 jeżeli jednostka zabije się sama, nakłada (liczba tur x 5) [Trucizna] wszystkim wrogom w następnej turze (maks. 25) oraz 2 Licznika [Rozdarcie]
 
 #### Entangled Jar Monster
@@ -604,8 +604,8 @@ jeżeli jednostka zabije się sama, nakłada (liczba tur x 5) [Trucizna] wszystk
 
 **Pasywki:**
 
-- **Off-mark Curse** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
-- **Jar-haunting Curse** — przy trafieniu Umiejętnością: jeżeli cel ma 4+ [Rozdarcie], nakłada 1 [Spadek Poziomu Obrony] w następnej turze (3 razy na turę)
+- **Chybiona Klątwa** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
+- **Klątwa Nawiedzająca Dzban** — przy trafieniu Umiejętnością: jeżeli cel ma 4+ [Rozdarcie], nakłada 1 [Spadek Poziomu Obrony] w następnej turze (3 razy na turę)
 jeżeli jednostka zabije się sama, nakłada 3 [Spadek Poziomu Obrony] wszystkim wrogom
 
 ### Etap 8-12 · Kciuk
@@ -653,8 +653,8 @@ jeżeli jednostka zabije się sama, nakłada 3 [Spadek Poziomu Obrony] wszystkim
 
 **Pasywki:**
 
-- **Off-mark Curse** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
-- **Jar-haunting Curse** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
+- **Chybiona Klątwa** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
+- **Klątwa Nawiedzająca Dzban** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
 #### Monster from the Gorged and Devoured Jar of Loneliness
@@ -698,9 +698,9 @@ jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
 **Pasywki:**
 
-- **Off-mark Curse** — gdy ta jednostka przechodzi w Przełamanie, eliminuje Siłę [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu
-- **Cursed Spirit Jar** — przy trafieniu, jeżeli (Siła [Rozdarcie] celu + Licznik [Rozdarcie] celu) wynosi 5 lub więcej, nakłada 1 [Spadek Poziomu Obrony] (do 5 razy na turę)
-- **Jar-haunting Curse** — Koniec tury: nakłada [Trucizna] wszystkim wrogom równy liczbie tur od dołączenia tej jednostki do walki (maks. 5)
+- **Chybiona Klątwa** — gdy ta jednostka przechodzi w Przełamanie, eliminuje Siłę [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu
+- **Dzban Przeklętego Ducha** — przy trafieniu, jeżeli (Siła [Rozdarcie] celu + Licznik [Rozdarcie] celu) wynosi 5 lub więcej, nakłada 1 [Spadek Poziomu Obrony] (do 5 razy na turę)
+- **Klątwa Nawiedzająca Dzban** — Koniec tury: nakłada [Trucizna] wszystkim wrogom równy liczbie tur od dołączenia tej jednostki do walki (maks. 5)
 jeżeli jednostka zabije się sama, nakłada (liczba tur x 5) [Trucizna] wszystkim wrogom w następnej turze (maks. 25) oraz 2 Licznika [Rozdarcie]
 
 #### Nailed Jar Monster
@@ -744,8 +744,8 @@ jeżeli jednostka zabije się sama, nakłada (liczba tur x 5) [Trucizna] wszystk
 
 **Pasywki:**
 
-- **Off-mark Curse** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
-- **Jar-haunting Curse** — przy trafieniu Umiejętnością: jeżeli cel ma 1 pozostałego Licznika [Rozdarcie], nakłada 1 Licznika [Rozdarcie] (2 razy na turę)
+- **Chybiona Klątwa** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
+- **Klątwa Nawiedzająca Dzban** — przy trafieniu Umiejętnością: jeżeli cel ma 1 pozostałego Licznika [Rozdarcie], nakłada 1 Licznika [Rozdarcie] (2 razy na turę)
 przy trafieniu: jeżeli cel ma 1 pozostałe [Rozdarcie], nakłada 2 [Rozdarcie] (2 razy na turę)
 jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarcie] wszystkim wrogom
 
@@ -790,8 +790,8 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarc
 
 **Pasywki:**
 
-- **Off-mark Curse** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
-- **Jar-haunting Curse** — przy trafieniu Umiejętnością: jeżeli cel ma 4+ [Rozdarcie], nakłada 1 [Spadek Poziomu Obrony] w następnej turze (3 razy na turę)
+- **Chybiona Klątwa** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
+- **Klątwa Nawiedzająca Dzban** — przy trafieniu Umiejętnością: jeżeli cel ma 4+ [Rozdarcie], nakłada 1 [Spadek Poziomu Obrony] w następnej turze (3 razy na turę)
 jeżeli jednostka zabije się sama, nakłada 3 [Spadek Poziomu Obrony] wszystkim wrogom
 
 ### Etap 8-15 · Intruzi
@@ -844,10 +844,10 @@ jeżeli jednostka zabije się sama, nakłada 3 [Spadek Poziomu Obrony] wszystkim
 
 **Pasywki:**
 
-- **Damage Taken** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
+- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
 przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obrażeń
-- **Target - Jia Baoyu** — priorytet: Hong Lu
-- **Focusing on Target** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
+- **Cel - Jia Baoyu** — priorytet: Hong Lu
+- **Skupienie na Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
 #### Swift Podao Assailant
@@ -896,10 +896,10 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Pasywki:**
 
-- **Damage Taken** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
+- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
 przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obrażeń
-- **Target - Jia Baoyu** — priorytet: Hong Lu
-- **Focusing on Target** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
+- **Cel - Jia Baoyu** — priorytet: Hong Lu
+- **Skupienie na Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
 ### Etap 8-16 · Nocny Atak
@@ -952,10 +952,10 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Pasywki:**
 
-- **Damage Taken** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
+- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
 przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obrażeń
-- **Target - Jia Baoyu** — priorytet: Hong Lu
-- **Focusing on Target** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
+- **Cel - Jia Baoyu** — priorytet: Hong Lu
+- **Skupienie na Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
 #### Large Podao Assailant
@@ -1010,14 +1010,14 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Pasywki:**
 
-- **Damage Taken** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
+- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
 przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obrażeń
-- **Target - Jia Baoyu** — priorytet: Hong Lu
-- **Mission Progress** — zadaje +0.5% obrażeń za każde 1% brakującego HP jednostki (maks. 50%)
-- **Honing in on Target** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
+- **Cel - Jia Baoyu** — priorytet: Hong Lu
+- **Postęp Misji** — zadaje +0.5% obrażeń za każde 1% brakującego HP jednostki (maks. 50%)
+- **Namierzanie Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 - nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Swift Podao Assailant
 
@@ -1065,15 +1065,15 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Pasywki:**
 
-- **Damage Taken** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
+- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
 przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obrażeń
-- **Target - Jia Baoyu** — priorytet: Hong Lu
-- **Focusing on Target** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
+- **Cel - Jia Baoyu** — priorytet: Hong Lu
+- **Skupienie na Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
 ### Etap 8-17 · Nocny Atak 2
 
-- **Fala 1:** Large Podao Assailant ×1 (poz. 53); Large Podao Assailant ×1 (poz. 53); Large Podao Assailant ×1 (poz. 53); Night Drifter of the Drunken Palm ×1 (poz. 53)
+- **Fala 1:** Large Podao Assailant ×1 (poz. 53); Large Podao Assailant ×1 (poz. 53); Large Podao Assailant ×1 (poz. 53); Pijanica Nocny Wędrowiec ×1 (poz. 53)
 
 #### Large Podao Assailant
 
@@ -1139,9 +1139,9 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Night Drifter of the Drunken Palm
+#### Pijanica Nocny Wędrowiec
 
 *Wystąpienia: ×1 (poz. 53).*
 
@@ -1217,14 +1217,14 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Pasywki:**
 
-- **Well, well... Hic. This won't do** — przy 50% HP dochodzi do siebie z Przełamania i kończy tę turę.
+- **No, no… Hik. Tak nie może być** — przy 50% HP dochodzi do siebie z Przełamania i kończy tę turę.
 Szybkość w następnej turze jest ustalona na 10
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ## Pula Canto VIII · część 1 (`a1c8p1`) — jednostki bez przypisanego etapu
 
-#### Night Drifter of the Drunken Palm
+#### Pijanica Nocny Wędrowiec
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1288,15 +1288,15 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:**
 
-- **Target - Jia Baoyu** — priorytet: Hong Lu
-- **Damage Taken** — przy otrzymaniu trafienia podczas fazy walki: +20% obrażeń w tej turze
+- **Cel - Jia Baoyu** — priorytet: Hong Lu
+- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +20% obrażeń w tej turze
 podczas fazy walki: po przegranej w Starciu otrzymuje +15% obrażeń od tej Umiejętności
-- **Plastered Training** — zadaje +2% obrażeń za każde 1% brakującego HP jednostki (maks. 100%)
-- **Well, well... Hic. This won't do** — przy 50% HP dochodzi do siebie z Przełamania i kończy tę turę.
+- **Trening po Pijaku** — zadaje +2% obrażeń za każde 1% brakującego HP jednostki (maks. 100%)
+- **No, no… Hik. Tak nie może być** — przy 50% HP dochodzi do siebie z Przełamania i kończy tę turę.
 Szybkość w następnej turze jest ustalona na 10
-- **Clear Target** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 3 [Spadek Poziomu Ataku] w następnej turze
+- **Wyraźny Cel** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 3 [Spadek Poziomu Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 6 [Wzrost Poziomu Ataku] w następnej turze
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ## Część: Canto VIII · część 2 (`a1c8p2`)
@@ -1349,7 +1349,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Pasywki:**
 
-- **Experiment Goal - Maturation** — na Początku tury zyskuje [Wzrost Poziomu Obrony] równy (liczba trafień otrzymanych od Umiejętności ataku wrogów w tej walce / 2) (maks. 10)
+- **Cel Eksperymentu - Dojrzewanie** — na Początku tury zyskuje [Wzrost Poziomu Obrony] równy (liczba trafień otrzymanych od Umiejętności ataku wrogów w tej walce / 2) (maks. 10)
 
 po pierwszym przejściu w Przełamanie efekt ten znika, a na Początku tury od następnej tury zyskuje 10 [Spadek Poziomu Obrony]
 
@@ -1399,7 +1399,7 @@ po pierwszym przejściu w Przełamanie efekt ten znika, a na Początku tury od n
 
 **Pasywki:**
 
-- **Experiment Goal - Germination** — na Początku tury, jeżeli HP nie jest pełne, przywraca HP równe 80% brakującego HP
+- **Cel Eksperymentu - Kiełkowanie** — na Początku tury, jeżeli HP nie jest pełne, przywraca HP równe 80% brakującego HP
 - przy każdym przywróceniu efekt tego Pasywu maleje o połowę (spada do minimum 10%; dotyczy tylko przywrócenia co najmniej 1 HP)
 - nie uruchamia się w Przełamaniu
 
@@ -1451,7 +1451,7 @@ po pierwszym przejściu w Przełamanie albo po spadnięciu efektu przywracania d
 
 **Pasywki:**
 
-- **Experiment Goal - Blossom** — gdy w tej walce ta jednostka otrzymuje obrażenia sprowadzające HP do 0, jej HP pozostaje równe 1 do następnej tury; zadaje +50% obrażeń (1 raz na walkę)
+- **Cel Eksperymentu - Rozkwit** — gdy w tej walce ta jednostka otrzymuje obrażenia sprowadzające HP do 0, jej HP pozostaje równe 1 do następnej tury; zadaje +50% obrażeń (1 raz na walkę)
 
 nie uruchamia się w Przełamaniu
 
@@ -1503,10 +1503,10 @@ Początek Tury: zyskaj 3 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Pasywki:**
 
-- **Talisman Sorcerer** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
+- **Czarownik Talizmanów** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
 
 wobec celów z [Złowieszczy Talizman] zadaje +(0 - SP jednostki)% obrażeń (maks. 30%, min. 0%)
-- **Proliferating Misfortune** — przy śmierci nakłada 10 [Złowieszczy Talizman] losowemu wrogowi bez [Złowieszczy Talizman]
+- **Rozprzestrzeniające się Nieszczęście** — przy śmierci nakłada 10 [Złowieszczy Talizman] losowemu wrogowi bez [Złowieszczy Talizman]
 - jeżeli wszyscy wrogowie już mają [Złowieszczy Talizman], zamiast tego zmniejsza [Złowieszczy Talizman] wszystkich wrogów o 1
 
 #### Evil-possessed Deathrite Monk
@@ -1563,10 +1563,10 @@ Początek Tury: zyskaj 4 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Pasywki:**
 
-- **Skilled Talisman Sorcerer** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
+- **Biegły Czarownik Talizmanów** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
 
 wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (maks. 50%, min. 0%)
-- **Soul Siphon Technique** — na Początku tury, przy HP równym 50% lub mniej, poświęca losowego Wicked Deathrite Monk, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
+- **Technika Wysysania Dusz** — na Początku tury, przy HP równym 50% lub mniej, poświęca losowego Wicked Deathrite Monk, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
 
 #### Heavy Shi Family Mercenary
 
@@ -1612,11 +1612,11 @@ wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (m
 
 **Pasywki:**
 
-- **Rival Candidate** — zadaje +10% obrażeń Hong Lu
-- **Shi(史) Family Charge Circuitry** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
+- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
+- **Obwody Ładowania Rodu Shi (史)** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
 na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następnej turze
-- **Charge Circuitry Activation** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
-- **Severe Overload** — Koniec tury: przy 5+ [Ładowanie], zyskuje 4 [Spadek Poziomu Obrony] i 3 [Wzrost Obrażeń] w następnej turze
+- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Poważne Przeciążenie** — Koniec tury: przy 5+ [Ładowanie], zyskuje 4 [Spadek Poziomu Obrony] i 3 [Wzrost Obrażeń] w następnej turze
 
 #### Furtive Podao Assailant
 
@@ -1664,10 +1664,10 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 
 **Pasywki:**
 
-- **Damage Taken** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
+- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
 przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obrażeń
-- **Target - Jia Baoyu** — priorytet: Hong Lu
-- **Focusing on Target** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
+- **Cel - Jia Baoyu** — priorytet: Hong Lu
+- **Skupienie na Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
 #### Swift Podao Assailant
@@ -1716,10 +1716,10 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Pasywki:**
 
-- **Damage Taken** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
+- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
 przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obrażeń
-- **Target - Jia Baoyu** — priorytet: Hong Lu
-- **Focusing on Target** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
+- **Cel - Jia Baoyu** — priorytet: Hong Lu
+- **Skupienie na Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
 #### Large Podao Assailant
@@ -1774,14 +1774,14 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Pasywki:**
 
-- **Damage Taken** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
+- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
 przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obrażeń
-- **Target - Jia Baoyu** — priorytet: Hong Lu
-- **Mission Progress** — zadaje +0.5% obrażeń za każde 1% brakującego HP jednostki (maks. 50%)
-- **Honing in on Target** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
+- **Cel - Jia Baoyu** — priorytet: Hong Lu
+- **Postęp Misji** — zadaje +0.5% obrażeń za każde 1% brakującego HP jednostki (maks. 50%)
+- **Namierzanie Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 - nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Wicked Deathrite Monk
 
@@ -1831,10 +1831,10 @@ Początek Tury: zyskaj 3 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Pasywki:**
 
-- **Talisman Sorcerer** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
+- **Czarownik Talizmanów** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
 
 wobec celów z [Złowieszczy Talizman] zadaje +(0 - SP jednostki)% obrażeń (maks. 30%, min. 0%)
-- **Proliferating Misfortune** — przy śmierci nakłada 10 [Złowieszczy Talizman] losowemu wrogowi bez [Złowieszczy Talizman]
+- **Rozprzestrzeniające się Nieszczęście** — przy śmierci nakłada 10 [Złowieszczy Talizman] losowemu wrogowi bez [Złowieszczy Talizman]
 - jeżeli wszyscy wrogowie już mają [Złowieszczy Talizman], zamiast tego zmniejsza [Złowieszczy Talizman] wszystkich wrogów o 1
 
 #### Evil-possessed Deathrite Monk
@@ -1891,10 +1891,10 @@ Początek Tury: zyskaj 4 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Pasywki:**
 
-- **Skilled Talisman Sorcerer** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
+- **Biegły Czarownik Talizmanów** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
 
 wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (maks. 50%, min. 0%)
-- **Soul Siphon Technique** — na Początku tury, przy HP równym 50% lub mniej, poświęca losowego Wicked Deathrite Monk, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
+- **Technika Wysysania Dusz** — na Początku tury, przy HP równym 50% lub mniej, poświęca losowego Wicked Deathrite Monk, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
 
 #### Swift Shi Family Mercenary
 
@@ -1940,11 +1940,11 @@ wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (m
 
 **Pasywki:**
 
-- **Rival Candidate** — zadaje +10% obrażeń Hong Lu
-- **Shi(史) Family Charge Circuitry** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
+- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
+- **Obwody Ładowania Rodu Shi (史)** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
 na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następnej turze
-- **Charge Circuitry Activation** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
-- **Overload** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
+- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Przeciążenie** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
 
 #### Veteran Shi Family Mercenary
 
@@ -1990,11 +1990,11 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 
 **Pasywki:**
 
-- **Rival Candidate** — zadaje +10% obrażeń Hong Lu
-- **Shi(史) Family Charge Circuitry** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
+- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
+- **Obwody Ładowania Rodu Shi (史)** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
 na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następnej turze
-- **Charge Circuitry Activation** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
-- **Overload** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
+- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Przeciążenie** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
 
 #### Heavy Shi Family Mercenary
 
@@ -2040,11 +2040,11 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 
 **Pasywki:**
 
-- **Rival Candidate** — zadaje +10% obrażeń Hong Lu
-- **Shi(史) Family Charge Circuitry** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
+- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
+- **Obwody Ładowania Rodu Shi (史)** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
 na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następnej turze
-- **Charge Circuitry Activation** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
-- **Severe Overload** — Koniec tury: przy 5+ [Ładowanie], zyskuje 4 [Spadek Poziomu Obrony] i 3 [Wzrost Obrażeń] w następnej turze
+- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Poważne Przeciążenie** — Koniec tury: przy 5+ [Ładowanie], zyskuje 4 [Spadek Poziomu Obrony] i 3 [Wzrost Obrażeń] w następnej turze
 
 ## Część: Canto VIII · część 3 (`a1c8p3`)
 
@@ -2096,11 +2096,11 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 
 **Pasywki:**
 
-- **Rival Candidate** — zadaje +10% obrażeń Hong Lu
-- **Shi(史) Family Charge Circuitry** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
+- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
+- **Obwody Ładowania Rodu Shi (史)** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
 na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następnej turze
-- **Charge Circuitry Activation** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
-- **Overload** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
+- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Przeciążenie** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
 
 #### Veteran Shi Family Mercenary
 
@@ -2146,11 +2146,11 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 
 **Pasywki:**
 
-- **Rival Candidate** — zadaje +10% obrażeń Hong Lu
-- **Shi(史) Family Charge Circuitry** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
+- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
+- **Obwody Ładowania Rodu Shi (史)** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
 na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następnej turze
-- **Charge Circuitry Activation** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
-- **Overload** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
+- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Przeciążenie** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
 
 ### Etap 8-25 · Wola Zmiany
 
@@ -2200,11 +2200,11 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 
 **Pasywki:**
 
-- **Rival Candidate** — zadaje +10% obrażeń Hong Lu
-- **Shi(史) Family Charge Circuitry** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
+- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
+- **Obwody Ładowania Rodu Shi (史)** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
 na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następnej turze
-- **Charge Circuitry Activation** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
-- **Overload** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
+- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Przeciążenie** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
 
 #### Veteran Shi Family Mercenary
 
@@ -2250,11 +2250,11 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 
 **Pasywki:**
 
-- **Rival Candidate** — zadaje +10% obrażeń Hong Lu
-- **Shi(史) Family Charge Circuitry** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
+- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
+- **Obwody Ładowania Rodu Shi (史)** — zyskuje 1 [Ładowanie] za każde 10 Licznika [Ładowanie] łącznie zużyte przez jednostkę w tej walce
 na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następnej turze
-- **Charge Circuitry Activation** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
-- **Overload** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
+- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Przeciążenie** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
 
 ### Etap 8-26 · Niedorzeczny Pomysł
 
@@ -2306,10 +2306,10 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 
 **Pasywki:**
 
-- **Damage Taken** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
+- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
 przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obrażeń
-- **Target - Jia Baoyu** — priorytet: Hong Lu
-- **Focusing on Target** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
+- **Cel - Jia Baoyu** — priorytet: Hong Lu
+- **Skupienie na Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
 #### Swift Podao Assailant
@@ -2358,10 +2358,10 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Pasywki:**
 
-- **Damage Taken** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
+- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
 przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obrażeń
-- **Target - Jia Baoyu** — priorytet: Hong Lu
-- **Focusing on Target** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
+- **Cel - Jia Baoyu** — priorytet: Hong Lu
+- **Skupienie na Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
 ### Etap 8-27 · Drugie Pole Bitwy
@@ -2414,10 +2414,10 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Pasywki:**
 
-- **Damage Taken** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
+- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
 przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obrażeń
-- **Target - Jia Baoyu** — priorytet: Hong Lu
-- **Focusing on Target** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
+- **Cel - Jia Baoyu** — priorytet: Hong Lu
+- **Skupienie na Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
 #### Swift Podao Assailant
@@ -2466,10 +2466,10 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 **Pasywki:**
 
-- **Damage Taken** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
+- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +10% obrażeń w tej turze
 przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obrażeń
-- **Target - Jia Baoyu** — priorytet: Hong Lu
-- **Focusing on Target** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
+- **Cel - Jia Baoyu** — priorytet: Hong Lu
+- **Skupienie na Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
 ### Etap 8-28 · Ci, Którzy Nie Osądzają
@@ -2518,8 +2518,8 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
 **Pasywki:**
 
-- **Esecuzione della Regola - Preparation Stage** — jeżeli ta jednostka uruchomiła [Wybuch Wstrząsu] w poprzedniej turze, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń] w następnej turze
-- **Esecuzione della Regola - Crush the Lower Jaw** — zadaje +10% obrażeń Przełamanym wrogom
+- **Esecuzione della Regola - Etap Przygotowań** — jeżeli ta jednostka uruchomiła [Wybuch Wstrząsu] w poprzedniej turze, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń] w następnej turze
+- **Esecuzione della Regola - Zmiażdżenie Żuchwy** — zadaje +10% obrażeń Przełamanym wrogom
 jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następnej turze nakłada 2 [Wstrząs] przy trafieniu Umiejętnością po wygranej w Starciu (2 razy na turę)
 - **Regola Infranta** — jeżeli został pokonany co najmniej 1 sojusznik, zyskuje 1 [Wzrost Mocy Starcia] od następnej tury
 
@@ -2565,8 +2565,8 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
 **Pasywki:**
 
-- **Esecuzione della Regola - Preparation Stage** — jeżeli ta jednostka uruchomiła [Wybuch Wstrząsu] w poprzedniej turze, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń] w następnej turze
-- **Esecuzione della Regola - Crush the Lower Jaw** — zadaje +10% obrażeń Przełamanym wrogom
+- **Esecuzione della Regola - Etap Przygotowań** — jeżeli ta jednostka uruchomiła [Wybuch Wstrząsu] w poprzedniej turze, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń] w następnej turze
+- **Esecuzione della Regola - Zmiażdżenie Żuchwy** — zadaje +10% obrażeń Przełamanym wrogom
 jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następnej turze nakłada 2 [Wstrząs] przy trafieniu Umiejętnością po wygranej w Starciu (2 razy na turę)
 - **Regola Infranta** — jeżeli został pokonany co najmniej 1 sojusznik, zyskuje 1 [Wzrost Mocy Starcia] od następnej tury
 
@@ -2616,8 +2616,8 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
 **Pasywki:**
 
-- **Esecuzione della Regola - Preparation Stage** — jeżeli ta jednostka uruchomiła [Wybuch Wstrząsu] w poprzedniej turze, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń] w następnej turze
-- **Esecuzione della Regola - Crush the Lower Jaw** — zadaje +10% obrażeń Przełamanym wrogom
+- **Esecuzione della Regola - Etap Przygotowań** — jeżeli ta jednostka uruchomiła [Wybuch Wstrząsu] w poprzedniej turze, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń] w następnej turze
+- **Esecuzione della Regola - Zmiażdżenie Żuchwy** — zadaje +10% obrażeń Przełamanym wrogom
 jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następnej turze nakłada 2 [Wstrząs] przy trafieniu Umiejętnością po wygranej w Starciu (2 razy na turę)
 - **Regola Infranta** — jeżeli został pokonany co najmniej 1 sojusznik, zyskuje 1 [Wzrost Mocy Starcia] od następnej tury
 
@@ -2663,8 +2663,8 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
 **Pasywki:**
 
-- **Esecuzione della Regola - Preparation Stage** — jeżeli ta jednostka uruchomiła [Wybuch Wstrząsu] w poprzedniej turze, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń] w następnej turze
-- **Esecuzione della Regola - Crush the Lower Jaw** — zadaje +10% obrażeń Przełamanym wrogom
+- **Esecuzione della Regola - Etap Przygotowań** — jeżeli ta jednostka uruchomiła [Wybuch Wstrząsu] w poprzedniej turze, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń] w następnej turze
+- **Esecuzione della Regola - Zmiażdżenie Żuchwy** — zadaje +10% obrażeń Przełamanym wrogom
 jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następnej turze nakłada 2 [Wstrząs] przy trafieniu Umiejętnością po wygranej w Starciu (2 razy na turę)
 - **Regola Infranta** — jeżeli został pokonany co najmniej 1 sojusznik, zyskuje 1 [Wzrost Mocy Starcia] od następnej tury
 
@@ -2756,7 +2756,7 @@ Początek Tury: zyskaj 1 [Wzmocnienie Monet Plus], 2 [Wzrost Obrażeń] i 2 [Wra
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli ta jednostka jest w Panice, SP wraca do 0
+- **Wyjście z Paniki** — Koniec tury: jeżeli ta jednostka jest w Panice, SP wraca do 0
 
 przy dochodzeniu do siebie z Paniki: na Początku następnej tury przywraca SP równe brakującemu procentowi HP (maks. 30)
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -2935,7 +2935,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 **Pasywki:**
 
-- **E.G.O Corrosion - N Corp.** — po dołączeniu do tej walki zyskuje 1 [Korozja E.G.O - Korporacja N] z każdym upływającym końcem tury
+- **Korozja E.G.O - N Corp.** — po dołączeniu do tej walki zyskuje 1 [Korozja E.G.O - Korporacja N] z każdym upływającym końcem tury
 - na koniec tury, jeżeli HP jest niższe niż 50% Maks. HP albo SP wynosi -20 lub mniej, zyskuje dodatkowe 1 [Korozja E.G.O - Korporacja N]
 
 #### N Corp. E.G.O::Fell Bullet Gubo
@@ -3006,7 +3006,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 **Pasywki:**
 
-- **E.G.O Corrosion - N Corp.** — po dołączeniu do tej walki zyskuje 1 [Korozja E.G.O - Korporacja N] z każdym upływającym końcem tury
+- **Korozja E.G.O - N Corp.** — po dołączeniu do tej walki zyskuje 1 [Korozja E.G.O - Korporacja N] z każdym upływającym końcem tury
 - na koniec tury, jeżeli HP jest niższe niż 50% Maks. HP albo SP wynosi -20 lub mniej, zyskuje dodatkowe 1 [Korozja E.G.O - Korporacja N]
 
 #### Swift N Corp. E.G.O::Sticking
@@ -3067,7 +3067,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 **Pasywki:**
 
-- **E.G.O Corrosion - N Corp.** — po dołączeniu do tej walki zyskuje 1 [Korozja E.G.O - Korporacja N] z każdym upływającym końcem tury
+- **Korozja E.G.O - N Corp.** — po dołączeniu do tej walki zyskuje 1 [Korozja E.G.O - Korporacja N] z każdym upływającym końcem tury
 - na koniec tury, jeżeli HP jest niższe niż 50% Maks. HP albo SP wynosi -20 lub mniej, zyskuje dodatkowe 1 [Korozja E.G.O - Korporacja N]
 
 #### Nimble N Corp. E.G.O::Sticking
@@ -3128,7 +3128,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 **Pasywki:**
 
-- **E.G.O Corrosion - N Corp.** — po dołączeniu do tej walki zyskuje 1 [Korozja E.G.O - Korporacja N] z każdym upływającym końcem tury
+- **Korozja E.G.O - N Corp.** — po dołączeniu do tej walki zyskuje 1 [Korozja E.G.O - Korporacja N] z każdym upływającym końcem tury
 - na koniec tury, jeżeli HP jest niższe niż 50% Maks. HP albo SP wynosi -20 lub mniej, zyskuje dodatkowe 1 [Korozja E.G.O - Korporacja N]
 
 ### Etap 8-33 · Radość, Gniew, Smutek i Uciecha
@@ -3207,8 +3207,8 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **-** — HP nie spada poniżej 50%
-- **Golden Bough Assimilation - Malattunement** — Początek walki: zyskuje [Zdegradowane Dostrojenie]
-- **Hongyuan has always been a putty in the hands of the revered Xianren** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0
+- **Asymilacja Złotej Gałęzi - Złe Dostrojenie** — Początek walki: zyskuje [Zdegradowane Dostrojenie]
+- **Hongyuan zawsze był plasteliną w rękach czcigodnych Xianren** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0
 
 przy dochodzeniu do siebie z Paniki zyskuje 2 [Wzrost Mocy Ataku] i 2 [Wzrost Mocy Obrony] w następnej turze; jeżeli Hong Lu ma [Puste Uposłuszeństwo], przywraca 15 SP
 
@@ -3343,9 +3343,9 @@ Zadawane obrażenia +30%. Jeśli PŻ Lektyki spadną do 0, zamiast tego zadawane
 **Pasywki:**
 
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Watch this little girl...!** — porażka w walce, gdy Hong Lu ginie. na Początku tury, jeżeli istnieją jednostki przywołane przez tę jednostkę, przywraca 10 SP
-- **Golden Bough Assimilation - Distortion** — Początek 2. Fazy: zyskuje [Demoniczna Siła i Chaotyczne Duchy]
-- **Every Family Hierarch has the duty to surrender their bodies to the Xianhuang Worm and his honored will** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0
+- **Patrz na tę dziewczynkę…!** — porażka w walce, gdy Hong Lu ginie. na Początku tury, jeżeli istnieją jednostki przywołane przez tę jednostkę, przywraca 10 SP
+- **Asymilacja Złotej Gałęzi - Zniekształcenie** — Początek 2. Fazy: zyskuje [Demoniczna Siła i Chaotyczne Duchy]
+- **Każdy Hierarcha Rodu ma obowiązek oddać ciało Robakowi Xianhuang i jego czcigodnej woli** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0
 
 przy dochodzeniu do siebie z Paniki:
 - zyskuje 2 [Wzrost Mocy Ataku], 2 [Wzrost Mocy Obrony] i 1 [Pośpiech] w następnej turze
@@ -3398,12 +3398,12 @@ przy dochodzeniu do siebie z Paniki:
 
 **Pasywki:**
 
-- **Witness Me, O Revered Xianren!** — dopóki ta jednostka żyje, Jia Mu zyskuje na Początku tury 200 Tarczy dla Korpusu i każdej Części
-- **Duties of the Precious Jade** — dopóki ta jednostka żyje, uwięziona postać podlega następującym efektom:
+- **Bądź Mi Świadkiem, O Czcigodny Xianren!** — dopóki ta jednostka żyje, Jia Mu zyskuje na Początku tury 200 Tarczy dla Korpusu i każdej Części
+- **Obowiązki Drogocennego Jadeitu** — dopóki ta jednostka żyje, uwięziona postać podlega następującym efektom:
 - staje się „unieruchomiona”
 - bonusy, HP i SP tej postaci nie mogą się zmieniać
-- **Departure** — gdy ta jednostka zostaje pokonana, uwięziona postać wraca do walki w następnej turze.
-- **Refute the Evil; Restore Justice [破邪顯正]** — gdy ta jednostka zostaje pokonana przez Grzeszników, uruchamiają się następujące efekty:
+- **Odejście** — gdy ta jednostka zostaje pokonana, uwięziona postać wraca do walki w następnej turze.
+- **Odeprzeć Zło, Przywrócić Sprawiedliwość [破邪顯正]** — gdy ta jednostka zostaje pokonana przez Grzeszników, uruchamiają się następujące efekty:
 - wszyscy sojusznicy przywracają 10 SP; wszyscy sojusznicy zyskują 2 [Wzrost Obrażeń] w następnej turze
 - nakłada 5 [Spętanie], 3 [Spadek Poziomu Ataku] i 5 [Wrażliwość] na Jia Mu przez następne 2 tury
 - postać uwięziona w tej jednostce przywraca SP do 45. przy powrocie zyskuje 2 [Wzrost Mocy Ataku]
@@ -3448,11 +3448,11 @@ przy dochodzeniu do siebie z Paniki:
 
 **Pasywki:**
 
-- **O The Supreme Xianren of Immortality** — posiada efekt [Wzniosła Nieśmiertelność]
-- **Let us be eternally free from aging and death** — HP nie spada poniżej 1
+- **O Najwyższy Xianrenie Nieśmiertelności** — posiada efekt [Wzniosła Nieśmiertelność]
+- **Bądźmy wiecznie wolni od starości i śmierci** — HP nie spada poniżej 1
 
 przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Nieśmiertelność]
-- **Knowledge of Immortality** — jeżeli przy otrzymaniu trafienia HP tej jednostki spadnie do 1, przywraca 10 SP Grzesznikowi, który ją zaatakował; następnie zyskuje 3 losowe zasoby E.G.O najsłabiej posiadanych Afinności Grzechu (uruchamia się 1 raz, dopóki ta jednostka żyje)
+- **Wiedza o Nieśmiertelności** — jeżeli przy otrzymaniu trafienia HP tej jednostki spadnie do 1, przywraca 10 SP Grzesznikowi, który ją zaatakował; następnie zyskuje 3 losowe zasoby E.G.O najsłabiej posiadanych Afinności Grzechu (uruchamia się 1 raz, dopóki ta jednostka żyje)
 
 #### Earthly Elder
 
@@ -3499,11 +3499,11 @@ przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Ni
 
 **Pasywki:**
 
-- **O The Supreme Xianren of Immortality** — posiada efekt [Wzniosła Nieśmiertelność]
-- **Let us be eternally free from aging and death** — HP nie spada poniżej 1
+- **O Najwyższy Xianrenie Nieśmiertelności** — posiada efekt [Wzniosła Nieśmiertelność]
+- **Bądźmy wiecznie wolni od starości i śmierci** — HP nie spada poniżej 1
 
 przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Nieśmiertelność]
-- **Knowledge of Immortality** — jeżeli przy otrzymaniu trafienia HP tej jednostki spadnie do 1, przywraca 10 SP Grzesznikowi, który ją zaatakował; następnie zyskuje 3 losowe zasoby E.G.O najsłabiej posiadanych Afinności Grzechu (uruchamia się 1 raz, dopóki ta jednostka żyje)
+- **Wiedza o Nieśmiertelności** — jeżeli przy otrzymaniu trafienia HP tej jednostki spadnie do 1, przywraca 10 SP Grzesznikowi, który ją zaatakował; następnie zyskuje 3 losowe zasoby E.G.O najsłabiej posiadanych Afinności Grzechu (uruchamia się 1 raz, dopóki ta jednostka żyje)
 
 #### Brain Elder
 
@@ -3550,11 +3550,11 @@ przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Ni
 
 **Pasywki:**
 
-- **O The Supreme Xianren of Immortality** — posiada efekt [Wzniosła Nieśmiertelność]
-- **Let us be eternally free from aging and death** — HP nie spada poniżej 1
+- **O Najwyższy Xianrenie Nieśmiertelności** — posiada efekt [Wzniosła Nieśmiertelność]
+- **Bądźmy wiecznie wolni od starości i śmierci** — HP nie spada poniżej 1
 
 przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Nieśmiertelność]
-- **Knowledge of Immortality** — jeżeli przy otrzymaniu trafienia HP tej jednostki spadnie do 1, przywraca 10 SP Grzesznikowi, który ją zaatakował; następnie zyskuje 3 losowe zasoby E.G.O najsłabiej posiadanych Afinności Grzechu (uruchamia się 1 raz, dopóki ta jednostka żyje)
+- **Wiedza o Nieśmiertelności** — jeżeli przy otrzymaniu trafienia HP tej jednostki spadnie do 1, przywraca 10 SP Grzesznikowi, który ją zaatakował; następnie zyskuje 3 losowe zasoby E.G.O najsłabiej posiadanych Afinności Grzechu (uruchamia się 1 raz, dopóki ta jednostka żyje)
 
 ## Pula Canto VIII · część 3 (`a1c8p3`) — jednostki bez przypisanego etapu
 
@@ -3604,9 +3604,9 @@ przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Ni
 
 **Pasywki:**
 
-- **Four-leaf Clover** — na Początku tury zyskuje 5 [Oddech] i 2 Licznika [Oddech]
+- **Czterolistna Koniczyna** — na Początku tury zyskuje 5 [Oddech] i 2 Licznika [Oddech]
 na etapie początku walki, jeżeli sojusznik z [Oddech] zada wrogowi trafienie krytyczne Umiejętnością, na następnym Początku tury nakłada losowemu sojusznikowi 5 Siły [Oddech] i 2 Licznika [Oddech]. (uruchamia się 1 raz na turę)
-- **Tasty Flesh** — przy 50% HP lub mniej: przy trafieniu wrogów z [Krwawienie], przywraca 1% całkowitego HP za każdy [Krwawienie] celu (maks. 10%; 1 raz na walkę)
+- **Smakowite Mięso** — przy 50% HP lub mniej: przy trafieniu wrogów z [Krwawienie], przywraca 1% całkowitego HP za każdy [Krwawienie] celu (maks. 10%; 1 raz na walkę)
 
 #### Nimble N Corp. E.G.O::Sticking
 
@@ -3654,9 +3654,9 @@ na etapie początku walki, jeżeli sojusznik z [Oddech] zada wrogowi trafienie k
 
 **Pasywki:**
 
-- **Four-leaf Clover** — na Początku tury zyskuje 5 [Oddech] i 2 Licznika [Oddech]
+- **Czterolistna Koniczyna** — na Początku tury zyskuje 5 [Oddech] i 2 Licznika [Oddech]
 na etapie początku walki, jeżeli sojusznik z [Oddech] zada wrogowi trafienie krytyczne Umiejętnością, na następnym Początku tury nakłada losowemu sojusznikowi 5 Siły [Oddech] i 2 Licznika [Oddech]. (uruchamia się 1 raz na turę)
-- **Tasty Flesh** — przy 50% HP lub mniej: przy trafieniu wrogów z [Krwawienie], przywraca 1% całkowitego HP za każdy [Krwawienie] celu (maks. 10%; 1 raz na walkę)
+- **Smakowite Mięso** — przy 50% HP lub mniej: przy trafieniu wrogów z [Krwawienie], przywraca 1% całkowitego HP za każdy [Krwawienie] celu (maks. 10%; 1 raz na walkę)
 
 ## Spotkania z Anomalią — Canto VIII
 
@@ -4913,7 +4913,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Jia Qiu's Test** — Początek 1. tury: zyskuje [Skryta Krwiożerczość]
+- **Próba Jia Qiu** — Początek 1. tury: zyskuje [Skryta Krwiożerczość]
 kończy walkę, gdy Hong Lu ginie
 
 #### Heishou Pack - Mao: Umbrastriker
@@ -4974,7 +4974,7 @@ kończy walkę, gdy Hong Lu ginie
 
 **Pasywki:**
 
-- **Jia Qiu's Test** — Początek 1. tury: zyskuje [Skryta Krwiożerczość]
+- **Próba Jia Qiu** — Początek 1. tury: zyskuje [Skryta Krwiożerczość]
 kończy walkę, gdy Hong Lu ginie
 
 #### Jia Qiu
@@ -5057,11 +5057,11 @@ kończy walkę, gdy Hong Lu ginie
 
 **Pasywki:**
 
-- **Effloresced E.G.O::Érlì** — Początek 1. tury: przywraca 30 SP i zyskuje [Iskra Oczekiwania]
-- **Heed me, Zilu** — przy 85% HP przybiera nowy wzorzec
+- **Rozkwitłe E.G.O::Érlì** — Początek 1. tury: przywraca 30 SP i zyskuje [Iskra Oczekiwania]
+- **Usłuchaj, Zilu** — przy 85% HP przybiera nowy wzorzec
 przy 60% HP przechodzi do nowej Fazy
-- **This is where your path ends** — kończy walkę, gdy Hong Lu ginie
-- **Infinite Song of Erudition** — Koniec ataku: przywraca 5 SP za każdy Deathrite celu
+- **Tu kończy się twoja droga** — kończy walkę, gdy Hong Lu ginie
+- **Nieskończona Pieśń Erudycji** — Koniec ataku: przywraca 5 SP za każdy Deathrite celu
 przy trafieniu, gdy uruchamia się Deathrite celu, przywraca 3 SP za każdy uruchomiony Deathrite
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
@@ -5145,7 +5145,7 @@ przy trafieniu, gdy uruchamia się Deathrite celu, przywraca 3 SP za każdy uruc
 
 **Pasywki:**
 
-- **Shin (心) Radiance** — Początek 1. tury: przywraca 30 SP
+- **Promieniowanie Shin (心)** — Początek 1. tury: przywraca 30 SP
 przy 85% HP przybiera nowy wzorzec
 na Początku tury przy 60% HP lub mniej zyskuje 500 Tarczy
 - po uruchomieniu tego efektu HP jednostki nie spada poniżej 1
@@ -5243,12 +5243,12 @@ na Początku tury przy 60% HP lub mniej zyskuje 500 Tarczy
 
 **Pasywki:**
 
-- **This is where your path ends** — kończy walkę, gdy Hong Lu ginie
-- **Infinite Song of Erudition** — Koniec ataku: przywraca 5 SP za każdy Deathrite celu
+- **Tu kończy się twoja droga** — kończy walkę, gdy Hong Lu ginie
+- **Nieskończona Pieśń Erudycji** — Koniec ataku: przywraca 5 SP za każdy Deathrite celu
 przy trafieniu, gdy uruchamia się Deathrite celu, przywraca 3 SP za każdy uruchomiony Deathrite
-- **Effloresced E.G.O::Érlì** — Początek 1. tury: zyskuje [Iskra Oczekiwania]
-- **Focus** — rozpoczyna walkę z połową Siły i Licznika efektów [Rozdarcie], [Podpalenie], [Zatonięcie], [Wstrząs] i [Krwawienie], jakie ta jednostka miała na początku tej Fazy.
-- **I still await your answer.** — na każdym Początku tury Korpus i Części zyskują 900 Tarczy.
+- **Rozkwitłe E.G.O::Érlì** — Początek 1. tury: zyskuje [Iskra Oczekiwania]
+- **Skupienie** — rozpoczyna walkę z połową Siły i Licznika efektów [Rozdarcie], [Podpalenie], [Zatonięcie], [Wstrząs] i [Krwawienie], jakie ta jednostka miała na początku tej Fazy.
+- **Wciąż czekam na twoją odpowiedź.** — na każdym Początku tury Korpus i Części zyskują 900 Tarczy.
 - o 300 mniej za każdy [Dialogi] Hong Lu
 - jeżeli Hong Lu ma 3+ [Dialogi], ta jednostka nie zyskuje Tarczy do końca walki
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -5333,7 +5333,7 @@ przy trafieniu, gdy uruchamia się Deathrite celu, przywraca 3 SP za każdy uruc
 
 **Pasywki:**
 
-- **My Lord** — na Początku tury przywraca 30 SP
+- **Mój Panie** — na Początku tury przywraca 30 SP
 na Początku tury zyskuje do 500 Tarczy
 - HP jednostki nie spada poniżej 1
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -5398,9 +5398,9 @@ na Początku tury zyskuje do 500 Tarczy
 
 **Pasywki:**
 
-- **Rival Candidate** — zadaje +10% obrażeń Hong Lu
-- **Charge Circuitry Activation** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
+- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Swift Shi Family Mercenary
@@ -5459,8 +5459,8 @@ na Początku tury zyskuje do 500 Tarczy
 
 **Pasywki:**
 
-- **Rival Candidate** — zadaje +10% obrażeń Hong Lu
-- **Charge Circuitry Activation** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
+- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 
 #### Veteran Shi Family Mercenary
 
@@ -5518,8 +5518,8 @@ na Początku tury zyskuje do 500 Tarczy
 
 **Pasywki:**
 
-- **Rival Candidate** — zadaje +10% obrażeń Hong Lu
-- **Charge Circuitry Activation** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
+- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 
 #### Heavy Shi Family Mercenary
 
@@ -5577,8 +5577,8 @@ na Początku tury zyskuje do 500 Tarczy
 
 **Pasywki:**
 
-- **Rival Candidate** — zadaje +10% obrażeń Hong Lu
-- **Charge Circuitry Activation** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
+- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 
 ### Spotkanie 36
 
@@ -5640,16 +5640,16 @@ Początek Tury: zyskaj 3 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Pasywki:**
 
-- **Wounded** — Początek walki: wchodzi do walki z 80% HP
-- **Master of the Deathrite Monks** — Koniec tury: przy SP równym 20 lub mniej wysysa 10 SP od 3 losowych sojuszników z najwyższym SP, przywracając tyle SP
+- **Ranny** — Początek walki: wchodzi do walki z 80% HP
+- **Mistrz Mnichów Obrzędu Śmierci** — Koniec tury: przy SP równym 20 lub mniej wysysa 10 SP od 3 losowych sojuszników z najwyższym SP, przywracając tyle SP
 
 na Początku tury nakłada 2 [Wzrost Obrażeń] wszystkim pozostałym sojusznikom ze SP równym -20 lub mniej
-- **Wicked Energy** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa do 3 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
-- **Dammit... Take them out!** — w tej walce, jeżeli ta jednostka otrzymuje obrażenia sprowadzające jej HP do połowy lub mniej, niweluje te obrażenia, natychmiast kończy turę i przesuwa się na sam koniec kolejki pojawiania (jeżeli jest w Przełamaniu, natychmiast z niego dochodzi do siebie)
+- **Nikczemna Energia** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa do 3 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
+- **Cholera… Załatwcie ich!** — w tej walce, jeżeli ta jednostka otrzymuje obrażenia sprowadzające jej HP do połowy lub mniej, niweluje te obrażenia, natychmiast kończy turę i przesuwa się na sam koniec kolejki pojawiania (jeżeli jest w Przełamaniu, natychmiast z niego dochodzi do siebie)
 
 jeżeli nie ma już wrogów do zastąpienia albo jest ich za mało (tzn. jeżeli liczba wrogów zabitych w tej turze przewyższa liczbę oczekujących na pojawienie się), ten efekt nie uruchamia się
-- **The Battle's End** — gdy Wang Qingshan traci w tej walce całe HP, walka się kończy
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Koniec Walki** — gdy Wang Qingshan traci w tej walce całe HP, walka się kończy
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Wicked Deathrite Monk
@@ -5712,12 +5712,12 @@ Początek Tury: zyskaj 3 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Pasywki:**
 
-- **Talisman Sorcerer** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
+- **Czarownik Talizmanów** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
 
 wobec celów z [Złowieszczy Talizman] zadaje +(0 - SP jednostki)% obrażeń (maks. 30%, min. 0%)
-- **Proliferating Misfortune** — przy śmierci nakłada 10 [Złowieszczy Talizman] losowemu wrogowi bez [Złowieszczy Talizman]
+- **Rozprzestrzeniające się Nieszczęście** — przy śmierci nakłada 10 [Złowieszczy Talizman] losowemu wrogowi bez [Złowieszczy Talizman]
 - jeżeli wszyscy wrogowie już mają [Złowieszczy Talizman], zamiast tego zmniejsza [Złowieszczy Talizman] wszystkich wrogów o 1
-- **Wicked Energy** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa 1–2 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
+- **Nikczemna Energia** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa 1–2 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
 
 #### Evil-possessed Deathrite Monk
 
@@ -5785,11 +5785,11 @@ Początek Tury: zyskaj 4 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Pasywki:**
 
-- **Skilled Talisman Sorcerer** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
+- **Biegły Czarownik Talizmanów** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
 
 wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (maks. 50%, min. 0%)
-- **Soul Siphon Technique** — na Początku tury, przy HP równym 50% lub mniej, poświęca losowego Wicked Deathrite Monk, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
-- **Wicked Energy** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa do 3 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
+- **Technika Wysysania Dusz** — na Początku tury, przy HP równym 50% lub mniej, poświęca losowego Wicked Deathrite Monk, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
+- **Nikczemna Energia** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa do 3 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
 
 ### Spotkanie 37
 
@@ -5851,10 +5851,10 @@ wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (m
 
 **Pasywki:**
 
-- **That's how you use your human resources** — na Początku tury, jeżeli HP jednostki wynosi 50% lub mniej, poświęca losowego Shi Family Mercenary, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Tak się wykorzystuje zasoby ludzkie** — na Początku tury, jeżeli HP jednostki wynosi 50% lub mniej, poświęca losowego Shi Family Mercenary, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **The Battle's End** — gdy Shi Sijing traci w tej walce całe HP, walka się kończy
+- **Koniec Walki** — gdy Shi Sijing traci w tej walce całe HP, walka się kończy
 
 #### Swift Shi Family Mercenary
 
@@ -5912,8 +5912,8 @@ wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (m
 
 **Pasywki:**
 
-- **Rival Candidate** — zadaje +10% obrażeń Hong Lu
-- **Charge Circuitry Activation** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
+- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 
 #### Veteran Shi Family Mercenary
 
@@ -5971,8 +5971,8 @@ wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (m
 
 **Pasywki:**
 
-- **Rival Candidate** — zadaje +10% obrażeń Hong Lu
-- **Charge Circuitry Activation** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
+- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 
 ### Spotkanie 38
 
@@ -6316,15 +6316,15 @@ wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (m
 
 **Pasywki:**
 
-- **Bolus of... Immortality?** — przy trafieniu Umiejętnością: przywraca HP równe 10% zadanych obrażeń (zaokrąglając w dół)
+- **Pigułka… Nieśmiertelności?** — przy trafieniu Umiejętnością: przywraca HP równe 10% zadanych obrażeń (zaokrąglając w dół)
 jeżeli cel ma [Pióro z Gałką Oczową], dodatkowo przywraca HP równe (liczba [Pióro z Gałką Oczową] celu)%
-- **I'VE NEVER FELT BETTER!** — przy trafieniu własnym atakiem przywraca 3 SP
-- **MY REVENGEANCE HAS JUST BEGUN!** — za każdą przegraną w Starciu zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3)
-- **Rupture by Feathers** — za każde 3 trafienia tym samym celem w jednej turze nakłada 1 [Wrażliwość] temu celowi w następnej turze
-- **Rampage** — Poziom Ataku +1 i Poziom Obrony -1 za każde 15% HP łącznie utracone przez jednostkę w tej walce (maks. 6)
-- **The Battle's End** — gdy Shi Yihua traci w tej walce całe HP, walka się kończy
+- **JESZCZE NIGDY NIE CZUŁEM SIĘ LEPIEJ!** — przy trafieniu własnym atakiem przywraca 3 SP
+- **MOJA ZEMSTA DOPIERO SIĘ ZACZYNA!** — za każdą przegraną w Starciu zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3)
+- **Rozdarcie od Piór** — za każde 3 trafienia tym samym celem w jednej turze nakłada 1 [Wrażliwość] temu celowi w następnej turze
+- **Szał** — Poziom Ataku +1 i Poziom Obrony -1 za każde 15% HP łącznie utracone przez jednostkę w tej walce (maks. 6)
+- **Koniec Walki** — gdy Shi Yihua traci w tej walce całe HP, walka się kończy
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Swift Shi Family Mercenary
 
@@ -6382,8 +6382,8 @@ jeżeli cel ma [Pióro z Gałką Oczową], dodatkowo przywraca HP równe (liczba
 
 **Pasywki:**
 
-- **Rival Candidate** — zadaje +10% obrażeń Hong Lu
-- **Charge Circuitry Activation** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
+- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 
 #### Veteran Shi Family Mercenary
 
@@ -6441,8 +6441,8 @@ jeżeli cel ma [Pióro z Gałką Oczową], dodatkowo przywraca HP równe (liczba
 
 **Pasywki:**
 
-- **Rival Candidate** — zadaje +10% obrażeń Hong Lu
-- **Charge Circuitry Activation** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
+- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 
 #### Wicked Deathrite Monk
 
@@ -6504,12 +6504,12 @@ Początek Tury: zyskaj 3 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Pasywki:**
 
-- **Talisman Sorcerer** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
+- **Czarownik Talizmanów** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
 
 wobec celów z [Złowieszczy Talizman] zadaje +(0 - SP jednostki)% obrażeń (maks. 30%, min. 0%)
-- **Proliferating Misfortune** — przy śmierci nakłada 10 [Złowieszczy Talizman] losowemu wrogowi bez [Złowieszczy Talizman]
+- **Rozprzestrzeniające się Nieszczęście** — przy śmierci nakłada 10 [Złowieszczy Talizman] losowemu wrogowi bez [Złowieszczy Talizman]
 - jeżeli wszyscy wrogowie już mają [Złowieszczy Talizman], zamiast tego zmniejsza [Złowieszczy Talizman] wszystkich wrogów o 1
-- **Wicked Energy** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa 1–2 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
+- **Nikczemna Energia** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa 1–2 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
 
 #### Evil-possessed Deathrite Monk
 
@@ -6577,8 +6577,8 @@ Początek Tury: zyskaj 4 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Pasywki:**
 
-- **Skilled Talisman Sorcerer** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
+- **Biegły Czarownik Talizmanów** — za każdym razem, gdy nakłada [Złowieszczy Talizman] wrogowi, traci 10 SP
 
 wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (maks. 50%, min. 0%)
-- **Soul Siphon Technique** — na Początku tury, przy HP równym 50% lub mniej, poświęca losowego Wicked Deathrite Monk, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
-- **Wicked Energy** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa do 3 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
+- **Technika Wysysania Dusz** — na Początku tury, przy HP równym 50% lub mniej, poświęca losowego Wicked Deathrite Monk, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
+- **Nikczemna Energia** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa do 3 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej

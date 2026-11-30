@@ -851,14 +851,14 @@ Moneta 3: Przy HP poniżej 50% Maks. HP używa tej monety ponownie (1 raz)
 *Od ulepszenia 4:* [Przy Użyciu] Jeżeli cel ma 6+ [Rozdarcie], Moc Końcowa +3  
 [Koniec Tury] Odzyskuje HP równe pozostałej wartości Tarczy (1 raz na turę; maks. 10% Maks. HP)
 
-#### Pasywka bojowa: Om Nom Nom
+#### Pasywka bojowa: Mniam Mniam
 
 *od ulepszenia 2; posiadane 4× Obżar.*
 
 Gdy slot Umiejętności tej jednostki ma [Wartość Prowokacji], Moc Starcia +1  
 Odzyskuje 4 HP za każde trafienie wroga, który w fazie rozkazów namierzył tę jednostkę Umiejętnością ataku (w przypadku Anomalii: liczy się części ciała)
 
-#### Pasywka bojowa: Om Nom Nom
+#### Pasywka bojowa: Mniam Mniam
 
 *od ulepszenia 4; posiadane 4× Obżar.*
 

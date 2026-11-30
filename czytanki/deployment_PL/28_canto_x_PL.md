@@ -52,11 +52,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Glass bottles need to be handled carefully...!** — przy trafieniu Umiejętnością zyskuje 3 [Krwawienie] (1 raz na Umiejętność)
+- **Ze szklanymi butelkami trzeba ostrożnie…!** — przy trafieniu Umiejętnością zyskuje 3 [Krwawienie] (1 raz na Umiejętność)
 
 przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] (maks. 2)
-- **Phew, my bottle's safe** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
-- **I must fill the bottle** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
+- **Uff, moja butelka jest cała** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
+- **Muszę napełnić butelkę** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
 
 #### Hungry Kaki
 
@@ -104,11 +104,11 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 **Pasywki:**
 
-- **Glass bottles need to be handled carefully...!** — przy trafieniu Umiejętnością zyskuje 3 [Krwawienie] (1 raz na Umiejętność)
+- **Ze szklanymi butelkami trzeba ostrożnie…!** — przy trafieniu Umiejętnością zyskuje 3 [Krwawienie] (1 raz na Umiejętność)
 
 przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] (maks. 2)
-- **Phew, my bottle's safe** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
-- **I must fill the bottle** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
+- **Uff, moja butelka jest cała** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
+- **Muszę napełnić butelkę** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
 
 ### Etap 10-3 · Plan
 
@@ -190,9 +190,9 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Na początku etapu: zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Na początku etapu: zyskuje 5 [Le Noir: Tkanina Czesankowa]
 Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
-- **Ushering Customers** — zadaje +10% obrażeń i otrzymuje +10% obrażeń od celu za każde 1 [Nieprzestrzeganie Instrukcji] celu
+- **Obsługa Klientów** — zadaje +10% obrażeń i otrzymuje +10% obrażeń od celu za każde 1 [Nieprzestrzeganie Instrukcji] celu
 zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
 
 ### Etap 10-4 · Dom Towarowy Sisyphe
@@ -245,11 +245,11 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Digging** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
+- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
 - jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Awaiting Seasonal Trend** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Clinging to What Little Remains** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
+- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 #### Hungry Kaki
@@ -298,11 +298,11 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Digging** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
+- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
 - jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Awaiting Seasonal Trend** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Clinging to What Little Remains** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
+- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 ### Etap 10-5
@@ -360,8 +360,8 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Flavorful Cooking Ingredient.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
-- **Enzymatic Tenderization** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
+- **Smakowity Składnik Kulinarny.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
+- **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
 
 ### Etap 10-6
 
@@ -441,9 +441,9 @@ Zyskaj 1 [Wrażliwość]
 
 ### Etap 10-8
 
-- **Fala 1:** Sous Chef ×1 (poz. 35); Leather Wallet ×4 (poz. 35); Leather Wallet ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Sous-chef ×1 (poz. 35); Leather Wallet ×4 (poz. 35); Leather Wallet ×1 (poz. 35) (wsparcie)
 
-#### Sous Chef
+#### Sous-chef
 
 *Wystąpienia: ×1 (poz. 35).*
 
@@ -523,17 +523,17 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Sous Chef** — **przy zabiciu celu Umiejętnością ataku zyskuje 1 [Pokrojone Składniki]**
+- **Sous-chef** — **przy zabiciu celu Umiejętnością ataku zyskuje 1 [Pokrojone Składniki]**
 - przy użyciu Umiejętności zyskuje dodatkowo 1 [Pokrojone Składniki] za każde 3 efektów statusu tego celu (maks. 2)
-- **I can cook up delicious dishes so good, you hear?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Aah! I'm on lunch break, you hear?”**
+- **Umiem gotować takie pyszności, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Aah! I'm on lunch break, you hear?”**
 (nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo ta jednostka jest Przełamana)
 Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
-- **Culinary Ambitions** — co 4 tury używa potężnej Umiejętności Obżarstwa
+- **Kulinarne Ambicje** — co 4 tury używa potężnej Umiejętności Obżarstwa
 (jeżeli efekt nie mógł się uruchomić przez Przełamanie, uruchamia się w następnej turze)
 - Koniec tury: przy 5+ [Smakołyki zjedzone, siła nabyta, jasne?] używa w następnej turze potężnej Umiejętności Obżarstwa
 
 Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Umiejętności Gniewu
-- **Yummies yummers, you hear?** — Początek tury: przywraca 3 SP za każde 1 [Smakołyki zjedzone, siła nabyta, jasne?] tej jednostki
+- **Pyszności, pyszniutkie, słyszysz?** — Początek tury: przywraca 3 SP za każde 1 [Smakołyki zjedzone, siła nabyta, jasne?] tej jednostki
 
 #### Leather Wallet
 
@@ -580,9 +580,9 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 **Pasywki:**
 
-- **Flavorful Cooking Ingredient.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
-- **Enzymatic Tenderization** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
-- **Hungry...** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
+- **Smakowity Składnik Kulinarny.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
+- **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
+- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
 
 ### Etap 10-9
 
@@ -626,15 +626,15 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
 
 Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
-- **Preservation** — zyskuje 1 [Le Noir: Tkanina Czesankowa] za każde 5 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
+- **Zachowanie** — zyskuje 1 [Le Noir: Tkanina Czesankowa] za każde 5 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
 zyskuje 1 [Zachowanie] za każde 10 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
-- **Change for Inertness** — Początek tury: przy 10+ Licznika [Zachowanie] używa potężnej Umiejętności
+- **Zmiana ku Bezwładowi** — Początek tury: przy 10+ Licznika [Zachowanie] używa potężnej Umiejętności
 
 przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika [Zachowanie], aby zadać +20% obrażeń
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
@@ -726,14 +726,14 @@ Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 
 - **Patchwork** — Na początku etapu: zyskuje 30 [Warstwowy Patchwork]
 przy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpiona potężną Umiejętnością
-- **Cautionary Inspection** — Początek tury: uruchamia następujące efekty
+- **Kontrola Ostrożności** — Początek tury: uruchamia następujące efekty
 **- jeżeli 1+ Grzeszników ma 10 [Czujność], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Warning Announcement”**
 - nakłada 1 [Czujność] na wszystkich Grzeszników nieposiadających [Wdzięczność za Wysłuchanie]
 - zyskuje 1 [Powtarzanie Powtórzeń] za każdą Tożsamość mającą [Przerażające Nieskończone Odtwarzanie]
 
 **przy trafieniu Umiejętnością Grzesznika,** po zakończeniu ataku tej Umiejętności **nakłada [Czujność]** na tego Grzesznika w liczbie równej liczbie trafień tą Umiejętnością
-- **Gratitude** — Początek tury: **- jeżeli 1+ Grzeszników ma 3 [Wdzięczność za Wysłuchanie], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Thank you... for listening...”**
-- **Expunge the Panicked** — zadaje +200% obrażeń celom w Panice
+- **Wdzięczność** — Początek tury: **- jeżeli 1+ Grzeszników ma 3 [Wdzięczność za Wysłuchanie], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Thank you... for listening...”**
+- **Eliminacja Spanikowanych** — zadaje +200% obrażeń celom w Panice
 
 ### Etap 10-11
 
@@ -864,11 +864,11 @@ W Starciu z celem mającym co najmniej 3 [Chrzest [Czerwień]]: Moc Starcia +3
 
 **Pasywki:**
 
-- **The Preterm Crimson God** — Koniec tury: nie traci Licznika [Pulsacja]
+- **Przedwcześnie Narodzony Szkarłatny Bóg** — Koniec tury: nie traci Licznika [Pulsacja]
 **podczas Starcia zyskuje 1 Licznika [Pulsacja] za każdym razem, gdy zostanie aktywowane [Krwawienie] celu**
 przy zabiciu celu zyskuje Liczniki [Pulsacja] równe (Siła [Krwawienie] + Licznik [Krwawienie]) celu
 Początek tury: przywraca 3 SP za każde 1 Licznika [Pulsacja] tej jednostki
-- **Roseate Pulsation of Musculature** — Początek tury: **przy 15+ Licznika [Pulsacja], jeżeli ta jednostka nie ma [Paroksyzm], zużywa wszystkie Liczniki [Pulsacja] tej jednostki i zyskuje [Paroksyzm]**
+- **Różana Pulsacja Mięśni** — Początek tury: **przy 15+ Licznika [Pulsacja], jeżeli ta jednostka nie ma [Paroksyzm], zużywa wszystkie Liczniki [Pulsacja] tej jednostki i zyskuje [Paroksyzm]**
 
 dopóki ta jednostka ma [Paroksyzm], zyskuje następujące efekty:
 - przy użyciu Umiejętności zyskuje 3 Licznika [Krwawienie]
@@ -884,10 +884,10 @@ Koniec tury: **jeżeli suma [Worek Cierpienia] tej jednostki wynosi 30+** w mome
 ※ „Ripped Flesh of the Crimson God” zyskuje [Instynkt Życia] równe [Chrzest [Czerwień]] pokonanego celu
 ※ „Ripped Flesh of the Crimson God” mający [Instynkt Życia] nie zostaje pokonany
 ※ na polu może powstać maks. 3 „Ripped Flesh of the Crimson God”
-- **Disparity** — zadaje +50% obrażeń celom wolniejszym niż ta jednostka
-- **Rampage of a Violent, Traumatic Birth** — Koniec tury: jeżeli Część Lifecord nie jest zniszczona, a HP rdzenia tej jednostki jest niższe niż 50%, zyskuje [Paroksyzm]
+- **Dysproporcja** — zadaje +50% obrażeń celom wolniejszym niż ta jednostka
+- **Szał Gwałtownych, Traumatycznych Narodzin** — Koniec tury: jeżeli Część Lifecord nie jest zniszczona, a HP rdzenia tej jednostki jest niższe niż 50%, zyskuje [Paroksyzm]
 następnie nie traci Stosów [Paroksyzm], dopóki Część Lifecord nie zostanie zniszczona
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Ripped Flesh of the Crimson God
@@ -924,7 +924,7 @@ następnie nie traci Stosów [Paroksyzm], dopóki Część Lifecord nie zostanie
 
 **Pasywki:**
 
-- **Mindless Pulsation** — - przy powstaniu zyskuje [Instynkt Życia] równe Stosom [Chrzest [Czerwień]] celu pokonanego, aby tę jednostkę wygenerować
+- **Bezmyślna Pulsacja** — - przy powstaniu zyskuje [Instynkt Życia] równe Stosom [Chrzest [Czerwień]] celu pokonanego, aby tę jednostkę wygenerować
 
 jednostka zostaje pokonana, gdy [Instynkt Życia] wygaśnie
 
@@ -976,18 +976,18 @@ jednostka zostaje pokonana, gdy [Instynkt Życia] wygaśnie
 
 **Pasywki:**
 
-- **Metabolic Action and Reaction** — Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [Pulsacja]
+- **Przemiana Materii** — Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [Pulsacja]
 
 zyskuje 1 [Pulsacja] za każde 10 łącznie zużytych Liczników [Pulsacja] tej jednostki w tej walce
-- **Le Rouge: Jacket** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
+- **Le Rouge: Żakiet** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
 
 Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładowanie], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładowanie] (1 raz na Umiejętność atakującego)
 za każde uruchomienie powyższego efektu zyskuje 1 [Wzrost Poziomu Ataku]
 Początek tury: zużywa do 5 nadmiarowych Liczników [Pulsacja] tej jednostki powyżej 15, aby przywrócić (zużyte Liczniki [Pulsacja])% HP
-- **Desperation** — Początek tury: przy 3+ Siły [Pulsacja] i 10+ Licznika [Pulsacja] używa potężnej Umiejętności
+- **Desperacja** — Początek tury: przy 3+ Siły [Pulsacja] i 10+ Licznika [Pulsacja] używa potężnej Umiejętności
 
 Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
-- **I hear it... the Voice of another god...!** — Na początku etapu: zyskuje [Promienie Słońca]
+- **Słyszę… głos innego boga…!** — Na początku etapu: zyskuje [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
@@ -1052,7 +1052,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Na początku etapu: zyskuje 3 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Na początku etapu: zyskuje 3 [Le Noir: Tkanina Czesankowa]
 
 Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki (chyba że jest Przełamana)
 
@@ -1170,9 +1170,9 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 **Pasywki:**
 
-- **Sewing** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
-- **Tiny and Sharp Nails** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
+- **Małe i Ostre Gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 #### Weft Needlekin
@@ -1219,9 +1219,9 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 **Pasywki:**
 
-- **Sewing** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
-- **Tiny and Sharp Nails** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
+- **Małe i Ostre Gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 ### Etap 10-16
@@ -1320,8 +1320,8 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 **Pasywki:**
 
-- **Handmade** — Moc Końcowa Umiejętności +1 za każdego 1 Needlekin na polu
-- **Unending, Unavoidable Stream of Customer Complaints** — „Cry of the Cocoon” słychać w turach będących wielokrotnością 3
+- **Rękodzieło** — Moc Końcowa Umiejętności +1 za każdego 1 Needlekin na polu
+- **Niekończący się, Nieunikniony Strumień Reklamacji Klientów** — „Cry of the Cocoon” słychać w turach będących wielokrotnością 3
 od wejścia do Fazy 2 „Cry of the Cocoon” słychać w każdej turze
 
 w turze, w której słychać „Cry of the Cocoon”, ta jednostka jest odporna na stan unieruchomienia
@@ -1384,8 +1384,8 @@ jeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w nast
 
 **Pasywki:**
 
-- **Sewing** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
-- **Tiny and Sharp Nails** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
+- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
+- **Małe i Ostre Gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
 
 #### Weft Needlekin
 
@@ -1443,8 +1443,8 @@ jeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w nast
 
 **Pasywki:**
 
-- **Sewing** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
-- **Tiny and Sharp Nails** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
+- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
+- **Małe i Ostre Gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
 
 ### Etap 10-17
 
@@ -1526,9 +1526,9 @@ jeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w nast
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Na początku etapu: zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Na początku etapu: zyskuje 5 [Le Noir: Tkanina Czesankowa]
 Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
-- **Ushering Customers** — zadaje +10% obrażeń i otrzymuje +10% obrażeń od celu za każde 1 [Nieprzestrzeganie Instrukcji] celu
+- **Obsługa Klientów** — zadaje +10% obrażeń i otrzymuje +10% obrażeń od celu za każde 1 [Nieprzestrzeganie Instrukcji] celu
 zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
 
 ### Etap 10-18
@@ -1581,11 +1581,11 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Digging** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
+- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
 - jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Awaiting Seasonal Trend** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Clinging to What Little Remains** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
+- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 #### Hungry Kaki
@@ -1634,11 +1634,11 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Digging** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
+- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
 - jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Awaiting Seasonal Trend** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Clinging to What Little Remains** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
+- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 ### Etap 10-19
@@ -1696,8 +1696,8 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Flavorful Cooking Ingredient.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
-- **Enzymatic Tenderization** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
+- **Smakowity Składnik Kulinarny.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
+- **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
 
 #### Thirsty Kaki
 
@@ -1757,11 +1757,11 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Digging** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
+- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
 - jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Awaiting Seasonal Trend** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Clinging to What Little Remains** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
+- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 #### Hungry Kaki
@@ -1822,11 +1822,11 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Digging** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
+- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
 - jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Awaiting Seasonal Trend** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Clinging to What Little Remains** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
+- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 ### Etap 10-20
@@ -1871,12 +1871,12 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
 
 Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
-- **Preservation** — zyskuje 1 [Le Noir: Tkanina Czesankowa] za każde 5 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
+- **Zachowanie** — zyskuje 1 [Le Noir: Tkanina Czesankowa] za każde 5 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
 zyskuje 1 [Zachowanie] za każde 10 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
-- **Change for Inertness** — Początek tury: przy 10+ Licznika [Zachowanie] używa potężnej Umiejętności
+- **Zmiana ku Bezwładowi** — Początek tury: przy 10+ Licznika [Zachowanie] używa potężnej Umiejętności
 
 przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika [Zachowanie], aby zadać +20% obrażeń
 
@@ -1930,15 +1930,15 @@ przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika 
 
 **Pasywki:**
 
-- **Metabolic Action and Reaction** — Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [Pulsacja]
+- **Przemiana Materii** — Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [Pulsacja]
 
 zyskuje 1 [Pulsacja] za każde 10 łącznie zużytych Liczników [Pulsacja] tej jednostki w tej walce
-- **Le Rouge: Jacket** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
+- **Le Rouge: Żakiet** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
 
 Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładowanie], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładowanie] (1 raz na Umiejętność atakującego)
 za każde uruchomienie powyższego efektu zyskuje 1 [Wzrost Poziomu Ataku]
 Początek tury: zużywa do 5 nadmiarowych Liczników [Pulsacja] tej jednostki powyżej 15, aby przywrócić (zużyte Liczniki [Pulsacja])% HP
-- **Myofiber Denim** — Umiejętności zadają +1% obrażeń za każde 1 Siły [Pulsacja] tej jednostki (maks. 10%)
+- **Denim z Włókien Mięśniowych** — Umiejętności zadają +1% obrażeń za każde 1 Siły [Pulsacja] tej jednostki (maks. 10%)
 
 przy użyciu Umiejętności, jeżeli ta jednostka ma mniej niż 50% HP, ta Umiejętność zyskuje dodatkowo 2 Licznika [Pulsacja]
 Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
@@ -1993,11 +1993,11 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Digging** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
+- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
 - jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Awaiting Seasonal Trend** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Clinging to What Little Remains** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
+- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 #### Hungry Kaki
@@ -2046,11 +2046,11 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Digging** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
+- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
 - jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Awaiting Seasonal Trend** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Clinging to What Little Remains** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
+- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 ### Etap 10-23
@@ -2103,11 +2103,11 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Digging** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
+- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
 - jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Awaiting Seasonal Trend** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Clinging to What Little Remains** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
+- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 #### Hungry Kaki
@@ -2156,18 +2156,18 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Digging** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
+- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
 - jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Awaiting Seasonal Trend** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Clinging to What Little Remains** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
+- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 ### Etap 10-24
 
-- **Fala 1:** Sous Chef ×1 (poz. 35); Leather Wallet ×4 (poz. 35); Leather Wallet ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Sous-chef ×1 (poz. 35); Leather Wallet ×4 (poz. 35); Leather Wallet ×1 (poz. 35) (wsparcie)
 
-#### Sous Chef
+#### Sous-chef
 
 *Wystąpienia: ×1 (poz. 35).*
 
@@ -2247,17 +2247,17 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Sous Chef** — **przy zabiciu celu Umiejętnością ataku zyskuje 1 [Pokrojone Składniki]**
+- **Sous-chef** — **przy zabiciu celu Umiejętnością ataku zyskuje 1 [Pokrojone Składniki]**
 - przy użyciu Umiejętności zyskuje dodatkowo 1 [Pokrojone Składniki] za każde 3 efektów statusu tego celu (maks. 2)
-- **I can cook up delicious dishes so good, you hear?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Aah! I'm on lunch break, you hear?”**
+- **Umiem gotować takie pyszności, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Aah! I'm on lunch break, you hear?”**
 (nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo ta jednostka jest Przełamana)
 Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
-- **Culinary Ambitions** — co 4 tury używa potężnej Umiejętności Obżarstwa
+- **Kulinarne Ambicje** — co 4 tury używa potężnej Umiejętności Obżarstwa
 (jeżeli efekt nie mógł się uruchomić przez Przełamanie, uruchamia się w następnej turze)
 - Koniec tury: przy 5+ [Smakołyki zjedzone, siła nabyta, jasne?] używa w następnej turze potężnej Umiejętności Obżarstwa
 
 Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Umiejętności Gniewu
-- **Yummies yummers, you hear?** — Początek tury: przywraca 3 SP za każde 1 [Smakołyki zjedzone, siła nabyta, jasne?] tej jednostki
+- **Pyszności, pyszniutkie, słyszysz?** — Początek tury: przywraca 3 SP za każde 1 [Smakołyki zjedzone, siła nabyta, jasne?] tej jednostki
 
 #### Leather Wallet
 
@@ -2304,9 +2304,9 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 **Pasywki:**
 
-- **Flavorful Cooking Ingredient.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
-- **Enzymatic Tenderization** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
-- **Hungry...** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
+- **Smakowity Składnik Kulinarny.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
+- **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
+- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
 
 ### Etap 10-43
 
@@ -2452,9 +2452,9 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Na początku etapu: zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Na początku etapu: zyskuje 5 [Le Noir: Tkanina Czesankowa]
 Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
-- **Ushering Customers** — zadaje +10% obrażeń i otrzymuje +10% obrażeń od celu za każde 1 [Nieprzestrzeganie Instrukcji] celu
+- **Obsługa Klientów** — zadaje +10% obrażeń i otrzymuje +10% obrażeń od celu za każde 1 [Nieprzestrzeganie Instrukcji] celu
 zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
 
 ## Pula Canto X · część 1 (`a1c10p1`) — jednostki bez przypisanego etapu
@@ -2881,8 +2881,8 @@ zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
 
 **Pasywki:**
 
-- **Sewing** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
-- **Tiny and Sharp Nails** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
+- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
+- **Małe i Ostre Gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
 
 #### Le Rouge Sales Associate [Sunshone]
 
@@ -2928,18 +2928,18 @@ zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
 
 **Pasywki:**
 
-- **Metabolic Action and Reaction** — Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [Pulsacja]
+- **Przemiana Materii** — Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [Pulsacja]
 
 zyskuje 1 [Pulsacja] za każde 10 łącznie zużytych Liczników [Pulsacja] tej jednostki w tej walce
-- **Le Rouge: Jacket** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
+- **Le Rouge: Żakiet** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
 
 Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładowanie], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładowanie] (1 raz na Umiejętność atakującego)
 za każde uruchomienie powyższego efektu zyskuje 1 [Wzrost Poziomu Ataku]
 Początek tury: zużywa do 5 nadmiarowych Liczników [Pulsacja] tej jednostki powyżej 15, aby przywrócić (zużyte Liczniki [Pulsacja])% HP
-- **Desperation** — Początek tury: przy 3+ Siły [Pulsacja] i 10+ Licznika [Pulsacja] używa potężnej Umiejętności
+- **Desperacja** — Początek tury: przy 3+ Siły [Pulsacja] i 10+ Licznika [Pulsacja] używa potężnej Umiejętności
 
 Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
-- **I hear it... the Voice of another god...!** — Na początku etapu: zyskuje [Promienie Słońca]
+- **Słyszę… głos innego boga…!** — Na początku etapu: zyskuje [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
@@ -2982,15 +2982,15 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
 
 Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
-- **Preservation** — zyskuje 1 [Le Noir: Tkanina Czesankowa] za każde 5 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
+- **Zachowanie** — zyskuje 1 [Le Noir: Tkanina Czesankowa] za każde 5 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
 zyskuje 1 [Zachowanie] za każde 10 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
-- **Change for Inertness** — Początek tury: przy 10+ Licznika [Zachowanie] używa potężnej Umiejętności
+- **Zmiana ku Bezwładowi** — Początek tury: przy 10+ Licznika [Zachowanie] używa potężnej Umiejętności
 
 przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika [Zachowanie], aby zadać +20% obrażeń
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
@@ -3041,11 +3041,11 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Digging** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
+- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
 - jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Awaiting Seasonal Trend** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Clinging to What Little Remains** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
+- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 #### Hungry Kaki
@@ -3094,11 +3094,11 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Digging** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
+- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
 - jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Awaiting Seasonal Trend** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Clinging to What Little Remains** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
+- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 ## Część: Canto X · część 2 (`a1c10p2`)
@@ -3167,13 +3167,13 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
 
 Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
 
 gdy staje się Przełamana, traci wszystkie [Le Noir: Tkanina Czesankowa]
 Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [Le Noir: Tkanina Czesankowa]
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 #### Maison du Noir
 
@@ -3229,13 +3229,13 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
 
 Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
 
 gdy staje się Przełamana, traci wszystkie [Le Noir: Tkanina Czesankowa]
 Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [Le Noir: Tkanina Czesankowa]
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-27
 
@@ -3309,7 +3309,7 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 **Pasywki:**
 
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-28
 
@@ -3390,10 +3390,10 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 **Pasywki:**
 
-- **A Doll Molded from Clay** — Na początku etapu: przywraca HP do maksimum
+- **Lalka Ulepiona z Gliny** — Na początku etapu: przywraca HP do maksimum
 
 rdzeń i Części nie otrzymują obrażeń od [Podpalenie] i [Krwawienie]
-- **Unwithering Flower** — Początek walki: zyskuje 1 [Płatki]
+- **Niewiędnący Kwiat** — Początek walki: zyskuje 1 [Płatki]
 
 jeżeli ta jednostka przechodzi w Przełamanie:
 - zyskuje 2 [Wrażliwość] w następnej turze
@@ -3405,7 +3405,7 @@ Początek tury: jeżeli żaden wróg nie ma [Wieniec Laurowy Zadośćuczynienia]
 
 **otrzymuje -50% obrażeń z Umiejętności wrogów nieposiadających [Wieniec Laurowy Zadośćuczynienia]**
 **otrzymuje +150% obrażeń od wrogów mających [Wieniec Laurowy Zadośćuczynienia]**
-- **Spring's Advent** — zadaje 20 obrażeń SP przełamanym wrogom
+- **Nadejście Wiosny** — zadaje 20 obrażeń SP przełamanym wrogom
 
 Początek tury: **jeżeli istnieje cel w Panice lub w Korozji, używa „... It shall go back to the grave with all that desires to live” na tym celu** (maks. 2 razy na turę, używa na celach od najwolniejszych, z wyłączeniem jednostek wsparcia)
 
@@ -3457,7 +3457,7 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 One Who E
 
 **Pasywki:**
 
-- **From the Earth** — ta jednostka nie otrzymuje obrażeń od [Podpalenie] i [Krwawienie]
+- **Z Ziemi** — ta jednostka nie otrzymuje obrażeń od [Podpalenie] i [Krwawienie]
 
 **podniesienie Progu Przełamania przez [Wstrząs] zwiększa się o 100%**
 
@@ -3613,7 +3613,7 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 One Who E
 
 ### Etap 10-30
 
-- **Fala 1:** The Overseer ×1 (poz. 65); Tanned Prisoner ×1 (poz. 60) (wsparcie)
+- **Fala 1:** The Overseer ×1 (poz. 65); Wygarbowany Więzień ×1 (poz. 60) (wsparcie)
 
 #### The Overseer
 
@@ -3691,22 +3691,22 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 One Who E
 
 **Pasywki:**
 
-- **Reaping Raw Hide: Original Sin Style** — Początek tury: jeżeli na polu jest 2 lub mniej Tanned Prisoner, tworzy dodatkowy slot
+- **Zbiór Surowej Skóry: W Stylu Grzechu Pierworodnego** — Początek tury: jeżeli na polu jest 2 lub mniej Tanned Prisoner, tworzy dodatkowy slot
 Koniec tury: zyskuje 1 [Wzrost Obrażeń] w następnej turze za każdego **Tanned Prisoner na polu**
-- **Retanning Preparation** — tworzy dodatkowy slot, jeżeli na polu jest sojusznik — z wyłączeniem tej jednostki — mający mniej niż 80% HP
-- **Tannery of the Original Sin: Full Operation** — gdy HP rdzenia tej jednostki spadnie poniżej 50% Maks. HP, kończy turę, przechodzi do nowego wzorca, a wszyscy sojusznicy — łącznie z tą jednostką — zyskują [Rozpad Zasad] na resztę tej walki
-- **Rules of the Tannery** — od tury 2 na początku każdej tury nakłada losowo 1 z poniższych efektów na 3 losowych wrogów
+- **Przygotowanie do Ponownego Garbowania** — tworzy dodatkowy slot, jeżeli na polu jest sojusznik — z wyłączeniem tej jednostki — mający mniej niż 80% HP
+- **Garbarnia Grzechu Pierworodnego: Pełne Obroty** — gdy HP rdzenia tej jednostki spadnie poniżej 50% Maks. HP, kończy turę, przechodzi do nowego wzorca, a wszyscy sojusznicy — łącznie z tą jednostką — zyskują [Rozpad Zasad] na resztę tej walki
+- **Zasady Garbarni** — od tury 2 na początku każdej tury nakłada losowo 1 z poniższych efektów na 3 losowych wrogów
 - [Zasada: Zakaz Uszkadzania Surowej Skóry]
 - [Zasada: Zakaz Ponaglania Garbowania]
 - [Zasada: Zakaz Postawy Ofensywnej]
 - [Zasada: Zakaz Postawy Defensywnej]
 
 przy naruszeniu reguły nakłada 1 [Naruszenie Zasad Garbarni]
-- **The Battle Continues** — rozpoczyna tę walkę z 90% HP i 45 SP
+- **Walka Trwa** — rozpoczyna tę walkę z 90% HP i 45 SP
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 30.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 30.
 
-#### Tanned Prisoner
+#### Wygarbowany Więzień
 
 *Wystąpienia: ×1 (poz. 60) · też jako wsparcie.*
 
@@ -3751,7 +3751,7 @@ przy naruszeniu reguły nakłada 1 [Naruszenie Zasad Garbarni]
 
 **Pasywki:**
 
-- **Tanned Prisoner** — po śmierci Poziom Obrony The Overseer trwale maleje o 1 na resztę tej walki
+- **Wygarbowany Więzień** — po śmierci Poziom Obrony The Overseer trwale maleje o 1 na resztę tej walki
 
 ### Etap 10-31
 
@@ -3849,7 +3849,7 @@ przy naruszeniu reguły nakłada 1 [Naruszenie Zasad Garbarni]
 
 **Pasywki:**
 
-- **The Battle Continues** — rozpoczyna tę walkę z 80% HP i 45 SP
+- **Walka Trwa** — rozpoczyna tę walkę z 80% HP i 45 SP
 
 #### Le Noir Sales Associate
 
@@ -3907,7 +3907,7 @@ przy naruszeniu reguły nakłada 1 [Naruszenie Zasad Garbarni]
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
 
 Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
 
@@ -3967,13 +3967,13 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
 
 Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
 
 gdy staje się Przełamana, traci wszystkie [Le Noir: Tkanina Czesankowa]
 Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [Le Noir: Tkanina Czesankowa]
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-32
 
@@ -4071,12 +4071,12 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 **Pasywki:**
 
-- **Handmade** — Moc Końcowa Umiejętności +1 za każdego 1 Needlekin na polu
-- **Unending, Unavoidable Stream of Customer Complaints** — „Cry of the Cocoon” słychać w każdej turze
+- **Rękodzieło** — Moc Końcowa Umiejętności +1 za każdego 1 Needlekin na polu
+- **Niekończący się, Nieunikniony Strumień Reklamacji Klientów** — „Cry of the Cocoon” słychać w każdej turze
 nie może zostać unieruchomiona
-- **Sewing** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
-- **Tiny and Sharp Nails** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
+- **Małe i Ostre Gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 Na początku etapu: zyskuje [Parzące Promienie Słońca [Król Szycia]]
 
@@ -4136,8 +4136,8 @@ Na początku etapu: zyskuje [Parzące Promienie Słońca [Król Szycia]]
 
 **Pasywki:**
 
-- **Sewing** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
-- **Tiny and Sharp Nails** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
+- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
+- **Małe i Ostre Gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
 
 #### Weft Needlekin
 
@@ -4195,14 +4195,14 @@ Na początku etapu: zyskuje [Parzące Promienie Słońca [Król Szycia]]
 
 **Pasywki:**
 
-- **Sewing** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
-- **Tiny and Sharp Nails** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
+- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
+- **Małe i Ostre Gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
 
 ### Etap 10-33
 
-- **Fala 1:** Sous Chef ×1 (poz. 64); Leather Wallet ×4 (poz. 57); Leather Wallet ×1 (poz. 57) (wsparcie)
+- **Fala 1:** Sous-chef ×1 (poz. 64); Leather Wallet ×4 (poz. 57); Leather Wallet ×1 (poz. 57) (wsparcie)
 
-#### Sous Chef
+#### Sous-chef
 
 *Wystąpienia: ×1 (poz. 64).*
 
@@ -4282,19 +4282,19 @@ Na początku etapu: zyskuje [Parzące Promienie Słońca [Król Szycia]]
 
 **Pasywki:**
 
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem Shower of Stinging Sunshine
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem Shower of Stinging Sunshine
 Na początku etapu: zyskuje [Parzące Promienie Słońca [Sous-chef]]
-- **Sous Chef** — **przy zabiciu celu Umiejętnością ataku zyskuje 1 [Pokrojone Składniki]**
+- **Sous-chef** — **przy zabiciu celu Umiejętnością ataku zyskuje 1 [Pokrojone Składniki]**
 - przy użyciu Umiejętności zyskuje dodatkowo 1 [Pokrojone Składniki] za każde 3 efektów statusu tego celu (maks. 2)
-- **I can cook up delicious dishes so good, you hear?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Aah! I'm on lunch break, you hear?”**
+- **Umiem gotować takie pyszności, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Aah! I'm on lunch break, you hear?”**
 (nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo ta jednostka jest Przełamana)
 Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
-- **Culinary Ambitions** — co 4 tury używa potężnej Umiejętności Obżarstwa
+- **Kulinarne Ambicje** — co 4 tury używa potężnej Umiejętności Obżarstwa
 (jeżeli efekt nie mógł się uruchomić przez Przełamanie, uruchamia się w następnej turze)
 - Koniec tury: przy 5+ [Smakołyki zjedzone, siła nabyta, jasne?] używa w następnej turze potężnej Umiejętności Obżarstwa
 
 Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Umiejętności Gniewu
-- **Yummies yummers, you hear?** — Początek tury: przywraca 3 SP za każde 1 [Smakołyki zjedzone, siła nabyta, jasne?] tej jednostki
+- **Pyszności, pyszniutkie, słyszysz?** — Początek tury: przywraca 3 SP za każde 1 [Smakołyki zjedzone, siła nabyta, jasne?] tej jednostki
 
 #### Leather Wallet
 
@@ -4341,10 +4341,10 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 **Pasywki:**
 
-- **Flavorful Cooking Ingredient.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
-- **Enzymatic Tenderization** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
-- **Hungry...** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Smakowity Składnik Kulinarny.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
+- **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
+- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-34
 
@@ -4431,19 +4431,19 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 **Pasywki:**
 
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem Shower of Stinging Sunshine
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem Shower of Stinging Sunshine
 
 Na początku etapu: przywraca całe HP i zyskuje [Parzące Promienie Słońca [Menedżer Piętra 3]]
 - **Patchwork** — Na początku etapu: zyskuje 30 [Warstwowy Patchwork]
 przy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpiona potężną Umiejętnością
-- **Cautionary Inspection** — Początek tury: uruchamia następujące efekty
+- **Kontrola Ostrożności** — Początek tury: uruchamia następujące efekty
 **- jeżeli 1+ Grzeszników ma 10 [Czujność], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Warning Announcement”**
 - nakłada 1 [Czujność] na wszystkich Grzeszników nieposiadających [Wdzięczność za Wysłuchanie]
 - zyskuje 1 [Powtarzanie Powtórzeń] za każdą Tożsamość mającą [Przerażające Nieskończone Odtwarzanie]
 
 **przy trafieniu Umiejętnością Grzesznika,** po zakończeniu ataku tej Umiejętności **nakłada [Czujność]** na tego Grzesznika w liczbie równej liczbie trafień tą Umiejętnością
-- **Gratitude** — Początek tury: **- jeżeli 1+ Grzeszników ma 3 [Wdzięczność za Wysłuchanie], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Thank you... for listening...”**
-- **Expunge the Panicked** — zadaje +200% obrażeń celom w Panice
+- **Wdzięczność** — Początek tury: **- jeżeli 1+ Grzeszników ma 3 [Wdzięczność za Wysłuchanie], zyskuje dodatkowy slot ataku i zakłada na tym slocie Umiejętność „Thank you... for listening...”**
+- **Eliminacja Spanikowanych** — zadaje +200% obrażeń celom w Panice
 
 ### Etap 10-38
 
@@ -4560,20 +4560,20 @@ przy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpion
 
 **Pasywki:**
 
-- **Ceaseless Wailing** — Na początku etapu: rozpoczyna walkę w Panice
+- **Nieustający Lament** — Na początku etapu: rozpoczyna walkę w Panice
 
 w Panice stosuje następujące efekty:
 - **wszystkie ataki celują w Pwie**
 - przy użyciu Umiejętności, jeżeli Pwie jest głównym celem, zwiększa Moc Starcia i Moc Bazową
 - na początku walki wszystkie Monety tej Umiejętności zamieniają się w [Moneta Niezniszczalna]y
-- **Tangled Black Thread** — Umiejętności tej jednostki, Niski Moral oraz Panika nakładają [Splątanie] na wroga
+- **Splątana Czarna Nić** — Umiejętności tej jednostki, Niski Moral oraz Panika nakładają [Splątanie] na wroga
 ※ [Splątanie] można zmniejszyć, **używając Umiejętności obrony lub przez określone Umiejętności tej jednostki**
 
 przy trafieniu uruchamia następujące efekty:
 - zyskuje 1 [Pękające Czarne Szwy]
 - jeżeli Umiejętność, którą trafiono tę jednostkę, ma **Afiniczność Cięcia**, zyskuje dodatkowo 1 [Pękające Czarne Szwy]
 - przy trafieniu Umiejętnością o **Wadze Ataku 5+** zyskuje w następnej turze [Sklejone Czarne Nici] (1 raz na turę)
-- **Into the Waters of Eld** — gdy **Część przechodzi w Przełamanie**, **usuwa po 1 Próg Przełamania z innych Części i kończy turę**, a następnie wszystkie Części zyskują [Kałuża Czarnej Wody] w następnej turze
+- **W Wody Dawnych Dni** — gdy **Część przechodzi w Przełamanie**, **usuwa po 1 Próg Przełamania z innych Części i kończy turę**, a następnie wszystkie Części zyskują [Kałuża Czarnej Wody] w następnej turze
 
 **jeżeli [Kałuża Czarnej Wody] wygasło przez trafienie**,
 - zyskuje 10 [Pękające Czarne Szwy]
@@ -4582,7 +4582,7 @@ przy trafieniu uruchamia następujące efekty:
 jeżeli [Kałuża Czarnej Wody] wygasło na koniec tury,
 - zyskuje (7 - pozostała Siła) [Pękające Czarne Szwy]
 - zyskuje 1 [Instynkt Dawnego Drapieżnika] w następnej turze
-- **Lingering Dampness** — otrzymuje -50% obrażeń HP i SP od [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie]; podniesienie Progu Przełamania przez [Wstrząs] zmniejsza się o 50%
+- **Utrzymująca się Wilgoć** — otrzymuje -50% obrażeń HP i SP od [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie]; podniesienie Progu Przełamania przez [Wstrząs] zmniejsza się o 50%
 
 typ Paniki tej jednostki nie ulega zmianie
 Koniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0
@@ -4717,7 +4717,7 @@ Koniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0
 
 **Pasywki:**
 
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem Shower of Stinging Sunshine
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem Shower of Stinging Sunshine
 
 Na początku etapu: zyskuje 2 Siły [Zachowanie] i +15 Licznika [Zachowanie]
 
@@ -4771,12 +4771,12 @@ rozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy
 
 **Pasywki:**
 
-- **Glass bottles need to be handled carefully...!** — przy trafieniu Umiejętnością zyskuje 3 [Krwawienie] (1 raz na Umiejętność)
+- **Ze szklanymi butelkami trzeba ostrożnie…!** — przy trafieniu Umiejętnością zyskuje 3 [Krwawienie] (1 raz na Umiejętność)
 
 przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] (maks. 2)
-- **Phew, my bottle's safe** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
-- **I must fill the bottle** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Uff, moja butelka jest cała** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
+- **Muszę napełnić butelkę** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 #### Hungry Kaki
 
@@ -4824,12 +4824,12 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 **Pasywki:**
 
-- **Glass bottles need to be handled carefully...!** — przy trafieniu Umiejętnością zyskuje 3 [Krwawienie] (1 raz na Umiejętność)
+- **Ze szklanymi butelkami trzeba ostrożnie…!** — przy trafieniu Umiejętnością zyskuje 3 [Krwawienie] (1 raz na Umiejętność)
 
 przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] (maks. 2)
-- **Phew, my bottle's safe** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
-- **I must fill the bottle** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Uff, moja butelka jest cała** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
+- **Muszę napełnić butelkę** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-46
 
@@ -4911,11 +4911,11 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Na początku etapu: zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Na początku etapu: zyskuje 5 [Le Noir: Tkanina Czesankowa]
 Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
-- **Ushering Customers** — zadaje +10% obrażeń i otrzymuje +10% obrażeń od celu za każde 1 [Nieprzestrzeganie Instrukcji] celu
+- **Obsługa Klientów** — zadaje +10% obrażeń i otrzymuje +10% obrażeń od celu za każde 1 [Nieprzestrzeganie Instrukcji] celu
 zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 #### Le Noir Sales Associate
 
@@ -4967,10 +4967,10 @@ zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
 
 Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-47
 
@@ -5034,7 +5034,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 **Pasywki:**
 
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-48
 
@@ -5084,22 +5084,22 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 **Pasywki:**
 
-- **Metabolic Action and Reaction** — Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [Pulsacja]
+- **Przemiana Materii** — Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [Pulsacja]
 
 zyskuje 1 [Pulsacja] za każde 10 łącznie zużytych Liczników [Pulsacja] tej jednostki w tej walce
-- **Le Rouge: Jacket** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
+- **Le Rouge: Żakiet** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
 
 Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładowanie], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładowanie] (1 raz na Umiejętność atakującego)
 za każde uruchomienie powyższego efektu zyskuje 1 [Wzrost Poziomu Ataku]
 Początek tury: zużywa do 5 nadmiarowych Liczników [Pulsacja] tej jednostki powyżej 15, aby przywrócić (zużyte Liczniki [Pulsacja])% HP
-- **Desperation** — Początek tury: przy 3+ Siły [Pulsacja] i 10+ Licznika [Pulsacja] używa potężnej Umiejętności
+- **Desperacja** — Początek tury: przy 3+ Siły [Pulsacja] i 10+ Licznika [Pulsacja] używa potężnej Umiejętności
 
 Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
-- **I hear it... the Voice of another god...!** — Na początku etapu: zyskuje [Promienie Słońca]
+- **Słyszę… głos innego boga…!** — Na początku etapu: zyskuje [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-49
 
@@ -5159,13 +5159,13 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
 
 Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
 
 gdy staje się Przełamana, traci wszystkie [Le Noir: Tkanina Czesankowa]
 Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [Le Noir: Tkanina Czesankowa]
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 #### Le Noir Sales Associate
 
@@ -5223,7 +5223,7 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
 
 Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
 
@@ -5287,10 +5287,10 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Na początku etapu: zyskuje 3 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Na początku etapu: zyskuje 3 [Le Noir: Tkanina Czesankowa]
 
 Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki (chyba że jest Przełamana)
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem Shower of Stinging Sunshine
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem Shower of Stinging Sunshine
 
 Na początku etapu: zyskuje 2 Siły [Zachowanie] i +15 Licznika [Zachowanie]
 
@@ -5351,9 +5351,9 @@ rozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy
 
 **Pasywki:**
 
-- **Flavorful Cooking Ingredient.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
-- **Enzymatic Tenderization** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Smakowity Składnik Kulinarny.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
+- **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-53
 
@@ -5410,9 +5410,9 @@ rozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy
 
 **Pasywki:**
 
-- **Flavorful Cooking Ingredient.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
-- **Enzymatic Tenderization** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Smakowity Składnik Kulinarny.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
+- **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 #### Thirsty Kaki
 
@@ -5472,13 +5472,13 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Digging** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
+- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
 - jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Awaiting Seasonal Trend** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Clinging to What Little Remains** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
+- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 #### Hungry Kaki
 
@@ -5538,19 +5538,19 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Digging** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
+- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
 - jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Awaiting Seasonal Trend** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Clinging to What Little Remains** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
+- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-54
 
-- **Fala 1:** Sous Chef ×1 (poz. 64); Leather Wallet ×4 (poz. 57); Leather Wallet ×1 (poz. 57) (wsparcie)
+- **Fala 1:** Sous-chef ×1 (poz. 64); Leather Wallet ×4 (poz. 57); Leather Wallet ×1 (poz. 57) (wsparcie)
 
-#### Sous Chef
+#### Sous-chef
 
 *Wystąpienia: ×1 (poz. 64).*
 
@@ -5630,17 +5630,17 @@ Zyskaj 1 [Wrażliwość]
 
 **Pasywki:**
 
-- **Sous Chef** — **przy zabiciu celu Umiejętnością ataku zyskuje 1 [Pokrojone Składniki]**
+- **Sous-chef** — **przy zabiciu celu Umiejętnością ataku zyskuje 1 [Pokrojone Składniki]**
 - przy użyciu Umiejętności zyskuje dodatkowo 1 [Pokrojone Składniki] za każde 3 efektów statusu tego celu (maks. 2)
-- **I can cook up delicious dishes so good, you hear?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Aah! I'm on lunch break, you hear?”**
+- **Umiem gotować takie pyszności, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Aah! I'm on lunch break, you hear?”**
 (nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo ta jednostka jest Przełamana)
 Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
-- **Culinary Ambitions** — co 4 tury używa potężnej Umiejętności Obżarstwa
+- **Kulinarne Ambicje** — co 4 tury używa potężnej Umiejętności Obżarstwa
 (jeżeli efekt nie mógł się uruchomić przez Przełamanie, uruchamia się w następnej turze)
 - Koniec tury: przy 5+ [Smakołyki zjedzone, siła nabyta, jasne?] używa w następnej turze potężnej Umiejętności Obżarstwa
 
 Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Umiejętności Gniewu
-- **Yummies yummers, you hear?** — Początek tury: przywraca 3 SP za każde 1 [Smakołyki zjedzone, siła nabyta, jasne?] tej jednostki
+- **Pyszności, pyszniutkie, słyszysz?** — Początek tury: przywraca 3 SP za każde 1 [Smakołyki zjedzone, siła nabyta, jasne?] tej jednostki
 
 #### Leather Wallet
 
@@ -5687,16 +5687,16 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 **Pasywki:**
 
-- **Flavorful Cooking Ingredient.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
-- **Enzymatic Tenderization** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
-- **Hungry...** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Smakowity Składnik Kulinarny.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
+- **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
+- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-55
 
-- **Fala 1:** Sous Chef ×1 (poz. 64); Leather Wallet ×4 (poz. 57); Leather Wallet ×1 (poz. 57) (wsparcie)
+- **Fala 1:** Sous-chef ×1 (poz. 64); Leather Wallet ×4 (poz. 57); Leather Wallet ×1 (poz. 57) (wsparcie)
 
-#### Sous Chef
+#### Sous-chef
 
 *Wystąpienia: ×1 (poz. 64).*
 
@@ -5776,17 +5776,17 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 **Pasywki:**
 
-- **Sous Chef** — **przy zabiciu celu Umiejętnością ataku zyskuje 1 [Pokrojone Składniki]**
+- **Sous-chef** — **przy zabiciu celu Umiejętnością ataku zyskuje 1 [Pokrojone Składniki]**
 - przy użyciu Umiejętności zyskuje dodatkowo 1 [Pokrojone Składniki] za każde 3 efektów statusu tego celu (maks. 2)
-- **I can cook up delicious dishes so good, you hear?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Aah! I'm on lunch break, you hear?”**
+- **Umiem gotować takie pyszności, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Aah! I'm on lunch break, you hear?”**
 (nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo ta jednostka jest Przełamana)
 Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
-- **Culinary Ambitions** — co 4 tury używa potężnej Umiejętności Obżarstwa
+- **Kulinarne Ambicje** — co 4 tury używa potężnej Umiejętności Obżarstwa
 (jeżeli efekt nie mógł się uruchomić przez Przełamanie, uruchamia się w następnej turze)
 - Koniec tury: przy 5+ [Smakołyki zjedzone, siła nabyta, jasne?] używa w następnej turze potężnej Umiejętności Obżarstwa
 
 Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Umiejętności Gniewu
-- **Yummies yummers, you hear?** — Początek tury: przywraca 3 SP za każde 1 [Smakołyki zjedzone, siła nabyta, jasne?] tej jednostki
+- **Pyszności, pyszniutkie, słyszysz?** — Początek tury: przywraca 3 SP za każde 1 [Smakołyki zjedzone, siła nabyta, jasne?] tej jednostki
 
 #### Leather Wallet
 
@@ -5833,10 +5833,10 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 **Pasywki:**
 
-- **Flavorful Cooking Ingredient.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
-- **Enzymatic Tenderization** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
-- **Hungry...** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Smakowity Składnik Kulinarny.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
+- **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
+- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [Głoduję, jasne?]
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-56
 
@@ -5880,15 +5880,15 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
 
 Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
-- **Preservation** — zyskuje 1 [Le Noir: Tkanina Czesankowa] za każde 5 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
+- **Zachowanie** — zyskuje 1 [Le Noir: Tkanina Czesankowa] za każde 5 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
 zyskuje 1 [Zachowanie] za każde 10 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
-- **Change for Inertness** — Początek tury: przy 10+ Licznika [Zachowanie] używa potężnej Umiejętności
+- **Zmiana ku Bezwładowi** — Początek tury: przy 10+ Licznika [Zachowanie] używa potężnej Umiejętności
 
 przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika [Zachowanie], aby zadać +20% obrażeń
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-57
 
@@ -5940,19 +5940,19 @@ przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika 
 
 **Pasywki:**
 
-- **Metabolic Action and Reaction** — Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [Pulsacja]
+- **Przemiana Materii** — Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [Pulsacja]
 
 zyskuje 1 [Pulsacja] za każde 10 łącznie zużytych Liczników [Pulsacja] tej jednostki w tej walce
-- **Le Rouge: Jacket** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
+- **Le Rouge: Żakiet** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
 
 Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładowanie], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładowanie] (1 raz na Umiejętność atakującego)
 za każde uruchomienie powyższego efektu zyskuje 1 [Wzrost Poziomu Ataku]
 Początek tury: zużywa do 5 nadmiarowych Liczników [Pulsacja] tej jednostki powyżej 15, aby przywrócić (zużyte Liczniki [Pulsacja])% HP
-- **Myofiber Denim** — Umiejętności zadają +1% obrażeń za każde 1 Siły [Pulsacja] tej jednostki (maks. 10%)
+- **Denim z Włókien Mięśniowych** — Umiejętności zadają +1% obrażeń za każde 1 Siły [Pulsacja] tej jednostki (maks. 10%)
 
 przy użyciu Umiejętności, jeżeli ta jednostka ma mniej niż 50% HP, ta Umiejętność zyskuje dodatkowo 2 Licznika [Pulsacja]
 Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-58
 
@@ -6002,11 +6002,11 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 **Pasywki:**
 
-- **Sewing** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
-- **Tiny and Sharp Nails** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
+- **Małe i Ostre Gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 #### Weft Needlekin
 
@@ -6052,11 +6052,11 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 **Pasywki:**
 
-- **Sewing** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
-- **Tiny and Sharp Nails** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
+- **Małe i Ostre Gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-59
 
@@ -6116,13 +6116,13 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
 
 Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
 
 gdy staje się Przełamana, traci wszystkie [Le Noir: Tkanina Czesankowa]
 Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [Le Noir: Tkanina Czesankowa]
-- **Shower of Stinging Sunshine** — poziom tej jednostki jest podniesiony pod wpływem słońca
+- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
 ### Etap 10-92
 
@@ -6178,7 +6178,7 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
 
 Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
 
@@ -6230,11 +6230,11 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 **Pasywki:**
 
-- **Glass bottles need to be handled carefully...!** — przy trafieniu Umiejętnością zyskuje 3 [Krwawienie] (1 raz na Umiejętność)
+- **Ze szklanymi butelkami trzeba ostrożnie…!** — przy trafieniu Umiejętnością zyskuje 3 [Krwawienie] (1 raz na Umiejętność)
 
 przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] (maks. 2)
-- **Phew, my bottle's safe** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
-- **I must fill the bottle** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
+- **Uff, moja butelka jest cała** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
+- **Muszę napełnić butelkę** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
 
 #### Hungry Kaki
 
@@ -6282,11 +6282,11 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 **Pasywki:**
 
-- **Glass bottles need to be handled carefully...!** — przy trafieniu Umiejętnością zyskuje 3 [Krwawienie] (1 raz na Umiejętność)
+- **Ze szklanymi butelkami trzeba ostrożnie…!** — przy trafieniu Umiejętnością zyskuje 3 [Krwawienie] (1 raz na Umiejętność)
 
 przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] (maks. 2)
-- **Phew, my bottle's safe** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
-- **I must fill the bottle** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
+- **Uff, moja butelka jest cała** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
+- **Muszę napełnić butelkę** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
 
 ## Pula Canto X · część 2 (`a1c10p2`) — jednostki bez przypisanego etapu
 
@@ -7018,10 +7018,10 @@ otrzymuje -50% obrażeń HP i SP od [Podpalenie], [Krwawienie], [Wstrząs], [Roz
 - **Pouvoirs de la vie** — gdy sojusznik przechodzi w Przełamanie z powodu obrażeń, **przywraca sojusznika z Przełamania, po czym używa Umiejętności „Le Manque-à-être” wywołującej Atak Wsparcia tego sojusznika** (1 raz na turę)
 
 po śmierci sojusznika, na początku następnej tury przywołuje Ripped Flesh of the Crimson God posiadającego 3 [Głos Czerwonego Boga]
-- **Time to Answer** — jeżeli spełniony jest 1 z poniższych warunków, przybiera nowy wzorzec:
+- **Czas na Odpowiedź** — jeżeli spełniony jest 1 z poniższych warunków, przybiera nowy wzorzec:
 - **posiada 3 Stosy [Wspomnienia Pwie]**
 - aktualne HP spada poniżej 25% Maks. HP
-- **The hand they could neither push away nor hold** — Początek tury: zyskuje 2 [Ochrona] za każdego Le Rouge Senior Staff na polu
+- **Dłoń, której nie mogli ani odepchnąć, ani utrzymać** — Początek tury: zyskuje 2 [Ochrona] za każdego Le Rouge Senior Staff na polu
 - traci 2 [Ochrona] za każdym razem, gdy Le Rouge Senior Staff zostanie pokonany
 
 jeżeli **wszyscy Le Rouge Senior Staff zostali pokonani**, stosuje następujące efekty:
@@ -7064,9 +7064,9 @@ jeżeli **wszyscy Le Rouge Senior Staff zostali pokonani**, stosuje następując
 
 **Pasywki:**
 
-- **Body Forced to Live Again** — gdy [Głos Czerwonego Boga] wygasa, wraca do postaci Le Rouge Senior Staff; przywraca 5 SP za każde 10 HP, które pozostały tej jednostce w postaci Ripped Flesh of the Crimson God; zyskuje 2 Licznika [Pulsacja]
+- **Ciało Zmuszone do Ponownego Życia** — gdy [Głos Czerwonego Boga] wygasa, wraca do postaci Le Rouge Senior Staff; przywraca 5 SP za każde 10 HP, które pozostały tej jednostce w postaci Ripped Flesh of the Crimson God; zyskuje 2 Licznika [Pulsacja]
 - jeżeli zyskane Liczniki [Pulsacja] osiągnęły 10+, zużywa wszystkie Liczniki [Pulsacja]; następnie zyskuje 1 [Niepowstrzymana Furia [Le Désir]] w następnej turze za każde 5 zużytych Stosów
-- **Flesh Gummed to the Ground** — Grzesznicy nie mogą wskazać tej jednostki jako celu
+- **Ciało Przywarte do Ziemi** — Grzesznicy nie mogą wskazać tej jednostki jako celu
 
 #### Le Rouge Senior Staff
 
@@ -7134,8 +7134,8 @@ jeżeli **wszyscy Le Rouge Senior Staff zostali pokonani**, stosuje następując
 
 **Pasywki:**
 
-- **Traces of Life** — po śmierci daje 2 zasoby E.G.O losowej Afinności spośród Afinności z najmniejszą liczbą zasobów
-- **Blessings Upon the Flesh** — **jeżeli ta jednostka ma [Niepowstrzymana Furia [Le Désir]]**, uruchamia następujące efekty:
+- **Ślady Życia** — po śmierci daje 2 zasoby E.G.O losowej Afinności spośród Afinności z najmniejszą liczbą zasobów
+- **Błogosławieństwa dla Ciała** — **jeżeli ta jednostka ma [Niepowstrzymana Furia [Le Désir]]**, uruchamia następujące efekty:
 - otrzymuje -50% obrażeń od Umiejętności
 - Początek tury: przywraca SP do maksimum i zyskuje 1 [Pulsacja]; zyskuje 5 Licznika [Pulsacja]
 
@@ -7522,7 +7522,7 @@ jeżeli **wszyscy Le Rouge Senior Staff zostali pokonani**, stosuje następując
 **Pasywki:**
 
 - **L'enfer, c'est les autres** — gdy HP Jeanne spadnie do 10% lub mniej...
-- **Gaze: Grand Magasin Sisyphe** — SP tej jednostki jest stałe i wynosi 45
+- **Spojrzenie: Grand Magasin Sisyphe** — SP tej jednostki jest stałe i wynosi 45
 
 Początek tury: przywołuje „Sisyphe System Blueprint - Le Rouge” i „Sisyphe System Blueprint - Le Noir” tak, by na polu było po 2 z każdego
 

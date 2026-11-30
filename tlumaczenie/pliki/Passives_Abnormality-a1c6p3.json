@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=816101].name": {
-      "pl": "Sin Nullification",
+      "pl": "Neutralizacja Grzechu",
       "kr_sha256": "e06009fda98bfc9b155d549a90c79184e357e7dcc61214de3a45f82bce777322",
       "en_sha256": "7c77fe4be5073a892fac4c64c73123fa5fa9823f084f1195b409791dbf5a191c",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=816102].name": {
-      "pl": "Proliferating Flame",
+      "pl": "Rozprzestrzeniający się Płomień",
       "kr_sha256": "ea720c7373c8fbdefb6c1f8d58d348d9ada1cceec4940a30bec7191f6b873f08",
       "en_sha256": "0d0b84e902a6e1a3cd629a46c2d04048617d761986ccb1d3b136b93529072910",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=816103].name": {
-      "pl": "Erupting Wrath",
+      "pl": "Wybuch Gniewu",
       "kr_sha256": "69820fc3c1f90b3658475a0ce8001d8367d48b76632e22bdcdb98e888d0797ab",
       "en_sha256": "261acb09380e6ca90594b8037c7acb3549fcbe126d504e9c865e74da905d758b",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=816104].name": {
-      "pl": "Nightmare",
+      "pl": "Koszmar",
       "kr_sha256": "14974d6d375732d2da285f4f31e0b0b103f7d2b32a3872634bab938103691336",
       "en_sha256": "864e8d565eac5de10aced470ce96018502bebf4262bbb9eb7e3eca8c0e045d10",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=816408].name": {
-      "pl": "Moment of Vengeance",
+      "pl": "Chwila Zemsty",
       "kr_sha256": "b96ebb1a52bc598ba3aec8d0f24cd3aad8605e0d3e5ac8f1627340a614abfb13",
       "en_sha256": "a6d47c24b1442debb5e246afd37a9ec2f9cd422b61547c74d7f05d46ed52ae45",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=816601].name": {
-      "pl": "Chaotic Hunt",
+      "pl": "Chaotyczne Łowy",
       "kr_sha256": "0b91a89dc47548576556b493a8c34493a6acaaab6daec534e03ab34c18283a63",
       "en_sha256": "8e62991d969d28dc3e805b263bace762cd16db1a4889d7595e21ba80cd2d960e",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=816602].name": {
-      "pl": "Humanity Abandoned",
+      "pl": "Porzucone Człowieczeństwo",
       "kr_sha256": "fe6f7c7ac1e4825f133d3b99ca1a8608b13caf6e53b059c6a264a44b4fe18bd7",
       "en_sha256": "9d6031ef2ffb968587f0e1a3c705bfbaa9cebeb758ddf400227dae270cb63546",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=816603].name": {
-      "pl": "Sack",
+      "pl": "Worek",
       "kr_sha256": "9724c510d95978899e68bc01e29ebbceb55fe8f0117f25d4e3f82ff0c5d0c25d",
       "en_sha256": "006a933c950f8356a5be8cc019e182f156b74dc5ddd9f1c7137f7c652214bd48",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=816604].name": {
-      "pl": "Ressentiment",
+      "pl": "Resentyment",
       "kr_sha256": "cd4123a4f4ff3b919cac795aa23af41762b4a273e85ae1598c7193e6f0ea789b",
       "en_sha256": "fadce3883ef36794485af4a4f29af904e8c2ba98d561ccb48d16146190bce21e",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=816605].name": {
-      "pl": "Spite-driven",
+      "pl": "Napędzany Złością",
       "kr_sha256": "9a9910bfc060995066ea22cdbecbc129521df8754db020ea692bbde468d31fa6",
       "en_sha256": "1e8d338b582991a3946acb5d8fe84cb01137d0e09f21fbd298e93a85ede157ab",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=816606].name": {
-      "pl": "Infernal Hound",
+      "pl": "Piekielny Ogar",
       "kr_sha256": "b127032055b99717d3f5d690d615a22f4fec8c6a38fbae47634ce4b7fb913d58",
       "en_sha256": "7d31416fea77ba9c1727873c8ea6413123510b87cb13760de30f365a5b71a556",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=817101].name": {
-      "pl": "Superiority",
+      "pl": "Przewaga",
       "kr_sha256": "8d87a3fd1e00f6d9ddfb1d0362b7f98328ffac7292f91b2c63524057c8a4733f",
       "en_sha256": "4284db1aeb9375794b889102a7b2ff9cd4c26da5c6df37422e7558bef14b8df7",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=817102].name": {
-      "pl": "The Uninvited",
+      "pl": "Nieproszony Gość",
       "kr_sha256": "33c3756aa32067f59b831d8ac2732c057f5c7baf84c7c1906dcb56aec59953dc",
       "en_sha256": "36dc68eb41f319104abc87437a7aed7f12dec63b554c4c96131e0a7c50a0f64b",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=817103].name": {
-      "pl": "Receiving Arts 9: Binding",
+      "pl": "Sztuka Gościny 9: Pętanie",
       "kr_sha256": "df87244ae44354d0618957dfa78d6a162f96f1ea2b1681468356eaad10b73065",
       "en_sha256": "8e61e4b158aa112170655e204ecf0a293ec0ccab284901101926eb71f36ac343",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=817104].name": {
-      "pl": "Release From Binds",
+      "pl": "Uwolnienie z Więzów",
       "kr_sha256": "6c148ca5d79b82d94f32d47d618315cb1278f520e5d2ae598e7ba21a3495252a",
       "en_sha256": "84f8af4c99171b1da23d16d9df62247bdd674a877140d0770462c409c8c2fffd",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=817201].name": {
-      "pl": "Spreading Emotions",
+      "pl": "Rozlewające się Emocje",
       "kr_sha256": "b32c16bad421c2db787470c7415b53df0696635059c26779fa5241afea51058b",
       "en_sha256": "f47087e09826fa487580721bc3ba2fd2dc82e0cc9eb4c3f80d9dacacc28513b2",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=817202].name": {
-      "pl": "Amalgamated Resentment",
+      "pl": "Nagromadzona Uraza",
       "kr_sha256": "679faea70964eca90ce3a4ccfa411cf61b2cb8bdc5a6a6ff88731655c837c829",
       "en_sha256": "77e9698815bb735c2fce5d6d4d04374da28ab8323dfad4a870a6cdd5da6477e1",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=817203].name": {
-      "pl": "Continuing Revenge",
+      "pl": "Trwająca Zemsta",
       "kr_sha256": "88607fbdb22962cb9d8807aa45a0252d76378ee9a0c31632b19fe7b4e54f8558",
       "en_sha256": "b51d6180356f2c72bed43fb3b28481f2ca15b3abf26615b9f713fa99d3b8bf93",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=817401].name": {
-      "pl": "A Distant Identity",
+      "pl": "Odległa Tożsamość",
       "kr_sha256": "97154e1377f1e4cdcc3fdb71503c4e919aad1b1dfcd018de0b3a41f07a739183",
       "en_sha256": "c7ef74386f0aa7c59e826566f597372e30dd39ed851d23c2392500bf4dbc2b28",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=817402].name": {
-      "pl": "Cold Body",
+      "pl": "Zimne Ciało",
       "kr_sha256": "7e194c3b26efc64e1c07794fbbba4fac62b7e4efe07073c4d6daf0741e79c8e1",
       "en_sha256": "e2497f8b8458081ca15d3095668421a739dc787240e89484e8fc00fad971d4bb",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=817403].name": {
-      "pl": "A Shaky Ego",
+      "pl": "Chwiejne Ego",
       "kr_sha256": "4b320759f9179e1b436f500827e982be0dec9af36f9749b1d94fa3e1ee0b650b",
       "en_sha256": "fcd26165f801d2c29df50a3955e3806cd3743316b693e910afadb161eefb28b7",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=817404].name": {
-      "pl": "Broken Heart",
+      "pl": "Złamane Serce",
       "kr_sha256": "1db37e9ee08d706acd31a614792cd8415c087db18a86010ec810e8a80ebe7485",
       "en_sha256": "fbca576fc6411ca56ab453fc7eb408197a01356004d109b1b6c6d3bc6a40790f",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=817405].name": {
-      "pl": "For Every Heathcliff",
+      "pl": "Za Każdego Heathcliffa",
       "kr_sha256": "020c32c088dd459d64d0455e09e42bb9f9d9886121a7caa070ee40d332d473f8",
       "en_sha256": "a4d2fbcb177a848662894b526cd2d57da640fd51f6e833574da357617f804dd9",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=819201].name": {
-      "pl": "Misery-severing Hand",
+      "pl": "Dłoń Odcinająca Niedolę",
       "kr_sha256": "23f1bb5ad49d863646c0172cc0928c8233729048fdb546eafe55530cf798580f",
       "en_sha256": "6c85fd1a98beda09c7315e79bb46d0fee52b2a1d520c316ef62f9519c1f2d61b",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=821401].name": {
-      "pl": "Deep Bereavement",
+      "pl": "Głęboka Żałoba",
       "kr_sha256": "5d01c7b3a6a699b97db0c2406461d95aa7f130a5b7c3a94e29d89bd6340fc746",
       "en_sha256": "24e5f72da90993c03641f240a1873c7e62e1fc9f51c7e4789bcb214433bce4e2",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=821601].name": {
-      "pl": "Wild Hunt of Desolation",
+      "pl": "Dziki Gon Spustoszenia",
       "kr_sha256": "de1c6d1a4ddf4a974e2a25fa6868db72bcbc84706d20148e998bb99aebdcca0f",
       "en_sha256": "03d31755854de51536e8bf9c8c6fba2d09096ee0671d5f8374f72f034fe14a64",
       "origin": "ai"
@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[id=9101602].name": {
-      "pl": "Antagonism",
+      "pl": "Wrogość",
       "kr_sha256": "a6fab7937df66791544db4f694a5a5f74a42c79a529e673da9d1337a1cce7ed7",
       "en_sha256": "65dd365b12a0c82a3db6eab4d69ecaf3e62e3f0fe2c52772826de47073c62377",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=9101603].name": {
-      "pl": "Long-awaited Moment",
+      "pl": "Długo Wyczekiwana Chwila",
       "kr_sha256": "b4bb3384314aa571faa14faf3ca9eabebbff22a231f7ade67a51d1316f28dc58",
       "en_sha256": "98cdaed8a09120c5c1f925eb6ab813133fbe1a5cb56ac148bffa7df4c1df64ea",
       "origin": "ai"
@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=9101606].name": {
-      "pl": "Vying Spirit",
+      "pl": "Zawziętość",
       "kr_sha256": "519118b84f3b927b1b124a34558fc3a80d3490e40468f7642f79386efce64958",
       "en_sha256": "4132d16ba898072be442caf102560db945bfc2ea2928a7782b2efad9fa07963e",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=9101607].name": {
-      "pl": "Cannot Retreat",
+      "pl": "Nie Można się Wycofać",
       "kr_sha256": "9cd29b6fb2eddc559c33a3f71533fdf4e35b57546fd008acc526181b23450a87",
       "en_sha256": "3b84215656f8b15aa293082eb5be7dbcdc72a37abd56f4a28438346bc0b50b49",
       "origin": "ai"

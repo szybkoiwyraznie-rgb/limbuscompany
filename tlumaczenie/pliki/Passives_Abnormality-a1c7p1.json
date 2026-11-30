@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=837101].name": {
-      "pl": "Casual Opportunity",
+      "pl": "Dogodna Okazja",
       "kr_sha256": "b6d9499875c6144be0c4ed1b73b29d373aeb01413ed330c9cf6077a6550fcc87",
       "en_sha256": "787fb0559eb920121554084c54980c2d631f54d20cb92ba53d6b8b520b350a39",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=837102].name": {
-      "pl": "Leisurely Breathing",
+      "pl": "Niespieszny Oddech",
       "kr_sha256": "ef284acdc52603923803cd285a73d092fdcb585b5ffaca8ed608a7acbba51644",
       "en_sha256": "3e7bd755843336a70db90e40d90bc9847726c3ab9eca15858ebfedf5125dd227",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=837103].name": {
-      "pl": "Single Combat",
+      "pl": "Pojedynek Jeden na Jednego",
       "kr_sha256": "5a30348fb29184f696f9b572e6d6a0d5cd44f9149ff607f8cc8efe4efd6f33c4",
       "en_sha256": "d08ea644041794685392d893bec252b3497edbe834cf57a3ba51895f3c073df9",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=837104].name": {
-      "pl": "Focused Attack",
+      "pl": "Skupiony Atak",
       "kr_sha256": "fb280bc2db6a07a33db6b54258999bb07af176987c6c9b0e1db803964c3ee327",
       "en_sha256": "87ddf36b43f6d8a99479716bb14b9659dedeaee98cd80ff72fa0354f8f39d823",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=837201].name": {
-      "pl": "I'll Cut You First!",
+      "pl": "Ciebie Wytnę Pierwszego!",
       "kr_sha256": "9d11ae1636fe206b7dbe5f9e7439d1449e4e62e29d4e2f9a9ab08cb229676dc6",
       "en_sha256": "ae06734f9ef0c91d7b309a0548e2fdecd9da942b671be6320cbfb8934bcab622",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=837202].name": {
-      "pl": "Hardblood Scissor",
+      "pl": "Nożyce z Twardej Krwi",
       "kr_sha256": "1119688eb150786a5b6e707c35fee46b2da9576ce16cd0cb117a7795c833e1b9",
       "en_sha256": "b015b3bd070a4a4a922f5d8c56ea209bd2f826066ab5658fcb86d5555228d612",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=837203].name": {
-      "pl": "I Don't Need Ugly Things!!",
+      "pl": "Nie Potrzebuję Brzydkich Rzeczy!!",
       "kr_sha256": "dff9107493ade5c160de4c150016aea062672b486e4a5f9224706c74758c30a4",
       "en_sha256": "00edc32d8e70507eb4ee32dce7e9d65a1f3b8dbc64999153151b02fd1231fca5",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=837204].name": {
-      "pl": "It's Not Over Yet",
+      "pl": "To Jeszcze Nie Koniec",
       "kr_sha256": "a7fe216dcb9f0ac00cbc3473bfe51c7367ccd5311e01dc3d03e3d108bba118f1",
       "en_sha256": "4eedccf5bfa1966b142b988d112f1131d028c1b9c2f7e2b8bdd66cc613ff975e",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=837205].name": {
-      "pl": "Bloodfeast",
+      "pl": "Krwawa Uczta",
       "kr_sha256": "f5700dcc78928782572f472a62c7e0593254d34c4f4fff89ceaf59d0571c5411",
       "en_sha256": "cf9136a9b13a7e14df15e39eae75ce74e860e431241fa8fe1a80bc223afb7591",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=837206].name": {
-      "pl": "Bloodsteeped Scissors",
+      "pl": "Nasączone Krwią Nożyce",
       "kr_sha256": "92d56a8be7a964f33a84ea99238b71b1fda3cc7b3350039f4b27d42407468c15",
       "en_sha256": "4bb4e43c1301e7528eb51649c3e52d829972dc9efdc083b63880b208bd90998e",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=837207].name": {
-      "pl": "Starved and Withered",
+      "pl": "Wygłodniały i Zwiędnięty",
       "kr_sha256": "a46d41694db4b8ceec20232ec6c494306e13c9f56636dda277aa3a512cced1c4",
       "en_sha256": "91687e22a7038a50ebd385a1daf025ad392cef886f4e3ee687c507de2c996fbc",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=837208].name": {
-      "pl": "Blood... Blood... Blood...!",
+      "pl": "Krew... Krew... Krew...!",
       "kr_sha256": "365920498b071c698651800da2e2fcb2844d7cefd793ea74289910b6f4066c21",
       "en_sha256": "490b9044cb19633846bd0f103316f9a748323f31654d9713984ff96b52522d22",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=9999997].name": {
-      "pl": "Panic Recovery",
+      "pl": "Wyjście z Paniki",
       "kr_sha256": "e3eea3f6529e6ea9565259f8e85095edeb4be438bbfe369a0fada18fd86a7598",
       "en_sha256": "a1848737a6c2cddb3006496555ff7af839eee9d501150244fb99855fcccf2d14",
       "origin": "ai"

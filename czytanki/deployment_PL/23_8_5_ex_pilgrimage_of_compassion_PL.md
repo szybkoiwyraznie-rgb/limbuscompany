@@ -37,8 +37,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Abyssal Horror** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Nethersea Brand Utopia** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Groza Otchłani** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
+- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 ### Etap 4 · Statek Masas
 
@@ -73,7 +73,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Abyssal Horror** — nakłada o 1 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
+- **Groza Otchłani** — nakłada o 1 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
 
 #### Ślizgacz Morskiej Niziny
 
@@ -104,8 +104,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Abyssal Horror** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Nethersea Brand Utopia** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Groza Otchłani** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
+- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 ### Etap 5 · Mała Fala
 
@@ -140,7 +140,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Abyssal Horror** — nakłada o 1 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
+- **Groza Otchłani** — nakłada o 1 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
 
 #### Ślizgacz Morskiej Niziny
 
@@ -171,8 +171,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Abyssal Horror** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Nethersea Brand Utopia** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Groza Otchłani** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
+- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 #### Żniwiarz Morskiej Niecki
 
@@ -209,18 +209,18 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Standby** — w stanie [Stan Oczekiwania] nie używa Umiejętności ataku, dopóki nie otrzyma obrażeń.
+- **W Gotowości** — w stanie [Stan Oczekiwania] nie używa Umiejętności ataku, dopóki nie otrzyma obrażeń.
 
 gdy jednostka otrzyma obrażenia w stanie [Stan Oczekiwania], przechodzi w stan [Stan Bojowy] i od następnej tury używa Umiejętności ataku
-- **Combat-Ready** — na początku tury w stanie [Stan Bojowy]:
+- **Gotowy do Walki** — na początku tury w stanie [Stan Bojowy]:
 - nakłada 3 [Uszkodzenie Nerwów] wszystkim wrogom z mniej niż 15 [Uszkodzenie Nerwów]
 - Minimalna i Maksymalna Szybkość +3
 zyskuje 1 [Wzrost Poziomu Ataku] za każde 10% brakującego HP (maks. 8)
 
 na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
-- **Survival Reflexes** — podczas Starcia z celem albo przy trafieniu Atakiem Jednostronnym, nakłada 2 [Uszkodzenie Nerwów] na cel
+- **Odruchy Przetrwania** — podczas Starcia z celem albo przy trafieniu Atakiem Jednostronnym, nakłada 2 [Uszkodzenie Nerwów] na cel
 - jeżeli jednostka znajduje się na [Piętno Głębin], nakłada dodatkowo 1 [Uszkodzenie Nerwów]
-- **Nethersea Brand Utopia** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 ### Etap 6 · Inkwizytor
 
@@ -437,7 +437,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Pasywki:**
 
-- **Abyssal Worship** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
+- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 
 #### Wytrwały Wyznawca Głębin
 
@@ -490,7 +490,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Pasywki:**
 
-- **Abyssal Worship** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
+- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 
 #### Fabius
 
@@ -549,12 +549,12 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Pasywki:**
 
-- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
+- **Zrodzony z Morza** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
 zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
-- **Abyssal Worship** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
-- **Cell Membrane** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
+- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
+- **Błona Komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 8 · Porozumienie Trójstronne
 
@@ -1207,20 +1207,20 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 **Pasywki:**
 
-- **Roar of the Rogue Waves** — przy otrzymaniu trafienia, nakłada 1 [Chłód] na atakującego (1 raz na Umiejętność)
-- **Struggle** — początek walki: zyskuje 8 [Ochrona]
+- **Ryk Wzburzonych Fal** — przy otrzymaniu trafienia, nakłada 1 [Chłód] na atakującego (1 raz na Umiejętność)
+- **Zmaganie** — początek walki: zyskuje 8 [Ochrona]
 - początek walki: jeżeli jednostka ma Niskie Morale, zyskiwane [Ochrona] jest zmniejszone o połowę
 - początek walki: jeżeli jednostka jest Przełamana albo w Panice, nie zyskuje [Ochrona]
-- **Fate's Favored Child** — gdy jednostka otrzyma obrażenia sprowadzające HP do 0, niweluje je; następnie jednostka zostaje wyleczona do 100% HP i SP, a wzorzec zostaje zmieniony (1 raz na walkę)
-- **Overlook of All-life** — gdy uruchamia się passivka „Fate's Favored Child”, uruchamia następujące efekty:
+- **Ulubione Dziecko Losu** — gdy jednostka otrzyma obrażenia sprowadzające HP do 0, niweluje je; następnie jednostka zostaje wyleczona do 100% HP i SP, a wzorzec zostaje zmieniony (1 raz na walkę)
+- **Spojrzenie na Wszelkie Życie** — gdy uruchamia się passivka „Fate's Favored Child”, uruchamia następujące efekty:
 - na koniec tury, zyskuje 1 [Spętanie] w następnej turze
 - przy otrzymaniu trafienia, nakłada 1 [Chłód] na cel (1 raz na Umiejętność)
-- **Adversary of the Tides** — atakując cele z [Zamarznięcie], zadaje +175% obrażeń
-- **Rage Against the Waves** — na początku tury, zyskuje 1 [Wzrost Poziomu Ataku] za każdego wroga z [Chłód]
-- **Galloping Rocinante** — na początku tury, jeżeli jest 6+ wrogów z [Chłód], zyskuje 2 [Wzrost Mocy Starcia]
-- **The Knight's Delusion** — przy wejściu na etap, zyskuje [Nędza i Klęska]
+- **Przeciwnik Pływów** — atakując cele z [Zamarznięcie], zadaje +175% obrażeń
+- **Gniew na Fale** — na początku tury, zyskuje 1 [Wzrost Poziomu Ataku] za każdego wroga z [Chłód]
+- **Galopujący Rocinante** — na początku tury, jeżeli jest 6+ wrogów z [Chłód], zyskuje 2 [Wzrost Mocy Starcia]
+- **Urojenie Rycerza** — przy wejściu na etap, zyskuje [Nędza i Klęska]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 12 · Rhodes Island
 
@@ -1479,7 +1479,7 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 **Pasywki:**
 
-- **Abyssal Worship** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
+- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 
 #### Wytrwały Wyznawca Głębin
 
@@ -1532,7 +1532,7 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 **Pasywki:**
 
-- **Abyssal Worship** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
+- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 
 #### Fabius
 
@@ -1597,16 +1597,16 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 **Pasywki:**
 
-- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
+- **Zrodzony z Morza** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
 zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
-- **Abyssal Worship** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
-- **Cell Membrane** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
-- **Call of the Bloodkin** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Shell Sea Runner” na pole walki
+- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
+- **Błona Komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
+- **Wezwanie Krewniaków** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Shell Sea Runner” na pole walki
 
 na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Sea Terror
 - dodatkowo nakłada 1 [Wzrost Poziomu Ataku] za każdy Etap [Piętno Głębin]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ## Część: Część `91-21`
 
@@ -1643,8 +1643,8 @@ na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [W
 
 **Pasywki:**
 
-- **Abyssal Horror** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Nethersea Brand Utopia** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Groza Otchłani** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
+- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 ### Etap 4 · Statek Masas
 
@@ -1679,7 +1679,7 @@ na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [W
 
 **Pasywki:**
 
-- **Abyssal Horror** — nakłada o 1 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
+- **Groza Otchłani** — nakłada o 1 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
 
 #### Ślizgacz Morskiej Niziny
 
@@ -1710,8 +1710,8 @@ na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [W
 
 **Pasywki:**
 
-- **Abyssal Horror** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Nethersea Brand Utopia** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Groza Otchłani** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
+- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 ### Etap 5 · Mała Fala
 
@@ -1746,7 +1746,7 @@ na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [W
 
 **Pasywki:**
 
-- **Abyssal Horror** — nakłada o 1 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
+- **Groza Otchłani** — nakłada o 1 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
 
 #### Ślizgacz Morskiej Niziny
 
@@ -1777,8 +1777,8 @@ na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [W
 
 **Pasywki:**
 
-- **Abyssal Horror** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Nethersea Brand Utopia** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Groza Otchłani** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
+- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 #### Żniwiarz Morskiej Niecki
 
@@ -1815,18 +1815,18 @@ na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [W
 
 **Pasywki:**
 
-- **Standby** — w stanie [Stan Oczekiwania] nie używa Umiejętności ataku, dopóki nie otrzyma obrażeń.
+- **W Gotowości** — w stanie [Stan Oczekiwania] nie używa Umiejętności ataku, dopóki nie otrzyma obrażeń.
 
 gdy jednostka otrzyma obrażenia w stanie [Stan Oczekiwania], przechodzi w stan [Stan Bojowy] i od następnej tury używa Umiejętności ataku
-- **Combat-Ready** — na początku tury w stanie [Stan Bojowy]:
+- **Gotowy do Walki** — na początku tury w stanie [Stan Bojowy]:
 - nakłada 3 [Uszkodzenie Nerwów] wszystkim wrogom z mniej niż 15 [Uszkodzenie Nerwów]
 - Minimalna i Maksymalna Szybkość +3
 zyskuje 1 [Wzrost Poziomu Ataku] za każde 10% brakującego HP (maks. 8)
 
 na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
-- **Survival Reflexes** — podczas Starcia z celem albo przy trafieniu Atakiem Jednostronnym, nakłada 2 [Uszkodzenie Nerwów] na cel
+- **Odruchy Przetrwania** — podczas Starcia z celem albo przy trafieniu Atakiem Jednostronnym, nakłada 2 [Uszkodzenie Nerwów] na cel
 - jeżeli jednostka znajduje się na [Piętno Głębin], nakłada dodatkowo 1 [Uszkodzenie Nerwów]
-- **Nethersea Brand Utopia** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 ### Etap 6 · Inkwizytor
 
@@ -2043,7 +2043,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Pasywki:**
 
-- **Abyssal Worship** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
+- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 
 #### Wytrwały Wyznawca Głębin
 
@@ -2096,7 +2096,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Pasywki:**
 
-- **Abyssal Worship** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
+- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 
 #### Fabius
 
@@ -2155,12 +2155,12 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 **Pasywki:**
 
-- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
+- **Zrodzony z Morza** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
 zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
-- **Abyssal Worship** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
-- **Cell Membrane** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
+- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
+- **Błona Komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 8 · Porozumienie Trójstronne
 
@@ -2813,20 +2813,20 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 **Pasywki:**
 
-- **Roar of the Rogue Waves** — przy otrzymaniu trafienia, nakłada 1 [Chłód] na atakującego (1 raz na Umiejętność)
-- **Struggle** — początek walki: zyskuje 8 [Ochrona]
+- **Ryk Wzburzonych Fal** — przy otrzymaniu trafienia, nakłada 1 [Chłód] na atakującego (1 raz na Umiejętność)
+- **Zmaganie** — początek walki: zyskuje 8 [Ochrona]
 - początek walki: jeżeli jednostka ma Niskie Morale, zyskiwane [Ochrona] jest zmniejszone o połowę
 - początek walki: jeżeli jednostka jest Przełamana albo w Panice, nie zyskuje [Ochrona]
-- **Fate's Favored Child** — gdy jednostka otrzyma obrażenia sprowadzające HP do 0, niweluje je; następnie jednostka zostaje wyleczona do 100% HP i SP, a wzorzec zostaje zmieniony (1 raz na walkę)
-- **Overlook of All-life** — gdy uruchamia się passivka „Fate's Favored Child”, uruchamia następujące efekty:
+- **Ulubione Dziecko Losu** — gdy jednostka otrzyma obrażenia sprowadzające HP do 0, niweluje je; następnie jednostka zostaje wyleczona do 100% HP i SP, a wzorzec zostaje zmieniony (1 raz na walkę)
+- **Spojrzenie na Wszelkie Życie** — gdy uruchamia się passivka „Fate's Favored Child”, uruchamia następujące efekty:
 - na koniec tury, zyskuje 1 [Spętanie] w następnej turze
 - przy otrzymaniu trafienia, nakłada 1 [Chłód] na cel (1 raz na Umiejętność)
-- **Adversary of the Tides** — atakując cele z [Zamarznięcie], zadaje +175% obrażeń
-- **Rage Against the Waves** — na początku tury, zyskuje 1 [Wzrost Poziomu Ataku] za każdego wroga z [Chłód]
-- **Galloping Rocinante** — na początku tury, jeżeli jest 6+ wrogów z [Chłód], zyskuje 2 [Wzrost Mocy Starcia]
-- **The Knight's Delusion** — przy wejściu na etap, zyskuje [Nędza i Klęska]
+- **Przeciwnik Pływów** — atakując cele z [Zamarznięcie], zadaje +175% obrażeń
+- **Gniew na Fale** — na początku tury, zyskuje 1 [Wzrost Poziomu Ataku] za każdego wroga z [Chłód]
+- **Galopujący Rocinante** — na początku tury, jeżeli jest 6+ wrogów z [Chłód], zyskuje 2 [Wzrost Mocy Starcia]
+- **Urojenie Rycerza** — przy wejściu na etap, zyskuje [Nędza i Klęska]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 12 · Rhodes Island
 
@@ -3085,7 +3085,7 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 **Pasywki:**
 
-- **Abyssal Worship** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
+- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 
 #### Wytrwały Wyznawca Głębin
 
@@ -3138,7 +3138,7 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 **Pasywki:**
 
-- **Abyssal Worship** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
+- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
 
 #### Fabius
 
@@ -3203,13 +3203,13 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 **Pasywki:**
 
-- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
+- **Zrodzony z Morza** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
 zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
-- **Abyssal Worship** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
-- **Cell Membrane** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
-- **Call of the Bloodkin** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Shell Sea Runner” na pole walki
+- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
+- **Błona Komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
+- **Wezwanie Krewniaków** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Shell Sea Runner” na pole walki
 
 na koniec tury, jeżeli [Piętno Głębin] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Sea Terror
 - dodatkowo nakłada 1 [Wzrost Poziomu Ataku] za każdy Etap [Piętno Głębin]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.

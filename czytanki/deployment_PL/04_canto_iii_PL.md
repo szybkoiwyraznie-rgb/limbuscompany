@@ -175,7 +175,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Cichy Strażnik Punktu Kontrolnego K Corp.
@@ -224,7 +224,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Etap 3-5 · Tabu 2
@@ -277,7 +277,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Cichy Strażnik Punktu Kontrolnego K Corp.
@@ -326,7 +326,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Prostolinijny Strażnik Punktu Kontrolnego K Corp.
@@ -369,7 +369,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Solidny Strażnik Punktu Kontrolnego K Corp.
@@ -412,7 +412,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Etap 3-6 · Pociski HP
@@ -465,7 +465,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Cichy Strażnik Punktu Kontrolnego K Corp.
@@ -514,7 +514,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Prostolinijny Strażnik Punktu Kontrolnego K Corp.
@@ -557,7 +557,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Solidny Strażnik Punktu Kontrolnego K Corp.
@@ -600,7 +600,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Etap 3-10 · Inkwizytorzy
@@ -647,7 +647,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 ### Etap 3-11 · Inkwizytorzy 2
 
@@ -694,7 +694,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 #### Uległy Inkwizytor N Corp.
 
@@ -736,7 +736,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 ### Etap 3-12 · Inkwizytorzy 3
 
@@ -782,7 +782,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 #### Uległy Inkwizytor N Corp.
 
@@ -824,7 +824,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 #### Służący Inkwizytor N Corp.
 
@@ -866,7 +866,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 ### Etap 3-13 · Święta noc
 
@@ -912,7 +912,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 #### Uległy Inkwizytor N Corp.
 
@@ -954,7 +954,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 #### Torturujący Inkwizytor N Corp.
 
@@ -1002,8 +1002,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Przesłuchujący Inkwizytor N Corp.
 
@@ -1051,8 +1051,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Obsesyjny Inkwizytor N Corp.
 
@@ -1100,8 +1100,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Najwyższej Radości Inkwizytor N Corp.
 
@@ -1149,8 +1149,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Guido Wytrwały
 
@@ -1204,11 +1204,11 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-- **Hammer of the One Who Grips** — gdy ta jednostka żyje, sojusznicy przywracają 10 Poczytalności na początku tury
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Młot Tej, Która Ściska** — gdy ta jednostka żyje, sojusznicy przywracają 10 Poczytalności na początku tury
 gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
-- **Thou Shalt Hammer** — jeżeli ta jednostka ma Fanatyzm, zadaje +50% obrażeń.
+- **Będziesz Kuł** — jeżeli ta jednostka ma Fanatyzm, zadaje +50% obrażeń.
 
 ### Etap 3-14 · Święta noc 2
 
@@ -1254,7 +1254,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 #### Uległy Inkwizytor N Corp.
 
@@ -1296,7 +1296,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 #### Torturujący Inkwizytor N Corp.
 
@@ -1344,8 +1344,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Przesłuchujący Inkwizytor N Corp.
 
@@ -1393,8 +1393,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 ### Etap 3-15 · Oczyszczenie
 
@@ -1440,7 +1440,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 #### Uległy Inkwizytor N Corp.
 
@@ -1482,7 +1482,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 ### Etap 3-16 · Odwaga
 
@@ -1528,7 +1528,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 #### Torturujący Inkwizytor N Corp.
 
@@ -1576,8 +1576,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Przesłuchujący Inkwizytor N Corp.
 
@@ -1625,8 +1625,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Sadystyczny Inkwizytor N Corp.
 
@@ -1674,8 +1674,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Obsesyjny Inkwizytor N Corp.
 
@@ -1723,8 +1723,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Najwyższej Radości Inkwizytor N Corp.
 
@@ -1772,8 +1772,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 ### Etap 3-17 · Pożoga
 
@@ -1819,7 +1819,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 #### Torturujący Inkwizytor N Corp.
 
@@ -1867,8 +1867,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Przesłuchujący Inkwizytor N Corp.
 
@@ -1916,8 +1916,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Obsesyjny Inkwizytor N Corp.
 
@@ -1965,8 +1965,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Najwyższej Radości Inkwizytor N Corp.
 
@@ -2014,8 +2014,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Sadystyczny Inkwizytor N Corp.
 
@@ -2063,8 +2063,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Nieustraszony Inkwizytor N Corp.
 
@@ -2112,8 +2112,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 ### Etap 3-18 · Pożoga 2
 
@@ -2159,7 +2159,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 #### Uległy Inkwizytor N Corp.
 
@@ -2201,7 +2201,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 #### Torturujący Inkwizytor N Corp.
 
@@ -2249,8 +2249,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Przesłuchujący Inkwizytor N Corp.
 
@@ -2298,8 +2298,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Sadystyczny Inkwizytor N Corp.
 
@@ -2347,8 +2347,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Obsesyjny Inkwizytor N Corp.
 
@@ -2396,8 +2396,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Najwyższej Radości Inkwizytor N Corp.
 
@@ -2445,8 +2445,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Guido Wytrwały
 
@@ -2518,12 +2518,12 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-- **Hammer of the One Who Grips** — gdy ta jednostka żyje, sojusznicy przywracają 10 Poczytalności na początku tury
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Młot Tej, Która Ściska** — gdy ta jednostka żyje, sojusznicy przywracają 10 Poczytalności na początku tury
 gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
-- **Thou Shalt Hammer** — jeżeli ta jednostka ma Fanatyzm, zadaje +50% obrażeń.
-- **Persistence** — gdy HP spadnie poniżej 50%, w następnej turze usuwa wszystkie negatywne efekty statusowe, a następnie co turę zyskuje 4 Fanatyzmu, 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony.
+- **Będziesz Kuł** — jeżeli ta jednostka ma Fanatyzm, zadaje +50% obrażeń.
+- **Upór** — gdy HP spadnie poniżej 50%, w następnej turze usuwa wszystkie negatywne efekty statusowe, a następnie co turę zyskuje 4 Fanatyzmu, 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony.
 
 ### Etap 3-19 · Zły sen
 
@@ -2569,7 +2569,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 #### Sadystyczny Inkwizytor N Corp.
 
@@ -2617,8 +2617,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 ### Etap 3-20 · Podziemny korytarz
 
@@ -2665,7 +2665,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 #### Przesłuchujący Inkwizytor N Corp.
 
@@ -2713,8 +2713,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Torturujący Inkwizytor N Corp.
 
@@ -2762,8 +2762,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Sadystyczny Inkwizytor N Corp.
 
@@ -2811,8 +2811,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Obsesyjny Inkwizytor N Corp.
 
@@ -2860,8 +2860,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Najwyższej Radości Inkwizytor N Corp.
 
@@ -2909,8 +2909,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 ### Etap 3-21 · Podziemny korytarz 2
 
@@ -2963,8 +2963,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Torturujący Inkwizytor N Corp.
 
@@ -3012,8 +3012,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Sadystyczny Inkwizytor N Corp.
 
@@ -3061,8 +3061,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Obsesyjny Inkwizytor N Corp.
 
@@ -3110,8 +3110,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Najwyższej Radości Inkwizytor N Corp.
 
@@ -3159,8 +3159,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Nieustraszony Inkwizytor N Corp.
 
@@ -3208,8 +3208,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 ## Spotkania z Anomalią — Canto III
 
@@ -3638,10 +3638,10 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Pulsating Arms** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
-- **Damaged Arms** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
-- **Regenerating Shell** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
-- **Frantic Eyes** — zachowanie zależy od Licznika Instynktów.
+- **Pulsujące Ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
+- **Uszkodzone Ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
+- **Regenerująca się Skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
+- **Obłąkane Oczy** — zachowanie zależy od Licznika Instynktów.
 przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — defensywnych.
 
 #### Inkwizytor Mający Wszystko
@@ -3696,10 +3696,10 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 **Pasywki:**
 
-- **Pulsating Arms** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
-- **Damaged Arms** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
-- **Regenerating Shell** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
-- **Frantic Eyes** — zachowanie zależy od Licznika Instynktów.
+- **Pulsujące Ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
+- **Uszkodzone Ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
+- **Regenerująca się Skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
+- **Obłąkane Oczy** — zachowanie zależy od Licznika Instynktów.
 przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — defensywnych.
 
 ### Spotkanie 8
@@ -3835,7 +3835,7 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 **Pasywki:**
 
-- **Amplified Aggression** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
+- **Spotęgowana Agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
 jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 - **Szał** — w stanie Szału jednostka zyskuje 3 Wzrost Mocy Ataku i 3 Wrażliwości, zmienia wzór zachowania i nie zyskuje Instynktów przy trafieniach.
 
@@ -3941,10 +3941,10 @@ jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 
 **Pasywki:**
 
-- **Amplified Aggression** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
+- **Spotęgowana Agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
 jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 - **Szał** — w stanie Szału jednostka zyskuje 3 Wzrost Mocy Ataku i 3 Wrażliwości, zmienia wzór zachowania i nie zyskuje Instynktów przy trafieniach.
-- **Shimmering Rage** — przy mniej niż 50% HP wchodzi w stan Szału co turę.
+- **Migoczący Gniew** — przy mniej niż 50% HP wchodzi w stan Szału co turę.
 
 ### Spotkanie 17
 
@@ -4161,7 +4161,7 @@ jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 
 **Pasywki:**
 
-- **Amplified Aggression** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
+- **Spotęgowana Agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
 jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 - **Szał** — w stanie Szału jednostka zyskuje 3 Wzrost Mocy Ataku i 3 Wrażliwości, zmienia wzór zachowania i nie zyskuje Instynktów przy trafieniach.
 
@@ -4342,10 +4342,10 @@ jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 
 **Pasywki:**
 
-- **Pulsating Arms** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
-- **Damaged Arms** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
-- **Regenerating Shell** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
-- **Frantic Eyes** — zachowanie zależy od Licznika Instynktów.
+- **Pulsujące Ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
+- **Uszkodzone Ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
+- **Regenerująca się Skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
+- **Obłąkane Oczy** — zachowanie zależy od Licznika Instynktów.
 przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — defensywnych.
 
 #### Peccatulum Żądzy
@@ -4500,10 +4500,10 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 **Pasywki:**
 
-- **Pulsating Arms** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
-- **Damaged Arms** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
-- **Regenerating Shell** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
-- **Frantic Eyes** — zachowanie zależy od Licznika Instynktów.
+- **Pulsujące Ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
+- **Uszkodzone Ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
+- **Regenerująca się Skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
+- **Obłąkane Oczy** — zachowanie zależy od Licznika Instynktów.
 przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — defensywnych.
 
 ### Spotkanie 28
@@ -4557,7 +4557,7 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 **Pasywki:**
 
-- **Amplified Aggression** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
+- **Spotęgowana Agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
 jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 - **Szał** — w stanie Szału jednostka zyskuje 3 Wzrost Mocy Ataku i 3 Wrażliwości, zmienia wzór zachowania i nie zyskuje Instynktów przy trafieniach.
 
@@ -4695,10 +4695,10 @@ jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 
 **Pasywki:**
 
-- **Pulsating Arms** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
-- **Damaged Arms** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
-- **Regenerating Shell** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
-- **Frantic Eyes** — zachowanie zależy od Licznika Instynktów.
+- **Pulsujące Ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
+- **Uszkodzone Ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
+- **Regenerująca się Skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
+- **Obłąkane Oczy** — zachowanie zależy od Licznika Instynktów.
 przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — defensywnych.
 
 #### Inkwizytor Idący Naprzód
@@ -4753,10 +4753,10 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 **Pasywki:**
 
-- **Pulsating Arms** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
-- **Damaged Arms** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
-- **Regenerating Shell** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
-- **Frantic Eyes** — zachowanie zależy od Licznika Instynktów.
+- **Pulsujące Ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
+- **Uszkodzone Ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
+- **Regenerująca się Skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
+- **Obłąkane Oczy** — zachowanie zależy od Licznika Instynktów.
 przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — defensywnych.
 
 ### Spotkanie 32
@@ -4967,7 +4967,7 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 **Pasywki:**
 
-- **Wriggling Instincts** — zachowanie zależy od Licznika Instynktów.
+- **Wijące się Instynkty** — zachowanie zależy od Licznika Instynktów.
 przy 4+ Instynktach używa umiejętności agresywnych, a przy 0 — defensywnych.
 
 ### Spotkanie 38
@@ -5026,10 +5026,10 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 0 — defensywnych
 
 **Pasywki:**
 
-- **Pulsating Arms** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
-- **Damaged Arms** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
-- **Regenerating Shell** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
-- **Frantic Eyes** — zachowanie zależy od Licznika Instynktów.
+- **Pulsujące Ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
+- **Uszkodzone Ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
+- **Regenerująca się Skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
+- **Obłąkane Oczy** — zachowanie zależy od Licznika Instynktów.
 przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — defensywnych.
 
 #### Inkwizytor Idący Naprzód
@@ -5084,10 +5084,10 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 **Pasywki:**
 
-- **Pulsating Arms** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
-- **Damaged Arms** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
-- **Regenerating Shell** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
-- **Frantic Eyes** — zachowanie zależy od Licznika Instynktów.
+- **Pulsujące Ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
+- **Uszkodzone Ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
+- **Regenerująca się Skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
+- **Obłąkane Oczy** — zachowanie zależy od Licznika Instynktów.
 przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — defensywnych.
 
 ### Spotkanie 39
@@ -5153,10 +5153,10 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 **Pasywki:**
 
-- **Amplified Aggression** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
+- **Spotęgowana Agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
 jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 - **Szał** — w stanie Szału jednostka zyskuje 3 Wzrost Mocy Ataku i 3 Wrażliwości, zmienia wzór zachowania i nie zyskuje Instynktów przy trafieniach.
-- **Shimmering Rage** — przy mniej niż 50% HP wchodzi w stan Szału co turę.
+- **Migoczący Gniew** — przy mniej niż 50% HP wchodzi w stan Szału co turę.
 
 #### Pełzający Inkwizytor
 
@@ -5205,7 +5205,7 @@ jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 
 **Pasywki:**
 
-- **Amplified Aggression** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
+- **Spotęgowana Agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
 jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 - **Szał** — w stanie Szału jednostka zyskuje 3 Wzrost Mocy Ataku i 3 Wrażliwości, zmienia wzór zachowania i nie zyskuje Instynktów przy trafieniach.
 
@@ -5393,10 +5393,10 @@ jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 
 **Pasywki:**
 
-- **Amplified Aggression** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
+- **Spotęgowana Agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
 jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 - **Szał** — w stanie Szału jednostka zyskuje 3 Wzrost Mocy Ataku i 3 Wrażliwości, zmienia wzór zachowania i nie zyskuje Instynktów przy trafieniach.
-- **Shimmering Rage** — przy mniej niż 50% HP wchodzi w stan Szału co turę.
+- **Migoczący Gniew** — przy mniej niż 50% HP wchodzi w stan Szału co turę.
 
 #### Pełzający Inkwizytor
 
@@ -5445,7 +5445,7 @@ jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 
 **Pasywki:**
 
-- **Amplified Aggression** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
+- **Spotęgowana Agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
 jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 - **Szał** — w stanie Szału jednostka zyskuje 3 Wzrost Mocy Ataku i 3 Wrażliwości, zmienia wzór zachowania i nie zyskuje Instynktów przy trafieniach.
 
@@ -5505,10 +5505,10 @@ jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 
 **Pasywki:**
 
-- **Pulsating Arms** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
-- **Damaged Arms** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
-- **Regenerating Shell** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
-- **Frantic Eyes** — zachowanie zależy od Licznika Instynktów.
+- **Pulsujące Ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
+- **Uszkodzone Ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
+- **Regenerująca się Skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
+- **Obłąkane Oczy** — zachowanie zależy od Licznika Instynktów.
 przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — defensywnych.
 
 #### Peccatulum Żądzy
@@ -5686,8 +5686,8 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 **Pasywki:**
 
-- **Fearsome Whistles** — jeżeli zebrano mniej niż 3 Znaku, Sinclair zyskuje co turę 1 Spętania i 1 Paraliżu.
-- **Courage to Triumph Fear** — jeżeli zebrano 3 lub więcej Znaku, Sinclair zyskuje co turę 1 Wzrost Mocy Ataku i 2 Ochrony.
-- **You Must Accept the Pain!** — na początku tury, jeżeli niezniszczona Część ma Krwawienie lub Podpalenie, przywraca HP równe 15% Maks. HP i zyskuje 3 Wzrost Mocy Ataku.
+- **Przerażające Gwizdy** — jeżeli zebrano mniej niż 3 Znaku, Sinclair zyskuje co turę 1 Spętania i 1 Paraliżu.
+- **Odwaga Pokonująca Strach** — jeżeli zebrano 3 lub więcej Znaku, Sinclair zyskuje co turę 1 Wzrost Mocy Ataku i 2 Ochrony.
+- **Musisz Przyjąć Ból!** — na początku tury, jeżeli niezniszczona Część ma Krwawienie lub Podpalenie, przywraca HP równe 15% Maks. HP i zyskuje 3 Wzrost Mocy Ataku.
 wielkość przywracania i efektów maleje w zależności od liczby Znaku, aż do 0.
-- **Bliss of Execution** — po pokonaniu wroga zyskuje 2 Pośpiechu i 5 Wzrost Obrażeń w następnej turze.
+- **Rozkosz Egzekucji** — po pokonaniu wroga zyskuje 2 Pośpiechu i 5 Wzrost Obrażeń w następnej turze.

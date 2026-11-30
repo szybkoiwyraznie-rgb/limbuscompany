@@ -571,7 +571,7 @@ Moneta 4: [Przy Zabiciu] Jeżeli Umiejętność zużyła przy użyciu 15 Licznik
 
 Po pokonaniu wroga zyskuje +2 Licznika Ładowania (maks. 3 razy na turę)
 
-#### Pasywka bojowa: Dimensional Demon Edge
+#### Pasywka bojowa: Wymiarowe Ostrze Demonów
 
 *od ulepszenia 4; posiadane 5× Pycha*
 
@@ -583,7 +583,7 @@ po pokonaniu wroga zyskuje +3 Liczniki Ładowania (uruchamia się maks. 3 razy n
 
 Gdy Sojusznik z najniższym Maks. HP pokonuje wroga, zyskuje +2 Licznika Ładowania (1 raz na turę)
 
-#### Pasywka wsparcia: Dimensional Refraction Edge - Type: Blade Mk7
+#### Pasywka wsparcia: Ostrze Załamujące Wymiary - Type: Blade Mk7
 
 *od ulepszenia 4; posiadane 5× Pycha*
 

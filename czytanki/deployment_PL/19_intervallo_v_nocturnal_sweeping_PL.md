@@ -536,7 +536,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Bestowed Mission** — przy wejściu na etap, zyskuje [Rozgnieciona Krwiożerczość]
+- **Powierzona Misja** — przy wejściu na etap, zyskuje [Rozgnieciona Krwiożerczość]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Stern Little Brother of the Middle
@@ -604,7 +604,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 **Pasywki:**
 
 - **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **Little Vengeance** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
+- **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Sturdy Little Brother of the Middle
@@ -671,7 +671,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 **Pasywki:**
 
 - **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **Little Vengeance** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
+- **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Ricardo
@@ -763,15 +763,15 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **The Big Brother** — na Początku tury wszyscy sojusznicy, wliczając tę jednostkę, przywracają 10 SP
+- **Starszy Brat** — na Początku tury wszyscy sojusznicy, wliczając tę jednostkę, przywracają 10 SP
 otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie]
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze. (maks. 2)
 - **Otrząsnąć się** — gdy przechodzi w Panikę, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
 - **Tatuaż urazy** — za każdym razem, gdy w tej walce ginie sojusznik z The Middle, zyskuje 1 [Wzrost Poziomu Ataku] (maks. 5)
-- **Deeper in the World of Bristly** — po 2 przegranych Starciach zyskuje 6 [Spadek Poziomu Obrony] w następnej turze
+- **Głębiej w Świecie Szczeciny** — po 2 przegranych Starciach zyskuje 6 [Spadek Poziomu Obrony] w następnej turze
 - **Księga zemsty** — gdy ta jednostka lub sojuszniczy członek The Middle otrzymuje trafienie, nakłada 1 [Cel Zemsty Środkowego] atakującemu, a następnie zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (do 5 razy na turę)
 - gdy sojuszniczy członek The Middle ginie od Umiejętności, nakłada dodatkowe 2 [Cel Zemsty Środkowego] atakującemu
-- **Wounded in Battle** — rozpoczyna walkę z 10% mniej HP (łącznie z Częściami)
+- **Ranny w Walce** — rozpoczyna walkę z 10% mniej HP (łącznie z Częściami)
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Little Brother Werner

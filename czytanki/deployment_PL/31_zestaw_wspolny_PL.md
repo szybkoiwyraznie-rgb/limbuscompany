@@ -38,7 +38,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Corroded Augmentation** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+- **Skorodowane Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
 
 #### Rozpaczający Żołnierz Ze Wspomnień
 
@@ -74,7 +74,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Corroded Augmentation** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+- **Skorodowane Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
 
 #### Skorodowany Żołnierz Ze Wspomnień
 
@@ -110,7 +110,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Corroded Augmentation** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+- **Skorodowane Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
 
 #### Niewolnik
 
@@ -190,8 +190,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Golden Time** — na koniec tury, jeżeli HP wynosi między 12% a 24%, natychmiast przywraca do 65% Maks. HP i dochodzi do siebie z Przełamania. (tylko 1 raz)
-- **Time Reversion Retroaction** — po uaktywnieniu Golden Time, zyskuje 3 Wrażliwości na koniec tury.
+- **Złoty Czas** — na koniec tury, jeżeli HP wynosi między 12% a 24%, natychmiast przywraca do 65% Maks. HP i dochodzi do siebie z Przełamania. (tylko 1 raz)
+- **Reakcja Cofnięcia Czasu** — po uaktywnieniu Golden Time, zyskuje 3 Wrażliwości na koniec tury.
 
 #### Trzęsący Się Strażnik Punktu Kontrolnego K Corp.
 
@@ -239,9 +239,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Pracownik Ekstrakcji 3. Klasy K Corp.
 
@@ -283,8 +283,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Overloaded HP Bullet** — na początku tury, zyskuje 2 Wzrost Obrażeń i 2 Wrażliwości.
-- **HP Ampule Injection** — na początku tury: jeżeli HP jednostki nie jest pełne, przywraca 25% HP (maks. 3 razy; dochodzi do siebie z Przełamania, jeżeli jest Przełamana)
+- **Przeciążony Pocisk HP** — na początku tury, zyskuje 2 Wzrost Obrażeń i 2 Wrażliwości.
+- **Wstrzyknięcie Ampułki HP** — na początku tury: jeżeli HP jednostki nie jest pełne, przywraca 25% HP (maks. 3 razy; dochodzi do siebie z Przełamania, jeżeli jest Przełamana)
 
 #### Były Szef Wydziału G Corp.
 
@@ -332,7 +332,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Augmented Body** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+- **Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
 
 #### Szef Wydziału G Corp. Ze Wspomnień — Zgniły
 
@@ -386,7 +386,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Corroded Augmentation** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+- **Skorodowane Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
 
 #### Ożywione Lobotomy E.G.O::Czerwone Prześcieradło - Marile
 
@@ -452,12 +452,12 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Entangling Curse Talisman** — zyskuje Splątane Talizmany Przekleństwa w liczbie równej liczbie starań przeprowadzonych przez jednostkę w ciągu tury.
-- **Strangling Curse Talisman** — przy 10 Splątanych Talizmanach Przekleństwa, podnosi Próg Przełamania o 10, a następnie usuwa ten status.
-- **Multiplying Curse Talisman** — przy 30% HP lub mniej, nakłada o 1 więcej Ponownie Przymocowany Talizman Przekleństwa
-- **Encroaching Curse Talisman** — przy 30% HP lub mniej, jeżeli po zakończeniu ataku cel ma 5+ Ponownie Przymocowanego Talizmanu Przekleństwa, nakłada 2 Paraliżu w następnej turze.
-- **Floods of Sorrow** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Overflowing Sorrow** — na koniec tury, traci 5 Poczytalności
+- **Oplatający Talizman Klątwy** — zyskuje Splątane Talizmany Przekleństwa w liczbie równej liczbie starań przeprowadzonych przez jednostkę w ciągu tury.
+- **Duszący Talizman Klątwy** — przy 10 Splątanych Talizmanach Przekleństwa, podnosi Próg Przełamania o 10, a następnie usuwa ten status.
+- **Mnożący się Talizman Klątwy** — przy 30% HP lub mniej, nakłada o 1 więcej Ponownie Przymocowany Talizman Przekleństwa
+- **Wdzierający się Talizman Klątwy** — przy 30% HP lub mniej, jeżeli po zakończeniu ataku cel ma 5+ Ponownie Przymocowanego Talizmanu Przekleństwa, nakłada 2 Paraliżu w następnej turze.
+- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
 
 #### Podły Rozbity Żołnierz
 
@@ -487,7 +487,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Injured Augmentation** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
+- **Ranne Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
 
 #### Brudnojęzyczny Rozbity Żołnierz
 
@@ -523,7 +523,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Injured Augmentation** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
+- **Ranne Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
 
 #### Naostrzony Rozbity Żołnierz
 
@@ -559,7 +559,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Injured Augmentation** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
+- **Ranne Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
 
 #### Umocniony Rozbity Żołnierz
 
@@ -595,7 +595,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Augmented Body** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+- **Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
 
 #### Zmroczony Rozbity Żołnierz
 
@@ -631,7 +631,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Augmented Body** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+- **Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
 
 #### Zacięty Rozbity Żołnierz
 
@@ -667,7 +667,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Augmented Body** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+- **Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
 
 #### Zdeformowany Żołnierz Ze Wspomnień
 
@@ -703,7 +703,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Corroded Augmentation** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+- **Skorodowane Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
 
 #### Rozpaczający Żołnierz Ze Wspomnień
 
@@ -739,7 +739,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Corroded Augmentation** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+- **Skorodowane Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
 
 #### Skorodowany Żołnierz Ze Wspomnień
 
@@ -775,7 +775,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Corroded Augmentation** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+- **Skorodowane Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
 
 #### Były Szef Wydziału G Corp.
 
@@ -823,7 +823,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Augmented Body** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+- **Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
 
 #### Szef Wydziału G Corp. Ze Wspomnień — Zgniły
 
@@ -877,7 +877,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Corroded Augmentation** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+- **Skorodowane Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
 
 #### Sztywny Ochroniarz Kasyna
 
@@ -1309,7 +1309,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 #### Uległy Inkwizytor N Corp.
 
@@ -1351,7 +1351,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 #### Służący Inkwizytor N Corp.
 
@@ -1393,7 +1393,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 
 #### Torturujący Inkwizytor N Corp.
 
@@ -1441,8 +1441,8 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Przesłuchujący Inkwizytor N Corp.
 
@@ -1490,8 +1490,8 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Sadystyczny Inkwizytor N Corp.
 
@@ -1539,8 +1539,8 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Obsesyjny Inkwizytor N Corp.
 
@@ -1588,8 +1588,8 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Najwyższej Radości Inkwizytor N Corp.
 
@@ -1637,8 +1637,8 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Nieustraszony Inkwizytor N Corp.
 
@@ -1686,8 +1686,8 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
 
 #### Guido Wytrwały
 
@@ -1759,12 +1759,12 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Noble be Thy Sacrifice** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Joy of Execution** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-- **Hammer of the One Who Grips** — gdy ta jednostka żyje, sojusznicy przywracają 10 Poczytalności na początku tury
+- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Młot Tej, Która Ściska** — gdy ta jednostka żyje, sojusznicy przywracają 10 Poczytalności na początku tury
 gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
-- **Thou Shalt Hammer** — jeżeli ta jednostka ma Fanatyzm, zadaje +50% obrażeń.
-- **Persistence** — gdy HP spadnie poniżej 50%, w następnej turze usuwa wszystkie negatywne efekty statusowe, a następnie co turę zyskuje 4 Fanatyzmu, 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony.
+- **Będziesz Kuł** — jeżeli ta jednostka ma Fanatyzm, zadaje +50% obrażeń.
+- **Upór** — gdy HP spadnie poniżej 50%, w następnej turze usuwa wszystkie negatywne efekty statusowe, a następnie co turę zyskuje 4 Fanatyzmu, 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony.
 
 #### Wygłodniały Chuligan
 

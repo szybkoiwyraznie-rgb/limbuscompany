@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=128801].name": {
-      "pl": "Struggle",
+      "pl": "Zmaganie",
       "kr_sha256": "7b6cd02c81aaedf2a6ea576ad4dd41ce21520630c6045a19ca4e3f3af00ae0ee",
       "en_sha256": "f4f461371da92ca5d9dce225e8061e364998563fe54dc2f37dfe5c625bbeb4b1",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=128802].name": {
-      "pl": "Roar of the Rogue Waves",
+      "pl": "Ryk Wzburzonych Fal",
       "kr_sha256": "b00c9131d405ec06033b923a1c682a9c60c49c0633cc959080401e1658e1e34a",
       "en_sha256": "ab7bd8d9d7608127721b43362a4935a944d02023e6075ce2195830de540cd63a",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=128803].name": {
-      "pl": "Overlook of All-life",
+      "pl": "Spojrzenie na Wszelkie Życie",
       "kr_sha256": "83920a0e9677ecf27cef60a8390a5a4cd00f49ef9403d2a3f7a118ce8ff3bf08",
       "en_sha256": "e20974d57a1e608fc863745af641bb51c0dcd7d5c6c60532a8a4da41a8d277d1",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=128804].name": {
-      "pl": "Adversary of the Tides",
+      "pl": "Przeciwnik Pływów",
       "kr_sha256": "6890843d42e3f8f58a82ecde62ef8de9bf267bf11bc3e27776e323fd0cad7cfc",
       "en_sha256": "87220764f028f1b8605039b827166b42b6a546b2bf6f42d5ab0e0e141150eed9",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=128805].name": {
-      "pl": "Fate's Favored Child",
+      "pl": "Ulubione Dziecko Losu",
       "kr_sha256": "c869bdd2c804b8b688b343296f4dc581c43c170e55b66b90af0e3af7a6eacef4",
       "en_sha256": "d65c7d01d25b0085419de32b7a7c2333755db17a41a57320c4fb4f36ae42ac8d",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=128806].name": {
-      "pl": "Rage Against the Waves",
+      "pl": "Gniew na Fale",
       "kr_sha256": "d769fd4e062d9f5d4d99363acb69eaf1b155c65d5bc0ba116c9bda33f4eb53ae",
       "en_sha256": "fcc8f4c8bed2a2ccd9eabebbfef4cea170f2f7bfcb007252c68ca0b4a862f612",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=128807].name": {
-      "pl": "Galloping Rocinante",
+      "pl": "Galopujący Rocinante",
       "kr_sha256": "5b133d4655d6219321c5328039b19ba40ae330dd73b9276d174917d686bc2f6c",
       "en_sha256": "2275cf3faa7dbaec88bfbe4ac9e1bfc464c2ce24dbf3713efa4fffb1aa29b46f",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=128808].name": {
-      "pl": "The Knight's Delusion",
+      "pl": "Urojenie Rycerza",
       "kr_sha256": "17addeb32464e2b3504e71985f0896c0898a585a9cd455e73287b7a55a1841fd",
       "en_sha256": "a55f8655cbf493d5f2d66f081a4eee7477e3ace2ee104bc638720d2fa7880bdd",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=129101].name": {
-      "pl": "Nervous Impairment",
+      "pl": "Uszkodzenie Nerwów",
       "kr_sha256": "4449c9b67b532710a8222a801334b9b90f4f65fb82e5a92b80795774ab5cc14e",
       "en_sha256": "5f5a80fe255c2f45f87501ec29cd641a35522f730e154f43b5a2a9f8fe86df77",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=129102].name": {
-      "pl": "Seaborn",
+      "pl": "Zrodzony z Morza",
       "kr_sha256": "b3ab137f2754dd80000c7f85c797d818fc361ed357d120c46a60480b92d6ce01",
       "en_sha256": "67c0a6fa39aec076f8f2c98dd70451a062fe96db8ce8ba57aa62d9cf6cf504f5",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=129103].name": {
-      "pl": "Cell Membrane",
+      "pl": "Błona Komórkowa",
       "kr_sha256": "d9385e521b5f4dd1f4d7504d508e699144d92c9d930780ff80056f6df701ae24",
       "en_sha256": "a9bd13ba6e2b6f4a3a01cd4d85dde8500c85eee85b2ac5cbcd7d59044b610095",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=129104].name": {
-      "pl": "Call of the Bloodkin",
+      "pl": "Wezwanie Krewniaków",
       "kr_sha256": "de277368b9a6d3c2a8893360c9f598a5c81ccc5b7118fb43ffcd105a1ddc88bc",
       "en_sha256": "782a675f62602d5a65c0765689985aec6ed62fbd983236205f316081f8efe850",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=129701].name": {
-      "pl": "Phototaxic Procession",
+      "pl": "Fototaktyczny Pochód",
       "kr_sha256": "49c7714ef29a2f5631d6f653a81a3891ca50f804e69f8112d046f0a19aa76ef1",
       "en_sha256": "a1d9ae06116d1c3232d3b28b54a2758c0d363959e90394cf1e9ebecd91c195ac",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=129702].name": {
-      "pl": "Ego of Responsibility",
+      "pl": "Ego Odpowiedzialności",
       "kr_sha256": "4806ec542f7b86c21576117b5edff95e6ce87489bb5f933e8d490cc8e6599f88",
       "en_sha256": "96e741ce113f62f3221a19fc2b0d88d26c090443e71a27eb59925015fae41925",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=129703].name": {
-      "pl": "Adrift Compassion",
+      "pl": "Dryfujące Współczucie",
       "kr_sha256": "d38d9d86938f8a88e08213eba1a95d6d69d6f77f09f6eee68ce235e1a6fd0126",
       "en_sha256": "90a03fc2d43ce97fc2345fca04cc09158146b86be71ab41ece61957b3a1cbb5a",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=129704].name": {
-      "pl": "Nethersea Brand Utopia",
+      "pl": "Utopia Piętna Morza Otchłani",
       "kr_sha256": "bc2dbbd773c34e99599d2f39d87913ad86d2f63856a9e65cb6c9f713f415b0eb",
       "en_sha256": "cae58f7325ea08130daa225b00598d30cbd4611b9e0a558326160fcc5df8867f",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=129705].name": {
-      "pl": "Coaxing Kins",
+      "pl": "Kuszenie Pobratymców",
       "kr_sha256": "8679edaa238269cc3a50ac720fd4da3383041b033ec6ce60ae5a9b8771b34d4a",
       "en_sha256": "741bc09af3b4bc5387034996a2c279b96cca5c74ab4264e2c1c810ffca142092",
       "origin": "ai"

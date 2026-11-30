@@ -3061,7 +3061,7 @@
       "origin": "ai"
     },
     "dataList[id=마지막기사].nickName": {
-      "pl": "Seaborn",
+      "pl": "Zrodzony z Morza",
       "kr_sha256": "b3ab137f2754dd80000c7f85c797d818fc361ed357d120c46a60480b92d6ce01",
       "en_sha256": "67c0a6fa39aec076f8f2c98dd70451a062fe96db8ce8ba57aa62d9cf6cf504f5",
       "origin": "ai"
@@ -4117,7 +4117,7 @@
       "origin": "ai"
     },
     "dataList[id=수셰프].name": {
-      "pl": "Sous Chef",
+      "pl": "Sous-chef",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"

@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=131401].name": {
-      "pl": "The Eye of Precognition",
+      "pl": "Oko Przewidywania",
       "kr_sha256": "d12dd170addfc19bb7d7c5a860d16054c495e1c67b16439c51da54ada7a4ae71",
       "en_sha256": "18c2897cd5a6ae22c92ca06f2413da2a2ba4c6bb88d4a513ef0a793ffa40fe3a",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=131402].name": {
-      "pl": "Accelerating Future",
+      "pl": "Przyspieszająca Przyszłość",
       "kr_sha256": "e9e1aefe3c5c0eb6ecf389f849004dc58b324d3ebdef9fe80132573f352ca4db",
       "en_sha256": "4631a3a8bab65cdc8ee21e01c4a40ea90b46cd486611d8ce2bae2f0864544952",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=131404].name": {
-      "pl": "The Shame of Famiglia Bognatelli",
+      "pl": "Wstyd Rodu Bognatelli",
       "kr_sha256": "cf1cba18a3d1baabf2c6f1503694aa6be29b483f27ace661e5d7e0b4411b6178",
       "en_sha256": "09e80c8ece902cea3e6d0f5fc889855dba2824aeb2754927aa29cb1932b6ab71",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=131406].name": {
-      "pl": "Lucio, you useless little shit!",
+      "pl": "Lucio, ty bezużyteczny gnojku!",
       "kr_sha256": "a3d94793da46d869e2a3b3c1b47e36c5160005c07e857a6a13a525508283e335",
       "en_sha256": "cd6f629a49472347e8e3bbb1232591259a5c2e5ed46f60f97aa98c8b6f2152d7",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=131408].name": {
-      "pl": "Overloaded",
+      "pl": "Przeciążenie",
       "kr_sha256": "9fd698ba5d34442f097bf678d8a2b0659ab225d585c2727b77b80bc698d341f6",
       "en_sha256": "b991604729c6632e280a4f147710b6a28fce1bc56f60181b6ed69c2dfbb588e2",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=131410].name": {
-      "pl": "Time to Hunt",
+      "pl": "Czas na Łowy",
       "kr_sha256": "cd048aa740b0592e062e8781f80ac740f70dbe80db5ed830f786973d315903f7",
       "en_sha256": "7eeeed3010aee8788a7033c54c99ebab6c70976cfa663372f0b68cbb39769318",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=132214].name": {
-      "pl": "Afterimage of the Future",
+      "pl": "Powidok Przyszłości",
       "kr_sha256": "c2f3b8a3f132809e7be6353e0f7c90e634980ccdf765de0bb19d35efdc481a80",
       "en_sha256": "8c9d736b11b7fd0c3f4514f01d52d11f26f141b16c3aa719b35581cca3d30abb",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=132219].name": {
-      "pl": "Tiansha Star's Bladewound [天殺星傷]",
+      "pl": "Rana Ostrza Gwiazdy Tiansha [天殺星傷]",
       "kr_sha256": "c0e65f504277092120ddfb387a92696d42d32f309819ed24400c982b5ce0c69c",
       "en_sha256": "ed15ed3ec4c7bff25fb2413aeb2f59c0837ea2c6d16446568ab58978dbb4169b",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=132222].name": {
-      "pl": "From Dawn till Dusk",
+      "pl": "Od Świtu do Zmierzchu",
       "kr_sha256": "676506b97fe75fe34dd27d3ec1be5af259122311bfac0ff9d62472b6f80da3cd",
       "en_sha256": "9611ee3730335ad7c1eef3b3a4d677d5aa01c7197fa92883d51b2b89bacc7eb9",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=132223].name": {
-      "pl": "Spacetime Afterimage Collapse",
+      "pl": "Rozpad Czasoprzestrzennego Powidoku",
       "kr_sha256": "02a23e3460ee439323fe0fcb80a9985c5e06e96d20642439d2202a66e35402ef",
       "en_sha256": "e6e38e122b997a0c1350f4075165f05d465d9aa28535058e6da733c19d26bf5f",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=132224].name": {
-      "pl": "The Final Battle",
+      "pl": "Ostatnia Walka",
       "kr_sha256": "69d8a8bac3fdc70b6e463986101592990b3f98c6571deb1794d54272aaca74c5",
       "en_sha256": "70a5a4ea616d60b8d6a97327da4bfae343b84771413b3d862747e5791876aefa",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=132601].name": {
-      "pl": "Grueling Battle",
+      "pl": "Wyczerpująca Walka",
       "kr_sha256": "297d6625a1c2955b2630f41399e955cd21ad2eff454b36d3c47f978cb61ed443",
       "en_sha256": "d3e92d5e6c0141435c894129b79cf20a6c7bffc185517efa8ad0269c6d5adfb1",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=132602].name": {
-      "pl": "Crumbling Form",
+      "pl": "Chwiejąca się Postawa",
       "kr_sha256": "082814bf77a768cd62546ca60ebe5ce11d89103c970374d27f7a2e43c078b9d1",
       "en_sha256": "7ac10e204419f0e813ab78a3e686cfdfac008df49b16499a81ab2868d8d1b9f6",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=132603].name": {
-      "pl": "Desperate Struggle",
+      "pl": "Rozpaczliwa Walka",
       "kr_sha256": "3e2f230814aad6431449e4dace8a76d89889bed29b18e9a29f84c86d22588a02",
       "en_sha256": "ebac85778c3d90a6fe9c50c82dfbc69e978b0cf4713efad0b051b59326eeef10",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=132604].name": {
-      "pl": "Hunter's Mark",
+      "pl": "Znak Łowcy",
       "kr_sha256": "d841bcceb7a98b800bba975002936a2b54faf73127be00493ab78850c74c4138",
       "en_sha256": "d3c050dcd5d3e90df06f42c2772e45b8e67b807196af064a26fcc5ce7007b678",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=132701].name": {
-      "pl": "Vengeance Tattoos [<s>Great Brother</s>]",
+      "pl": "Tatuaż urazy [<s>Wielki Brat</s>]",
       "kr_sha256": "5106c0cf81118d0de88a4c529da83a4649452c0a5a5da5dfe1833fc596aece0e",
       "en_sha256": "8d45280f24c610c0a79b0b26b1337ca05c80e5c8398c4e140ed66b9ba24206e5",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=132703].name": {
-      "pl": "My Daughter's Education",
+      "pl": "Edukacja Mojej Córki",
       "kr_sha256": "70715ce4cd01455e62847b96da8e5b91ce7c7436f957b9d6fd48fc239584ceeb",
       "en_sha256": "bf31270ae2e2637e1e34c943afc63975a965d833da43258dacb74ba5ae9320a7",
       "origin": "ai"
@@ -337,7 +337,7 @@
       "origin": "ai"
     },
     "dataList[id=132704].name": {
-      "pl": "Resentment",
+      "pl": "Uraza",
       "kr_sha256": "0e23f48c859b2ac21f0cb7ccff4c7df88fd6c0b5570d807f016274f12929f61a",
       "en_sha256": "f41301f3b74a299a0c33f1fb11fd10d4d1ad92bcfcb81c9f62df05cf8d95b6aa",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=132801].name": {
-      "pl": "Am I doing this right, Papa?!",
+      "pl": "Dobrze to robię, Tatusiu?!",
       "kr_sha256": "4a821da7671587c3b0b24afe08f77f14c19f24c9476b64ef54febbfd3c4ea32e",
       "en_sha256": "48737ce10457bc8c7538c2197d0f72e2690a015fb9a4754bcf84f597bf7f9fdb",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=132802].name": {
-      "pl": "The Middle Styled Tattoos",
+      "pl": "Tatuaże w Stylu Środkowego Palca",
       "kr_sha256": "861672e0b2bae3a738a92980289596fdccd6ea5acc40257bde31cafa9cc1aae0",
       "en_sha256": "a70b30aad9624bcb1c1f7a240c040d6a0672dd2f50825918382449046bc56c08",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=132803].name": {
-      "pl": "Praise is the Wind in Her Sail",
+      "pl": "Pochwała Dodaje Jej Skrzydeł",
       "kr_sha256": "8ad24b38431823d75cf1f3a31ee1cc718a0d903a484707aff8752b4f771a762a",
       "en_sha256": "ec267d8c660489137e829196569cc06a753e8c0a4bd6f5f65d3fa0b56d72ddf9",
       "origin": "ai"
@@ -409,7 +409,7 @@
       "origin": "ai"
     },
     "dataList[id=132804].name": {
-      "pl": "I'm pretty sure the Middle never forgets",
+      "pl": "Środkowy Palec nigdy nie zapomina, jestem pewien",
       "kr_sha256": "5677a7932d9e4e839c8a5b8cc8a386dd01c17083bed0997d8572b83cff66ad39",
       "en_sha256": "50ddbfe104d9b99464f68fa3ac1a167b8b8082640387115264a9854a0002af5a",
       "origin": "ai"
@@ -421,7 +421,7 @@
       "origin": "ai"
     },
     "dataList[id=133101].name": {
-      "pl": "All of My Corpus has been Given to Tibia",
+      "pl": "Całe Moje Ciało Oddałem Tibii",
       "kr_sha256": "f906850f61410194e3c7666bd94b55131e6731ab20c101e63cf68c17159b93fa",
       "en_sha256": "07e0b3e276e8fdcf298520d20d98f9371597be78d5caac5711a70aa6e871d54f",
       "origin": "ai"
@@ -439,7 +439,7 @@
       "origin": "ai"
     },
     "dataList[id=133102].name": {
-      "pl": "Corpus-centric Art",
+      "pl": "Sztuka Skoncentrowana na Ciele",
       "kr_sha256": "9521f88cc1854f5f209b149df2b2fb862866dd60dface37853bef70dacc65465",
       "en_sha256": "43867108a0d03c7095d27107915645ea3c6dbd3145c253eb69ff7b1fa82737f9",
       "origin": "ai"
@@ -451,7 +451,7 @@
       "origin": "ai"
     },
     "dataList[id=133103].name": {
-      "pl": "The Aesthetics of Harvesting and Trimming the Ingredient On-site",
+      "pl": "Estetyka Pozyskiwania i Obróbki Składnika na Miejscu",
       "kr_sha256": "3a5faeb97cb7354ceafc6d142568f8c8b236aa375e55a805fc2190add3272d58",
       "en_sha256": "5e5ca9efd9dd1393543eac3d9f0774a78c29914f2aedefa657c04d31796d22ea",
       "origin": "ai"
@@ -469,7 +469,7 @@
       "origin": "ai"
     },
     "dataList[id=133104].name": {
-      "pl": "Magnum Opus: Tibia",
+      "pl": "Magnum Opus: Kość Piszczelowa",
       "kr_sha256": "9fb6da233497d83b8c80afc51497e688029f14da650321860ac6e7133704bdc9",
       "en_sha256": "6a9bfc3a18326a509099b901913795fccccb872fa5983b0733834cd42757684d",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[id=133105].name": {
-      "pl": "Artwork Pleasing to the Senses",
+      "pl": "Dzieło Miłe dla Zmysłów",
       "kr_sha256": "27a94ef3bedca00de72dfe26e3fbfe75e8206491f30afdbdcf6fb28a882d1f41",
       "en_sha256": "ea376db2c918ee7c9899e9b17774d6050ae4126f11261e3da39396e5196a3918",
       "origin": "ai"
@@ -493,7 +493,7 @@
       "origin": "ai"
     },
     "dataList[id=133106].name": {
-      "pl": "Allow Me to Briefly Enjoy My Pupil's Exhibition",
+      "pl": "Pozwólcie, że Chwilę Podziwiam Wystawę Mojej Uczennicy",
       "kr_sha256": "784b3e6b2f7540104e87f5d520a9468cc58810b231294b49640dfce557324461",
       "en_sha256": "0c878e28cc8cc8c002aedb5655f103be7c675136eec5d980d3771c2ffd2ac351",
       "origin": "ai"
@@ -505,7 +505,7 @@
       "origin": "ai"
     },
     "dataList[id=133107].name": {
-      "pl": "Transcend the Corpus",
+      "pl": "Przekroczenie Ciała",
       "kr_sha256": "6e4796e0047accfcf3a4d8a16ff6dc5568ad6e708e5be36336f1b2a282970b63",
       "en_sha256": "d8fc778b3b7a114faeb19f85957c3b6e61eedc922fabba7f83b091c796aa846b",
       "origin": "ai"
@@ -517,7 +517,7 @@
       "origin": "ai"
     },
     "dataList[id=133109].name": {
-      "pl": "Please, Do Stop Running and Be Seated",
+      "pl": "Prosimy, Przestańcie Biegać i Zasiądźcie na Fotelach",
       "kr_sha256": "9b7977a93b3b6b934fd24698183088d944d6b504c6609a5b084b13b85ac71c47",
       "en_sha256": "c84049809c0ed5553587181f3e92d6f1b8985f70880add7408cc7ede2287482e",
       "origin": "ai"
@@ -541,7 +541,7 @@
       "origin": "ai"
     },
     "dataList[id=133202].name": {
-      "pl": "Ingredient Harvest",
+      "pl": "Zbiór Składników",
       "kr_sha256": "cf43ef643c70fa7de65560e0ce7917cd7333f551cad371e367872350e9d23f33",
       "en_sha256": "ed0b1687fbb937531e3bfffdc76bd27c4658fc55115a6715909207a285f3a559",
       "origin": "ai"
@@ -553,7 +553,7 @@
       "origin": "ai"
     },
     "dataList[id=133203].name": {
-      "pl": "Escape from the Art",
+      "pl": "Ucieczka przed Sztuką",
       "kr_sha256": "b1fc8912d41945821cccc6819d67899e7888a6dcbe8cd4c35d9c0c7d930bc9e5",
       "en_sha256": "8a2ba296b273b8dd3f64f63e0a9f6f9f285ef33ae0f07d410775187707b72615",
       "origin": "ai"
@@ -565,7 +565,7 @@
       "origin": "ai"
     },
     "dataList[id=133204].name": {
-      "pl": "Flammable Material",
+      "pl": "Materiał Łatwopalny",
       "kr_sha256": "84751675824388137ec4788c141dd5092974abe6d302b03d884a846fb74d98cf",
       "en_sha256": "3db93356689f0bb2b08985c70f0762362793ca85d0313efa56f7aae9c8f5abc0",
       "origin": "ai"
@@ -577,7 +577,7 @@
       "origin": "ai"
     },
     "dataList[id=133303].name": {
-      "pl": "Iron Maiden - Defibrillation",
+      "pl": "Żelazna Dziewica - Defibrylacja",
       "kr_sha256": "751f39796a839cf03922adb10df3de3c673a003b7f4213c394aa2b3f014f0727",
       "en_sha256": "c65b35971269a2f2be3e8333def8736ea1c8785d334d2a7b3694893ac45dac5a",
       "origin": "ai"
@@ -595,7 +595,7 @@
       "origin": "ai"
     },
     "dataList[id=133601].name": {
-      "pl": "The Pulse and Beat of Corpus-turned-Ingredient",
+      "pl": "Puls i Bicie Ciała Zamienionego w Składnik",
       "kr_sha256": "86c89e5ba72765ed0f052d7a90c2da15449db55e3c075e04e3b1861b18d8b8e0",
       "en_sha256": "cacc2ccf4acc30c8ca78902e8d62d450514a7172f1fb13f168b37cece16beb85",
       "origin": "ai"
@@ -607,7 +607,7 @@
       "origin": "ai"
     },
     "dataList[id=133602].name": {
-      "pl": "Corporism",
+      "pl": "Szkoła Korporyzmu",
       "kr_sha256": "8778733118aee101f83c7e32c2cb43efca8b38ff79bea04a750ee74321f5242c",
       "en_sha256": "4e998fd7731d14e8cc0f6768d19f2c24dc77912621322c9516e084949071f3c4",
       "origin": "ai"
@@ -619,7 +619,7 @@
       "origin": "ai"
     },
     "dataList[id=133603].name": {
-      "pl": "Fascia, My Precious Artwork",
+      "pl": "Fascia, Moje Ukochane Dzieło",
       "kr_sha256": "9bb17664adc202953bd15cd9aa0f23fce8bc58b29fb7e0ae873d751aa299585e",
       "en_sha256": "faf2a9ba8b95a4b5cd50d8fe89b7d8b0909421b65d1f0efa646b0daedbd6522e",
       "origin": "ai"
@@ -631,7 +631,7 @@
       "origin": "ai"
     },
     "dataList[id=133604].name": {
-      "pl": "Visitors Must Respect the Rules of the Gallery",
+      "pl": "Zwiedzający Muszą Przestrzegać Zasad Galerii",
       "kr_sha256": "5410e9f78b0b71ceffcf149d579495929dabe77415d1b35f93b8dd61caf6823f",
       "en_sha256": "d593d833270c7afa712d37bf98d667902e4a5907a4a8f6de7f796ef348d37622",
       "origin": "ai"
@@ -643,7 +643,7 @@
       "origin": "ai"
     },
     "dataList[id=133606].name": {
-      "pl": "With this Artwork, I will Prove Myself before the Maestro",
+      "pl": "Tym Dziełem Udowodnię Swoją Wartość przed Maestro",
       "kr_sha256": "ea3180772cb49b793a5eedd1e004dc8bec75d6da990a9311105675fa28ff190a",
       "en_sha256": "98bd07ae3c92e36c9644c24bd6e69180bcf6fa343787b0d8198e311c040e8e2c",
       "origin": "ai"
@@ -655,7 +655,7 @@
       "origin": "ai"
     },
     "dataList[id=133701].name": {
-      "pl": "Will of the Prescript",
+      "pl": "Wola Nakazu",
       "kr_sha256": "2772e5e7cbf4ee6e6747944190daf44aa09359a070c901d502d6d5212b3b5e5a",
       "en_sha256": "ad0cc32ff55317bd14b8197758b565a04a576c7f633e4a969bb8a8c633a3a8e7",
       "origin": "ai"
@@ -667,7 +667,7 @@
       "origin": "ai"
     },
     "dataList[id=133702].name": {
-      "pl": "Undertake Prescript",
+      "pl": "Wykonanie Nakazu",
       "kr_sha256": "1ffd6ae09a78acfdc55ec11bdaad2f406c96399e90ff1cc4c8d59ea0c0eab2ca",
       "en_sha256": "60dd326db9fa452a5450e4c34c2fea9c3ca09a1d7a1a6faae7263e4d23114eb4",
       "origin": "ai"
@@ -679,7 +679,7 @@
       "origin": "ai"
     },
     "dataList[id=133703].name": {
-      "pl": "Unlock",
+      "pl": "Odblokowanie",
       "kr_sha256": "5da49a05ace1b6f5073832cae6c4e59653a8faa7645f62487bfa318b058e4794",
       "en_sha256": "4ac709aa58bcfe5dca223072cd22986a2ad4e15f577c344466851b65322e416c",
       "origin": "ai"
@@ -691,7 +691,7 @@
       "origin": "ai"
     },
     "dataList[id=133704].name": {
-      "pl": "Effloresced E.G.O::Procuration",
+      "pl": "Rozkwitłe E.G.O::Pełnomocnictwo",
       "kr_sha256": "2d45acd649575d16c6230462a24e1e83a168d12864df9194ed97ca35fcf526c0",
       "en_sha256": "1c0d9195b9d96e30fdf9e46383d9e7efd2e4fae75a75c151885bd8af509a8e3e",
       "origin": "ai"
@@ -703,7 +703,7 @@
       "origin": "ai"
     },
     "dataList[id=133705].name": {
-      "pl": "Concentration",
+      "pl": "Koncentracja",
       "kr_sha256": "16a2a43f1fe3e22c166f8e4633f551ef4b56bd8bfb7893b626b3c47d1bce40b2",
       "en_sha256": "c2cfec66629abd71488212efd5fbb8c6d88459318d65929dffc0e9d02ad26623",
       "origin": "ai"
@@ -715,7 +715,7 @@
       "origin": "ai"
     },
     "dataList[id=133801].name": {
-      "pl": "The Orthodox Blade [整劍]",
+      "pl": "Prawowite Ostrze [整劍]",
       "kr_sha256": "b4e4b7e866695e95dd41dc3235d53bf7811b60647dc219919854ec701428f408",
       "en_sha256": "be814813775c0ee7423d52acadfa5e8e50c096018dee202f68cafccd6da1e796",
       "origin": "ai"
@@ -727,7 +727,7 @@
       "origin": "ai"
     },
     "dataList[id=133802].name": {
-      "pl": "Training to Inherit the Name of a Star",
+      "pl": "Trening, by Odziedziczyć Imię Gwiazdy",
       "kr_sha256": "ebebb3e8c40c7b6e0f304e66415133936e9c6fec73d6e8d28dbebcd718a783f1",
       "en_sha256": "a6ede742c55af86ccf77a267b92cb79893fe75b9675ac59eb3b82a0f1f82b7ee",
       "origin": "ai"
@@ -739,7 +739,7 @@
       "origin": "ai"
     },
     "dataList[id=133803].name": {
-      "pl": "Singular Focus of the Mind",
+      "pl": "Jedność Umysłu",
       "kr_sha256": "4434a2949d1a331439b7d70693dad09f5427d3a8ccd0170c8754999d3284ba7b",
       "en_sha256": "f83f0045167f7c96175fb90d1eafd3632cef487d639ae15d6768b08effd1c854",
       "origin": "ai"
@@ -751,7 +751,7 @@
       "origin": "ai"
     },
     "dataList[id=133804].name": {
-      "pl": "Tranquility [靜念]",
+      "pl": "Spokój [靜念]",
       "kr_sha256": "7c2839907392d176eb9ff0a4779f60571110f7259a81785d912a276b730d640c",
       "en_sha256": "8a95087b99633367957cd386355394dd660fb824e46749aedeaba1e3a8c73967",
       "origin": "ai"
@@ -763,7 +763,7 @@
       "origin": "ai"
     },
     "dataList[id=133805].name": {
-      "pl": "Grace",
+      "pl": "Łaska",
       "kr_sha256": "b9cdca6f224e9cd01d7c4cef3976be462e36ed3b4114a5972b228e3dceba4a3b",
       "en_sha256": "f2465f78e06e9352f9f851e5268a84a24fcb51ffef792fca1196e5d9c2c9559b",
       "origin": "ai"
@@ -781,7 +781,7 @@
       "origin": "ai"
     },
     "dataList[id=133901].name": {
-      "pl": "The Emperor's Subjects",
+      "pl": "Poddani Imperatora",
       "kr_sha256": "acf6c347524479efa84380028d375f948f5393f705553a61dd25360c2f18b9e2",
       "en_sha256": "2f82c7833d382df9c0db5c9ac91e2baa56a2af1bf9ada90bad9a9b3cfec7fbd4",
       "origin": "ai"
@@ -799,7 +799,7 @@
       "origin": "ai"
     },
     "dataList[id=133902].name": {
-      "pl": "The Emperor's Mantle",
+      "pl": "Płaszcz Imperatora",
       "kr_sha256": "2baf892e560a70cc40a3a6463713be4d62b2efa2fdceb11ce768bbb52d47e517",
       "en_sha256": "d7e5b32b02551912f53bd2814041ca9f07a5c362c35f9fe2446c5a551ea6cd5f",
       "origin": "ai"
@@ -817,7 +817,7 @@
       "origin": "ai"
     },
     "dataList[id=133903].name": {
-      "pl": "The Emperor's Legion",
+      "pl": "Legion Imperatora",
       "kr_sha256": "54651b76bf95d7abfd173bd64a545e7286645452f3de15bb57e50f4e6e085fd8",
       "en_sha256": "173f9e4143a26a7672e51a7f6af484102b775c4c284e3c8b1d84707ffb59b300",
       "origin": "ai"
@@ -835,7 +835,7 @@
       "origin": "ai"
     },
     "dataList[id=133904].name": {
-      "pl": "The Emperor's Blood",
+      "pl": "Krew Imperatora",
       "kr_sha256": "6c097c4380ad94707eae60fb5ac3031af9c564736e0328c4187ff353a5f29462",
       "en_sha256": "bed7aae1930d79f0c3e007bbaa993f1c3550481722ef94569875a2650b012f21",
       "origin": "ai"
@@ -853,7 +853,7 @@
       "origin": "ai"
     },
     "dataList[id=133905].name": {
-      "pl": "The Unwrapped Present",
+      "pl": "Rozpakowany Prezent",
       "kr_sha256": "2697e5da2aface420f2ac546eca33f412136b46ce40a3a13bd347a5fa395918a",
       "en_sha256": "a40ecf1b78f8f8663e8eb3bdbca9b106405fcfc349a65e077038e0406b1c8619",
       "origin": "ai"
@@ -865,7 +865,7 @@
       "origin": "ai"
     },
     "dataList[id=133906].name": {
-      "pl": "The Emperor's Wrath",
+      "pl": "Gniew Imperatora",
       "kr_sha256": "f2e90861f8dbf5969b2e9fd7cc0a6d975ef51bd96122eaa0de6d73fef847ccc9",
       "en_sha256": "5308b57ebc70a635a174003e18f14520ae4bd39aa9a20c4ca46dac88c2c91722",
       "origin": "ai"
@@ -877,7 +877,7 @@
       "origin": "ai"
     },
     "dataList[id=134101].name": {
-      "pl": "Vengeance Tattoos Max Output... Unseal Lævateinn!",
+      "pl": "Tatuaż urazy na Maksimum… Odpieczętować Lævateinn!",
       "kr_sha256": "92cfc7e0c4bc32256589819d8c17c7e406121d1d0ad8d9f53eef64a7a1cad508",
       "en_sha256": "c85b5f574c13dcdb10b260970ba9b1ceeb97b991bbd8571eda1df9436cf6bb6a",
       "origin": "ai"
@@ -889,7 +889,7 @@
       "origin": "ai"
     },
     "dataList[id=134201].name": {
-      "pl": "Am I doing this right, Papa?!",
+      "pl": "Dobrze to robię, Tatusiu?!",
       "kr_sha256": "4a821da7671587c3b0b24afe08f77f14c19f24c9476b64ef54febbfd3c4ea32e",
       "en_sha256": "48737ce10457bc8c7538c2197d0f72e2690a015fb9a4754bcf84f597bf7f9fdb",
       "origin": "ai"
@@ -907,7 +907,7 @@
       "origin": "ai"
     },
     "dataList[id=134202].name": {
-      "pl": "Whoa... That looks mad dangerous!",
+      "pl": "Łoo… To wygląda na mega niebezpieczne!",
       "kr_sha256": "46de3ee4b9f48eca5e754a40642dcd9dddac25a53fb921f9d253b6f582ca4411",
       "en_sha256": "d022d153e4138eec57535d67aea8063f2d93d5257e7d12c24abdca4a2a0caac2",
       "origin": "ai"
@@ -925,7 +925,7 @@
       "origin": "ai"
     },
     "dataList[id=134501].name": {
-      "pl": "All of My Corpus has been Given to Tibia",
+      "pl": "Całe Moje Ciało Oddałem Tibii",
       "kr_sha256": "f906850f61410194e3c7666bd94b55131e6731ab20c101e63cf68c17159b93fa",
       "en_sha256": "07e0b3e276e8fdcf298520d20d98f9371597be78d5caac5711a70aa6e871d54f",
       "origin": "ai"
@@ -937,7 +937,7 @@
       "origin": "ai"
     },
     "dataList[id=134502].name": {
-      "pl": "Corporism",
+      "pl": "Szkoła Korporyzmu",
       "kr_sha256": "8778733118aee101f83c7e32c2cb43efca8b38ff79bea04a750ee74321f5242c",
       "en_sha256": "4e998fd7731d14e8cc0f6768d19f2c24dc77912621322c9516e084949071f3c4",
       "origin": "ai"
@@ -949,7 +949,7 @@
       "origin": "ai"
     },
     "dataList[id=134506].name": {
-      "pl": "Allow Me to Briefly Enjoy My Pupil's Exhibition",
+      "pl": "Pozwólcie, że Chwilę Podziwiam Wystawę Mojej Uczennicy",
       "kr_sha256": "784b3e6b2f7540104e87f5d520a9468cc58810b231294b49640dfce557324461",
       "en_sha256": "0c878e28cc8cc8c002aedb5655f103be7c675136eec5d980d3771c2ffd2ac351",
       "origin": "ai"
@@ -967,7 +967,7 @@
       "origin": "ai"
     },
     "dataList[id=134509].name": {
-      "pl": "Healthy Corpus Leads to Healthy Ingredient",
+      "pl": "Zdrowe Ciało to Zdrowy Składnik",
       "kr_sha256": "81e9668ba1f780f9dbf257bfa3b6f996bc19b3ec2a2e873c39480061b16ccea7",
       "en_sha256": "502eadd1d41091d2a7f8b300d11d3620c22470f119bb3e62c545dfcdc375bf18",
       "origin": "ai"
@@ -985,7 +985,7 @@
       "origin": "ai"
     },
     "dataList[id=134510].name": {
-      "pl": "Magnum Opus: Tibia",
+      "pl": "Magnum Opus: Kość Piszczelowa",
       "kr_sha256": "9fb6da233497d83b8c80afc51497e688029f14da650321860ac6e7133704bdc9",
       "en_sha256": "6a9bfc3a18326a509099b901913795fccccb872fa5983b0733834cd42757684d",
       "origin": "ai"
@@ -997,7 +997,7 @@
       "origin": "ai"
     },
     "dataList[id=134604].name": {
-      "pl": "Visitors Must Respect the Rules of the Gallery",
+      "pl": "Zwiedzający Muszą Przestrzegać Zasad Galerii",
       "kr_sha256": "5410e9f78b0b71ceffcf149d579495929dabe77415d1b35f93b8dd61caf6823f",
       "en_sha256": "d593d833270c7afa712d37bf98d667902e4a5907a4a8f6de7f796ef348d37622",
       "origin": "ai"
@@ -1015,7 +1015,7 @@
       "origin": "ai"
     },
     "dataList[id=134605].name": {
-      "pl": "Ingredient Selection",
+      "pl": "Wybór Składnika",
       "kr_sha256": "bfd7b8133e8ccad6b5499a4c61b02ba53b0b85ffa156281710e571fe765c89ff",
       "en_sha256": "040b5f94d70ccc6fd90ca234e5133d2a2aa11695e71859df19edc646c3a1bd3c",
       "origin": "ai"
@@ -1033,7 +1033,7 @@
       "origin": "ai"
     },
     "dataList[id=134701].name": {
-      "pl": "Rien, The Index Nursefather",
+      "pl": "Rien, Ojciec Zastępczy Wskaziciela",
       "kr_sha256": "b644d0cbb6f8f8ee404b34815d478e9c0a25e94293b79409bb2deb238696d9ca",
       "en_sha256": "155c82aff6e074ab38ce23b4150f77ced3e6ca9ad7d3f6833e9bce8bb6361498",
       "origin": "ai"
@@ -1051,7 +1051,7 @@
       "origin": "ai"
     },
     "dataList[id=134702].name": {
-      "pl": "Oracle Device [Caduceus]",
+      "pl": "Terminal Wyroczni [Kaduceusz]",
       "kr_sha256": "de1fcf45ed5249782658b0ad3f5d7c8dd1eedd14afdfd9229167660f5dc1cefc",
       "en_sha256": "13bc6847a3249489b81dbd93047ce7e2df361651d075dc6907e7d57bdabf8903",
       "origin": "ai"
@@ -1069,7 +1069,7 @@
       "origin": "ai"
     },
     "dataList[id=134703].name": {
-      "pl": "Will of the Prescript",
+      "pl": "Wola Nakazu",
       "kr_sha256": "2772e5e7cbf4ee6e6747944190daf44aa09359a070c901d502d6d5212b3b5e5a",
       "en_sha256": "ad0cc32ff55317bd14b8197758b565a04a576c7f633e4a969bb8a8c633a3a8e7",
       "origin": "ai"
@@ -1087,7 +1087,7 @@
       "origin": "ai"
     },
     "dataList[id=134704].name": {
-      "pl": "Undertake Prescript",
+      "pl": "Wykonanie Nakazu",
       "kr_sha256": "1ffd6ae09a78acfdc55ec11bdaad2f406c96399e90ff1cc4c8d59ea0c0eab2ca",
       "en_sha256": "60dd326db9fa452a5450e4c34c2fea9c3ca09a1d7a1a6faae7263e4d23114eb4",
       "origin": "ai"
@@ -1105,7 +1105,7 @@
       "origin": "ai"
     },
     "dataList[id=134705].name": {
-      "pl": "Unlock",
+      "pl": "Odblokowanie",
       "kr_sha256": "5da49a05ace1b6f5073832cae6c4e59653a8faa7645f62487bfa318b058e4794",
       "en_sha256": "4ac709aa58bcfe5dca223072cd22986a2ad4e15f577c344466851b65322e416c",
       "origin": "ai"
@@ -1123,7 +1123,7 @@
       "origin": "ai"
     },
     "dataList[id=134801].name": {
-      "pl": "Rien, the Father [Imitation]",
+      "pl": "Rien, Ojciec [Imitacja]",
       "kr_sha256": "58c133468a1cfc56fe2453a711433b24821ac066bbbf9eda40df6b328b526643",
       "en_sha256": "0b9efc5d331d2a87c56bb22961296ac9011af7159fa16950cccea5076aedfcfd",
       "origin": "ai"
@@ -1141,7 +1141,7 @@
       "origin": "ai"
     },
     "dataList[id=134802].name": {
-      "pl": "Oracle Device [Caduceus] - Full Unlock",
+      "pl": "Terminal Wyroczni [Kaduceusz] - Pełne Odblokowanie",
       "kr_sha256": "c69092d840ee66e80d871e9fbb9e9c52bd56055b3949b06f404c07b39bf1f3fb",
       "en_sha256": "058703ce078dc9d88f511dc9934c089a51f303b3720244031d163cd210d5bf5e",
       "origin": "ai"
@@ -1159,7 +1159,7 @@
       "origin": "ai"
     },
     "dataList[id=134803].name": {
-      "pl": "Will of the Prescript",
+      "pl": "Wola Nakazu",
       "kr_sha256": "2772e5e7cbf4ee6e6747944190daf44aa09359a070c901d502d6d5212b3b5e5a",
       "en_sha256": "ad0cc32ff55317bd14b8197758b565a04a576c7f633e4a969bb8a8c633a3a8e7",
       "origin": "ai"
@@ -1177,7 +1177,7 @@
       "origin": "ai"
     },
     "dataList[id=134804].name": {
-      "pl": "Undertake Prescript",
+      "pl": "Wykonanie Nakazu",
       "kr_sha256": "1ffd6ae09a78acfdc55ec11bdaad2f406c96399e90ff1cc4c8d59ea0c0eab2ca",
       "en_sha256": "60dd326db9fa452a5450e4c34c2fea9c3ca09a1d7a1a6faae7263e4d23114eb4",
       "origin": "ai"
@@ -1189,7 +1189,7 @@
       "origin": "ai"
     },
     "dataList[id=137801].name": {
-      "pl": "Observation",
+      "pl": "Obserwacja",
       "kr_sha256": "74ce91c9756e4fb24225653ca0b96c2c0656d02372cdbc37982e9a6591e434a1",
       "en_sha256": "d239e9cf6a51335bf996fc5db77623d8be287e8b4d8e1cd1be3a0e00c8bbfe57",
       "origin": "ai"

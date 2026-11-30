@@ -56,7 +56,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -108,7 +108,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -160,7 +160,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -216,7 +216,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -268,7 +268,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -324,7 +324,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -376,7 +376,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -428,7 +428,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -484,7 +484,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -536,7 +536,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -592,7 +592,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -644,7 +644,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -700,7 +700,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -752,7 +752,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -810,10 +810,10 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-- **Molted Shell Shot** — na początku walki: zyskuje 1 Molted Shell Shot
+- **Strzał Zrzuconym Pancerzem** — na początku walki: zyskuje 1 Molted Shell Shot
 
 ### Etap 11 · Ostatnia Część
 
@@ -880,7 +880,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -943,7 +943,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -1006,7 +1006,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -1075,10 +1075,10 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-- **Molted Shell Shot** — na początku walki: zyskuje 1 Molted Shell Shot
+- **Strzał Zrzuconym Pancerzem** — na początku walki: zyskuje 1 Molted Shell Shot
 
 #### Kolczasty Krab
 
@@ -1139,7 +1139,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -1226,9 +1226,9 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **Emergency Nutrient Supply** — gdy ta jednostka zabije swojego sojusznika, przywraca HP równe 5% Maks. HP.
+- **Awaryjna Dostawa Składników Odżywczych** — gdy ta jednostka zabije swojego sojusznika, przywraca HP równe 5% Maks. HP.
 na koniec tury, jeżeli przywróciła 15% Maks. HP dzięki powyższemu efektowi, odnawia muszlę.
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, Umiejętności Brutal Pummelling, Powerful! Pummel i Foaming wskazują innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, Umiejętności Brutal Pummelling, Powerful! Pummel i Foaming wskazują innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -1297,7 +1297,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -1360,7 +1360,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -1423,7 +1423,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -1492,10 +1492,10 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-- **Molted Shell Shot** — na początku walki: zyskuje 1 Molted Shell Shot
+- **Strzał Zrzuconym Pancerzem** — na początku walki: zyskuje 1 Molted Shell Shot
 
 #### Kolczasty Krab
 
@@ -1556,7 +1556,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
@@ -1643,8 +1643,8 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **Emergency Nutrient Supply** — gdy ta jednostka zabije swojego sojusznika, przywraca HP równe 5% Maks. HP.
+- **Awaryjna Dostawa Składników Odżywczych** — gdy ta jednostka zabije swojego sojusznika, przywraca HP równe 5% Maks. HP.
 na koniec tury, jeżeli przywróciła 15% Maks. HP dzięki powyższemu efektowi, odnawia muszlę.
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, Umiejętności Brutal Pummelling, Powerful! Pummel i Foaming wskazują innego sojusznika z najniższym aktualnym HP.
+- **Świat, w Którym Krab Zjada Kraba** — przy mniej niż 70% HP, Umiejętności Brutal Pummelling, Powerful! Pummel i Foaming wskazują innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.

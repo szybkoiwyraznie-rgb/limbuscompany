@@ -72,7 +72,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Undertake Orders** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
 #### Ch'unokkun - Bind
 
@@ -138,7 +138,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Undertake Orders** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
 ### Etap 5 · Klisza
 
@@ -208,7 +208,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Undertake Orders** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
 #### Ch'unokkun - Bind
 
@@ -274,7 +274,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Undertake Orders** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
 ### Etap 6 · Zdjęcia
 
@@ -344,7 +344,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Undertake Orders** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
 #### Ch'unokkun - Bind
 
@@ -410,7 +410,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Undertake Orders** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
 ### Etap 7 · Konserwy
 
@@ -480,7 +480,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Undertake Orders** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
 #### Ch'unokkun - Bind
 
@@ -546,7 +546,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Undertake Orders** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
 ### Etap 8 · Tabu
 
@@ -612,7 +612,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Undertake Orders** — zyskuje [Rozkaz Śledztwa] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
 #### Reticent N Corp. Class 2 Staff
 
@@ -674,7 +674,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Undertake Orders** — zyskuje [Rozkaz Śledztwa] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
 ### Etap 9 · Pościg
 
@@ -740,7 +740,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Undertake Orders** — zyskuje [Rozkaz Śledztwa] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
 #### Reticent N Corp. Class 2 Staff
 
@@ -802,7 +802,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Undertake Orders** — zyskuje [Rozkaz Śledztwa] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
 ### Etap 10 · Pościg 2
 
@@ -1005,7 +1005,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 **Pasywki:**
 
 - **Rozwiewające się wspomnienia** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
-- **Undertake Orders** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
 #### Ch'unokkun - Bind
 
@@ -1072,7 +1072,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 **Pasywki:**
 
 - **Rozwiewające się wspomnienia** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
-- **Undertake Orders** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
 #### jednostka 1460
 
@@ -1103,7 +1103,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Pasywki:**
 
-- **From Memory to Record** — Początek walki: jeżeli pole bitwy wróciło w tej turze z korporacji S do korporacji N, wszystkie Grzeszniki przywracają 15 SP
+- **Od Wspomnienia do Zapisu** — Początek walki: jeżeli pole bitwy wróciło w tej turze z korporacji S do korporacji N, wszystkie Grzeszniki przywracają 15 SP
 
 #### Icy N Corp. Class 2 Staff
 
@@ -1166,7 +1166,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 **Pasywki:**
 
 - **Rozwiewające się wspomnienia** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
-- **Undertake Orders** — zyskuje [Rozkaz Śledztwa] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
 #### Reticent N Corp. Class 2 Staff
 
@@ -1229,7 +1229,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 **Pasywki:**
 
 - **Rozwiewające się wspomnienia** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
-- **Undertake Orders** — zyskuje [Rozkaz Śledztwa] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
 ### Etap 11 · Głębia ???
 
@@ -1299,7 +1299,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Pasywki:**
 
-- **Undertake Orders** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
 #### Ch'unokkun - Bind
 
@@ -1365,4 +1365,4 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Pasywki:**
 
-- **Undertake Orders** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki

@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=837502].name": {
-      "pl": "A Drop of Nourishment",
+      "pl": "Kropla Pożywienia",
       "kr_sha256": "e5c979217ba811f2c812aa4df96dc9104945e503cf76ba581bc94db9afee0b47",
       "en_sha256": "1a233930f80e192dc3ff614218943c28344ff346688739bfcc0bf8a02e82fa48",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=837503].name": {
-      "pl": "A Single Strangling Flower",
+      "pl": "Jeden Duszący Kwiat",
       "kr_sha256": "983aeb67289beaffbd7573e3164acc103323c5131736d7013906f41fa7dda999",
       "en_sha256": "913c3f9663a84cebce27ec3b0c4483d3eb1465473f33609b227cfdd83cfda31b",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=837601].name": {
-      "pl": "Spiked Whip",
+      "pl": "Kolczasty Bicz",
       "kr_sha256": "7e5da44537e72c9656affc8ad440d2d46e028347ba0fff9b3bf1fc5b3bd61099",
       "en_sha256": "33f595183c965ed504d38a3cbf8d53baad1a4b9b1814fc573c9e9f4e30973699",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=837602].name": {
-      "pl": "Bramble Steed",
+      "pl": "Rumak z Cierni",
       "kr_sha256": "16a995a5718f54eed1739fee8942f9ea4788e87c39cdd524d84fcc706718f5cb",
       "en_sha256": "ac0065e104e689773d0d5556dffb8a4c049192d6984e9cf9d1b743d506cb3d53",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=837603].name": {
-      "pl": "Interlocking Brambles",
+      "pl": "Splecione Ciernie",
       "kr_sha256": "ba4d05c0bb3493430c7a60f4bd39ecccfbba53ffbc2db482cd7a46406e727b33",
       "en_sha256": "91a2cc146602bb972db7af15a4dfe7f2163c0149f817cf67e66458c8fb211efa",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=837803].name": {
-      "pl": "Ailing Heart",
+      "pl": "Zmęczone Serce",
       "kr_sha256": "b57b03bd35b09b0fb0d7065161b62fa11ab30eebd2412e88de7a11185ad22720",
       "en_sha256": "1f6e2cbf0b9dcb8fa128ff671308cf0637882d05227886045c3a73431456e504",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=837804].name": {
-      "pl": "Starved and Withered",
+      "pl": "Wygłodniały i Zwiędnięty",
       "kr_sha256": "a46d41694db4b8ceec20232ec6c494306e13c9f56636dda277aa3a512cced1c4",
       "en_sha256": "91687e22a7038a50ebd385a1daf025ad392cef886f4e3ee687c507de2c996fbc",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=837805].name": {
-      "pl": "Bloodied Hand",
+      "pl": "Zakrwawiona Dłoń",
       "kr_sha256": "952a1b29dba155ef94a3492437f03e583f57ecd905cf04ed519b40e6fc5a3d9d",
       "en_sha256": "0e50eb6e2cc106e9e3e1e53de70ef24c5fa4394bf862cddab0aee94c740251c0",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=837901].name": {
-      "pl": "The Once-loved Ones",
+      "pl": "Ci, Których Niegdyś Kochano",
       "kr_sha256": "e9d4ca6e439d126c6f97e00d75f015ce8c051546c9e65d2615ee3faa64a86a36",
       "en_sha256": "11d7983c9515805c41b7dd9977425c60c46cb69042bb77cb92a3536db66c09fb",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=837902].name": {
-      "pl": "Grimy Iron Stake",
+      "pl": "Oblepiony Żelazny Pal",
       "kr_sha256": "5c17d1fd01975fadb54ebb6fe65e76cc0a986a69c1b4842e104e03fc4fc471ec",
       "en_sha256": "534500ad642190fed48b5b5f3938b942bd3278f883eddb4ec2d0a1c77c4b0f18",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=837903].name": {
-      "pl": "To Remember",
+      "pl": "Pamiętać",
       "kr_sha256": "16716e8cd818fbf0a552c572c3bd02133450a552fc967299abbf2e8a837092ab",
       "en_sha256": "662e87d884fbc041c187d20784ac750853df0455aba36e394a890ed48a744e2c",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=837904].name": {
-      "pl": "To Love",
+      "pl": "Kochać",
       "kr_sha256": "407ef0af95a82d68be5979af3c484e1ff97d7f4307e6adc66272555caee2ab14",
       "en_sha256": "633f3ab2834ec6520793a914e8a9369bea77d0909c76de79bd1d66471c533110",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=837905].name": {
-      "pl": "Please Don't be Sick",
+      "pl": "Oby Nic Cię nie Bolało",
       "kr_sha256": "6391a3d73eac7d0123b632c7474a7c0617b800ef24e5da0afc03cfd7c45f2e7f",
       "en_sha256": "f8ca4a98f4aa88f6c6995554c9bf3b53928c31496bac9e68890ca100f63413e0",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=838001].name": {
-      "pl": "The Enthralling Tales, the Beating Passion",
+      "pl": "Porywające Opowieści, Bijące Serce",
       "kr_sha256": "5b8cb1defd58e36af6ff12cc51fe93d7b4e5e2c5a65df0e4a6382e9311aae1bb",
       "en_sha256": "a1a0f3f061278c6474fbef63334f77f22d9a88102118f352eb1c9d353aebcbbc",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=838002].name": {
-      "pl": "If we can be freed from this excruciating sickness",
+      "pl": "Gdybyśmy tylko mogli uwolnić się od tej męczącej choroby",
       "kr_sha256": "8952404fb9c37fc45bf9b61ec53d0933cea570164a298a32a52e697672812272",
       "en_sha256": "442b397c7a126a3f5cb0a383498b1b1ed888c5c22d56e2cd472f1beeafe52c0d",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=838003].name": {
-      "pl": "Can I go on an adventure, too?",
+      "pl": "Czy ja też mogę przeżyć przygodę?",
       "kr_sha256": "370086cf1595f7c6c0ddfdea3159136c46de0e6b7b590a3479ccd2f775baff42",
       "en_sha256": "50dcfbb901601150994354fc7b6b9c164c7df3ab44e1480b7e593162af659a5c",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=838004].name": {
-      "pl": "Bloodfeast",
+      "pl": "Krwawa Uczta",
       "kr_sha256": "f5700dcc78928782572f472a62c7e0593254d34c4f4fff89ceaf59d0571c5411",
       "en_sha256": "cf9136a9b13a7e14df15e39eae75ce74e860e431241fa8fe1a80bc223afb7591",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=838006].name": {
-      "pl": "In Dreams",
+      "pl": "We Śnie",
       "kr_sha256": "1122e3715c57c20631281208485cf8b9119503a12f3e8ba5aba194a56c9fc308",
       "en_sha256": "1648ccee6a6ef630878e8897e11045f0a404839046e7bcaa6aa41587e7f3b12e",
       "origin": "ai"
@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[id=838007].name": {
-      "pl": "But I have my Father and my Family whom I cannot abandon",
+      "pl": "Ale mam Ojca i Rodzinę, których nie mogę porzucić",
       "kr_sha256": "558cff023baa2f32976332b91260a1b0c508b4d44284baae2ba00e5390957bd6",
       "en_sha256": "219685c02a654bf560c7600e97e0919c6443b4cb14fdf5323ac1bd17d371eb38",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=839001].name": {
-      "pl": "Fix Core HP to 1",
+      "pl": "HP Rdzenia Ustalone na 1",
       "kr_sha256": "9ad63049494050eb4a4473fc67ee287c71535a9189a55cd2687707f02093b63d",
       "en_sha256": "802e1803bc63ac1b4521889a5bbca2a0eceb2617116a81ad358055b4b615615f",
       "origin": "ai"
@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=839002].name": {
-      "pl": "La Manchaland, Abandoned and Festering",
+      "pl": "La Manchaland, Porzucony i Gnijący",
       "kr_sha256": "286f51aa48b38974dd5474d4ed86792e92118b021d97cbe8806861bdb992297a",
       "en_sha256": "9ad2b4b6968a5ea1825f2f01e5f5653c6b5f2377f5efca8b03a5898b44c5c6fb",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=839003].name": {
-      "pl": "The Eternal Cycle of Windmills, Wheels, and Us",
+      "pl": "Wieczny Krąg Wiatraków, Kół i Nas",
       "kr_sha256": "ba32ba8098a16eccdbd97c50e7a7002a4cd4d08f935dc70db4a3cb3169b99a1c",
       "en_sha256": "d18f906143af574f5ede93298a7bb9a724d649729707cd89679cf6c4802140b5",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=839004].name": {
-      "pl": "Here we go... another lap.",
+      "pl": "No to… kolejne okrążenie.",
       "kr_sha256": "c66505604c7327b82d7f8cbaa09a2998c2bcef9628717536c14d2f2f0b39427a",
       "en_sha256": "836050d937aac6d740c29b893fe7652b4f59e87d4894719f314ed906bc8ef545",
       "origin": "ai"
@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=839005].name": {
-      "pl": "Starved and Withered",
+      "pl": "Wygłodniały i Zwiędnięty",
       "kr_sha256": "a46d41694db4b8ceec20232ec6c494306e13c9f56636dda277aa3a512cced1c4",
       "en_sha256": "91687e22a7038a50ebd385a1daf025ad392cef886f4e3ee687c507de2c996fbc",
       "origin": "ai"
@@ -391,7 +391,7 @@
       "origin": "ai"
     },
     "dataList[id=839006].name": {
-      "pl": "The Golden Bough's Forced Arbitration",
+      "pl": "Przymusowy Arbitraż Złotej Gałęzi",
       "kr_sha256": "e66aa0cea110c78393b856b075066047a951087d119de03d67c1cfefebbfde69",
       "en_sha256": "3720e22ee41c67cbf2dc64b9ed0cbc100338b99a03700f6dd8500b02e6316192",
       "origin": "ai"
@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=839401].name": {
-      "pl": "Designated Protection",
+      "pl": "Wyznaczona Ochrona",
       "kr_sha256": "a7e061098ec2429dcc69aa4b1fb825dfdbf00738ff58a8b99a9ec564efc54606",
       "en_sha256": "d205a2a88c0d42b2993b2b585ed7791f219e868ff5c3a757849afbe1fdcee00a",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=840301].name": {
-      "pl": "Shattering, Scattering Hardblood",
+      "pl": "Rozpryskująca się Twarda Krew",
       "kr_sha256": "17ed17078b9735db2b0f6a8f300dee8bff776900b1902f4a17af53aea18f78bd",
       "en_sha256": "563eadb0f06644700cc18a25a7e05717da32f5980eec0d6d61e08c6e20087421",
       "origin": "ai"
@@ -427,7 +427,7 @@
       "origin": "ai"
     },
     "dataList[id=840302].name": {
-      "pl": "This Explosive Insanity!",
+      "pl": "Ten Wybuchowy Obłęd!",
       "kr_sha256": "03fdc7ed17a0d247c60ea9274b66b23688911bff1b2e024975a00fc240fa7f07",
       "en_sha256": "9b01fb1f314ef66257744d38dc52404f36d26125a2dad381231f6705469c9265",
       "origin": "ai"
@@ -439,7 +439,7 @@
       "origin": "ai"
     },
     "dataList[id=841001].name": {
-      "pl": "Returning Bloodlust",
+      "pl": "Powracający Popęd Krwi",
       "kr_sha256": "62e298cb9dcd5630b23ec0435c249af19b4e464fadd64de65795b07ec44a53ce",
       "en_sha256": "a0f9f2b3349b482704ae60cd2424280ac2b37870fcbe2b12e81b0584da77bb68",
       "origin": "ai"
@@ -451,7 +451,7 @@
       "origin": "ai"
     },
     "dataList[id=841002].name": {
-      "pl": "Don Quixote Hardblood Arts",
+      "pl": "Sztuka Twardej Krwi Don Quixote",
       "kr_sha256": "a3fe2eed7533febe5630654e5d7b6434b9c70486c0170d64f5cbbdf274a03a0f",
       "en_sha256": "72b466e0db6b9908f8d2e12be706d32c44615431806e17036917ec86456d98ba",
       "origin": "ai"
@@ -463,7 +463,7 @@
       "origin": "ai"
     },
     "dataList[id=841003].name": {
-      "pl": "An Unfamiliar Banquet",
+      "pl": "Obca Uczta",
       "kr_sha256": "e920de908d4f158ab5ec75241aedd93fb1f509f858f2ebf12fa896162455e498",
       "en_sha256": "f4730f0016f44649e6d263ae417df4e1c5575d677357d390acb6764750cf9d69",
       "origin": "ai"
@@ -475,7 +475,7 @@
       "origin": "ai"
     },
     "dataList[id=841004].name": {
-      "pl": "For the Family...",
+      "pl": "Dla Rodziny…",
       "kr_sha256": "90a94669d5f4710a1d655d7ce6404aef77f8237417dbcb0f30503e2a20b45ad8",
       "en_sha256": "449f6e058aba5d3f6c139cdbf1d45c3803c9dd026585926c2960ddc4f14b96eb",
       "origin": "ai"
@@ -487,7 +487,7 @@
       "origin": "ai"
     },
     "dataList[id=841005].name": {
-      "pl": "Please, try again",
+      "pl": "Spróbuj jeszcze raz",
       "kr_sha256": "79e2a1b962d4bbde6abf7c9d2f2c41e039ddc084fbd3a56b5e2b6420453e9477",
       "en_sha256": "18a59980326b6ed33ba1b6080881cbda6a9d2d81085310aafda7710a00e7a85c",
       "origin": "ai"
@@ -499,7 +499,7 @@
       "origin": "ai"
     },
     "dataList[id=841101].name": {
-      "pl": "Broken Fragment of a Futile, Naive Dream",
+      "pl": "Odłamek Daremnego, Naiwnego Snu",
       "kr_sha256": "3afe7af165a70737b34b613be589e1825f634dc35cd3d0737bc510f79353c543",
       "en_sha256": "b85c424ade392227340d775ac62d123d8ea3dea6f53bba7305492e737607907e",
       "origin": "ai"
@@ -511,7 +511,7 @@
       "origin": "ai"
     },
     "dataList[id=841102].name": {
-      "pl": "A Selfish Wish at the Expense of the Family",
+      "pl": "Samolubne Życzenie Kosztem Rodziny",
       "kr_sha256": "b2bb58234517d05c0013aedead3a904ffbd6f29681750d7d734b8f6e46de5f11",
       "en_sha256": "c1e28de23d1c23fcb95e3340d5ffe0ffe27355c950f7f02ce7c4b25fd1cc52d2",
       "origin": "ai"
@@ -523,7 +523,7 @@
       "origin": "ai"
     },
     "dataList[id=841103].name": {
-      "pl": "I never should've dreamed this irresponsible dream",
+      "pl": "Nigdy nie powinnam była śnić tego nieodpowiedzialnego snu",
       "kr_sha256": "99bc091a8bfb63ace0977cb87591103318bd9bc3a505b76b20050e46e39f1fec",
       "en_sha256": "260693f0e2dd0c6f795a946ab389cc4d6e81b770097733607f7c1af883ab50d1",
       "origin": "ai"
@@ -535,7 +535,7 @@
       "origin": "ai"
     },
     "dataList[id=841104].name": {
-      "pl": "The adventure ends here.",
+      "pl": "Przygoda kończy się tutaj.",
       "kr_sha256": "604c153226beda33855ba5b66b280ef1dcc0a2ad75843338f7fd06521311524b",
       "en_sha256": "7be6b52916089e4db60ea7ddb314b58d570f8655c066f7dfa654f94766e359f3",
       "origin": "ai"
@@ -547,7 +547,7 @@
       "origin": "ai"
     },
     "dataList[id=841201].name": {
-      "pl": "Hardblood Wedge Gaol",
+      "pl": "Klinowe Więzienie z Twardej Krwi",
       "kr_sha256": "d1fe89c19090ab1594dfdf2b88d22caab0f82ac348ea9978c8d9151715ec6ded",
       "en_sha256": "b5cca197272e17ce80bbe60e1a9d028222206b69ac2a9620f845a1163b66109c",
       "origin": "ai"
@@ -559,7 +559,7 @@
       "origin": "ai"
     },
     "dataList[id=841202].name": {
-      "pl": "Shattering, Scattering Hardblood",
+      "pl": "Rozpryskująca się Twarda Krew",
       "kr_sha256": "17ed17078b9735db2b0f6a8f300dee8bff776900b1902f4a17af53aea18f78bd",
       "en_sha256": "563eadb0f06644700cc18a25a7e05717da32f5980eec0d6d61e08c6e20087421",
       "origin": "ai"
@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=841203].name": {
-      "pl": "Internal Blood Crystallization",
+      "pl": "Krystalizacja Krwi od Środka",
       "kr_sha256": "628adfe79d5414272718de000f7717277663941df7db028247c990745efc5ae9",
       "en_sha256": "d48a867a6bbc3b64e21301b3fba195fd4d422c762bab1bfd6d2a639a29eefbba",
       "origin": "ai"
@@ -583,7 +583,7 @@
       "origin": "ai"
     },
     "dataList[id=841204].name": {
-      "pl": "Total Blood Coagulation",
+      "pl": "Całkowite Zakrzepnięcie Krwi",
       "kr_sha256": "924c9f0874c8d9da349b576430b83112ea0af144f92f33f06016f83419d524e0",
       "en_sha256": "1211234158cde5a143e52bc353839e72fcb2b120f68b1a317cc8a0c1457d8f86",
       "origin": "ai"
@@ -595,7 +595,7 @@
       "origin": "ai"
     },
     "dataList[id=841301].name": {
-      "pl": "Memories of the Journeys Past",
+      "pl": "Wspomnienia Minionych Podróży",
       "kr_sha256": "dddf5d229ad70dc60e1b47d350fb919da8dae250ebcd787e990fe2449a741cb4",
       "en_sha256": "1344a59915921002667caf851de44c98b89cb1b2c605545801ba47bbb09d5e71",
       "origin": "ai"
@@ -607,7 +607,7 @@
       "origin": "ai"
     },
     "dataList[id=841302].name": {
-      "pl": "Reminders of Determination",
+      "pl": "Przypomnienie o Determinacji",
       "kr_sha256": "a6067407b0fd8ddf93a7f221209067ce5eb966a19feb4ba9821ca5e0dc71d313",
       "en_sha256": "ca21bb15d74b3f76f7c5e00079e85ae38cd7639c0ae6ff2eb0fd38e9f689a4e4",
       "origin": "ai"

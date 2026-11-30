@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=961801].name": {
-      "pl": "Golden Time",
+      "pl": "Złoty Czas",
       "kr_sha256": "395b4602b213a676728c9a37e44a39747ba23614e4353bec0a6fe379777b18c0",
       "en_sha256": "242f54ec1a96418ad1600ff385153cf43cbd14d0ab31b4f3f849aeac6c33f70c",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=961802].name": {
-      "pl": "Time Reversion Retroaction",
+      "pl": "Reakcja Cofnięcia Czasu",
       "kr_sha256": "28ba094342628d7ac6e1abd3e08aca67586907216c7887806c233a846b13c20f",
       "en_sha256": "cac6e83835dcec8854be5252cd7a02b99ded71ef8c63abfa393092663b2ea09b",
       "origin": "ai"
@@ -487,7 +487,7 @@
       "origin": "ai"
     },
     "dataList[id=962003].name": {
-      "pl": "Leading Lure",
+      "pl": "Wiodąca Przynęta",
       "kr_sha256": "bd14e67dedddccce0a3a18c6f90345862c4f9f88fde29b10d5950c6e15678ee4",
       "en_sha256": "21eec32ac748cc668d82c5da7c335c688e20ca8b142b6b1254f9cd2ed917c954",
       "origin": "ai"
@@ -619,7 +619,7 @@
       "origin": "ai"
     },
     "dataList[id=962201].name": {
-      "pl": "Broken Means",
+      "pl": "Złamane Środki",
       "kr_sha256": "cb05a1aef90fc448c30312189832f98227074646bc2d93f2bd156a6ef9e188af",
       "en_sha256": "3e8b05cbf461d81c02fe086931ea10b6296431432c3803f2c5ecca031371893d",
       "origin": "ai"
@@ -643,7 +643,7 @@
       "origin": "ai"
     },
     "dataList[id=962301].name": {
-      "pl": "Returning Past",
+      "pl": "Powracająca Przeszłość",
       "kr_sha256": "1bab7148a7867b94a160a9b9cfd2fa585d0c15053fda0a15a36eb6c02f192a40",
       "en_sha256": "63db7c9f852bd9403bb39905c3266feb093e25913e119110870fe23020f188c1",
       "origin": "ai"
@@ -655,7 +655,7 @@
       "origin": "ai"
     },
     "dataList[id=962302].name": {
-      "pl": "Misplaced Past",
+      "pl": "Zagubiona Przeszłość",
       "kr_sha256": "26c33cdbda2c30243389df54fe4226dd72a62a32829ae15d2b74a28dcd82fa2a",
       "en_sha256": "9aca948cbd6a7360624a0a031dc82af509d9c479d855e7b9ddd883dc6c0d8c3b",
       "origin": "ai"
@@ -667,7 +667,7 @@
       "origin": "ai"
     },
     "dataList[id=962303].name": {
-      "pl": "Broken Exhaust Port",
+      "pl": "Zepsuty Wylot Spalin",
       "kr_sha256": "29793e8d1bd3cd5bee77a1d82aa19194012c4d1eb04ed04f11070e8d6eeb655a",
       "en_sha256": "0f29f5b3543476a222621e38044f417995941effa94fdf98d9e91ffde7940342",
       "origin": "ai"
@@ -703,7 +703,7 @@
       "origin": "ai"
     },
     "dataList[id=962306].name": {
-      "pl": "Leaking Steam",
+      "pl": "Ulatniająca się Para",
       "kr_sha256": "cdda12966abd6a008d8459fa774ba35ae1757c8849a3269a9670c9f7af27e881",
       "en_sha256": "a2c2055124f562b56ba64c1fe05658b835e61572a1f3a0ec1f79a4da5b87ead6",
       "origin": "ai"
@@ -715,7 +715,7 @@
       "origin": "ai"
     },
     "dataList[id=962307].name": {
-      "pl": "Overlapping Past",
+      "pl": "Nakładająca się Przeszłość",
       "kr_sha256": "d967ab99bca4949744f4b5162980bd073dfe605d30177cf9fe3f2bdb45d8aca6",
       "en_sha256": "ab75b22067d6c8a5f968223d895e7368abfe88642b13a28efe49357859525b6f",
       "origin": "ai"
@@ -727,7 +727,7 @@
       "origin": "ai"
     },
     "dataList[id=962308].name": {
-      "pl": "Metronome",
+      "pl": "Metronom",
       "kr_sha256": "b0e9ccda247047ada33d11b2010810d7ef472469ab451988dbe2595167a58e96",
       "en_sha256": "3634f1227eddd94bde97ddff138a4d7dde0e0774468f81cde68afcab6f9a6c6d",
       "origin": "ai"
@@ -739,7 +739,7 @@
       "origin": "ai"
     },
     "dataList[id=962401].name": {
-      "pl": "Broken Umbrella",
+      "pl": "Złamany Parasol",
       "kr_sha256": "d6bac045009b23b926fe5320813bb1fdef02c3435c192b71d05225d4f34e2884",
       "en_sha256": "d53237529bdd6fe8c0e87117007a0a6f505986a38101dfe54d0f14057605cf88",
       "origin": "ai"
@@ -751,7 +751,7 @@
       "origin": "ai"
     },
     "dataList[id=962402].name": {
-      "pl": "Ragged Umbrella",
+      "pl": "Postrzępiony Parasol",
       "kr_sha256": "afca826ff8816febf634ac8cbed4c56085817a47cb08bdf11897791f1a2f405e",
       "en_sha256": "19df7709f86eda17ce94eafac5cf3b505ce70890b14b2dcb0d8447780e2f6e24",
       "origin": "ai"
@@ -763,7 +763,7 @@
       "origin": "ai"
     },
     "dataList[id=962403].name": {
-      "pl": "Last Struggle",
+      "pl": "Ostatnia Walka",
       "kr_sha256": "2f0bbe9fed0e72c20037ab2fbd2013d3b5571c906b273699f5119219174b7288",
       "en_sha256": "ab9ff22d9dabc95c46337b890b473e4c19a1afc1d72eb1d9f070d696599aefa5",
       "origin": "ai"
@@ -775,7 +775,7 @@
       "origin": "ai"
     },
     "dataList[id=962404].name": {
-      "pl": "Vain Heart",
+      "pl": "Próżne Serce",
       "kr_sha256": "03b4b10a5bebd1ac6ee1f4322e029df413d5cc89057ded5dadd5f8e4660fe112",
       "en_sha256": "fa66c1c527512667fc1257ed448c1c1f2587464232da7a0d49bddb1155b86ec4",
       "origin": "ai"
@@ -811,7 +811,7 @@
       "origin": "ai"
     },
     "dataList[id=962501].name": {
-      "pl": "Old and Abandoned",
+      "pl": "Stary i Porzucony",
       "kr_sha256": "ea8d5ac7f251c1d0f5bd406611f2725f181fa9a57d2ed60891e1da4274979178",
       "en_sha256": "0f2c0b248dea247131aac23f8a2fe2a78171715381fbe6969a7e8525558f5598",
       "origin": "ai"

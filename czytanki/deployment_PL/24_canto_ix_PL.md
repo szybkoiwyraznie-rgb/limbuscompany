@@ -41,7 +41,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 ### Etap 9-3 · Podręcznik
 
@@ -154,7 +154,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 ### Etap 9-5 · Abikyōkan
 
@@ -1168,7 +1168,7 @@ przy ponownym ukryciu Korpusu usuwa wszystkie posiadane bonusy i debuffy
 
 ### Etap 9-9 · Błądzenie
 
-- **Fala 1:** Wayward Passenger ×1 (poz. 57); Hemorrhaging Dimension ×1 (poz. 57) (wsparcie); Poisonous Dimension ×1 (poz. 57) (wsparcie); Tremoring Dimension ×1 (poz. 57) (wsparcie); Electrifying Dimension ×1 (poz. 57) (wsparcie)
+- **Fala 1:** Wayward Passenger ×1 (poz. 57); Krwawiący Wymiar ×1 (poz. 57) (wsparcie); Wymiar Wrzącej Trucizny ×1 (poz. 57) (wsparcie); Nieustannie Wstrząsany Wymiar ×1 (poz. 57) (wsparcie); Wymiar Emitujący Prąd ×1 (poz. 57) (wsparcie)
 
 #### Wayward Passenger
 
@@ -1263,7 +1263,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 - wyłącza Pasyw „Trapped Dimensional Escape”
 - jeżeli żadna z Rąk nie została zniszczona, co kilka tur używa potężnej Umiejętności
 
-#### Hemorrhaging Dimension
+#### Krwawiący Wymiar
 
 *Wystąpienia: ×1 (poz. 57) · też jako wsparcie.*
 
@@ -1309,9 +1309,9 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Pasywki:**
 
-- **Hemorrhaging Dimension** — jeżeli przeszła przez Hemorrhaging Dimension, zadaje +10% obrażeń
+- **Krwawiący Wymiar** — jeżeli przeszła przez Hemorrhaging Dimension, zadaje +10% obrażeń
 
-#### Poisonous Dimension
+#### Wymiar Wrzącej Trucizny
 
 *Wystąpienia: ×1 (poz. 57) · też jako wsparcie.*
 
@@ -1357,9 +1357,9 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Pasywki:**
 
-- **Poisonous Dimension** — jeżeli przeszła przez Poisonous Dimension, Korpus zyskuje +20% Maks. HP
+- **Wymiar Wrzącej Trucizny** — jeżeli przeszła przez Poisonous Dimension, Korpus zyskuje +20% Maks. HP
 
-#### Tremoring Dimension
+#### Nieustannie Wstrząsany Wymiar
 
 *Wystąpienia: ×1 (poz. 57) · też jako wsparcie.*
 
@@ -1405,9 +1405,9 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Pasywki:**
 
-- **Tremoring Dimension** — jeżeli przeszła przez Tremoring Dimension, zyskuje 1 Szybkości
+- **Nieustannie Wstrząsany Wymiar** — jeżeli przeszła przez Tremoring Dimension, zyskuje 1 Szybkości
 
-#### Electrifying Dimension
+#### Wymiar Emitujący Prąd
 
 *Wystąpienia: ×1 (poz. 57) · też jako wsparcie.*
 
@@ -1453,7 +1453,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Pasywki:**
 
-- **Electrifying Dimension** — jeżeli przeszła przez Electrifying Dimension, zyskuje Moc Monety +1
+- **Wymiar Emitujący Prąd** — jeżeli przeszła przez Electrifying Dimension, zyskuje Moc Monety +1
 
 ### Etap 9-10 · Nieufność
 
@@ -1596,9 +1596,9 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Pasywki:**
 
-- **Searching Arm - Partial Deterrence Release** — jeżeli inna Część Ręki została zniszczona, Monety Umiejętności pozostałej Ręki zmieniają się w [Moneta Niezniszczalna]y, a te zyskują Wagę Ataku +1
+- **Szukające Ramię - Częściowe Zwolnienie Tłumienia** — jeżeli inna Część Ręki została zniszczona, Monety Umiejętności pozostałej Ręki zmieniają się w [Moneta Niezniszczalna]y, a te zyskują Wagę Ataku +1
 - przy użyciu Umiejętności objętej tym efektem zyskuje 1 [Przyspieszony Wzrost]
-- **Ebony Queen - Partial Deterrence Release** — jeżeli ta jednostka ma Korzenie, zyskuje 1 [Zuchwałość...!] po otrzymaniu trafienia na Części Owocu
+- **Hebanowa Królowa - Częściowe Zwolnienie Tłumienia** — jeżeli ta jednostka ma Korzenie, zyskuje 1 [Zuchwałość...!] po otrzymaniu trafienia na Części Owocu
 
 przy 4 [Zuchwałość...!] używa potężnej Umiejętności nakładającej silne negatywne efekty
 
@@ -1642,10 +1642,10 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
-- **Bonebound Knot** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Węzeł Przywiązany do Kości** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
 następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy Ataku]
-- **Pink Ribbons** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
+- **Różowe Wstążki** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
 
 #### The Ring Corporist Automanikin - Researcher
 
@@ -1680,7 +1680,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 #### The Ring Corporist Automanikin - Combatant
 
@@ -1715,7 +1715,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 ### Etap 9-15 · Szkarłatna Sztuka
 
@@ -1754,10 +1754,10 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
-- **Bonebound Knot** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Węzeł Przywiązany do Kości** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
 następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy Ataku]
-- **Pink Ribbons** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
+- **Różowe Wstążki** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
 
 #### The Ring Corporist Automanikin - Researcher
 
@@ -1792,7 +1792,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 #### The Ring Corporist Automanikin - Combatant
 
@@ -1827,7 +1827,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 ### Etap 9-17 · Ojcowie-Piastuni
 
@@ -1866,10 +1866,10 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
-- **Bonebound Knot** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Węzeł Przywiązany do Kości** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
 następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy Ataku]
-- **Pink Ribbons** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
+- **Różowe Wstążki** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
 
 #### The Ring Corporist Automanikin - Researcher
 
@@ -1904,7 +1904,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 #### The Ring Corporist Automanikin - Combatant
 
@@ -1939,7 +1939,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 ### Etap 9-18 · Papierosy i Ojciec-Piastun
 
@@ -2031,14 +2031,14 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Training to Inherit the Name of a Star** — koniec Umiejętności ataku: zadaje każdemu celowi obrażenia Cięcia równe (liczba Monet Cięcia trafiających krytycznie x 10) (te obrażenia nie powodują Przełamania)
-- **The Orthodox Blade [整劍]** — Początek walki: zyskuje 50 [Błękitne Ostrze w Blasku Księżyca]
-- **Tranquility [靜念]** — jeżeli ta jednostka ma [Błękitne Ostrze w Blasku Księżyca], obowiązują następujące efekty:
+- **Trening, by Odziedziczyć Imię Gwiazdy** — koniec Umiejętności ataku: zadaje każdemu celowi obrażenia Cięcia równe (liczba Monet Cięcia trafiających krytycznie x 10) (te obrażenia nie powodują Przełamania)
+- **Prawowite Ostrze [整劍]** — Początek walki: zyskuje 50 [Błękitne Ostrze w Blasku Księżyca]
+- **Spokój [靜念]** — jeżeli ta jednostka ma [Błękitne Ostrze w Blasku Księżyca], obowiązują następujące efekty:
 - SP nie spada poniżej 0; jeżeli było niższe niż 0, wraca do 0
 - otrzymywane obrażenia SP są przekształcane w obrażenia Zauły (poza zmianami SP wynikającymi z „bazowych warunków zmiany Poczucia”)
-- **Grace** — podczas Starcia z celami innymi niż Ryōshū Moc Starcia -2
+- **Łaska** — podczas Starcia z celami innymi niż Ryōshū Moc Starcia -2
 otrzymuje o 20% mniej obrażeń od celów innych niż Ryōshū
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### The Ring Apprentice - Albina
@@ -2115,14 +2115,14 @@ otrzymuje o 20% mniej obrażeń od celów innych niż Ryōshū
 
 **Pasywki:**
 
-- **Fascia, My Precious Artwork** — na koniec tury przy 2 [Materiał Biologiczny], w następnej turze [Materiał Biologiczny] wygasają; następnie zyskuje [Dzieło: Fascia]
+- **Fascia, Moje Ukochane Dzieło** — na koniec tury przy 2 [Materiał Biologiczny], w następnej turze [Materiał Biologiczny] wygasają; następnie zyskuje [Dzieło: Fascia]
 
 na Początku tury, jeżeli ta jednostka ma [Dzieło: Fascia], używa w tej turze potężnego ataku
 
 jeżeli przed użyciem potężnego ataku otrzyma trafienie od Umiejętności ataku, zyskuje 1 [Rozkołysana Zbroja]
-- **Corpus Spent as Material** — otrzymuje o 30% mniej obrażeń HP i SP od [Podpalenie], [Rozdarcie] i [Zatonięcie]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Wstrząs]
+- **Ciało Zużyte jako Materiał** — otrzymuje o 30% mniej obrażeń HP i SP od [Podpalenie], [Rozdarcie] i [Zatonięcie]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Wstrząs]
 otrzymuje o 50% mniej obrażeń od [Krwawienie]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ## Pula Canto IX · część 1 (`a1c9p1`) — jednostki bez przypisanego etapu
@@ -2172,7 +2172,7 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 #### The Ring Corporist Automanikin - Roseate Desire Corrosion
 
@@ -2219,10 +2219,10 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
-- **Bonebound Knot** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Węzeł Przywiązany do Kości** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
 następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy Ataku]
-- **Pink Ribbons** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
+- **Różowe Wstążki** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
 
 #### The Ring Corporist Automanikin - Researcher
 
@@ -2257,7 +2257,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 #### The Ring Corporist Automanikin - Combatant
 
@@ -2292,7 +2292,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 #### The Ring Corporist Automanikin - Roseate Desire Corrosion
 
@@ -2327,10 +2327,10 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
-- **Bonebound Knot** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Węzeł Przywiązany do Kości** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
 następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy Ataku]
-- **Pink Ribbons** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
+- **Różowe Wstążki** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
 
 #### Stern Soldato of the Thumb
 
@@ -2374,8 +2374,8 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
 **Pasywki:**
 
-- **Esecuzione della Regola - Preparation Stage** — jeżeli ta jednostka uruchomiła [Wybuch Wstrząsu] w poprzedniej turze, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń] w następnej turze
-- **Esecuzione della Regola - Crush the Lower Jaw** — zadaje +10% obrażeń Przełamanym wrogom
+- **Esecuzione della Regola - Etap Przygotowań** — jeżeli ta jednostka uruchomiła [Wybuch Wstrząsu] w poprzedniej turze, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń] w następnej turze
+- **Esecuzione della Regola - Zmiażdżenie Żuchwy** — zadaje +10% obrażeń Przełamanym wrogom
 jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następnej turze nakłada 2 [Wstrząs] przy trafieniu Umiejętnością po wygranej w Starciu (2 razy na turę)
 - **Regola Infranta** — jeżeli został pokonany co najmniej 1 sojusznik, zyskuje 1 [Wzrost Mocy Starcia] od następnej tury
 
@@ -2421,8 +2421,8 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
 **Pasywki:**
 
-- **Esecuzione della Regola - Preparation Stage** — jeżeli ta jednostka uruchomiła [Wybuch Wstrząsu] w poprzedniej turze, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń] w następnej turze
-- **Esecuzione della Regola - Crush the Lower Jaw** — zadaje +10% obrażeń Przełamanym wrogom
+- **Esecuzione della Regola - Etap Przygotowań** — jeżeli ta jednostka uruchomiła [Wybuch Wstrząsu] w poprzedniej turze, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń] w następnej turze
+- **Esecuzione della Regola - Zmiażdżenie Żuchwy** — zadaje +10% obrażeń Przełamanym wrogom
 jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następnej turze nakłada 2 [Wstrząs] przy trafieniu Umiejętnością po wygranej w Starciu (2 razy na turę)
 - **Regola Infranta** — jeżeli został pokonany co najmniej 1 sojusznik, zyskuje 1 [Wzrost Mocy Starcia] od następnej tury
 
@@ -2485,7 +2485,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 **Pasywki:**
 
 - **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **Little Vengeance** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
+- **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Stern Little Brother of the Middle
@@ -2547,7 +2547,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 **Pasywki:**
 
 - **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **Little Vengeance** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
+- **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 ## Część: Canto IX · część 2 (`a1c9p2`)
@@ -3357,7 +3357,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 
 **Pasywki:**
 
-- **Living Nerves - Partial Deterrence Release** — przy śmierci wszystkie Umiejętności w tej turze zostają anulowane
+- **Żywe Nerwy - Częściowe Zwolnienie Tłumienia** — przy śmierci wszystkie Umiejętności w tej turze zostają anulowane
 zyskuje 10 [Samoładowanie], gdy ten efekt się uruchomi
 
 ### Etap 9-26 · Wstrząsowa Stonoga 2
@@ -3397,10 +3397,10 @@ zyskuje 10 [Samoładowanie], gdy ten efekt się uruchomi
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
-- **Bonebound Knot** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Węzeł Przywiązany do Kości** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
 następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy Ataku]
-- **Pink Ribbons** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
+- **Różowe Wstążki** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
 
 #### The Ring Corporist Automanikin - Researcher
 
@@ -3435,7 +3435,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 #### The Ring Corporist Automanikin - Combatant
 
@@ -3470,7 +3470,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 ### Etap 9-28 · Kontrakt 2
 
@@ -3559,7 +3559,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Stoke the Flames** — gdy Część Skrzydeł zostaje zniszczona, nakłada ostatniemu atakującemu [Drgający Ognik] równy Licznikowi [Ognik], po czym wszystkie [Ognik] tej jednostki wygasają.
+- **Rozdmuchanie Płomieni** — gdy Część Skrzydeł zostaje zniszczona, nakłada ostatniemu atakującemu [Drgający Ognik] równy Licznikowi [Ognik], po czym wszystkie [Ognik] tej jednostki wygasają.
 
 przy użyciu „Ardor Blossom Star” z liczbą [Ognik] równą 0, dodatkowo używa „Stoke the Flames”
 - **Zazębujący się Szkarłatny Płomień** — jeżeli ta jednostka ma [Ognik], przekształca liczbę Umiejętności niebędących Gniewem równą Licznikowi [Ognik] w Umiejętności Gniewu
@@ -3569,7 +3569,7 @@ przy trafieniu nakłada [Podpalenie] równy (liczba Umiejętności Gniewu, któr
 przy trafieniu przywraca HP równe (liczba Umiejętności Gniewu, których Ardor Blossom Moth użyje w tej turze x 2)
 - **Ostatni Ognik** — przy 30% HP lub mniej, zyskuje o 1 więcej [Ognik]
 - **Płonący Ognik** — przekształca liczbę Umiejętności innych Gniewu równą Licznikowi [Ognik] w Umiejętności Gniewu
-- **Flaming Wings - Partial Deterrence Release** — nie otrzymuje obrażeń od [Podpalenie]
+- **Płonące Skrzydła - Częściowe Zwolnienie Tłumienia** — nie otrzymuje obrażeń od [Podpalenie]
 
 na koniec tury przywraca Korpusowi HP równe (Licznik [Podpalenie] jednostki x 5)
 
@@ -3610,10 +3610,10 @@ na koniec tury przywraca Korpusowi HP równe (Licznik [Podpalenie] jednostki x 5
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
-- **Bonebound Knot** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Węzeł Przywiązany do Kości** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
 następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy Ataku]
-- **Pink Ribbons** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
+- **Różowe Wstążki** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
 
 #### The Ring Corporist Automanikin - Researcher
 
@@ -3648,7 +3648,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 #### The Ring Corporist Automanikin - Combatant
 
@@ -3683,7 +3683,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 ### Etap 9-30 · Wola Nakazu
 
@@ -3776,7 +3776,7 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Prescript Delivered on a Device** — Początek walki: zyskuje Tarczę równą 20% Maks. HP (utrzymuje się przez tę walkę)
+- **Nakaz Dostarczony na Urządzenie** — Początek walki: zyskuje Tarczę równą 20% Maks. HP (utrzymuje się przez tę walkę)
 
 na Początku tury:
 - zyskuje [Nakaz] zależnie od Etapu [Odblokowanie] jednostki
@@ -3784,13 +3784,13 @@ na Początku tury:
 
 zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] (maks. 20%)
 - przy 9 [Łaska Nakazu], zamiast tego zadaje +30% obrażeń wszystkim celom
-- **Will of the Prescript** — na koniec tury: **jeżeli w tej turze wykonano [Nakaz]**, przywraca 15 SP i zyskuje (Etap [Odblokowanie] + 1) [Łaska Nakazu] (1 raz na turę)
+- **Wola Nakazu** — na koniec tury: **jeżeli w tej turze wykonano [Nakaz]**, przywraca 15 SP i zyskuje (Etap [Odblokowanie] + 1) [Łaska Nakazu] (1 raz na turę)
 
 na koniec tury: **jeżeli w tej turze nie wykonano [Nakaz]**, zyskuje 1 [Nacisk] i 5 [Karma]
 - jeżeli jednostka nie ma [Odblokowanie], na koniec tury zyskuje 1 [Łaska Nakazu]
 - przy 9 [Łaska Nakazu] nie zyskuje [Karma]
 - jeżeli ta jednostka jest w stanie Effloresced E.G.O::Procuration, zyskiwane [Karma] jest podwójne
-- **Unlock** — na koniec tury, przy 3/6/9 [Łaska Nakazu] albo przy HP równym 90%/75%/60% lub mniej:
+- **Odblokowanie** — na koniec tury, przy 3/6/9 [Łaska Nakazu] albo przy HP równym 90%/75%/60% lub mniej:
 - zyskuje [Odblokowanie - I]/[Odblokowanie - II]/[Odblokowanie - III]
 - przywraca SP do 45
 - **zużywa wszystkie [Nacisk]** i dochodzi do siebie z Przełamania
@@ -3801,10 +3801,10 @@ jeżeli [Odblokowanie] zostało uzyskane dzięki warunkowi HP opisanemu powyżej
 - jeżeli jednostka miała mniej niż 3/6/9 [Łaska Nakazu], zwiększa [Łaska Nakazu] do 3/6/9; za każdy zyskany Licznik [Łaska Nakazu] zyskuje 1 [Spadek Poziomu Obrony] i 2 [Karma] w następnej turze
 
 Min. i Maks. Szybkość +10 w turze użycia potężnego ataku
-- **Effloresced E.G.O::Procuration** — na Początku tury, jeżeli ta jednostka ma [Odblokowanie] i SP równe 25 lub więcej, zużywa 15 SP, by wejść w stan Effloresced E.G.O::Procuration, i dochodzi do siebie z Przełamania
+- **Rozkwitłe E.G.O::Pełnomocnictwo** — na Początku tury, jeżeli ta jednostka ma [Odblokowanie] i SP równe 25 lub więcej, zużywa 15 SP, by wejść w stan Effloresced E.G.O::Procuration, i dochodzi do siebie z Przełamania
 - w tym stanie zyskuje [Wiara Ponad Wątpliwość] i inny zestaw wartości Odporności
 - na Początku tury przy SP równym 0 lub mniej wychodzi ze stanu Effloresced E.G.O::Procuration
-- **Annihilation Form** — gdy Vespa pojawia się na polu bitwy:
+- **Forma Zagłady** — gdy Vespa pojawia się na polu bitwy:
 - jeżeli pojawia się w określonej turze z [Odblokowanie] poniżej Etapu II, zyskuje [Odblokowanie - III], przywraca SP do 45 i dochodzi do siebie z Przełamania
 - zyskuje 1 [Shin (心) - Sora] i Tarczę równą 50% Maks. HP (utrzymuje się przez tę walkę)
 - wyłącza koszt [Nacisk] aktywacji Pasywu „Unlock”
@@ -3813,7 +3813,7 @@ Min. i Maks. Szybkość +10 w turze użycia potężnego ataku
 - od tej pory SP tej jednostki nie spada poniżej 0
 
 przy HP równym 20% lub mniej, [Ekstremalny Nacisk] osiąga maksimum
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ### Etap 9-33 · Jedna Wyraźna Nić
@@ -3906,18 +3906,18 @@ przy HP równym 20% lub mniej, [Ekstremalny Nacisk] osiąga maksimum
 
 **Pasywki:**
 
-- **Superposed Afterimage** — Początek walki: zyskuje [Splot Powideł IV]
+- **Nałożony Powidok** — Początek walki: zyskuje [Splot Powideł IV]
 na Początku pierwszej tury każdego wzorca zyskuje [Dysocjacja] równy (Etap [Splot Powideł] x 400) (1 raz na Etap [Splot Powideł])
 
 na Etapie 3 i 4 [Splot Powideł], **jeżeli jednostka straci wszystkie [Dysocjacja], wzorzec się zmienia, a ona przechodzi w Przełamanie na następną turę**
 
 otrzymuje o 30% mniej obrażeń HP i SP od [Podpalenie], [Krwawienie], [Rozdarcie] i [Zatonięcie]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Wstrząs]
-- **Unsheathing Dihui Star's Blade** — używa potężnego wzorca ataku co 4 tury
+- **Dobycie Ostrza Gwiazdy Dihui** — używa potężnego wzorca ataku co 4 tury
 - przy 50+ [Ostrze Gwiazdy Dihui] powyższy wzorzec zostaje wzmocniony
-- **'I Shall Give You Some Quarter'** — Umiejętności tej jednostki zadają o 50% mniej końcowych obrażeń celom, które użyły Umiejętności obrony
+- **„Dam Ci Fory”** — Umiejętności tej jednostki zadają o 50% mniej końcowych obrażeń celom, które użyły Umiejętności obrony
 
 na koniec tury co 4 tury w tej walce zyskuje 2 [Wrażliwość] i 2 [Wzrost Obrażeń] (kumuluje się; maks. 2 razy na walkę)
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 30.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 30.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ## Pula Canto IX · część 2 (`a1c9p2`) — jednostki bez przypisanego etapu
@@ -3994,8 +3994,8 @@ na koniec tury co 4 tury w tej walce zyskuje 2 [Wrażliwość] i 2 [Wzrost Obra�
 
 **Pasywki:**
 
-- **Bramble Steed** — zyskuje Szybkość równą liczbie utworzonych na polu jednostek „Barbed Lasso”
-- **Interlocking Brambles** — przy 40% HP lub mniej przybiera nowy wzorzec
+- **Rumak z Cierni** — zyskuje Szybkość równą liczbie utworzonych na polu jednostek „Barbed Lasso”
+- **Splecione Ciernie** — przy 40% HP lub mniej przybiera nowy wzorzec
 co turę nakłada [Rozdarcie] każdemu wrogowi w wysokości jego Szybkości
 nakłada 2 [Kolczaste Lasso]
 z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Poziomu Obrony] (maks. 12)
@@ -4311,7 +4311,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 - wyłącza Pasyw „Trapped Dimensional Escape”
 - jeżeli żadna z Rąk nie została zniszczona, co kilka tur używa potężnej Umiejętności
 
-#### Hemorrhaging Dimension
+#### Krwawiący Wymiar
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4358,9 +4358,9 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Pasywki:**
 
-- **Hemorrhaging Dimension** — jeżeli przeszła przez Hemorrhaging Dimension, zadaje +10% obrażeń
+- **Krwawiący Wymiar** — jeżeli przeszła przez Hemorrhaging Dimension, zadaje +10% obrażeń
 
-#### Poisonous Dimension
+#### Wymiar Wrzącej Trucizny
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4407,9 +4407,9 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Pasywki:**
 
-- **Poisonous Dimension** — jeżeli przeszła przez Poisonous Dimension, Korpus zyskuje +20% Maks. HP
+- **Wymiar Wrzącej Trucizny** — jeżeli przeszła przez Poisonous Dimension, Korpus zyskuje +20% Maks. HP
 
-#### Tremoring Dimension
+#### Nieustannie Wstrząsany Wymiar
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4456,9 +4456,9 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Pasywki:**
 
-- **Tremoring Dimension** — jeżeli przeszła przez Tremoring Dimension, zyskuje 1 Szybkości
+- **Nieustannie Wstrząsany Wymiar** — jeżeli przeszła przez Tremoring Dimension, zyskuje 1 Szybkości
 
-#### Electrifying Dimension
+#### Wymiar Emitujący Prąd
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4505,7 +4505,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Pasywki:**
 
-- **Electrifying Dimension** — jeżeli przeszła przez Electrifying Dimension, zyskuje Moc Monety +1
+- **Wymiar Emitujący Prąd** — jeżeli przeszła przez Electrifying Dimension, zyskuje Moc Monety +1
 
 #### Ardor Blossom Moth
 
@@ -4592,7 +4592,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Pasywki:**
 
-- **Stoke the Flames** — gdy Część Skrzydeł zostaje zniszczona, nakłada ostatniemu atakującemu [Drgający Ognik] równy Licznikowi [Ognik], po czym wszystkie [Ognik] tej jednostki wygasają.
+- **Rozdmuchanie Płomieni** — gdy Część Skrzydeł zostaje zniszczona, nakłada ostatniemu atakującemu [Drgający Ognik] równy Licznikowi [Ognik], po czym wszystkie [Ognik] tej jednostki wygasają.
 
 przy użyciu „Ardor Blossom Star” z liczbą [Ognik] równą 0, dodatkowo używa „Stoke the Flames”
 - **Zazębujący się Szkarłatny Płomień** — jeżeli ta jednostka ma [Ognik], przekształca liczbę Umiejętności niebędących Gniewem równą Licznikowi [Ognik] w Umiejętności Gniewu
@@ -4744,9 +4744,9 @@ przy trafieniu przywraca HP równe (liczba Umiejętności Gniewu, których Ardor
 
 **Pasywki:**
 
-- **Searching Arm - Partial Deterrence Release** — jeżeli inna Część Ręki została zniszczona, Monety Umiejętności pozostałej Ręki zmieniają się w [Moneta Niezniszczalna]y, a te zyskują Wagę Ataku +1
+- **Szukające Ramię - Częściowe Zwolnienie Tłumienia** — jeżeli inna Część Ręki została zniszczona, Monety Umiejętności pozostałej Ręki zmieniają się w [Moneta Niezniszczalna]y, a te zyskują Wagę Ataku +1
 - przy użyciu Umiejętności objętej tym efektem zyskuje 1 [Przyspieszony Wzrost]
-- **Ebony Queen - Partial Deterrence Release** — jeżeli ta jednostka ma Korzenie, zyskuje 1 [Zuchwałość...!] po otrzymaniu trafienia na Części Owocu
+- **Hebanowa Królowa - Częściowe Zwolnienie Tłumienia** — jeżeli ta jednostka ma Korzenie, zyskuje 1 [Zuchwałość...!] po otrzymaniu trafienia na Części Owocu
 
 przy 4 [Zuchwałość...!] używa potężnej Umiejętności nakładającej silne negatywne efekty
 
@@ -4874,7 +4874,7 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 #### The Ring Corporist Automanikin - Combatant
 
@@ -4921,7 +4921,7 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 **Pasywki:**
 
-- **The Ring Nursefather's Artwork** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 #### The Ring Apprentice - Albina
 
@@ -4997,14 +4997,14 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 **Pasywki:**
 
-- **Fascia, My Precious Artwork** — na koniec tury przy 2 [Materiał Biologiczny], w następnej turze [Materiał Biologiczny] wygasają; następnie zyskuje [Dzieło: Fascia]
+- **Fascia, Moje Ukochane Dzieło** — na koniec tury przy 2 [Materiał Biologiczny], w następnej turze [Materiał Biologiczny] wygasają; następnie zyskuje [Dzieło: Fascia]
 
 na Początku tury, jeżeli ta jednostka ma [Dzieło: Fascia], używa w tej turze potężnego ataku
 
 jeżeli przed użyciem potężnego ataku otrzyma trafienie od Umiejętności ataku, zyskuje 1 [Rozkołysana Zbroja]
-- **Corpus Spent as Material** — otrzymuje o 30% mniej obrażeń HP i SP od [Podpalenie], [Rozdarcie] i [Zatonięcie]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Wstrząs]
+- **Ciało Zużyte jako Materiał** — otrzymuje o 30% mniej obrażeń HP i SP od [Podpalenie], [Rozdarcie] i [Zatonięcie]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Wstrząs]
 otrzymuje o 50% mniej obrażeń od [Krwawienie]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Corpus Theater
@@ -5040,12 +5040,12 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 **Pasywki:**
 
-- **Ingredient Harvest** — jeżeli Corpus Theater zostanie zniszczone przez The Ring Nursefather, powiązana jednostka staje się niedostępna w tej walce
-- **Escape from the Art** — jeżeli Corpus Theater zostanie zniszczone przez jednostkę inną niż The Ring Nursefather, uruchamiają się następujące efekty:
+- **Zbiór Składników** — jeżeli Corpus Theater zostanie zniszczone przez The Ring Nursefather, powiązana jednostka staje się niedostępna w tej walce
+- **Ucieczka przed Sztuką** — jeżeli Corpus Theater zostanie zniszczone przez jednostkę inną niż The Ring Nursefather, uruchamiają się następujące efekty:
 - powiązana jednostka wraca do walki w następnej turze; jeżeli ma mniej niż 10 SP, przywraca SP do 10
 - The Ring Nursefather i The Ring Apprentice tracą 10 SP
 - zyskuje po 2 zasobów E.G.O każdej Afinności
-- **Flammable Material** — otrzymuje 2x obrażeń od [Podpalenie]
+- **Materiał Łatwopalny** — otrzymuje 2x obrażeń od [Podpalenie]
 - **Więzy** — nakłada następujące efekty na jednostkę powiązaną z Corpus Theater:
 - przechodzi w stan „unieruchomienia”
 - bonusy, HP i SP tej jednostki nie mogą się zmieniać
@@ -5124,20 +5124,20 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 **Pasywki:**
 
-- **Fascia, My Precious Artwork** — na koniec tury przy 2 [Materiał Biologiczny], w następnej turze usuwa [Materiał Biologiczny] i zyskuje [Dzieło: Fascia]
+- **Fascia, Moje Ukochane Dzieło** — na koniec tury przy 2 [Materiał Biologiczny], w następnej turze usuwa [Materiał Biologiczny] i zyskuje [Dzieło: Fascia]
 
 na Początku tury, jeżeli ta jednostka ma [Dzieło: Fascia], używa w tej turze potężnego ataku
 
 **przy otrzymaniu trafienia od Umiejętności ataku przed użyciem potężnego ataku, zyskuje 1 [Osłabienie Monet Plus] i 1 [Spadek Mocy]** (1 raz na Umiejętność; maks. 3 razy na turę)
-- **Visitors Must Respect the Rules of the Gallery** — jeżeli ta jednostka ma [Obrona Wsparcia], **na początku Starcia traci 1 [Obrona Wsparcia]** (1 raz na Umiejętność)
-- **Corporism** — przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, przywraca 4 SP
+- **Zwiedzający Muszą Przestrzegać Zasad Galerii** — jeżeli ta jednostka ma [Obrona Wsparcia], **na początku Starcia traci 1 [Obrona Wsparcia]** (1 raz na Umiejętność)
+- **Szkoła Korporyzmu** — przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, przywraca 4 SP
 - jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **The Pulse and Beat of Corpus-turned-Ingredient** — otrzymuje o 30% mniej obrażeń HP i SP od [Podpalenie], [Rozdarcie] i [Zatonięcie]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Wstrząs]
+- **Puls i Bicie Ciała Zamienionego w Składnik** — otrzymuje o 30% mniej obrażeń HP i SP od [Podpalenie], [Rozdarcie] i [Zatonięcie]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Wstrząs]
 otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 [Podpalenie] jednostki (maks. 15)
-- **With this Artwork, I will Prove Myself before the Maestro** — jeżeli przy pojawieniu się The Ring Nursefather jednostka ma mniej niż 20 SP, przywraca SP do 20
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Tym Dziełem Udowodnię Swoją Wartość przed Maestro** — jeżeli przy pojawieniu się The Ring Nursefather jednostka ma mniej niż 20 SP, przywraca SP do 20
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### The Ring Nursefather - Callisto
@@ -5222,31 +5222,31 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 
 **Pasywki:**
 
-- **Magnum Opus: Tibia** — na koniec tury przy 206 [Materiał Biologiczny (Kość)] i 5 [Materiał Biologiczny (Krew)] zmniejsza Licznik każdego z tych efektów o odpowiednią wartość i zyskuje 1 [Dzieło: Tibia]
+- **Magnum Opus: Kość Piszczelowa** — na koniec tury przy 206 [Materiał Biologiczny (Kość)] i 5 [Materiał Biologiczny (Krew)] zmniejsza Licznik każdego z tych efektów o odpowiednią wartość i zyskuje 1 [Dzieło: Tibia]
 
 na Początku tury, jeżeli ta jednostka ma [Dzieło: Tibia], używa w tej turze potężnego ataku
 
 **przy otrzymaniu trafienia od Umiejętności ataku przed użyciem potężnego ataku, zyskuje 1 [Osłabienie Monet Plus] i 1 [Spadek Mocy]** (1 raz na Umiejętność; maks. 3 razy na turę)
-- **Allow Me to Briefly Enjoy My Pupil's Exhibition** — jeżeli ta jednostka ma [Obrona Wsparcia], **na początku Starcia traci 1 [Obrona Wsparcia]** (1 raz na Umiejętność)
-- **The Aesthetics of Harvesting and Trimming the Ingredient On-site** — po zakończeniu Umiejętności, jeżeli jednostka zadała obrażenia Umiejętnością, zyskuje 30 [Materiał Biologiczny (Kość)] i 1 [Materiał Biologiczny (Krew)] za każdego trafionego celu
-- **Please, Do Stop Running and Be Seated** — na koniec tury nakłada [Rana Tracąca Materiał] w następnej turze Grzesznikowi i jednostce wsparcia z najwyższą Szybkością
-- **Corpus-centric Art** — przy pojawieniu się przywraca 30 SP
+- **Pozwólcie, że Chwilę Podziwiam Wystawę Mojej Uczennicy** — jeżeli ta jednostka ma [Obrona Wsparcia], **na początku Starcia traci 1 [Obrona Wsparcia]** (1 raz na Umiejętność)
+- **Estetyka Pozyskiwania i Obróbki Składnika na Miejscu** — po zakończeniu Umiejętności, jeżeli jednostka zadała obrażenia Umiejętnością, zyskuje 30 [Materiał Biologiczny (Kość)] i 1 [Materiał Biologiczny (Krew)] za każdego trafionego celu
+- **Prosimy, Przestańcie Biegać i Zasiądźcie na Fotelach** — na koniec tury nakłada [Rana Tracąca Materiał] w następnej turze Grzesznikowi i jednostce wsparcia z najwyższą Szybkością
+- **Sztuka Skoncentrowana na Ciele** — przy pojawieniu się przywraca 30 SP
 
 przy trafieniu Umiejętnością ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Ataku przywraca 4 SP
 - jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [Wzrost Mocy] w następnej turze (1 raz na turę)
-- **All of My Corpus has been Given to Tibia** — otrzymuje o 30% mniej obrażeń HP i SP od [Podpalenie], [Rozdarcie] i [Zatonięcie]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Wstrząs]
+- **Całe Moje Ciało Oddałem Tibii** — otrzymuje o 30% mniej obrażeń HP i SP od [Podpalenie], [Rozdarcie] i [Zatonięcie]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Wstrząs]
 otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 na Początku tury, jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania. następnie zyskuje 2 [Wrażliwość na Gniew] i do następnej tury nie może użyć „Installation Art no. 3: Improvised Ribcage” (1 raz na walkę)
 
 na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 [Podpalenie] jednostki (maks. 15)
-- **Artwork Pleasing to the Senses** — gdy [Dzieło: Tibia] wygasają, wymienione niżej jednostki przywracają 30 SP i zyskują 2 [Wzrost Poziomu Ataku] i 2 [Wzrost Poziomu Obrony] w następnej turze:
+- **Dzieło Miłe dla Zmysłów** — gdy [Dzieło: Tibia] wygasają, wymienione niżej jednostki przywracają 30 SP i zyskują 2 [Wzrost Poziomu Ataku] i 2 [Wzrost Poziomu Obrony] w następnej turze:
 - The Ring Nursefather - Callisto
 - The Ring Apprentice - Albina
 - Corpus Theater
-- **Transcend the Corpus** — przy HP niższym niż 50% dochodzi do siebie z Przełamania i kończy tę turę
+- **Przekroczenie Ciała** — przy HP niższym niż 50% dochodzi do siebie z Przełamania i kończy tę turę
 - po uruchomieniu tego efektu wyposaża „Closing Time - Installation Art no. 1: Your Flesh and Bones as the Gallery's Seats” na ostatnim slocie Umiejętności tej jednostki na początku następnej tury
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ### Etap 9-38 · Środkowy
@@ -5359,12 +5359,12 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 
 **Pasywki:**
 
-- **My Daughter's Education** — po wygranej w Starciu zyskuje 1 [Dobrze się Przyjrzyj, Córeczko!]
+- **Edukacja Mojej Córki** — po wygranej w Starciu zyskuje 1 [Dobrze się Przyjrzyj, Córeczko!]
 
 przy trafieniu Umiejętnością zyskuje 1 [Dobrze się Przyjrzyj, Córeczko!] (1 raz na Umiejętność; ten efekt nie uruchamia się dla Rozbitych Monet)
 
 po wygranej w Starciu pierwszą używaną w turze Umiejętnością zyskuje dodatkowe 1 [Dobrze się Przyjrzyj, Córeczko!], a ta Umiejętność zyskuje Moc Monety +1
-- **Resentment** — przy otrzymaniu trafień 2 Umiejętnościami zyskuje 1 [Środkowy - Uraza] i traci 1 [Dobrze się Przyjrzyj, Córeczko!] (liczba otrzymanych trafień jest zawsze śledzona)
+- **Uraza** — przy otrzymaniu trafień 2 Umiejętnościami zyskuje 1 [Środkowy - Uraza] i traci 1 [Dobrze się Przyjrzyj, Córeczko!] (liczba otrzymanych trafień jest zawsze śledzona)
 
 przy Maks. Liczniku [Środkowy - Uraza] używa potężnego ataku
 
@@ -5372,10 +5372,10 @@ na koniec tury przy HP niższym niż 80% / 60% / 40% zyskuje [Środkowy - Uraza]
 - **Księga zemsty** — Początek walki: nakłada [Księga zemsty] wszystkim Grzesznikom i jednostkom LCD
 
 jeżeli w tej turze trafiono więcej niż 3 Umiejętnościami, zyskuje 1 [Środkowy - Tatuaż Zemsty [Wielki Brat]] w następnej turze za każdą nadwyżkową Umiejętność, która trafiła
-- **Vengeance Tattoos [Great Brother]** — otrzymuje o 30% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs] i [Rozdarcie] (zaokrąglając w dół)
+- **Tatuaż urazy [Wielki Brat]** — otrzymuje o 30% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs] i [Rozdarcie] (zaokrąglając w dół)
 otrzymuje o 50% mniej wzrostu Próg Przełamania (zaokrąglając w dół)
 - **???** — ???
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### The Middle Apprentice - Kira
@@ -5448,23 +5448,23 @@ otrzymuje o 50% mniej wzrostu Próg Przełamania (zaokrąglając w dół)
 
 **Pasywki:**
 
-- **Praise is the Wind in Her Sail** — po wygranej w Starciu zyskuje 1 [Dostałam Pochwałę!]
+- **Pochwała Dodaje Jej Skrzydeł** — po wygranej w Starciu zyskuje 1 [Dostałam Pochwałę!]
 
 przy trafieniu Umiejętnością zyskuje 1 [Dostałam Pochwałę!] (1 raz na Umiejętność; ten efekt nie uruchamia się dla Rozbitych Monet)
 
 po wygranej w Starciu pierwszą używaną w turze Umiejętnością zyskuje dodatkowe 1 [Dostałam Pochwałę!], a ta Umiejętność zyskuje Moc Monety +1
-- **I'm pretty sure the Middle never forgets** — przy otrzymaniu trafień 2 Umiejętnościami zyskuje 1 [Środkowy - Uraza] i traci 1 [Dostałam Pochwałę!] (liczba otrzymanych trafień jest zawsze śledzona)
+- **Środkowy Palec nigdy nie zapomina, jestem pewien** — przy otrzymaniu trafień 2 Umiejętnościami zyskuje 1 [Środkowy - Uraza] i traci 1 [Dostałam Pochwałę!] (liczba otrzymanych trafień jest zawsze śledzona)
 
 przy Maks. Liczniku [Środkowy - Uraza] używa potężnego ataku
 
 na koniec tury przy HP niższym niż 80% / 60% / 40% zyskuje [Środkowy - Uraza] do Maksimum
-- **The Middle Styled Tattoos** — jeżeli w tej turze trafiono więcej niż 2 Umiejętnościami, zyskuje 1 [Wzmocnione Tatuaże Stylu Środkowego] w następnej turze za każdą nadwyżkową trafioną Umiejętność
-- **Am I doing this right, Papa?!** — rozpoczyna walkę z [Ostrza Termiczne - OFF]
+- **Tatuaże w Stylu Środkowego Palca** — jeżeli w tej turze trafiono więcej niż 2 Umiejętnościami, zyskuje 1 [Wzmocnione Tatuaże Stylu Środkowego] w następnej turze za każdą nadwyżkową trafioną Umiejętność
+- **Dobrze to robię, Tatusiu?!** — rozpoczyna walkę z [Ostrza Termiczne - OFF]
 
 na Początku tury, przy 3+ [Dostałam Pochwałę!], na czas tej tury zyskuje [Ostrza Termiczne - ON], a Umiejętności nakładające [Krwawienie] nakładają dodatkowo [Podpalenie]
 
 na koniec tury, przy mniej niż 3 [Dostałam Pochwałę!], [Ostrza Termiczne - ON] jednostki zmienia się w [Ostrza Termiczne - OFF]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ### Etap 9-41 · Araya
@@ -5566,22 +5566,22 @@ na koniec tury, przy mniej niż 3 [Dostałam Pochwałę!], [Ostrza Termiczne - O
 **Pasywki:**
 
 - **132218** — (미사용 패시브)
-- **Superposed Afterimage** — Początek walki: zyskuje [Splot Powideł IV]
+- **Nałożony Powidok** — Początek walki: zyskuje [Splot Powideł IV]
 na Początku pierwszej tury każdego wzorca zyskuje [Dysocjacja] równy (Etap [Splot Powideł] x 400) (1 raz na Etap [Splot Powideł])
 
 na Etapie 3 i 4 [Splot Powideł], **jeżeli jednostka straci wszystkie [Dysocjacja], wzorzec się zmienia, a ona przechodzi w Przełamanie na następną turę**
 
 otrzymuje o 30% mniej obrażeń HP i SP od [Podpalenie], [Krwawienie], [Rozdarcie] i [Zatonięcie]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Wstrząs]
-- **Afterimage of the Future** — co kilka tur używa Umiejętności „Destinated Opponent”
+- **Powidok Przyszłości** — co kilka tur używa Umiejętności „Destinated Opponent”
 **tylko cel wskazany atakiem może stoczyć Starcie z tym slocie Umiejętności**
 
 jeżeli Umiejętność „Destinated Opponent” tej jednostki przegra Starcie, otrzymuje 36~60 stałych obrażeń
 
 na koniec walki: **jeżeli wszystkie Umiejętności „Destinated Opponent” użyte przez tę jednostkę w tej turze przegrały Starcie**, zyskuje 1 [Wrażliwość] w następnej turze
-- **'I Shall Give You Some Quarter'** — Umiejętności tej jednostki zadają o 50% mniej końcowych obrażeń celom, które użyły Umiejętności obrony
+- **„Dam Ci Fory”** — Umiejętności tej jednostki zadają o 50% mniej końcowych obrażeń celom, które użyły Umiejętności obrony
 
 na koniec tury co 4 tury w tej walce zyskuje 2 [Wrażliwość] i 2 [Wzrost Obrażeń] (kumuluje się; maks. 2 razy na walkę)
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 30.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 30.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ### Etap 9-42 · Bilet
@@ -5792,20 +5792,20 @@ Nie może zyskać Mang przy użyciu umiejętności
 
 **Pasywki:**
 
-- **Fascia, My Precious Artwork** — na koniec tury przy 2 [Materiał Biologiczny], w następnej turze usuwa [Materiał Biologiczny] i zyskuje [Dzieło: Fascia]
+- **Fascia, Moje Ukochane Dzieło** — na koniec tury przy 2 [Materiał Biologiczny], w następnej turze usuwa [Materiał Biologiczny] i zyskuje [Dzieło: Fascia]
 
 na Początku tury, jeżeli ta jednostka ma [Dzieło: Fascia], używa w tej turze potężnego ataku
 
 **przy otrzymaniu trafienia od Umiejętności ataku przed użyciem potężnego ataku, zyskuje 1 [Osłabienie Monet Plus] i 1 [Spadek Mocy]** (1 raz na Umiejętność; maks. 3 razy na turę)
-- **Visitors Must Respect the Rules of the Gallery** — jeżeli ta jednostka ma [Obrona Wsparcia], **na początku Starcia traci 1 [Obrona Wsparcia]** (1 raz na Umiejętność)
-- **The Pulse and Beat of Corpus-turned-Ingredient** — otrzymuje o 30% mniej obrażeń HP i SP od [Podpalenie], [Rozdarcie] i [Zatonięcie]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Wstrząs]
+- **Zwiedzający Muszą Przestrzegać Zasad Galerii** — jeżeli ta jednostka ma [Obrona Wsparcia], **na początku Starcia traci 1 [Obrona Wsparcia]** (1 raz na Umiejętność)
+- **Puls i Bicie Ciała Zamienionego w Składnik** — otrzymuje o 30% mniej obrażeń HP i SP od [Podpalenie], [Rozdarcie] i [Zatonięcie]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Wstrząs]
 otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 [Podpalenie] jednostki (maks. 15)
-- **Corporism** — przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, przywraca 4 SP
+- **Szkoła Korporyzmu** — przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, przywraca 4 SP
 - jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Ingredient Selection** — ta jednostka priorytet: atakowanie Grzesznika i jednostki wsparcia o najniższym poziomie
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wybór Składnika** — ta jednostka priorytet: atakowanie Grzesznika i jednostki wsparcia o najniższym poziomie
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### The Ring Nursefather - Callisto
@@ -5878,28 +5878,28 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 
 **Pasywki:**
 
-- **Magnum Opus: Tibia** — na koniec tury przy 206 [Materiał Biologiczny (Kość)] i 5 [Materiał Biologiczny (Krew)] zmniejsza Licznik każdego z tych efektów o odpowiednią wartość i zyskuje 1 [Dzieło: Tibia]
+- **Magnum Opus: Kość Piszczelowa** — na koniec tury przy 206 [Materiał Biologiczny (Kość)] i 5 [Materiał Biologiczny (Krew)] zmniejsza Licznik każdego z tych efektów o odpowiednią wartość i zyskuje 1 [Dzieło: Tibia]
 
 na Początku tury, jeżeli ta jednostka ma [Dzieło: Tibia], używa w tej turze potężnego ataku
 
 **przy otrzymaniu trafienia od Umiejętności ataku przed użyciem potężnego ataku, zyskuje 1 [Osłabienie Monet Plus] i 1 [Spadek Mocy]** (1 raz na Umiejętność; maks. 3 razy na turę)
-- **Allow Me to Briefly Enjoy My Pupil's Exhibition** — jeżeli ta jednostka ma [Obrona Wsparcia], **na początku Starcia traci 1 [Obrona Wsparcia]** (1 raz na Umiejętność)
-- **The Aesthetics of Harvesting and Trimming the Ingredient On-site** — po zakończeniu Umiejętności, jeżeli jednostka zadała obrażenia Umiejętnością, zyskuje 30 [Materiał Biologiczny (Kość)] i 1 [Materiał Biologiczny (Krew)] za każdego trafionego celu
-- **Please, Do Stop Running and Be Seated** — na koniec tury nakłada [Rana Tracąca Materiał] w następnej turze Grzesznikowi i jednostce wsparcia z najwyższą Szybkością
-- **All of My Corpus has been Given to Tibia** — otrzymuje o 30% mniej obrażeń HP i SP od [Podpalenie], [Rozdarcie] i [Zatonięcie]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Wstrząs]
+- **Pozwólcie, że Chwilę Podziwiam Wystawę Mojej Uczennicy** — jeżeli ta jednostka ma [Obrona Wsparcia], **na początku Starcia traci 1 [Obrona Wsparcia]** (1 raz na Umiejętność)
+- **Estetyka Pozyskiwania i Obróbki Składnika na Miejscu** — po zakończeniu Umiejętności, jeżeli jednostka zadała obrażenia Umiejętnością, zyskuje 30 [Materiał Biologiczny (Kość)] i 1 [Materiał Biologiczny (Krew)] za każdego trafionego celu
+- **Prosimy, Przestańcie Biegać i Zasiądźcie na Fotelach** — na koniec tury nakłada [Rana Tracąca Materiał] w następnej turze Grzesznikowi i jednostce wsparcia z najwyższą Szybkością
+- **Całe Moje Ciało Oddałem Tibii** — otrzymuje o 30% mniej obrażeń HP i SP od [Podpalenie], [Rozdarcie] i [Zatonięcie]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Wstrząs]
 otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 na Początku tury, jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania. następnie zyskuje 2 [Wrażliwość na Gniew] (1 raz na walkę)
 
 na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 [Podpalenie] jednostki (maks. 15)
-- **Corporism** — przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Ataku przywraca 4 SP
+- **Szkoła Korporyzmu** — przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Ataku przywraca 4 SP
 - jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [Wzrost Mocy] w następnej turze (1 raz na turę)
-- **Artwork Pleasing to the Senses** — gdy [Dzieło: Tibia] wygasają, wymienione niżej jednostki przywracają 30 SP i zyskują 2 [Wzrost Poziomu Ataku] i 2 [Wzrost Poziomu Obrony] w następnej turze:
+- **Dzieło Miłe dla Zmysłów** — gdy [Dzieło: Tibia] wygasają, wymienione niżej jednostki przywracają 30 SP i zyskują 2 [Wzrost Poziomu Ataku] i 2 [Wzrost Poziomu Obrony] w następnej turze:
 - The Ring Nursefather - Callisto
 - The Ring Apprentice - Albina
 - Corpus Theater
-- **Healthy Corpus Leads to Healthy Ingredient** — ta jednostka zadaje +150% obrażeń Grzesznikowi i jednostce wsparcia o najwyższym poziomie i priorytet: atakowanie ich
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Zdrowe Ciało to Zdrowy Składnik** — ta jednostka zadaje +150% obrażeń Grzesznikowi i jednostce wsparcia o najwyższym poziomie i priorytet: atakowanie ich
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Corpus Theater
@@ -5935,12 +5935,12 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 
 **Pasywki:**
 
-- **Ingredient Harvest** — jeżeli Corpus Theater zostanie zniszczone przez The Ring Nursefather, powiązana jednostka staje się niedostępna w tej walce
-- **Escape from the Art** — jeżeli Corpus Theater zostanie zniszczone przez jednostkę inną niż The Ring Nursefather, uruchamiają się następujące efekty:
+- **Zbiór Składników** — jeżeli Corpus Theater zostanie zniszczone przez The Ring Nursefather, powiązana jednostka staje się niedostępna w tej walce
+- **Ucieczka przed Sztuką** — jeżeli Corpus Theater zostanie zniszczone przez jednostkę inną niż The Ring Nursefather, uruchamiają się następujące efekty:
 - powiązana jednostka wraca do walki w następnej turze; jeżeli ma mniej niż 10 SP, przywraca SP do 10
 - The Ring Nursefather i The Ring Apprentice tracą 10 SP
 - zyskuje po 2 zasobów E.G.O każdej Afinności
-- **Flammable Material** — otrzymuje 2x obrażeń od [Podpalenie]
+- **Materiał Łatwopalny** — otrzymuje 2x obrażeń od [Podpalenie]
 - **Więzy** — nakłada następujące efekty na jednostkę powiązaną z Corpus Theater:
 - przechodzi w stan „unieruchomienia”
 - bonusy, HP i SP tej jednostki nie mogą się zmieniać
@@ -6066,25 +6066,25 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 
 **Pasywki:**
 
-- **Vengeance Tattoos [Great Brother]** — otrzymuje o 30% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs] i [Rozdarcie] (zaokrąglając w dół)
+- **Tatuaż urazy [Wielki Brat]** — otrzymuje o 30% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs] i [Rozdarcie] (zaokrąglając w dół)
 otrzymuje o 50% mniej wzrostu Próg Przełamania (zaokrąglając w dół)
 - **Księga zemsty** — Początek walki: nakłada [Księga zemsty] wszystkim Grzesznikom i jednostkom LCD
 
 jeżeli w tej turze trafiono więcej niż 3 Umiejętnościami, zyskuje 1 [Środkowy - Tatuaż Zemsty [Wielki Brat]] w następnej turze za każdą nadwyżkową Umiejętność, która trafiła
-- **My Daughter's Education** — po wygranej w Starciu zyskuje 1 [Dobrze się Przyjrzyj, Córeczko!]
+- **Edukacja Mojej Córki** — po wygranej w Starciu zyskuje 1 [Dobrze się Przyjrzyj, Córeczko!]
 
 przy trafieniu Umiejętnością zyskuje 1 [Dobrze się Przyjrzyj, Córeczko!] (1 raz na Umiejętność; ten efekt nie uruchamia się dla Rozbitych Monet)
 
 po wygranej w Starciu pierwszą używaną w turze Umiejętnością zyskuje dodatkowe 1 [Dobrze się Przyjrzyj, Córeczko!], a ta Umiejętność zyskuje Moc Monety +1
-- **Resentment** — przy otrzymaniu trafień 2 Umiejętnościami zyskuje 1 [Środkowy - Uraza] i traci 1 [Dobrze się Przyjrzyj, Córeczko!] (liczba otrzymanych trafień jest zawsze śledzona)
+- **Uraza** — przy otrzymaniu trafień 2 Umiejętnościami zyskuje 1 [Środkowy - Uraza] i traci 1 [Dobrze się Przyjrzyj, Córeczko!] (liczba otrzymanych trafień jest zawsze śledzona)
 
 przy Maks. Liczniku [Środkowy - Uraza] używa potężnego ataku
 
 na koniec tury przy HP niższym niż 80% / 60% / 40% zyskuje [Środkowy - Uraza] do Maksimum
-- **Vengeance Tattoos Max Output... Unseal Lævateinn!** — gdy [Lævateinn] zostaje uwolniona, ta jednostka zyskuje [Zwariowana Wytrwałość]
+- **Tatuaż urazy na Maksimum… Odpieczętować Lævateinn!** — gdy [Lævateinn] zostaje uwolniona, ta jednostka zyskuje [Zwariowana Wytrwałość]
 
 wskazuje jednostkę posiadającą [Głęboki Oddech - Czerwień]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### The Middle Apprentice - Kira
@@ -6157,26 +6157,26 @@ wskazuje jednostkę posiadającą [Głęboki Oddech - Czerwień]
 
 **Pasywki:**
 
-- **Am I doing this right, Papa?!** — rozpoczyna walkę z [Ostrza Termiczne - OFF]
+- **Dobrze to robię, Tatusiu?!** — rozpoczyna walkę z [Ostrza Termiczne - OFF]
 
 na Początku tury, przy 3+ [Dostałam Pochwałę!], na czas tej tury zyskuje [Ostrza Termiczne - ON], a Umiejętności nakładające [Krwawienie] nakładają dodatkowo [Podpalenie]
 
 na koniec tury, przy mniej niż 3 [Dostałam Pochwałę!], [Ostrza Termiczne - ON] jednostki zmienia się w [Ostrza Termiczne - OFF]
-- **Whoa... That looks mad dangerous!** — jeżeli The Middle Nursefather ma [Lævateinn], nie wchodzi w stan [Ostrza Termiczne - OFF]
+- **Łoo… To wygląda na mega niebezpieczne!** — jeżeli The Middle Nursefather ma [Lævateinn], nie wchodzi w stan [Ostrza Termiczne - OFF]
 
 wskazuje jednostkę posiadającą [Głęboki Oddech - Czerwień]
-- **The Middle Styled Tattoos** — jeżeli w tej turze trafiono więcej niż 2 Umiejętnościami, zyskuje 1 [Wzmocnione Tatuaże Stylu Środkowego] w następnej turze za każdą nadwyżkową trafioną Umiejętność
-- **Praise is the Wind in Her Sail** — po wygranej w Starciu zyskuje 1 [Dostałam Pochwałę!]
+- **Tatuaże w Stylu Środkowego Palca** — jeżeli w tej turze trafiono więcej niż 2 Umiejętnościami, zyskuje 1 [Wzmocnione Tatuaże Stylu Środkowego] w następnej turze za każdą nadwyżkową trafioną Umiejętność
+- **Pochwała Dodaje Jej Skrzydeł** — po wygranej w Starciu zyskuje 1 [Dostałam Pochwałę!]
 
 przy trafieniu Umiejętnością zyskuje 1 [Dostałam Pochwałę!] (1 raz na Umiejętność; ten efekt nie uruchamia się dla Rozbitych Monet)
 
 po wygranej w Starciu pierwszą używaną w turze Umiejętnością zyskuje dodatkowe 1 [Dostałam Pochwałę!], a ta Umiejętność zyskuje Moc Monety +1
-- **I'm pretty sure the Middle never forgets** — przy otrzymaniu trafień 2 Umiejętnościami zyskuje 1 [Środkowy - Uraza] i traci 1 [Dostałam Pochwałę!] (liczba otrzymanych trafień jest zawsze śledzona)
+- **Środkowy Palec nigdy nie zapomina, jestem pewien** — przy otrzymaniu trafień 2 Umiejętnościami zyskuje 1 [Środkowy - Uraza] i traci 1 [Dostałam Pochwałę!] (liczba otrzymanych trafień jest zawsze śledzona)
 
 przy Maks. Liczniku [Środkowy - Uraza] używa potężnego ataku
 
 na koniec tury przy HP niższym niż 80% / 60% / 40% zyskuje [Środkowy - Uraza] do Maksimum
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ### Etap 9-45 · Któregoś Dnia Znienacka
@@ -6271,13 +6271,13 @@ na koniec tury przy HP niższym niż 80% / 60% / 40% zyskuje [Środkowy - Uraza]
 
 **Pasywki:**
 
-- **The Unwrapped Present** — wartość SP tej jednostki nie wpływa na wynik rzutów Monet, które są z góry ustalone na 50-50
+- **Rozpakowany Prezent** — wartość SP tej jednostki nie wpływa na wynik rzutów Monet, które są z góry ustalone na 50-50
 
 **po wygranej w Starciu z Grzesznikami** traci 5 SP i zadaje o 40% mniej obrażeń Grzesznikom
 
 **gdy jest w stanie Niskiego Morale albo Paniki**, zyskuje [Spadek Mocy Starcia] i [Spadek Mocy]
 gdy wychodzi z Paniki, zyskuje 2 [Spadek Mocy]
-- **The Emperor's Subjects** — na Początku tury zyskuje 50 [Szkodnik Obrony [Karaluchy]] (każda kolejna tura daje o 3 mniej [Szkodnik Obrony [Karaluchy]]; maks. zmniejszenie 20)
+- **Poddani Imperatora** — na Początku tury zyskuje 50 [Szkodnik Obrony [Karaluchy]] (każda kolejna tura daje o 3 mniej [Szkodnik Obrony [Karaluchy]]; maks. zmniejszenie 20)
 - jeżeli ta jednostka ma [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] albo [Zatonięcie],
 **zmniejsza ich Siłę o losową wartość; następnie traci tyle Liczników [Szkodnik Obrony [Karaluchy]], ile wynosiła ta losowa wartość**
 - jeżeli powyższe efekty mają Siłę 1, a Licznik 2 lub więcej, zamiast tego zmniejsza ich Licznik
@@ -6286,19 +6286,19 @@ gdy wychodzi z Paniki, zyskuje 2 [Spadek Mocy]
 - zamiast zyskiwać [Szkodnik Obrony [Karaluchy]], zyskuje 10 [Spadek Poziomu Obrony]
 - generuje po 2 zasobów E.G.O dla każdej z 3 Afinności, których jednostka ma najmniej
 - na koniec tury usuwa wszystkie negatywne efekty tej jednostki i od nowa zaczyna zyskiwać [Szkodnik Obrony [Karaluchy]]
-- **The Emperor's Mantle** — na Początku tury zyskuje Tarczę równą ([Szkodnik Obrony [Karaluchy]] x 40)
-- **The Emperor's Legion** — - po wygranej w Starciu nakłada 3 [Szkodnik Ataku [Karaluchy]] celowi
+- **Płaszcz Imperatora** — na Początku tury zyskuje Tarczę równą ([Szkodnik Obrony [Karaluchy]] x 40)
+- **Legion Imperatora** — - po wygranej w Starciu nakłada 3 [Szkodnik Ataku [Karaluchy]] celowi
 - przy trafieniu Umiejętnością nakłada 1 [Szkodnik Ataku [Karaluchy]] celowi
-- **The Emperor's Blood** — otrzymuje o 50% mniej obrażeń HP i SP od [Podpalenie], [Krwawienie], [Rozdarcie] i [Zatonięcie]; otrzymuje o 50% mniej wzrostu Próg Przełamania od [Wstrząs]
+- **Krew Imperatora** — otrzymuje o 50% mniej obrażeń HP i SP od [Podpalenie], [Krwawienie], [Rozdarcie] i [Zatonięcie]; otrzymuje o 50% mniej wzrostu Próg Przełamania od [Wstrząs]
 te obrażenia nie powodują Przełamania
 na Początku tury zyskuje 2 [Spadek Mocy] za każde 25% brakującego HP Korpusu
-- **The Emperor's Wrath** — przy 50% HP albo przy przejściu w Przełamanie dochodzi do siebie z Przełamania, usuwa wszystkie negatywne efekty i przybiera nowy wzorzec
+- **Gniew Imperatora** — przy 50% HP albo przy przejściu w Przełamanie dochodzi do siebie z Przełamania, usuwa wszystkie negatywne efekty i przybiera nowy wzorzec
 następnie obowiązują następujące efekty:
 - SP wraca do 0
 - zyskuje 50 [Szkodnik Obrony [Karaluchy]]
 - ilość nakładanych przez Pasyw „The Emperor's Legion” [Szkodnik Ataku [Karaluchy]] rośnie dwukrotnie
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 9-48 · Splot Czasu
 
@@ -6421,25 +6421,25 @@ następnie obowiązują następujące efekty:
 
 **Pasywki:**
 
-- **Tiansha Star's Bladewound [天殺星傷]** — Początek walki: zyskuje [Rana Ostrza Gwiazdy Tiansha [天殺星傷]] i 4 [Paroksyzm - Splot Powideł]
-- **The Final Battle** — w tej walce, gdy ta jednostka otrzyma obrażenia sprowadzające jej HP do 0, niweluje te obrażenia i nakłada następujące efekty (1 raz na walkę):
+- **Rana Ostrza Gwiazdy Tiansha [天殺星傷]** — Początek walki: zyskuje [Rana Ostrza Gwiazdy Tiansha [天殺星傷]] i 4 [Paroksyzm - Splot Powideł]
+- **Ostatnia Walka** — w tej walce, gdy ta jednostka otrzyma obrażenia sprowadzające jej HP do 0, niweluje te obrażenia i nakłada następujące efekty (1 raz na walkę):
 - przywraca Maks. HP i usuwa wszystkie usuwalne negatywne efekty tej jednostki
 - w tej walce zyskuje 1 [Wrażliwość], a Licznik [Paroksyzm - Splot Powideł] zostaje ustalony na 1. otrzymuje (aktualna liczba tur x 10) stałych obrażeń na koniec każdej tury
 - następnie kończy turę, a wzorzec ataku zostaje wzmocniony
-- **From Dawn till Dusk** — na Początku tury, przy SP równym 0 lub więcej, zyskuje 1 [Prąd Naprzód - Współczucie]
+- **Od Świtu do Zmierzchu** — na Początku tury, przy SP równym 0 lub więcej, zyskuje 1 [Prąd Naprzód - Współczucie]
 zyskuje 1 [Prąd Naprzód - Współczucie] za każde 2 SP powyżej 0
 
 na Początku tury, przy SP niższym niż 0, zyskuje 1 [Prąd Wstecz - Gorycz]
 zyskuje 1 [Prąd Wstecz - Gorycz] za każde 2 SP poniżej 0
-- **Spacetime Afterimage Collapse** — na koniec tury zyskuje 1 [Paroksyzm - Splot Powideł] za każde 5 różnicy między aktualnym SP tej jednostki a SP na Początku tury (maks. 5 na turę)
+- **Rozpad Czasoprzestrzennego Powidoku** — na koniec tury zyskuje 1 [Paroksyzm - Splot Powideł] za każde 5 różnicy między aktualnym SP tej jednostki a SP na Początku tury (maks. 5 na turę)
 traci 1 [Paroksyzm - Splot Powideł] za każde 100 obrażeń otrzymanych łącznie (w tym obrażenia Tarczy)
-- **Afterimage of the Future** — co kilka tur używa Umiejętności „Destinated Opponent”
+- **Powidok Przyszłości** — co kilka tur używa Umiejętności „Destinated Opponent”
 **tylko cel wskazany atakiem może stoczyć Starcie z tym slocie Umiejętności**
 
 jeżeli Umiejętność „Destinated Opponent” tej jednostki przegra Starcie, otrzymuje 36~60 stałych obrażeń
 
 na koniec walki: **jeżeli wszystkie Umiejętności „Destinated Opponent” użyte przez tę jednostkę w tej turze przegrały Starcie**, zyskuje 1 [Wrażliwość] w następnej turze
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 30.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 30.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ### Etap 9-49 · Nie-ja
@@ -6517,11 +6517,11 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Effloresced E.G.O::Procuration** — w tej walce utrzymuje stan Effloresced E.G.O::Procuration
+- **Rozkwitłe E.G.O::Pełnomocnictwo** — w tej walce utrzymuje stan Effloresced E.G.O::Procuration
 - Początek walki: zyskuje [Odblokowanie - I] i 3 [Łaska Nakazu]
 - w tym stanie zyskuje [Wiara Ponad Wątpliwość] i inny zestaw wartości Odporności
 - SP nie spada poniżej 0
-- **Will of the Prescript** — Początek walki: zyskuje Tarczę równą 20% Maks. HP (utrzymuje się przez tę walkę)
+- **Wola Nakazu** — Początek walki: zyskuje Tarczę równą 20% Maks. HP (utrzymuje się przez tę walkę)
 
 na Początku tury:
 - zyskuje [Nakaz] zależnie od Etapu [Odblokowanie] jednostki
@@ -6529,14 +6529,14 @@ na Początku tury:
 
 zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] (maks. 20%)
 - przy 9 [Łaska Nakazu], zamiast tego zadaje +30% obrażeń wszystkim celom
-- **Undertake Prescript** — na koniec tury: jeżeli w tej turze wykonano [Nakaz], przywraca 15 SP i zyskuje (Etap [Odblokowanie] + 1) [Łaska Nakazu] (1 raz na turę)
+- **Wykonanie Nakazu** — na koniec tury: jeżeli w tej turze wykonano [Nakaz], przywraca 15 SP i zyskuje (Etap [Odblokowanie] + 1) [Łaska Nakazu] (1 raz na turę)
 
 na koniec tury: jeżeli w tej turze nie wykonano [Nakaz], zyskuje 1 [Nacisk] i 10 [Karma]
 - jeżeli Etap [Odblokowanie] tej jednostki jest niższy niż 2, na koniec tury zyskuje 1 [Łaska Nakazu]
 - przy 9 [Łaska Nakazu] nie zyskuje [Karma]
 
 - zyskuje [Głód Uznania] równe zyskanym [Nacisk], za każdym razem, gdy ta jednostka zyskuje [Nacisk]
-- **Unlock** — na koniec tury, przy 6/9 [Łaska Nakazu] albo przy HP równym 80%/60% lub mniej:
+- **Odblokowanie** — na koniec tury, przy 6/9 [Łaska Nakazu] albo przy HP równym 80%/60% lub mniej:
 - zyskuje [Odblokowanie - II]/[Odblokowanie - III]
 - przywraca SP do 45
 - zużywa wszystkie [Nacisk] i dochodzi do siebie z Przełamania
@@ -6546,11 +6546,11 @@ jeżeli [Odblokowanie] zostało uzyskane dzięki warunkowi HP opisanemu powyżej
 - jeżeli jednostka miała mniej niż 6/9 [Łaska Nakazu], zwiększa [Łaska Nakazu] do 6/9; za każdy zyskany [Łaska Nakazu] zyskuje 1 [Spadek Poziomu Obrony] i 2 [Karma] w następnej turze
 
 Min. i Maks. Szybkość +10 w turze użycia potężnego ataku
-- **Concentration** — przy uzyskaniu [Odblokowanie - III] obowiązują następujące efekty:
+- **Koncentracja** — przy uzyskaniu [Odblokowanie - III] obowiązują następujące efekty:
 - zyskuje [Shin (心) - Sora] i Tarczę równą 50% Maks. HP (utrzymuje się przez resztę tej walki)
 - [Nacisk] zmienia się w [Ekstremalny Nacisk] i osiąga maksimum
 - na Początku tury zyskuje 1 [Ekstremalny Nacisk]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### The Pinky Apprentice - Ren
@@ -6634,14 +6634,14 @@ Min. i Maks. Szybkość +10 w turze użycia potężnego ataku
 
 **Pasywki:**
 
-- **Training to Inherit the Name of a Star** — koniec Umiejętności ataku: zadaje każdemu celowi obrażenia Cięcia równe (liczba Monet Cięcia trafiających krytycznie x 10) (te obrażenia nie powodują Przełamania)
-- **The Orthodox Blade [整劍]** — Początek walki: zyskuje 50 [Błękitne Ostrze w Blasku Księżyca]
-- **Tranquility [靜念]** — jeżeli ta jednostka ma [Błękitne Ostrze w Blasku Księżyca], obowiązują następujące efekty:
+- **Trening, by Odziedziczyć Imię Gwiazdy** — koniec Umiejętności ataku: zadaje każdemu celowi obrażenia Cięcia równe (liczba Monet Cięcia trafiających krytycznie x 10) (te obrażenia nie powodują Przełamania)
+- **Prawowite Ostrze [整劍]** — Początek walki: zyskuje 50 [Błękitne Ostrze w Blasku Księżyca]
+- **Spokój [靜念]** — jeżeli ta jednostka ma [Błękitne Ostrze w Blasku Księżyca], obowiązują następujące efekty:
 - SP nie spada poniżej 0; jeżeli było niższe niż 0, wraca do 0
 - otrzymywane obrażenia SP są przekształcane w obrażenia Zauły (poza zmianami SP wynikającymi z „bazowych warunków zmiany Poczucia”)
-- **Grace** — podczas Starcia z celami innymi niż Ryōshū Moc Starcia -2
+- **Łaska** — podczas Starcia z celami innymi niż Ryōshū Moc Starcia -2
 otrzymuje o 20% mniej obrażeń od celów innych niż Ryōshū
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ### Etap 9-50 · Pajęcza Nić
@@ -6744,7 +6744,7 @@ otrzymuje o 20% mniej obrażeń od celów innych niż Ryōshū
 
 **Pasywki:**
 
-- **Will of the Prescript** — na Początku tury:
+- **Wola Nakazu** — na Początku tury:
 - zyskuje [Nakaz] zależnie od Etapu [Odblokowanie] jednostki
 - nakłada [Cel Nakazu - Wskaziciel] losowemu Grzesznikowi (innemu niż Ryōshū) i priorytet: atakowanie go
 **- przy użyciu Umiejętności na [Cel Nakazu - Wskaziciel] wszystkie Monety tej Umiejętności zmieniają się w [Moneta Niezniszczalna]y**
@@ -6753,12 +6753,12 @@ otrzymuje o 20% mniej obrażeń od celów innych niż Ryōshū
 
 zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] (maks. 20%)
 - przy 9 [Łaska Nakazu], zamiast tego zadaje +30% obrażeń wszystkim celom
-- **Undertake Prescript** — na koniec tury: jeżeli w tej turze wykonano [Nakaz], przywraca 10 SP i zyskuje 3 [Łaska Nakazu] (1 raz na turę)
+- **Wykonanie Nakazu** — na koniec tury: jeżeli w tej turze wykonano [Nakaz], przywraca 10 SP i zyskuje 3 [Łaska Nakazu] (1 raz na turę)
 
 **na koniec tury: jeżeli w tej turze nie wykonano [Nakaz], zyskuje 8 [Karma], a Grzesznik, który miał [Cel Nakazu - Wskaziciel], zyskuje 1 [Wzrost Mocy Starcia] w następnej turze**
 - jeżeli jednostka nie ma [Odblokowanie], na koniec tury zyskuje 1 [Łaska Nakazu]
 - przy 9 [Łaska Nakazu] nie zyskuje [Karma]
-- **Rien, The Index Nursefather** — **otrzymuje o 50% mniej obrażeń od Ataków Jednostronnych**
+- **Rien, Ojciec Zastępczy Wskaziciela** — **otrzymuje o 50% mniej obrażeń od Ataków Jednostronnych**
 otrzymuje o 50% mniej obrażeń od [Wstrząs], [Rozdarcie] i [Zatonięcie]
 gdy przywraca SP dzięki [Odblokowanie], jeżeli SP jednostki jest niższe niż 0, przywraca SP do 0
 
@@ -6767,7 +6767,7 @@ Początek walki: zyskuje [Maska Rien]
 przy 55% HP przybiera nowy wzorzec
 - usuwa wszystkie efekty inne niż własne tej jednostki
 - zeruje Licznik [Procuration [Hermes]] do 0
-- **Oracle Device [Caduceus]** — **każdej Monecie przypisywana jest losowa broń, z unikalnym efektem**
+- **Terminal Wyroczni [Kaduceusz]** — **każdej Monecie przypisywana jest losowa broń, z unikalnym efektem**
 - [Kiedy ocierasz żebra toporkiem…]
 - [Kiedy przebijasz płuca sztyletą…]
 - [Kiedy miażdzysz bark i czaszkę mieczem bastardowym…]
@@ -6789,7 +6789,7 @@ przy użyciu Umiejętności ataku zyskuje 1 [Procuration [Hermes]] (maks. 9)
 
 na Początku 5. tury, jeżeli Licznik [Procuration [Hermes]] jest niższy niż 9, podnosi go do 9 i zyskuje (zyskane Liczniki x 5) [Karma]
 - potem uruchamia ten efekt co 4 tury
-- **Unlock** — na koniec tury, przy 3/6/9 [Łaska Nakazu] albo przy HP równym 95%/85%/75% lub mniej:
+- **Odblokowanie** — na koniec tury, przy 3/6/9 [Łaska Nakazu] albo przy HP równym 95%/85%/75% lub mniej:
 - zyskuje [Odblokowanie - I]/[Odblokowanie - II]/[Odblokowanie - III]
 
 na koniec 1. tury, jeżeli Etap [Odblokowanie] jest niższy niż 1, zyskuje [Odblokowanie - I]
@@ -6798,7 +6798,7 @@ na koniec 4. tury, jeżeli Etap [Odblokowanie] jest niższy niż 2, zyskuje [Odb
 gdy [Odblokowanie] zostaje uzyskane dzięki warunkowi HP lub tury:
 - jeżeli jednostka ma mniej niż 3/6/9 Liczników [Łaska Nakazu], podnosi je do 3/6/9
 zyskuje 10 [Karma] na następnym Początku tury za każdy zyskany Licznik
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ## Pula Canto IX · część 3 (`a1c9p3`) — jednostki bez przypisanego etapu
@@ -6910,7 +6910,7 @@ zyskuje 10 [Karma] na następnym Początku tury za każdy zyskany Licznik
 
 **Pasywki:**
 
-- **Will of the Prescript** — na Początku tury:
+- **Wola Nakazu** — na Początku tury:
 - nakłada [Cel Nakazu - Wskaziciel] losowemu Grzesznikowi (innemu niż Ryōshū) i priorytet: atakowanie go
 **- przy użyciu Umiejętności na [Cel Nakazu - Wskaziciel] wszystkie Monety tej Umiejętności zmieniają się w [Moneta Niezniszczalna]y**
 · jeżeli [Cel Nakazu - Wskaziciel] zginie albo jednostka nie może już zaatakować tego celu, **używa pozostałych Umiejętności na losowym Grzeszniku (innym niż Ryōshū) (priorytet: cele z najmniejszym aktualnym HP, z wyjątkiem celów z 1 HP)**
@@ -6924,11 +6924,11 @@ zadaje +5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] (maks. 
 uruchamia następujące efekty od pierwszej tury po zmianie fazy:
 - zyskuje [Indulgencja w Nakazach] co 2 tury.
 - przy zyskiwaniu [Indulgencja w Nakazach], jeżeli Licznik [Procuration [Hermes]] jest niższy niż 9, uruchamia specjalny wzorzec
-- **Undertake Prescript** — na koniec tury: jeżeli w tej turze wykonano [Nakaz], przywraca 15 SP i zyskuje 1 [Łaska Nakazu] (1 raz na turę)
+- **Wykonanie Nakazu** — na koniec tury: jeżeli w tej turze wykonano [Nakaz], przywraca 15 SP i zyskuje 1 [Łaska Nakazu] (1 raz na turę)
 
 **na koniec tury: jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma [Fortuna]], traci 1 [Łaska Nakazu], a Grzesznik, który miał [Cel Nakazu - Wskaziciel], zyskuje 2 [Wzrost Mocy Starcia] w następnej turze**
 - jeżeli w tej turze użyto potężnej Umiejętności, zamiast tego zyskuje 15 [Karma [Fortuna]] i traci 3 [Łaska Nakazu]
-- **Rien, the Father [Imitation]** — **otrzymuje o 75% mniej obrażeń od Ataków Jednostronnych**
+- **Rien, Ojciec [Imitacja]** — **otrzymuje o 75% mniej obrażeń od Ataków Jednostronnych**
 otrzymuje o 75% mniej obrażeń od [Wstrząs], [Rozdarcie] i [Zatonięcie]
 gdy przywraca SP dzięki [Odblokowanie], jeżeli SP jednostki jest niższe niż 15, przywraca SP do 15
 
@@ -6941,7 +6941,7 @@ gdy ta jednostka wchodzi w nową fazę przy 55% HP, zyskuje następujące efekty
 - jeżeli jednostka nie ma [Shin (心) - Rien], natychmiast go zyskuje
 
 przy HP równym 25% lub mniej przybiera nowy wzorzec i znacznie wzmacnia określoną Umiejętność
-- **Oracle Device [Caduceus] - Full Unlock** — **każdej Monecie przypisywana jest losowa broń, z unikalnym efektem**
+- **Terminal Wyroczni [Kaduceusz] - Pełne Odblokowanie** — **każdej Monecie przypisywana jest losowa broń, z unikalnym efektem**
 - [Kiedy ocierasz żebra toporkiem…]
 - [Kiedy przebijasz płuca sztyletą…]
 - [Kiedy miażdzysz bark i czaszkę mieczem bastardowym…]
@@ -6963,7 +6963,7 @@ na Początku tury przy 9 Licznikach [Procuration [Hermes]] używa potężnej Umi
 
 uruchamia następujący efekt od tury, w której zmieniła się faza
 - co 4 tury, jeżeli Licznik [Procuration [Hermes]] jest niższy niż 9, podnosi go do 9 i zyskuje (zyskane Liczniki x 5) [Karma [Fortuna]]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Prescript-chasing Proselyte of the Index
@@ -7008,17 +7008,17 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Prescript Delivered on Paper Slips** — na początku tury
+- **Nakaz Przekazany na Karteczce** — na początku tury
 - zyskuje [Nakaz [Kartka] I]/[Nakaz [Kartka] II]/[Nakaz [Kartka] III]/[Nakaz [Kartka] IV] zależnie od Stosu [Łaska Nakazu] na sobie
 - nakłada [Cel Nakazu - Wskaziciel] na 1 losowego Grzesznika
 (w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskaziciel])
-- **Will of the Prescript** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
+- **Wola Nakazu** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
 - jeżeli ta jednostka ma [Nakaz [Kartka] III] lub gdy wykonuje [Nakaz] cel ma [Cel Nakazu - Wskaziciel], zamiast tego przywraca 10 Poczytalności i zyskuje 3 [Łaska Nakazu]
 
 na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 - przy poniżej 6 [Łaska Nakazu], zyskuje 1 [Łaska Nakazu] na koniec tury
 - przy 9 [Łaska Nakazu], nie zyskuje [Karma]
-- **Proselyte's Blade** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
+- **Ostrze Prozelity** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
 - przy 9 [Łaska Nakazu], zamiast tego zadaje +30% obrażeń wszystkim celom
 
 przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
@@ -7066,17 +7066,17 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Prescript Delivered on Paper Slips** — na początku tury
+- **Nakaz Przekazany na Karteczce** — na początku tury
 - zyskuje [Nakaz [Kartka] I]/[Nakaz [Kartka] II]/[Nakaz [Kartka] III]/[Nakaz [Kartka] IV] zależnie od Stosu [Łaska Nakazu] na sobie
 - nakłada [Cel Nakazu - Wskaziciel] na 1 losowego Grzesznika
 (w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskaziciel])
-- **Will of the Prescript** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
+- **Wola Nakazu** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
 - jeżeli ta jednostka ma [Nakaz [Kartka] III] lub gdy wykonuje [Nakaz] cel ma [Cel Nakazu - Wskaziciel], zamiast tego przywraca 10 Poczytalności i zyskuje 3 [Łaska Nakazu]
 
 na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 - przy poniżej 6 [Łaska Nakazu], zyskuje 1 [Łaska Nakazu] na koniec tury
 - przy 9 [Łaska Nakazu], nie zyskuje [Karma]
-- **Proselyte's Blade** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
+- **Ostrze Prozelity** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
 - przy 9 [Łaska Nakazu], zamiast tego zadaje +30% obrażeń wszystkim celom
 
 przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)

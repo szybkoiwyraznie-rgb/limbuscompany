@@ -3,7 +3,7 @@
 Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład interfejsu, opisów technicznych oraz kart meta/statystyk (`"origin": "ai"`).
 **Zasada nadrzędna (`D-11`):** przekład ludzkiego Tłumacza ma zawsze bezwzględny priorytet — każda forma ustalona przez Tłumacza w `tlumaczenie/` (`LC_PL1`–`LC_PL4`) oraz w jego archiwum roboczym (`stan_pracy.zip`: `work/glossary_pl.tsv`, `work/research/terminologia.md`, stan na 30.11.2026) jest wiążąca i nie wolno jej zmieniać.
 
-> **Aktualizacja 30.11.2026 (E-090):** §1–§3 przepisano według glosariusza Tłumacza. Wpisy dziennika paczek (od §4 w dół) są historyczne — jeżeli podają formę z tabeli „Formy wycofane” poniżej, obowiązuje forma Tłumacza. Magazyn AI poprawiono zwrotkami `K03` (nazwy R1), `K04` (przecieki etykiet) i `K05` (terminy) — `tools/korekta_ai.py`.
+> **Aktualizacja 30.11.2026 (E-090):** §1–§3 przepisano według glosariusza Tłumacza. Wpisy dziennika paczek (od §4 w dół) są historyczne — jeżeli podają formę z tabeli „Formy wycofane” poniżej, obowiązuje forma Tłumacza. Magazyn AI poprawiono zwrotkami `K03` (nazwy R1), `K04` (przecieki etykiet) i `K05` (terminy) — `tools/korekta_ai.py`. **E-091:** nazwy i opisy pasywek przeciwników (dotąd po angielsku) — zwrotka `B01`, tabela `paczki_ai/B01_nazwy_pasywek.tsv` (KR, EN, PL); przy nowych nazwach pasywek sprawdzać ją jako źródło form (np. Salsu, Krwawa Uczta, Pobladnienie, Krwiożerca, Ojciec Zastępczy Serdecznego Palca, Rozkwitłe E.G.O::).
 
 ### Formy wycofane → forma Tłumacza
 

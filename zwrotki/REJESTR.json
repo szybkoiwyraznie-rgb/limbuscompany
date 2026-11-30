@@ -93,6 +93,14 @@
     "zwrotki/ai/K05_terminy_tlumacza"
    ],
    "opis": "Korekta (E-090): 3549 adresów AI ujednoliconych z nomenklaturą Tłumacza (stan_pracy.zip: glossary_pl.tsv, seria R1) przez tools/korekta_ai.py terminy — nazwy o identycznym KR co K03, tytuły wiążące Canto/Intervallo, terminy: Przełamanie (Stagger), Zniekształcenie, Przygnębienie, Zazdrość, Wskaziciel, Mephistopheles/Mefi, Kierownik, Grzesznik, Lochy Lustra, Lustrzana Kolej Refrakcyjna, Interpretacja Anomalii, Hell’s Chicken, Ekipa Tieqiu, Gang Tingtang, Barwny Fikser, imiona nieodmienne."
+  },
+  {
+   "id": "B01",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/B01_nazwy_pasywek"
+   ],
+   "opis": "Uzupełnienie (E-091): 1568 adresów AI, które fala 4 zostawiła 1:1 po angielsku — nazwy i opisy pasywek przeciwników/Anomalii (Passive*) oraz te same pary KR+EN w innych plikach; tabela paczki_ai/B01_nazwy_pasywek.tsv (1086 par KR+EN: glosariusz Tłumacza, istniejące przekłady tego samego KR, nowy przekład AI; nazwy obce 1:1), tools/korekta_ai.py mapa."
   }
  ]
 }

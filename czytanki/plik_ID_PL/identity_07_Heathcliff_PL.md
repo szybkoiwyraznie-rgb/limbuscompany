@@ -104,7 +104,7 @@ Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]
 | ---------: | -------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Zazdrość | obrona: kontra |          7 |         +4 |      1 |           +0 |    1 |
 
-#### Pasywka bojowa: Ressentiment
+#### Pasywka bojowa: Resentyment
 
 *od ulepszenia 1; rezonans 4× Zazdrość*
 
@@ -335,7 +335,7 @@ Moneta 5: [Przy Trafieniu] Nakłada 3 Rozdarcia
 W następnej turze zyskuje Licznik Ładowania równy (Rezonans Gniewu).  
 Przy 5+ Liczniku Ładowania zyskuje 1 [Pośpiech] i Wzrost Mocy Ataku.
 
-#### Pasywka bojowa: Raring to Graze
+#### Pasywka bojowa: Gotów do Pasania
 
 *od ulepszenia 4; rezonans 3× Gniew*
 
@@ -449,7 +449,7 @@ Moneta 3: [Trafienie Awersem] Zadaje dodatkowe obrażenia równe 10% zadanych ob
 
 Gdy sojusznik ginie, na początku następnej tury traci 10 Poczytalności i zyskuje 1 Wzrostu Mocy Uderzenia.
 
-#### Pasywka bojowa: Bugger…
+#### Pasywka bojowa: Psiakrew…
 
 *od ulepszenia 4; posiadane 2× Zazdrość*
 

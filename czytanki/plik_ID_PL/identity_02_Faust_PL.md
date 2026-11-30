@@ -212,7 +212,7 @@ Moneta 3: [Przy Trafieniu] Zużywa 5 Licznika Ładowania, aby w następnej turze
 
 Zyskuje 1 Licznik Ładowania na koniec ataku
 
-#### Pasywka bojowa: Self-charging
+#### Pasywka bojowa: Samoładowanie
 
 *od ulepszenia 4; posiadane 4× Zazdrość*
 
@@ -445,7 +445,7 @@ Moneta 3: Jeżeli cel posiada 5+ Gwoździ, Zadaje +70% obrażeń
 Na początku walki odzyskuje 15 Poczytalności dla 2 sojuszników z najniższą Poczytalnością.  
 Jeżeli celem jest Fanatyk Korporacji N, nakłada 1 Fanatyzmu
 
-#### Pasywka bojowa: Whistles
+#### Pasywka bojowa: Gwizdy
 
 *od ulepszenia 4; rezonans 4× Żądza*
 
@@ -459,7 +459,7 @@ jeżeli sojusznik jest Fanatykiem Korp. N, nakłada dodatkowo 2 [Fanatyzm]
 Na początku walki odzyskuje 15 Poczytalności dla 1 sojusznika z najniższą Poczytalnością.  
 Jeżeli celem jest Fanatyk Korporacji N, nakłada 1 Fanatyzmu
 
-#### Pasywka wsparcia: Whispers
+#### Pasywka wsparcia: Szepty
 
 *od ulepszenia 4; rezonans 3× Żądza*
 

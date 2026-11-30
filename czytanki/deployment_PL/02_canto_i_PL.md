@@ -837,7 +837,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Injured Augmentation** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
+- **Ranne Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
 
 ### Etap 1-10 · Fikserzy 8. stopnia
 
@@ -929,7 +929,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Injured Augmentation** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
+- **Ranne Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
 
 #### Naostrzony Rozbity Żołnierz
 
@@ -965,7 +965,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Injured Augmentation** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
+- **Ranne Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
 
 #### Podły Rozbity Żołnierz
 
@@ -995,7 +995,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Injured Augmentation** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
+- **Ranne Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
 
 #### Umocniony Rozbity Żołnierz
 
@@ -1031,7 +1031,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Augmented Body** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+- **Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
 
 #### Zmroczony Rozbity Żołnierz
 
@@ -1067,7 +1067,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Augmented Body** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+- **Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
 
 #### Zacięty Rozbity Żołnierz
 
@@ -1103,7 +1103,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Augmented Body** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+- **Wzmocnione Ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
 
 ### Etap 1-11 · Filia D-02
 
@@ -1493,7 +1493,7 @@ Spotkania z Anomaliami (loch; kolejność wg danych gry):
 
 **Pasywki:**
 
-- **Let the Blood Festival Flow** — Bitwa przechodzi do następnej fazy po pokonaniu wszystkich Clay Dollów.
+- **Niech Popłynie Festiwal Krwi** — Bitwa przechodzi do następnej fazy po pokonaniu wszystkich Clay Dollów.
 
 #### Płonąca Lalka z Gliny Zagłady
 
@@ -1585,4 +1585,4 @@ Spotkania z Anomaliami (loch; kolejność wg danych gry):
 
 **Pasywki:**
 
-- **Cracked Gold** — przywraca HP co turę proporcjonalnie do wartości Złotego Blasku.
+- **Pęknięte Złoto** — przywraca HP co turę proporcjonalnie do wartości Złotego Blasku.

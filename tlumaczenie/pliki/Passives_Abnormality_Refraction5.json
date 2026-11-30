@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=863003].name": {
-      "pl": "Summon Targets",
+      "pl": "Przyzwanie Celów",
       "kr_sha256": "1f0303b4de29f67d4879ea97accea388ab152327b4697b8e7b1760515201546d",
       "en_sha256": "6f8af9e1ed9b8bf14625c79374022bfa96226a68c4f7d232902de5ba609aee0c",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=863101].name": {
-      "pl": "Designated Execution",
+      "pl": "Wyznaczona Egzekucja",
       "kr_sha256": "5ea7e5f301db45e0b8a407166c788689e5c656e757b297cbe15d653bc5954e6e",
       "en_sha256": "a3e70fa97da3e3195e5a98ef79cdf0f5acabaa2ff3d62536375707808b0aa336",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=863102].name": {
-      "pl": "First Strike Wins",
+      "pl": "Pierwszy Cios Wygrywa",
       "kr_sha256": "38e6de3d5f05a53e246feb2567888d44ba124415b839869467a0624d99c4a5a1",
       "en_sha256": "6a5f0d913d78bf938f6ad06af056c39a34dba7a6b823bcd479db95666c98ed37",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=863103].name": {
-      "pl": "Not Me",
+      "pl": "To Nie Ja",
       "kr_sha256": "275d990715b3febce8d88b4a66189bbb9fd7e1747d0fbb30c6cd9af7f031af40",
       "en_sha256": "1a77138de0a5b9fe40f635effaf177032035514172bcae8a8152f4d0667e5f66",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=863201].name": {
-      "pl": "Oxygen Supply",
+      "pl": "Dopływ Tlenu",
       "kr_sha256": "42b406eeb8368928f6063f3ba1a49b003bc0f79bd2d4f8a490d12741daae5955",
       "en_sha256": "23726c20268e231ed86e2a88ea988e62fed0ef3713709777d81ff6298ac79a08",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=863203].name": {
-      "pl": "Oxygen-saturated",
+      "pl": "Nasycenie Tlenem",
       "kr_sha256": "46cdc6d3a46ef340392a97f0a9d859e0e7d56105b34a881f127ef4c98bd951a7",
       "en_sha256": "33aeff45639b03c13f8b49da0aed702f28bc39851e6ed7cc12ab80756df83275",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=863204].name": {
-      "pl": "Shattered Ribcage",
+      "pl": "Strzaskana Klatka Piersiowa",
       "kr_sha256": "d1ecf3331a9f6fe32ec9c61b5dd79a6a672499bb024e9d1958275ce7d3963c3e",
       "en_sha256": "0e7b123819e0776a8ed4ae71b818f435af200246cc032567cf0408923810fa77",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=863205].name": {
-      "pl": "Ribcage Regeneration",
+      "pl": "Regeneracja Klatki Piersiowej",
       "kr_sha256": "7330fa44b3245d04d26a35a6501155e06b5a05b3d583636103f7facf583abaa6",
       "en_sha256": "6bb088acb00017d3544a7a09f3273f4a86e54a35f5ddbf8738286310d6bf90c5",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=863206].name": {
-      "pl": "Excruciating Suffering",
+      "pl": "Rozdzierające Cierpienie",
       "kr_sha256": "8f806241cb15c35fd1c1f64158071d20ef236307bf07b4acc7ccc8d79a242619",
       "en_sha256": "f396aa3d31e738318e5327bae4b807eac6e639b429426d5022b3bfd9d61ad912",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=863207].name": {
-      "pl": "Anguished Screaming",
+      "pl": "Krzyk Udręki",
       "kr_sha256": "78c346d033ff1a62023761e575ece1f1a4fbf5908caf6fd584e425c436ca2f1f",
       "en_sha256": "b89ec21bab6e434bb8d55fd8cb8fba993e78424270628ecad5888f55bf37f551",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=863208].name": {
-      "pl": "After Effect",
+      "pl": "Skutek Uboczny",
       "kr_sha256": "8f62b0a3458d8c5db0bbebed7a636becd72226da868f9da396a87483e424acdc",
       "en_sha256": "0a027f37ca31c69c3603bdd5dd62526fd6a5ac6fe89340ea8aac7b05c74ac337",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=863301].name": {
-      "pl": "Indulgent Petals",
+      "pl": "Rozpustne Płatki",
       "kr_sha256": "dfda59e42027b565c9bf29267f1624390afe22a612ca2cf6062bac2f9346f303",
       "en_sha256": "6373272006fb7d42f22d064fdd75a72bacd2f924e4002c574dbe205ce6af04ca",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=863303].name": {
-      "pl": "Yearning",
+      "pl": "Tęsknota",
       "kr_sha256": "4ffae691c4711120f5a6fd1a526ad7d3080061bd6fe2a7a554e2eb99ce47d6bf",
       "en_sha256": "3363c8f4b4679de8da9a439120367266040a4dda6279eb08a6ab75bb8c7fe24a",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=863304].name": {
-      "pl": "Bloodthirsty Stench",
+      "pl": "Krwiożerczy Odór",
       "kr_sha256": "0b7d27b3d6e05c37da2ac51b32c20d22ff922dc04d98bac2e55c6c0d6fc3aa66",
       "en_sha256": "54e6167ce18c2ce52127e52e3fb7dc04ea8dadae0ce22cbc8060a47a31e1a995",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=863306].name": {
-      "pl": "Sharp Thorn",
+      "pl": "Ostry Cierń",
       "kr_sha256": "1193d5b8cb4cc14e0c2c8a919ebf222189352503c7750068c4eac995650393c6",
       "en_sha256": "986d9f6535006a9688732b3c1504d42635a34b394697471d31e537752af0dd44",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=863307].name": {
-      "pl": "Endless Thirst",
+      "pl": "Bezkresne Pragnienie",
       "kr_sha256": "d552ccab24dedd0c4f343343caaeb5ebda233ba21032ed4da7288cd199861c96",
       "en_sha256": "2c76aecffb57877aed8a0b8f5547ab0c90e020e28f1715b3aeb6e9f665096c86",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=863308].name": {
-      "pl": "Endless Yearning",
+      "pl": "Bezkresna Tęsknota",
       "kr_sha256": "e9eaa286e940de49f5fde12ad4d229799c77677a5d915f34ace872ff00b6d707",
       "en_sha256": "2e4582123b57bc605b376ae4541ede519fb116b916fa79c4c6b9f13155de18a1",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=863309].name": {
-      "pl": "Increased Refraction Rate",
+      "pl": "Wzrost Współczynnika Załamania",
       "kr_sha256": "6ed11c1246bddb8f3ff1643aa9c75041c61cc20f78593347f81bc68544b3b029",
       "en_sha256": "2c3e41756a3c14a164c23058791bdf66ed3d751aac7f3a35d516213166479e1a",
       "origin": "ai"

@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=9011601].name": {
-      "pl": "It's... you...",
+      "pl": "To… ty…",
       "kr_sha256": "cd4ef14037b120bc8df73deaf75f88517c5377757977d5fd11271d4c7f07ea83",
       "en_sha256": "ca49ef79b09028e6c44a650370a2ba86828370d625fe1bf1cc2b56e45eac6689",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=9012001].name": {
-      "pl": "Cleaning",
+      "pl": "Sprzątanie",
       "kr_sha256": "8de86a5bcd2a3ce8477742c017a5d1b74979a83f022e37190bd8b241d6688dd8",
       "en_sha256": "019f34ed2b1963f41817f326ac4a06d6fc93ed5cad0305b701ed27359c6d9b70",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=9012201].name": {
-      "pl": "Organizing",
+      "pl": "Porządkowanie",
       "kr_sha256": "829a277fc72022a6ce357df65f7c43ed810117b2f8e2cf2d66087f0ac2fca10e",
       "en_sha256": "964841a84edb6f28199f48968b60d32ffb2fff9338ce96ad41eccfc86762aee2",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=9012301].name": {
-      "pl": "Dead End",
+      "pl": "Ślepy Zaułek",
       "kr_sha256": "19534b42a1a004c9494320fd6b4fcb19d69d1e0f06fe77bf4997e6f588193e52",
       "en_sha256": "73b99854f4d7eabcb712ba8c274fc485e4157d4dc680e9d2918651c5200a8220",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=9012501].name": {
-      "pl": "Rat Hunt",
+      "pl": "Polowanie na Szczury",
       "kr_sha256": "5ce2687368cb177f64df1602e5cd79931636c2b29284cd38bec2c571b8595459",
       "en_sha256": "b138b07569ccf7296c92da957246434fa3ebfc7fb572ec824552d3aca36c5692",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=9012601].name": {
-      "pl": "I Will... Do My Best",
+      "pl": "Zrobię… Co w Mojej Mocy",
       "kr_sha256": "70691429894e2e419ff9fed80c49192ec5a7fdc8199489fa639a27a0a4eb1724",
       "en_sha256": "30db862dd54ab219670f6ff41e0b2ab746c2ab542fbddcff72cdec20febd9b1d",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=9012602].name": {
-      "pl": "Apologies... Mistress!",
+      "pl": "Przepraszam… Pani!",
       "kr_sha256": "359484146d1b9443ce70f903cd0f22ffac3be5c48978f8c99e5f5a1a02dcca7f",
       "en_sha256": "b7a070dbb4e4ad80d757838fbbcae7fa944d82bb7ad16391fc96ddbaf3373f78",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=9101401].name": {
-      "pl": "I'll Clean You Up...",
+      "pl": "Posprzątam Cię…",
       "kr_sha256": "526cd9a5bac8028e8a78e97ed1e68ff8dc431aa032b45f636ce5f2b326c56ae4",
       "en_sha256": "00345e3befcfe264bccee165fec666e3785969f1ac616fe139934e7a03a774d1",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=9101402].name": {
-      "pl": "Insolent Fool!",
+      "pl": "Bezczelny Głupiec!",
       "kr_sha256": "2815a1d4e42f906891adfbe5d10b13e2c88b5231127fb37ebd6c9075c47e2847",
       "en_sha256": "928b162327715d32a5e790a34ad34376b48bd50b04f0d0ffb6bdbf6a254e8d0f",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=9101403].name": {
-      "pl": "The Mistress's Voice...!",
+      "pl": "Głos Pani...!",
       "kr_sha256": "4ed11446fb722238de10b317af6fa4972827f63b05bc32a8055d11d76807a047",
       "en_sha256": "144325dc4d5e81cdad6d4b5cfd7e328c2128b9bd7d8ff055f0a75e000b5cbc3e",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=9101404].name": {
-      "pl": "Will You Witness Me, Mistress?!",
+      "pl": "Czy Pani Na Mnie Patrzy?!",
       "kr_sha256": "864cfb39df60eb350a2105e0cd8f885b6f383c59073eead1f481987cb9cce933",
       "en_sha256": "a8b3d2bc4a5da5013fd855e71c021cd449965a073503a5bac1da8c86a6212d9f",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=9999999].name": {
-      "pl": "Panic Recovery",
+      "pl": "Wyjście z Paniki",
       "kr_sha256": "e3eea3f6529e6ea9565259f8e85095edeb4be438bbfe369a0fada18fd86a7598",
       "en_sha256": "a1848737a6c2cddb3006496555ff7af839eee9d501150244fb99855fcccf2d14",
       "origin": "ai"

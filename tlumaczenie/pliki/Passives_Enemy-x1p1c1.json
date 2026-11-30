@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=9103901].name": {
-      "pl": "Bulging Chicken",
+      "pl": "Wybrzuszony Kurczak",
       "kr_sha256": "523e75eafd134dfa8e8f28d2014d44c58566b6f0057110b95b177a1b7abc63e9",
       "en_sha256": "c02600bae25c51dbc4b2f3129180c74d77768f62de2ef02059a27f2322555dda",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=9103902].name": {
-      "pl": "Hollowed Chicken",
+      "pl": "Wydrążony Kurczak",
       "kr_sha256": "942acadc1cda1fd1551440e07a12c688c755769e80ebd1488d2b4bfb646846eb",
       "en_sha256": "aad16bbc7be1690bbd4f9aac634ea2aac26426a4afd540127ce3d41a989ca6ae",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=9104101].name": {
-      "pl": "HP Ampule",
+      "pl": "Ampułka HP",
       "kr_sha256": "25c23857e7fbfbf36ccb93dd8302334d400115063dafd2b7b2bdc3124425482a",
       "en_sha256": "2e1a2af657f5d6d967ff364ce18946b5c7260e37b228e4519ef9c62b71867b9d",
       "origin": "ai"

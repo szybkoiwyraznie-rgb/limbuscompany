@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=40000701].name": {
-      "pl": "The Last Resort",
+      "pl": "Ostateczność",
       "kr_sha256": "105749bcf740713db2605f44e783d2ea1319eaafaf93544c16def4422aa8cff2",
       "en_sha256": "fbfbe56404490aab077b84ad38a2324518a4dc849ae66d505fba3c01ed66f9d1",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=40000704].name": {
-      "pl": "E.G.O Resonance Boost",
+      "pl": "Wzrost Rezonansu E.G.O",
       "kr_sha256": "3bb381c76fd741b4af0aea72081f0aa6759a333353c1c17ed07fb45d208af4c0",
       "en_sha256": "6c80a90463466e5ec1a3e16df34b6062c2110020cbeeeecbcd4ad5d803075c42",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=40000705].name": {
-      "pl": "Like a Moth to a Flame",
+      "pl": "Jak Ćma do Płomienia",
       "kr_sha256": "ac221fe63984e3d531836891093f3e144a7460e48bda18940051a9adbc05cb36",
       "en_sha256": "6c0895287803a0a177afd4a44a788f9cfab56b104e995403195f81d7ef5af6d9",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=40000706].name": {
-      "pl": "Fate Lost",
+      "pl": "Utracony Los",
       "kr_sha256": "0c3443d129e717d19fcf6ce39ce1c37ce8a9aff67990b36e154f719d3b7d4217",
       "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=40000801].name": {
-      "pl": "Can't Underestimate the HQ's E.G.O Attunement and its Corrosion",
+      "pl": "Nie Można Lekceważyć Dostrojenia E.G.O Centrali i jego Korozji",
       "kr_sha256": "80531af29ec9b4ebcdfbd14a12c2f3f0ab8723b6de0d3708fdf954c18a087009",
       "en_sha256": "787c52b0b29297b1f4c3706ca44458dd81d2cdfbb44978677661b60015eadcbc",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=40000803].name": {
-      "pl": "Don't Blindly Follow the Light when Lost in the Black Forest",
+      "pl": "Nie Podążaj Ślepo za Światłem, Gdy Zgubisz się w Czarnym Lesie",
       "kr_sha256": "8f089ade14c1048978e72dd6b973fa4c1f9c97cba7ca85de158c9697c2725e21",
       "en_sha256": "d22e04341a5d1a7ecba2247c25f11db2708c2d89db0256a1d65a7f978230ec99",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=40000805].name": {
-      "pl": "Its Eyes Have Watched Over the Entire Black Forest",
+      "pl": "Jego Oczy Strzegły Całego Czarnego Lasu",
       "kr_sha256": "8537dba2d94101d8fe4fc885a4ee09636d3de996edcb62f0bedbbdefc479c1c0",
       "en_sha256": "d575524ec2becf611b792f5cc291f9e60f9eae1cbcb6e2653f811f080b88aa5d",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=40000806].name": {
-      "pl": "Fate Lost",
+      "pl": "Utracony Los",
       "kr_sha256": "0c3443d129e717d19fcf6ce39ce1c37ce8a9aff67990b36e154f719d3b7d4217",
       "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=40000902].name": {
-      "pl": "The Wasp of the Distortion Detective Office",
+      "pl": "Osa z Biura Detektywistycznego Zniekształceń",
       "kr_sha256": "df77f7f34af41eb5036e5abcbb0d923f8d2fd9ad244f593dbc764bfd84550861",
       "en_sha256": "3e7ededf4234a855a8c09178a8114244e572fbc269d60093c2fb326104335955",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=40000904].name": {
-      "pl": "Fate Lost",
+      "pl": "Utracony Los",
       "kr_sha256": "0c3443d129e717d19fcf6ce39ce1c37ce8a9aff67990b36e154f719d3b7d4217",
       "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=40001001].name": {
-      "pl": "Deep Contemplation",
+      "pl": "Głęboka Kontemplacja",
       "kr_sha256": "e1417e8b328ab65ffc018b5252d595fb5d9af06fa6c3fbe1f777ada58f056a3b",
       "en_sha256": "848efc79cbd18276afb4b69199d46db7d1023888c7c3149341706f6bf7a849bd",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=40001002].name": {
-      "pl": "Crimson Point",
+      "pl": "Szkarłatny Punkt",
       "kr_sha256": "5711bfefa7eaa625e67946d34ede9e3e025b232b8fad4dde045f40728575aaed",
       "en_sha256": "58a8d69aab4a7cba29414fc5f5bba172643f4349c6e859c1c4c0209efd2ea41c",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=40001003].name": {
-      "pl": "Fate Lost",
+      "pl": "Utracony Los",
       "kr_sha256": "0c3443d129e717d19fcf6ce39ce1c37ce8a9aff67990b36e154f719d3b7d4217",
       "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=40001101].name": {
-      "pl": "Dimensional Bag [Ezra]",
+      "pl": "Torba Wymiarowa [Ezra]",
       "kr_sha256": "2521ab011458119466e922b86670be377ab362006469fc4ccdc5c7150d3a3961",
       "en_sha256": "bab561663ba855b8b143e57af5ca621cc530670b6e899dc0b8ce574fd9e53c16",
       "origin": "ai"
@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=40001102].name": {
-      "pl": "Detecti—I mean, Team Leader! We've Got Your Back!",
+      "pl": "Detekty— znaczy, Szefowo Zespołu! Możesz na Nas Liczyć!",
       "kr_sha256": "fffa778de4ef826e4be2286eb29efa120f0e08c17f16c392d92a62191041f0e2",
       "en_sha256": "a36f23e0843e66d6e6cf6369ae7e285b5e1823c72db15bab56ac0f81fe8dcc88",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=40001104].name": {
-      "pl": "Fate Lost",
+      "pl": "Utracony Los",
       "kr_sha256": "0c3443d129e717d19fcf6ce39ce1c37ce8a9aff67990b36e154f719d3b7d4217",
       "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591",
       "origin": "ai"
@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=40001206].name": {
-      "pl": "Effloresced E.G.O::Lavacrum Sanguinis",
+      "pl": "Rozkwitłe E.G.O::Lavacrum Sanguinis",
       "kr_sha256": "6914ac2611806111565117c278cd50ae093ec2f836d58153a1e778c21b110116",
       "en_sha256": "79362afbf60bcd934860e4b9a58e3ba11519415301c21e7317db8744fabfc088",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=40001208].name": {
-      "pl": "Fate Lost",
+      "pl": "Utracony Los",
       "kr_sha256": "0c3443d129e717d19fcf6ce39ce1c37ce8a9aff67990b36e154f719d3b7d4217",
       "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=40001301].name": {
-      "pl": "Special Airborne Operations Force - Abraxas Chariot",
+      "pl": "Specjalne Siły Powietrznodesantowe - Rydwan Abraxasa",
       "kr_sha256": "806b43af4a975478c2690b51b06e6558b31bcfee8f44222d39dc1eed87d2b53d",
       "en_sha256": "9b2dffca693f3aa3bce27709e9a99ec07444376ea76c9d1d2e3c351b19da8852",
       "origin": "ai"
@@ -451,7 +451,7 @@
       "origin": "ai"
     },
     "dataList[id=40001302].name": {
-      "pl": "Dismantle Prosthesis",
+      "pl": "Demontaż Protezy",
       "kr_sha256": "d1a59d30dfb38997b1e715afcd78ffb71f1dd88d331bf9814f3535537a2de2e1",
       "en_sha256": "57dc484f525be920b4ea4fcebd2df44ffbdabd8bd8555acc838069105ec671b9",
       "origin": "ai"
@@ -469,7 +469,7 @@
       "origin": "ai"
     },
     "dataList[id=40001304].name": {
-      "pl": "Halberd and Bastard Sword",
+      "pl": "Halabarda i Miecz Półtoraręczny",
       "kr_sha256": "becc20e86238c31153e39a870378cb192ce7dae57fcbf0cfdcefeece56f98d73",
       "en_sha256": "0bb67ec91b634b8cd3b2ceb4ca2b1008d8c16f6878b786344d624b4a1ca51f98",
       "origin": "ai"
@@ -505,7 +505,7 @@
       "origin": "ai"
     },
     "dataList[id=40001308].name": {
-      "pl": "Lend My Ear to the Inner Self, Hold onto the Representation of its Voice...",
+      "pl": "Nadstawić Ucha Wewnętrznej Jaźni, Uchwycić Wyobrażenie jej Głosu…",
       "kr_sha256": "f377ec3d90cc3be0595329153ff4c8aa88f0cc02fc1eecc7cf27e70333f64c3a",
       "en_sha256": "e3280bc42a1dfb0db2d7a891f86f5bf0316d69427af559ac7b59d099f2a8e1bc",
       "origin": "ai"
@@ -523,7 +523,7 @@
       "origin": "ai"
     },
     "dataList[id=40001309].name": {
-      "pl": "Withstand the Smoke",
+      "pl": "Przetrwać Dym",
       "kr_sha256": "2370084cb8fa6181fbe74563d68234e08c767d932ab9167e97ccf8d5dc998506",
       "en_sha256": "c41964f62ee640248721dfa35ed8d1b43692f51e0300786e838b4679efc29354",
       "origin": "ai"
@@ -541,7 +541,7 @@
       "origin": "ai"
     },
     "dataList[id=40001310].name": {
-      "pl": "Fate Lost",
+      "pl": "Utracony Los",
       "kr_sha256": "0c3443d129e717d19fcf6ce39ce1c37ce8a9aff67990b36e154f719d3b7d4217",
       "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591",
       "origin": "ai"
@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=40001501].name": {
-      "pl": "Wading Through a Dream, the Self Nowhere to be Found [無我夢中]",
+      "pl": "Brnąc przez Sen, Nigdzie nie Znajdując Siebie [無我夢中]",
       "kr_sha256": "b3a15870b4b74d3a1bbe8f07dbcdc06b47b45879818e8d67c989e8831e63715b",
       "en_sha256": "3fbbf722774680008eb198c9b08c879cc377ea57c018a3696bdc126e61384149",
       "origin": "ai"
@@ -589,7 +589,7 @@
       "origin": "ai"
     },
     "dataList[id=40001502].name": {
-      "pl": "Like the Naraka of Avīci and Raurava [阿鼻叫喚]",
+      "pl": "Jak Piekła Avīci i Raurava [阿鼻叫喚]",
       "kr_sha256": "7ebb5ad3022ca5975f6562f6280036c2b0fea8690faf23b6abb4b1bf358267ad",
       "en_sha256": "e2a1027c7088ae2a2f3dbe243feae2620c972ab0bd6bf41fb60dce00e9aa7816",
       "origin": "ai"
@@ -607,7 +607,7 @@
       "origin": "ai"
     },
     "dataList[id=40001503].name": {
-      "pl": "Severed and Torn until Even the Form is Undone [支離滅裂]",
+      "pl": "Rozerwane i Rozdarte, aż Rozpadnie się Nawet Forma [支離滅裂]",
       "kr_sha256": "d70647bb9ca4cf7c991bcf8df5ebed9fd4ccdb97adb7006cbed9878f1bed8acb",
       "en_sha256": "9ab45f46b2a92fdd59c9f62399dcf744c531d6f6c1fb5094127faf9ad0bca9b6",
       "origin": "ai"

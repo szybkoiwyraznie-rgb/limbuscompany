@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=951001].name": {
-      "pl": "Blue Resin",
+      "pl": "Niebieska Żywica",
       "kr_sha256": "97dc5b03f4e19848af8ff6626d79fbf3b1803ee59ffe873d077fedc32cfb9cf7",
       "en_sha256": "8b6cc5c5aec54939468d56a4466baaf73d839ee5853552750b1a6d64bb1d7dda",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=951701].name": {
-      "pl": "Noble be Thy Sacrifice",
+      "pl": "Szlachetna Jest Twa Ofiara",
       "kr_sha256": "cef65aed7cec6b44817063964c5075a072a0c5ede86c99b5930393ac72a12067",
       "en_sha256": "c7884d915f591789965b9f47ef213d8becbc7716aa7674223839051a49152fbe",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=951702].name": {
-      "pl": "Joy of Execution",
+      "pl": "Radość Egzekucji",
       "kr_sha256": "a6eba48ebded3b5516247a383eaca6bd549fd0d5894e17bc3a5fe3f2d0cd720b",
       "en_sha256": "608cfbc368c361d896dbc665df785e1a199ba455295b91facffdf3cdc85ebe91",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=951703].name": {
-      "pl": "Thou Shalt Hammer",
+      "pl": "Będziesz Kuł",
       "kr_sha256": "4ed6b5288282d388af6289ffc8ed158675f93435399c1dbbc1350c769625218f",
       "en_sha256": "957957bac2831d80e59a5a4d8ae83f16e3b7f9281689966a42d45a6f892c69cf",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=951801].name": {
-      "pl": "Lightning Rod",
+      "pl": "Piorunochron",
       "kr_sha256": "4cf9bee50242b3b7e2c292af572217ebfdb21f178a5ef3158d84109efdf9c080",
       "en_sha256": "5d907e09f9c22fec429d7e0e83ddf443cd4f6d0204328c3d7203456032a48dab",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=951802].name": {
-      "pl": "Lightning",
+      "pl": "Błyskawica",
       "kr_sha256": "cb427961331d503d491757460c23345ce4194040dee5178d4595ef81e3385109",
       "en_sha256": "41e68f2cdb3806bb899cb2f3c3d80a2171f37c85b60e8e486742234e4e5f5738",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=951803].name": {
-      "pl": "Breaking Pieces",
+      "pl": "Rozpadające się Odłamki",
       "kr_sha256": "838348bf714ba35f654c45ec550648c4ad4968875c694443c287dd044b42050c",
       "en_sha256": "ce8ab6783caa0cf8b621bfc6b4b3bcf8a26a52c81ea20d0103d064c96ca54622",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=951901].name": {
-      "pl": "Initiating Town Tour",
+      "pl": "Rozpoczęcie Wycieczki po Mieście",
       "kr_sha256": "ec7a8a55b311a3ffa20ebf5541b9e26bf951b576bbebf5fba6e73dc01d3a5dba",
       "en_sha256": "d53c75319f0dfe6f2bae8fac70f5bc7f8ca68c286042745aadf9ac94f6888e46",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=952001].name": {
-      "pl": "Damage Detected!",
+      "pl": "Wykryto Uszkodzenie!",
       "kr_sha256": "a987750cde8466af1fa7e453c5bb1f8668a4d3f524e1a9099484ff39f9efdd46",
       "en_sha256": "eb52bb18652d05acdf4d318cb85e93e07f7f173aeb1233d6af01e480d96d51d3",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=952101].name": {
-      "pl": "Blood Sac",
+      "pl": "Worek Krwi",
       "kr_sha256": "47d3096951d3359200b84e1d056019c949853b1943ec56e802b15161b4e976f5",
       "en_sha256": "1b1ed9a6bdd8fa3dcbc36493d7b51de8b707983c722984a33bf780d7e9118831",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=952201].name": {
-      "pl": "Pulsating Arms",
+      "pl": "Pulsujące Ramiona",
       "kr_sha256": "7ffd160b3a2f5c70bacd01f6b5a975d3cba32e7f0e349876b8d29785165d0756",
       "en_sha256": "381e4b3f0d17863e48f66a7bd0f7015f129690a6acb102489e50b2b9ae38faf7",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=952202].name": {
-      "pl": "Damaged Arms",
+      "pl": "Uszkodzone Ramiona",
       "kr_sha256": "220ea9e96ba0eb00eccbf58f97b942c682f6c99757600f4267e5ca89f6f5c5f6",
       "en_sha256": "ddb48969140a24f087ed8bba17d6ae9f605d3dd535306d12750921be4bc961f3",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=952203].name": {
-      "pl": "Regenerating Shell",
+      "pl": "Regenerująca się Skorupa",
       "kr_sha256": "3410b9b9fa553b935a22edec950b30505475161d320ed4135098f24dffdfec35",
       "en_sha256": "48b3adbc33fc07ba39638013600d963183985585a897b2a83f1cc75aa7358bd6",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=952204].name": {
-      "pl": "Frantic Eyes",
+      "pl": "Obłąkane Oczy",
       "kr_sha256": "ce208399403ba7bb1668616a734812faa5a55347f41f64e26a4cadabb5a5366e",
       "en_sha256": "b4cad6d2e8e0339cadf434db227aa0557def4b60a2525918c9d21c3b7deeacc3",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=952401].name": {
-      "pl": "HP Bullets",
+      "pl": "Pociski HP",
       "kr_sha256": "376fbf1e52c4ed5cec3d56382e1a532b7e53d0b5e2de563a78ba227c3e55444f",
       "en_sha256": "d45add37d7bc9689c7012ef5d7aa1232c344b3c8955d20b9072bec05eaa748bb",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=952701].name": {
-      "pl": "Overloaded HP Bullet",
+      "pl": "Przeciążony Pocisk HP",
       "kr_sha256": "633cf47c8ee13788160f974b681dd4be80e77ba49079055b6d0318ddd96c4613",
       "en_sha256": "b722da730392c954dbe15e1bc0ff836f8382ae8b5fc3881c7473fd560f6da18c",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=952702].name": {
-      "pl": "HP Ampule Injection",
+      "pl": "Wstrzyknięcie Ampułki HP",
       "kr_sha256": "0f745a282c8b6281e9b9c963a3de10b390d70b87e544648d40deae452065459c",
       "en_sha256": "1a4e166d6e92dc559535e02e6e96a500b7630104c16081da357029e5a16b0d49",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=952801].name": {
-      "pl": "Amplified Aggression",
+      "pl": "Spotęgowana Agresja",
       "kr_sha256": "98f82d3d11842e56469c72d894b22d82a6634f721580f6f2e535473151dcda13",
       "en_sha256": "eed31a997a353eea205d3f51cc2ae9653bd7fe4f69716f6d037b9fa779965068",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=952802].name": {
-      "pl": "Frenzy",
+      "pl": "Szał",
       "kr_sha256": "0ff25a2c05e21fd17aaec38bf0fbdc72b0e3caeffeee0b6983572d2d23611175",
       "en_sha256": "148b8f01ccb30c07d3bd3fb26370f7976cdc4a08a1e1d2c6be996306d8cc274e",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=952803].name": {
-      "pl": "Shimmering Rage",
+      "pl": "Migoczący Gniew",
       "kr_sha256": "6010f48f009be59792fa0f8d3a5c1bf6956bd7bcd8e85c020eea8718e37ed897",
       "en_sha256": "82afb2151d2e4f0d35a1c3355039828337881e14e5c28fca52559098fdeed4c6",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=952901].name": {
-      "pl": "Rotting Skin",
+      "pl": "Gnijąca Skóra",
       "kr_sha256": "be4362a4bcb32bcd77f4ce8f0e3857a60a0e76db4202ea81dd36f1e3116c0a2d",
       "en_sha256": "b4f1554b3d80cad5fe04051f956f87c3f8a5447c7152efce7e4669bb195c8ef7",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=952902].name": {
-      "pl": "Molt",
+      "pl": "Linienie",
       "kr_sha256": "558eb22fa6c0fcc8a4eecfa361afc504ad6024827fbd1bc9e08b0f01e992ab02",
       "en_sha256": "f716c5fd8cfd127490138852c8e25ffb708f00882043f38d64c8fa1183406ab5",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=952903].name": {
-      "pl": "Pained Writhing",
+      "pl": "Bolesne Wicie się",
       "kr_sha256": "dcef8aa70a6328797a778c545299963ecb08388a03507a9fb2da4b653ea6af47",
       "en_sha256": "ed1f1424ebabde5e33f7dbe7f5643d5bb3c842a983ec67e72fe5ee1fe47eed6b",
       "origin": "ai"
@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[id=952904].name": {
-      "pl": "Wriggling Instincts",
+      "pl": "Wijące się Instynkty",
       "kr_sha256": "a77f6c2b62c0bd26497de222876d4629789f95adca31c8b0fa3ad8dd4785a9a9",
       "en_sha256": "ad7b5aa0c04c5f041288276afc841f5f22ba9583b2b66a9b6d166d721c0c1295",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=953301].name": {
-      "pl": "Overflowing Ecstasy",
+      "pl": "Przelewająca się Ekstaza",
       "kr_sha256": "650f20eab0ddb68bddbace628105a1e846827792c19d708d71c0227f8999bfb0",
       "en_sha256": "1bdcd07b615ee1ed3cb750b0e157bd80a54a96774e6fe99cbe030f2e6643b764",
       "origin": "ai"
@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=953302].name": {
-      "pl": "Blooming Purity",
+      "pl": "Rozkwitła Czystość",
       "kr_sha256": "3f8141790a0ba56eaf70e016d99e2502d761967ce9087e95802279dc9d3542cf",
       "en_sha256": "cbd4306aa74dffcea61779b5e12f9e81e33ae1faf21c8b91dc6c2b5639751641",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=953303].name": {
-      "pl": "Flawless Flesh",
+      "pl": "Nieskazitelne Ciało",
       "kr_sha256": "6bc84a2b705d1f556e033509a4262c11ff203335f52c5323d1c919e6cd78d261",
       "en_sha256": "2ddfee0115f276f774d17016144c132abf07f0e4108b739433bab20545f95099",
       "origin": "ai"
@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=953402].name": {
-      "pl": "Cyclical Karma",
+      "pl": "Krążąca Karma",
       "kr_sha256": "656645b28ad534884624cbcacfd29e9602c755e4d963545c9254a17a1eec8dcb",
       "en_sha256": "c539442eb96381cf3335145048afd81d904a85a732b01387667dbd586768bc67",
       "origin": "ai"

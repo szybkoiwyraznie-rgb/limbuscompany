@@ -61,13 +61,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BongBong [Orange]
 
@@ -122,13 +122,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BongBong [Orange]
 
@@ -183,13 +183,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BunBun [Juicy Squeezer - Orange]
 
@@ -244,17 +244,17 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Fragile Orange Bubble** — przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń
+- **Krucha Pomarańczowa Bańka** — przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń
 podczas Starcia z **Umiejętnościami zużywającymi amunicję** Moc Starcia -3, a wszystkie monety jej Umiejętności ataku zmieniają się w zwykłe monety.
-- **Wandering Ordeal** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
+- **Wędrująca Próba** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Herd Migration" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
-- **Lasting Ordeal** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
+- **Trwająca Próba** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
 
 jeżeli przy próbie powrotu wszystkie sloty bojowe są zajęte, wycofuje 1 losową jednostkę BongBong i wraca na pole bitwy.
-- **Food Production** — przy pokonaniu wroga przywołuje 1 BongBong
+- **Produkcja Żywności** — przy pokonaniu wroga przywołuje 1 BongBong
 na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w następnej turze maksymalną liczbę BongBongów
 
 ### Etap 5-71
@@ -314,13 +314,13 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 **Pasywki:**
 
-- **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BongBong [Orange]
 
@@ -375,13 +375,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BongBong [Orange]
 
@@ -436,13 +436,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BunBun [Juicy Squeezer - Orange]
 
@@ -497,17 +497,17 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wandering Ordeal** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
+- **Wędrująca Próba** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Herd Migration" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
-- **Lasting Ordeal** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
+- **Trwająca Próba** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
 
 jeżeli przy próbie powrotu wszystkie sloty bojowe są zajęte, wycofuje 1 losową jednostkę BongBong i wraca na pole bitwy.
-- **Fragile Orange Bubble** — przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń
+- **Krucha Pomarańczowa Bańka** — przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń
 podczas Starcia z **Umiejętnościami zużywającymi amunicję** Moc Starcia -3, a wszystkie monety jej Umiejętności ataku zmieniają się w zwykłe monety.
-- **Food Production** — przy pokonaniu wroga przywołuje 1 BongBong
+- **Produkcja Żywności** — przy pokonaniu wroga przywołuje 1 BongBong
 na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w następnej turze maksymalną liczbę BongBongów
 
 ### Etap 5-72
@@ -567,13 +567,13 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 **Pasywki:**
 
-- **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BongBong [Orange]
 
@@ -628,13 +628,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BongBong [Orange]
 
@@ -689,13 +689,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BunBun [Juicy Squeezer - Orange]
 
@@ -750,17 +750,17 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Fragile Orange Bubble** — przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń
+- **Krucha Pomarańczowa Bańka** — przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń
 podczas Starcia z **Umiejętnościami zużywającymi amunicję** Moc Starcia -3, a wszystkie monety jej Umiejętności ataku zmieniają się w zwykłe monety.
-- **Wandering Ordeal** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
+- **Wędrująca Próba** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Herd Migration" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
-- **Lasting Ordeal** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
+- **Trwająca Próba** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
 
 jeżeli przy próbie powrotu wszystkie sloty bojowe są zajęte, wycofuje 1 losową jednostkę BongBong i wraca na pole bitwy.
-- **Food Production** — przy pokonaniu wroga przywołuje 1 BongBong
+- **Produkcja Żywności** — przy pokonaniu wroga przywołuje 1 BongBong
 na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w następnej turze maksymalną liczbę BongBongów
 
 ### Etap 5-73
@@ -820,13 +820,13 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 **Pasywki:**
 
-- **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BongBong [Orange]
 
@@ -881,13 +881,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BongBong [Orange]
 
@@ -942,13 +942,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BunBun [Juicy Squeezer - Orange]
 
@@ -1003,15 +1003,15 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wandering Ordeal** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
+- **Wędrująca Próba** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Herd Migration" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
-- **Lasting Ordeal** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
+- **Trwająca Próba** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
 
 jeżeli przy próbie powrotu wszystkie sloty bojowe są zajęte, wycofuje 1 losową jednostkę BongBong i wraca na pole bitwy.
-- **Fragile Orange Bubble** — przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń
+- **Krucha Pomarańczowa Bańka** — przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń
 podczas Starcia z **Umiejętnościami zużywającymi amunicję** Moc Starcia -3, a wszystkie monety jej Umiejętności ataku zmieniają się w zwykłe monety.
-- **Food Production** — przy pokonaniu wroga przywołuje 1 BongBong
+- **Produkcja Żywności** — przy pokonaniu wroga przywołuje 1 BongBong
 na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w następnej turze maksymalną liczbę BongBongów

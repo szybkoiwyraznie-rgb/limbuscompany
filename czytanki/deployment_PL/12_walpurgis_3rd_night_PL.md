@@ -96,12 +96,12 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Momentary Satiation** — na koniec tury: jeżeli sojusznik z [Przygotowane Mięso] ma 1 HP, zabija tego sojusznika; następnie wszystkie Części zyskują 5 [Wrażliwość], [Spadek Mocy Ataku] i [Spadek Mocy Obrony].
-- **Ravening Hunger** — na początku tury: jeżeli są żyjący sojusznicy z HP 25%- lub mniej, zabija wszystkich sojuszników.
+- **Chwilowa Sytość** — na koniec tury: jeżeli sojusznik z [Przygotowane Mięso] ma 1 HP, zabija tego sojusznika; następnie wszystkie Części zyskują 5 [Wrażliwość], [Spadek Mocy Ataku] i [Spadek Mocy Obrony].
+- **Zarłaczny Głód** — na początku tury: jeżeli są żyjący sojusznicy z HP 25%- lub mniej, zabija wszystkich sojuszników.
 przywraca HP równe (zabici sojusznicy x 5)% Maks. HP Core.
 na koniec tury: bez żyjących sojuszników, zyskuje 20 [Wzrost Mocy Ataku] w następnej turze.
-- **Torn Arm** — gdy Ramię zostaje zniszczone, co turę na początku tury Korpus zyskuje 5 Krwawienia.
-- **Invitation to a Meal** — na koniec tury: wszyscy Grzesznicy przywracają 10 Poczytalności i zyskują +1 zasobu E.G.O każdego Atrybutu
+- **Rozdarte Ramię** — gdy Ramię zostaje zniszczone, co turę na początku tury Korpus zyskuje 5 Krwawienia.
+- **Zaproszenie na Posiłek** — na koniec tury: wszyscy Grzesznicy przywracają 10 Poczytalności i zyskują +1 zasobu E.G.O każdego Atrybutu
 
 #### Zbitka Wróżek
 
@@ -155,8 +155,8 @@ na koniec tury: bez żyjących sojuszników, zyskuje 20 [Wzrost Mocy Ataku] w na
 
 **Pasywki:**
 
-- **Care** — na początku tury: przywraca HP równe 15% Maks. HP
-- **Keep It Fresh** — HP nie spada poniżej 1
+- **Troska** — na początku tury: przywraca HP równe 15% Maks. HP
+- **Zachowanie Świeżości** — HP nie spada poniżej 1
 
 ### Etap 5-56
 
@@ -256,14 +256,14 @@ na koniec tury: bez żyjących sojuszników, zyskuje 20 [Wzrost Mocy Ataku] w na
 
 **Pasywki:**
 
-- **Torn Arm** — gdy Ramię zostaje zniszczone, co turę na początku tury Korpus zyskuje 5 Krwawienia.
-- **Empty Belly** — na koniec tury: jeżeli sojusznik z [Przygotowane Mięso] jest Przełamany, zabija tego sojusznika.
-- **Bottomless Hunger** — po zabiciu sojusznika przywraca 20 HP Core, a w następnej turze zyskuje 1 [Wrażliwość].
-- **Hunger** — na koniec tury: jeżeli jednostka nie zdołała zabić sojusznika z Prepared Meat, zyskuje 1 [Głód]. przy 75%- HP, zyskuje 2. przy 50%- HP, zyskuje 3.
+- **Rozdarte Ramię** — gdy Ramię zostaje zniszczone, co turę na początku tury Korpus zyskuje 5 Krwawienia.
+- **Pusty Brzuch** — na koniec tury: jeżeli sojusznik z [Przygotowane Mięso] jest Przełamany, zabija tego sojusznika.
+- **Nienasycony Głód** — po zabiciu sojusznika przywraca 20 HP Core, a w następnej turze zyskuje 1 [Wrażliwość].
+- **Głód** — na koniec tury: jeżeli jednostka nie zdołała zabić sojusznika z Prepared Meat, zyskuje 1 [Głód]. przy 75%- HP, zyskuje 2. przy 50%- HP, zyskuje 3.
 na początku tury: jeżeli jednostka zabiła sojusznika z Prepared Meat, traci 1 [Głód].
-- **Momentary Satiation** — na koniec tury: przy 0 [Głód], zyskuje (liczba sojuszników zabitych w tej turze x 3) [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony].
-- **Ravening Hunger** — na koniec tury: przy 4 [Głód], zmienia wzór na silniejszy.
-- **Invitation to a Meal** — na koniec tury: wszyscy Grzesznicy przywracają 10 Poczytalności i zyskują +1 zasobu E.G.O każdego Atrybutu
+- **Chwilowa Sytość** — na koniec tury: przy 0 [Głód], zyskuje (liczba sojuszników zabitych w tej turze x 3) [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony].
+- **Zarłaczny Głód** — na koniec tury: przy 4 [Głód], zmienia wzór na silniejszy.
+- **Zaproszenie na Posiłek** — na koniec tury: wszyscy Grzesznicy przywracają 10 Poczytalności i zyskują +1 zasobu E.G.O każdego Atrybutu
 
 #### Zbitka Wróżek
 
@@ -317,7 +317,7 @@ na początku tury: jeżeli jednostka zabiła sojusznika z Prepared Meat, traci 1
 
 **Pasywki:**
 
-- **Care** — na początku tury: przywraca HP równe 15% Maks. HP
+- **Troska** — na początku tury: przywraca HP równe 15% Maks. HP
 
 ### Etap 5-57
 
@@ -411,12 +411,12 @@ na początku tury: jeżeli jednostka zabiła sojusznika z Prepared Meat, traci 1
 
 **Pasywki:**
 
-- **Momentary Satiation** — na koniec tury: jeżeli sojusznik z [Przygotowane Mięso] ma 1 HP, zabija tego sojusznika; następnie wszystkie Części zyskują 5 [Wrażliwość], [Spadek Mocy Ataku] i [Spadek Mocy Obrony].
-- **Ravening Hunger** — na początku tury: jeżeli są żyjący sojusznicy z HP 25%- lub mniej, zabija wszystkich sojuszników.
+- **Chwilowa Sytość** — na koniec tury: jeżeli sojusznik z [Przygotowane Mięso] ma 1 HP, zabija tego sojusznika; następnie wszystkie Części zyskują 5 [Wrażliwość], [Spadek Mocy Ataku] i [Spadek Mocy Obrony].
+- **Zarłaczny Głód** — na początku tury: jeżeli są żyjący sojusznicy z HP 25%- lub mniej, zabija wszystkich sojuszników.
 przywraca HP równe (zabici sojusznicy x 5)% Maks. HP Core.
 na koniec tury: bez żyjących sojuszników, zyskuje 20 [Wzrost Mocy Ataku] w następnej turze.
-- **Torn Arm** — gdy Ramię zostaje zniszczone, co turę na początku tury Korpus zyskuje 5 Krwawienia.
-- **Invitation to a Meal** — na koniec tury: wszyscy Grzesznicy przywracają 10 Poczytalności i zyskują +1 zasobu E.G.O każdego Atrybutu
+- **Rozdarte Ramię** — gdy Ramię zostaje zniszczone, co turę na początku tury Korpus zyskuje 5 Krwawienia.
+- **Zaproszenie na Posiłek** — na koniec tury: wszyscy Grzesznicy przywracają 10 Poczytalności i zyskują +1 zasobu E.G.O każdego Atrybutu
 
 #### Zbitka Wróżek
 
@@ -470,5 +470,5 @@ na koniec tury: bez żyjących sojuszników, zyskuje 20 [Wzrost Mocy Ataku] w na
 
 **Pasywki:**
 
-- **Care** — na początku tury: przywraca HP równe 15% Maks. HP
-- **Keep It Fresh** — HP nie spada poniżej 1
+- **Troska** — na początku tury: przywraca HP równe 15% Maks. HP
+- **Zachowanie Świeżości** — HP nie spada poniżej 1

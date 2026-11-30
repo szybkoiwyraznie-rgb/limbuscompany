@@ -48,7 +48,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Etap 2 · Atak kurczaków 2
@@ -95,7 +95,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Przytłoczony Strażnik Punktu Kontrolnego K Corp.
@@ -138,7 +138,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Oszołomiony Strażnik Punktu Kontrolnego K Corp.
@@ -181,7 +181,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Oślepiony Strażnik Punktu Kontrolnego K Corp.
@@ -230,7 +230,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Etap 3 · Hell’s Chicken
@@ -284,7 +284,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -333,7 +333,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 ### Etap 4 · Hell’s Chicken 2
 
@@ -386,7 +386,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -435,7 +435,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -484,7 +484,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 ### Etap 5 · Danie z kurczaka, poproszę
 
@@ -538,7 +538,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -587,7 +587,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -636,7 +636,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 #### Tata Bongy
 
@@ -703,9 +703,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Vigorous Volaille** — na koniec tury, przywraca 5 HP za każdą Raw Chicken w walce.
-- **Fragile Fowl** — gdy Część zostaje zniszczona, co turę zyskuje 1 Wrażliwości za każdą Raw Chicken, która padła przed zniszczeniem tej Części.
-- **Powerful Poussin** — jeżeli Część nie jest zniszczona, co turę zyskuje 1 Wzrost Obrażeń za każdą żywą Raw Chicken.
+- **Wigorny Kurczak** — na koniec tury, przywraca 5 HP za każdą Raw Chicken w walce.
+- **Kruchy Kurczak** — gdy Część zostaje zniszczona, co turę zyskuje 1 Wrażliwości za każdą Raw Chicken, która padła przed zniszczeniem tej Części.
+- **Potężny Kurczak** — jeżeli Część nie jest zniszczona, co turę zyskuje 1 Wzrost Obrażeń za każdą żywą Raw Chicken.
 
 ### Etap 6 · Danie z kurczaka, poproszę 2
 
@@ -758,7 +758,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -807,7 +807,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -856,8 +856,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
-- **Bongy Chicken Beefs Up** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Nabiera Krzepy** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -906,7 +906,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 ### Etap 7 · Kurczakowy MasterChef
 
@@ -959,7 +959,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -1008,8 +1008,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
-- **Bongy Chicken Beefs Up** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Nabiera Krzepy** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -1058,7 +1058,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 ### Etap 8 · Kurczakowy MasterChef
 
@@ -1111,7 +1111,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -1160,7 +1160,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -1209,7 +1209,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -1258,8 +1258,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
-- **Bongy Chicken Beefs Up** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Nabiera Krzepy** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
 
 ### Etap 9 · Głębie właściciela: wersja łagodna
 
@@ -1330,9 +1330,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Vigorous Volaille** — na koniec tury, przywraca 5 HP za każdą Raw Chicken w walce.
-- **Fragile Fowl** — gdy Część zostaje zniszczona, co turę zyskuje 1 Wrażliwości za każdą Raw Chicken, która padła przed zniszczeniem tej Części.
-- **Powerful Poussin** — jeżeli Część nie jest zniszczona, co turę zyskuje 1 Wzrost Obrażeń za każdą żywą Raw Chicken.
+- **Wigorny Kurczak** — na koniec tury, przywraca 5 HP za każdą Raw Chicken w walce.
+- **Kruchy Kurczak** — gdy Część zostaje zniszczona, co turę zyskuje 1 Wrażliwości za każdą Raw Chicken, która padła przed zniszczeniem tej Części.
+- **Potężny Kurczak** — jeżeli Część nie jest zniszczona, co turę zyskuje 1 Wzrost Obrażeń za każdą żywą Raw Chicken.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -1381,7 +1381,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -1430,7 +1430,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -1479,8 +1479,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
-- **Bongy Chicken Beefs Up** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Nabiera Krzepy** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -1529,7 +1529,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 ### Etap 10 · Głębie właściciela: wersja ostra
 
@@ -1600,10 +1600,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Vigorous Volaille** — na koniec tury, przywraca 5 HP za każdą Raw Chicken w walce.
-- **Gloomy Gallus** — na koniec tury, zadaje 5 obrażeń Poczytalności wszystkim wrogom za każdą Raw Chicken w walce.
-- **Fragile Fowl** — gdy Część zostaje zniszczona, co turę zyskuje 1 Wrażliwości za każdą Raw Chicken, która padła przed zniszczeniem tej Części.
-- **Powerful Poussin** — jeżeli Część nie jest zniszczona, co turę zyskuje 1 Wzrost Obrażeń za każdą żywą Raw Chicken.
+- **Wigorny Kurczak** — na koniec tury, przywraca 5 HP za każdą Raw Chicken w walce.
+- **Przygnębiony Kurczak** — na koniec tury, zadaje 5 obrażeń Poczytalności wszystkim wrogom za każdą Raw Chicken w walce.
+- **Kruchy Kurczak** — gdy Część zostaje zniszczona, co turę zyskuje 1 Wrażliwości za każdą Raw Chicken, która padła przed zniszczeniem tej Części.
+- **Potężny Kurczak** — jeżeli Część nie jest zniszczona, co turę zyskuje 1 Wzrost Obrażeń za każdą żywą Raw Chicken.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -1652,7 +1652,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -1701,7 +1701,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -1750,8 +1750,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
-- **Bongy Chicken Beefs Up** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Nabiera Krzepy** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
 
 #### Głowokurczak a.k.a. Bongy
 
@@ -1800,4 +1800,4 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Chicken Struts** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.

@@ -1647,7 +1647,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 **Pasywki:**
 
 - **Pochwa Przesiąknięta Urazą** — gdy „To Claim Your Bones" znajduje się w slocie Umiejętności, zyskuje [Narastający Żal] na początku tury. Usuwa [Narastający Żal] na koniec tury
-- **Blade Dance** — przy 20% HP zmienia wzorzec.
+- **Taniec Ostrzy** — przy 20% HP zmienia wzorzec.
 przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od następnej tury. [Narastający Żal] nie wygasa
 - **Narastający Żal** — przy otrzymaniu obrażeń z [Zatonięcie], zyskuje w następnej turze 1 Spadek Poziomu Obrony. (5 razy na turę)
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -1778,7 +1778,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Peccatulum Invidiae
@@ -2538,7 +2538,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 - **Walka Wręcz** — jeżeli Szybkość tej jednostki jest większa niż celu, zadaje +10% obrażeń za każdy punkt różnicy Szybkości (maks. 30%)
 jeżeli Szybkość tej jednostki jest mniejsza niż celu, zadaje 10% mniej obrażeń za każdy punkt różnicy Szybkości (maks. 30%)
 - **Szarża** — Minimalna i Maksymalna Szybkość +1 za każde 5 [Oddech] (maks. 4)
-- **Summon Targets** — przy 75%- HP, zmienia wzorzec
+- **Przyzwanie Celów** — przy 75%- HP, zmienia wzorzec
 przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następnie nakłada Napiętnowanego na cel z najniższym aktualnym HP
 - Minimalna i Maksymalna Szybkość tej jednostki wynosi 1.
 - zyskuje 300 HP Tarczy.
@@ -2597,7 +2597,7 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
 
 #### Zrobiłem Się Mocny! Serio?
 
@@ -2652,7 +2652,7 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
 
 #### Chcesz oberwać? Mocno?
 
@@ -2719,7 +2719,7 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 2 Ochrony.
+- **Musisz Stać się Silny** — na początku tury zyskuje 2 Ochrony.
 
 #### Były Szef Wydziału G Corp.
 
@@ -2773,9 +2773,9 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 **Pasywki:**
 
-- **Designated Execution** — gdy jednostka ginie od Der Fluchschütze, nakłada na Der Fluchschütze 1 [Pośpiech], 1 [Wzrost Mocy Ataku] i 2 [Wzrost Obrażeń] w następnej turze
-- **First Strike Wins** — gdy jednostka ginie od Grzesznika, daje 3 zasoby E.G.O atrybutu Umiejętności, która ją zabiła
-- **Not Me** — jeżeli jednostka nie ma Napiętnowanego na początku walki, zyskuje 300 Tarczy.
+- **Wyznaczona Egzekucja** — gdy jednostka ginie od Der Fluchschütze, nakłada na Der Fluchschütze 1 [Pośpiech], 1 [Wzrost Mocy Ataku] i 2 [Wzrost Obrażeń] w następnej turze
+- **Pierwszy Cios Wygrywa** — gdy jednostka ginie od Grzesznika, daje 3 zasoby E.G.O atrybutu Umiejętności, która ją zabiła
+- **To Nie Ja** — jeżeli jednostka nie ma Napiętnowanego na początku walki, zyskuje 300 Tarczy.
 
 #### Były Szef Wydziału G Corp.
 
@@ -2817,9 +2817,9 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 **Pasywki:**
 
-- **Designated Execution** — gdy jednostka ginie od Der Fluchschütze, nakłada na Der Fluchschütze 1 [Pośpiech], 1 [Wzrost Mocy Ataku] i 2 [Wzrost Obrażeń] w następnej turze
-- **First Strike Wins** — gdy jednostka ginie od Grzesznika, daje 3 zasoby E.G.O atrybutu Umiejętności, która ją zabiła
-- **Not Me** — jeżeli jednostka nie ma Napiętnowanego na początku walki, zyskuje 300 Tarczy.
+- **Wyznaczona Egzekucja** — gdy jednostka ginie od Der Fluchschütze, nakłada na Der Fluchschütze 1 [Pośpiech], 1 [Wzrost Mocy Ataku] i 2 [Wzrost Obrażeń] w następnej turze
+- **Pierwszy Cios Wygrywa** — gdy jednostka ginie od Grzesznika, daje 3 zasoby E.G.O atrybutu Umiejętności, która ją zabiła
+- **To Nie Ja** — jeżeli jednostka nie ma Napiętnowanego na początku walki, zyskuje 300 Tarczy.
 
 ## Część: Część `a1c972`
 
@@ -2941,10 +2941,10 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 **Pasywki:**
 
-- **Charge Circuitry Activation** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Sparring Complete** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
+- **Sparing Zakończony** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
 
 ### Etap 14
 
@@ -3006,8 +3006,8 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 **Pasywki:**
 
-- **Sparring Complete** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Sparing Zakończony** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ### Etap 15
@@ -3072,13 +3072,13 @@ Początek Tury: zyskaj 3 [Wzrost Obrażeń] i 2 [Wrażliwość]
 
 **Pasywki:**
 
-- **Wicked Energy** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa do 3 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Nikczemna Energia** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa do 3 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Sparring Complete** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
-- **Slightly Relieved Burdens** — na Początku tury przywraca 5 SP
+- **Sparing Zakończony** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
+- **Nieco Lżejsze Brzemię** — na Początku tury przywraca 5 SP
 na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
-- **Burden of Responsibility** — w tej walce, gdy HP tej jednostki spadnie do 50% Maks. HP lub mniej, od następnej tury zyskuje 2 [Wzrost Obrażeń] co turę
+- **Brzemię Odpowiedzialności** — w tej walce, gdy HP tej jednostki spadnie do 50% Maks. HP lub mniej, od następnej tury zyskuje 2 [Wzrost Obrażeń] co turę
 
 ### Etap 16
 
@@ -3140,7 +3140,7 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 **Pasywki:**
 
-- **Sparring Complete** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
+- **Sparing Zakończony** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
 
 ### Etap 17
 
@@ -3210,13 +3210,13 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Determination** — gdy dochodzi do siebie z Przełamania, zyskuje 1 [Wzrost Mocy Ataku]
-- **Fruits of Education** — przy wejściu na etap zyskuje [Tęsknota za Wykluciem] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach
-- **If I lend my ear to the inner self...** — na Początku tury, jeżeli jednostka jest w Przełamaniu, dochodzi do siebie z Przełamania, a następnie zyskuje [Pewien Znak] (1 raz na walkę)
+- **Determinacja** — gdy dochodzi do siebie z Przełamania, zyskuje 1 [Wzrost Mocy Ataku]
+- **Owoce Nauki** — przy wejściu na etap zyskuje [Tęsknota za Wykluciem] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach
+- **Jeśli nadstawię ucha wewnętrznej jaźni…** — na Początku tury, jeżeli jednostka jest w Przełamaniu, dochodzi do siebie z Przełamania, a następnie zyskuje [Pewien Znak] (1 raz na walkę)
 - każda Umiejętność użyta po uruchomieniu tego efektu ma Niezniszczalne Monety
-- **Sparring Complete** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
+- **Sparing Zakończony** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
 
 ## Pula Część `cultivation` — jednostki bez przypisanego etapu
 
@@ -3302,22 +3302,22 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 **Pasywki:**
 
-- **Former Heishou - Wu Adept** — Początek walki: SP tej jednostki zostaje ustalone na -15, zyskuje 3 [Kroczący【Wu】] i 1 [Szalone Kwitnienie]
+- **Była Heishou - Adeptka Wu** — Początek walki: SP tej jednostki zostaje ustalone na -15, zyskuje 3 [Kroczący【Wu】] i 1 [Szalone Kwitnienie]
 otrzymuje o 50% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] (zaokrąglane w dół)
 
 przy trafieniu rozbitym [Moneta Niezniszczalna]em nie uruchamia efektu [Rozdarcie] celu (nie zużywa też jego Licznika)
 
 zadaje +50% obrażeń Przełamanym wrogom
-- **I will trample... and crush you to mulch** — jeżeli jednostka ma [Kroczący【Wu】], nakłada 1 [Wstrząs Mózgu] na główny cel za każdym razem, gdy uruchamia na nim [Wybuch Wstrząsu]
-- **Soul Lost in Daylight (魂飛中天)** — jeżeli jednostka ma [Kroczący【Wu】], zyskuje 1 [Odrzut] przy trafieniu Umiejętnością uruchamiającą [Wybuch Wstrząsu] na celach bez [Wstrząs] (nie zyskuje [Odrzut], jeżeli Licznik osiągnął maksimum)
+- **Zdepczę… i zmiażdżę cię na miazgę** — jeżeli jednostka ma [Kroczący【Wu】], nakłada 1 [Wstrząs Mózgu] na główny cel za każdym razem, gdy uruchamia na nim [Wybuch Wstrząsu]
+- **Dusza Zagubiona w Biały Dzień (魂飛中天)** — jeżeli jednostka ma [Kroczący【Wu】], zyskuje 1 [Odrzut] przy trafieniu Umiejętnością uruchamiającą [Wybuch Wstrząsu] na celach bez [Wstrząs] (nie zyskuje [Odrzut], jeżeli Licznik osiągnął maksimum)
 
 na koniec tury, jeżeli Licznik [Odrzut] jednostki osiągnął maksimum, zużywa go cały, a następnie traci 1 [Kroczący【Wu】] w następnej turze
-- **I'll scrape every filthy scale off your skin...** — na Początku tury zyskuje 1 [Wzrost Poziomu Ataku] za każde 2 Szybkości tej jednostki (maks. 2)
+- **Zedrę ci z ciała każdą plugawą łuskę…** — na Początku tury zyskuje 1 [Wzrost Poziomu Ataku] za każde 2 Szybkości tej jednostki (maks. 2)
 przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Obrażeń Uderzenia]
-- **Intrepid trespasser...!** — po przegranej w Starciu: jeżeli Moneta celu była Monetą Plus, cel przywraca 5 SP; jeżeli była Monetą Minus, cel traci 5 SP (nie uruchamia się, jeżeli SP celu wynosi -40 lub mniej), a następnie daje 2 zasoby E.G.O Afinności Umiejętności użytej przez cel (3 razy na turę)
+- **Zuchwały intruzie…!** — po przegranej w Starciu: jeżeli Moneta celu była Monetą Plus, cel przywraca 5 SP; jeżeli była Monetą Minus, cel traci 5 SP (nie uruchamia się, jeżeli SP celu wynosi -40 lub mniej), a następnie daje 2 zasoby E.G.O Afinności Umiejętności użytej przez cel (3 razy na turę)
 - jeżeli Afinnością Umiejętności był Gniew albo Obżarstwo, dodatkowo daje 2 zasoby E.G.O Afinności, których ma najmniej
 
-#### Night Drifter of the Drunken Palm
+#### Pijanica Nocny Wędrowiec
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3381,12 +3381,12 @@ przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Ob
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Damage Taken** — przy otrzymaniu trafienia podczas fazy walki: +20% obrażeń w tej turze
+- **Otrzymane Obrażenia** — przy otrzymaniu trafienia podczas fazy walki: +20% obrażeń w tej turze
 podczas fazy walki: po przegranej w Starciu otrzymuje +15% obrażeń od tej Umiejętności
-- **Plastered Training** — zadaje +2% obrażeń za każde 1% brakującego HP jednostki (maks. 100%)
-- **Well, well... Hic. This won't do** — przy 50% HP dochodzi do siebie z Przełamania i kończy tę turę.
+- **Trening po Pijaku** — zadaje +2% obrażeń za każde 1% brakującego HP jednostki (maks. 100%)
+- **No, no… Hik. Tak nie może być** — przy 50% HP dochodzi do siebie z Przełamania i kończy tę turę.
 Szybkość w następnej turze jest ustalona na 10
 
 #### jednostka 91026
@@ -3439,11 +3439,11 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Determination** — gdy dochodzi do siebie z Przełamania, zyskuje 1 [Wzrost Mocy Ataku]
-- **Fruits of Education** — przy wejściu na etap zyskuje [Tęsknota za Wykluciem] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach
-- **If I lend my ear to the inner self...** — na Początku tury, jeżeli jednostka jest w Przełamaniu, dochodzi do siebie z Przełamania, a następnie zyskuje [Pewien Znak] (1 raz na walkę)
+- **Determinacja** — gdy dochodzi do siebie z Przełamania, zyskuje 1 [Wzrost Mocy Ataku]
+- **Owoce Nauki** — przy wejściu na etap zyskuje [Tęsknota za Wykluciem] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach
+- **Jeśli nadstawię ucha wewnętrznej jaźni…** — na Początku tury, jeżeli jednostka jest w Przełamaniu, dochodzi do siebie z Przełamania, a następnie zyskuje [Pewien Znak] (1 raz na walkę)
 - każda Umiejętność użyta po uruchomieniu tego efektu ma Niezniszczalne Monety
 
 ## Część: Część `event1`
@@ -4552,7 +4552,7 @@ przy HP równym 55% lub mniej używa potężnej Umiejętności niezależnie od L
 
 jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niższa niż 5, na koniec Ataku nakłada 1 [Krwawienie] i +2 Licznika [Krwawienie] (1 raz na Umiejętność, 2 razy na turę, priorytet: główny cel)
 - **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie] (1 raz na turę)
-- **Yield My Flesh** — zadaje i otrzymuje +20% obrażeń przy trafieniu krytycznym w starciu z Kimem w Bambusowym Kapeluszu
+- **Poświęcić Ciało** — zadaje i otrzymuje +20% obrażeń przy trafieniu krytycznym w starciu z Kimem w Bambusowym Kapeluszu
 
 #### Ch'unokkun - Incapacitate
 
@@ -4985,13 +4985,13 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Pasywki:**
 
-- **The Last Breath** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
+- **Ostatni Oddech** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
 
 na Początku tury przy 20+ Siły [Oddech] wyposaża „Slash Series” w skrajnie lewy Slot
-- **Bearing of a Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
+- **Postawa Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
 
 Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)
-- **A Breath Taken Together** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
+- **Oddech Wzięty Razem** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
 
 na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuje 1 [Wzrost Obrażeń Cięcia] i nakłada +2 Licznika [Krwawienie]
 - **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie]
@@ -5042,13 +5042,13 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 **Pasywki:**
 
-- **The Last Breath** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
+- **Ostatni Oddech** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
 
 na Początku tury przy 20+ Siły [Oddech] wyposaża „Slash Series” w skrajnie lewy Slot
-- **Bearing of a Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
+- **Postawa Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
 
 Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)
-- **A Breath Taken Together** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
+- **Oddech Wzięty Razem** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
 
 na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuje 1 [Wzrost Obrażeń Cięcia] i nakłada +2 Licznika [Krwawienie]
 - **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie]
@@ -5099,13 +5099,13 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 **Pasywki:**
 
-- **The Last Breath** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
+- **Ostatni Oddech** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
 
 na Początku tury przy 20+ Siły [Oddech] wyposaża „Slash Series” w skrajnie lewy Slot
-- **Bearing of a Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
+- **Postawa Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
 
 Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)
-- **A Breath Taken Together** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
+- **Oddech Wzięty Razem** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
 
 na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuje 1 [Wzrost Obrażeń Cięcia] i nakłada +2 Licznika [Krwawienie]
 - **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie]
@@ -5156,13 +5156,13 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 **Pasywki:**
 
-- **The Last Breath** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
+- **Ostatni Oddech** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
 
 na Początku tury przy 20+ Siły [Oddech] wyposaża „Slash Series” w skrajnie lewy Slot
-- **Bearing of a Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
+- **Postawa Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
 
 Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)
-- **A Breath Taken Together** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
+- **Oddech Wzięty Razem** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
 
 na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuje 1 [Wzrost Obrażeń Cięcia] i nakłada +2 Licznika [Krwawienie]
 - **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie]
@@ -5262,7 +5262,7 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 **Pasywki:**
 
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Dłoń Świętego
 
@@ -5384,7 +5384,7 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 **Pasywki:**
 
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Założyciel Głębin
 
@@ -5415,9 +5415,9 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 **Pasywki:**
 
-- **In-depth Cognition** — -0.5 do wszystkich Odporności Afiniczności
-- **Propagatory Instinct** — po śmierci, tworzy [Piętno Głębin] na terenie jednostek sojuszniczych w następnej turze.
-- **Nethersea Brand Utopia** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Końcowa +1 i Moc Monety +1, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+- **Dogłębne Poznanie** — -0.5 do wszystkich Odporności Afiniczności
+- **Instynkt Rozprzestrzeniania** — po śmierci, tworzy [Piętno Głębin] na terenie jednostek sojuszniczych w następnej turze.
+- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Głębin]: zyskuje Moc Końcowa +1 i Moc Monety +1, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 #### Wydzielacz Głębin
 
@@ -5448,7 +5448,7 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 **Pasywki:**
 
-- **Nethersea Brand Utopia** — Umiejętności ataku wyznaczają najbliższego wroga jako główny cel i wybierają cele drugorzędne od przodu
+- **Utopia Piętna Morza Otchłani** — Umiejętności ataku wyznaczają najbliższego wroga jako główny cel i wybierają cele drugorzędne od przodu
 
 
 gdy jednostka znajduje się na [Piętno Głębin]...
@@ -5475,7 +5475,7 @@ gdy jednostka znajduje się na [Piętno Głębin]...
 
 **Pasywki:**
 
-- **Debris Removal** — Szybkość jednostki jest stała: 1. pojawia się w stanie nieaktywnym w walkach, w których może wystąpić [Piętno Głębin].
+- **Usuwanie Gruzu** — Szybkość jednostki jest stała: 1. pojawia się w stanie nieaktywnym w walkach, w których może wystąpić [Piętno Głębin].
 
 gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i podatna na obrażenia.
 - gdy HP jednostki spadnie do 1 od obrażeń, uruchamia Hand of the Saint i usuwa całe [Piętno Głębin] z pola walki. po uruchomieniu tego efektu, Hand of the Saint jest nieaktywna przez następną turę.
@@ -5538,10 +5538,10 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 
 **Pasywki:**
 
-- **Golden Time I** — na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Time Recoil I** — po uaktywnieniu Golden Time, zyskuje 2 [Wrażliwość] na początku następnej tury
-- **Ready to Borrow Time** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony Czas Korporacji T], zyskuje +5 Licznika Wstrząsu
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Złoty Czas I** — na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
+- **Odrzut Czasu I** — po uaktywnieniu Golden Time, zyskuje 2 [Wrażliwość] na początku następnej tury
+- **Gotowość do Pożyczenia Czasu** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony Czas Korporacji T], zyskuje +5 Licznika Wstrząsu
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### T Corp. Class 3 Collector - Neutralize
 
@@ -5601,10 +5601,10 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 
 **Pasywki:**
 
-- **Golden Time II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Time Recoil II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
+- **Złoty Czas II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
+- **Odrzut Czasu II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
 - **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### T Corp. Class 3 Collector - Suppress
 
@@ -5664,10 +5664,10 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 
 **Pasywki:**
 
-- **Golden Time II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Time Recoil II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
+- **Złoty Czas II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
+- **Odrzut Czasu II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
 - **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### T Corp. Class 3 Collector - Suppress
 
@@ -5715,10 +5715,10 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 
 **Pasywki:**
 
-- **Golden Time II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Time Recoil II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
+- **Złoty Czas II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
+- **Odrzut Czasu II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
 - **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### District 20 Yurodiviye Captain
 
@@ -5784,8 +5784,8 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 
 **Pasywki:**
 
-- **Collective Achievement** — jeżeli cel staje się Przełamany od ataku tej jednostki lub [Wybuch Wstrząsu], wszyscy sojusznicy przywracają 10 Poczytalności
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wspólne Osiągnięcie** — jeżeli cel staje się Przełamany od ataku tej jednostki lub [Wybuch Wstrząsu], wszyscy sojusznicy przywracają 10 Poczytalności
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ## Część: Część `twth`
 
@@ -5851,12 +5851,12 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 
 **Pasywki:**
 
-- **Intense Primary Color - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Welling Inspiration** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
 #### Instinctive Fauvist Student of the Ring
 
@@ -5918,12 +5918,12 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intense Primary Color - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Welling Inspiration** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
 #### Feral Fauvist Student of the Ring
 
@@ -5985,13 +5985,13 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intense Primary Color - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Alacritous Expression** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 
 #### Spontaneous Fauvist Student of the Ring
 
@@ -6053,13 +6053,13 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Intense Primary Color - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Alacritous Expression** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 
 #### Rufo
 
@@ -6185,12 +6185,12 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Intense Primary Color - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Welling Inspiration** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
 #### Instinctive Fauvist Student of the Ring
 
@@ -6252,12 +6252,12 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intense Primary Color - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Welling Inspiration** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
 #### Feral Fauvist Student of the Ring
 
@@ -6319,13 +6319,13 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intense Primary Color - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Alacritous Expression** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 
 #### Spontaneous Fauvist Student of the Ring
 
@@ -6387,13 +6387,13 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Intense Primary Color - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Alacritous Expression** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 
 #### Rufo
 
@@ -6577,13 +6577,13 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Intense Primary Color - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Welling Inspiration** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
-- **Remnant of Art** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
 #### Instinctive Fauvist Student of the Ring
 
@@ -6645,13 +6645,13 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intense Primary Color - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Welling Inspiration** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
-- **Remnant of Art** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
 #### Feral Fauvist Student of the Ring
 
@@ -6713,14 +6713,14 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intense Primary Color - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Alacritous Expression** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
-- **Remnant of Art** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
 #### Spontaneous Fauvist Student of the Ring
 
@@ -6782,14 +6782,14 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Intense Primary Color - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Alacritous Expression** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
-- **Remnant of Art** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
 #### Prescript-chasing Proselyte of the Index
 
@@ -6845,17 +6845,17 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Prescript Delivered on Paper Slips** — na początku tury
+- **Nakaz Przekazany na Karteczce** — na początku tury
 - zyskuje [Nakaz [Kartka] I]/[Nakaz [Kartka] II]/[Nakaz [Kartka] III]/[Nakaz [Kartka] IV] zależnie od Stosu [Łaska Nakazu] na sobie
 - nakłada [Cel Nakazu - Wskaziciel] na 1 losowego Grzesznika
 (w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskaziciel])
-- **Will of the Prescript** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
+- **Wola Nakazu** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
 - jeżeli ta jednostka ma [Nakaz [Kartka] III] lub gdy wykonuje [Nakaz] cel ma [Cel Nakazu - Wskaziciel], zamiast tego przywraca 10 Poczytalności i zyskuje 3 [Łaska Nakazu]
 
 na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 - przy poniżej 6 [Łaska Nakazu], zyskuje 1 [Łaska Nakazu] na koniec tury
 - przy 9 [Łaska Nakazu], nie zyskuje [Karma]
-- **Proselyte's Blade** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
+- **Ostrze Prozelity** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
 - przy 9 [Łaska Nakazu], zamiast tego zadaje +30% obrażeń wszystkim celom
 
 przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
@@ -6915,17 +6915,17 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Prescript Delivered on Paper Slips** — na początku tury
+- **Nakaz Przekazany na Karteczce** — na początku tury
 - zyskuje [Nakaz [Kartka] I]/[Nakaz [Kartka] II]/[Nakaz [Kartka] III]/[Nakaz [Kartka] IV] zależnie od Stosu [Łaska Nakazu] na sobie
 - nakłada [Cel Nakazu - Wskaziciel] na 1 losowego Grzesznika
 (w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskaziciel])
-- **Will of the Prescript** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
+- **Wola Nakazu** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
 - jeżeli ta jednostka ma [Nakaz [Kartka] III] lub gdy wykonuje [Nakaz] cel ma [Cel Nakazu - Wskaziciel], zamiast tego przywraca 10 Poczytalności i zyskuje 3 [Łaska Nakazu]
 
 na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 - przy poniżej 6 [Łaska Nakazu], zyskuje 1 [Łaska Nakazu] na koniec tury
 - przy 9 [Łaska Nakazu], nie zyskuje [Karma]
-- **Proselyte's Blade** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
+- **Ostrze Prozelity** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
 - przy 9 [Łaska Nakazu], zamiast tego zadaje +30% obrażeń wszystkim celom
 
 przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
@@ -6973,17 +6973,17 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Prescript Delivered on Paper Slips** — na początku tury
+- **Nakaz Przekazany na Karteczce** — na początku tury
 - zyskuje [Nakaz [Kartka] I]/[Nakaz [Kartka] II]/[Nakaz [Kartka] III]/[Nakaz [Kartka] IV] zależnie od Stosu [Łaska Nakazu] na sobie
 - nakłada [Cel Nakazu - Wskaziciel] na 1 losowego Grzesznika
 (w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskaziciel])
-- **Will of the Prescript** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
+- **Wola Nakazu** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
 - jeżeli ta jednostka ma [Nakaz [Kartka] III] lub gdy wykonuje [Nakaz] cel ma [Cel Nakazu - Wskaziciel], zamiast tego przywraca 10 Poczytalności i zyskuje 3 [Łaska Nakazu]
 
 na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 - przy poniżej 6 [Łaska Nakazu], zyskuje 1 [Łaska Nakazu] na koniec tury
 - przy 9 [Łaska Nakazu], nie zyskuje [Karma]
-- **Proselyte's Blade** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
+- **Ostrze Prozelity** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
 - przy 9 [Łaska Nakazu], zamiast tego zadaje +30% obrażeń wszystkim celom
 
 przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
@@ -7029,17 +7029,17 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Prescript Delivered on Paper Slips** — na początku tury
+- **Nakaz Przekazany na Karteczce** — na początku tury
 - zyskuje [Nakaz [Kartka] I]/[Nakaz [Kartka] II]/[Nakaz [Kartka] III]/[Nakaz [Kartka] IV] zależnie od Stosu [Łaska Nakazu] na sobie
 - nakłada [Cel Nakazu - Wskaziciel] na 1 losowego Grzesznika
 (w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskaziciel])
-- **Will of the Prescript** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
+- **Wola Nakazu** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
 - jeżeli ta jednostka ma [Nakaz [Kartka] III] lub gdy wykonuje [Nakaz] cel ma [Cel Nakazu - Wskaziciel], zamiast tego przywraca 10 Poczytalności i zyskuje 3 [Łaska Nakazu]
 
 na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 - przy poniżej 6 [Łaska Nakazu], zyskuje 1 [Łaska Nakazu] na koniec tury
 - przy 9 [Łaska Nakazu], nie zyskuje [Karma]
-- **Proselyte's Blade** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
+- **Ostrze Prozelity** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
 - przy 9 [Łaska Nakazu], zamiast tego zadaje +30% obrażeń wszystkim celom
 
 przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
@@ -7093,12 +7093,12 @@ przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1
 
 **Pasywki:**
 
-- **Intense Primary Color - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Welling Inspiration** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
 #### Instinctive Fauvist Student of the Ring
 
@@ -7148,12 +7148,12 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intense Primary Color - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Welling Inspiration** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
 #### Feral Fauvist Student of the Ring
 
@@ -7203,13 +7203,13 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intense Primary Color - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Alacritous Expression** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 
 #### Spontaneous Fauvist Student of the Ring
 
@@ -7259,13 +7259,13 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Intense Primary Color - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Alacritous Expression** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 
 ## Część: Część `ycgd`
 
@@ -7361,7 +7361,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 **Pasywki:**
 
 - **Pochwa Przesiąknięta Urazą** — gdy „To Claim Your Bones" znajduje się w slocie Umiejętności, zyskuje [Narastający Żal] na początku tury. Usuwa [Narastający Żal] na koniec tury
-- **Blade Dance** — przy 20% HP zmienia wzorzec.
+- **Taniec Ostrzy** — przy 20% HP zmienia wzorzec.
 przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od następnej tury. [Narastający Żal] nie wygasa
 - **Narastający Żal** — przy otrzymaniu obrażeń z [Zatonięcie], zyskuje w następnej turze 1 Spadek Poziomu Obrony. (5 razy na turę)
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -8742,7 +8742,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 **Pasywki:**
 
-- **Observation** — Początek walki: nakłada 1 [Obiekt Obserwacji] wszystkim wrogom; następnie zyskuje Siłę i Liczniki [Oddech] równe liczbie jednostek z [Obiekt Obserwacji]
+- **Obserwacja** — Początek walki: nakłada 1 [Obiekt Obserwacji] wszystkim wrogom; następnie zyskuje Siłę i Liczniki [Oddech] równe liczbie jednostek z [Obiekt Obserwacji]
 
 na Początku tury nakłada 1 [Obiekt Obserwacji] celom, które nie mają [Obiekt Obserwacji]
 
@@ -8789,7 +8789,7 @@ na koniec tury, jeżeli Tarcza zyskana dzięki temu efektowi została zniszczona
 na Początku tury **zyskuje 3 [Wrażliwość]** i traci 15 SP
 na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 cele; w kolejności od najwyższego SP; nie kumuluje się na tym samym celu)
 (nie uruchamia się, gdy Hohenheim jest w Panice)
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ## Część: Część `bossraid-exme`
@@ -9095,7 +9095,7 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 
 **Pasywki:**
 
-- **Undertake Orders** — zyskuje [Rozkaz Śledztwa] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
 #### Reticent N Corp. Class 2 Staff
 
@@ -9157,7 +9157,7 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 
 **Pasywki:**
 
-- **Undertake Orders** — zyskuje [Rozkaz Śledztwa] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
 #### Ch'unokkun - Incapacitate
 
@@ -9223,7 +9223,7 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 
 **Pasywki:**
 
-- **Undertake Orders** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
 #### Ch'unokkun - Bind
 
@@ -9289,7 +9289,7 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 
 **Pasywki:**
 
-- **Undertake Orders** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
 ## Część: Część `bossraid-leiheng`
 
@@ -9784,7 +9784,7 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 **Pasywki:**
 
 - **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **Little Vengeance** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
+- **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Stern Little Brother of the Middle
@@ -9839,7 +9839,7 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 **Pasywki:**
 
 - **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **Little Vengeance** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
+- **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Rufo
@@ -10024,13 +10024,13 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 **Pasywki:**
 
-- **Intense Primary Color - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Welling Inspiration** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
-- **Remnant of Art** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
 #### Instinctive Fauvist Student of the Ring
 
@@ -10092,13 +10092,13 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intense Primary Color - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Welling Inspiration** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
-- **Remnant of Art** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
 #### Feral Fauvist Student of the Ring
 
@@ -10160,14 +10160,14 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intense Primary Color - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Alacritous Expression** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
-- **Remnant of Art** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
 #### Spontaneous Fauvist Student of the Ring
 
@@ -10229,14 +10229,14 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Intense Primary Color - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Alacritous Expression** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
-- **Remnant of Art** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
 ## Część: Część `walpu6`
 
@@ -10309,16 +10309,16 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 - **Rycerz Rozpaczy** — otrzymuje -50% obrażeń z [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] (zaokrąglone w dół)
 jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu (nie zużywa też Licznika)
-- **River of Helpless Tears** — na początku tury, jeżeli żaden z mieczy na polu nie ma [Bezsilne Łzy], nakłada [Bezsilne Łzy] na 1 losowy miecz (1 raz na turę; nie aktywuje się, jeżeli jakiś miecz ma [Bezsilne Łzy])
-- **Shared Sorrow** — przy pierwszym Przełamaniu dochodzi do siebie z Przełamania w następnej turze, po czym co turę zyskuje 10 [Ochrona] i 500 Tarczy
+- **Rzeka Bezsilnych Łez** — na początku tury, jeżeli żaden z mieczy na polu nie ma [Bezsilne Łzy], nakłada [Bezsilne Łzy] na 1 losowy miecz (1 raz na turę; nie aktywuje się, jeżeli jakiś miecz ma [Bezsilne Łzy])
+- **Dzielony Smutek** — przy pierwszym Przełamaniu dochodzi do siebie z Przełamania w następnej turze, po czym co turę zyskuje 10 [Ochrona] i 500 Tarczy
 w następnej turze przyzywa Heart-breaking Sword, Heart-tearing Sword i Heart-piercing Sword
-- **Weathered Knight** — za każdym razem, gdy miecz wbije się w tę jednostkę, zyskuje 1 [Pokruszona Duma], a zyskiwane co turę [Ochrona] maleje o 3, a zyskiwane co turę HP Tarczy maleje o 100
+- **Wysłużony Rycerz** — za każdym razem, gdy miecz wbije się w tę jednostkę, zyskuje 1 [Pokruszona Duma], a zyskiwane co turę [Ochrona] maleje o 3, a zyskiwane co turę HP Tarczy maleje o 100
 przy 3 [Pokruszona Duma] jednostka przestaje zyskiwać [Ochrona] i Tarczę co turę, a zamiast tego zostaje Przełamana w następnej turze i zyskuje [Zwietczały Rycerz]
-- **Hollow Pride** — na koniec tury po pierwszym Przełamaniu, jeżeli jakiś Grzesznik ma 5+ [Zimne, Czarne Łzy], używa w następnej turze Umiejętności obszarowej
+- **Pusta Duma** — na koniec tury po pierwszym Przełamaniu, jeżeli jakiś Grzesznik ma 5+ [Zimne, Czarne Łzy], używa w następnej turze Umiejętności obszarowej
 na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimne, Czarne Łzy], zyskuje w następnej turze [Błogosławieństwo Rozpaczy]
-- **One Last Justice** — gdy ta jednostka zostanie trafiona ARCANA SLAVE mając [Zwietczały Rycerz] i mniej niż 600 HP: nie traci HP poniżej 5%, a na koniec tury unicestwia się
+- **Ostatnia Sprawiedliwość** — gdy ta jednostka zostanie trafiona ARCANA SLAVE mając [Zwietczały Rycerz] i mniej niż 600 HP: nie traci HP poniżej 5%, a na koniec tury unicestwia się
 
-#### Sword of a Forgotten Knight
+#### Miecz Zapomnianego Rycerza
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -10376,10 +10376,10 @@ na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimn
 
 **Pasywki:**
 
-- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy
-- **Sword of a Forgotten Knight** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
-- **The Sword Points Toward Those Who Could Not be Protected** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
-- **Respite** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
+- **Miecz Przebijający Rozpacz** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy
+- **Miecz Zapomnianego Rycerza** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
+- **Ostrze Wskazuje Wszystkich, Których Nie Zdołano Ochronić** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
+- **Wytchnienie** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
 na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
 
 #### Heart-breaking Sword
@@ -10440,10 +10440,10 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 **Pasywki:**
 
-- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
-- **Sword of a Forgotten Knight** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
-- **The Sword Points Toward Those Who Could Not be Protected** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
-- **Respite** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
+- **Miecz Przebijający Rozpacz** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
+- **Miecz Zapomnianego Rycerza** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
+- **Ostrze Wskazuje Wszystkich, Których Nie Zdołano Ochronić** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
+- **Wytchnienie** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
 na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
 
 #### Heart-tearing Sword
@@ -10504,10 +10504,10 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 **Pasywki:**
 
-- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
-- **Sword of a Forgotten Knight** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
-- **The Sword Points Toward Those Who Could Not be Protected** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
-- **Respite** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
+- **Miecz Przebijający Rozpacz** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
+- **Miecz Zapomnianego Rycerza** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
+- **Ostrze Wskazuje Wszystkich, Których Nie Zdołano Ochronić** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
+- **Wytchnienie** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
 na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
 
 #### Heart-piercing Sword
@@ -10568,10 +10568,10 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 **Pasywki:**
 
-- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
-- **Sword of a Forgotten Knight** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
-- **The Sword Points Toward Those Who Could Not be Protected** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
-- **Respite** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
+- **Miecz Przebijający Rozpacz** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
+- **Miecz Zapomnianego Rycerza** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
+- **Ostrze Wskazuje Wszystkich, Których Nie Zdołano Ochronić** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
+- **Wytchnienie** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
 na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
 
 ## Część: Część `walpu8`
@@ -10631,13 +10631,13 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 **Pasywki:**
 
-- **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BongBong [Orange]
 
@@ -10692,13 +10692,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BongBong [Orange]
 
@@ -10753,13 +10753,13 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wandering Ordeal** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
+- **Wędrująca Próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Tailored for the Palate** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **The Secret of Taste** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+- **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
+- **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
 #### BunBun [Juicy Squeezer - Orange]
 
@@ -10814,17 +10814,17 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Wandering Ordeal** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
+- **Wędrująca Próba** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
 na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Herd Migration"
 (jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
 
 jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Herd Migration" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
-- **Lasting Ordeal** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
+- **Trwająca Próba** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
 
 jeżeli przy próbie powrotu wszystkie sloty bojowe są zajęte, wycofuje 1 losową jednostkę BongBong i wraca na pole bitwy.
-- **Fragile Orange Bubble** — przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń
+- **Krucha Pomarańczowa Bańka** — przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń
 podczas Starcia z **Umiejętnościami zużywającymi amunicję** Moc Starcia -3, a wszystkie monety jej Umiejętności ataku zmieniają się w zwykłe monety.
-- **Food Production** — przy pokonaniu wroga przywołuje 1 BongBong
+- **Produkcja Żywności** — przy pokonaniu wroga przywołuje 1 BongBong
 na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w następnej turze maksymalną liczbę BongBongów
 
 ## Część: Część `t-battle`
@@ -11144,14 +11144,14 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 **Pasywki:**
 
-- **Sparkle** — Część „Telepole” zyskuje 10 [Wysokonapięciowe Wyładowanie] w określone tury
+- **Błysk** — Część „Telepole” zyskuje 10 [Wysokonapięciowe Wyładowanie] w określone tury
 jeżeli [Wysokonapięciowe Wyładowanie] spadnie do 0 przez swoje efekty, Część „Telepole” zostaje zniszczona
 jeżeli [Wysokonapięciowe Wyładowanie] utrzyma się do końca tury, jednostka używa potężnej Umiejętności w następnej turze
-- **Lightning Rod** — przy 5+ [Piorun], począwszy od następnej tury, wszystkie Części przy trafieniu nakładają 3 [Porażenie] na atakującego (działa, dopóki [Piorun] nie spadnie do 0)
+- **Piorunochron** — przy 5+ [Piorun], począwszy od następnej tury, wszystkie Części przy trafieniu nakładają 3 [Porażenie] na atakującego (działa, dopóki [Piorun] nie spadnie do 0)
 gdy zostanie trafiona atakiem atrybutu Lenistwa, nakładana liczba [Porażenie] zostaje zmniejszona o połowę (zaokrąglona w górę)
-- **Lightning** — dopóki Telepole nie zostanie zniszczony, zyskuje 1 [Piorun] po ataku
+- **Błyskawica** — dopóki Telepole nie zostanie zniszczony, zyskuje 1 [Piorun] po ataku
 za każdym razem, gdy Telepole zostanie trafiony atakiem, traci 1 [Piorun]
-- **Breaking Pieces** — gdy Telepole zostaje Przełamany lub zniszczony, [Piorun] spada do 0;
+- **Rozpadające się Odłamki** — gdy Telepole zostaje Przełamany lub zniszczony, [Piorun] spada do 0;
 wszystkie Umiejętności ataku Alleyway Watchdog zostają w tej turze anulowane
 
 #### Four-legs
@@ -11210,7 +11210,7 @@ wszystkie Umiejętności ataku Alleyway Watchdog zostają w tej turze anulowane
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Na początku etapu: zyskuje 3 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Na początku etapu: zyskuje 3 [Le Noir: Tkanina Czesankowa]
 
 Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki (chyba że jest Przełamana)
 
@@ -11264,12 +11264,12 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -11319,12 +11319,12 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -11372,17 +11372,17 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Festive Sounds** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -11426,17 +11426,17 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Festive Sounds** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -11484,11 +11484,11 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -11532,11 +11532,11 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -11588,18 +11588,18 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Metabolic Action and Reaction** — Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [Pulsacja]
+- **Przemiana Materii** — Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [Pulsacja]
 
 zyskuje 1 [Pulsacja] za każde 10 łącznie zużytych Liczników [Pulsacja] tej jednostki w tej walce
-- **Le Rouge: Jacket** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
+- **Le Rouge: Żakiet** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
 
 Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładowanie], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładowanie] (1 raz na Umiejętność atakującego)
 za każde uruchomienie powyższego efektu zyskuje 1 [Wzrost Poziomu Ataku]
 Początek tury: zużywa do 5 nadmiarowych Liczników [Pulsacja] tej jednostki powyżej 15, aby przywrócić (zużyte Liczniki [Pulsacja])% HP
-- **Desperation** — Początek tury: przy 3+ Siły [Pulsacja] i 10+ Licznika [Pulsacja] używa potężnej Umiejętności
+- **Desperacja** — Początek tury: przy 3+ Siły [Pulsacja] i 10+ Licznika [Pulsacja] używa potężnej Umiejętności
 
 Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
-- **I hear it... the Voice of another god...!** — Na początku etapu: zyskuje [Promienie Słońca]
+- **Słyszę… głos innego boga…!** — Na początku etapu: zyskuje [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
@@ -11652,18 +11652,18 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 **Pasywki:**
 
-- **Metabolic Action and Reaction** — Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [Pulsacja]
+- **Przemiana Materii** — Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [Pulsacja]
 
 zyskuje 1 [Pulsacja] za każde 10 łącznie zużytych Liczników [Pulsacja] tej jednostki w tej walce
-- **Le Rouge: Jacket** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
+- **Le Rouge: Żakiet** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
 
 Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładowanie], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładowanie] (1 raz na Umiejętność atakującego)
 za każde uruchomienie powyższego efektu zyskuje 1 [Wzrost Poziomu Ataku]
 Początek tury: zużywa do 5 nadmiarowych Liczników [Pulsacja] tej jednostki powyżej 15, aby przywrócić (zużyte Liczniki [Pulsacja])% HP
-- **Desperation** — Początek tury: przy 3+ Siły [Pulsacja] i 10+ Licznika [Pulsacja] używa potężnej Umiejętności
+- **Desperacja** — Początek tury: przy 3+ Siły [Pulsacja] i 10+ Licznika [Pulsacja] używa potężnej Umiejętności
 
 Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
-- **I hear it... the Voice of another god...!** — Na początku etapu: zyskuje [Promienie Słońca]
+- **Słyszę… głos innego boga…!** — Na początku etapu: zyskuje [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
@@ -11706,15 +11706,15 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 **Pasywki:**
 
-- **Le Noir: Fabric** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
 
 Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
-- **Preservation** — zyskuje 1 [Le Noir: Tkanina Czesankowa] za każde 5 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
+- **Zachowanie** — zyskuje 1 [Le Noir: Tkanina Czesankowa] za każde 5 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
 zyskuje 1 [Zachowanie] za każde 10 łącznie zużytych Liczników [Zachowanie] tej jednostki w tej walce
-- **Change for Inertness** — Początek tury: przy 10+ Licznika [Zachowanie] używa potężnej Umiejętności
+- **Zmiana ku Bezwładowi** — Początek tury: przy 10+ Licznika [Zachowanie] używa potężnej Umiejętności
 
 przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika [Zachowanie], aby zadać +20% obrażeń
-- **I hear it... the Voice of another god...!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
+- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
@@ -11769,12 +11769,12 @@ Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -11824,12 +11824,12 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -11883,12 +11883,12 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -11938,12 +11938,12 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -11997,12 +11997,12 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -12052,12 +12052,12 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -12109,11 +12109,11 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Glass bottles need to be handled carefully...!** — przy trafieniu Umiejętnością zyskuje 3 [Krwawienie] (1 raz na Umiejętność)
+- **Ze szklanymi butelkami trzeba ostrożnie…!** — przy trafieniu Umiejętnością zyskuje 3 [Krwawienie] (1 raz na Umiejętność)
 
 przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] (maks. 2)
-- **Phew, my bottle's safe** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
-- **I must fill the bottle** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
+- **Uff, moja butelka jest cała** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
+- **Muszę napełnić butelkę** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
 
 #### Hungry Kaki
 
@@ -12161,11 +12161,11 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 **Pasywki:**
 
-- **Glass bottles need to be handled carefully...!** — przy trafieniu Umiejętnością zyskuje 3 [Krwawienie] (1 raz na Umiejętność)
+- **Ze szklanymi butelkami trzeba ostrożnie…!** — przy trafieniu Umiejętnością zyskuje 3 [Krwawienie] (1 raz na Umiejętność)
 
 przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] (maks. 2)
-- **Phew, my bottle's safe** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
-- **I must fill the bottle** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
+- **Uff, moja butelka jest cała** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
+- **Muszę napełnić butelkę** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
 
 #### Talisman Jar Monster
 
@@ -12208,8 +12208,8 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 **Pasywki:**
 
-- **Off-mark Curse** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
-- **Jar-haunting Curse** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
+- **Chybiona Klątwa** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
+- **Klątwa Nawiedzająca Dzban** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
 #### Nailed Jar Monster
@@ -12253,8 +12253,8 @@ jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
 **Pasywki:**
 
-- **Off-mark Curse** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
-- **Jar-haunting Curse** — przy trafieniu Umiejętnością: jeżeli cel ma 1 pozostałego Licznika [Rozdarcie], nakłada 1 Licznika [Rozdarcie] (2 razy na turę)
+- **Chybiona Klątwa** — gdy ta jednostka przechodzi w Przełamanie, Siła [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu maleją o połowę
+- **Klątwa Nawiedzająca Dzban** — przy trafieniu Umiejętnością: jeżeli cel ma 1 pozostałego Licznika [Rozdarcie], nakłada 1 Licznika [Rozdarcie] (2 razy na turę)
 przy trafieniu: jeżeli cel ma 1 pozostałe [Rozdarcie], nakłada 2 [Rozdarcie] (2 razy na turę)
 jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarcie] wszystkim wrogom
 
@@ -12306,18 +12306,18 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarc
 
 **Pasywki:**
 
-- **Metabolic Action and Reaction** — Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [Pulsacja]
+- **Przemiana Materii** — Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [Pulsacja]
 
 zyskuje 1 [Pulsacja] za każde 10 łącznie zużytych Liczników [Pulsacja] tej jednostki w tej walce
-- **Le Rouge: Jacket** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
+- **Le Rouge: Żakiet** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
 
 Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładowanie], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładowanie] (1 raz na Umiejętność atakującego)
 za każde uruchomienie powyższego efektu zyskuje 1 [Wzrost Poziomu Ataku]
 Początek tury: zużywa do 5 nadmiarowych Liczników [Pulsacja] tej jednostki powyżej 15, aby przywrócić (zużyte Liczniki [Pulsacja])% HP
-- **Desperation** — Początek tury: przy 3+ Siły [Pulsacja] i 10+ Licznika [Pulsacja] używa potężnej Umiejętności
+- **Desperacja** — Początek tury: przy 3+ Siły [Pulsacja] i 10+ Licznika [Pulsacja] używa potężnej Umiejętności
 
 Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
-- **I hear it... the Voice of another god...!** — Na początku etapu: zyskuje [Promienie Słońca]
+- **Słyszę… głos innego boga…!** — Na początku etapu: zyskuje [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
 Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
@@ -12520,7 +12520,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 **Pasywki:**
 
-- **Schemacraft** — stosuje efekt [Zablokowana Panika],
+- **Konstrukcja Schematów** — stosuje efekt [Zablokowana Panika],
 Poczytalność nie spada poniżej 0
 
 w tej walce stosuje następujące efekty na Mine, Patriarsze Trzeciej Rodziny Klanu Kurokumo:
@@ -12605,7 +12605,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Schemacraft** — w tej walce stosuje następujące efekty na Kurokumo Clan Captain Jun:
+- **Konstrukcja Schematów** — w tej walce stosuje następujące efekty na Kurokumo Clan Captain Jun:
 - Maks. HP +75%, usunięcie jednego Progu Przełamania (30%)
 - **otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)**
 
@@ -12842,8 +12842,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Cherry Gnome
 
@@ -12885,8 +12885,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Shadowy Gnome
 
@@ -12928,8 +12928,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Dodoru
 
@@ -12977,8 +12977,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 ### Etap 4
 
@@ -13024,8 +13024,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Cherry Gnome
 
@@ -13067,8 +13067,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 ### Etap 5
 
@@ -13114,8 +13114,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Shadowy Gnome
 
@@ -13157,8 +13157,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 ### Etap 6
 
@@ -13204,8 +13204,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Shadowy Gnome
 
@@ -13247,8 +13247,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Cherry Gnome
 
@@ -13290,8 +13290,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 ### Etap 7
 
@@ -13337,8 +13337,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Shadowy Gnome
 
@@ -13380,8 +13380,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Leafy Gnome
 
@@ -13423,8 +13423,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Manager Gnome
 
@@ -13472,8 +13472,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 ### Etap 8
 
@@ -13519,8 +13519,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Cherry Gnome
 
@@ -13562,8 +13562,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Shadowy Gnome
 
@@ -13605,8 +13605,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Manager Gnome
 
@@ -13654,8 +13654,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 ### Etap 9
 
@@ -13701,8 +13701,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Cherry Gnome
 
@@ -13744,8 +13744,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Shadowy Gnome
 
@@ -13787,8 +13787,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Manager Gnome
 
@@ -13836,8 +13836,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 ### Etap 10
 
@@ -13883,8 +13883,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Cherry Gnome
 
@@ -13926,8 +13926,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Shadowy Gnome
 
@@ -13969,8 +13969,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Manager Gnome
 
@@ -14018,8 +14018,8 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 ### Etap 11
 
@@ -14309,11 +14309,11 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Santata's Guffaw** — przy 10+ Licznika [Ładowanie], zyskuje [HO! HO! HO!] w następnej turze.
+- **Rechot Santaty** — przy 10+ Licznika [Ładowanie], zyskuje [HO! HO! HO!] w następnej turze.
 przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
-- **Lights Out** — traci wszystkie Liczniki [Ładowanie], gdy przechodzi w Przełamanie.
-- **Scattering Breath** — traci 1 [Oddech], gdy otrzymuje trafienie od Umiejętności ataku
-- **I CAN'T BAG THE GIFTS!!** — Moc Bazowa „Let's Get Packing” -2, jeżeli Część Gift Sack została zniszczona.
+- **Gaśnięcie Światełek** — traci wszystkie Liczniki [Ładowanie], gdy przechodzi w Przełamanie.
+- **Rozproszony Oddech** — traci 1 [Oddech], gdy otrzymuje trafienie od Umiejętności ataku
+- **NIE MOGĘ ZAPAKOWAĆ PREZENTÓW!!** — Moc Bazowa „Let's Get Packing” -2, jeżeli Część Gift Sack została zniszczona.
 
 ### Etap 13
 
@@ -14603,11 +14603,11 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 **Pasywki:**
 
-- **Santata's Guffaw** — przy 10+ Licznika [Ładowanie], zyskuje [HO! HO! HO!] w następnej turze.
+- **Rechot Santaty** — przy 10+ Licznika [Ładowanie], zyskuje [HO! HO! HO!] w następnej turze.
 przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
-- **Lights Out** — traci wszystkie Liczniki [Ładowanie], gdy przechodzi w Przełamanie.
-- **Scattering Breath** — traci 1 [Oddech], gdy otrzymuje trafienie od Umiejętności ataku
-- **I CAN'T BAG THE GIFTS!!** — Moc Bazowa „Let's Get Packing” -2, jeżeli Część Gift Sack została zniszczona.
+- **Gaśnięcie Światełek** — traci wszystkie Liczniki [Ładowanie], gdy przechodzi w Przełamanie.
+- **Rozproszony Oddech** — traci 1 [Oddech], gdy otrzymuje trafienie od Umiejętności ataku
+- **NIE MOGĘ ZAPAKOWAĆ PREZENTÓW!!** — Moc Bazowa „Let's Get Packing” -2, jeżeli Część Gift Sack została zniszczona.
 
 ## Część: Wydarzenie: Nowy Rok (`91-16`)
 
@@ -15143,7 +15143,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 **Pasywki:**
 
-- **Bestowed Mission** — Początek walki: zyskuje [Rozgnieciona Krwiożerczość]
+- **Powierzona Misja** — Początek walki: zyskuje [Rozgnieciona Krwiożerczość]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Stern Little Brother of the Middle
@@ -15211,7 +15211,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 **Pasywki:**
 
 - **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **Little Vengeance** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
+- **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Sturdy Little Brother of the Middle
@@ -15278,7 +15278,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 **Pasywki:**
 
 - **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **Little Vengeance** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
+- **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Ricardo
@@ -15370,15 +15370,15 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 **Pasywki:**
 
-- **The Big Brother** — na Początku tury wszyscy sojusznicy, wliczając tę jednostkę, przywracają 10 SP
+- **Starszy Brat** — na Początku tury wszyscy sojusznicy, wliczając tę jednostkę, przywracają 10 SP
 otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie]
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze. (maks. 2)
 - **Otrząsnąć się** — gdy przechodzi w Panikę, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
 - **Tatuaż urazy** — za każdym razem, gdy w tej walce ginie sojusznik z The Middle, zyskuje 1 [Wzrost Poziomu Ataku] (maks. 5)
-- **Deeper in the World of Bristly** — po 2 przegranych Starciach zyskuje 6 [Spadek Poziomu Obrony] w następnej turze
+- **Głębiej w Świecie Szczeciny** — po 2 przegranych Starciach zyskuje 6 [Spadek Poziomu Obrony] w następnej turze
 - **Księga zemsty** — gdy ta jednostka lub sojuszniczy członek The Middle otrzymuje trafienie, nakłada 1 [Cel Zemsty Środkowego] atakującemu, a następnie zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (do 5 razy na turę)
 - gdy sojuszniczy członek The Middle ginie od Umiejętności, nakłada dodatkowe 2 [Cel Zemsty Środkowego] atakującemu
-- **Wounded in Battle** — rozpoczyna walkę z HP mniejszym o 40% Maks. HP (włącznie z Częściami)
+- **Ranny w Walce** — rozpoczyna walkę z HP mniejszym o 40% Maks. HP (włącznie z Częściami)
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Little Brother Werner

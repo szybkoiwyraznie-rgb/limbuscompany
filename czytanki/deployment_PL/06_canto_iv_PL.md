@@ -38,8 +38,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Dron Zatrzymań K Corp.
 
@@ -83,8 +83,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Filmujący Dron K Corp.
 
@@ -134,8 +134,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 ### Etap 4-3 · Drony i Anomalia
 
@@ -263,7 +263,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Downed by the Horns** — gdy głowa zostaje zniszczona, wszystkie Części przechodzą w stan Przełamania w następnej turze. później, przez resztę walki wszystkie Części mają 3 Spadek Mocy Ataku.
+- **Powalony Rogami** — gdy głowa zostaje zniszczona, wszystkie Części przechodzą w stan Przełamania w następnej turze. później, przez resztę walki wszystkie Części mają 3 Spadek Mocy Ataku.
 
 ### Etap 4-4 · Drony i Anomalia 2
 
@@ -311,8 +311,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Filmujący Dron K Corp.
 
@@ -362,8 +362,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 ### Etap 4-5 · Drony i Anomalia 3
 
@@ -411,8 +411,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Filmujący Dron K Corp.
 
@@ -462,8 +462,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 ### Etap 4-6 · Powrót
 
@@ -534,7 +534,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Downed by the Horns** — gdy głowa zostaje zniszczona, wszystkie Części przechodzą w stan Przełamania w następnej turze. później, przez resztę walki wszystkie Części mają 3 Spadek Mocy Ataku.
+- **Powalony Rogami** — gdy głowa zostaje zniszczona, wszystkie Części przechodzą w stan Przełamania w następnej turze. później, przez resztę walki wszystkie Części mają 3 Spadek Mocy Ataku.
 
 ### Etap 4-10 · Organizacja Terrorystyczna
 
@@ -570,9 +570,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Prymitywny Robot z Kulą Rozbiórkową
 
@@ -604,9 +604,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 ### Etap 4-11 · Organizacja Terrorystyczna 2
 
@@ -642,9 +642,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Prymitywny Robot z Kulą Rozbiórkową
 
@@ -676,9 +676,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 ### Etap 4-12 · Ampułki Rozkładu
 
@@ -714,9 +714,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Prymitywny Robot z Kulą Rozbiórkową
 
@@ -748,9 +748,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Ukończony Robot z Piłą
 
@@ -794,10 +794,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
-- **Damageable Disuniter** — po przejściu w stan Przełamania, nakłada o 1 mniej Rozdarcia i Liczników Rozdarcia
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Uszkadzalny Rozłącznik** — po przejściu w stan Przełamania, nakłada o 1 mniej Rozdarcia i Liczników Rozdarcia
 
 ### Etap 4-13 · Ampułki Rozkładu 2
 
@@ -833,9 +833,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Prymitywny Robot z Kulą Rozbiórkową
 
@@ -867,9 +867,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Ukończony Robot z Kulą Rozbiórkową
 
@@ -913,10 +913,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
-- **Damageable Thumper** — po przejściu w stan Przełamania, nakłada o 1 mniej Wstrząsu i Liczników Wstrząsu
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Uszkadzalny Tłuczek** — po przejściu w stan Przełamania, nakłada o 1 mniej Wstrząsu i Liczników Wstrząsu
 
 ### Etap 4-14 · Ampułki Rozkładu 3
 
@@ -953,9 +953,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Prymitywny Robot z Kulą Rozbiórkową
 
@@ -987,9 +987,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Solidny Robot Zespolony
 
@@ -1057,11 +1057,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Overheating Attack Function** — gdy przełamie jednostkę atakiem, zyskuje 3 Wzrost Obrażeń w następnej turze.
-- **Breakable Disuniter** — po przejściu w stan Przełamania, nakłada o 3 mniej Rozdarcia i Liczników Rozdarcia
-- **Breakable Thumper** — po przejściu w stan Przełamania, nakłada o 3 mniej Wstrząsu i Liczników Wstrząsu
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Przegrzanie Funkcji Ataku** — gdy przełamie jednostkę atakiem, zyskuje 3 Wzrost Obrażeń w następnej turze.
+- **Łamliwy Rozłącznik** — po przejściu w stan Przełamania, nakłada o 3 mniej Rozdarcia i Liczników Rozdarcia
+- **Łamliwy Tłuczek** — po przejściu w stan Przełamania, nakłada o 3 mniej Wstrząsu i Liczników Wstrząsu
 
 ### Etap 4-16 · Era Ludzkości
 
@@ -1097,9 +1097,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Prymitywny Robot z Kulą Rozbiórkową
 
@@ -1131,9 +1131,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 ### Etap 4-17 · Sojusz Wyzwolenia Technologii
 
@@ -1169,9 +1169,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Prymitywny Robot z Kulą Rozbiórkową
 
@@ -1203,9 +1203,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Ukończony Robot z Piłą
 
@@ -1249,10 +1249,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
-- **Damageable Disuniter** — po przejściu w stan Przełamania, nakłada o 1 mniej Rozdarcia i Liczników Rozdarcia
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Uszkadzalny Rozłącznik** — po przejściu w stan Przełamania, nakłada o 1 mniej Rozdarcia i Liczników Rozdarcia
 
 #### Ukończony Robot z Kulą Rozbiórkową
 
@@ -1296,10 +1296,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
-- **Damageable Thumper** — po przejściu w stan Przełamania, nakłada o 1 mniej Wstrząsu i Liczników Wstrząsu
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Uszkadzalny Tłuczek** — po przejściu w stan Przełamania, nakłada o 1 mniej Wstrząsu i Liczników Wstrząsu
 
 ### Etap 4-18 · Wzorowy Pracownik
 
@@ -1335,9 +1335,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Prymitywny Robot z Kulą Rozbiórkową
 
@@ -1369,9 +1369,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Ukończony Robot z Piłą
 
@@ -1415,10 +1415,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
-- **Damageable Disuniter** — po przejściu w stan Przełamania, nakłada o 1 mniej Rozdarcia i Liczników Rozdarcia
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Uszkadzalny Rozłącznik** — po przejściu w stan Przełamania, nakłada o 1 mniej Rozdarcia i Liczników Rozdarcia
 
 #### Ukończony Robot z Kulą Rozbiórkową
 
@@ -1462,10 +1462,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
-- **Damageable Thumper** — po przejściu w stan Przełamania, nakłada o 1 mniej Wstrząsu i Liczników Wstrząsu
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Uszkadzalny Tłuczek** — po przejściu w stan Przełamania, nakłada o 1 mniej Wstrząsu i Liczników Wstrząsu
 
 ### Etap 4-19 · Wzorowy Pracownik 2
 
@@ -1501,9 +1501,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Ukończony Robot z Piłą
 
@@ -1547,10 +1547,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
-- **Damageable Disuniter** — po przejściu w stan Przełamania, nakłada o 1 mniej Rozdarcia i Liczników Rozdarcia
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Uszkadzalny Rozłącznik** — po przejściu w stan Przełamania, nakłada o 1 mniej Rozdarcia i Liczników Rozdarcia
 
 #### Ukończony Robot z Kulą Rozbiórkową
 
@@ -1594,10 +1594,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
-- **Damageable Thumper** — po przejściu w stan Przełamania, nakłada o 1 mniej Wstrząsu i Liczników Wstrząsu
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Uszkadzalny Tłuczek** — po przejściu w stan Przełamania, nakłada o 1 mniej Wstrząsu i Liczników Wstrząsu
 
 #### Solidny Robot Zespolony
 
@@ -1665,11 +1665,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Overheating Attack Function** — gdy przełamie jednostkę atakiem, zyskuje 3 Wzrost Obrażeń w następnej turze.
-- **Breakable Disuniter** — po przejściu w stan Przełamania, nakłada o 3 mniej Rozdarcia i Liczników Rozdarcia
-- **Breakable Thumper** — po przejściu w stan Przełamania, nakłada o 3 mniej Wstrząsu i Liczników Wstrząsu
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Przegrzanie Funkcji Ataku** — gdy przełamie jednostkę atakiem, zyskuje 3 Wzrost Obrażeń w następnej turze.
+- **Łamliwy Rozłącznik** — po przejściu w stan Przełamania, nakłada o 3 mniej Rozdarcia i Liczników Rozdarcia
+- **Łamliwy Tłuczek** — po przejściu w stan Przełamania, nakłada o 3 mniej Wstrząsu i Liczników Wstrząsu
 
 ### Etap 4-20 · Wzorowy Pracownik 3
 
@@ -1706,9 +1706,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Prymitywny Robot z Kulą Rozbiórkową
 
@@ -1740,9 +1740,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Ukończony Robot z Piłą
 
@@ -1786,10 +1786,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
-- **Damageable Disuniter** — po przejściu w stan Przełamania, nakłada o 1 mniej Rozdarcia i Liczników Rozdarcia
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Uszkadzalny Rozłącznik** — po przejściu w stan Przełamania, nakłada o 1 mniej Rozdarcia i Liczników Rozdarcia
 
 #### Ukończony Robot z Kulą Rozbiórkową
 
@@ -1833,10 +1833,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
-- **Damageable Thumper** — po przejściu w stan Przełamania, nakłada o 1 mniej Wstrząsu i Liczników Wstrząsu
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Uszkadzalny Tłuczek** — po przejściu w stan Przełamania, nakłada o 1 mniej Wstrząsu i Liczników Wstrząsu
 
 #### Solidny Robot Zespolony
 
@@ -1904,11 +1904,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Overheating Attack Function** — gdy przełamie jednostkę atakiem, zyskuje 3 Wzrost Obrażeń w następnej turze.
-- **Breakable Disuniter** — po przejściu w stan Przełamania, nakłada o 3 mniej Rozdarcia i Liczników Rozdarcia
-- **Breakable Thumper** — po przejściu w stan Przełamania, nakłada o 3 mniej Wstrząsu i Liczników Wstrząsu
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Przegrzanie Funkcji Ataku** — gdy przełamie jednostkę atakiem, zyskuje 3 Wzrost Obrażeń w następnej turze.
+- **Łamliwy Rozłącznik** — po przejściu w stan Przełamania, nakłada o 3 mniej Rozdarcia i Liczników Rozdarcia
+- **Łamliwy Tłuczek** — po przejściu w stan Przełamania, nakłada o 3 mniej Wstrząsu i Liczników Wstrząsu
 
 ### Etap 4-21 · Zdrajca
 
@@ -2066,10 +2066,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Spanner Up** — zyskuje Resonant w liczbie równej liczbie monet, które trafiły jako Awers w ciągu tury. (maks. 10)
-- **Rosespanner Workshop Rep** — nakłada o więcej Wstrząsu w zależności od liczby sojuszników, którzy zginęli w tej fali
-- **Guess I'm the Last** — gdy zostanie sam, co turę zyskuje 1 Resonant i 1 Synchronizację Wstrząsu.
-- **I've Got No Choice** — gdy zostanie sam, oznacza jako cel jednostkę, która ostatnia zaatakowała tę jednostkę, w następnej turze.
+- **Klucz w Ruch** — zyskuje Resonant w liczbie równej liczbie monet, które trafiły jako Awers w ciągu tury. (maks. 10)
+- **Szef Warsztatu Rosespanner** — nakłada o więcej Wstrząsu w zależności od liczby sojuszników, którzy zginęli w tej fali
+- **Chyba Zostałem Ostatni** — gdy zostanie sam, co turę zyskuje 1 Resonant i 1 Synchronizację Wstrząsu.
+- **Nie Mam Wyboru** — gdy zostanie sam, oznacza jako cel jednostkę, która ostatnia zaatakowała tę jednostkę, w następnej turze.
 
 ### Etap 4-22 · Zdrajca 2
 
@@ -2501,11 +2501,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Overheating Attack Function** — gdy przełamie jednostkę atakiem, zyskuje 3 Wzrost Obrażeń w następnej turze.
-- **Breakable Disuniter** — po przejściu w stan Przełamania, nakłada o 3 mniej Rozdarcia i Liczników Rozdarcia
-- **Breakable Thumper** — po przejściu w stan Przełamania, nakłada o 3 mniej Wstrząsu i Liczników Wstrząsu
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Przegrzanie Funkcji Ataku** — gdy przełamie jednostkę atakiem, zyskuje 3 Wzrost Obrażeń w następnej turze.
+- **Łamliwy Rozłącznik** — po przejściu w stan Przełamania, nakłada o 3 mniej Rozdarcia i Liczników Rozdarcia
+- **Łamliwy Tłuczek** — po przejściu w stan Przełamania, nakłada o 3 mniej Wstrząsu i Liczników Wstrząsu
 
 ### Etap 4-25 · Zdrajca 5
 
@@ -2707,10 +2707,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Spanner Up** — zyskuje Resonant w liczbie równej liczbie monet, które trafiły jako Awers w ciągu tury. (maks. 10)
-- **Rosespanner Workshop Rep** — nakłada o więcej Wstrząsu w zależności od liczby sojuszników, którzy zginęli w tej fali
-- **Guess I'm the Last** — gdy zostanie sam, co turę zyskuje 1 Resonant i 1 Synchronizację Wstrząsu.
-- **I've Got No Choice** — gdy zostanie sam, oznacza jako cel jednostkę, która ostatnia zaatakowała tę jednostkę, w następnej turze.
+- **Klucz w Ruch** — zyskuje Resonant w liczbie równej liczbie monet, które trafiły jako Awers w ciągu tury. (maks. 10)
+- **Szef Warsztatu Rosespanner** — nakłada o więcej Wstrząsu w zależności od liczby sojuszników, którzy zginęli w tej fali
+- **Chyba Zostałem Ostatni** — gdy zostanie sam, co turę zyskuje 1 Resonant i 1 Synchronizację Wstrząsu.
+- **Nie Mam Wyboru** — gdy zostanie sam, oznacza jako cel jednostkę, która ostatnia zaatakowała tę jednostkę, w następnej turze.
 
 ### Etap 4-30 · Gwiazdozbiory
 
@@ -2762,9 +2762,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Skamieniały Strażnik Punktu Kontrolnego K Corp.
 
@@ -2806,9 +2806,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Zhakowany Dron Regeneracyjny K Corp.
 
@@ -2852,9 +2852,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 ### Etap 4-31 · Przejęcie
 
@@ -2906,9 +2906,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Zaniepokojony Pracownik 1. Klasy K Corp.
 
@@ -2956,9 +2956,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Zhakowany Dron Regeneracyjny K Corp.
 
@@ -3002,9 +3002,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 ### Etap 4-32 · Przejęcie 2
 
@@ -3056,9 +3056,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Zhakowany Dron Regeneracyjny K Corp.
 
@@ -3102,9 +3102,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 ### Etap 4-33 · Bystrzy Złoczyńcy
 
@@ -3574,8 +3574,8 @@ Po zakończeniu 3. tury ucieka z walki
 
 **Pasywki:**
 
-- **Intoxication** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
-- **Hangover Cure** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
+- **Pijaństwo** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
+- **Lekarstwo na Kaca** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
 
 ### Etap 4-37 · Pilne Wezwanie 3
 
@@ -3627,8 +3627,8 @@ Po zakończeniu 3. tury ucieka z walki
 
 **Pasywki:**
 
-- **Intoxication** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
-- **Hangover Cure** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
+- **Pijaństwo** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
+- **Lekarstwo na Kaca** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
 
 #### Lobotomy E.G.O::Czerwone Prześcieradło
 
@@ -3724,9 +3724,9 @@ Po zakończeniu 3. tury ucieka z walki
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Zaniepokojony Pracownik 1. Klasy K Corp.
 
@@ -3774,9 +3774,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Zhakowany Dron Regeneracyjny K Corp.
 
@@ -3820,9 +3820,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 ### Etap 4-39 · Świetlana Przeszłość 2
 
@@ -3868,9 +3868,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Zaniepokojony Pracownik 1. Klasy K Corp.
 
@@ -3918,9 +3918,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Zhakowany Dron Regeneracyjny K Corp.
 
@@ -3964,9 +3964,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 ### Etap 4-40 · Świetlana Przeszłość 3
 
@@ -4012,9 +4012,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Zaniepokojony Pracownik 1. Klasy K Corp.
 
@@ -4062,9 +4062,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Zhakowany Dron Regeneracyjny K Corp.
 
@@ -4126,9 +4126,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 ### Etap 4-41 · Klasa 1.
 
@@ -4180,9 +4180,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Zaniepokojony Pracownik 1. Klasy K Corp.
 
@@ -4230,9 +4230,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Zhakowany Dron Regeneracyjny K Corp.
 
@@ -4294,9 +4294,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Lobotomy E.G.O::Chlupotanie
 
@@ -4344,8 +4344,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Intoxication** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
-- **Hangover Cure** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
+- **Pijaństwo** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
+- **Lekarstwo na Kaca** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
 
 #### Lobotomy E.G.O::Czerwone Prześcieradło
 
@@ -4447,9 +4447,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Zaniepokojony Pracownik 1. Klasy K Corp.
 
@@ -4497,9 +4497,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Lobotomy E.G.O::Chlupotanie
 
@@ -4547,8 +4547,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Intoxication** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
-- **Hangover Cure** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
+- **Pijaństwo** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
+- **Lekarstwo na Kaca** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
 
 #### Lobotomy E.G.O::Czerwone Prześcieradło
 
@@ -4650,8 +4650,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Intoxication** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
-- **Hangover Cure** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
+- **Pijaństwo** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
+- **Lekarstwo na Kaca** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
 
 #### Lobotomy E.G.O::Czerwone Prześcieradło
 
@@ -4767,10 +4767,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Entangling Curse Talisman** — zyskuje Splątane Talizmany Przekleństwa w liczbie równej liczbie starań przeprowadzonych przez jednostkę w ciągu tury.
-- **Strangling Curse Talisman** — przy 10 Splątanych Talizmanach Przekleństwa, podnosi Próg Przełamania o 10, a następnie usuwa ten status.
-- **Multiplying Curse Talisman** — przy 30% HP lub mniej, nakłada o 1 więcej Ponownie Przymocowany Talizman Przekleństwa
-- **Encroaching Curse Talisman** — przy 30% HP lub mniej, jeżeli po zakończeniu ataku cel ma 5+ Ponownie Przymocowanego Talizmanu Przekleństwa, nakłada 2 Paraliżu w następnej turze.
+- **Oplatający Talizman Klątwy** — zyskuje Splątane Talizmany Przekleństwa w liczbie równej liczbie starań przeprowadzonych przez jednostkę w ciągu tury.
+- **Duszący Talizman Klątwy** — przy 10 Splątanych Talizmanach Przekleństwa, podnosi Próg Przełamania o 10, a następnie usuwa ten status.
+- **Mnożący się Talizman Klątwy** — przy 30% HP lub mniej, nakłada o 1 więcej Ponownie Przymocowany Talizman Przekleństwa
+- **Wdzierający się Talizman Klątwy** — przy 30% HP lub mniej, jeżeli po zakończeniu ataku cel ma 5+ Ponownie Przymocowanego Talizmanu Przekleństwa, nakłada 2 Paraliżu w następnej turze.
 
 ### Etap 4-44 · Epoka bez Technologii 2
 
@@ -4822,9 +4822,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Zaniepokojony Pracownik 1. Klasy K Corp.
 
@@ -4872,9 +4872,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Zhakowany Dron Regeneracyjny K Corp.
 
@@ -4936,9 +4936,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 ### Etap 4-45 · Propozycja Pracy
 
@@ -4990,8 +4990,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Intoxication** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
-- **Hangover Cure** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
+- **Pijaństwo** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
+- **Lekarstwo na Kaca** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
 
 #### Lobotomy E.G.O::Czerwone Prześcieradło
 
@@ -5093,9 +5093,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Skamieniały Strażnik Punktu Kontrolnego K Corp.
 
@@ -5137,9 +5137,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Zaniepokojony Pracownik 1. Klasy K Corp.
 
@@ -5187,9 +5187,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Zhakowany Dron Regeneracyjny K Corp.
 
@@ -5251,9 +5251,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Lobotomy E.G.O::Chlupotanie
 
@@ -5301,8 +5301,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Intoxication** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
-- **Hangover Cure** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
+- **Pijaństwo** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
+- **Lekarstwo na Kaca** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
 
 #### Lobotomy E.G.O::Czerwone Prześcieradło
 
@@ -5434,11 +5434,11 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Lobotomy E.G.O** — rozpoczyna walkę z 1200 HP Tarczy
-- **Perilous Mind** — na koniec każdej tury traci 10 Poczytalności
-- **Perilous Heart** — w stanie Niskie Morale, zyskuje 2 Wzrost Mocy Ataku i 3 Spętania
-- **Faltering Heart** — w Panice przechodzi w stan Przełamania
-- **Determination** — powracając z Paniki, w pełni przywraca Poczytalność i zyskuje 2 Pośpiechu oraz 2 Wzrost Mocy Ataku
+- **E.G.O Lobotomy** — rozpoczyna walkę z 1200 HP Tarczy
+- **Niepewny Umysł** — na koniec każdej tury traci 10 Poczytalności
+- **Niepewne Serce** — w stanie Niskie Morale, zyskuje 2 Wzrost Mocy Ataku i 3 Spętania
+- **Roztrzęsione Serce** — w Panice przechodzi w stan Przełamania
+- **Determinacja** — powracając z Paniki, w pełni przywraca Poczytalność i zyskuje 2 Pośpiechu oraz 2 Wzrost Mocy Ataku
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Stary Parasol
@@ -5474,7 +5474,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Walled Heart** — za każdym razem, gdy ta jednostka zostaje zniszczona, Dongbaek zyskuje +5 Licznika Zatonięcia, a wszyscy Grzesznicy tracą 2 Liczniki Zatonięcia; wszyscy Grzesznicy zyskują 1 Ochronę i 2 Wzrost Mocy Ataku w następnej turze.
+- **Mur wokół Serca** — za każdym razem, gdy ta jednostka zostaje zniszczona, Dongbaek zyskuje +5 Licznika Zatonięcia, a wszyscy Grzesznicy tracą 2 Liczniki Zatonięcia; wszyscy Grzesznicy zyskują 1 Ochronę i 2 Wzrost Mocy Ataku w następnej turze.
 
 ### Etap 4-48 · Pąk
 
@@ -5573,10 +5573,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Cost of Blooming** — jeżeli 'Magnificent Spring Breeze' przegra w Starciu, traci 10 Poczytalności
-- **Into Full Bloom** — na początku 5. tury przywołuje 4 Soon-to-bloom Flower ze 3 Growing
-- **Flowering Mind** — gdy HP spadnie do 50%, przechodzi do następnej fazy. HP nie spada poniżej 50%, dopóki faza się nie zmieni.
-- **Dueling** — gdy HP spadnie poniżej 50%, używa specjalnej Umiejętności wskazującej 1 jednostkę, a przez następne 2 tury staje się odporna na Przełamanie i Panikę.
+- **Cena Rozkwitu** — jeżeli 'Magnificent Spring Breeze' przegra w Starciu, traci 10 Poczytalności
+- **W Pełnym Rozkwicie** — na początku 5. tury przywołuje 4 Soon-to-bloom Flower ze 3 Growing
+- **Rozkwitający Umysł** — gdy HP spadnie do 50%, przechodzi do następnej fazy. HP nie spada poniżej 50%, dopóki faza się nie zmieni.
+- **Pojedynek** — gdy HP spadnie poniżej 50%, używa specjalnej Umiejętności wskazującej 1 jednostkę, a przez następne 2 tury staje się odporna na Przełamanie i Panikę.
 jeżeli Yi Sang ma 'Dueling', Dongbaek zyskuje 1 Wzrost Mocy Ataku.
 jeżeli Yi Sang wygra pojedynek, wszyscy sojusznicy zyskują 3 Wzrost Obrażeń w następnej turze.
 jeżeli Dongbaek wygra pojedynek, w pełni przywraca Poczytalność.
@@ -5641,7 +5641,7 @@ jeżeli Dongbaek wygra pojedynek, w pełni przywraca Poczytalność.
 
 **Pasywki:**
 
-- **Growing Flower** — powstaje z 1 Growing
+- **Rosnący Kwiat** — powstaje z 1 Growing
 
 #### W Pełni Rozkwitły Kwiat
 
@@ -5720,10 +5720,10 @@ jeżeli Dongbaek wygra pojedynek, w pełni przywraca Poczytalność.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Floods of Sorrow** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Overflowing Sorrow** — na koniec tury, traci 5 Poczytalności
+- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
 
 #### Ożywiony Strażnik K Corp.
 
@@ -5765,10 +5765,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Floods of Sorrow** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Overflowing Sorrow** — na koniec tury, traci 5 Poczytalności
+- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
 
 #### Ożywiony Pracownik 1. Klasy K Corp.
 
@@ -5816,10 +5816,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Floods of Sorrow** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Overflowing Sorrow** — na koniec tury, traci 5 Poczytalności
+- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
 
 #### Ożywiony Pracownik 1. Klasy K Corp.
 
@@ -5867,10 +5867,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Floods of Sorrow** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Overflowing Sorrow** — na koniec tury, traci 5 Poczytalności
+- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
 
 ### Etap 4-50 · Nic 2
 
@@ -5916,10 +5916,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Floods of Sorrow** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Overflowing Sorrow** — na koniec tury, traci 5 Poczytalności
+- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
 
 #### Ożywiony Strażnik K Corp.
 
@@ -5961,10 +5961,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Floods of Sorrow** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Overflowing Sorrow** — na koniec tury, traci 5 Poczytalności
+- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
 
 #### Ożywiony Pracownik 1. Klasy K Corp.
 
@@ -6012,10 +6012,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Floods of Sorrow** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Overflowing Sorrow** — na koniec tury, traci 5 Poczytalności
+- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
 
 #### Ożywiony Pracownik 1. Klasy K Corp.
 
@@ -6063,10 +6063,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Floods of Sorrow** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Overflowing Sorrow** — na koniec tury, traci 5 Poczytalności
+- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
 
 ### Etap 4-51 · Więź
 
@@ -6118,10 +6118,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Intoxication** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
-- **Hangover Cure** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
-- **Floods of Sorrow** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Overflowing Sorrow** — na koniec tury, traci 5 Poczytalności
+- **Pijaństwo** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
+- **Lekarstwo na Kaca** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
+- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
 
 #### Ożywione Lobotomy E.G.O::Czerwone Prześcieradło
 
@@ -6169,8 +6169,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Floods of Sorrow** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Overflowing Sorrow** — na koniec tury, traci 5 Poczytalności
+- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
 
 ### Etap 4-52 · Więź 2
 
@@ -6222,10 +6222,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Intoxication** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
-- **Hangover Cure** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
-- **Floods of Sorrow** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Overflowing Sorrow** — na koniec tury, traci 5 Poczytalności
+- **Pijaństwo** — przy 5 Uniesienia, zyskuje 5 Pijackiego Nastroju.
+- **Lekarstwo na Kaca** — przy 5 Pijackiego Nastroju, używa Umiejętności obrony.
+- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
 
 #### Ożywione Lobotomy E.G.O::Czerwone Prześcieradło
 
@@ -6273,8 +6273,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Floods of Sorrow** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Overflowing Sorrow** — na koniec tury, traci 5 Poczytalności
+- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
 
 ### Etap 4-53 · Więź 3
 
@@ -6320,9 +6320,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Healing Ampule Injection** — na początku tury przywraca 20 HP.
-- **Floods of Sorrow** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Overflowing Sorrow** — na koniec tury, traci 5 Poczytalności
+- **Wstrzyknięcie Ampułki Leczącej** — na początku tury przywraca 20 HP.
+- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
 
 #### Ożywiony Pracownik 3. Klasy K Corp. — Wzmocniony
 
@@ -6363,11 +6363,11 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Overloaded HP Bullet** — na początku tury, zyskuje 2 Wzrost Obrażeń i 2 Wrażliwości.
-- **Healing Ampule Injection** — na początku tury przywraca 20 HP.
-- **Emergency Ampule Administration** — przy mniej niż 25% HP, przywraca do 40% Maks. HP (maks. 1 raz)
-- **Floods of Sorrow** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Overflowing Sorrow** — na koniec tury, traci 5 Poczytalności
+- **Przeciążony Pocisk HP** — na początku tury, zyskuje 2 Wzrost Obrażeń i 2 Wrażliwości.
+- **Wstrzyknięcie Ampułki Leczącej** — na początku tury przywraca 20 HP.
+- **Podanie Awaryjnej Ampułki** — przy mniej niż 25% HP, przywraca do 40% Maks. HP (maks. 1 raz)
+- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
 
 ## Spotkania z Anomalią — Canto IV
 
@@ -6589,8 +6589,8 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Booze Makes You Hicc!** — jeżeli 'I'll Have This!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.
-- **Stimulating Smell, Isn't It?** — tajemniczy zapach wydobywający się z wnętrza podnosi na duchu.
+- **Od Gorzały Czkawka!** — jeżeli 'I'll Have This!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.
+- **Pobudzający Zapach, Prawda?** — tajemniczy zapach wydobywający się z wnętrza podnosi na duchu.
 na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 #### Wino Wróżek
@@ -6986,7 +6986,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 **Pasywki:**
 
-- **Last Struggle** — przy 15% HP Szybkość jednostki zostaje ustalona na 1 i zyskuje 1 Spadek Mocy Ataku.
+- **Ostatnia Walka** — przy 15% HP Szybkość jednostki zostaje ustalona na 1 i zyskuje 1 Spadek Mocy Ataku.
 nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Cries Seeking Something'.
 
 #### Stary Parasol
@@ -7024,7 +7024,7 @@ nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Cries S
 
 **Pasywki:**
 
-- **Old and Abandoned** — gdy ta jednostka zostaje pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.
+- **Stary i Porzucony** — gdy ta jednostka zostaje pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.
 wszystkie Części Drifting Fox otrzymują 2 Spętania i 1 Odłamki Parasola.
 
 ### Spotkanie 19
@@ -7708,12 +7708,12 @@ podwaja posiadaną liczbę Samoładowania.
 
 **Pasywki:**
 
-- **Radiant Vanity** — gdy ta jednostka jest obecna, Dongrang zyskuje 1 Ochronę i 1 Wzrost Mocy Ataku na początku każdej tury
-- **Earnest Accomplishment** — gdy ta jednostka ma Earnest Accomplishment, stosowane są następujące efekty:
+- **Jaśniejąca Próżność** — gdy ta jednostka jest obecna, Dongrang zyskuje 1 Ochronę i 1 Wzrost Mocy Ataku na początku każdej tury
+- **Szczere Osiągnięcie** — gdy ta jednostka ma Earnest Accomplishment, stosowane są następujące efekty:
 - może zostać pokonana wyłącznie atakami Dongranga.
 - jeżeli Grzesznik sprowadzi HP tej jednostki do 1, Grzesznik przywraca HP, a ta jednostka zyskuje Empty Honor.
 - jeżeli Dongrang pokona tę jednostkę, Dongrang przywraca HP, a w następnej turze zostaje wzmocniony
-- **Empty Honor** — gdy ta jednostka ma Empty Honor, stosowane są następujące efekty:
+- **Pusta Chwała** — gdy ta jednostka ma Empty Honor, stosowane są następujące efekty:
 - może zostać pokonana wyłącznie atakami Dongranga.
 - jeżeli Dongrang pokona tę jednostkę, Dongrang traci HP, zyskuje 1 Emptiness i w następnej turze zostaje osłabiony
 
@@ -7749,7 +7749,7 @@ podwaja posiadaną liczbę Samoładowania.
 
 **Pasywki:**
 
-- **Borne Fruition** — jednostka, która pokonała tę jednostkę, przywraca HP równe 5% Maks. HP i zyskuje 1 Pośpiechu oraz 1 Wzrost Mocy Ataku w następnej turze
+- **Dojrzały Owoc** — jednostka, która pokonała tę jednostkę, przywraca HP równe 5% Maks. HP i zyskuje 1 Pośpiechu oraz 1 Wzrost Mocy Ataku w następnej turze
 
 ### Spotkanie 33
 
@@ -7824,12 +7824,12 @@ podwaja posiadaną liczbę Samoładowania.
 
 **Pasywki:**
 
-- **Toward the Ideal** — gdy HP spadnie do 85% i 50% Maks. HP, przywołuje 2 Tree of Desires i zmienia wzór zachowania.
-- **Toward the Ideal** — gdy HP spadnie do 85% Maks. HP, przywołuje 2 Tree of Desires i zmienia wzór zachowania.
-- **Toward the Ideal** — gdy HP spadnie do 50% Maks. HP, przywołuje 2 Tree of Desires i zmienia wzór zachowania.
-- **Price of Neglect** — jeżeli 'Time of Harvest' przegra w Starciu, traci 5 Poczytalności
-- **Bitter Smile** — w Panice zyskuje 2 Ochrony, a na początku następnej tury SP wraca do 0.
-- **Exhausting Endeavor** — po 3-krotnym użyciu Umiejętności 'Please Be My Nutrient', w następnej turze przechodzi w stan Przełamania
+- **Ku Ideałowi** — gdy HP spadnie do 85% i 50% Maks. HP, przywołuje 2 Tree of Desires i zmienia wzór zachowania.
+- **Ku Ideałowi** — gdy HP spadnie do 85% Maks. HP, przywołuje 2 Tree of Desires i zmienia wzór zachowania.
+- **Ku Ideałowi** — gdy HP spadnie do 50% Maks. HP, przywołuje 2 Tree of Desires i zmienia wzór zachowania.
+- **Cena Zaniedbania** — jeżeli 'Time of Harvest' przegra w Starciu, traci 5 Poczytalności
+- **Gorzki Uśmiech** — w Panice zyskuje 2 Ochrony, a na początku następnej tury SP wraca do 0.
+- **Wyczerpujący Wysiłek** — po 3-krotnym użyciu Umiejętności 'Please Be My Nutrient', w następnej turze przechodzi w stan Przełamania
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Drzewo Pożądań
@@ -7872,7 +7872,7 @@ podwaja posiadaną liczbę Samoładowania.
 
 **Pasywki:**
 
-- **Radiant Desire** — gdy ta jednostka jest obecna, Dongrang zyskuje 1 Wzrost Obrażeń i 1 Ochronę na początku każdej tury
+- **Jaśniejące Pożądanie** — gdy ta jednostka jest obecna, Dongrang zyskuje 1 Wzrost Obrażeń i 1 Ochronę na początku każdej tury
 
 #### Chłonące Drzewo
 
@@ -7906,7 +7906,7 @@ podwaja posiadaną liczbę Samoładowania.
 
 **Pasywki:**
 
-- **Radiant Desire** — gdy ta jednostka jest obecna, Dongrang zyskuje 1 Wzrost Obrażeń i 1 Ochronę na początku każdej tury
+- **Jaśniejące Pożądanie** — gdy ta jednostka jest obecna, Dongrang zyskuje 1 Wzrost Obrażeń i 1 Ochronę na początku każdej tury
 
 ### Spotkanie 91
 
@@ -7977,4 +7977,4 @@ podwaja posiadaną liczbę Samoładowania.
 
 **Pasywki:**
 
-- **Downed by the Horns** — gdy głowa zostaje zniszczona, wszystkie Części przechodzą w stan Przełamania w następnej turze. później, przez resztę walki wszystkie Części mają 3 Spadek Mocy Ataku.
+- **Powalony Rogami** — gdy głowa zostaje zniszczona, wszystkie Części przechodzą w stan Przełamania w następnej turze. później, przez resztę walki wszystkie Części mają 3 Spadek Mocy Ataku.

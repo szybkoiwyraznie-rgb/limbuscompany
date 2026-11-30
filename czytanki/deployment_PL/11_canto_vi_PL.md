@@ -228,7 +228,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 
 #### Slow Dead Rabbits Henchman
 
@@ -274,7 +274,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 
 ### Etap 6-14 · Korytarz
 
@@ -324,9 +324,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **I Will... Do My Best** — Koniec tury: jeżeli przechodzi w Przełamanie, przywraca 12 SP. Zyskuje 2 Spadek Poziomu Obrony (maks. 1).
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Apologies... Mistress!** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
+- **Zrobię… Co w Mojej Mocy** — Koniec tury: jeżeli przechodzi w Przełamanie, przywraca 12 SP. Zyskuje 2 Spadek Poziomu Obrony (maks. 1).
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Przepraszam… Pani!** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
 
 #### Trained Wuthering Heights Butler
 
@@ -372,9 +372,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **I Will... Do My Best** — Koniec tury: jeżeli przechodzi w Przełamanie, przywraca 12 SP. Zyskuje 2 Spadek Poziomu Obrony (maks. 1).
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Apologies... Mistress!** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
+- **Zrobię… Co w Mojej Mocy** — Koniec tury: jeżeli przechodzi w Przełamanie, przywraca 12 SP. Zyskuje 2 Spadek Poziomu Obrony (maks. 1).
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Przepraszam… Pani!** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
 
 ### Etap 6-15 · Korytarz 2
 
@@ -424,9 +424,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **I Will... Do My Best** — Koniec tury: jeżeli przechodzi w Przełamanie, przywraca 12 SP. Zyskuje 2 Spadek Poziomu Obrony (maks. 1).
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Apologies... Mistress!** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
+- **Zrobię… Co w Mojej Mocy** — Koniec tury: jeżeli przechodzi w Przełamanie, przywraca 12 SP. Zyskuje 2 Spadek Poziomu Obrony (maks. 1).
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Przepraszam… Pani!** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
 
 #### Trained Wuthering Heights Butler
 
@@ -472,9 +472,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **I Will... Do My Best** — Koniec tury: jeżeli przechodzi w Przełamanie, przywraca 12 SP. Zyskuje 2 Spadek Poziomu Obrony (maks. 1).
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Apologies... Mistress!** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
+- **Zrobię… Co w Mojej Mocy** — Koniec tury: jeżeli przechodzi w Przełamanie, przywraca 12 SP. Zyskuje 2 Spadek Poziomu Obrony (maks. 1).
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Przepraszam… Pani!** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
 
 #### Josephine
 
@@ -526,12 +526,12 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **I'll Clean You Up...** — Koniec tury: jeżeli przechodzi w Przełamanie, dochodzi do siebie i przywraca 20 SP. Zyskuje 1 Wzrost Poziomu Ataku w następnej turze (maks. 1).
-- **Apologies... Mistress!** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
-- **Insolent Fool!** — jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +2
-- **The Mistress's Voice...!** — przywraca 10 SP, gdy wszystkie Monety Umiejętności ataku wypadną Awersami
-- **Will You Witness Me, Mistress?!** — przy ataku, jeżeli cel ma Zatonięcie i SP celu wynosi -15 lub mniej, zyskuje 3 Wzrost Poziomu Ataku w następnej turze. (1 raz na cel)
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Posprzątam Cię…** — Koniec tury: jeżeli przechodzi w Przełamanie, dochodzi do siebie i przywraca 20 SP. Zyskuje 1 Wzrost Poziomu Ataku w następnej turze (maks. 1).
+- **Przepraszam… Pani!** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
+- **Bezczelny Głupiec!** — jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +2
+- **Głos Pani...!** — przywraca 10 SP, gdy wszystkie Monety Umiejętności ataku wypadną Awersami
+- **Czy Pani Na Mnie Patrzy?!** — przy ataku, jeżeli cel ma Zatonięcie i SP celu wynosi -15 lub mniej, zyskuje 3 Wzrost Poziomu Ataku w następnej turze. (1 raz na cel)
 
 ### Etap 6-16 · Korytarz 3
 
@@ -581,9 +581,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Sharp Dead Rabbits Henchman
 
@@ -629,9 +629,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 6-17 · Martwe Króliki
 
@@ -681,9 +681,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Sharp Dead Rabbits Henchman
 
@@ -729,9 +729,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 6-18 · Martwe Króliki 2
 
@@ -781,9 +781,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Sharp Dead Rabbits Henchman
 
@@ -829,9 +829,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 6-19 · Pamiętnik
 
@@ -881,8 +881,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Cleaning** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Sprzątanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Fast Edgar Family Butler
 
@@ -928,8 +928,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Cleaning** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Sprzątanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Veteran Edgar Family Butler
 
@@ -981,9 +981,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Cleaning** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
-- **Organizing** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, zadaje +30% obrażeń
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Sprzątanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
+- **Porządkowanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, zadaje +30% obrażeń
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Shifty Edgar Family Butler
 
@@ -1029,8 +1029,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Dead End** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Trained Edgar Family Butler
 
@@ -1076,8 +1076,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Dead End** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Veteran Edgar Family Butler
 
@@ -1129,9 +1129,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Dead End** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
-- **Rat Hunt** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1 i zadaje +20% obrażeń
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
+- **Polowanie na Szczury** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1 i zadaje +20% obrażeń
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 6-20 · Pamiętnik 2
 
@@ -1181,9 +1181,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Sharp Dead Rabbits Henchman
 
@@ -1229,9 +1229,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 6-21 · Kominek
 
@@ -1281,8 +1281,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Cleaning** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Sprzątanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Fast Edgar Family Butler
 
@@ -1328,8 +1328,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Cleaning** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Sprzątanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Shifty Edgar Family Butler
 
@@ -1375,8 +1375,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Dead End** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Trained Edgar Family Butler
 
@@ -1422,8 +1422,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Dead End** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Veteran Edgar Family Butler
 
@@ -1475,9 +1475,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Cleaning** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
-- **Organizing** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, zadaje +30% obrażeń
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Sprzątanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
+- **Porządkowanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, zadaje +30% obrażeń
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Veteran Edgar Family Butler
 
@@ -1529,9 +1529,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Dead End** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
-- **Rat Hunt** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1 i zadaje +20% obrażeń
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
+- **Polowanie na Szczury** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1 i zadaje +20% obrażeń
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ## Część: Canto VI · część 2 (`a1c6p2`)
 
@@ -2185,8 +2185,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Natural Style** — podczas Starcia, Moc Starcia +1
-- **Sanguine Pointillism** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+- **Naturalny Styl** — podczas Starcia, Moc Starcia +1
+- **Krwawy Puentylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
 
 #### Mad Researcher of the Ring?
 
@@ -2232,8 +2232,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Natural Style** — podczas Starcia, Moc Starcia +1
-- **Sanguine Pointillism** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+- **Naturalny Styl** — podczas Starcia, Moc Starcia +1
+- **Krwawy Puentylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
 
 ### Etap 6-26 · Imitacje 2
 
@@ -2487,8 +2487,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Natural Style** — podczas Starcia, Moc Starcia +1
-- **Sanguine Pointillism** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+- **Naturalny Styl** — podczas Starcia, Moc Starcia +1
+- **Krwawy Puentylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
 
 #### Mad Researcher of the Ring?
 
@@ -2534,8 +2534,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Natural Style** — podczas Starcia, Moc Starcia +1
-- **Sanguine Pointillism** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+- **Naturalny Styl** — podczas Starcia, Moc Starcia +1
+- **Krwawy Puentylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
 
 ### Etap 6-28 · Stęskniona Twarz
 
@@ -2585,8 +2585,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Natural Style** — podczas Starcia, Moc Starcia +1
-- **Sanguine Pointillism** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+- **Naturalny Styl** — podczas Starcia, Moc Starcia +1
+- **Krwawy Puentylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
 
 #### Mad Researcher of the Ring?
 
@@ -2632,8 +2632,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Natural Style** — podczas Starcia, Moc Starcia +1
-- **Sanguine Pointillism** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+- **Naturalny Styl** — podczas Starcia, Moc Starcia +1
+- **Krwawy Puentylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
 
 ### Etap 6-29 · Imitacje 4
 
@@ -2701,10 +2701,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Natural Style** — podczas Starcia, Moc Starcia +1
-- **Sanguine Pointillism** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
-- **Reinforcements** — gdy sojusznik zostaje pokonany, zyskuje 1 Slot w następnej turze (maks. 2)
-- **A Single Point of Art** — wygrana w Starciu: wszyscy sojusznicy (łącznie z tą jednostką) przywracają po 3 SP
+- **Naturalny Styl** — podczas Starcia, Moc Starcia +1
+- **Krwawy Puentylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+- **Posiłki** — gdy sojusznik zostaje pokonany, zyskuje 1 Slot w następnej turze (maks. 2)
+- **Jeden Punkt Sztuki** — wygrana w Starciu: wszyscy sojusznicy (łącznie z tą jednostką) przywracają po 3 SP
 
 #### Enamored Researcher of the Ring?
 
@@ -2762,8 +2762,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Natural Style** — podczas Starcia, Moc Starcia +1
-- **Sanguine Pointillism** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+- **Naturalny Styl** — podczas Starcia, Moc Starcia +1
+- **Krwawy Puentylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
 
 #### Mad Researcher of the Ring?
 
@@ -2821,8 +2821,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Natural Style** — podczas Starcia, Moc Starcia +1
-- **Sanguine Pointillism** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+- **Naturalny Styl** — podczas Starcia, Moc Starcia +1
+- **Krwawy Puentylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
 
 ### Etap 6-30 · Źle Zapięty Guzik
 
@@ -2872,9 +2872,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Sharp Dead Rabbits Henchman
 
@@ -2920,9 +2920,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 6-31 · Czarna Trawa
 
@@ -2972,9 +2972,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Sharp Dead Rabbits Henchman
 
@@ -3020,9 +3020,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Hindley
 
@@ -3074,11 +3074,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Body Augment - Cooldown** — jeżeli jest w Panice, na koniec tury SP wraca do 0.
-- **Body Augment - Phys. Boost** — Koniec tury: jeżeli SP tej jednostki wynosi -10 lub mniej, zyskuje 3 [Wzrost Poziomu Ataku] w następnej turze.
-- **Reinforcements** — gdy sojusznik zostaje pokonany, zyskuje 1 Slot w następnej turze (maks. 3)
-- **This Can't Be** — za każdego pokonanego sojusznika zyskuje 2 [Spadek Poziomu Ataku] od następnej tury.
-- **This Time, I Win...!** — jeżeli wygrywa w 5. Starciu lub późniejszym, zadaje +50% obrażeń
+- **Zabieg na Ciele - Schłodzenie** — jeżeli jest w Panice, na koniec tury SP wraca do 0.
+- **Zabieg na Ciele - Wzmocnienie Fizyczne** — Koniec tury: jeżeli SP tej jednostki wynosi -10 lub mniej, zyskuje 3 [Wzrost Poziomu Ataku] w następnej turze.
+- **Posiłki** — gdy sojusznik zostaje pokonany, zyskuje 1 Slot w następnej turze (maks. 3)
+- **To Niemożliwe** — za każdego pokonanego sojusznika zyskuje 2 [Spadek Poziomu Ataku] od następnej tury.
+- **Tym Razem Wygram…!** — jeżeli wygrywa w 5. Starciu lub późniejszym, zadaje +50% obrażeń
 
 ### Etap 6-32 · Skrzypce
 
@@ -3173,9 +3173,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **A Place for Me** — przez 1 turę HP nie spada poniżej 40%.
+- **Moje Miejsce** — przez 1 turę HP nie spada poniżej 40%.
 przybiera nowy wzorzec
 
 ### Etap 6-33 · Matt
@@ -3245,19 +3245,19 @@ przybiera nowy wzorzec
 
 **Pasywki:**
 
-- **Dead Rabbits Boss?** — Początek tury: nakłada 1 [Wzrost Mocy Ataku] na 2 innych sojuszników z najmniejszym SP
+- **Szef Dead Rabbits?** — Początek tury: nakłada 1 [Wzrost Mocy Ataku] na 2 innych sojuszników z najmniejszym SP
 na czas tej walki zyskuje 1 Slot za każdym razem, gdy sojusznik zostaje pokonany
-- **Antagonism** — jeżeli aktualne HP celu jest wyższe niż HP tej jednostki, Moc Starcia +2 i zadaje +20% obrażeń
-- **Long-awaited Moment** — wygrana w Starciu: przywraca 5 SP
+- **Wrogość** — jeżeli aktualne HP celu jest wyższe niż HP tej jednostki, Moc Starcia +2 i zadaje +20% obrażeń
+- **Długo Wyczekiwana Chwila** — wygrana w Starciu: przywraca 5 SP
 przegrana w Starciu z Heathcliffem: traci 10 SP i zyskuje 2 [Spętanie] w następnej turze. (1 raz na turę)
 jeżeli podczas tury nie trafiła Heathcliffa ani razu, na koniec tury traci 5 SP
-- **Useless Fools...** — gdy wróg pokonuje sojusznika, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Pośpiech] w następnej turze (do 3 razy na turę)
-- **Spiked Bat** — przy trafieniu zadaje dodatkowe obrażenia Przebijające równe 50% zadanych obrażeń
-- **Heart of Vengeance** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
+- **Bezużyteczni Głupcy…** — gdy wróg pokonuje sojusznika, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Pośpiech] w następnej turze (do 3 razy na turę)
+- **Kolczasta Pałka** — przy trafieniu zadaje dodatkowe obrażenia Przebijające równe 50% zadanych obrażeń
+- **Serce Zemsty** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
 Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
 Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury zyskuje 2 [Wzrost Mocy Ataku]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Cannot Retreat** — na czas tej walki funkcje odwrotu Identyfikacji Heathcliffa nie działają.
+- **Nie Można się Wycofać** — na czas tej walki funkcje odwrotu Identyfikacji Heathcliffa nie działają.
 
 #### Bizarre Dead Rabbits Henchman
 
@@ -3315,9 +3315,9 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Veiled Dead Rabbits Henchman
 
@@ -3375,9 +3375,9 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 6-34 · Bestia
 
@@ -3458,24 +3458,24 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **Self-loathing** — wszystkie Umiejętności wskazują Heathcliffa jako cel.
+- **Wstręt do Siebie** — wszystkie Umiejętności wskazują Heathcliffa jako cel.
 jeżeli Heathcliff ginie, ta jednostka wygrywa walkę.
-- **Explosive Emotions** — gdy ta jednostka ma efekty Afinności typu „Explosive”: staje się podatna na odpowiadające Afinności i odporniejsza na wszystkie pozostałe Afinności; przy trafieniu zyskuje specjalny efekt.
-- **Spite-driven** — jeżeli jednostka nie trafiła Heathcliffa do końca Umiejętności, traci 1 Explosive Emotion
+- **Wybuchowe Emocje** — gdy ta jednostka ma efekty Afinności typu „Explosive”: staje się podatna na odpowiadające Afinności i odporniejsza na wszystkie pozostałe Afinności; przy trafieniu zyskuje specjalny efekt.
+- **Napędzany Złością** — jeżeli jednostka nie trafiła Heathcliffa do końca Umiejętności, traci 1 Explosive Emotion
 jeżeli na koniec tury jest w Przełamaniu, traci 3 Explosive Emotion
 nie traci więcej niż 3 Explosive Emotion na turę; jeżeli na koniec tury wartość wynosi 1, efekt zostaje odebrany
-- **Deep Bereavement** — jeżeli ta jednostka traci efekt Afinności typu „Explosive” przed końcem 2. tury od jego zdobycia, zyskuje [Głęboka Żałoba] na 2 następne tury, a jej wzorzec Umiejętności ulega zmianie.
+- **Głęboka Żałoba** — jeżeli ta jednostka traci efekt Afinności typu „Explosive” przed końcem 2. tury od jego zdobycia, zyskuje [Głęboka Żałoba] na 2 następne tury, a jej wzorzec Umiejętności ulega zmianie.
 jeżeli efekt nie wygaśnie w tym czasie, zostaje odebrany, a jednostka zyskuje 6 [Wzrost Poziomu Ataku] i 3 [Pośpiech] w następnej turze.
-- **NOTHING TO SEE HERE** — NOTHING TO SEE HERE
-- **Antagonism** — jeżeli aktualne HP celu jest wyższe niż HP tej jednostki, Moc Starcia +2 i zadaje +20% obrażeń
-- **Long-awaited Moment** — wygrana w Starciu: przywraca 5 SP
+- **NIC TU NIE MA** — NIC TU NIE MA
+- **Wrogość** — jeżeli aktualne HP celu jest wyższe niż HP tej jednostki, Moc Starcia +2 i zadaje +20% obrażeń
+- **Długo Wyczekiwana Chwila** — wygrana w Starciu: przywraca 5 SP
 przegrana w Starciu z Heathcliffem: traci 10 SP i zyskuje 2 [Spętanie] w następnej turze. (1 raz na turę)
 jeżeli podczas tury nie trafiła Heathcliffa ani razu, na koniec tury traci 5 SP
-- **Heart of Vengeance** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
+- **Serce Zemsty** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
 Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
 Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury zyskuje 2 [Wzrost Mocy Ataku]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Cannot Retreat** — na czas tej walki funkcje odwrotu Identyfikacji Heathcliffa nie działają.
+- **Nie Można się Wycofać** — na czas tej walki funkcje odwrotu Identyfikacji Heathcliffa nie działają.
 
 ## Pula Canto VI · część 2 (`a1c6p2`) — jednostki bez przypisanego etapu
 
@@ -3523,8 +3523,8 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **Lenient Rule Fulfillment** — podczas Starcia, Moc Starcia -1
-- **Bloody Point** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+- **Pobłażliwe Wypełnianie Zasad** — podczas Starcia, Moc Starcia -1
+- **Krwawy Punkt** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
 
 #### Precise Öufi Fixer
 
@@ -3570,8 +3570,8 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **Lenient Rule Fulfillment** — podczas Starcia, Moc Starcia -1
-- **Bloody Point** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+- **Pobłażliwe Wypełnianie Zasad** — podczas Starcia, Moc Starcia -1
+- **Krwawy Punkt** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
 
 #### Öufi Assoc. Director
 
@@ -3617,9 +3617,9 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **Lenient Rule Fulfillment** — podczas Starcia, Moc Starcia -1
-- **Bloody Point** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
-- **Reinforcements** — gdy sojusznik zostaje pokonany, zyskuje 1 Slot w następnej turze (maks. 2)
+- **Pobłażliwe Wypełnianie Zasad** — podczas Starcia, Moc Starcia -1
+- **Krwawy Punkt** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+- **Posiłki** — gdy sojusznik zostaje pokonany, zyskuje 1 Slot w następnej turze (maks. 2)
 
 #### Pointillist Researcher of the Ring?
 
@@ -3671,10 +3671,10 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **Natural Style** — podczas Starcia, Moc Starcia +1
-- **Sanguine Pointillism** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
-- **Reinforcements** — gdy sojusznik zostaje pokonany, zyskuje 1 Slot w następnej turze (maks. 2)
-- **A Single Point of Art** — wygrana w Starciu: wszyscy sojusznicy (łącznie z tą jednostką) przywracają po 3 SP
+- **Naturalny Styl** — podczas Starcia, Moc Starcia +1
+- **Krwawy Puentylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+- **Posiłki** — gdy sojusznik zostaje pokonany, zyskuje 1 Slot w następnej turze (maks. 2)
+- **Jeden Punkt Sztuki** — wygrana w Starciu: wszyscy sojusznicy (łącznie z tą jednostką) przywracają po 3 SP
 
 #### Bizarre Dead Rabbits Henchman
 
@@ -3720,7 +3720,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 
 #### Veiled Dead Rabbits Henchman
 
@@ -3766,7 +3766,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 
 ## Część: Canto VI · część 3 (`a1c6p3`)
 
@@ -3853,10 +3853,10 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **Sack** — - gdy ta jednostka ma Chain, wszystkie Części zyskują 1 [Wzrost Mocy Ataku] i 2 [Wzrost Obrażeń]
+- **Worek** — - gdy ta jednostka ma Chain, wszystkie Części zyskują 1 [Wzrost Mocy Ataku] i 2 [Wzrost Obrażeń]
 - gdy Chain zostaje zniszczony, od następnej tury na koniec tury zyskuje 2 [Spętanie], a wszystkie odporności fizyczne rosną o 0.7 do końca tej walki
-- **Ressentiment** — gdy HP tej jednostki wynosi 35% lub mniej: jeżeli procent aktualnego HP celu jest wyższy, Moc Starcia +2
-- **Infernal Hound** — gdy Chain zostaje zniszczony, nakłada [Cel Gniewu] losowemu wrogowi.
+- **Resentyment** — gdy HP tej jednostki wynosi 35% lub mniej: jeżeli procent aktualnego HP celu jest wyższy, Moc Starcia +2
+- **Piekielny Ogar** — gdy Chain zostaje zniszczony, nakłada [Cel Gniewu] losowemu wrogowi.
 od następnej tury priorytet: Identyfikacje z [Cel Gniewu].
 
 ### Etap 6-37 · Piorunochron
@@ -3907,8 +3907,8 @@ od następnej tury priorytet: Identyfikacje z [Cel Gniewu].
 
 **Pasywki:**
 
-- **Dead End** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Trained Edgar Family Butler
 
@@ -3954,8 +3954,8 @@ od następnej tury priorytet: Identyfikacje z [Cel Gniewu].
 
 **Pasywki:**
 
-- **Dead End** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Veteran Edgar Family Butler
 
@@ -4007,9 +4007,9 @@ od następnej tury priorytet: Identyfikacje z [Cel Gniewu].
 
 **Pasywki:**
 
-- **Cleaning** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
-- **Organizing** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, zadaje +30% obrażeń
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Sprzątanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
+- **Porządkowanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, zadaje +30% obrażeń
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Fast Edgar Family Butler
 
@@ -4055,8 +4055,8 @@ od następnej tury priorytet: Identyfikacje z [Cel Gniewu].
 
 **Pasywki:**
 
-- **Cleaning** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Sprzątanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Veteran Edgar Family Butler
 
@@ -4108,9 +4108,9 @@ od następnej tury priorytet: Identyfikacje z [Cel Gniewu].
 
 **Pasywki:**
 
-- **Dead End** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
-- **Rat Hunt** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1 i zadaje +20% obrażeń
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
+- **Polowanie na Szczury** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1 i zadaje +20% obrażeń
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 6-38 · Dziki Gon
 
@@ -4160,9 +4160,9 @@ od następnej tury priorytet: Identyfikacje z [Cel Gniewu].
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Sharp Dead Rabbits Henchman
 
@@ -4208,9 +4208,9 @@ od następnej tury priorytet: Identyfikacje z [Cel Gniewu].
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Hindley of the Wild Hunt
 
@@ -4265,10 +4265,10 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Bod... ...st** — Koniec tury: jeżeli SP tej jednostki wynosi -10 lub mniej, zyskuje 3 Wzrost Poziomu Ataku w następnej turze.
-- **Threa...** — podczas Starcia: Moc Starcia -1 i otrzymuje 10 obrażeń HP (te obrażenia nie doprowadzą HP do 0)
-- **Opp... tta** — po przegranej w Starciu zyskuje 3 Wzrost Poziomu Ataku. (1 raz na turę)
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wzm… …nie** — Koniec tury: jeżeli SP tej jednostki wynosi -10 lub mniej, zyskuje 3 Wzrost Poziomu Ataku w następnej turze.
+- **Zagr…** — podczas Starcia: Moc Starcia -1 i otrzymuje 10 obrażeń HP (te obrażenia nie doprowadzą HP do 0)
+- **Prz… …nik** — po przegranej w Starciu zyskuje 3 Wzrost Poziomu Ataku. (1 raz na turę)
 
 #### Josephine of the Wild Hunt
 
@@ -4323,13 +4323,13 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **ies...** — Koniec tury: jeżeli przechodzi w Przełamanie, dochodzi do siebie i przywraca 20 SP. Zyskuje 1 Wzrost Poziomu Ataku w następnej turze. (maks. 1)
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **…ty…** — Koniec tury: jeżeli przechodzi w Przełamanie, dochodzi do siebie i przywraca 20 SP. Zyskuje 1 Wzrost Poziomu Ataku w następnej turze. (maks. 1)
 - **Yo...** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
-- **ool...** — jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +2
-- **oice...!** — przywraca 10 SP, gdy wszystkie Monety Umiejętności ataku trafią Awersami
-- **Threa...** — podczas Starcia: Moc Starcia -1 i otrzymuje 10 obrażeń HP (te obrażenia nie doprowadzą HP do 0)
-- **Opp... tta** — po przegranej w Starciu zyskuje 3 Wzrost Poziomu Ataku. (1 raz na turę)
+- **łup…** — jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +2
+- **ło…!** — przywraca 10 SP, gdy wszystkie Monety Umiejętności ataku trafią Awersami
+- **Zagr…** — podczas Starcia: Moc Starcia -1 i otrzymuje 10 obrażeń HP (te obrażenia nie doprowadzą HP do 0)
+- **Prz… …nik** — po przegranej w Starciu zyskuje 3 Wzrost Poziomu Ataku. (1 raz na turę)
 
 ### Etap 6-39 · Dziki Gon 2
 
@@ -4490,9 +4490,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Bizarre Dead Rabbits Henchman
 
@@ -4550,9 +4550,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 6-40 · Dziki Gon 3
 
@@ -4827,8 +4827,8 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Nightmare** — w tej turze, jeżeli sojusznik (łącznie z tą jednostką) przegrywa Starcie lub otrzymuje obrażenia od ataku wroga, zyskuje 1 [Wzrost Poziomu Ataku] i przywraca 1 SP (do 12 razy)
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Koszmar** — w tej turze, jeżeli sojusznik (łącznie z tą jednostką) przegrywa Starcie lub otrzymuje obrażenia od ataku wroga, zyskuje 1 [Wzrost Poziomu Ataku] i przywraca 1 SP (do 12 razy)
 
 #### Peccatulum Irae??
 
@@ -4945,9 +4945,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Yo...** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
-- **Nightmare** — w tej turze, jeżeli sojusznik (łącznie z tą jednostką) przegrywa Starcie lub otrzymuje obrażenia od ataku wroga, zyskuje 1 [Wzrost Poziomu Ataku] i przywraca 1 SP (do 12 razy)
+- **Koszmar** — w tej turze, jeżeli sojusznik (łącznie z tą jednostką) przegrywa Starcie lub otrzymuje obrażenia od ataku wroga, zyskuje 1 [Wzrost Poziomu Ataku] i przywraca 1 SP (do 12 razy)
 
 #### Hindley of the Wild Hunt
 
@@ -5015,8 +5015,8 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Nightmare** — w tej turze, jeżeli sojusznik (łącznie z tą jednostką) przegrywa Starcie lub otrzymuje obrażenia od ataku wroga, zyskuje 1 [Wzrost Poziomu Ataku] i przywraca 1 SP (do 12 razy)
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Koszmar** — w tej turze, jeżeli sojusznik (łącznie z tą jednostką) przegrywa Starcie lub otrzymuje obrażenia od ataku wroga, zyskuje 1 [Wzrost Poziomu Ataku] i przywraca 1 SP (do 12 razy)
 
 #### The Reaved Lamenter of the Wild Hunt
 
@@ -5101,9 +5101,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Nightmare** — w tej turze, jeżeli sojusznik (łącznie z tą jednostką) przegrywa Starcie lub otrzymuje obrażenia od ataku wroga, zyskuje 1 [Wzrost Poziomu Ataku] i przywraca 1 SP (do 12 razy)
+- **Koszmar** — w tej turze, jeżeli sojusznik (łącznie z tą jednostką) przegrywa Starcie lub otrzymuje obrażenia od ataku wroga, zyskuje 1 [Wzrost Poziomu Ataku] i przywraca 1 SP (do 12 razy)
 
 #### Peccatulum Irae??
 
@@ -5364,9 +5364,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Peccatulum Irae?
 
@@ -5503,22 +5503,22 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Self-loathing** — wszystkie Umiejętności wskazują Heathcliffa jako cel.
+- **Wstręt do Siebie** — wszystkie Umiejętności wskazują Heathcliffa jako cel.
 jeżeli Heathcliff ginie, ta jednostka wygrywa walkę.
-- **Explosive Emotions** — gdy ta jednostka ma efekty Afinności typu „Explosive”: staje się podatna na odpowiadające Afinności i odporniejsza na wszystkie pozostałe Afinności; przy trafieniu zyskuje specjalny efekt.
-- **Spreading Emotions** — gdy sojusznik z efektem Explosive Emotions tej samej Afinności co ta jednostka ginie: jednostka traci swój efekt Explosive Emotions, zabija wszystkich pozostałych sojuszników i zyskuje [Głęboka Żałoba] w następnej turze.
+- **Wybuchowe Emocje** — gdy ta jednostka ma efekty Afinności typu „Explosive”: staje się podatna na odpowiadające Afinności i odporniejsza na wszystkie pozostałe Afinności; przy trafieniu zyskuje specjalny efekt.
+- **Rozlewające się Emocje** — gdy sojusznik z efektem Explosive Emotions tej samej Afinności co ta jednostka ginie: jednostka traci swój efekt Explosive Emotions, zabija wszystkich pozostałych sojuszników i zyskuje [Głęboka Żałoba] w następnej turze.
 wszyscy Grzesznicy zyskują efekt odpowiednich Explosive Emotions i ochronę przed odpowiadającą Afinnością.
-- **Amalgamated Resentment** — gdy ta jednostka ma efekt Explosive Emotions, Afinność wszystkich Umiejętności zmienia się na odpowiadającą Afinność.
+- **Nagromadzona Uraza** — gdy ta jednostka ma efekt Explosive Emotions, Afinność wszystkich Umiejętności zmienia się na odpowiadającą Afinność.
 nawet po wygaśnięciu efektu Explosive Emotions zmienione Afinności Umiejętności pozostają do końca Fazy.
-- **Continuing Revenge** — przybiera nowy wzorzec przy 75% i 35% Maks. HP.
+- **Trwająca Zemsta** — przybiera nowy wzorzec przy 75% i 35% Maks. HP.
 przy zmianie wzorca zmniejsza o połowę Siłę i Licznik każdego negatywnego efektu należącego do tej jednostki
-- **Antagonism** — jeżeli aktualne HP celu jest wyższe niż HP tej jednostki, Moc Starcia +2 i zadaje +20% obrażeń
-- **Long-awaited Moment** — wygrana w Starciu: przywraca 5 SP
+- **Wrogość** — jeżeli aktualne HP celu jest wyższe niż HP tej jednostki, Moc Starcia +2 i zadaje +20% obrażeń
+- **Długo Wyczekiwana Chwila** — wygrana w Starciu: przywraca 5 SP
 przegrana w Starciu z Heathcliffem: traci 10 SP i zyskuje 2 [Spętanie] w następnej turze. (1 raz na turę)
 jeżeli podczas tury nie trafiła Heathcliffa ani razu, na koniec tury traci 5 SP
-- **Vying Spirit** — im niższe HP tej jednostki, tym wyższy Poziom Obrony
+- **Zawziętość** — im niższe HP tej jednostki, tym wyższy Poziom Obrony
 (+1 Poziom Obrony za każde 10% brakującego HP, zaokrąglone w dół)
-- **Heart of Vengeance** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
+- **Serce Zemsty** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
 Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
 Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury zyskuje 2 [Wzrost Mocy Ataku]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -5567,9 +5567,9 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Josephine of the Wild Hunt
 
@@ -5624,7 +5624,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Yo...** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
 
 #### Linton of the Wild Hunt
@@ -5674,7 +5674,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Josephine of the Wild Hunt
 
@@ -5723,7 +5723,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Yo...** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
 
 #### Hindley of the Wild Hunt
@@ -5779,7 +5779,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Hindley of the Wild Hunt
 
@@ -5834,7 +5834,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### The Reaved Lamenter of the Wild Hunt
 
@@ -5889,7 +5889,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ### Etap 6-45 · Skradzione Życie
@@ -5990,12 +5990,12 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Superiority** — wygrana w Starciu: jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, przywraca 3 SP
-- **The Uninvited** — jeżeli istnieją wrogowie w Przełamaniu, priorytet: cele w Przełamaniu dla Umiejętności ataku
+- **Przewaga** — wygrana w Starciu: jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, przywraca 3 SP
+- **Nieproszony Gość** — jeżeli istnieją wrogowie w Przełamaniu, priorytet: cele w Przełamaniu dla Umiejętności ataku
 przy trafieniu w wroga w Przełamaniu zadaje +20% obrażeń
-- **Receiving Arts 9: Binding** — po przybraniu nowego wzorca i po zakończeniu walki nakłada [Technika Spętań] na 1 losową Identyfikację bez [Technika Spętań] w następnej turze
-- **Release From Binds** — gdy ta jednostka przechodzi w Przełamanie, wszystkie [Technika Spętań] o wartości 2 lub mniejszej znikają
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Sztuka Gościny 9: Pętanie** — po przybraniu nowego wzorca i po zakończeniu walki nakłada [Technika Spętań] na 1 losową Identyfikację bez [Technika Spętań] w następnej turze
+- **Uwolnienie z Więzów** — gdy ta jednostka przechodzi w Przełamanie, wszystkie [Technika Spętań] o wartości 2 lub mniejszej znikają
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ### Etap 6-48 · Każdy ze Światów
@@ -6064,15 +6064,15 @@ przy trafieniu w wroga w Przełamaniu zadaje +20% obrażeń
 
 **Pasywki:**
 
-- **Self-loathing** — wszystkie Umiejętności wskazują Heathcliffa jako cel.
+- **Wstręt do Siebie** — wszystkie Umiejętności wskazują Heathcliffa jako cel.
 jeżeli Heathcliff ginie, ta jednostka wygrywa walkę.
-- **Antagonism** — jeżeli aktualne HP celu jest wyższe niż HP tej jednostki, Moc Starcia +2 i zadaje +20% obrażeń
-- **Long-awaited Moment** — wygrana w Starciu: przywraca 5 SP
+- **Wrogość** — jeżeli aktualne HP celu jest wyższe niż HP tej jednostki, Moc Starcia +2 i zadaje +20% obrażeń
+- **Długo Wyczekiwana Chwila** — wygrana w Starciu: przywraca 5 SP
 przegrana w Starciu z Heathcliffem: traci 10 SP i zyskuje 2 [Spętanie] w następnej turze. (1 raz na turę)
 jeżeli podczas tury nie trafiła Heathcliffa ani razu, na koniec tury traci 5 SP
-- **Vying Spirit** — im niższe HP tej jednostki, tym wyższy Poziom Obrony
+- **Zawziętość** — im niższe HP tej jednostki, tym wyższy Poziom Obrony
 (+1 Poziom Obrony za każde 10% brakującego HP, zaokrąglone w dół)
-- **Heart of Vengeance** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
+- **Serce Zemsty** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
 Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
 Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury zyskuje 2 [Wzrost Mocy Ataku]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -6126,13 +6126,13 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **A Distant Identity** — Koniec tury: jeżeli HP obu Rąk wynosi 1, jednostka zostaje unieruchomiona (Immobilized).
-- **Broken Heart** — Początek tury: jeżeli istnieje Ręka z 2+ HP, zyskuje 10 [Ochrona], a wszystkie wartości Odporności wynoszą 0.2.
+- **Odległa Tożsamość** — Koniec tury: jeżeli HP obu Rąk wynosi 1, jednostka zostaje unieruchomiona (Immobilized).
+- **Złamane Serce** — Początek tury: jeżeli istnieje Ręka z 2+ HP, zyskuje 10 [Ochrona], a wszystkie wartości Odporności wynoszą 0.2.
 Początek tury: jeżeli HP obu Rąk wynosi 1, [Ochrona] znika, a wszystkie wartości Odporności wracają do pierwotnych.
-- **For Every Heathcliff** — podczas Starcia z Heathcliffem: Moc Starcia -3 i zadaje -50% obrażeń Heathcliffowi
+- **Za Każdego Heathcliffa** — podczas Starcia z Heathcliffem: Moc Starcia -3 i zadaje -50% obrażeń Heathcliffowi
 jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Left Hand of Every Catherine
 
@@ -6189,10 +6189,10 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 **Pasywki:**
 
-- **For Every Heathcliff** — podczas Starcia z Heathcliffem: Moc Starcia -3 i zadaje -50% obrażeń Heathcliffowi
+- **Za Każdego Heathcliffa** — podczas Starcia z Heathcliffem: Moc Starcia -3 i zadaje -50% obrażeń Heathcliffowi
 jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
-- **Deep Bereavement** — podczas gdy HP wynosi 1, jednostka jest w Przełamaniu; HP nie spada poniżej 1.
-- **Misery-severing Hand** — jeżeli na koniec tury następnej po turze, w której ta Ręka spadła do 1 HP, druga Ręka ma 2+ HP, jednostka przywraca HP równe 50% aktualnego HP drugiej Ręki. (zaokrąglone w dół)
+- **Głęboka Żałoba** — podczas gdy HP wynosi 1, jednostka jest w Przełamaniu; HP nie spada poniżej 1.
+- **Dłoń Odcinająca Niedolę** — jeżeli na koniec tury następnej po turze, w której ta Ręka spadła do 1 HP, druga Ręka ma 2+ HP, jednostka przywraca HP równe 50% aktualnego HP drugiej Ręki. (zaokrąglone w dół)
 
 #### Right Hand of Every Catherine
 
@@ -6249,10 +6249,10 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 **Pasywki:**
 
-- **For Every Heathcliff** — podczas Starcia z Heathcliffem: Moc Starcia -3 i zadaje -50% obrażeń Heathcliffowi
+- **Za Każdego Heathcliffa** — podczas Starcia z Heathcliffem: Moc Starcia -3 i zadaje -50% obrażeń Heathcliffowi
 jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
-- **Deep Bereavement** — podczas gdy HP wynosi 1, jednostka jest w Przełamaniu; HP nie spada poniżej 1.
-- **Misery-severing Hand** — jeżeli na koniec tury następnej po turze, w której ta Ręka spadła do 1 HP, druga Ręka ma 2+ HP, jednostka przywraca HP równe 50% aktualnego HP drugiej Ręki. (zaokrąglone w dół)
+- **Głęboka Żałoba** — podczas gdy HP wynosi 1, jednostka jest w Przełamaniu; HP nie spada poniżej 1.
+- **Dłoń Odcinająca Niedolę** — jeżeli na koniec tury następnej po turze, w której ta Ręka spadła do 1 HP, druga Ręka ma 2+ HP, jednostka przywraca HP równe 50% aktualnego HP drugiej Ręki. (zaokrąglone w dół)
 
 #### Left Hand of Every Catherine
 
@@ -6315,9 +6315,9 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 **Pasywki:**
 
-- **For Every Heathcliff** — podczas Starcia z Heathcliffem: Moc Starcia -3 i zadaje -50% obrażeń Heathcliffowi
+- **Za Każdego Heathcliffa** — podczas Starcia z Heathcliffem: Moc Starcia -3 i zadaje -50% obrażeń Heathcliffowi
 jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
-- **Deep Bereavement** — podczas gdy HP wynosi 1, jednostka jest w Przełamaniu; HP nie spada poniżej 1.
+- **Głęboka Żałoba** — podczas gdy HP wynosi 1, jednostka jest w Przełamaniu; HP nie spada poniżej 1.
 
 #### Right Hand of Every Catherine
 
@@ -6380,9 +6380,9 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 **Pasywki:**
 
-- **For Every Heathcliff** — podczas Starcia z Heathcliffem: Moc Starcia -3 i zadaje -50% obrażeń Heathcliffowi
+- **Za Każdego Heathcliffa** — podczas Starcia z Heathcliffem: Moc Starcia -3 i zadaje -50% obrażeń Heathcliffowi
 jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
-- **Deep Bereavement** — podczas gdy HP wynosi 1, jednostka jest w Przełamaniu; HP nie spada poniżej 1.
+- **Głęboka Żałoba** — podczas gdy HP wynosi 1, jednostka jest w Przełamaniu; HP nie spada poniżej 1.
 
 #### Linton of the Wild Hunt
 
@@ -6443,7 +6443,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Josephine of the Wild Hunt
 
@@ -6504,7 +6504,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Yo...** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
 
 #### Hindley of the Wild Hunt
@@ -6566,7 +6566,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### The Reaved Lamenter of the Wild Hunt
 
@@ -6628,7 +6628,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 **Pasywki:**
 
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ## Pula Canto VI · część 3 (`a1c6p3`) — jednostki bez przypisanego etapu
 
@@ -6700,15 +6700,15 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Self-loathing** — wszystkie Umiejętności wskazują Heathcliffa jako cel.
+- **Wstręt do Siebie** — wszystkie Umiejętności wskazują Heathcliffa jako cel.
 jeżeli Heathcliff ginie, ta jednostka wygrywa walkę.
-- **Antagonism** — jeżeli aktualne HP celu jest wyższe niż HP tej jednostki, Moc Starcia +2 i zadaje +20% obrażeń
-- **Long-awaited Moment** — wygrana w Starciu: przywraca 5 SP
+- **Wrogość** — jeżeli aktualne HP celu jest wyższe niż HP tej jednostki, Moc Starcia +2 i zadaje +20% obrażeń
+- **Długo Wyczekiwana Chwila** — wygrana w Starciu: przywraca 5 SP
 przegrana w Starciu z Heathcliffem: traci 10 SP i zyskuje 2 [Spętanie] w następnej turze. (1 raz na turę)
 jeżeli podczas tury nie trafiła Heathcliffa ani razu, na koniec tury traci 5 SP
-- **Vying Spirit** — im niższe HP tej jednostki, tym wyższy Poziom Obrony
+- **Zawziętość** — im niższe HP tej jednostki, tym wyższy Poziom Obrony
 (+1 Poziom Obrony za każde 10% brakującego HP, zaokrąglone w dół)
-- **Heart of Vengeance** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
+- **Serce Zemsty** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
 Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
 Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury zyskuje 2 [Wzrost Mocy Ataku]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -6793,15 +6793,15 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **Self-loathing** — wszystkie Umiejętności wskazują Heathcliffa jako cel.
+- **Wstręt do Siebie** — wszystkie Umiejętności wskazują Heathcliffa jako cel.
 jeżeli Heathcliff ginie, ta jednostka wygrywa walkę.
-- **Antagonism** — jeżeli aktualne HP celu jest wyższe niż HP tej jednostki, Moc Starcia +2 i zadaje +20% obrażeń
-- **Long-awaited Moment** — wygrana w Starciu: przywraca 5 SP
+- **Wrogość** — jeżeli aktualne HP celu jest wyższe niż HP tej jednostki, Moc Starcia +2 i zadaje +20% obrażeń
+- **Długo Wyczekiwana Chwila** — wygrana w Starciu: przywraca 5 SP
 przegrana w Starciu z Heathcliffem: traci 10 SP i zyskuje 2 [Spętanie] w następnej turze. (1 raz na turę)
 jeżeli podczas tury nie trafiła Heathcliffa ani razu, na koniec tury traci 5 SP
-- **Vying Spirit** — im niższe HP tej jednostki, tym wyższy Poziom Obrony
+- **Zawziętość** — im niższe HP tej jednostki, tym wyższy Poziom Obrony
 (+1 Poziom Obrony za każde 10% brakującego HP, zaokrąglone w dół)
-- **Heart of Vengeance** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
+- **Serce Zemsty** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
 Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
 Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury zyskuje 2 [Wzrost Mocy Ataku]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -6861,15 +6861,15 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **Cold Body** — HP nie spada poniżej 1.
-- **A Shaky Ego** — Koniec tury: jeżeli HP obu Rąk wynosi 1, w następnej turze zyskuje Tarczę.
+- **Zimne Ciało** — HP nie spada poniżej 1.
+- **Chwiejne Ego** — Koniec tury: jeżeli HP obu Rąk wynosi 1, w następnej turze zyskuje Tarczę.
 po zużyciu całej Tarczy zostaje unieruchomiona (Immobilized).
-- **Broken Heart** — Początek tury: jeżeli istnieje Ręka z 2+ HP, zyskuje 10 [Ochrona], a wszystkie wartości Odporności wynoszą 0.2.
+- **Złamane Serce** — Początek tury: jeżeli istnieje Ręka z 2+ HP, zyskuje 10 [Ochrona], a wszystkie wartości Odporności wynoszą 0.2.
 Początek tury: jeżeli HP obu Rąk wynosi 1, [Ochrona] znika, a wszystkie wartości Odporności wracają do pierwotnych.
-- **For Every Heathcliff** — podczas Starcia z Heathcliffem: Moc Starcia -3 i zadaje -50% obrażeń Heathcliffowi
+- **Za Każdego Heathcliffa** — podczas Starcia z Heathcliffem: Moc Starcia -3 i zadaje -50% obrażeń Heathcliffowi
 jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Linton of the Wild Hunt
 
@@ -6924,12 +6924,12 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Tou...** — przywraca 10 SP, gdy wszystkie Monety Umiejętności ataku trafią Awersami
-- **Hou...** — przy użyciu Umiejętności ataku, jeżeli HP celu wynosi 70 lub mniej, Moc Bazowa +1 i zadaje +20% obrażeń
-- **...erding** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +2 i zadaje +20% obrażeń
-- **Threa...** — podczas Starcia: Moc Starcia -1 i otrzymuje 10 obrażeń HP (te obrażenia nie doprowadzą HP do 0)
-- **Opp... tta** — po przegranej w Starciu zyskuje 3 Wzrost Poziomu Ataku. (1 raz na turę)
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Do…** — przywraca 10 SP, gdy wszystkie Monety Umiejętności ataku trafią Awersami
+- **Ogi…** — przy użyciu Umiejętności ataku, jeżeli HP celu wynosi 70 lub mniej, Moc Bazowa +1 i zadaje +20% obrażeń
+- **…anie** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +2 i zadaje +20% obrażeń
+- **Zagr…** — podczas Starcia: Moc Starcia -1 i otrzymuje 10 obrażeń HP (te obrażenia nie doprowadzą HP do 0)
+- **Prz… …nik** — po przegranej w Starciu zyskuje 3 Wzrost Poziomu Ataku. (1 raz na turę)
 
 #### Urgent T Corp. Gangster
 
@@ -7059,7 +7059,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 
 #### Slow Dead Rabbits Henchman
 
@@ -7105,7 +7105,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 
 #### Fierce Dead Rabbits Henchman
 
@@ -7151,9 +7151,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Sharp Dead Rabbits Henchman
 
@@ -7199,6 +7199,6 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **It's... you...** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.

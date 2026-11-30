@@ -343,7 +343,7 @@ Moneta 4: [Przy Trafieniu] Zużywa 2 Licznika Ładowania, aby nakładać 2 Spadk
 
 Przy trafieniu zyskuje +1 Licznika Ładowania. (maks. 6 razy)
 
-#### Pasywka bojowa: Enduring Spirit
+#### Pasywka bojowa: Wytrwałość
 
 *od ulepszenia 4; posiadane 3× Zazdrość*
 
@@ -724,7 +724,7 @@ Moneta 2: [Przy Trafieniu] Zużywa 3 Licznika Ładowania; Zwiększa Licznik Krwa
 
 Na koniec tury Maks. Szybkość +2 (maks. 6) w następnej turze za każde 5 Licznika Ładowania.
 
-#### Pasywka bojowa: Activate rrR-#4 Suit Pressurization
+#### Pasywka bojowa: Aktywuj Nadciśnienie Kostiumu rrR-#4
 
 *od ulepszenia 4; posiadane 5× Zazdrość*
 

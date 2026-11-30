@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=123801].name": {
-      "pl": "Stored Blood",
+      "pl": "Zgromadzona Krew",
       "kr_sha256": "4cddfc64fc89594089142ab57f64e0284e2372b3d62ca0c5cb8a5f96e7d010b5",
       "en_sha256": "7ee53fcd551fe6110cbc9814c3ee5ca453bfbd3d86a01699d68bbdcdb2f4c08f",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=123805].name": {
-      "pl": "Sanguivore - Coagulation",
+      "pl": "Krwiożerczość - Twardnienie",
       "kr_sha256": "b06b2173fcc697ae113c56d1735b75b28b60c8cef763b2c07713ce621b6b2611",
       "en_sha256": "4d3697b6026afabe384d5d888c637170aafea2a3c76911e6098cd863f1cb20fd",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=123806].name": {
-      "pl": "Nightmare of La Manchaland",
+      "pl": "Koszmar La Manchaland",
       "kr_sha256": "3c4b0d341379d2ad8f47301b1f347fb952d7d2da937497d6853eccd6ef1ff617",
       "en_sha256": "413b5d7f63c0cb393bd1f01fb2e6c83bb988e0e1e32bcbb56cc20b8c5e7524c0",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=130502].name": {
-      "pl": "Prosthesis Model - L37",
+      "pl": "Model Protezy - L37",
       "kr_sha256": "e7679977f74e06ae62be01588e3097ec34d8f90153c68160d01189a7e445df90",
       "en_sha256": "bf7ecc627038593b0648f707f4cc767b337bbeec5e3f23b29d53e8b01da9391d",
       "origin": "ai"

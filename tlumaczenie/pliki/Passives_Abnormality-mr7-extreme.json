@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=139001].name": {
-      "pl": "Let the Blood Festival Flow",
+      "pl": "Niech Popłynie Festiwal Krwi",
       "kr_sha256": "749ab41e53aefe9605c1cf0cea2ada65f63ef5e6563f5be7a92622c82b89db5f",
       "en_sha256": "eb407eaee0ca6c989a4d99bfa49ecfea5347e863aa281a23c969a24d279b2eea",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=139003].name": {
-      "pl": "Let the Fire Festival Ignite",
+      "pl": "Niech Rozpali się Festiwal Ognia",
       "kr_sha256": "f9a707470e3185bb8586447de0549b9f6ee8b35ee766fc04910888e5a325524a",
       "en_sha256": "d1f3583d56ca1ad1d0720c3cd7202c454489ec104890f63acb01c8cd804f2d6c",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=139004].name": {
-      "pl": "Frenzy",
+      "pl": "Szał",
       "kr_sha256": "2668bc818e5bb92383e10eda13c33daaac9eb267906aae71b48ac507176b6e9e",
       "en_sha256": "148b8f01ccb30c07d3bd3fb26370f7976cdc4a08a1e1d2c6be996306d8cc274e",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=139006].name": {
-      "pl": "Let the Star Festival Fall",
+      "pl": "Niech Rozpocznie się Festiwal Gwiazd",
       "kr_sha256": "8ac2c89a5241a927a4b65f934be01397d701466999e7c731db3f98de00101469",
       "en_sha256": "71838c272e46d9bfc91eb63144e0c225867484191e2e74ff99a381a13ec8cd9e",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=139101].name": {
-      "pl": "Idolatry",
+      "pl": "Bałwochwalstwo",
       "kr_sha256": "dd2798fe89747f3116d8600305246850852fe2547e4f6cfd15a72dd6bd0845a8",
       "en_sha256": "568ee030e91b2a7e17ebc165c1cba529dfd2205baa7bc066afd9cc2a98be8c52",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=139301].name": {
-      "pl": "Returning Past",
+      "pl": "Powracająca Przeszłość",
       "kr_sha256": "1bab7148a7867b94a160a9b9cfd2fa585d0c15053fda0a15a36eb6c02f192a40",
       "en_sha256": "63db7c9f852bd9403bb39905c3266feb093e25913e119110870fe23020f188c1",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=139302].name": {
-      "pl": "Misplaced Past",
+      "pl": "Zagubiona Przeszłość",
       "kr_sha256": "26c33cdbda2c30243389df54fe4226dd72a62a32829ae15d2b74a28dcd82fa2a",
       "en_sha256": "9aca948cbd6a7360624a0a031dc82af509d9c479d855e7b9ddd883dc6c0d8c3b",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=139303].name": {
-      "pl": "Broken Exhaust Port",
+      "pl": "Zepsuty Wylot Spalin",
       "kr_sha256": "29793e8d1bd3cd5bee77a1d82aa19194012c4d1eb04ed04f11070e8d6eeb655a",
       "en_sha256": "0f29f5b3543476a222621e38044f417995941effa94fdf98d9e91ffde7940342",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=139304].name": {
-      "pl": "Leaking Steam",
+      "pl": "Ulatniająca się Para",
       "kr_sha256": "cdda12966abd6a008d8459fa774ba35ae1757c8849a3269a9670c9f7af27e881",
       "en_sha256": "a2c2055124f562b56ba64c1fe05658b835e61572a1f3a0ec1f79a4da5b87ead6",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=139305].name": {
-      "pl": "Metronome",
+      "pl": "Metronom",
       "kr_sha256": "b0e9ccda247047ada33d11b2010810d7ef472469ab451988dbe2595167a58e96",
       "en_sha256": "3634f1227eddd94bde97ddff138a4d7dde0e0774468f81cde68afcab6f9a6c6d",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=139401].name": {
-      "pl": "Vigorous Volaille",
+      "pl": "Wigorny Kurczak",
       "kr_sha256": "e55ca06fa9f485a6c948a4b1469d830d262b331e9195187ed47193e1c10ee628",
       "en_sha256": "e255f810e3560123b528747eeb4f59c985cbabc0006e3ce13e5a0d879dc84fb6",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=139402].name": {
-      "pl": "Gloomy Gallus",
+      "pl": "Przygnębiony Kurczak",
       "kr_sha256": "1653d5316683f4073e4f0475fc0c131dd77dc5638da58753df5c90e1ba8c4b59",
       "en_sha256": "e44a2fb5ec2a8a52ea70abc53bea3e73ccad2c0ac1ccf3eecb0cacee85feafbd",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=139403].name": {
-      "pl": "Fragile Fowl",
+      "pl": "Kruchy Kurczak",
       "kr_sha256": "c0ebae917e60d8f8100d654052f5c6e3e1c9a2ef7d949c6e52d45da3f3fb874e",
       "en_sha256": "e375591a2f39dd1253114015ecf8275b48d729179ed57b65cdbfdd78aa551ba3",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=139404].name": {
-      "pl": "Powerful Poussin",
+      "pl": "Potężny Kurczak",
       "kr_sha256": "3b86fdeeb2f51f0fe6797f91f03257e03a58184d7438baaa1f78570c21c2d1dc",
       "en_sha256": "d9ced45e161a056f658901ee4e24b881798c7d1211cde813792cb11148b23b8f",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=139501].name": {
-      "pl": "Bongy Chicken Struts",
+      "pl": "Bongy Kroczy Dumnie",
       "kr_sha256": "a05580cd3f55f092efdcb15297dece36dcd4dd7848e9190e405b6fbaf4363d04",
       "en_sha256": "a840286192394a2886fb907e3de327938e2d419f005d300a94321f218118a34a",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=139701].name": {
-      "pl": "Bongy Chicken Beefs Up",
+      "pl": "Bongy Nabiera Krzepy",
       "kr_sha256": "29fbb315df9dcc3e0f110cfc550907ef922221f23e6345319a45ec62accb9064",
       "en_sha256": "ba87ecfcdba72976a344a1677ab3a48752e4bb23bd376a18c725a572c10a5518",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=141001].name": {
-      "pl": "Blood Sac",
+      "pl": "Worek Krwi",
       "kr_sha256": "47d3096951d3359200b84e1d056019c949853b1943ec56e802b15161b4e976f5",
       "en_sha256": "1b1ed9a6bdd8fa3dcbc36493d7b51de8b707983c722984a33bf780d7e9118831",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=141003].name": {
-      "pl": "Ruptured Blood Sac",
+      "pl": "Rozerwany Worek Krwi",
       "kr_sha256": "4151384c8eeb9567239adabb4009a97ebec2fb1c3b70477af7754d45a5f5bea6",
       "en_sha256": "6c9014a8da708a79d57178a39382dedf8d190797198d416967b74311066dc9d3",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=141004].name": {
-      "pl": "Splash Around",
+      "pl": "Pluskanie",
       "kr_sha256": "cad1a9e3906856fdefafcb53211b9209f766245eba2a00b57bd1cd796848d33b",
       "en_sha256": "0480a2ab6bafb62a24d1e431703ff1e3b9e4bedb6a37591e2bbe8330a84a1bbd",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=141102].name": {
-      "pl": "Ruptured Blood Sac",
+      "pl": "Rozerwany Worek Krwi",
       "kr_sha256": "4151384c8eeb9567239adabb4009a97ebec2fb1c3b70477af7754d45a5f5bea6",
       "en_sha256": "6c9014a8da708a79d57178a39382dedf8d190797198d416967b74311066dc9d3",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=141201].name": {
-      "pl": "Blood Sac",
+      "pl": "Worek Krwi",
       "kr_sha256": "47d3096951d3359200b84e1d056019c949853b1943ec56e802b15161b4e976f5",
       "en_sha256": "1b1ed9a6bdd8fa3dcbc36493d7b51de8b707983c722984a33bf780d7e9118831",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=141203].name": {
-      "pl": "Ruptured Blood Sac",
+      "pl": "Rozerwany Worek Krwi",
       "kr_sha256": "4151384c8eeb9567239adabb4009a97ebec2fb1c3b70477af7754d45a5f5bea6",
       "en_sha256": "6c9014a8da708a79d57178a39382dedf8d190797198d416967b74311066dc9d3",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=141204].name": {
-      "pl": "SplishSplashSplish",
+      "pl": "Plum-Plusk-Plum",
       "kr_sha256": "df4009a47c2a191621e035837bd47226901b30f9357596055d69b3761dba05dd",
       "en_sha256": "20d8050a77c966d6ab48d3571276217b76fb8f084a42b8a56aee314df44fabe8",
       "origin": "ai"

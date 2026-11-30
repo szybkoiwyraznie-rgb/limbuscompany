@@ -1,14 +1,14 @@
 # Status
 
-Stan na **2026-11-30** (E-090).
+Stan na **2026-11-30** (E-091).
 
 ## Gdzie jesteśmy
 
-- **Paczka do gry — patch v30:** `LCB_PL_Polski_26917622.zip` (`7 690 400` B,
-  SHA-256 `752b4804…f547`, build Steam **`26917622`**): `2 422` pliki JSON,
+- **Paczka do gry — patch v31:** `LCB_PL_Polski_26917622.zip` (`7 691 352` B,
+  SHA-256 `39634a9a…c774`, build Steam **`26917622`**): `2 422` pliki JSON,
   **`114 975 / 193 309` = `59,48%`** liści po polsku, fallback EN dla reszty,
   0 znaczników diagnostycznych. Zbudowana z repozytorium (`build_lang.py`).
-- **Czytanki PL v19:** `LCB_Czytanki_PL_2026-11-30_v19.zip` — 112 plików MD w
+- **Czytanki PL v20:** `LCB_Czytanki_PL_2026-11-30_v20.zip` — 112 plików MD w
   6 seriach (fabuła, plik ID, E.G.O, META, Historie Grzeszników, deploymenty),
   jedno polecenie `build_czytanki.py`. W Gicie także fabuła i plik ID EN/KR.
 - **Magazyn przekładów (`tlumaczenie/`):** `1 552` pliki, **`11 934` wpisy
@@ -17,13 +17,19 @@ Stan na **2026-11-30** (E-090).
   Grzeszników, widoki rozdziałów/interfejsu, kwestie Tożsamości) i
   **`95 781` wpisów AI** (`"origin": "ai"`), `197` mówców/tytułów/miejsc.
   Magazyn jest **pochodną `zwrotki/REJESTR.json`** (`P01-P50`, `LC_PL1`–`4`,
-  `R01`, `K01`–`K05`) — CI sprawdza zgodność bajt w bajt (D-13).
+  `R01`, `K01`–`K05`, `B01`) — CI sprawdza zgodność bajt w bajt (D-13).
 - **Nomenklatura Tłumacza (E-090):** wpisy AI ujednolicone z jego archiwum
   roboczym `stan_pracy.zip` — `K03` nazwy R1 (882 adresy), `K04` przecieki
   etykiet (1 587), `K05` terminy (3 549: Przełamanie, Przygnębienie,
   Zazdrość, Zniekształcenie, Lochy Lustra, Lustrzana Kolej Refrakcyjna…);
   słownik agentów `paczki_ai/SLOWNIK_TERMINOW.md` przepisany (§1–§3 + tabela
   form wycofanych).
+- **Pasywki przeciwników po polsku (E-091):** `B01` — 1 568 adresów AI, które
+  fala 4 zostawiła 1:1 po angielsku (nazwy i opisy pasywek przeciwników i
+  Anomalii, te same nazwy w Skills/Enemies/dymkach), tabela
+  `paczki_ai/B01_nazwy_pasywek.tsv` (1 086 par KR+EN). Po angielsku w
+  `Passive*` zostało 89 wpisów — celowo: nazwy francuskie/hiszpańskie/
+  włoskie/łacińskie/sanskryckie/japońskie i „NOT FOR DISPLAY”.
 - **AI-tymczasowe:** paczki `P01`–`P87` (D-11) i fala 4 (D-13: komentatorzy,
   piosenki, dymki, dzienniki obserwacji, zdarzenia Anomalii, kwestie E.G.O,
   lore Notatek Dantego, RPGSystem 6 742/6 742, kwestie 76 Tożsamości do
@@ -43,18 +49,19 @@ Stan na **2026-11-30** (E-090).
 ## Następny krok
 
 1. **Właściciel:**
-   - zainstalować i przetestować w grze patch v30 (zmiany wobec v29: 5 911
-     tekstów AI w nomenklaturze Tłumacza, bez przecieków „— opis] ” — E-090)
-     i przeczytać Czytanki v19;
+   - zainstalować i przetestować w grze patch v31 (zmiany wobec v30: 1 568
+     nazw i opisów pasywek przeciwników po polsku — E-091; wobec v29 także
+     5 911 tekstów AI w nomenklaturze Tłumacza — E-090) i przeczytać Czytanki v20;
    - przekazywać kolejne zwrotki Tłumacza (`LC_PL5`…);
    - gdy zechce — zdecydować `O-08` (kwestie Tożsamości po Canto V).
 2. **Agenci:** po każdej zwrotce Tłumacza: `zwrotki/tlumacz/LC_PLn/` → wpis w
    `zwrotki/REJESTR.json` → `rebuild_store.py --write` → patch → Czytanki;
    po aktualizacji gry: zbieracz → `import_data.py` → `audit_update.py` →
    pakiet przyrostowy. Każda praca AI wyłącznie procedurą D-13.
-3. **Następna paczka AI (`B01`):** nazwy pasywek przeciwników i Anomalii,
-   które fala 4 zostawiła po angielsku (ok. 1 370 wpisów, 646 nazw widocznych
-   w deploymentach PL; E-089, lekcja 31).
+3. **Następna paczka AI (`B02`):** to samo co `B01` dla pozostałych wpisów AI
+   1:1 po angielsku — `Enemies` (581 wpisów, 360 par KR+EN: nazwy i opisy
+   przeciwników) i `Skills*` (872 wpisy, 348 par: nazwy umiejętności, abName,
+   opisy) — tym samym trybem `tools/korekta_ai.py mapa` (E-091).
 
 ## Otwarte decyzje
 

@@ -1903,7 +1903,7 @@
       "origin": "ai"
     },
     "dataList[id=1030701].name": {
-      "pl": "Om Nom Nom",
+      "pl": "Mniam Mniam",
       "kr_sha256": "06eda332c5607ae57e405117ca1e067f1716dcad08ce90bd5395be4531b4a2c2",
       "en_sha256": "fd5d86166d0b0e2e18836d960647f89e78c21d229ccf51e84239da52119677db",
       "origin": "ai"
@@ -1915,7 +1915,7 @@
       "origin": "ai"
     },
     "dataList[id=1030711].name": {
-      "pl": "Om Nom Nom",
+      "pl": "Mniam Mniam",
       "kr_sha256": "06eda332c5607ae57e405117ca1e067f1716dcad08ce90bd5395be4531b4a2c2",
       "en_sha256": "fd5d86166d0b0e2e18836d960647f89e78c21d229ccf51e84239da52119677db",
       "origin": "ai"
@@ -4615,7 +4615,7 @@
       "origin": "ai"
     },
     "dataList[id=1070101].name": {
-      "pl": "Ressentiment",
+      "pl": "Resentyment",
       "kr_sha256": "cd4123a4f4ff3b919cac795aa23af41762b4a273e85ae1598c7193e6f0ea789b",
       "en_sha256": "fadce3883ef36794485af4a4f29af904e8c2ba98d561ccb48d16146190bce21e",
       "origin": "ai"

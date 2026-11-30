@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=857704].name": {
-      "pl": "Stoke the Flames",
+      "pl": "Rozdmuchanie Płomieni",
       "kr_sha256": "8dd46e15f1afaea7fba8f2306c8f12c8a6c879c24671c89a62aef7f14f9104da",
       "en_sha256": "efbd16f9756b85a56ac00b47f18887da836742d9a78d122ad370fae6dc91f514",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=857802].name": {
-      "pl": "Binding Roots",
+      "pl": "Pętające Korzenie",
       "kr_sha256": "1fa8ca28751c07654a0a342f2fb815f65ca12e10e095700c67e994e98ad89c9a",
       "en_sha256": "08a90e9fde25d8fd689c69778fcf27348e91059673f08c0606c44f375db6b1fb",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=857804].name": {
-      "pl": "To be Drenched in Blood",
+      "pl": "By Nasiąknąć Krwią",
       "kr_sha256": "6f945976a095b9f22b6d7b40711f58d38a3c5530822694bd9bce9060697272dd",
       "en_sha256": "5501dd77b8b626395eaf4b30e49c9518c62c5988c744b52cc18d3cde31d58d69",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=857805].name": {
-      "pl": "Gossypium Planting",
+      "pl": "Sadzenie Bawełny",
       "kr_sha256": "320c0de8128687e6d6d5ad8ccd4017f3e6f33e99f0d1c089a6f4111e87db8b46",
       "en_sha256": "df02d83a0e6cc80b169711c5b6785c32475f2dfe93279da92bb9f6e836ee673e",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=858501].name": {
-      "pl": "Contempt and Gaze",
+      "pl": "Pogarda i Spojrzenie",
       "kr_sha256": "058a0e7b15b267b5d51846efd0c406f41eed78083ee117011af95adbe6b2bbfd",
       "en_sha256": "8dc6810d3939d3a2ad1e02211a7b44e5ca7225a7238b130fee79bee881ca52ab",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=858503].name": {
-      "pl": "Crushing Grasp",
+      "pl": "Miażdżący Uchwyt",
       "kr_sha256": "708fb1b0ad415b03cac9a51eadf289fc72e105fd19f7de1f7f36d5fc2475d6a1",
       "en_sha256": "cb01dc39869c06185fa11b133b6ca7342970f080f0ac22ce9e12795733673400",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=858504].name": {
-      "pl": "Compounded Contempt",
+      "pl": "Spotęgowana Pogarda",
       "kr_sha256": "9c5ce533ceb048d752e2e933f2ffba83966f79967a276ac28868eb3d2ac6b420",
       "en_sha256": "68ecfdc5124e8516e90bfb5591967846bad6f1695125d059f9b0f73a92a03ea3",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=858505].name": {
-      "pl": "Penetrated Gaze",
+      "pl": "Przeszyte Spojrzenie",
       "kr_sha256": "6de140bb2c4eae00db004f13b948aa5df5ed46f818b7ba2dabac6334da2dd3e4",
       "en_sha256": "839f1faea9ccbdd02f696f357b3e8cac41a0da5c32570fef6a002954f37ba5e9",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=858601].name": {
-      "pl": "Connected Hurt",
+      "pl": "Połączony Ból",
       "kr_sha256": "05263f3aa159f2550d70a452932dacc9af6384ca0459bf142277d275d9a27f7f",
       "en_sha256": "ad4459831407e7e056c6d8fe2e64443fb037d3a2980865003e9abc9879a16aab",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=860402].name": {
-      "pl": "Rescue",
+      "pl": "Ratunek",
       "kr_sha256": "88c22147d8ed0418bb9a53b9ea7a98f9e908d8a8163b6cce557299ff9216c039",
       "en_sha256": "a29dbdd38f71a09d7ecb1b6a4c65ea1d1c4a2dd046b692706531a687dd744f46",
       "origin": "ai"

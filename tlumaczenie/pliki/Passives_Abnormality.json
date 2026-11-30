@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=124501].name": {
-      "pl": "The Queen's Defenders",
+      "pl": "Obrońcy Królowej",
       "kr_sha256": "6f0b8cd1558000282e0ec6a1dbce258069466a88f875eb67cce2d9767c0f5c16",
       "en_sha256": "e074835735a164e2bca99526a2fb12614f0019bac973ddbc7414141154997243",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=800101].name": {
-      "pl": "An Apple’s Twilight",
+      "pl": "Zmierzch Jabłka",
       "kr_sha256": "33cfa6aa232442c983b3082c5c0cabaf0d710b9b5d9399996b88fce0ee337a5e",
       "en_sha256": "11b6ea9422a1fb908f62959b10570987c405e334eec8adc37bdcfcd3628b8d56",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=800104].name": {
-      "pl": "Entangling Roots",
+      "pl": "Oplatające Korzenie",
       "kr_sha256": "2d64e79353081df0e19035138754f47d3ba46e96eec006f65a5166586930aea2",
       "en_sha256": "01f5eb20117ecb9bc64cd9399b40f9b90041358e8004c7517a86d498c52e77ef",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=800105].name": {
-      "pl": "One Sole Root",
+      "pl": "Jedyny Korzeń",
       "kr_sha256": "ea955cf1e652b3d3c6ca45448739d524fc0871df8d2be5feb225d5c45ecf3440",
       "en_sha256": "f1e02eebcb9f9d3080aec0c7bfce55cba8d3a93d74e6d404bef3494199be9b51",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=800201].name": {
-      "pl": "Let the Blood Festival Flow",
+      "pl": "Niech Popłynie Festiwal Krwi",
       "kr_sha256": "749ab41e53aefe9605c1cf0cea2ada65f63ef5e6563f5be7a92622c82b89db5f",
       "en_sha256": "eb407eaee0ca6c989a4d99bfa49ecfea5347e863aa281a23c969a24d279b2eea",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=800202].name": {
-      "pl": "DON'T LET THE KIDS READ THIS",
+      "pl": "NIE DAWAĆ DZIECIOM DO CZYTANIA",
       "kr_sha256": "275359f564bc4fac6943c12443d0448d5733378e01280c55f5687ff1486750fa",
       "en_sha256": "b3eef97cab2c321cef77e8419fc2bd7556b7943ee675ab271747185144e7dad7",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=800203].name": {
-      "pl": "Let the Fire Festival Ignite",
+      "pl": "Niech Rozpali się Festiwal Ognia",
       "kr_sha256": "f9a707470e3185bb8586447de0549b9f6ee8b35ee766fc04910888e5a325524a",
       "en_sha256": "d1f3583d56ca1ad1d0720c3cd7202c454489ec104890f63acb01c8cd804f2d6c",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=800204].name": {
-      "pl": "Frenzy",
+      "pl": "Szał",
       "kr_sha256": "2668bc818e5bb92383e10eda13c33daaac9eb267906aae71b48ac507176b6e9e",
       "en_sha256": "148b8f01ccb30c07d3bd3fb26370f7976cdc4a08a1e1d2c6be996306d8cc274e",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=800206].name": {
-      "pl": "Let the Star Festival Fall",
+      "pl": "Niech Rozpocznie się Festiwal Gwiazd",
       "kr_sha256": "8ac2c89a5241a927a4b65f934be01397d701466999e7c731db3f98de00101469",
       "en_sha256": "71838c272e46d9bfc91eb63144e0c225867484191e2e74ff99a381a13ec8cd9e",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=800301].name": {
-      "pl": "Idolatry",
+      "pl": "Bałwochwalstwo",
       "kr_sha256": "dd2798fe89747f3116d8600305246850852fe2547e4f6cfd15a72dd6bd0845a8",
       "en_sha256": "568ee030e91b2a7e17ebc165c1cba529dfd2205baa7bc066afd9cc2a98be8c52",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=800801].name": {
-      "pl": "Cracked Gold",
+      "pl": "Pęknięte Złoto",
       "kr_sha256": "fa3a3350e067da875e3a1aed86910cba33778cc89c9490eef29953410aa0ab39",
       "en_sha256": "46eea61db9c0eae8bad5265023a3466f57339d7a7f6ed6daa0d232625065f40d",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=800902].name": {
-      "pl": "Frail Core",
+      "pl": "Kruchy Rdzeń",
       "kr_sha256": "10e8f251ce1aa2ae91c0e3106cc88ffd098a2f004b6e05529a5a5cd9217119ac",
       "en_sha256": "bbeb023de5c2025b428e6b943390614efff49fb74250b9297132a03bdcffbac9",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=800903].name": {
-      "pl": "Rotting Apple",
+      "pl": "Gnijące Jabłko",
       "kr_sha256": "64d4cccd228a0903a175b41eed6a9308152c1015f1e5e201ddad0605298ee779",
       "en_sha256": "1ea34db296041b6fb24126d63293328a294b6d48c360d91d49ba17a5734df53d",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=801001].name": {
-      "pl": "Upgrade Factory at Work",
+      "pl": "Fabryka Ulepszeń w Ruchu",
       "kr_sha256": "7949e803a74d21b7b9b4fe37058dcd227e940244cd2ebc6a593a8a70e2145cb0",
       "en_sha256": "171ce219136b09038c7070bb6ba5fbc424f84263a8e01e8d395adbf7ff6a042d",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=801002].name": {
-      "pl": "You Must Become Strong",
+      "pl": "Musisz Stać się Silny",
       "kr_sha256": "e23ff814f60ef309b89feb1097d2b0f83d36abab83245ddf9c9dafd264af65a1",
       "en_sha256": "b48200c5d6548282066529afc50d346cb53342b3bc1a50bd4328f1764b7e5ac1",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=801201].name": {
-      "pl": "You Must Become Strong",
+      "pl": "Musisz Stać się Silny",
       "kr_sha256": "e23ff814f60ef309b89feb1097d2b0f83d36abab83245ddf9c9dafd264af65a1",
       "en_sha256": "b48200c5d6548282066529afc50d346cb53342b3bc1a50bd4328f1764b7e5ac1",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=801301].name": {
-      "pl": "Wavering Desires",
+      "pl": "Chwiejne Pragnienia",
       "kr_sha256": "fef57da822ffb21c7bb9f11e5b01af5faf275d46b7d09440f32a600945961e08",
       "en_sha256": "c9e12c289827f4f2268fd394bcedbd99b60c4d02fda8c26c48de99fb8607cafe",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=801302].name": {
-      "pl": "Ensnaring Desires",
+      "pl": "Oplatające Pragnienia",
       "kr_sha256": "8a0fa677aff57411f48fdf068a9d76624b2ad86815c831739df572b0637842ee",
       "en_sha256": "62a63cc9fbcc7abf2444560aa3fd81b494def873ce08557be80a51054188def4",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=801904].name": {
-      "pl": "Shuddering Terror",
+      "pl": "Przeszywająca Groza",
       "kr_sha256": "e7c460df9d9a8a4fc5e5d3a42f2c70872e1acd23c75a2533651e0555db45ff34",
       "en_sha256": "676fa6349eb230c69adfa39dd11738f859c63a069b505fb29f4b3d48f55c6507",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=802401].name": {
-      "pl": "Pulsating Arms",
+      "pl": "Pulsujące Ramiona",
       "kr_sha256": "7ffd160b3a2f5c70bacd01f6b5a975d3cba32e7f0e349876b8d29785165d0756",
       "en_sha256": "381e4b3f0d17863e48f66a7bd0f7015f129690a6acb102489e50b2b9ae38faf7",
       "origin": "ai"
@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[id=802402].name": {
-      "pl": "Damaged Arms",
+      "pl": "Uszkodzone Ramiona",
       "kr_sha256": "220ea9e96ba0eb00eccbf58f97b942c682f6c99757600f4267e5ca89f6f5c5f6",
       "en_sha256": "ddb48969140a24f087ed8bba17d6ae9f605d3dd535306d12750921be4bc961f3",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=802403].name": {
-      "pl": "Regenerating Shell",
+      "pl": "Regenerująca się Skorupa",
       "kr_sha256": "3410b9b9fa553b935a22edec950b30505475161d320ed4135098f24dffdfec35",
       "en_sha256": "48b3adbc33fc07ba39638013600d963183985585a897b2a83f1cc75aa7358bd6",
       "origin": "ai"
@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=802404].name": {
-      "pl": "Frantic Eyes",
+      "pl": "Obłąkane Oczy",
       "kr_sha256": "ce208399403ba7bb1668616a734812faa5a55347f41f64e26a4cadabb5a5366e",
       "en_sha256": "b4cad6d2e8e0339cadf434db227aa0557def4b60a2525918c9d21c3b7deeacc3",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=802501].name": {
-      "pl": "Amplified Aggression",
+      "pl": "Spotęgowana Agresja",
       "kr_sha256": "98f82d3d11842e56469c72d894b22d82a6634f721580f6f2e535473151dcda13",
       "en_sha256": "eed31a997a353eea205d3f51cc2ae9653bd7fe4f69716f6d037b9fa779965068",
       "origin": "ai"
@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=802503].name": {
-      "pl": "Shimmering Rage",
+      "pl": "Migoczący Gniew",
       "kr_sha256": "6010f48f009be59792fa0f8d3a5c1bf6956bd7bcd8e85c020eea8718e37ed897",
       "en_sha256": "82afb2151d2e4f0d35a1c3355039828337881e14e5c28fca52559098fdeed4c6",
       "origin": "ai"
@@ -391,7 +391,7 @@
       "origin": "ai"
     },
     "dataList[id=802701].name": {
-      "pl": "Amplified Aggression",
+      "pl": "Spotęgowana Agresja",
       "kr_sha256": "98f82d3d11842e56469c72d894b22d82a6634f721580f6f2e535473151dcda13",
       "en_sha256": "eed31a997a353eea205d3f51cc2ae9653bd7fe4f69716f6d037b9fa779965068",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=802801].name": {
-      "pl": "Rotting Skin",
+      "pl": "Gnijąca Skóra",
       "kr_sha256": "be4362a4bcb32bcd77f4ce8f0e3857a60a0e76db4202ea81dd36f1e3116c0a2d",
       "en_sha256": "b4f1554b3d80cad5fe04051f956f87c3f8a5447c7152efce7e4669bb195c8ef7",
       "origin": "ai"
@@ -427,7 +427,7 @@
       "origin": "ai"
     },
     "dataList[id=802802].name": {
-      "pl": "Molt",
+      "pl": "Linienie",
       "kr_sha256": "558eb22fa6c0fcc8a4eecfa361afc504ad6024827fbd1bc9e08b0f01e992ab02",
       "en_sha256": "f716c5fd8cfd127490138852c8e25ffb708f00882043f38d64c8fa1183406ab5",
       "origin": "ai"
@@ -439,7 +439,7 @@
       "origin": "ai"
     },
     "dataList[id=802803].name": {
-      "pl": "Pained Writhing",
+      "pl": "Bolesne Wicie się",
       "kr_sha256": "dcef8aa70a6328797a778c545299963ecb08388a03507a9fb2da4b653ea6af47",
       "en_sha256": "ed1f1424ebabde5e33f7dbe7f5643d5bb3c842a983ec67e72fe5ee1fe47eed6b",
       "origin": "ai"
@@ -451,7 +451,7 @@
       "origin": "ai"
     },
     "dataList[id=802804].name": {
-      "pl": "Wriggling Instincts",
+      "pl": "Wijące się Instynkty",
       "kr_sha256": "a77f6c2b62c0bd26497de222876d4629789f95adca31c8b0fa3ad8dd4785a9a9",
       "en_sha256": "ad7b5aa0c04c5f041288276afc841f5f22ba9583b2b66a9b6d166d721c0c1295",
       "origin": "ai"
@@ -463,7 +463,7 @@
       "origin": "ai"
     },
     "dataList[id=802901].name": {
-      "pl": "Fearsome Whistles",
+      "pl": "Przerażające Gwizdy",
       "kr_sha256": "289eada5d9d3b3c47d963862a30c3d35529bb34655608ea729e97b56a6860e7e",
       "en_sha256": "e98c03d0999d276dbaf75d01143ed02c5f5648af12e8bd50f30c22f88d724f2f",
       "origin": "ai"
@@ -475,7 +475,7 @@
       "origin": "ai"
     },
     "dataList[id=802902].name": {
-      "pl": "Courage to Triumph Fear",
+      "pl": "Odwaga Pokonująca Strach",
       "kr_sha256": "452c11e59a8928b2b0714d71ebdc7b07665cd0bfe3d538e6da842b3f2fe5011e",
       "en_sha256": "bedecc54748a50c19450badff2fe72047e89359b3ad77fa21ae45be79e4871af",
       "origin": "ai"
@@ -487,7 +487,7 @@
       "origin": "ai"
     },
     "dataList[id=802903].name": {
-      "pl": "You Must Accept the Pain!",
+      "pl": "Musisz Przyjąć Ból!",
       "kr_sha256": "7744ce936cb0431993d959541c993ec0a80287780ec24a2e8e5d4b83bbb5c4f8",
       "en_sha256": "21568279907bd838bfe435278c291db9d07fcb35c63c3e52288b5521084cdce1",
       "origin": "ai"
@@ -499,7 +499,7 @@
       "origin": "ai"
     },
     "dataList[id=802904].name": {
-      "pl": "Bliss of Execution",
+      "pl": "Rozkosz Egzekucji",
       "kr_sha256": "b3b646c70953d90b6917c9dcbb89f8e7a63ecd3071e8e73a5cdd18555b2bd1e3",
       "en_sha256": "15049f052ea1f84425a8027b01eaf593878e5ee45effccbe602dc9c690aa0bf8",
       "origin": "ai"
@@ -511,7 +511,7 @@
       "origin": "ai"
     },
     "dataList[id=803001].name": {
-      "pl": "Overflowing Ecstasy",
+      "pl": "Przelewająca się Ekstaza",
       "kr_sha256": "650f20eab0ddb68bddbace628105a1e846827792c19d708d71c0227f8999bfb0",
       "en_sha256": "1bdcd07b615ee1ed3cb750b0e157bd80a54a96774e6fe99cbe030f2e6643b764",
       "origin": "ai"
@@ -523,7 +523,7 @@
       "origin": "ai"
     },
     "dataList[id=803002].name": {
-      "pl": "Blooming Purity",
+      "pl": "Rozkwitła Czystość",
       "kr_sha256": "3f8141790a0ba56eaf70e016d99e2502d761967ce9087e95802279dc9d3542cf",
       "en_sha256": "cbd4306aa74dffcea61779b5e12f9e81e33ae1faf21c8b91dc6c2b5639751641",
       "origin": "ai"
@@ -535,7 +535,7 @@
       "origin": "ai"
     },
     "dataList[id=803003].name": {
-      "pl": "Flawless Flesh",
+      "pl": "Nieskazitelne Ciało",
       "kr_sha256": "6bc84a2b705d1f556e033509a4262c11ff203335f52c5323d1c919e6cd78d261",
       "en_sha256": "2ddfee0115f276f774d17016144c132abf07f0e4108b739433bab20545f95099",
       "origin": "ai"
@@ -547,7 +547,7 @@
       "origin": "ai"
     },
     "dataList[id=803101].name": {
-      "pl": "Blood Sac",
+      "pl": "Worek Krwi",
       "kr_sha256": "47d3096951d3359200b84e1d056019c949853b1943ec56e802b15161b4e976f5",
       "en_sha256": "1b1ed9a6bdd8fa3dcbc36493d7b51de8b707983c722984a33bf780d7e9118831",
       "origin": "ai"
@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=803103].name": {
-      "pl": "Boiling Blood",
+      "pl": "Wrząca Krew",
       "kr_sha256": "837ac4ac9481d76012ad104fbd892f90d84e638b70666729bddaf60bd2631012",
       "en_sha256": "3394b6765a9ef7e24b0929888e47f48697306ec62e5f00a31634d480567e50aa",
       "origin": "ai"
@@ -583,7 +583,7 @@
       "origin": "ai"
     },
     "dataList[id=803201].name": {
-      "pl": "Lightning Rod",
+      "pl": "Piorunochron",
       "kr_sha256": "4cf9bee50242b3b7e2c292af572217ebfdb21f178a5ef3158d84109efdf9c080",
       "en_sha256": "5d907e09f9c22fec429d7e0e83ddf443cd4f6d0204328c3d7203456032a48dab",
       "origin": "ai"
@@ -595,7 +595,7 @@
       "origin": "ai"
     },
     "dataList[id=803202].name": {
-      "pl": "Lightning",
+      "pl": "Błyskawica",
       "kr_sha256": "cb427961331d503d491757460c23345ce4194040dee5178d4595ef81e3385109",
       "en_sha256": "41e68f2cdb3806bb899cb2f3c3d80a2171f37c85b60e8e486742234e4e5f5738",
       "origin": "ai"
@@ -607,7 +607,7 @@
       "origin": "ai"
     },
     "dataList[id=803203].name": {
-      "pl": "Breaking Pieces",
+      "pl": "Rozpadające się Odłamki",
       "kr_sha256": "838348bf714ba35f654c45ec550648c4ad4968875c694443c287dd044b42050c",
       "en_sha256": "ce8ab6783caa0cf8b621bfc6b4b3bcf8a26a52c81ea20d0103d064c96ca54622",
       "origin": "ai"
@@ -619,7 +619,7 @@
       "origin": "ai"
     },
     "dataList[id=803302].name": {
-      "pl": "Severed Arm",
+      "pl": "Odcięte Ramię",
       "kr_sha256": "9abf7d9f296c790003e46fc1caf2b9fa7d025e048e7bc844aff9911006066fee",
       "en_sha256": "0cff7feae9e53365561650fc95eb8c4b14ea54174e619937ae19086051d77c42",
       "origin": "ai"
@@ -631,7 +631,7 @@
       "origin": "ai"
     },
     "dataList[id=803401].name": {
-      "pl": "Bongy Chicken Struts",
+      "pl": "Bongy Kroczy Dumnie",
       "kr_sha256": "a05580cd3f55f092efdcb15297dece36dcd4dd7848e9190e405b6fbaf4363d04",
       "en_sha256": "a840286192394a2886fb907e3de327938e2d419f005d300a94321f218118a34a",
       "origin": "ai"
@@ -643,7 +643,7 @@
       "origin": "ai"
     },
     "dataList[id=803701].name": {
-      "pl": "Bongy Chicken Beefs Up",
+      "pl": "Bongy Nabiera Krzepy",
       "kr_sha256": "29fbb315df9dcc3e0f110cfc550907ef922221f23e6345319a45ec62accb9064",
       "en_sha256": "ba87ecfcdba72976a344a1677ab3a48752e4bb23bd376a18c725a572c10a5518",
       "origin": "ai"
@@ -655,7 +655,7 @@
       "origin": "ai"
     },
     "dataList[id=803901].name": {
-      "pl": "Vigorous Volaille",
+      "pl": "Wigorny Kurczak",
       "kr_sha256": "e55ca06fa9f485a6c948a4b1469d830d262b331e9195187ed47193e1c10ee628",
       "en_sha256": "e255f810e3560123b528747eeb4f59c985cbabc0006e3ce13e5a0d879dc84fb6",
       "origin": "ai"
@@ -667,7 +667,7 @@
       "origin": "ai"
     },
     "dataList[id=803902].name": {
-      "pl": "Gloomy Gallus",
+      "pl": "Przygnębiony Kurczak",
       "kr_sha256": "1653d5316683f4073e4f0475fc0c131dd77dc5638da58753df5c90e1ba8c4b59",
       "en_sha256": "e44a2fb5ec2a8a52ea70abc53bea3e73ccad2c0ac1ccf3eecb0cacee85feafbd",
       "origin": "ai"
@@ -679,7 +679,7 @@
       "origin": "ai"
     },
     "dataList[id=803903].name": {
-      "pl": "Fragile Fowl",
+      "pl": "Kruchy Kurczak",
       "kr_sha256": "c0ebae917e60d8f8100d654052f5c6e3e1c9a2ef7d949c6e52d45da3f3fb874e",
       "en_sha256": "e375591a2f39dd1253114015ecf8275b48d729179ed57b65cdbfdd78aa551ba3",
       "origin": "ai"
@@ -691,7 +691,7 @@
       "origin": "ai"
     },
     "dataList[id=803904].name": {
-      "pl": "Powerful Poussin",
+      "pl": "Potężny Kurczak",
       "kr_sha256": "3b86fdeeb2f51f0fe6797f91f03257e03a58184d7438baaa1f78570c21c2d1dc",
       "en_sha256": "d9ced45e161a056f658901ee4e24b881798c7d1211cde813792cb11148b23b8f",
       "origin": "ai"
@@ -703,7 +703,7 @@
       "origin": "ai"
     },
     "dataList[id=804101].name": {
-      "pl": "Expanding Sorrow",
+      "pl": "Rozszerzający Smutek",
       "kr_sha256": "eea80e69f8d0e74614d72ae6145a325bb78802cf086f503c23a86444903f0081",
       "en_sha256": "f05ccb4ef4bd3d5d21e1809ea3f64abce81d251836ad1eae078a286b47bf1fe6",
       "origin": "ai"
@@ -715,7 +715,7 @@
       "origin": "ai"
     },
     "dataList[id=804102].name": {
-      "pl": "Inconsolable Sorrow",
+      "pl": "Nieukojony Smutek",
       "kr_sha256": "6f0c6e3bc0913e229b441cac542008821aa1786d6834b79a10eaced2518ef7bf",
       "en_sha256": "bf472af8c9b9598d801d72d041f6ba9f71d3bd82c053f694fdb0e6108c70c0ac",
       "origin": "ai"
@@ -727,7 +727,7 @@
       "origin": "ai"
     },
     "dataList[id=804103].name": {
-      "pl": "Taken by the Horns",
+      "pl": "Wzięty na Rogi",
       "kr_sha256": "089e54d5c066c210cc00255c76357ae1082ef002537189884d6cca7b986d7ed4",
       "en_sha256": "bc855c75e9bd8df021c130976aa8bd2e3b1d6051f048e7ca474e402ab4ce38dd",
       "origin": "ai"
@@ -739,7 +739,7 @@
       "origin": "ai"
     },
     "dataList[id=804104].name": {
-      "pl": "Downed by the Horns",
+      "pl": "Powalony Rogami",
       "kr_sha256": "4b0d3842759d54d2807109c366bf79a484011a9d8377946f41eaa892103c9cf9",
       "en_sha256": "96268de7170419ce5e5ad17ad403216a70c9121bf4d96f2c83e604cd95b4b1da",
       "origin": "ai"
@@ -751,7 +751,7 @@
       "origin": "ai"
     },
     "dataList[id=804301].name": {
-      "pl": "Perilous Mind",
+      "pl": "Niepewny Umysł",
       "kr_sha256": "de265fd14c499cfa4661b6f5da48dd755447c70a47751b666f7698b6b244724e",
       "en_sha256": "1627f61252dc3b6d5a93db89566788de568817fa8790d4fc9dc1dae722f9ab40",
       "origin": "ai"
@@ -763,7 +763,7 @@
       "origin": "ai"
     },
     "dataList[id=804302].name": {
-      "pl": "Perilous Heart",
+      "pl": "Niepewne Serce",
       "kr_sha256": "d508c13b6ff9351e65f9f4b9f1d9ab9ec665e2226bc63587e4a64e861ff690b0",
       "en_sha256": "4f37b7b2dd014e497786ba4c80e982db0ec38fbe7e877bd50edd4f922a7cd0ae",
       "origin": "ai"
@@ -775,7 +775,7 @@
       "origin": "ai"
     },
     "dataList[id=804303].name": {
-      "pl": "Faltering Heart",
+      "pl": "Roztrzęsione Serce",
       "kr_sha256": "49b59230c5ac35fb7e783508db1de6b6e3acf6c462c8fb6395f4f574eeb99dce",
       "en_sha256": "2b34c3bf0606532c3218388579b79a45968eb6ce8b574fc36feb1bbb855b50a7",
       "origin": "ai"
@@ -787,7 +787,7 @@
       "origin": "ai"
     },
     "dataList[id=804304].name": {
-      "pl": "Determination",
+      "pl": "Determinacja",
       "kr_sha256": "34cc650163e2bed32732add32852d574090d4aa23a4a06a29fd6860a45395789",
       "en_sha256": "c07513328104b15e2b3be00a018a690231b1fdf8fa441b5103182b3d8199aa55",
       "origin": "ai"
@@ -799,7 +799,7 @@
       "origin": "ai"
     },
     "dataList[id=804305].name": {
-      "pl": "Lobotomy E.G.O",
+      "pl": "E.G.O Lobotomy",
       "kr_sha256": "c085a8786880e6c58fe54c1a60a2c165c594c83389c67e9dc55e3e1125526f7d",
       "en_sha256": "225fdc7c2c7e46673571437bb966daa7340033c491f340441920ea35909c77ea",
       "origin": "ai"
@@ -811,7 +811,7 @@
       "origin": "ai"
     },
     "dataList[id=804401].name": {
-      "pl": "Into Full Bloom",
+      "pl": "W Pełnym Rozkwicie",
       "kr_sha256": "6ae42b173a8636a5854d556bf4fa86b2e6fd641157e5048ed3993fef7b51e1d4",
       "en_sha256": "929e39b140563d08da2b8b9cc31ac8aa5d5df72090fed81821abdd70ac5ca433",
       "origin": "ai"
@@ -823,7 +823,7 @@
       "origin": "ai"
     },
     "dataList[id=804402].name": {
-      "pl": "Flowering Mind",
+      "pl": "Rozkwitający Umysł",
       "kr_sha256": "0b7d604c8589ac28e0209b286662cf576aa0473d02d2c631480f6d326e353207",
       "en_sha256": "90b81a33e6b1ccf6dda127c4387def74ad47066de6e45c7dfc252d6732d248ee",
       "origin": "ai"
@@ -835,7 +835,7 @@
       "origin": "ai"
     },
     "dataList[id=804403].name": {
-      "pl": "Dueling",
+      "pl": "Pojedynek",
       "kr_sha256": "a79f1e9662aafa9a834d0e48c553ce43203b7504069a87dca2271a2f558c371d",
       "en_sha256": "5108aa705ffcb4e01b21a98629b9999b93993db7799801e43932c411ed63e797",
       "origin": "ai"
@@ -847,7 +847,7 @@
       "origin": "ai"
     },
     "dataList[id=804404].name": {
-      "pl": "Cost of Blooming",
+      "pl": "Cena Rozkwitu",
       "kr_sha256": "dba8c7c38fd6b3834e4be8e7460b64ec26cc540644565b4e2ed0b1df45b1a393",
       "en_sha256": "26bebccaeb67de8bd2fa1c0f2646781195f8381415c45e2cddbe6b1a3d924e06",
       "origin": "ai"
@@ -871,7 +871,7 @@
       "origin": "ai"
     },
     "dataList[id=804502].name": {
-      "pl": "Motioning Nerves",
+      "pl": "Poruszające się Nerwy",
       "kr_sha256": "12301e7f7c69156984a4e2d46c526145844cf6e093756ae5d975cb9f5727a500",
       "en_sha256": "65ee443d84b30bda8cabe40e22c7809abfbaafc2d32c61f01ad68dd625b9a360",
       "origin": "ai"
@@ -883,7 +883,7 @@
       "origin": "ai"
     },
     "dataList[id=804503].name": {
-      "pl": "Undying Persistence",
+      "pl": "Nieustępliwa Wytrwałość",
       "kr_sha256": "0ac7700c1f1d3b4715609db2aa2b5ffc22e03c9960e7baa3253a96db3e9bc471",
       "en_sha256": "506454f12edff6c2714bda5755c0e1fa356a8fe8f9ec9f1e9f900d9d8c187ee5",
       "origin": "ai"
@@ -895,7 +895,7 @@
       "origin": "ai"
     },
     "dataList[id=804504].name": {
-      "pl": "Terminated Persistence",
+      "pl": "Przerwana Wytrwałość",
       "kr_sha256": "4b45675d04944a9d3807a9b1c7bc1893d5761277ffc65118b138011e7f0a8e97",
       "en_sha256": "45500ac76a163fb6bbb257a7618a1b06f9dfb6427ca163aceda4e48832394121",
       "origin": "ai"
@@ -907,7 +907,7 @@
       "origin": "ai"
     },
     "dataList[id=804601].name": {
-      "pl": "Broken Umbrella",
+      "pl": "Złamany Parasol",
       "kr_sha256": "d6bac045009b23b926fe5320813bb1fdef02c3435c192b71d05225d4f34e2884",
       "en_sha256": "d53237529bdd6fe8c0e87117007a0a6f505986a38101dfe54d0f14057605cf88",
       "origin": "ai"
@@ -919,7 +919,7 @@
       "origin": "ai"
     },
     "dataList[id=804602].name": {
-      "pl": "Ragged Umbrella",
+      "pl": "Postrzępiony Parasol",
       "kr_sha256": "afca826ff8816febf634ac8cbed4c56085817a47cb08bdf11897791f1a2f405e",
       "en_sha256": "19df7709f86eda17ce94eafac5cf3b505ce70890b14b2dcb0d8447780e2f6e24",
       "origin": "ai"
@@ -931,7 +931,7 @@
       "origin": "ai"
     },
     "dataList[id=804603].name": {
-      "pl": "Last Struggle",
+      "pl": "Ostatnia Walka",
       "kr_sha256": "2f0bbe9fed0e72c20037ab2fbd2013d3b5571c906b273699f5119219174b7288",
       "en_sha256": "ab9ff22d9dabc95c46337b890b473e4c19a1afc1d72eb1d9f070d696599aefa5",
       "origin": "ai"
@@ -943,7 +943,7 @@
       "origin": "ai"
     },
     "dataList[id=804701].name": {
-      "pl": "Spreading Ember",
+      "pl": "Rozprzestrzeniający się Żar",
       "kr_sha256": "6fe888d5ac24950434a01f6203b67d336eb515e37577220a9074eeb8aedf1a47",
       "en_sha256": "35a19f25bcf95b0f1c74dcb5cbfdf9fac895ee6bbfd79d8a2a27a57654a70e4b",
       "origin": "ai"
@@ -955,7 +955,7 @@
       "origin": "ai"
     },
     "dataList[id=804702].name": {
-      "pl": "Broken Means",
+      "pl": "Złamane Środki",
       "kr_sha256": "cb05a1aef90fc448c30312189832f98227074646bc2d93f2bd156a6ef9e188af",
       "en_sha256": "3e8b05cbf461d81c02fe086931ea10b6296431432c3803f2c5ecca031371893d",
       "origin": "ai"
@@ -967,7 +967,7 @@
       "origin": "ai"
     },
     "dataList[id=804801].name": {
-      "pl": "Booze Makes You Hicc!",
+      "pl": "Od Gorzały Czkawka!",
       "kr_sha256": "130360f8a6280a23607b432bdb76cb8f996c23788e2da7fce413faa1b93147a4",
       "en_sha256": "f9a73e372dc407d36e9fe4978b06c764c0f58287a803aa6714c6e4d9f010ae79",
       "origin": "ai"
@@ -979,7 +979,7 @@
       "origin": "ai"
     },
     "dataList[id=804802].name": {
-      "pl": "Stimulating Smell, Isn't It?",
+      "pl": "Pobudzający Zapach, Prawda?",
       "kr_sha256": "9a2bb7156b91fea62db860b5917f204d4b69ec6198c84387d575fb4a484894da",
       "en_sha256": "cbd7fc60b93dd4feb176bf5751e583b2f3a5e6be9f65d9fde8f759571aed9c9a",
       "origin": "ai"
@@ -1003,7 +1003,7 @@
       "origin": "ai"
     },
     "dataList[id=804904].name": {
-      "pl": "Self Salvation",
+      "pl": "Samozbawienie",
       "kr_sha256": "d831c321f8c1f99c4d99d9520be0237fa4a80ee91a123de7ac0d8bbf4626063d",
       "en_sha256": "6c7f1a4a580c63bade7f27b1ff6b2acd1cefb6c0c6e8694ee954969b1205955a",
       "origin": "ai"
@@ -1015,7 +1015,7 @@
       "origin": "ai"
     },
     "dataList[id=805001].name": {
-      "pl": "Toward the Ideal",
+      "pl": "Ku Ideałowi",
       "kr_sha256": "0961084c0a0a209b0fac759ca9b2d501a115cb7b0418a3185434033a8809fd9c",
       "en_sha256": "cb75c9ee31ebee20d94a9eea9ce7449dd4800046d52f1f0b3a1f69a1afb313ad",
       "origin": "ai"
@@ -1027,7 +1027,7 @@
       "origin": "ai"
     },
     "dataList[id=805002].name": {
-      "pl": "Toward the Ideal",
+      "pl": "Ku Ideałowi",
       "kr_sha256": "0961084c0a0a209b0fac759ca9b2d501a115cb7b0418a3185434033a8809fd9c",
       "en_sha256": "cb75c9ee31ebee20d94a9eea9ce7449dd4800046d52f1f0b3a1f69a1afb313ad",
       "origin": "ai"
@@ -1039,7 +1039,7 @@
       "origin": "ai"
     },
     "dataList[id=805003].name": {
-      "pl": "Toward the Ideal",
+      "pl": "Ku Ideałowi",
       "kr_sha256": "0961084c0a0a209b0fac759ca9b2d501a115cb7b0418a3185434033a8809fd9c",
       "en_sha256": "cb75c9ee31ebee20d94a9eea9ce7449dd4800046d52f1f0b3a1f69a1afb313ad",
       "origin": "ai"
@@ -1051,7 +1051,7 @@
       "origin": "ai"
     },
     "dataList[id=805004].name": {
-      "pl": "Price of Neglect",
+      "pl": "Cena Zaniedbania",
       "kr_sha256": "14cfceca396dd96e31fef2536e5138c3a02095db6cf777e55e88b42d0cbac158",
       "en_sha256": "71dd4494d5d21688af490da4aae3b4609216a1488339cad0e08f49b222a9e9b9",
       "origin": "ai"
@@ -1063,7 +1063,7 @@
       "origin": "ai"
     },
     "dataList[id=805005].name": {
-      "pl": "Bitter Smile",
+      "pl": "Gorzki Uśmiech",
       "kr_sha256": "ef7d1564964a4716e08bfa764180f43915e88bcca2f0fed17166b2fa48128958",
       "en_sha256": "207e4a00ada1755a6431659959f0c4f23358749d674023b7d62208bcdce69a33",
       "origin": "ai"
@@ -1075,7 +1075,7 @@
       "origin": "ai"
     },
     "dataList[id=805006].name": {
-      "pl": "Inefficient Judgement",
+      "pl": "Nieefektywna Ocena",
       "kr_sha256": "277a1f86ea237f29c0d6b5d7f0815e0118256101769de477fcf8af5ab010248b",
       "en_sha256": "95a38ef8bd2f0247b812fe9b67f65f895505ccd75b03f974febffe7cb466c102",
       "origin": "ai"
@@ -1087,7 +1087,7 @@
       "origin": "ai"
     },
     "dataList[id=805007].name": {
-      "pl": "Exhausting Endeavor",
+      "pl": "Wyczerpujący Wysiłek",
       "kr_sha256": "0300f61030bee667754e9bda33803889acfb4627a495d3a882f6484396611a93",
       "en_sha256": "2418f2da85d9ba48df1ab2e3c68712a56d508c893ec046aede01280e69604aff",
       "origin": "ai"
@@ -1099,7 +1099,7 @@
       "origin": "ai"
     },
     "dataList[id=805201].name": {
-      "pl": "Old and Abandoned",
+      "pl": "Stary i Porzucony",
       "kr_sha256": "ea8d5ac7f251c1d0f5bd406611f2725f181fa9a57d2ed60891e1da4274979178",
       "en_sha256": "0f2c0b248dea247131aac23f8a2fe2a78171715381fbe6969a7e8525558f5598",
       "origin": "ai"
@@ -1111,7 +1111,7 @@
       "origin": "ai"
     },
     "dataList[id=805301].name": {
-      "pl": "Walled Heart",
+      "pl": "Mur wokół Serca",
       "kr_sha256": "5bd6b517328c18afe33ed46788ec90735ae4bd01eb2236cb07b9c3494d0a05e5",
       "en_sha256": "c6b74ebaeb1e0df53dc1bf3ca52c06f53820c07364415d1e9b3b038ac3aeb5c7",
       "origin": "ai"
@@ -1123,7 +1123,7 @@
       "origin": "ai"
     },
     "dataList[id=805401].name": {
-      "pl": "Growing Flower",
+      "pl": "Rosnący Kwiat",
       "kr_sha256": "dfce2e59f7f690c5e66bc7d418d3747069b24637c3a4e651c79a5a4625220af9",
       "en_sha256": "8a432562f39b55007f8d67e14326aa10fc8ab5b59651999c2b48f28421e9ea2b",
       "origin": "ai"
@@ -1135,7 +1135,7 @@
       "origin": "ai"
     },
     "dataList[id=805601].name": {
-      "pl": "Radiant Vanity",
+      "pl": "Jaśniejąca Próżność",
       "kr_sha256": "f70f936399e3204863223eef49dfcba20c6c9943ac947e5816710e02c6f5479c",
       "en_sha256": "af8e3895c6fdebc46a58db4c19d144c55948dcddee212b1438297653d3eba0ee",
       "origin": "ai"
@@ -1147,7 +1147,7 @@
       "origin": "ai"
     },
     "dataList[id=805602].name": {
-      "pl": "Earnest Accomplishment",
+      "pl": "Szczere Osiągnięcie",
       "kr_sha256": "faa00a2127d84138309906d94d36d6315fa45729387f6df67e1f8037935798bd",
       "en_sha256": "fe7533a4eff9939a04ca1868a637df67027ffdf1b63d346bc9c70842c0cf23e3",
       "origin": "ai"
@@ -1159,7 +1159,7 @@
       "origin": "ai"
     },
     "dataList[id=805603].name": {
-      "pl": "Empty Honor",
+      "pl": "Pusta Chwała",
       "kr_sha256": "cf80b9ebd0ec7e47e6c6e5b7b70da7ab10dfb65e7bc0211afc4d2c22aab26f61",
       "en_sha256": "e2914fb384ffd57a170312a1495b3850a09b5f6d9c07e8973e2fb0c479c00c6d",
       "origin": "ai"
@@ -1171,7 +1171,7 @@
       "origin": "ai"
     },
     "dataList[id=805701].name": {
-      "pl": "Borne Fruition",
+      "pl": "Dojrzały Owoc",
       "kr_sha256": "83657a0e74be9604d39dee70a719b764ae2006cbaf2fbf17fadcaef34ef870db",
       "en_sha256": "adc549063d105b9cb29a1aa64aed1c3d451f98074020034aa28d919f5bc33048",
       "origin": "ai"
@@ -1183,7 +1183,7 @@
       "origin": "ai"
     },
     "dataList[id=805801].name": {
-      "pl": "Fairy Lure",
+      "pl": "Wabik Wróżek",
       "kr_sha256": "73891c11b7cd46fbd031bb21e8d5c3a311316c0ca9c76b7e902dd13e3e83a4c3",
       "en_sha256": "afb08d7c391bd65497d5b1aaefe84ddb1743f31ff4ac09ba5ef1a6c7aeddcb6f",
       "origin": "ai"
@@ -1195,7 +1195,7 @@
       "origin": "ai"
     },
     "dataList[id=805802].name": {
-      "pl": "Exposed Base",
+      "pl": "Odsłonięta Podstawa",
       "kr_sha256": "76d7025fc168de29036732aecae28c8fdaf0540ba0bb0780b00b78a2968ef21d",
       "en_sha256": "e9d19e654ecc979ee844b78c221abbecc724153e9f9116dc021b0c8e0ed53bf2",
       "origin": "ai"
@@ -1207,7 +1207,7 @@
       "origin": "ai"
     },
     "dataList[id=805803].name": {
-      "pl": "Spare Lure",
+      "pl": "Zapasowa Przynęta",
       "kr_sha256": "a37b365aab4f9730ed10c4d49d997daeda6d06bac91f2d674aaec8af6edf8f30",
       "en_sha256": "4e916b8c70cc8400fa6a6728b725b8d00409a9435ba22c12eeaa6ea3732788f6",
       "origin": "ai"
@@ -1219,7 +1219,7 @@
       "origin": "ai"
     },
     "dataList[id=805804].name": {
-      "pl": "Discovered Weakness",
+      "pl": "Odkryta Słabość",
       "kr_sha256": "955c912be9f316db63f3ad72f97ca028003985be15829084b1c66a70c5bdb6e4",
       "en_sha256": "8045b4d20ab36ec9b02f7d88b7fde2ded95662d37d8d137c02a62dc16aeb7ce4",
       "origin": "ai"
@@ -1231,7 +1231,7 @@
       "origin": "ai"
     },
     "dataList[id=805805].name": {
-      "pl": "Connected Weakness",
+      "pl": "Połączona Słabość",
       "kr_sha256": "504945b95f7d45d5eb1185db101702d7bebb7223dd98c7185ce42faba85b2816",
       "en_sha256": "25986aac7880b56f03467a51ffc276525d468a2edce9a4fb5536c1f5d7f7c83d",
       "origin": "ai"
@@ -1243,7 +1243,7 @@
       "origin": "ai"
     },
     "dataList[id=805901].name": {
-      "pl": "Manufactured Respite",
+      "pl": "Wytworzone Wytchnienie",
       "kr_sha256": "9d7cb214c14c3c396380175e847633561a132eaf56ddb8e5001dcccca81d2a1f",
       "en_sha256": "b3c27151baf9e8098cdea466f2eae5eaf3f10893e6342561e1ea9b8cec4d7329",
       "origin": "ai"
@@ -1279,7 +1279,7 @@
       "origin": "ai"
     },
     "dataList[id=806001].name": {
-      "pl": "Radiant Desire",
+      "pl": "Jaśniejące Pożądanie",
       "kr_sha256": "674c852a8cd5f437c663a29ce49df3c765128507101dc68e6f885335813b880a",
       "en_sha256": "225e53dd288ec8f83a1dd269addafb40214c95a276979adb37ec2950b5ef915e",
       "origin": "ai"
@@ -1315,7 +1315,7 @@
       "origin": "ai"
     },
     "dataList[id=811801].name": {
-      "pl": "Returning Past",
+      "pl": "Powracająca Przeszłość",
       "kr_sha256": "1bab7148a7867b94a160a9b9cfd2fa585d0c15053fda0a15a36eb6c02f192a40",
       "en_sha256": "63db7c9f852bd9403bb39905c3266feb093e25913e119110870fe23020f188c1",
       "origin": "ai"
@@ -1327,7 +1327,7 @@
       "origin": "ai"
     },
     "dataList[id=811802].name": {
-      "pl": "Misplaced Past",
+      "pl": "Zagubiona Przeszłość",
       "kr_sha256": "26c33cdbda2c30243389df54fe4226dd72a62a32829ae15d2b74a28dcd82fa2a",
       "en_sha256": "9aca948cbd6a7360624a0a031dc82af509d9c479d855e7b9ddd883dc6c0d8c3b",
       "origin": "ai"
@@ -1339,7 +1339,7 @@
       "origin": "ai"
     },
     "dataList[id=811808].name": {
-      "pl": "Metronome",
+      "pl": "Metronom",
       "kr_sha256": "b0e9ccda247047ada33d11b2010810d7ef472469ab451988dbe2595167a58e96",
       "en_sha256": "3634f1227eddd94bde97ddff138a4d7dde0e0774468f81cde68afcab6f9a6c6d",
       "origin": "ai"
@@ -1351,7 +1351,7 @@
       "origin": "ai"
     },
     "dataList[id=826301].name": {
-      "pl": "Momentary Satiation",
+      "pl": "Chwilowa Sytość",
       "kr_sha256": "e752577a027bce5157da92f668e544ed972bd6a43aa599b8ca5d056cab3ca6cd",
       "en_sha256": "ed39de1346184c4388dc53c7e8cd30b07d1bcdbd44ff1d682ba81ff86ec4f0c5",
       "origin": "ai"
@@ -1363,7 +1363,7 @@
       "origin": "ai"
     },
     "dataList[id=826302].name": {
-      "pl": "Ravening Hunger",
+      "pl": "Zarłaczny Głód",
       "kr_sha256": "af4b937b41a6569a779323196dfd04ef6fe642d54ec40bd12bfa4711a8400672",
       "en_sha256": "97b06a665c6bc4c18cb4225f7aec03b261921028af2954be1205bf51b9a48b83",
       "origin": "ai"
@@ -1375,7 +1375,7 @@
       "origin": "ai"
     },
     "dataList[id=826303].name": {
-      "pl": "Torn Arm",
+      "pl": "Rozdarte Ramię",
       "kr_sha256": "7f2d62c1c71167e6d2449fe8d6bbe8b7949b995309b6dac85bdb6a9b995d4d66",
       "en_sha256": "31c51159f31662407a024f221e85ccc8e9c5781d7b919b094e19a007f91c2c24",
       "origin": "ai"
@@ -1387,7 +1387,7 @@
       "origin": "ai"
     },
     "dataList[id=826304].name": {
-      "pl": "Invitation to a Meal",
+      "pl": "Zaproszenie na Posiłek",
       "kr_sha256": "f7e852922541e2204bd0061ad052be2d9110d1c826e2f79d5b3e9a83f8d0d937",
       "en_sha256": "3b2089b6057666260a2efabc32334c937f4c1676a1d92d53640ed6e37901bdff",
       "origin": "ai"
@@ -1399,7 +1399,7 @@
       "origin": "ai"
     },
     "dataList[id=826401].name": {
-      "pl": "Care",
+      "pl": "Troska",
       "kr_sha256": "9915b646f19e53f35391b6c8967866d3475db465d8a7faf1c003bf2d22b4bc33",
       "en_sha256": "4262074d6c601e6405849868e832028c1782e20ce0617c2b0d05b24ff6ad595d",
       "origin": "ai"
@@ -1411,7 +1411,7 @@
       "origin": "ai"
     },
     "dataList[id=826402].name": {
-      "pl": "Keep It Fresh",
+      "pl": "Zachowanie Świeżości",
       "kr_sha256": "12f32020838cb81d4028564b50ddd256cdc54d9bccf43604a88652d5586cb401",
       "en_sha256": "4096c1f9eb735394c5bbe1fbcb21574f25edae70a8bc171d25ed5801d8b5c94a",
       "origin": "ai"
@@ -1423,7 +1423,7 @@
       "origin": "ai"
     },
     "dataList[id=826501].name": {
-      "pl": "Empty Belly",
+      "pl": "Pusty Brzuch",
       "kr_sha256": "8404ccc76eab5020bb65e449ab24d8c2b384f4445348b82c99a77327c897d3ac",
       "en_sha256": "1580b57fff156e1331b33d4aba77aa47b0c97511f11c7c8698847c49ca4802a6",
       "origin": "ai"
@@ -1435,7 +1435,7 @@
       "origin": "ai"
     },
     "dataList[id=826502].name": {
-      "pl": "Bottomless Hunger",
+      "pl": "Nienasycony Głód",
       "kr_sha256": "4fc437cbdc2b82919ccc03141af5364217692932e09e69c6b5cc2f907648f9ff",
       "en_sha256": "2f8d322dda2b909e6bbd2bf37af7f4447fba1353335cf67b54f7c794bd036bb2",
       "origin": "ai"
@@ -1447,7 +1447,7 @@
       "origin": "ai"
     },
     "dataList[id=826503].name": {
-      "pl": "Hunger",
+      "pl": "Głód",
       "kr_sha256": "4f9f3eacedd1b2b17639e1d391d75eeb3e53f2da96edace850de67f39e7f8f3b",
       "en_sha256": "37cf5259e3c628bf13b7eac2088dc970be5991318fb63b5b4cdca6b3da9fd212",
       "origin": "ai"
@@ -1459,7 +1459,7 @@
       "origin": "ai"
     },
     "dataList[id=826504].name": {
-      "pl": "Momentary Satiation",
+      "pl": "Chwilowa Sytość",
       "kr_sha256": "e752577a027bce5157da92f668e544ed972bd6a43aa599b8ca5d056cab3ca6cd",
       "en_sha256": "ed39de1346184c4388dc53c7e8cd30b07d1bcdbd44ff1d682ba81ff86ec4f0c5",
       "origin": "ai"
@@ -1471,7 +1471,7 @@
       "origin": "ai"
     },
     "dataList[id=826505].name": {
-      "pl": "Ravening Hunger",
+      "pl": "Zarłaczny Głód",
       "kr_sha256": "af4b937b41a6569a779323196dfd04ef6fe642d54ec40bd12bfa4711a8400672",
       "en_sha256": "97b06a665c6bc4c18cb4225f7aec03b261921028af2954be1205bf51b9a48b83",
       "origin": "ai"

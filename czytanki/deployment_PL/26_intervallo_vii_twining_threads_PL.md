@@ -56,12 +56,12 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Intense Primary Color - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Welling Inspiration** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
 #### Feral Fauvist Student of the Ring
 
@@ -111,13 +111,13 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intense Primary Color - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Alacritous Expression** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 
 ### Etap 6 · Saru
 
@@ -171,12 +171,12 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Intense Primary Color - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Welling Inspiration** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
 #### Feral Fauvist Student of the Ring
 
@@ -226,13 +226,13 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intense Primary Color - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Alacritous Expression** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 
 ### Etap 7 · Szkoła
 
@@ -286,12 +286,12 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Intense Primary Color - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Welling Inspiration** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
 #### Instinctive Fauvist Student of the Ring
 
@@ -341,12 +341,12 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intense Primary Color - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Welling Inspiration** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
 #### Feral Fauvist Student of the Ring
 
@@ -396,13 +396,13 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intense Primary Color - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Alacritous Expression** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 
 #### Spontaneous Fauvist Student of the Ring
 
@@ -452,13 +452,13 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Intense Primary Color - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Alacritous Expression** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 
 ### Etap 9 · Wspomnienia
 
@@ -512,12 +512,12 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Intense Primary Color - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Welling Inspiration** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
 #### Instinctive Fauvist Student of the Ring
 
@@ -567,12 +567,12 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intense Primary Color - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Welling Inspiration** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
 #### Feral Fauvist Student of the Ring
 
@@ -622,13 +622,13 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intense Primary Color - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Alacritous Expression** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 
 #### Spontaneous Fauvist Student of the Ring
 
@@ -678,13 +678,13 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Intense Primary Color - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Alacritous Expression** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 
 ### Etap 10 · Piwnica
 
@@ -744,17 +744,17 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Prescript Delivered on Paper Slips** — na początku tury
+- **Nakaz Przekazany na Karteczce** — na początku tury
 - zyskuje [Nakaz [Kartka] I]/[Nakaz [Kartka] II]/[Nakaz [Kartka] III]/[Nakaz [Kartka] IV] zależnie od Stosu [Łaska Nakazu] na sobie
 - nakłada [Cel Nakazu - Wskaziciel] na 1 losowego Grzesznika
 (w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskaziciel])
-- **Will of the Prescript** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
+- **Wola Nakazu** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
 - jeżeli ta jednostka ma [Nakaz [Kartka] III] lub gdy wykonuje [Nakaz] cel ma [Cel Nakazu - Wskaziciel], zamiast tego przywraca 10 Poczytalności i zyskuje 3 [Łaska Nakazu]
 
 na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 - przy poniżej 6 [Łaska Nakazu], zyskuje 1 [Łaska Nakazu] na koniec tury
 - przy 9 [Łaska Nakazu], nie zyskuje [Karma]
-- **Proselyte's Blade** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
+- **Ostrze Prozelity** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
 - przy 9 [Łaska Nakazu], zamiast tego zadaje +30% obrażeń wszystkim celom
 
 przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
@@ -814,17 +814,17 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Prescript Delivered on Paper Slips** — na początku tury
+- **Nakaz Przekazany na Karteczce** — na początku tury
 - zyskuje [Nakaz [Kartka] I]/[Nakaz [Kartka] II]/[Nakaz [Kartka] III]/[Nakaz [Kartka] IV] zależnie od Stosu [Łaska Nakazu] na sobie
 - nakłada [Cel Nakazu - Wskaziciel] na 1 losowego Grzesznika
 (w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskaziciel])
-- **Will of the Prescript** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
+- **Wola Nakazu** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
 - jeżeli ta jednostka ma [Nakaz [Kartka] III] lub gdy wykonuje [Nakaz] cel ma [Cel Nakazu - Wskaziciel], zamiast tego przywraca 10 Poczytalności i zyskuje 3 [Łaska Nakazu]
 
 na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 - przy poniżej 6 [Łaska Nakazu], zyskuje 1 [Łaska Nakazu] na koniec tury
 - przy 9 [Łaska Nakazu], nie zyskuje [Karma]
-- **Proselyte's Blade** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
+- **Ostrze Prozelity** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
 - przy 9 [Łaska Nakazu], zamiast tego zadaje +30% obrażeń wszystkim celom
 
 przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
@@ -888,17 +888,17 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Prescript Delivered on Paper Slips** — na początku tury
+- **Nakaz Przekazany na Karteczce** — na początku tury
 - zyskuje [Nakaz [Kartka] I]/[Nakaz [Kartka] II]/[Nakaz [Kartka] III]/[Nakaz [Kartka] IV] zależnie od Stosu [Łaska Nakazu] na sobie
 - nakłada [Cel Nakazu - Wskaziciel] na 1 losowego Grzesznika
 (w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskaziciel])
-- **Will of the Prescript** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
+- **Wola Nakazu** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
 - jeżeli ta jednostka ma [Nakaz [Kartka] III] lub gdy wykonuje [Nakaz] cel ma [Cel Nakazu - Wskaziciel], zamiast tego przywraca 10 Poczytalności i zyskuje 3 [Łaska Nakazu]
 
 na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 - przy poniżej 6 [Łaska Nakazu], zyskuje 1 [Łaska Nakazu] na koniec tury
 - przy 9 [Łaska Nakazu], nie zyskuje [Karma]
-- **Proselyte's Blade** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
+- **Ostrze Prozelity** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
 - przy 9 [Łaska Nakazu], zamiast tego zadaje +30% obrażeń wszystkim celom
 
 przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
@@ -958,17 +958,17 @@ Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Prescript Delivered on Paper Slips** — na początku tury
+- **Nakaz Przekazany na Karteczce** — na początku tury
 - zyskuje [Nakaz [Kartka] I]/[Nakaz [Kartka] II]/[Nakaz [Kartka] III]/[Nakaz [Kartka] IV] zależnie od Stosu [Łaska Nakazu] na sobie
 - nakłada [Cel Nakazu - Wskaziciel] na 1 losowego Grzesznika
 (w walce skupionej ataki priorytetowo traktują Grzesznika z [Cel Nakazu - Wskaziciel])
-- **Will of the Prescript** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
+- **Wola Nakazu** — na koniec tury, jeżeli w tej turze wykonano [Nakaz], przywraca 5 Poczytalności i zyskuje 2 [Łaska Nakazu] (1 raz na turę)
 - jeżeli ta jednostka ma [Nakaz [Kartka] III] lub gdy wykonuje [Nakaz] cel ma [Cel Nakazu - Wskaziciel], zamiast tego przywraca 10 Poczytalności i zyskuje 3 [Łaska Nakazu]
 
 na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 - przy poniżej 6 [Łaska Nakazu], zyskuje 1 [Łaska Nakazu] na koniec tury
 - przy 9 [Łaska Nakazu], nie zyskuje [Karma]
-- **Proselyte's Blade** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
+- **Ostrze Prozelity** — zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] na sobie (maks. 20%)
 - przy 9 [Łaska Nakazu], zamiast tego zadaje +30% obrażeń wszystkim celom
 
 przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
@@ -1038,13 +1038,13 @@ przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1
 
 **Pasywki:**
 
-- **Intense Primary Color - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Welling Inspiration** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
-- **Remnant of Art** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
 #### Instinctive Fauvist Student of the Ring
 
@@ -1106,13 +1106,13 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intense Primary Color - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Rouge** — przed trafieniem, jeżeli cel nie miał [Krwawienie], nakłada +3 Licznika [Krwawienie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chien** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
 
 za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w następnej turze (2 razy na turę)
-- **Welling Inspiration** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
-- **Remnant of Art** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+- **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
+- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
 #### Feral Fauvist Student of the Ring
 
@@ -1174,14 +1174,14 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 **Pasywki:**
 
-- **Intense Primary Color - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Alacritous Expression** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
-- **Remnant of Art** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
 #### Spontaneous Fauvist Student of the Ring
 
@@ -1243,14 +1243,14 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 **Pasywki:**
 
-- **Intense Primary Color - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Bleu** — przed trafieniem, jeżeli cel nie miał [Zatonięcie], nakłada +3 Licznika [Zatonięcie] (1 raz na turę na wroga)
 - **Le Fauvisme - Masque de Chèvre-Hibou** — przy trafieniu Umiejętnością nakłada 1 [Rwana Barwa [Bleu]]
 - jeżeli ta jednostka ma [Pośpiech], nakłada o 1 więcej [Rwana Barwa [Bleu]]
 
 za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
-- **Alacritous Expression** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
-- **Final Brushstroke** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
-- **Remnant of Art** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
+- **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
+- **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
+- **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
 #### Rufo
 

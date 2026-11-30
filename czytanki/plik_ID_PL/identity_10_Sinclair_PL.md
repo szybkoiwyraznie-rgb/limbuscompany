@@ -230,7 +230,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 3 Krwawienia
 
 Ostatnia moneta ostatniej Umiejętności w łańcuchu zadaje +20% obrażeń
 
-#### Pasywka bojowa: Slayer
+#### Pasywka bojowa: Salsu
 
 *od ulepszenia 4; rezonans 2× Pycha*
 
@@ -594,7 +594,7 @@ Moneta 3: [Przy Zabiciu] Zyskuje 1 Wzrost Mocy Uderzenia w następnej turze
 
 Odzyskuje o 50% mniej Poczytalności za wygrane starcie lub pokonanie wroga
 
-#### Pasywka bojowa: Mad Flame
+#### Pasywka bojowa: Obłędny Płomień
 
 *od ulepszenia 4; posiadane 2× Gniew*
 

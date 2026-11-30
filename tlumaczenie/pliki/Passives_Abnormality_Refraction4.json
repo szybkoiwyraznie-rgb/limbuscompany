@@ -13,25 +13,25 @@
       "origin": "ai"
     },
     "dataList[id=828002].desc": {
-      "pl": "NOTHING TO SEE HERE",
+      "pl": "NIC TU NIE MA",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
       "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131",
       "origin": "ai"
     },
     "dataList[id=828002].name": {
-      "pl": "NOTHING TO SEE HERE",
+      "pl": "NIC TU NIE MA",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
       "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131",
       "origin": "ai"
     },
     "dataList[id=828003].desc": {
-      "pl": "LOOK AWAY!",
+      "pl": "NIE PATRZ!",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
       "en_sha256": "2e49febfcc84001f5423c245031eb79485ccfc4d49f2376e06e78a5c13785cb1",
       "origin": "ai"
     },
     "dataList[id=828003].name": {
-      "pl": "LOOK AWAY!",
+      "pl": "NIE PATRZ!",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
       "en_sha256": "2e49febfcc84001f5423c245031eb79485ccfc4d49f2376e06e78a5c13785cb1",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=860502].name": {
-      "pl": "Throwing Out the Interloper",
+      "pl": "Wyrzucenie Intruza",
       "kr_sha256": "a3b88e3e7c1ae0f5e51bd83d2add8c4bd0430e556190569d01de4b056f0f57cd",
       "en_sha256": "774de64013f48007ad2884ca9ddcf56faa09876b835a27cd9a0e5a99542286f2",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=860503].name": {
-      "pl": "Interloper Hunt",
+      "pl": "Polowanie na Intruza",
       "kr_sha256": "7f7bd1d08ca119aea102bf4655237f67da7e1a29b5e2426c20ce392f3e09fe18",
       "en_sha256": "8e5bce29287a96933e8fe37fb2c7ee0d39696b284671148c9b8c306692ed9688",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=860505].name": {
-      "pl": "You Must Be the Interloper's Family?",
+      "pl": "Ty Pewnie z Rodziny Intruza?",
       "kr_sha256": "34549aa767532d895b90e2ed284643996f47f89396d7159d2573a111278ad997",
       "en_sha256": "06434f60a1a8f404e6fc563f037e81dd4743321365429ba73f034fbc96bc7151",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=860601].name": {
-      "pl": "Peering Gaze",
+      "pl": "Śledzące Spojrzenie",
       "kr_sha256": "bd75f9f1dae0a4100005c3c24eec3ce5237aca384dc8d029235d9fffb5926e41",
       "en_sha256": "162857c6967f93de6f41c9482a18e2996b14d5fed7c501cde9b137e422c7fe81",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=860701].name": {
-      "pl": "Peering Gaze",
+      "pl": "Śledzące Spojrzenie",
       "kr_sha256": "bd75f9f1dae0a4100005c3c24eec3ce5237aca384dc8d029235d9fffb5926e41",
       "en_sha256": "162857c6967f93de6f41c9482a18e2996b14d5fed7c501cde9b137e422c7fe81",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=860801].name": {
-      "pl": "A Familiar Connector",
+      "pl": "Znajome Złącze",
       "kr_sha256": "1fa0a0cab8843cf59daf165481156f4e39a15b7e88ac7ab54be305e37be1de08",
       "en_sha256": "c8b1848071f4a8addd337312641c594c64de4cd3379e3f8f372ad69ff5fb0282",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=860802].name": {
-      "pl": "Overcurrent",
+      "pl": "Przetężenie",
       "kr_sha256": "e1fd37cfe9db1cf9da8d0170651115e78190b539728a1d89a2ecbbaa333363b8",
       "en_sha256": "c239b80434a6b142c1e6518eae61744cf31e238158782ee931543598a3bb8234",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=860803].name": {
-      "pl": "Want to be Free",
+      "pl": "Chcę Być Wolny",
       "kr_sha256": "d8acc4b81962ce9fdfc5ac75b54f66a0fe96d2943e6632c3253e9bc76143a4fb",
       "en_sha256": "c196d90ce9a0138f924dda1277626146c25cdd530ed1bd5705b6058379a7c0e8",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=862803].name": {
-      "pl": "Safety Plug",
+      "pl": "Bezpieczna Wtyczka",
       "kr_sha256": "55b961576921d10acdad5689ba5b5abb9aedeb649750a4dd5b94af03206dfa50",
       "en_sha256": "8948a5bfee4fd7701017bf4e2c2e097f86a121bd99d168830329896308050fac",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=862901].name": {
-      "pl": "Prelude of the Banquet",
+      "pl": "Preludium Uczty",
       "kr_sha256": "bb70da5697896b8fb95d80b005459ff8d403baced8d1be84a1209bc97757f836",
       "en_sha256": "3a7fd210c1e20a3dd6ae884d6d07817b713ae95a296dbc9a951c7ea01c90a928",
       "origin": "ai"
@@ -319,19 +319,19 @@
       "origin": "ai"
     },
     "dataList[id=862902].name": {
-      "pl": "Closing of the Banquet",
+      "pl": "Koniec Uczty",
       "kr_sha256": "15fd065d5eb956fbdc49d1020c3ea34cf9a0234a45e37f214a155351d8f899ed",
       "en_sha256": "b303e4d2878ce9060a4c0d927cedf22fde79c6b2d29db71b2662aeebebb4e449",
       "origin": "ai"
     },
     "dataList[id=862903].desc": {
-      "pl": "NOTHING TO SEE HERE",
+      "pl": "NIC TU NIE MA",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
       "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131",
       "origin": "ai"
     },
     "dataList[id=862903].name": {
-      "pl": "NOTHING TO SEE HERE",
+      "pl": "NIC TU NIE MA",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
       "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131",
       "origin": "ai"
@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=862904].name": {
-      "pl": "Snapping Bandages",
+      "pl": "Pękające Bandaże",
       "kr_sha256": "fc7f3d8f4c9bf66a4697ec00d9b6f952c7e6372c0e936274093c5c19e5fdcb73",
       "en_sha256": "8464e6a533b25b9d57e4674707e1adb028c68db310d73944d0e05ade86b47d48",
       "origin": "ai"

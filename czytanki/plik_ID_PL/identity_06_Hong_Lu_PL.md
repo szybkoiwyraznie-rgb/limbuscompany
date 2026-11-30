@@ -695,7 +695,7 @@ Moneta 3: [Przy Trafieniu] Zyskuje w następnej turze 2 Bariery Ładunku
 
 Na początku walki przy 5+ Liczniku Ładowania zyskuje 2 Pośpiechu w następnej turze
 
-#### Pasywka bojowa: Cleanup Mastery
+#### Pasywka bojowa: Mistrzostwo w Sprzątaniu
 
 *od ulepszenia 4; posiadane 3× Pycha*
 

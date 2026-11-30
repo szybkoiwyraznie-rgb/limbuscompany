@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=9015801].name": {
-      "pl": "Clumsy Bloodsucking",
+      "pl": "Niezdarne Wysysanie Krwi",
       "kr_sha256": "dc8fd4c39c3c9432e1655d82debcc6a6ac137aaf98c176dfa5707eebcf9ffcd1",
       "en_sha256": "ba68063234173876c706df6a1202a8a34238db6bb2869ea2d74fe00dbe3519c2",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=9017101].name": {
-      "pl": "Starved and Withered",
+      "pl": "Wygłodniały i Zwiędnięty",
       "kr_sha256": "a46d41694db4b8ceec20232ec6c494306e13c9f56636dda277aa3a512cced1c4",
       "en_sha256": "91687e22a7038a50ebd385a1daf025ad392cef886f4e3ee687c507de2c996fbc",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=9017301].name": {
-      "pl": "Festive Sounds",
+      "pl": "Świąteczne Dźwięki",
       "kr_sha256": "eecc895170d94600b87b23231b3f300b873422afada86bdd271c58bd1c4354ed",
       "en_sha256": "ea30d3a94ee8be98c33723ac7cec820e20222595a2110261e59d16bdd1c5d3c6",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=9017302].name": {
-      "pl": "Bloodsucking",
+      "pl": "Wysysanie Krwi",
       "kr_sha256": "1d211cba5340433939b6a5cf02fce6a7b29f309e1a66895d5eac14d58ef12065",
       "en_sha256": "a20c5b6b1308d41fdd4583fbeb77a3546e18587cceaa5efd16250e5eb44f35d1",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=9017303].name": {
-      "pl": "Blood Coagulation",
+      "pl": "Twardnienie Krwi",
       "kr_sha256": "c8fe864e7f987789459277c524ddad7f8de09616f617ca989c4489bd65a1a828",
       "en_sha256": "e08cd13e7a8656e32f7a9a948280884c744cb6f5e62d8ede27aee63d8d434981",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=9017304].name": {
-      "pl": "Thirst for Blood",
+      "pl": "Pragnienie Krwi",
       "kr_sha256": "4b94694fdeed2eae338be4e399650f785ff8c4a6cda60d53e664485482d14e89",
       "en_sha256": "4559c8efe9157961877671bfb202a844aa6b98f0508b5e40d1628bdcba234abd",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=9017305].name": {
-      "pl": "Bloodbag",
+      "pl": "Worek Krwi",
       "kr_sha256": "47d3096951d3359200b84e1d056019c949853b1943ec56e802b15161b4e976f5",
       "en_sha256": "3977abc0bb8b16d3312da3424e7a1f9885ceea7d7b64877a5277b7b8d76f082a",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=9017501].name": {
-      "pl": "Festive Mood",
+      "pl": "Świąteczny Nastrój",
       "kr_sha256": "481af3a79a5107ef973c5c6e7f0a28f77977ca1993015e41e696ff70b9f2b9ac",
       "en_sha256": "374d0760dfa47b520f782158fbaa872bac59e4873f8d956556a9923829f2ea6a",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=9017502].name": {
-      "pl": "Bloodsucking",
+      "pl": "Wysysanie Krwi",
       "kr_sha256": "1d211cba5340433939b6a5cf02fce6a7b29f309e1a66895d5eac14d58ef12065",
       "en_sha256": "a20c5b6b1308d41fdd4583fbeb77a3546e18587cceaa5efd16250e5eb44f35d1",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=9017503].name": {
-      "pl": "Blood Coagulation",
+      "pl": "Twardnienie Krwi",
       "kr_sha256": "c8fe864e7f987789459277c524ddad7f8de09616f617ca989c4489bd65a1a828",
       "en_sha256": "e08cd13e7a8656e32f7a9a948280884c744cb6f5e62d8ede27aee63d8d434981",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=9017504].name": {
-      "pl": "Thirst for Blood",
+      "pl": "Pragnienie Krwi",
       "kr_sha256": "4b94694fdeed2eae338be4e399650f785ff8c4a6cda60d53e664485482d14e89",
       "en_sha256": "4559c8efe9157961877671bfb202a844aa6b98f0508b5e40d1628bdcba234abd",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=9017505].name": {
-      "pl": "Bloodfeast",
+      "pl": "Krwawa Uczta",
       "kr_sha256": "f5700dcc78928782572f472a62c7e0593254d34c4f4fff89ceaf59d0571c5411",
       "en_sha256": "cf9136a9b13a7e14df15e39eae75ce74e860e431241fa8fe1a80bc223afb7591",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=9017506].name": {
-      "pl": "Starved and Withered",
+      "pl": "Wygłodniały i Zwiędnięty",
       "kr_sha256": "a46d41694db4b8ceec20232ec6c494306e13c9f56636dda277aa3a512cced1c4",
       "en_sha256": "91687e22a7038a50ebd385a1daf025ad392cef886f4e3ee687c507de2c996fbc",
       "origin": "ai"

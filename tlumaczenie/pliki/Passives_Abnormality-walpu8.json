@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=136601].name": {
-      "pl": "Wandering Ordeal",
+      "pl": "Wędrująca Próba",
       "kr_sha256": "3429f83b7fc0fa0649bd7b6bf40a67bfd5354efa68904c8af30a611224c84e25",
       "en_sha256": "cb20b46b8c3176f0358ce78cd0c2adf422c5b803f4b64cd06a11553d6b738039",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=136602].name": {
-      "pl": "Tailored for the Palate",
+      "pl": "Skrojone pod Podniebienie",
       "kr_sha256": "621c67d569da4a765fe3a049f452767b9d4637727f41e9d784c98047205e75f9",
       "en_sha256": "d9d82e1c681aa20cd09ee109629bcbf3466691664358549f4193aa0ccc10d96a",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=136603].name": {
-      "pl": "The Secret of Taste",
+      "pl": "Sekret Smaku",
       "kr_sha256": "00383baeed61334ebc135fb13c6dbd002e28d12c3cf35626b265d3e48f1c0c50",
       "en_sha256": "f05787bf6c241beaf9c1774d91b81c265c820b6e6101807d5e8a5c7e22683d3a",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=136901].name": {
-      "pl": "Wandering Ordeal",
+      "pl": "Wędrująca Próba",
       "kr_sha256": "3429f83b7fc0fa0649bd7b6bf40a67bfd5354efa68904c8af30a611224c84e25",
       "en_sha256": "cb20b46b8c3176f0358ce78cd0c2adf422c5b803f4b64cd06a11553d6b738039",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=136902].name": {
-      "pl": "Lasting Ordeal",
+      "pl": "Trwająca Próba",
       "kr_sha256": "85b07fc0ff6db26f144201b32e4f4472b2f2c8073c1a9ea7305cdbd45de4f783",
       "en_sha256": "eef674cdd7f7eb06730235da407918d1158bfc1614ba6bc6e4108fcc5bbd2563",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=136903].name": {
-      "pl": "Fragile Orange Bubble",
+      "pl": "Krucha Pomarańczowa Bańka",
       "kr_sha256": "f55efaaab1bf3320e5bc77fc8f95d4aaf86751cdc1b20c0062af7555dd216def",
       "en_sha256": "ba7145065eb21596b794420ca4dad3597e1d379f60abdb8fcff26455e1a1880f",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=136904].name": {
-      "pl": "Food Production",
+      "pl": "Produkcja Żywności",
       "kr_sha256": "84015f12afdb656857c60a7016e156bb790c7d92378a48b2170009aa593d1a4b",
       "en_sha256": "1023f33093b83c0bf7672c8220a81a097854a5aebe113b1b7b692b4e20d1c1fc",
       "origin": "ai"

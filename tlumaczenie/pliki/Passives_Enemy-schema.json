@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=600201].name": {
-      "pl": "Schemacraft",
+      "pl": "Konstrukcja Schematów",
       "kr_sha256": "00a158d2924b7b52a8bd6fcbc2f8f26a39f63428ecf624217e163573999cffa7",
       "en_sha256": "bff695e7aa9a2adae4e5b96e7cc5dff9e7a305288a7862d75875225ee15ca16a",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=600405].name": {
-      "pl": "Schemacraft",
+      "pl": "Konstrukcja Schematów",
       "kr_sha256": "00a158d2924b7b52a8bd6fcbc2f8f26a39f63428ecf624217e163573999cffa7",
       "en_sha256": "bff695e7aa9a2adae4e5b96e7cc5dff9e7a305288a7862d75875225ee15ca16a",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=600508].name": {
-      "pl": "Schemacraft",
+      "pl": "Konstrukcja Schematów",
       "kr_sha256": "00a158d2924b7b52a8bd6fcbc2f8f26a39f63428ecf624217e163573999cffa7",
       "en_sha256": "bff695e7aa9a2adae4e5b96e7cc5dff9e7a305288a7862d75875225ee15ca16a",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=600605].name": {
-      "pl": "Schemacraft",
+      "pl": "Konstrukcja Schematów",
       "kr_sha256": "00a158d2924b7b52a8bd6fcbc2f8f26a39f63428ecf624217e163573999cffa7",
       "en_sha256": "bff695e7aa9a2adae4e5b96e7cc5dff9e7a305288a7862d75875225ee15ca16a",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=601101].name": {
-      "pl": "Sparkle",
+      "pl": "Błysk",
       "kr_sha256": "a12166e0142dcdbc4fcecfa138cada71617135683a4134ade3222fbe422952a1",
       "en_sha256": "abac3d1ed3920c65b77914e65fb98d58f0b64197db993b673f09227c6ec88a69",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=601102].name": {
-      "pl": "Lightning Rod",
+      "pl": "Piorunochron",
       "kr_sha256": "4cf9bee50242b3b7e2c292af572217ebfdb21f178a5ef3158d84109efdf9c080",
       "en_sha256": "5d907e09f9c22fec429d7e0e83ddf443cd4f6d0204328c3d7203456032a48dab",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=601103].name": {
-      "pl": "Lightning",
+      "pl": "Błyskawica",
       "kr_sha256": "cb427961331d503d491757460c23345ce4194040dee5178d4595ef81e3385109",
       "en_sha256": "41e68f2cdb3806bb899cb2f3c3d80a2171f37c85b60e8e486742234e4e5f5738",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=601104].name": {
-      "pl": "Breaking Pieces",
+      "pl": "Rozpadające się Odłamki",
       "kr_sha256": "838348bf714ba35f654c45ec550648c4ad4968875c694443c287dd044b42050c",
       "en_sha256": "ce8ab6783caa0cf8b621bfc6b4b3bcf8a26a52c81ea20d0103d064c96ca54622",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=601305].name": {
-      "pl": "Schemacraft",
+      "pl": "Konstrukcja Schematów",
       "kr_sha256": "00a158d2924b7b52a8bd6fcbc2f8f26a39f63428ecf624217e163573999cffa7",
       "en_sha256": "bff695e7aa9a2adae4e5b96e7cc5dff9e7a305288a7862d75875225ee15ca16a",
       "origin": "ai"

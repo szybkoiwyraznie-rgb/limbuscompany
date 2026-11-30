@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=112601].name": {
-      "pl": "Bestowed Mission",
+      "pl": "Powierzona Misja",
       "kr_sha256": "a1265fec26a56b487afc27ce087d652ffa4442c4c79ce5170eb1a166fa87aaf1",
       "en_sha256": "978f2591f830d32f3cd0c14a9fa7dc0637088a4a3d4d4c7a83225dbac905dff8",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=112701].name": {
-      "pl": "The Big Brother",
+      "pl": "Starszy Brat",
       "kr_sha256": "ad9e1976f9faa93c80873d3ef710642b40235d7e2d4a6751f9969f6c5487acc8",
       "en_sha256": "7de59d22c9a12fa3a9361b572571bccfea142dce72b20a8179b5a37c73ca28a3",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=112703].name": {
-      "pl": "Deeper in the World of Bristly",
+      "pl": "Głębiej w Świecie Szczeciny",
       "kr_sha256": "5faa39c2daa140c13935428222bb778a34ee0b546ee6fa7d2d7bebe591ac56ec",
       "en_sha256": "89a7365d7464db2a080a4c944e0b8e3a6fd6e38e1e804998e7f617176f91fd86",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=112705].name": {
-      "pl": "Wounded in Battle",
+      "pl": "Ranny w Walce",
       "kr_sha256": "f6d933c7f1fc9d375610d67fab9d3db376ab242d3654fb60a58dc23b905159e9",
       "en_sha256": "226b1b8457410579e01724ba89998c3885019e0eadd023c0a200e8abe45bc3c7",
       "origin": "ai"

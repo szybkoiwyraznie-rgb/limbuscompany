@@ -6,11 +6,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 5-58
 
-- **Fala 1:** Fruit of Understanding ×2 (poz. 45); Fruit of Understanding ×1 (poz. 45)
-- **Fala 2:** Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×1 (poz. 45)
-- **Fala 3:** Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×2 (poz. 45)
+- **Fala 1:** Owoc Zrozumienia ×2 (poz. 45); Owoc Zrozumienia ×1 (poz. 45)
+- **Fala 2:** Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia ×1 (poz. 45)
+- **Fala 3:** Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia ×2 (poz. 45)
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia
 
 *Wystąpienia: ×3 (poz. 45).*
 
@@ -57,9 +57,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia
 
 *Wystąpienia: ×3 (poz. 45).*
 
@@ -112,9 +112,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia
 
 *Wystąpienia: ×3 (poz. 45).*
 
@@ -161,16 +161,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
 ### Etap 5-59
 
-- **Fala 1:** Fruit of Understanding ×2 (poz. 45); Fruit of Understanding ×1 (poz. 45)
-- **Fala 2:** Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×1 (poz. 45)
-- **Fala 3:** Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×2 (poz. 45)
+- **Fala 1:** Owoc Zrozumienia ×2 (poz. 45); Owoc Zrozumienia ×1 (poz. 45)
+- **Fala 2:** Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia ×1 (poz. 45)
+- **Fala 3:** Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia ×2 (poz. 45)
 - **Fala 4:** Grant Us Love ×1 (poz. 45)
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia
 
 *Wystąpienia: ×3 (poz. 45).*
 
@@ -217,9 +217,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia
 
 *Wystąpienia: ×3 (poz. 45).*
 
@@ -272,9 +272,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia
 
 *Wystąpienia: ×3 (poz. 45).*
 
@@ -321,7 +321,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
 #### Grant Us Love
 
@@ -405,16 +405,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Corrosion** — na koniec tury zadaje 3 obrażeń wszystkim wrogom
-- **Passive for the Arm Part** — zniszcz Ramię, aby uniemożliwić użycie określonych Umiejętności
+- **Korozja** — na koniec tury zadaje 3 obrażeń wszystkim wrogom
+- **Pasywka Części Ramienia** — zniszcz Ramię, aby uniemożliwić użycie określonych Umiejętności
 
 ### Etap 5-60
 
-- **Fala 1:** Fruit of Understanding ×2 (poz. 45); Fruit of Understanding ×1 (poz. 45)
-- **Fala 2:** Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×1 (poz. 45)
-- **Fala 3:** Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×2 (poz. 45)
+- **Fala 1:** Owoc Zrozumienia ×2 (poz. 45); Owoc Zrozumienia ×1 (poz. 45)
+- **Fala 2:** Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia ×1 (poz. 45)
+- **Fala 3:** Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia ×2 (poz. 45)
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia
 
 *Wystąpienia: ×3 (poz. 45).*
 
@@ -461,9 +461,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia
 
 *Wystąpienia: ×3 (poz. 45).*
 
@@ -516,9 +516,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia
 
 *Wystąpienia: ×3 (poz. 45).*
 
@@ -565,16 +565,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
 ### Etap 5-61
 
-- **Fala 1:** Fruit of Understanding ×2 (poz. 45); Fruit of Understanding ×1 (poz. 45)
-- **Fala 2:** Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×1 (poz. 45)
-- **Fala 3:** Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×2 (poz. 45)
+- **Fala 1:** Owoc Zrozumienia ×2 (poz. 45); Owoc Zrozumienia ×1 (poz. 45)
+- **Fala 2:** Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia ×1 (poz. 45)
+- **Fala 3:** Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia ×2 (poz. 45)
 - **Fala 4:** Grant Us Love ×1 (poz. 45)
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia
 
 *Wystąpienia: ×3 (poz. 45).*
 
@@ -621,9 +621,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia
 
 *Wystąpienia: ×3 (poz. 45).*
 
@@ -676,9 +676,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia
 
 *Wystąpienia: ×3 (poz. 45).*
 
@@ -725,7 +725,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
 #### Grant Us Love
 
@@ -809,12 +809,12 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Corrosion** — na koniec tury zadaje 3 obrażeń wszystkim wrogom
-- **Passive for the Arm Part** — zniszcz Ramię, aby uniemożliwić użycie określonych Umiejętności
+- **Korozja** — na koniec tury zadaje 3 obrażeń wszystkim wrogom
+- **Pasywka Części Ramienia** — zniszcz Ramię, aby uniemożliwić użycie określonych Umiejętności
 
 ## Pula Część `wp4` — jednostki bez przypisanego etapu
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -861,9 +861,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -916,9 +916,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -965,7 +965,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
 #### Grant Us Love
 
@@ -1049,5 +1049,5 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Corrosion** — na koniec tury zadaje 3 obrażeń wszystkim wrogom
-- **Passive for the Arm Part** — zniszcz Ramię, aby uniemożliwić użycie określonych Umiejętności
+- **Korozja** — na koniec tury zadaje 3 obrażeń wszystkim wrogom
+- **Pasywka Części Ramienia** — zniszcz Ramię, aby uniemożliwić użycie określonych Umiejętności

@@ -590,8 +590,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Big Boss** — gdy ta jednostka zostaje pokonana, wszyscy jej sojusznicy tracą 45 Poczytalności.
-- **Not Me Boys!** — ta jednostka traci 15 Poczytalności za każdym razem, gdy zostaje pokonany sojusznik.
+- **Wielki Szef** — gdy ta jednostka zostaje pokonana, wszyscy jej sojusznicy tracą 45 Poczytalności.
+- **Nie Ja, Chłopaki!** — ta jednostka traci 15 Poczytalności za każdym razem, gdy zostaje pokonany sojusznik.
 
 ### Etap 2-8 · Automaty do gry
 
@@ -1915,7 +1915,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
 
 ### Spotkanie 10
 
@@ -2013,7 +2013,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
 
 ### Spotkanie 11
 
@@ -2072,7 +2072,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
 
 ### Spotkanie 12
 
@@ -2131,7 +2131,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
 
 #### Zrobiłem Się Mocny! Serio?
 
@@ -2186,7 +2186,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
 
 ### Spotkanie 13
 
@@ -2245,7 +2245,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
 
 #### Zrobiłem Się Mocny! Serio?
 
@@ -2300,7 +2300,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
 
 #### Chcesz oberwać? Mocno?
 
@@ -2367,7 +2367,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 2 Ochrony.
+- **Musisz Stać się Silny** — na początku tury zyskuje 2 Ochrony.
 
 ### Spotkanie 14
 
@@ -2426,7 +2426,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
 
 #### Zrobiłem Się Mocny! Serio?
 
@@ -2481,7 +2481,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
 
 ### Spotkanie 15
 
@@ -2540,7 +2540,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
 
 #### Zrobiłem Się Mocny! Serio?
 
@@ -2595,7 +2595,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
 
 #### Urzekające Różowe Buciki
 
@@ -2644,8 +2644,8 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
 ### Spotkanie 16
 
@@ -2698,8 +2698,8 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
 #### Opętane Różowe Buciki
 
@@ -2748,8 +2748,8 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
 ### Spotkanie 17
 
@@ -2880,8 +2880,8 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
 ### Spotkanie 18
 
@@ -3012,8 +3012,8 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
 #### Opętane Różowe Buciki
 
@@ -3062,8 +3062,8 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
 ### Spotkanie 19
 
@@ -3122,7 +3122,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
 
 #### Zrobiłem Się Mocny! Serio?
 
@@ -3177,7 +3177,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
 
 #### Urzekające Różowe Buciki
 
@@ -3226,8 +3226,8 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
 #### Opętane Różowe Buciki
 
@@ -3276,8 +3276,8 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
 ### Spotkanie 20
 
@@ -3330,8 +3330,8 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
 #### Opętane Różowe Buciki
 
@@ -3380,8 +3380,8 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
 ### Spotkanie 21
 
@@ -3434,8 +3434,8 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
 #### Opętane Różowe Buciki
 
@@ -3484,8 +3484,8 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
 #### Stuk-stuk? Marsz!
 
@@ -3540,9 +3540,9 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 2 Ochrony.
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Musisz Stać się Silny** — na początku tury zyskuje 2 Ochrony.
+- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
 ### Spotkanie 22
 
@@ -3759,7 +3759,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
+- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
 
 #### Dygotający Niewolnik Kopalni
 
@@ -3808,7 +3808,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
+- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
 
 ### Spotkanie 25
 
@@ -3900,7 +3900,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
+- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
 
 #### Dygotający Niewolnik Kopalni
 
@@ -3949,7 +3949,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
+- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
 
 ### Spotkanie 26
 
@@ -4002,7 +4002,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
+- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
 
 #### Dygotający Niewolnik Kopalni
 
@@ -4051,7 +4051,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
+- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
 
 ### Spotkanie 27
 
@@ -4104,7 +4104,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
+- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
 
 #### Dygotający Niewolnik Kopalni
 
@@ -4153,7 +4153,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
+- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
 
 ### Spotkanie 28
 
@@ -4209,7 +4209,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
+- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
 
 #### Sąsiad Powstały Ponownie
 
@@ -4258,7 +4258,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
+- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
 
 #### Zamierający z Zimna Niewolnik Kopalni
 
@@ -4307,7 +4307,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
+- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
 
 #### Dygotający Niewolnik Kopalni
 
@@ -4356,7 +4356,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
+- **Przeszywająca Groza** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
 
 ### Spotkanie 29
 
@@ -4415,7 +4415,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
 
 #### Zrobiłem Się Mocny! Serio?
 
@@ -4470,7 +4470,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
 
 ### Spotkanie 30
 
@@ -4523,8 +4523,8 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
 #### Opętane Różowe Buciki
 
@@ -4573,5 +4573,5 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.

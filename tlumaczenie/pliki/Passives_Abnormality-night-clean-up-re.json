@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=142001].name": {
-      "pl": "Bestowed Mission",
+      "pl": "Powierzona Misja",
       "kr_sha256": "a1265fec26a56b487afc27ce087d652ffa4442c4c79ce5170eb1a166fa87aaf1",
       "en_sha256": "978f2591f830d32f3cd0c14a9fa7dc0637088a4a3d4d4c7a83225dbac905dff8",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=142101].name": {
-      "pl": "Wounded in Battle",
+      "pl": "Ranny w Walce",
       "kr_sha256": "f6d933c7f1fc9d375610d67fab9d3db376ab242d3654fb60a58dc23b905159e9",
       "en_sha256": "226b1b8457410579e01724ba89998c3885019e0eadd023c0a200e8abe45bc3c7",
       "origin": "ai"

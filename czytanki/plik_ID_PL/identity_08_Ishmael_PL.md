@@ -243,7 +243,7 @@ Moneta 4: [Przy Trafieniu] Podnosi Próg Przełamania o 10% zadanych obrażeń
 Na początku walki traci 15 Poczytalności.  
 Na początku następnej tury zyskuje Wzrost Mocy Ataku równy (Rezonans Przygnębienia/3)
 
-#### Pasywka bojowa: Brainwave Focus
+#### Pasywka bojowa: Skupienie Fal Mózgowych
 
 *od ulepszenia 4; rezonans 3× Przygnębienie*
 
@@ -603,7 +603,7 @@ Po wywołaniu [Wybuch Wstrząsu] zmniejsza Licznik Wstrząsu o 4. Nakłada 5 Roz
 
 Jeżeli w turze nie zada obrażeń HP Umiejętnością ataku, zyskuje w następnej turze Tarczę równą 5% Maks. HP (maks. 30)
 
-#### Pasywka bojowa: Filling Fluid
+#### Pasywka bojowa: Napływający Płyn
 
 *od ulepszenia 4; posiadane 3× Przygnębienie*
 

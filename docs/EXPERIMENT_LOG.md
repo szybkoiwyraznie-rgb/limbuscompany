@@ -1809,3 +1809,42 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Otwarte (do decyzji Tłumacza, nie zmieniane):** 도감 „Kompendium” vs
   „dziennik obserwacji” w UI, „Erozja” (5) vs Korozja, Jurodiwi, ok. 1 370
   angielskich nazw pasywek przeciwników (luka `B01`).
+
+## E-091 — `B01`: nazwy i opisy pasywek przeciwników po polsku (2026-11-30)
+
+- **Problem (uwaga właściciela):** fala 4 zostawiła w `Passive*` 1 477 wpisów
+  AI 1:1 po angielsku (PL = EN; nazwy i opisy pasywek przeciwników i
+  Anomalii, widoczne w grze i w deploymentach Czytanek). „To przeoczenie —
+  przetłumacz.”
+- **Tabela `paczki_ai/B01_nazwy_pasywek.tsv` (1 086 par KR+EN):** 4 źródła
+  w kolejności pierwszeństwa — glosariusz Tłumacza (`glossary_pl.tsv`: 살수 →
+  Salsu, 혈찬 → Krwawa Uczta, HP탄 → Pociski HP…), istniejący PL tego samego KR
+  w magazynie (forma większościowa, 20 poprawionych ręcznie: np. Pobladnienie,
+  Łowca Krwiożerców, Wymiarowe Ostrze Demonów), nowy przekład AI (981 par,
+  w tym opisy wielowierszowe) oraz 71 par świadomie 1:1: nazwy obce (Le
+  Fauvisme…, La Spada di Palermo, Hora de Fiesta, Unctio Extrema,
+  Sacramentum Paenitentiae, Anatman, Nirmāna, Bhaishajya, Kokuuntō),
+  placeholdery „NOT FOR DISPLAY”, nazwy identyczne po polsku (Gambit,
+  Generator, Dullahan). Żartobliwe napisy deweloperskie („NOTHING TO SEE
+  HERE”, „THREE WISE TEXTS”) przełożone, bo gra może je wyświetlić.
+  Ucięte nazwy (zakłócenia „...rity”, „Bod... ...st”) odtworzone jako ucięte
+  polskie odpowiedniki. Terminy wg K05 (Przełamanie, Korozja E.G.O,
+  Krwiożerca, Wskaziciel, Ojciec Zastępczy Serdecznego Palca…).
+- **Narzędzie:** nowy tryb `tools/korekta_ai.py mapa --mapa <tsv>` — zmienia
+  wyłącznie wpisy `origin: ai` z PL = EN i identyczną parą KR+EN; wpisy
+  zwrotki `K03` chronione; testy `tests/test_korekta_ai.py` (+3).
+- **Wynik:** zwrotka `zwrotki/ai/B01_nazwy_pasywek` — 1 568 adresów w 9
+  rodzinach plików (`Passives`/`Passive` oraz te same nazwy w `Skills`,
+  `Enemies`, `BattleSpeechBubbleDlg`, `RPGSystem`, `ScenarioModelCodes`,
+  `AbEvents`, `ActionEvents`), wpis w `REJESTR.json` po `K05`,
+  `rebuild_store.py --check` zgodny bajt w bajt; 0 zmienionych wpisów
+  Tłumacza; 0 zgubionych tagów/placeholderów/łamań wiersza. W `Passive*`
+  zostało 89 wpisów 1:1 (wyłącznie celowe, j.w.).
+- **Wydanie:** patch v31 (`7 691 352` B, SHA-256 `39634a9a…c774`; liczba
+  liści PL bez zmian — `114 975 / 193 309`, bo wpisy 1:1 liczyły się już jako
+  obecne), Czytanki v20 (112 MD; 38 plików z polskimi nazwami pasywek, głównie
+  deploymenty).
+- **Dalej (`B02`):** `Enemies` 581 wpisów / 360 par i `Skills*` 872 / 348
+  wciąż 1:1 po angielsku — ten sam tryb `mapa`. RPGSystem,
+  ScenarioModelCodes, Personalities i LobbyBGM 1:1 to w większości nazwy
+  własne / tytuły utworów (bez zmian).

@@ -54,11 +54,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Brutalny Bloodbag Passenger
@@ -107,11 +107,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 ### Etap 6 · Obraz Piekła
@@ -164,11 +164,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Agresywny Bloodbag Passenger
@@ -217,11 +217,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 ### Etap 7 · Obraz Piekła 2
@@ -274,11 +274,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Brutalny Bloodbag Passenger
@@ -327,11 +327,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Agresywny Bloodbag Passenger
@@ -380,11 +380,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 ### Etap 8 · Krwiożercy
@@ -437,11 +437,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Brutalny Bloodbag Passenger
@@ -490,11 +490,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Agresywny Bloodbag Passenger
@@ -543,11 +543,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Dziki Bloodbag Agent Oczyszczania
@@ -592,15 +592,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Bezwzględny Bloodbag Agent Oczyszczania
 
@@ -644,15 +644,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 ### Etap 9 · Agent Porządkowy
 
@@ -700,15 +700,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Bezwzględny Bloodbag Agent Oczyszczania
 
@@ -752,15 +752,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Żądny Krwi Bloodbag Passenger
 
@@ -808,11 +808,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Brutalny Bloodbag Passenger
@@ -861,11 +861,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Agresywny Bloodbag Passenger
@@ -914,11 +914,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Dziki Bloodbag Agent Oczyszczania
@@ -963,15 +963,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 ### Etap 10 · Do Następnego Wagonu
 
@@ -1019,15 +1019,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Dziki Bloodbag Agent Oczyszczania
 
@@ -1071,15 +1071,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Bezwzględny Bloodbag Agent Oczyszczania
 
@@ -1123,15 +1123,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Brutalny Bloodbag Passenger
 
@@ -1179,11 +1179,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Agresywny Bloodbag Passenger
@@ -1232,11 +1232,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Żądny Krwi Bloodbag Passenger
@@ -1285,11 +1285,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 ### Etap 11 · Do Następnego Wagonu 2
@@ -1338,15 +1338,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Dziki Bloodbag Agent Oczyszczania
 
@@ -1390,15 +1390,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Bezwzględny Bloodbag Agent Oczyszczania
 
@@ -1442,15 +1442,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Agresywny Bloodbag Passenger
 
@@ -1498,11 +1498,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Fikser z Protetyką Bloodbag
@@ -1547,16 +1547,16 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Blood to Brain** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krew do Mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Prosthesis Model - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
 
 #### Brutalny Bloodbag Passenger
@@ -1605,11 +1605,11 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Żądny Krwi Bloodbag Passenger
@@ -1658,11 +1658,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 ### Etap 12 · Fikserzy z Protezami
@@ -1711,15 +1711,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Fikser z Protetyką Bloodbag
 
@@ -1763,16 +1763,16 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Blood to Brain** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krew do Mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Prosthesis Model - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
 
 #### Agresywny Bloodbag Passenger
@@ -1821,11 +1821,11 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Dziki Bloodbag Agent Oczyszczania
@@ -1870,15 +1870,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 ### Etap 13 · Władca Orszaku
 
@@ -1938,13 +1938,13 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
-- **Burst Bloodbag** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Pęknięty Worek Krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
 
 #### Głodujący Bloodbag Agent Oczyszczania
 
@@ -1999,16 +1999,16 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Burst Bloodbag** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Pęknięty Worek Krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
 
 #### Fikser z Protetyką Bloodbag
 
@@ -2063,18 +2063,18 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Blood to Brain** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krew do Mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Prosthesis Model - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
-- **Burst Bloodbag** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Pęknięty Worek Krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
 
 #### Sasha
 
@@ -2146,17 +2146,17 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Prosthesis Model - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
-- **A Young Kindred** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Młody Pokrewny** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
 
 #### Cassetti
@@ -2240,20 +2240,20 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Pasywki:**
 
-- **Stored Blood** — Na koniec tury, w zależności od Licznika [Zmagazynowana Krew] jednostki:
+- **Zgromadzona Krew** — Na koniec tury, w zależności od Licznika [Zmagazynowana Krew] jednostki:
 - przy 5 lub mniej Liczników: w następnej turze zyskuje 1 [Spętanie], 1 [Wrażliwość] i 1 [Spadek Poziomu Ataku] za każde (6 - Liczników)
 - przy więcej niż 5 Liczników: w następnej turze zyskuje 2 [Wzrost Poziomu Ataku] i 2 [Wzrost Poziomu Obrony] za każde (Liczników - 5)
-- **Must Retain Blood** — zmienia wzorzec, gdy [Zmagazynowana Krew] po raz pierwszy spadnie do 0
+- **Nie Wolno Tracić Krwi** — zmienia wzorzec, gdy [Zmagazynowana Krew] po raz pierwszy spadnie do 0
 ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „I Am... The Prince... of the Parade...!”
-- **The Prince's Frenzy** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
-- **Hardblood Glaive** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
+- **Szał Księcia** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
+- **Glewia z Twardej Krwi** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
-- **Sanguivore - Coagulation** — jeżeli jednostka ma [Krwawienie]:
+- **Krwiożerczość - Twardnienie** — jeżeli jednostka ma [Krwawienie]:
 - zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Poziomu Obrony za każde 5 [Krwawienie] (maks. 10)
 - zyskuje 1 Wzrost Mocy Starcia za każde 10 [Krwawienie] (maks. 5)
 - otrzymuje o 50% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ## Część: Część `mowe`
 
@@ -2312,16 +2312,16 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Blood to Brain** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krew do Mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Prosthesis Model - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
 
 #### Sasha
@@ -2394,17 +2394,17 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Prosthesis Model - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
-- **A Young Kindred** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Młody Pokrewny** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
 
 #### Głodujący Bloodbag Agent Oczyszczania
@@ -2460,15 +2460,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Żądny Krwi Bloodbag Passenger
 
@@ -2523,11 +2523,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Cassetti
@@ -2611,20 +2611,20 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Stored Blood** — Na koniec tury, w zależności od Licznika [Zmagazynowana Krew] jednostki:
+- **Zgromadzona Krew** — Na koniec tury, w zależności od Licznika [Zmagazynowana Krew] jednostki:
 - przy 5 lub mniej Liczników: w następnej turze zyskuje 1 [Spętanie], 1 [Wrażliwość] i 1 [Spadek Poziomu Ataku] za każde (6 - Liczników)
 - przy więcej niż 5 Liczników: w następnej turze zyskuje 2 [Wzrost Poziomu Ataku] i 2 [Wzrost Poziomu Obrony] za każde (Liczników - 5)
-- **Must Retain Blood** — zmienia wzorzec, gdy [Zmagazynowana Krew] po raz pierwszy spadnie do 0
+- **Nie Wolno Tracić Krwi** — zmienia wzorzec, gdy [Zmagazynowana Krew] po raz pierwszy spadnie do 0
 ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „I Am... The Prince... of the Parade...!”
-- **The Prince's Frenzy** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
-- **Hardblood Glaive** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
+- **Szał Księcia** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
+- **Glewia z Twardej Krwi** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
-- **Sanguivore - Coagulation** — jeżeli jednostka ma [Krwawienie]:
+- **Krwiożerczość - Twardnienie** — jeżeli jednostka ma [Krwawienie]:
 - zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Poziomu Obrony za każde 5 [Krwawienie] (maks. 10)
 - zyskuje 1 Wzrost Mocy Starcia za każde 10 [Krwawienie] (maks. 5)
 - otrzymuje o 50% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Fikser z Protetyką Bloodbag
 
@@ -2679,18 +2679,18 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Blood to Brain** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krew do Mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Prosthesis Model - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
-- **Burst Bloodbag** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Pęknięty Worek Krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
 
 #### Sasha
 
@@ -2762,17 +2762,17 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Prosthesis Model - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
-- **A Young Kindred** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Młody Pokrewny** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
 
 #### Głodujący Bloodbag Agent Oczyszczania
@@ -2828,16 +2828,16 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Burst Bloodbag** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Pęknięty Worek Krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
 
 #### Żądny Krwi Bloodbag Passenger
 
@@ -2892,13 +2892,13 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
-- **Burst Bloodbag** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Pęknięty Worek Krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
 
 #### Bezwzględny Bloodbag Agent Oczyszczania
 
@@ -2953,15 +2953,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Dziki Bloodbag Agent Oczyszczania
 
@@ -3016,15 +3016,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Głodujący Bloodbag Agent Oczyszczania
 
@@ -3079,15 +3079,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Żądny Krwi Bloodbag Passenger
 
@@ -3135,11 +3135,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Brutalny Bloodbag Passenger
@@ -3188,11 +3188,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Agresywny Bloodbag Passenger
@@ -3241,11 +3241,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Bezwzględny Bloodbag Agent Oczyszczania
@@ -3290,15 +3290,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Dziki Bloodbag Agent Oczyszczania
 
@@ -3342,15 +3342,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Głodujący Bloodbag Agent Oczyszczania
 
@@ -3394,15 +3394,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Fikser z Protetyką Bloodbag
 
@@ -3446,16 +3446,16 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Blood to Brain** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krew do Mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Prosthesis Model - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
 
 #### Sasha
@@ -3516,17 +3516,17 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Prosthesis Model - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
-- **A Young Kindred** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Młody Pokrewny** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
 
 #### Sasha
@@ -3587,17 +3587,17 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Prosthesis Model - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
-- **A Young Kindred** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Młody Pokrewny** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
 
 ## Część: Część `mowe-re`
@@ -3652,11 +3652,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Brutalny Bloodbag Passenger
@@ -3705,11 +3705,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 ### Etap 6
@@ -3762,11 +3762,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Agresywny Bloodbag Passenger
@@ -3815,11 +3815,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 ### Etap 7
@@ -3872,11 +3872,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Brutalny Bloodbag Passenger
@@ -3925,11 +3925,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Agresywny Bloodbag Passenger
@@ -3978,11 +3978,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 ### Etap 8
@@ -4035,11 +4035,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Brutalny Bloodbag Passenger
@@ -4088,11 +4088,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Agresywny Bloodbag Passenger
@@ -4141,11 +4141,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Dziki Bloodbag Agent Oczyszczania
@@ -4190,15 +4190,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Bezwzględny Bloodbag Agent Oczyszczania
 
@@ -4242,15 +4242,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 ### Etap 9
 
@@ -4298,15 +4298,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Bezwzględny Bloodbag Agent Oczyszczania
 
@@ -4350,15 +4350,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Żądny Krwi Bloodbag Passenger
 
@@ -4406,11 +4406,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Brutalny Bloodbag Passenger
@@ -4459,11 +4459,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Agresywny Bloodbag Passenger
@@ -4512,11 +4512,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Dziki Bloodbag Agent Oczyszczania
@@ -4561,15 +4561,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 ### Etap 10
 
@@ -4617,15 +4617,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Dziki Bloodbag Agent Oczyszczania
 
@@ -4669,15 +4669,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Bezwzględny Bloodbag Agent Oczyszczania
 
@@ -4721,15 +4721,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Brutalny Bloodbag Passenger
 
@@ -4777,11 +4777,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Agresywny Bloodbag Passenger
@@ -4830,11 +4830,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Żądny Krwi Bloodbag Passenger
@@ -4883,11 +4883,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 ### Etap 11
@@ -4936,15 +4936,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Dziki Bloodbag Agent Oczyszczania
 
@@ -4988,15 +4988,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Bezwzględny Bloodbag Agent Oczyszczania
 
@@ -5040,15 +5040,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Agresywny Bloodbag Passenger
 
@@ -5096,11 +5096,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Fikser z Protetyką Bloodbag
@@ -5145,16 +5145,16 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Blood to Brain** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krew do Mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Prosthesis Model - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
 
 #### Brutalny Bloodbag Passenger
@@ -5203,11 +5203,11 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Żądny Krwi Bloodbag Passenger
@@ -5256,11 +5256,11 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 ### Etap 12
@@ -5309,15 +5309,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 #### Fikser z Protetyką Bloodbag
 
@@ -5361,16 +5361,16 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Blood to Brain** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krew do Mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Prosthesis Model - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
 
 #### Agresywny Bloodbag Passenger
@@ -5419,11 +5419,11 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
 #### Dziki Bloodbag Agent Oczyszczania
@@ -5468,15 +5468,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
 ### Etap 13
 
@@ -5536,13 +5536,13 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodsucking** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wysysanie Krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
-- **Burst Bloodbag** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Pęknięty Worek Krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
 
 #### Fikser z Protetyką Bloodbag
 
@@ -5597,18 +5597,18 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Blood to Brain** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krew do Mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Prosthesis Model - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
+- **Model Protezy - L37** — Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
-- **Burst Bloodbag** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Pęknięty Worek Krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
 
 #### Głodujący Bloodbag Agent Oczyszczania
 
@@ -5663,16 +5663,16 @@ Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starc
 
 **Pasywki:**
 
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Rough Bloodsucking** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Brutalne Wysysanie Krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Burst Bloodbag** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Pęknięty Worek Krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
 
 #### Sasha
 
@@ -5744,23 +5744,23 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Blood Coagulation** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Twardnienie Krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
 Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Power Leakage** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
+- **Upływ Prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładowanie], atakujący zabiera 1 Licznik [Ładowanie] tej jednostki.
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładowanie])
-- **Tenacious** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Prosthesis Model - L37** — przy wejściu, przywraca 20 SP
+- **Wytrwałość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Model Protezy - L37** — przy wejściu, przywraca 20 SP
 Na początku tury: przywraca 1 SP za każdy Licznik [Ładowanie] (maks. 15)
 Na początku tury: jeżeli Licznik [Ładowanie] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładowanie], zyskuje 2 [Wzrost Mocy Starcia]
 Na początku tury: przy 10+ Licznikach [Ładowanie], zyskuje 1 [Wzmocnienie Monet Plus]
 Na początku tury: przy 15+ Licznikach [Ładowanie], Podstawowe Umiejętności ataku zadają dodatkowo +([Ładowanie] jednostki x 2)% obrażeń
-- **A Young Kindred** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
+- **Młody Pokrewny** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
-- **Nightmare of La Manchaland** — jeżeli wrogowie obejmują Bloodfiends z La Manchalandy, zyskuje następujące efekty:
+- **Koszmar La Manchaland** — jeżeli wrogowie obejmują Bloodfiends z La Manchalandy, zyskuje następujące efekty:
 - podczas Starcia z Bloodfiends z La Manchalandy, traci 4 Moc Starcia
 - atakując Bloodfiends z La Manchalandy, traci 5 SP (1 raz na Umiejętność; maks. 2 razy na turę)
 - zadaje o 20% mniej obrażeń Umiejętnościami Bloodfiends z La Manchalandy
@@ -5846,23 +5846,23 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Pasywki:**
 
-- **Stored Blood** — Na koniec tury, w zależności od Licznika [Zmagazynowana Krew] jednostki:
+- **Zgromadzona Krew** — Na koniec tury, w zależności od Licznika [Zmagazynowana Krew] jednostki:
 - nakłada na jednostkę +2 [Krwawienie] i +1 Licznika [Krwawienie] za każdy Licznik
 - przy 5 lub mniej Liczników: w następnej turze zyskuje 1 [Spętanie], 1 [Wrażliwość], 1 [Spadek Poziomu Ataku] i traci 5 SP za każde (6 - Liczników) (ten efekt nie może obniżyć SP jednostki poniżej -20)
 - przy więcej niż 5 Liczników: w następnej turze zyskuje 1 [Wzrost Poziomu Ataku], 1 [Wzrost Poziomu Obrony] i przywraca 8 SP za każde (Liczników - 5) (ten efekt nie może podnieść SP jednostki powyżej 30)
-- **Must Retain Blood** — zmienia wzorzec, gdy [Zmagazynowana Krew] po raz pierwszy spadnie do 0
+- **Nie Wolno Tracić Krwi** — zmienia wzorzec, gdy [Zmagazynowana Krew] po raz pierwszy spadnie do 0
 ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „I Am... The Prince... of the Parade...!”
-- **The Prince's Frenzy** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
-- **Hardblood Glaive** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
+- **Szał Księcia** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
+- **Glewia z Twardej Krwi** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
-- **Sanguivore - Coagulation** — przy wejściu, przywraca 30 SP
+- **Krwiożerczość - Twardnienie** — przy wejściu, przywraca 30 SP
 Na początku tury: jeżeli jednostka ma [Krwawienie]:
 - zyskuje 1 [Wzrost Poziomu Ataku] i 1 [Wzrost Poziomu Obrony] za każde 5 [Krwawienie] (maks. 5)
 - zyskuje 1 [Wzrost Mocy Starcia] za każde 10 [Krwawienie] (maks. 2)
 otrzymuje o 50% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-- **Nightmare of La Manchaland** — jeżeli wrogowie obejmują Bloodfiends z La Manchalandy, zyskuje następujące efekty:
+- **Koszmar La Manchaland** — jeżeli wrogowie obejmują Bloodfiends z La Manchalandy, zyskuje następujące efekty:
 - podczas Starcia z Bloodfiends z La Manchalandy, traci 4 Moc Starcia
 - atakując Bloodfiends z La Manchalandy, traci 5 SP (1 raz na Umiejętność; maks. 2 razy na turę)
 - zadaje o 20% mniej obrażeń Umiejętnościami Bloodfiends z La Manchalandy
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.

@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=132002].name": {
-      "pl": "Stoke the Flames",
+      "pl": "Rozdmuchanie Płomieni",
       "kr_sha256": "8dd46e15f1afaea7fba8f2306c8f12c8a6c879c24671c89a62aef7f14f9104da",
       "en_sha256": "efbd16f9756b85a56ac00b47f18887da836742d9a78d122ad370fae6dc91f514",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=132005].name": {
-      "pl": "Supply Resources",
+      "pl": "Zaopatrzenie",
       "kr_sha256": "15bd2eade5c2613cb6187491b4ba6341616615ac01986031c011ff5f31e08a78",
       "en_sha256": "a897289a3068bc84a85e2cfab553784fc63414073fad9530617c6cd48dc67caa",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=132006].name": {
-      "pl": "Flaming Wings - Partial Deterrence Release",
+      "pl": "Płonące Skrzydła - Częściowe Zwolnienie Tłumienia",
       "kr_sha256": "f574ebcdfda2654ff1859b42c357fa85c2e261334def33440f1bd5093aba7e47",
       "en_sha256": "0faa5ddd557aea4eb27b0e7f36b10b95efdb5352af7d7227344e6ae9a6b287ea",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=132101].name": {
-      "pl": "Living Nerves - Partial Deterrence Release",
+      "pl": "Żywe Nerwy - Częściowe Zwolnienie Tłumienia",
       "kr_sha256": "cf09ff95617c31f28b0f6554c9059080ed58f1318bb6dd667902773cdef7446e",
       "en_sha256": "11352d45f7da13d328109b1667b142c7a09019f2ccc436737f475641bd057cf0",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=132102].name": {
-      "pl": "Undying Persistence",
+      "pl": "Nieustępliwa Wytrwałość",
       "kr_sha256": "0ac7700c1f1d3b4715609db2aa2b5ffc22e03c9960e7baa3253a96db3e9bc471",
       "en_sha256": "506454f12edff6c2714bda5755c0e1fa356a8fe8f9ec9f1e9f900d9d8c187ee5",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=132103].name": {
-      "pl": "Terminated Persistence",
+      "pl": "Przerwana Wytrwałość",
       "kr_sha256": "4b45675d04944a9d3807a9b1c7bc1893d5761277ffc65118b138011e7f0a8e97",
       "en_sha256": "45500ac76a163fb6bbb257a7618a1b06f9dfb6427ca163aceda4e48832394121",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=132203].name": {
-      "pl": "Superposed Afterimage",
+      "pl": "Nałożony Powidok",
       "kr_sha256": "4b8f6a1c05ec6bd18c3613363f0369aab14d9418b7004fa3550401774134d9f0",
       "en_sha256": "8600f431bb39c872b0c9f6e264da90cfb121c68a800b316ee24003c6fec0389e",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=132204].name": {
-      "pl": "Afterimage Reverberation",
+      "pl": "Pogłos Powidoku",
       "kr_sha256": "6b762c1ea607820eb62a6c7534bfd765f16eac05b0a043873226fa3709f7d195",
       "en_sha256": "c788695904f9a00aefe8c18b567aa16d402c60922b1953354c3a401cbe7ce1de",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=132205].name": {
-      "pl": "Lacerating Afterimages from Myriad Moments",
+      "pl": "Tnące Powidoki z Niezliczonych Chwil",
       "kr_sha256": "9db93cbf658e407d8ff102235e6d203e31b9c7f2d61fe623c7bb75a6205f8903",
       "en_sha256": "ac10faac8b0728fb02d2f6648bb31692640ba5669b1a57965ea7c49cd4141853",
       "origin": "ai"
@@ -157,13 +157,13 @@
       "origin": "ai"
     },
     "dataList[id=132208].flavor": {
-      "pl": "'... I'm weary of this stigma of a blade.'",
+      "pl": "„…Mam dość tego ostrza, które jest jak piętno.”",
       "kr_sha256": "3ae2126cf4602dd3d5e34bcf7f4656354f75c88625ddd4daeeaacec575cac9d1",
       "en_sha256": "a0105ef837d40aef2529a1035ff57dd74569bcd18dfb9097538f747df59eb384",
       "origin": "ai"
     },
     "dataList[id=132208].name": {
-      "pl": "Unsheathing Dihui Star's Blade",
+      "pl": "Dobycie Ostrza Gwiazdy Dihui",
       "kr_sha256": "95bf2f60b4a3fc1524a215f86e242298886e5c0db897320dd7793fe73efc0855",
       "en_sha256": "567f89d5bdf19e756108d23916cb89afa3e799435d867e5eac236cb8765067e7",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=132216].name": {
-      "pl": "'I Shall Give You Some Quarter'",
+      "pl": "„Dam Ci Fory”",
       "kr_sha256": "71b4106c9dddbda84db5a18632db4efc5f4efc80a6f9c42bc662d9ca09644a07",
       "en_sha256": "28f69bc048af22e72ac3b40d265b76d2b467ba3484a5007768f494c831806c71",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=132230].name": {
-      "pl": "Panic Recovery",
+      "pl": "Wyjście z Paniki",
       "kr_sha256": "e3eea3f6529e6ea9565259f8e85095edeb4be438bbfe369a0fada18fd86a7598",
       "en_sha256": "a1848737a6c2cddb3006496555ff7af839eee9d501150244fb99855fcccf2d14",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=132501].name": {
-      "pl": "Prescript Delivered on a Device",
+      "pl": "Nakaz Dostarczony na Urządzenie",
       "kr_sha256": "295c73f7289f81cbfdb2b8b095efc137f0e0e6d88c3ae0f1d02e99ff0fb7eb97",
       "en_sha256": "4a8d8865a9a715d06dbb1aa9075c3c5c96615cd8dd3944de4fba3175c8bf33d7",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=132502].name": {
-      "pl": "Will of the Prescript",
+      "pl": "Wola Nakazu",
       "kr_sha256": "2772e5e7cbf4ee6e6747944190daf44aa09359a070c901d502d6d5212b3b5e5a",
       "en_sha256": "ad0cc32ff55317bd14b8197758b565a04a576c7f633e4a969bb8a8c633a3a8e7",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=132503].name": {
-      "pl": "Unlock",
+      "pl": "Odblokowanie",
       "kr_sha256": "5da49a05ace1b6f5073832cae6c4e59653a8faa7645f62487bfa318b058e4794",
       "en_sha256": "4ac709aa58bcfe5dca223072cd22986a2ad4e15f577c344466851b65322e416c",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=132504].name": {
-      "pl": "Effloresced E.G.O::Procuration",
+      "pl": "Rozkwitłe E.G.O::Pełnomocnictwo",
       "kr_sha256": "2d45acd649575d16c6230462a24e1e83a168d12864df9194ed97ca35fcf526c0",
       "en_sha256": "1c0d9195b9d96e30fdf9e46383d9e7efd2e4fae75a75c151885bd8af509a8e3e",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=132505].name": {
-      "pl": "Annihilation Form",
+      "pl": "Forma Zagłady",
       "kr_sha256": "e1d6849f36e0451294beea281f3da27b72cbf4e06bf6116682e074896fc1ec8d",
       "en_sha256": "006392315cf4da8fdfd835c070d843fed902a7a7d1e97bc5129d75229364f2cf",
       "origin": "ai"

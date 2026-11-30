@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=144801].name": {
-      "pl": "Scouring Hunterband [推刷巾]",
+      "pl": "Taśma Zmiatającego Łowcy [推刷巾]",
       "kr_sha256": "7f0596770642839a1dda0715a10b19c16b8421005c28ea93aeb811122417239a",
       "en_sha256": "ef781b4f7d17aa7f325927ebe6bc1174857fba9b35cb67d0d56712b21d5c2340",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=144802].name": {
-      "pl": "Tracking Traces",
+      "pl": "Tropienie Śladów",
       "kr_sha256": "f56e0f4d4ce438c8cd806351960f9ea1c78f9a9e67cbeff2169802ff7e834146",
       "en_sha256": "cb4b48c6c003f2212f56bc83fec09a520dc402bee1fe409594c5f1954ec524d6",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=144803].name": {
-      "pl": "Throwing the Ohra Bond",
+      "pl": "Zarzucenie Więzów Ohra",
       "kr_sha256": "d629db371ee4a6197446173df1b8054153bd3dd2c4d18a91930578fd95055c44",
       "en_sha256": "34c6410bcbdc08a1347479e4a42ca250c425890ddaaac96bedd426d2abc452fb",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=144805].name": {
-      "pl": "Undertake Orders",
+      "pl": "Wykonanie Rozkazów",
       "kr_sha256": "a5ea7670e54e0844b03ecb81c4277a47df416162c3af7a120add75b4f7ae3f15",
       "en_sha256": "923493ee0047ea3096b5d2bddb407a188f4159c42f96d04dda83b6fe3ebf17c0",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=145005].name": {
-      "pl": "Yield My Flesh",
+      "pl": "Poświęcić Ciało",
       "kr_sha256": "d944fcaef320d3d7fe1dff98413f36a7bc465c43fdebcb234ed1718cbbdb2034",
       "en_sha256": "880b673d55bd2fb9e2ee3b4ad59e152f564c0d214c001f360a94871c7cf654b0",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=145201].name": {
-      "pl": "Arranged Information",
+      "pl": "Uporządkowane Informacje",
       "kr_sha256": "76034f65811e46fdb2244ae599aa8b64043c6f2e006719a9d79c2071fec3e0ab",
       "en_sha256": "99b3c2e3ff465cc294473ab611bf9ff81767418e9f80947ce21a1e7a9f840e12",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=145202].name": {
-      "pl": "Firm Nailing",
+      "pl": "Mocne Przybicie",
       "kr_sha256": "7e74170bd171b6f7d63243f5ecc9d9e2d31fac503014fbaa01bf14fea247ad65",
       "en_sha256": "20837d50405c6ddf8dac663c5be81dbeaf8df27cb0858061636b60e97c2d0667",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=145204].name": {
-      "pl": "Undertake Orders",
+      "pl": "Wykonanie Rozkazów",
       "kr_sha256": "a5ea7670e54e0844b03ecb81c4277a47df416162c3af7a120add75b4f7ae3f15",
       "en_sha256": "923493ee0047ea3096b5d2bddb407a188f4159c42f96d04dda83b6fe3ebf17c0",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=146002].name": {
-      "pl": "From Memory to Record",
+      "pl": "Od Wspomnienia do Zapisu",
       "kr_sha256": "a1bb3ed2b9437d6880ae5c09ad8f409bb349fc63c37244a07688c953c149c0d9",
       "en_sha256": "a5c7423bc8976b4704ff5f8085b93dae540b8051d2a62698973dc3b4ce4a3f19",
       "origin": "ai"

@@ -8,7 +8,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Philip ×1 (poz. 65); Salvador ×1 (poz. 82); Yuna ×1 (poz. 75)
 - **Fala 2:** Oscar ×1 (poz. 80); Pameli ×1 (poz. 70); Pamela ×1 (poz. 70); Philip ×1 (poz. 65)
-- **Fala 3:** Volatile Effloresced E.G.O::Waxen Pinion ×1 (poz. 65)
+- **Fala 3:** Niestabilne Rozkwitłe E.G.O::Woskowe Skrzydło ×1 (poz. 65)
 
 #### Philip
 
@@ -490,7 +490,7 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Volatile Effloresced E.G.O::Waxen Pinion
+#### Niestabilne Rozkwitłe E.G.O::Woskowe Skrzydło
 
 *Wystąpienia: ×1 (poz. 65).*
 
@@ -560,7 +560,7 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 
 - **Fala 1:** Philip ×1 (poz. 65); Salvador ×1 (poz. 82); Yuna ×1 (poz. 75)
 - **Fala 2:** Oscar ×1 (poz. 80); Pameli ×1 (poz. 70); Pamela ×1 (poz. 70); Philip ×1 (poz. 65)
-- **Fala 3:** Volatile Effloresced E.G.O::Waxen Pinion ×1 (poz. 65)
+- **Fala 3:** Niestabilne Rozkwitłe E.G.O::Woskowe Skrzydło ×1 (poz. 65)
 
 #### Philip
 
@@ -1042,7 +1042,7 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Volatile Effloresced E.G.O::Waxen Pinion
+#### Niestabilne Rozkwitłe E.G.O::Woskowe Skrzydło
 
 *Wystąpienia: ×1 (poz. 65).*
 
@@ -1112,7 +1112,7 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 
 - **Fala 1:** Philip ×1 (poz. 65); Salvador ×1 (poz. 82); Yuna ×1 (poz. 75)
 - **Fala 2:** Oscar ×1 (poz. 80); Pameli ×1 (poz. 70); Pamela ×1 (poz. 70); Philip ×1 (poz. 65)
-- **Fala 3:** Volatile Effloresced E.G.O::Waxen Pinion ×1 (poz. 65)
+- **Fala 3:** Niestabilne Rozkwitłe E.G.O::Woskowe Skrzydło ×1 (poz. 65)
 
 #### Philip
 
@@ -1594,7 +1594,7 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Volatile Effloresced E.G.O::Waxen Pinion
+#### Niestabilne Rozkwitłe E.G.O::Woskowe Skrzydło
 
 *Wystąpienia: ×1 (poz. 65).*
 
@@ -1664,7 +1664,7 @@ Zadawane obrażenia wrogom z [Podpalenie] +25%
 
 - **Fala 1:** Philip ×1 (poz. 65); Salvador ×1 (poz. 82); Yuna ×1 (poz. 75)
 - **Fala 2:** Oscar ×1 (poz. 80); Pameli ×1 (poz. 70); Pamela ×1 (poz. 70); Philip ×1 (poz. 65)
-- **Fala 3:** Volatile Effloresced E.G.O::Waxen Pinion ×1 (poz. 65)
+- **Fala 3:** Niestabilne Rozkwitłe E.G.O::Woskowe Skrzydło ×1 (poz. 65)
 
 #### Philip
 
@@ -2146,7 +2146,7 @@ Obrażenia Przełamania przeciw wrogom z [Wstrząs] +10%
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Volatile Effloresced E.G.O::Waxen Pinion
+#### Niestabilne Rozkwitłe E.G.O::Woskowe Skrzydło
 
 *Wystąpienia: ×1 (poz. 65).*
 

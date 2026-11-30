@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=9019501].name": {
-      "pl": "Off-mark Curse",
+      "pl": "Chybiona Klątwa",
       "kr_sha256": "8780ff3117622b5301d6a0c7861355786eaf75334005b3bc17c657f4d5e57290",
       "en_sha256": "75874fb13b8ddff2ef4ddb5656c42c82e3a0dcffbaba30450b5546027d5449ed",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=9019502].name": {
-      "pl": "Jar-haunting Curse",
+      "pl": "Klątwa Nawiedzająca Dzban",
       "kr_sha256": "a2c8a1397ba8cde4b0ea4bce202e925af3d6d60aec25e47146c7fcddd1496f70",
       "en_sha256": "8ae5282ca66347bdc9286515cf8fec45f3ecfe40553841fb5e9a0eea2f232411",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=9019601].name": {
-      "pl": "Jar-haunting Curse",
+      "pl": "Klątwa Nawiedzająca Dzban",
       "kr_sha256": "a2c8a1397ba8cde4b0ea4bce202e925af3d6d60aec25e47146c7fcddd1496f70",
       "en_sha256": "8ae5282ca66347bdc9286515cf8fec45f3ecfe40553841fb5e9a0eea2f232411",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=9019701].name": {
-      "pl": "Jar-haunting Curse",
+      "pl": "Klątwa Nawiedzająca Dzban",
       "kr_sha256": "a2c8a1397ba8cde4b0ea4bce202e925af3d6d60aec25e47146c7fcddd1496f70",
       "en_sha256": "8ae5282ca66347bdc9286515cf8fec45f3ecfe40553841fb5e9a0eea2f232411",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=9019801].name": {
-      "pl": "Damage Taken",
+      "pl": "Otrzymane Obrażenia",
       "kr_sha256": "109303fe7c65e4be8b24637abd0516b83ef439645205751ce6d8a3257d5cb4d2",
       "en_sha256": "13dec6f9421af3b766b62d0d9082287be2d5e80c355a662c05943cc5860762df",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=9019802].name": {
-      "pl": "Target - Jia Baoyu",
+      "pl": "Cel - Jia Baoyu",
       "kr_sha256": "4b310eea1d2242942ff7f2285d537c9eabefacb4b18bcdceaa86313a30228b00",
       "en_sha256": "29df820e74850f13769f5f67e8462a18e948afdc1f7a54e9c88d8e30996cc059",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=9019803].name": {
-      "pl": "Focusing on Target",
+      "pl": "Skupienie na Celu",
       "kr_sha256": "9ed741d45ae17ea2dc3c9c02ce402a07c09e01a3da634341f947e2bd0bdae9b4",
       "en_sha256": "05ef8a78c8eadec6d92bf563a5b77232ba8614daa4160aaacc3edf471a55f3ab",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=9020001].name": {
-      "pl": "Mission Progress",
+      "pl": "Postęp Misji",
       "kr_sha256": "295047b47d2abcdf40c645344e26faca08f6c8b1642fcb8d56377d38fdc12ce3",
       "en_sha256": "e1a336bff5f1b4b2dc090c50aa660322509534c544f628b2e1ddba3c5a0eab08",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=9020002].name": {
-      "pl": "Honing in on Target",
+      "pl": "Namierzanie Celu",
       "kr_sha256": "a88254f9aa327bee636e34b4f875cdaee2aac15c7e6604949203a8fd6ef3121b",
       "en_sha256": "4256a01de9faf829db411c9beb43f9249592742c8820444046b9ea6ecd4da8c1",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=9020101].name": {
-      "pl": "Training Dummy",
+      "pl": "Manekin Treningowy",
       "kr_sha256": "ef455efcd1c4d1f60bc758c534e1524fd0fa57d2e83721801457e801bdedf2bf",
       "en_sha256": "f237ac857a841730eb2019f1bf15b6e91f486331c4fa08adab85037fb40d91fd",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=9020102].name": {
-      "pl": "Upgradable Training Dummy",
+      "pl": "Ulepszalny Manekin Treningowy",
       "kr_sha256": "8474922835929cc99cc856f5b2f30d06ccddd17ac47c26dd98dff676ecdd4c6b",
       "en_sha256": "2dcb3226869dcbf1ce8bc9357eff93a2d78271a60caf93a876ddd0587ab302bf",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=9020103].name": {
-      "pl": "Remember the Basics",
+      "pl": "Pamiętaj o Podstawach",
       "kr_sha256": "91eb467b6ecacd8037ce712be2b1d46d4c771a3117695cbdca0f36c0a5e6f9a7",
       "en_sha256": "7404cc833655f9ff419098694d4429b7706c6a1bbf12cd42c6fe89eee2b73b62",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=9020301].name": {
-      "pl": "Easy Money",
+      "pl": "Łatwy Zarobek",
       "kr_sha256": "9ff71076fe1a6de5494e40f21f950b8261a345b636050cd6ab1799524ccc6313",
       "en_sha256": "6ff63189ff3b81deb1e204bf9167a928ce524073016db302d061324bc987fa2b",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=9102101].name": {
-      "pl": "Damage Taken",
+      "pl": "Otrzymane Obrażenia",
       "kr_sha256": "109303fe7c65e4be8b24637abd0516b83ef439645205751ce6d8a3257d5cb4d2",
       "en_sha256": "13dec6f9421af3b766b62d0d9082287be2d5e80c355a662c05943cc5860762df",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=9102102].name": {
-      "pl": "Plastered Training",
+      "pl": "Trening po Pijaku",
       "kr_sha256": "1c93b8808d50e4c50770df89e45941b31c021f9e38e8d4511b2a56b4edbb6aa2",
       "en_sha256": "c64ae213773be627cb56febc3301677327527628822fdd4409c3bb77f0a451a2",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=9102103].name": {
-      "pl": "Well, well... Hic. This won't do",
+      "pl": "No, no… Hik. Tak nie może być",
       "kr_sha256": "4c1ae4fdaca21e51c6613417f54890ca728b8cca824823f5f379ca1e360eeaa3",
       "en_sha256": "7fa36dafbcbd1fe778ef64895b05b6fb08e0300cd0f51ccd17d1f6424a6f252d",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=9102104].name": {
-      "pl": "Clear Target",
+      "pl": "Wyraźny Cel",
       "kr_sha256": "6ec37877a175eb1f7d86ee7c0887b41c5f53a472a33c1768a29535db29166a46",
       "en_sha256": "394573f2e4dde64bf3640d7cb1c5878f4c7dac21e603dd285742c92c82a6467b",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=9102201].name": {
-      "pl": "Off-mark Curse",
+      "pl": "Chybiona Klątwa",
       "kr_sha256": "8780ff3117622b5301d6a0c7861355786eaf75334005b3bc17c657f4d5e57290",
       "en_sha256": "75874fb13b8ddff2ef4ddb5656c42c82e3a0dcffbaba30450b5546027d5449ed",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=9102202].name": {
-      "pl": "Cursed Spirit Jar",
+      "pl": "Dzban Przeklętego Ducha",
       "kr_sha256": "1752c02ef90e31779a870d622b56d6b6998385a318c8ed028d17f5a847d34a06",
       "en_sha256": "10ab0c1c05eca28fcce2db7daebd43858ac15c451ed18df41a3f797b03cf4cf7",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=9102203].name": {
-      "pl": "Jar-haunting Curse",
+      "pl": "Klątwa Nawiedzająca Dzban",
       "kr_sha256": "a2c8a1397ba8cde4b0ea4bce202e925af3d6d60aec25e47146c7fcddd1496f70",
       "en_sha256": "8ae5282ca66347bdc9286515cf8fec45f3ecfe40553841fb5e9a0eea2f232411",
       "origin": "ai"

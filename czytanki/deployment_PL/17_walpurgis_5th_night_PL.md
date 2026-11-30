@@ -56,11 +56,11 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Puffy Brume** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Internal Combustion Engine** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Meat Gear** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Thought Gear** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
-- **Internal Combustion Engine Malfunction** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
+- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
+- **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
 #### Nimble Gear Worshipper
 
@@ -110,11 +110,11 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Puffy Brume** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Internal Combustion Engine** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Meat Gear** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Thought Gear** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
-- **Internal Combustion Engine Malfunction** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
+- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
+- **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
 #### Aggressive Gear Fanatic
 
@@ -170,11 +170,11 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Puffy Brume** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Internal Combustion Engine** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Meat Gear** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Thought Gear: Risk** — przy użyciu Umiejętności obronnej: Moc Bazowa Umiejętności obronnej +1
-- **Thought Gear: Delay** — jeżeli ta jednostka żyje, na koniec tury nie generowani są wrogowie.
+- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Tryb Myśli: Ryzyko** — przy użyciu Umiejętności obronnej: Moc Bazowa Umiejętności obronnej +1
+- **Tryb Myśli: Opóźnienie** — jeżeli ta jednostka żyje, na koniec tury nie generowani są wrogowie.
 
 ### Etap 5-63
 
@@ -228,11 +228,11 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Puffy Brume** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Internal Combustion Engine** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Meat Gear** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Thought Gear** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
-- **Internal Combustion Engine Malfunction** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
+- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
+- **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
 #### Nimble Gear Worshipper
 
@@ -282,11 +282,11 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Puffy Brume** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Internal Combustion Engine** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Meat Gear** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Thought Gear** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
-- **Internal Combustion Engine Malfunction** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
+- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
+- **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
 #### Aggressive Gear Fanatic
 
@@ -342,11 +342,11 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Puffy Brume** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Internal Combustion Engine** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Meat Gear** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Thought Gear: Risk** — przy użyciu Umiejętności obronnej: Moc Bazowa Umiejętności obronnej +1
-- **Thought Gear: Delay** — jeżeli ta jednostka żyje, na koniec tury nie generowani są wrogowie.
+- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Tryb Myśli: Ryzyko** — przy użyciu Umiejętności obronnej: Moc Bazowa Umiejętności obronnej +1
+- **Tryb Myśli: Opóźnienie** — jeżeli ta jednostka żyje, na koniec tury nie generowani są wrogowie.
 
 ### Etap 5-64
 
@@ -400,11 +400,11 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Puffy Brume** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Internal Combustion Engine** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Meat Gear** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Thought Gear** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
-- **Internal Combustion Engine Malfunction** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
+- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
+- **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
 #### Nimble Gear Worshipper
 
@@ -454,11 +454,11 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Puffy Brume** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Internal Combustion Engine** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Meat Gear** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Thought Gear** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
-- **Internal Combustion Engine Malfunction** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
+- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
+- **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
 #### Aggressive Gear Fanatic
 
@@ -514,11 +514,11 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Puffy Brume** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Internal Combustion Engine** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Meat Gear** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Thought Gear: Risk** — przy użyciu Umiejętności obronnej: Moc Bazowa Umiejętności obronnej +1
-- **Thought Gear: Delay** — jeżeli ta jednostka żyje, na koniec tury nie generowani są wrogowie.
+- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Tryb Myśli: Ryzyko** — przy użyciu Umiejętności obronnej: Moc Bazowa Umiejętności obronnej +1
+- **Tryb Myśli: Opóźnienie** — jeżeli ta jednostka żyje, na koniec tury nie generowani są wrogowie.
 
 ### Etap 5-65
 
@@ -572,11 +572,11 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Puffy Brume** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Internal Combustion Engine** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Meat Gear** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Thought Gear** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
-- **Internal Combustion Engine Malfunction** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
+- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
+- **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
 #### Nimble Gear Worshipper
 
@@ -626,11 +626,11 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Puffy Brume** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Internal Combustion Engine** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Meat Gear** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Thought Gear** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
-- **Internal Combustion Engine Malfunction** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
+- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
+- **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
 #### Aggressive Gear Fanatic
 
@@ -686,11 +686,11 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Puffy Brume** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Internal Combustion Engine** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Meat Gear** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Thought Gear: Risk** — przy użyciu Umiejętności obronnej: Moc Bazowa Umiejętności obronnej +1
-- **Thought Gear: Delay** — jeżeli ta jednostka żyje, na koniec tury nie generowani są wrogowie.
+- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Tryb Myśli: Ryzyko** — przy użyciu Umiejętności obronnej: Moc Bazowa Umiejętności obronnej +1
+- **Tryb Myśli: Opóźnienie** — jeżeli ta jednostka żyje, na koniec tury nie generowani są wrogowie.
 
 ## Pula Część `wp5` — jednostki bez przypisanego etapu
 
@@ -742,11 +742,11 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Puffy Brume** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Internal Combustion Engine** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Meat Gear** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Thought Gear** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
-- **Internal Combustion Engine Malfunction** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
+- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
+- **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
 #### Nimble Gear Worshipper
 
@@ -796,11 +796,11 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Puffy Brume** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Internal Combustion Engine** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Meat Gear** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Thought Gear** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
-- **Internal Combustion Engine Malfunction** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
+- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
+- **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
 #### Aggressive Gear Fanatic
 
@@ -856,7 +856,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Puffy Brume** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Internal Combustion Engine** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Meat Gear** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Thought Gear: Risk** — przy użyciu Umiejętności obronnej: Moc Bazowa Umiejętności obronnej +1
+- **Kłębiąca się Mgiełka** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
+- **Silnik Spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
+- **Mięsny Tryb** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
+- **Tryb Myśli: Ryzyko** — przy użyciu Umiejętności obronnej: Moc Bazowa Umiejętności obronnej +1

@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=955002].name": {
-      "pl": "Superposed Afterimage",
+      "pl": "Nałożony Powidok",
       "kr_sha256": "4b8f6a1c05ec6bd18c3613363f0369aab14d9418b7004fa3550401774134d9f0",
       "en_sha256": "8600f431bb39c872b0c9f6e264da90cfb121c68a800b316ee24003c6fec0389e",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=955101].name": {
-      "pl": "Rien, The Index Nursefather",
+      "pl": "Rien, Ojciec Zastępczy Wskaziciela",
       "kr_sha256": "b644d0cbb6f8f8ee404b34815d478e9c0a25e94293b79409bb2deb238696d9ca",
       "en_sha256": "155c82aff6e074ab38ce23b4150f77ced3e6ca9ad7d3f6833e9bce8bb6361498",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=955102].name": {
-      "pl": "Oracle Device [Caduceus]",
+      "pl": "Terminal Wyroczni [Kaduceusz]",
       "kr_sha256": "de1fcf45ed5249782658b0ad3f5d7c8dd1eedd14afdfd9229167660f5dc1cefc",
       "en_sha256": "13bc6847a3249489b81dbd93047ce7e2df361651d075dc6907e7d57bdabf8903",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=955103].name": {
-      "pl": "Will of the Prescript",
+      "pl": "Wola Nakazu",
       "kr_sha256": "2772e5e7cbf4ee6e6747944190daf44aa09359a070c901d502d6d5212b3b5e5a",
       "en_sha256": "ad0cc32ff55317bd14b8197758b565a04a576c7f633e4a969bb8a8c633a3a8e7",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=955104].name": {
-      "pl": "Undertake Prescript",
+      "pl": "Wykonanie Nakazu",
       "kr_sha256": "1ffd6ae09a78acfdc55ec11bdaad2f406c96399e90ff1cc4c8d59ea0c0eab2ca",
       "en_sha256": "60dd326db9fa452a5450e4c34c2fea9c3ca09a1d7a1a6faae7263e4d23114eb4",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=955105].name": {
-      "pl": "Unlock",
+      "pl": "Odblokowanie",
       "kr_sha256": "5da49a05ace1b6f5073832cae6c4e59653a8faa7645f62487bfa318b058e4794",
       "en_sha256": "4ac709aa58bcfe5dca223072cd22986a2ad4e15f577c344466851b65322e416c",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=955201].name": {
-      "pl": "Rien, the Father [Imitation]",
+      "pl": "Rien, Ojciec [Imitacja]",
       "kr_sha256": "58c133468a1cfc56fe2453a711433b24821ac066bbbf9eda40df6b328b526643",
       "en_sha256": "0b9efc5d331d2a87c56bb22961296ac9011af7159fa16950cccea5076aedfcfd",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=955202].name": {
-      "pl": "Oracle Device [Caduceus] - Full Unlock",
+      "pl": "Terminal Wyroczni [Kaduceusz] - Pełne Odblokowanie",
       "kr_sha256": "c69092d840ee66e80d871e9fbb9e9c52bd56055b3949b06f404c07b39bf1f3fb",
       "en_sha256": "058703ce078dc9d88f511dc9934c089a51f303b3720244031d163cd210d5bf5e",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=955203].name": {
-      "pl": "Will of the Prescript",
+      "pl": "Wola Nakazu",
       "kr_sha256": "2772e5e7cbf4ee6e6747944190daf44aa09359a070c901d502d6d5212b3b5e5a",
       "en_sha256": "ad0cc32ff55317bd14b8197758b565a04a576c7f633e4a969bb8a8c633a3a8e7",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=955204].name": {
-      "pl": "Undertake Prescript",
+      "pl": "Wykonanie Nakazu",
       "kr_sha256": "1ffd6ae09a78acfdc55ec11bdaad2f406c96399e90ff1cc4c8d59ea0c0eab2ca",
       "en_sha256": "60dd326db9fa452a5450e4c34c2fea9c3ca09a1d7a1a6faae7263e4d23114eb4",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=955401].name": {
-      "pl": "All of My Corpus has been Given to Tibia",
+      "pl": "Całe Moje Ciało Oddałem Tibii",
       "kr_sha256": "f906850f61410194e3c7666bd94b55131e6731ab20c101e63cf68c17159b93fa",
       "en_sha256": "07e0b3e276e8fdcf298520d20d98f9371597be78d5caac5711a70aa6e871d54f",
       "origin": "ai"
@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[id=955601].name": {
-      "pl": "Let's Play Tag! Here I Go!",
+      "pl": "Bawmy się w Berka! Gonię!",
       "kr_sha256": "87cd233f98e7b511415a5e9f6da55558251c215ac58c94696af908e6bdc6baa2",
       "en_sha256": "5b25b5f01f8c864b00345f707a42506f73a0e26c6f4449070794a0e4cd71c8c6",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "origin": "ai"
     },
     "dataList[id=955602].name": {
-      "pl": "Will You Play? Will You Play? Will You Play?",
+      "pl": "Pobawisz się? Pobawisz się? Pobawisz się?",
       "kr_sha256": "13b656e4bff6fe3bfe6a0de3d7c29c89610dfea5c736a818843619691a2e7d01",
       "en_sha256": "c58c8f65c984be5918329a17a8e3153cb147ad9368c64e2416603583e295a42f",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=955603].name": {
-      "pl": "No More Playtime",
+      "pl": "Koniec Zabawy",
       "kr_sha256": "e306d130bcd815e3136ec140860fda67cc31126a5b0ed1345e7dc5219d034133",
       "en_sha256": "c93d42074a5b06f09263f36f171c5c919af1b9e713cf1476c65a61ae96acd09b",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=955604].name": {
-      "pl": "Attachment Plushie",
+      "pl": "Ukochany Pluszak",
       "kr_sha256": "bfff809f712add0261ac3f8133ba8717c9f4d57878967e91c4efe7c665a2d084",
       "en_sha256": "77ab7ae21fa13d42225e440fe3f8d7e8733f5ce9514ef5c639021686d35ad500",
       "origin": "ai"
@@ -421,7 +421,7 @@
       "origin": "ai"
     },
     "dataList[id=956301].name": {
-      "pl": "Quickening of the Unborn",
+      "pl": "Pierwsze Ruchy Nienarodzonego",
       "kr_sha256": "128b28d51dac10b5d5e47ef9387c9c15b27f61c700fa58b4d3852090e5ccc355",
       "en_sha256": "a8fde7ab678eb89a3d84c734f171963bc8039108b9f5276a62ce63daff8a0b7f",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=956401].name": {
-      "pl": "Eclosion - Life That Was",
+      "pl": "Wyklucie - Życie Minione",
       "kr_sha256": "57d6d7b083952f6220d6a4370d2133f9f9c8efcc1b288aa5972c79e06e38f2a3",
       "en_sha256": "76da34961470a9b7b10f05641733717e0d50b78c6375fd3ded275f6d82cfc951",
       "origin": "ai"
@@ -445,7 +445,7 @@
       "origin": "ai"
     },
     "dataList[id=956402].name": {
-      "pl": "Time of Forging",
+      "pl": "Czas Kucia",
       "kr_sha256": "3363a8c6078e4796479c94c9faf6201597f672d25ad8380d1db58d98b564ca93",
       "en_sha256": "52a2528c22d224baebda9ce515eccf521b150eb17e05deaa01bede8e7fcdb5db",
       "origin": "ai"
@@ -457,7 +457,7 @@
       "origin": "ai"
     },
     "dataList[id=956501].name": {
-      "pl": "Eclosion - Life That Is",
+      "pl": "Wyklucie - Życie Obecne",
       "kr_sha256": "ff854a5021d2a094f1d7e0da5cb22b296b896ab3ec3c9eb18c495d3450e16f0b",
       "en_sha256": "14d1d9c55a5e52892bca5e108ec8f60d0e0a211c31abf4f816c17798fbc7b3f1",
       "origin": "ai"
@@ -469,7 +469,7 @@
       "origin": "ai"
     },
     "dataList[id=956502].name": {
-      "pl": "Kṣaṇa of Circumvolution",
+      "pl": "Kṣaṇa Obrotu",
       "kr_sha256": "e6d3cd2f31248792074e610a990d6839764ea26b25e21a8fc2cc66e0b04a8430",
       "en_sha256": "0561be397d7f3e42100719c720e8a8c6c6a7a18598257b10297bd35d465f0b12",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[id=956601].name": {
-      "pl": "Eclosion - Life That Will Be",
+      "pl": "Wyklucie - Życie Przyszłe",
       "kr_sha256": "282c9fed6d0262378465cff5aabc64b09e3f3ec0ac66aaf9009eeb3516466166",
       "en_sha256": "041414f24808767936bb2964e8d42403b902873b3cf5010223a541a49818a455",
       "origin": "ai"
@@ -493,7 +493,7 @@
       "origin": "ai"
     },
     "dataList[id=956602].name": {
-      "pl": "Erosion of Kalpas",
+      "pl": "Erozja Kalp",
       "kr_sha256": "e86b86186d5ac4897e08ee0f9afd9ff80db8b99efd1fa0bbbce2f54269c5d1b2",
       "en_sha256": "b53991d673241b0a7de692aaef8ae8e1c3cf6b5edb0068b244bf412fe81904e2",
       "origin": "ai"
@@ -505,7 +505,7 @@
       "origin": "ai"
     },
     "dataList[id=9567010].name": {
-      "pl": "Past [過去]",
+      "pl": "Przeszłość [過去]",
       "kr_sha256": "62ac79ad3220aaaec1af3d0faa56c957779c9720eefe546d890769be8967fdaa",
       "en_sha256": "9ade8c86d8b7cbf75091e96c3f7733bb6e2c60a9329cbb8f0f69b6ded1a58f04",
       "origin": "ai"
@@ -517,7 +517,7 @@
       "origin": "ai"
     },
     "dataList[id=9567011].name": {
-      "pl": "Past [過去]",
+      "pl": "Przeszłość [過去]",
       "kr_sha256": "62ac79ad3220aaaec1af3d0faa56c957779c9720eefe546d890769be8967fdaa",
       "en_sha256": "9ade8c86d8b7cbf75091e96c3f7733bb6e2c60a9329cbb8f0f69b6ded1a58f04",
       "origin": "ai"
@@ -529,7 +529,7 @@
       "origin": "ai"
     },
     "dataList[id=9567012].name": {
-      "pl": "Past [過去]",
+      "pl": "Przeszłość [過去]",
       "kr_sha256": "62ac79ad3220aaaec1af3d0faa56c957779c9720eefe546d890769be8967fdaa",
       "en_sha256": "9ade8c86d8b7cbf75091e96c3f7733bb6e2c60a9329cbb8f0f69b6ded1a58f04",
       "origin": "ai"
@@ -541,7 +541,7 @@
       "origin": "ai"
     },
     "dataList[id=9567013].name": {
-      "pl": "Past [過去]",
+      "pl": "Przeszłość [過去]",
       "kr_sha256": "62ac79ad3220aaaec1af3d0faa56c957779c9720eefe546d890769be8967fdaa",
       "en_sha256": "9ade8c86d8b7cbf75091e96c3f7733bb6e2c60a9329cbb8f0f69b6ded1a58f04",
       "origin": "ai"
@@ -553,7 +553,7 @@
       "origin": "ai"
     },
     "dataList[id=9567020].name": {
-      "pl": "Present [現在]",
+      "pl": "Teraźniejszość [現在]",
       "kr_sha256": "9a5e85accbc9d5735dafb1ecea8f360ffce86cbaa2f026f884fb0774817d84fd",
       "en_sha256": "6c050f05884257fd5806b1ffbe382a16037e1ade6e635b309fee8a245d61713e",
       "origin": "ai"
@@ -565,7 +565,7 @@
       "origin": "ai"
     },
     "dataList[id=9567021].name": {
-      "pl": "Present [現在]",
+      "pl": "Teraźniejszość [現在]",
       "kr_sha256": "9a5e85accbc9d5735dafb1ecea8f360ffce86cbaa2f026f884fb0774817d84fd",
       "en_sha256": "6c050f05884257fd5806b1ffbe382a16037e1ade6e635b309fee8a245d61713e",
       "origin": "ai"
@@ -577,7 +577,7 @@
       "origin": "ai"
     },
     "dataList[id=9567022].name": {
-      "pl": "Present [現在]",
+      "pl": "Teraźniejszość [現在]",
       "kr_sha256": "9a5e85accbc9d5735dafb1ecea8f360ffce86cbaa2f026f884fb0774817d84fd",
       "en_sha256": "6c050f05884257fd5806b1ffbe382a16037e1ade6e635b309fee8a245d61713e",
       "origin": "ai"
@@ -589,7 +589,7 @@
       "origin": "ai"
     },
     "dataList[id=9567023].name": {
-      "pl": "Present [現在]",
+      "pl": "Teraźniejszość [現在]",
       "kr_sha256": "9a5e85accbc9d5735dafb1ecea8f360ffce86cbaa2f026f884fb0774817d84fd",
       "en_sha256": "6c050f05884257fd5806b1ffbe382a16037e1ade6e635b309fee8a245d61713e",
       "origin": "ai"
@@ -601,7 +601,7 @@
       "origin": "ai"
     },
     "dataList[id=9567030].name": {
-      "pl": "Future [未來]",
+      "pl": "Przyszłość [未來]",
       "kr_sha256": "11b30a91cb4590c06e199d8f9a9eb8fd690ceaf2427cb66519560b3ec98cba47",
       "en_sha256": "fa71a7c42fc03a65a8ff0eebcca255d9c2e5796130fb6f8b6f80eec04f8dc5bb",
       "origin": "ai"
@@ -613,7 +613,7 @@
       "origin": "ai"
     },
     "dataList[id=9567031].name": {
-      "pl": "Future [未來]",
+      "pl": "Przyszłość [未來]",
       "kr_sha256": "11b30a91cb4590c06e199d8f9a9eb8fd690ceaf2427cb66519560b3ec98cba47",
       "en_sha256": "fa71a7c42fc03a65a8ff0eebcca255d9c2e5796130fb6f8b6f80eec04f8dc5bb",
       "origin": "ai"
@@ -625,7 +625,7 @@
       "origin": "ai"
     },
     "dataList[id=9567032].name": {
-      "pl": "Future [未來]",
+      "pl": "Przyszłość [未來]",
       "kr_sha256": "11b30a91cb4590c06e199d8f9a9eb8fd690ceaf2427cb66519560b3ec98cba47",
       "en_sha256": "fa71a7c42fc03a65a8ff0eebcca255d9c2e5796130fb6f8b6f80eec04f8dc5bb",
       "origin": "ai"
@@ -637,7 +637,7 @@
       "origin": "ai"
     },
     "dataList[id=9567033].name": {
-      "pl": "Future [未來]",
+      "pl": "Przyszłość [未來]",
       "kr_sha256": "11b30a91cb4590c06e199d8f9a9eb8fd690ceaf2427cb66519560b3ec98cba47",
       "en_sha256": "fa71a7c42fc03a65a8ff0eebcca255d9c2e5796130fb6f8b6f80eec04f8dc5bb",
       "origin": "ai"
@@ -649,7 +649,7 @@
       "origin": "ai"
     },
     "dataList[id=956704].name": {
-      "pl": "Causality that Threads the Past, the Present, and the Future [三世因果]",
+      "pl": "Przyczynowość Łącząca Przeszłość, Teraźniejszość i Przyszłość [三世因果]",
       "kr_sha256": "3768167e3ff2b8e31804320359721d1762d22ae48eb20fcc1e750fc475b1be46",
       "en_sha256": "6170bd6426e4b3dd1befc5e68adeec22fdd8287165b4982d20864d65d7f55d8e",
       "origin": "ai"
@@ -661,7 +661,7 @@
       "origin": "ai"
     },
     "dataList[id=956705].name": {
-      "pl": "Moment of Entangled Lives",
+      "pl": "Chwila Splecionych Żywotów",
       "kr_sha256": "05898259217c216cf86420d8b6919c36d7b63de044ab23cc5910523630745e2c",
       "en_sha256": "a79a4ee57147999ccfeb9023aeb7c3fa7c9aa2a1c88e88e6720def752737d8f0",
       "origin": "ai"
@@ -673,7 +673,7 @@
       "origin": "ai"
     },
     "dataList[id=956801].name": {
-      "pl": "Life Hanging on a Wedge [一櫼之命]",
+      "pl": "Życie Zawieszone na Klinie [一櫼之命]",
       "kr_sha256": "198d90f093df10f76f11989773cd6585ed846fe92516019b1b2036d18c1a63d1",
       "en_sha256": "9bc3bb066a179e45e458c7086b8d3620ff9ad6b37b0a342f579baed67760a847",
       "origin": "ai"
@@ -685,7 +685,7 @@
       "origin": "ai"
     },
     "dataList[id=956802].name": {
-      "pl": "Thundering Wrath [震怒]",
+      "pl": "Grzmiący Gniew [震怒]",
       "kr_sha256": "f5039c89cec21930d600e1c966e1a0b408a79bb45ed4120e04e6e644038d09db",
       "en_sha256": "4ac28d9fd1ce5287af695b991382337a6b72316cef39f4c6476240d3cafd5aa9",
       "origin": "ai"
@@ -697,7 +697,7 @@
       "origin": "ai"
     },
     "dataList[id=956804].name": {
-      "pl": "Dragon's Scale",
+      "pl": "Smocza Łuska",
       "kr_sha256": "e909e0eac9d2196a18bcc827dcbb32a887d752f65cd555995fee2a6a000548ba",
       "en_sha256": "e87cb140325578cb268d1ecc21062eef448ea4542283c22c71c87a19b874494b",
       "origin": "ai"
@@ -709,7 +709,7 @@
       "origin": "ai"
     },
     "dataList[id=956805].name": {
-      "pl": "The Unreachable Heavens",
+      "pl": "Nieosiągalne Niebiosa",
       "kr_sha256": "ced7964b2a070b6145737b829158564e8080113c88844f0e7560596eee7d17ad",
       "en_sha256": "ba1e86f8eb439bb42166dfc94338ed3b0e0a76b5db301a75dfc28e50b0b30a03",
       "origin": "ai"
@@ -721,7 +721,7 @@
       "origin": "ai"
     },
     "dataList[id=956901].name": {
-      "pl": "Tarnished Body",
+      "pl": "Splamione Ciało",
       "kr_sha256": "b68834a0b4f169d97c8d52810fd9a49131da76112a1368c53a476cf5045f2267",
       "en_sha256": "7a9e37efdaa5eee43189986bd8223daf79ce1f4a51749c915ff8ffacdd4090b8",
       "origin": "ai"
@@ -733,7 +733,7 @@
       "origin": "ai"
     },
     "dataList[id=956902].name": {
-      "pl": "Life Hanging on a Wedge [一櫼之命]",
+      "pl": "Życie Zawieszone na Klinie [一櫼之命]",
       "kr_sha256": "198d90f093df10f76f11989773cd6585ed846fe92516019b1b2036d18c1a63d1",
       "en_sha256": "9bc3bb066a179e45e458c7086b8d3620ff9ad6b37b0a342f579baed67760a847",
       "origin": "ai"
@@ -745,7 +745,7 @@
       "origin": "ai"
     },
     "dataList[id=956903].name": {
-      "pl": "Broken Scale",
+      "pl": "Złamana Łuska",
       "kr_sha256": "48aebf1a0edaac619cbcccc3ebdf5d2958b99a61d1f28bacf6f42ea60b7e0dcf",
       "en_sha256": "9b6b003c9d0d2084c7a9860c4003be1f7ad4748d36bf5688bcc7f0584e9e04f1",
       "origin": "ai"
@@ -757,7 +757,7 @@
       "origin": "ai"
     },
     "dataList[id=956904].name": {
-      "pl": "Broken Skull",
+      "pl": "Strzaskana Czaszka",
       "kr_sha256": "fde16c1961f99980cd3a53e45062d39e8b433d4d446310fd0a82826af7462d32",
       "en_sha256": "41f0ff775425386a6e4f5950432c32d559dd021c94a050e78a44ef0959aa79dd",
       "origin": "ai"
@@ -769,7 +769,7 @@
       "origin": "ai"
     },
     "dataList[id=956907].name": {
-      "pl": "Erumpent Flower-burying Efflorescence [梅花滿開]",
+      "pl": "Wybuchowy Rozkwit Grzebiących Kwiatów Śliwy [梅花滿開]",
       "kr_sha256": "8b4c8cec6b3956e70667926b6360407044c1b74c7e753ac845bb5fefd2be529d",
       "en_sha256": "e0cde0df06e9652c1fd49c334249be0529d29d5c2b90a9753290a634c448c326",
       "origin": "ai"
@@ -781,7 +781,7 @@
       "origin": "ai"
     },
     "dataList[id=956908].name": {
-      "pl": "Thundering Wrath [震怒]",
+      "pl": "Grzmiący Gniew [震怒]",
       "kr_sha256": "f5039c89cec21930d600e1c966e1a0b408a79bb45ed4120e04e6e644038d09db",
       "en_sha256": "4ac28d9fd1ce5287af695b991382337a6b72316cef39f4c6476240d3cafd5aa9",
       "origin": "ai"
@@ -793,7 +793,7 @@
       "origin": "ai"
     },
     "dataList[id=957001].name": {
-      "pl": "Dragon's Vein [龍脈]",
+      "pl": "Smocza Żyła [龍脈]",
       "kr_sha256": "7d66a0ed7f29f9ebdc21f1bd2d26da9179482aeb1b4b56cab4a650a832193e5d",
       "en_sha256": "b61fa89633293f96d378ae704c8408dcb903d1a20ea240747ebea06b0e19de49",
       "origin": "ai"
@@ -805,7 +805,7 @@
       "origin": "ai"
     },
     "dataList[id=957002].name": {
-      "pl": "The Dragon's Bleeding Vein",
+      "pl": "Krwawiąca Smocza Żyła",
       "kr_sha256": "9bd91ab14dae2695bab7dc12d6091b822ea5e23197d183a4c6a2815f58024106",
       "en_sha256": "8d446c7d7ef2da4c95f587f84e76754183b34b3493277875ee931ad0963ab20f",
       "origin": "ai"
@@ -817,7 +817,7 @@
       "origin": "ai"
     },
     "dataList[id=957003].name": {
-      "pl": "One Last Radiance [回光返照]",
+      "pl": "Ostatni Blask [回光返照]",
       "kr_sha256": "cd1b7bfb0a088d81f79ebc1674f5e8127fc731bc9f11be0b8a8e228a91b4b618",
       "en_sha256": "d0e8f74d387731f1b417030a2d4cadf1eee8f8b4c5deb16c9354886c02cc7757",
       "origin": "ai"
@@ -829,13 +829,13 @@
       "origin": "ai"
     },
     "dataList[id=957004].name": {
-      "pl": "Lofty Energy",
+      "pl": "Wzniosła Energia",
       "kr_sha256": "f78afef270f1856f8d8f324c1f2686de4c5516fa8f3c6196d828f93c3a3b4a95",
       "en_sha256": "00affa6d1bd117b88685e35b901bdd07b81035fc5a1c1f10b3861eac1d527581",
       "origin": "ai"
     },
     "dataList[id=957006].desc": {
-      "pl": "Cannot Retreat",
+      "pl": "Nie Można się Wycofać",
       "kr_sha256": "656c9057b2bb8905af8a46e0e13b0c1cc6b05a56106c92501e9df4a9365e279f",
       "en_sha256": "3b84215656f8b15aa293082eb5be7dbcdc72a37abd56f4a28438346bc0b50b49",
       "origin": "ai"
@@ -853,7 +853,7 @@
       "origin": "ai"
     },
     "dataList[id=957101].name": {
-      "pl": "Return to Origin [物歸原主]",
+      "pl": "Powrót do Źródła [物歸原主]",
       "kr_sha256": "c466e989322179b84eebf6411decfba7baefeb4b83aa42b035f4eac05bec4b77",
       "en_sha256": "1097eae5c5b4756308336f11c8cbd42c35ed10562e0dfaeab5c601761fbb7d93",
       "origin": "ai"
@@ -865,7 +865,7 @@
       "origin": "ai"
     },
     "dataList[id=957201].name": {
-      "pl": "The Past - Segmentation [分節]",
+      "pl": "Przeszłość - Segmentacja [分節]",
       "kr_sha256": "9a279666c031bb2a612fc916b95312a4a66ebf46e337c52f1f85303d241bfdd1",
       "en_sha256": "02311cec3cb6750eefe88acdac577f86d24f2472e9ccd9b00198cccca03c4435",
       "origin": "ai"
@@ -877,7 +877,7 @@
       "origin": "ai"
     },
     "dataList[id=957202].name": {
-      "pl": "The Past - Origination [緣起]",
+      "pl": "Przeszłość - Współzależne Powstawanie [緣起]",
       "kr_sha256": "59ff21bc8a48bb98b1d9fe0e237fa42b1bba26d51f3200e490703a3b7e22cb34",
       "en_sha256": "2d3defbe13923e4be39c39b9b1f253738fa0fefe51be2afc48bd1f060f043b52",
       "origin": "ai"
@@ -889,7 +889,7 @@
       "origin": "ai"
     },
     "dataList[id=957301].name": {
-      "pl": "The Present - Segmentation [分節]",
+      "pl": "Teraźniejszość - Segmentacja [分節]",
       "kr_sha256": "b293c39e7b7dc75bfed544a2a4e1eeb43fc648dfb343926db44ab9b2b1f6353e",
       "en_sha256": "6bf51f1f3a7b67d0b21547a25724cc88a576c2e042e626c62bbf09c5945f8415",
       "origin": "ai"
@@ -901,7 +901,7 @@
       "origin": "ai"
     },
     "dataList[id=957302].name": {
-      "pl": "The Present - Origination [緣起]",
+      "pl": "Teraźniejszość - Współzależne Powstawanie [緣起]",
       "kr_sha256": "d1d866cb31e007d2bee27ee4b78df0ca8eb844e5d0513ddcdc89dfedfbf2e8ef",
       "en_sha256": "011d79332fc090f7a362dec17ab7c09bd5d6d6af8b293feab6cbc16d86cf765a",
       "origin": "ai"
@@ -913,7 +913,7 @@
       "origin": "ai"
     },
     "dataList[id=957401].name": {
-      "pl": "The Future - Segmentation [分節]",
+      "pl": "Przyszłość - Segmentacja [分節]",
       "kr_sha256": "7f219fda939c79ce3e1a84eb7caf48cdd471cef4554b92085d7f08bce27c4664",
       "en_sha256": "61aed7683812a096b8a0c621ed2d5f273d98ff3d63382627e89e07ccbe9b78ca",
       "origin": "ai"
@@ -925,7 +925,7 @@
       "origin": "ai"
     },
     "dataList[id=957402].name": {
-      "pl": "The Future - Origination [緣起]",
+      "pl": "Przyszłość - Współzależne Powstawanie [緣起]",
       "kr_sha256": "4ce82e5ad13933cf1e7c80eea5509fa7f901124ba2ec868f5c006a71c42b2d12",
       "en_sha256": "b0dcbec1e061a09345ae6c60d4c3b38fac3bcc6b537377425fae5cf819ca407a",
       "origin": "ai"

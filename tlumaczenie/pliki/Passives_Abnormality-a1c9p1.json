@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=130602].name": {
-      "pl": "Palermitan Style",
+      "pl": "Szkoła Palermo",
       "kr_sha256": "3c0c083bb133590d191baae8fd1f2a68a4767817266d5b747dfd99cd05f00e35",
       "en_sha256": "adf38b56b9073716297907c3a7996b0a04110a8e6ca3e5f462f9bb4410abe7e6",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=130603].name": {
-      "pl": "Palermitan Rapier / The Cleaving Blade",
+      "pl": "Rapier Palermitański / Rozszczepiające Ostrze",
       "kr_sha256": "95bcd8dd041d5d23c3c57d04ffb25e3a1e7e278e159578f7cd6e93fa01495e0c",
       "en_sha256": "e22e0ccce764200588a8538bab2aa37dce0e300588905b0536807cbc5b6a482d",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=130604].name": {
-      "pl": "Hunter's Mark",
+      "pl": "Znak Łowcy",
       "kr_sha256": "d841bcceb7a98b800bba975002936a2b54faf73127be00493ab78850c74c4138",
       "en_sha256": "d3c050dcd5d3e90df06f42c2772e45b8e67b807196af064a26fcc5ce7007b678",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=130605].name": {
-      "pl": "A Textbook with a Singular Purpose",
+      "pl": "Podręcznik o Jedynym Celu",
       "kr_sha256": "721487b690147cd1122b131ad7ca9782cb4a180dc571c9ce0be3ce8dc433361c",
       "en_sha256": "b978969095c7321ef77372592a12f49820b1549fbb303f60e1e4a30b8165646b",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=130701].name": {
-      "pl": "Searching Arm - Partial Deterrence Release",
+      "pl": "Szukające Ramię - Częściowe Zwolnienie Tłumienia",
       "kr_sha256": "5965e71dc132f63aa675a6aedb096a6d8de4e5894016e5f226bc916c352309a8",
       "en_sha256": "b15bc01c2cd985b91764290d49f217d7fa267a0257a42dfeb77dcfed847d94ce",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=130702].name": {
-      "pl": "Ebony Queen - Partial Deterrence Release",
+      "pl": "Hebanowa Królowa - Częściowe Zwolnienie Tłumienia",
       "kr_sha256": "f39ec4813f74fa4d418565f8ba04a20791e78c0b7a492afd43b589672aa528a1",
       "en_sha256": "ee8afc78efd2ceb0363150d28cb1f137c8b85701e8a35de92c8ce11a276202ef",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=130703].name": {
-      "pl": "Entangling Roots",
+      "pl": "Oplatające Korzenie",
       "kr_sha256": "2d64e79353081df0e19035138754f47d3ba46e96eec006f65a5166586930aea2",
       "en_sha256": "01f5eb20117ecb9bc64cd9399b40f9b90041358e8004c7517a86d498c52e77ef",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=130704].name": {
-      "pl": "One Sole Root",
+      "pl": "Jedyny Korzeń",
       "kr_sha256": "ea955cf1e652b3d3c6ca45448739d524fc0871df8d2be5feb225d5c45ecf3440",
       "en_sha256": "f1e02eebcb9f9d3080aec0c7bfce55cba8d3a93d74e6d404bef3494199be9b51",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=130801].name": {
-      "pl": "Charmed",
+      "pl": "Oczarowanie",
       "kr_sha256": "097f1aa8be5b256c267bd6ff581b405d5d6f9c74c37207bd6c82001e7bb87dc4",
       "en_sha256": "50eab20d532813f1032dc98d75780da077915e0d1ea23287152cbdbb04e3123d",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=130803].name": {
-      "pl": "Leading Lure",
+      "pl": "Wiodąca Przynęta",
       "kr_sha256": "bd14e67dedddccce0a3a18c6f90345862c4f9f88fde29b10d5950c6e15678ee4",
       "en_sha256": "21eec32ac748cc668d82c5da7c335c688e20ca8b142b6b1254f9cd2ed917c954",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=130807].name": {
-      "pl": "Increased Aggression - Partial Deterrence Release",
+      "pl": "Wzmożona Agresja - Częściowe Zwolnienie Tłumienia",
       "kr_sha256": "d1fa23fb863dbb7001bef6bbb21a63433a329c8d504ad89d8c73aa055e1d589d",
       "en_sha256": "072f54cfa8693ea41d741cb58114d88fcb264290632ad3f6d1e008a85d383234",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=131001].name": {
-      "pl": "Hemorrhaging Dimension",
+      "pl": "Krwawiący Wymiar",
       "kr_sha256": "ce17c108ad61a7beff3ad70cb5fd5e8c9131c0837999ca590233bfa359261c0b",
       "en_sha256": "a1245a928a1466f6495fad90e6b0f24d5f932a918b514fd38f61b76c8c906cb3",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=131101].name": {
-      "pl": "Poisonous Dimension",
+      "pl": "Wymiar Wrzącej Trucizny",
       "kr_sha256": "1f9fc6426f85a67440e95f328b3e5e34ed3d7c52d5d5903d84e80f4085f8ce3f",
       "en_sha256": "9414c60c3ef8b57ec76ae01ba8cb9cd1e559c094e22ca24c2b9ae49f971aaf96",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=131201].name": {
-      "pl": "Tremoring Dimension",
+      "pl": "Nieustannie Wstrząsany Wymiar",
       "kr_sha256": "b9c6009a94cba6f5c796ad746a9c739bb1aae127bd43bb1e2d4134707ba5306e",
       "en_sha256": "063249787f1fdd799b3f7a54e6e21d6ad77bb0721dbf46bdcab5a5d4830acd92",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=131301].name": {
-      "pl": "Electrifying Dimension",
+      "pl": "Wymiar Emitujący Prąd",
       "kr_sha256": "d957bbc61afb934fefdccc5637f41d1325a5b7010df3290d57d233d4b2b41179",
       "en_sha256": "45e46b78cce868787fbba7d8ad8edd7679015d480e873179440fb662c92e22c6",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=131801].name": {
-      "pl": "Training to Inherit the Name of a Star",
+      "pl": "Trening, by Odziedziczyć Imię Gwiazdy",
       "kr_sha256": "ebebb3e8c40c7b6e0f304e66415133936e9c6fec73d6e8d28dbebcd718a783f1",
       "en_sha256": "a6ede742c55af86ccf77a267b92cb79893fe75b9675ac59eb3b82a0f1f82b7ee",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=131802].name": {
-      "pl": "Singular Focus of the Mind",
+      "pl": "Jedność Umysłu",
       "kr_sha256": "4434a2949d1a331439b7d70693dad09f5427d3a8ccd0170c8754999d3284ba7b",
       "en_sha256": "f83f0045167f7c96175fb90d1eafd3632cef487d639ae15d6768b08effd1c854",
       "origin": "ai"
@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[id=131803].name": {
-      "pl": "The Orthodox Blade [整劍]",
+      "pl": "Prawowite Ostrze [整劍]",
       "kr_sha256": "b4e4b7e866695e95dd41dc3235d53bf7811b60647dc219919854ec701428f408",
       "en_sha256": "be814813775c0ee7423d52acadfa5e8e50c096018dee202f68cafccd6da1e796",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=131804].name": {
-      "pl": "Tranquility [靜念]",
+      "pl": "Spokój [靜念]",
       "kr_sha256": "7c2839907392d176eb9ff0a4779f60571110f7259a81785d912a276b730d640c",
       "en_sha256": "8a95087b99633367957cd386355394dd660fb824e46749aedeaba1e3a8c73967",
       "origin": "ai"
@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=131805].name": {
-      "pl": "Grace",
+      "pl": "Łaska",
       "kr_sha256": "b9cdca6f224e9cd01d7c4cef3976be462e36ed3b4114a5972b228e3dceba4a3b",
       "en_sha256": "f2465f78e06e9352f9f851e5268a84a24fcb51ffef792fca1196e5d9c2c9559b",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=131901].name": {
-      "pl": "Armor of Protection & Repression",
+      "pl": "Zbroja dla Ochrony i Tłumienia",
       "kr_sha256": "15d5a19411e52c0b72bfbe17751adcf99819a0654e5f11708bbab330048ee9e0",
       "en_sha256": "fcdefc586860709486239fb6e82c2a9d31fa09c01777982cb5cfab909ca85a9d",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=131902].name": {
-      "pl": "Iron Maiden - Spikes",
+      "pl": "Żelazna Dziewica - Kolce",
       "kr_sha256": "c889d47395f667225900855e5c2b98c9de9bdd70aa0fc1cfb25140fd6afd80e2",
       "en_sha256": "0f6f14c8ce1edbe005fb3e2810569c71dde69f5293e6c8e964edd5657e483f7e",
       "origin": "ai"
@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=131903].name": {
-      "pl": "Iron Maiden - Defibrillation",
+      "pl": "Żelazna Dziewica - Defibrylacja",
       "kr_sha256": "751f39796a839cf03922adb10df3de3c673a003b7f4213c394aa2b3f014f0727",
       "en_sha256": "c65b35971269a2f2be3e8333def8736ea1c8785d334d2a7b3694893ac45dac5a",
       "origin": "ai"
@@ -391,7 +391,7 @@
       "origin": "ai"
     },
     "dataList[id=131904].name": {
-      "pl": "Corpus Spent as Material",
+      "pl": "Ciało Zużyte jako Materiał",
       "kr_sha256": "309b4b8a76bb64b5b679845041e7b6d561033fcaf71e095d245b2981227f7458",
       "en_sha256": "196fabb2b724c20dfa5cd3bfb3a8c5bf6d1367eba83d668cb82cfa4488fd2198",
       "origin": "ai"
@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=131905].name": {
-      "pl": "Fascia, My Precious Artwork",
+      "pl": "Fascia, Moje Ukochane Dzieło",
       "kr_sha256": "9bb17664adc202953bd15cd9aa0f23fce8bc58b29fb7e0ae873d751aa299585e",
       "en_sha256": "faf2a9ba8b95a4b5cd50d8fe89b7d8b0909421b65d1f0efa646b0daedbd6522e",
       "origin": "ai"

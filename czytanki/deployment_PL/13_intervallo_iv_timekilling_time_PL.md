@@ -48,10 +48,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Golden Time I** — na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Time Recoil I** — po uaktywnieniu Golden Time, zyskuje 2 [Wrażliwość] na początku następnej tury
-- **Ready to Borrow Time** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony Czas Korporacji T], zyskuje +5 Licznika Wstrząsu
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Złoty Czas I** — na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
+- **Odrzut Czasu I** — po uaktywnieniu Golden Time, zyskuje 2 [Wrażliwość] na początku następnej tury
+- **Gotowość do Pożyczenia Czasu** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony Czas Korporacji T], zyskuje +5 Licznika Wstrząsu
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### T Corp. Class 3 Collector - Neutralize
 
@@ -99,10 +99,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Golden Time II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Time Recoil II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
+- **Złoty Czas II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
+- **Odrzut Czasu II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
 - **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 6 · Liga Białych Szalików
 
@@ -154,7 +154,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Quick-witted Yurodivy
 
@@ -202,7 +202,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7 · Cofający się Zegar
 
@@ -254,7 +254,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Quick-witted Yurodivy
 
@@ -302,7 +302,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 8 · Urwany Trop
 
@@ -354,7 +354,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Quick-witted Yurodivy
 
@@ -402,7 +402,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 9 · Umierający Detektyw
 
@@ -454,7 +454,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Quick-witted Yurodivy
 
@@ -502,7 +502,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 10 · Tajemnica Jurodiwych
 
@@ -567,7 +567,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Quick-witted Yurodivy
 
@@ -627,7 +627,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### District 20 Yurodiviye Captain
 
@@ -705,7 +705,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 12 · Rozpruwacz Czasu
 
@@ -793,10 +793,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Rescued Time** — na początku walki posiada 1000 [Skradziony Czas]
-- **Accelerated Regeneration** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
+- **Ocalony Czas** — na początku walki posiada 1000 [Skradziony Czas]
+- **Przyspieszona Regeneracja** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
 
 #### Unfolded Time Rippers
 
@@ -979,13 +979,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Accelerated Regeneration** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
-- **Everyone's Time** — przy 75% HP przechodzi do drugiej fazy. przy zmianie fazy przywraca Poczytalność do 30, a [Skradziony Czas] zostaje podzielone między wszystkie Części jako [Współdzielony Czas].
-- **Equal Expense** — na koniec tury: zyskuje [Wspólny Wydatek Czasu].
-- **For the Time Community** — na początku tury wszystkie Części zyskują 5 [Ochrona].
-- **Take Theirs First!** — przy 60% HP lub mniej, [Wspólny Wydatek Czasu] zamienia się w [Konflikt Wewnętrzny].
+- **Przyspieszona Regeneracja** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
+- **Czas Wszystkich** — przy 75% HP przechodzi do drugiej fazy. przy zmianie fazy przywraca Poczytalność do 30, a [Skradziony Czas] zostaje podzielone między wszystkie Części jako [Współdzielony Czas].
+- **Równy Wydatek** — na koniec tury: zyskuje [Wspólny Wydatek Czasu].
+- **Dla Wspólnoty Czasu** — na początku tury wszystkie Części zyskują 5 [Ochrona].
+- **Najpierw Weź Ich Czas!** — przy 60% HP lub mniej, [Wspólny Wydatek Czasu] zamienia się w [Konflikt Wewnętrzny].
 
 ### Etap 14 · Wieża Zegarowa Strachu
 
@@ -1073,10 +1073,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Rescued Time** — na początku walki posiada 1000 [Skradziony Czas]
-- **Accelerated Regeneration** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
+- **Ocalony Czas** — na początku walki posiada 1000 [Skradziony Czas]
+- **Przyspieszona Regeneracja** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
 
 ## Część: Część `tkt-re`
 
@@ -1124,10 +1124,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Golden Time I** — na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Time Recoil I** — po uaktywnieniu Golden Time, zyskuje 2 [Wrażliwość] na początku następnej tury
-- **Ready to Borrow Time** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony Czas Korporacji T], zyskuje +5 Licznika Wstrząsu
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Złoty Czas I** — na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
+- **Odrzut Czasu I** — po uaktywnieniu Golden Time, zyskuje 2 [Wrażliwość] na początku następnej tury
+- **Gotowość do Pożyczenia Czasu** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony Czas Korporacji T], zyskuje +5 Licznika Wstrząsu
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### T Corp. Class 3 Collector - Neutralize
 
@@ -1175,10 +1175,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Golden Time II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Time Recoil II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
+- **Złoty Czas II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
+- **Odrzut Czasu II** — po uaktywnieniu Golden Time, zyskuje 3 [Wrażliwość] na początku następnej tury
 - **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 6
 
@@ -1230,7 +1230,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Quick-witted Yurodivy
 
@@ -1278,7 +1278,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7
 
@@ -1330,7 +1330,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Quick-witted Yurodivy
 
@@ -1378,7 +1378,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 8
 
@@ -1430,7 +1430,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Quick-witted Yurodivy
 
@@ -1478,7 +1478,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 9
 
@@ -1530,7 +1530,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Quick-witted Yurodivy
 
@@ -1578,7 +1578,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 10
 
@@ -1643,7 +1643,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Quick-witted Yurodivy
 
@@ -1703,7 +1703,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### District 20 Yurodiviye Captain
 
@@ -1781,7 +1781,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 12
 
@@ -1869,11 +1869,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Rescued Time** — na początku walki posiada 1000 [Skradziony Czas]
-- **Accelerated Regeneration** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
-- **'O Clock** — na koniec tury, jeżeli [Skradziony Czas] tej jednostki dzieli się bez reszty przez 60, zyskuje w następnej turze 2 [Wzrost Obrażeń Cięcia] i 2 [Wzrost Obrażeń Przebicia]
+- **Ocalony Czas** — na początku walki posiada 1000 [Skradziony Czas]
+- **Przyspieszona Regeneracja** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
+- **Pełna Godzina** — na koniec tury, jeżeli [Skradziony Czas] tej jednostki dzieli się bez reszty przez 60, zyskuje w następnej turze 2 [Wzrost Obrażeń Cięcia] i 2 [Wzrost Obrażeń Przebicia]
 
 #### Unfolded Time Rippers
 
@@ -1928,7 +1928,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Time Hyperacceleration** — na koniec tury, jeżeli ta jednostka żyje, nakłada 1 [Ochrona] w następnej turze na losową Część The Time Ripper.
+- **Hiperprzyspieszenie Czasu** — na koniec tury, jeżeli ta jednostka żyje, nakłada 1 [Ochrona] w następnej turze na losową Część The Time Ripper.
 
 #### The Time Ripper
 
@@ -2060,14 +2060,14 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Accelerated Regeneration** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
-- **Everyone's Time** — przy 75% HP przechodzi do drugiej fazy. przy zmianie fazy przywraca Poczytalność do 30, a [Skradziony Czas] zostaje podzielone między wszystkie Części jako [Współdzielony Czas].
-- **Equal Expense** — na koniec tury: zyskuje [Wspólny Wydatek Czasu].
-- **For the Time Community** — na początku tury wszystkie Części zyskują 5 [Ochrona].
-- **Take Theirs First!** — przy 60% HP lub mniej, [Wspólny Wydatek Czasu] zamienia się w [Konflikt Wewnętrzny].
-- **'O Clock** — na koniec tury, jeżeli suma [Skradziony Czas] lub [Współdzielony Czas] tej jednostki dzieli się bez reszty przez 60, zyskuje w następnej turze 2 [Wzrost Obrażeń Cięcia] i 2 [Wzrost Obrażeń Przebicia]
+- **Przyspieszona Regeneracja** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
+- **Czas Wszystkich** — przy 75% HP przechodzi do drugiej fazy. przy zmianie fazy przywraca Poczytalność do 30, a [Skradziony Czas] zostaje podzielone między wszystkie Części jako [Współdzielony Czas].
+- **Równy Wydatek** — na koniec tury: zyskuje [Wspólny Wydatek Czasu].
+- **Dla Wspólnoty Czasu** — na początku tury wszystkie Części zyskują 5 [Ochrona].
+- **Najpierw Weź Ich Czas!** — przy 60% HP lub mniej, [Wspólny Wydatek Czasu] zamienia się w [Konflikt Wewnętrzny].
+- **Pełna Godzina** — na koniec tury, jeżeli suma [Skradziony Czas] lub [Współdzielony Czas] tej jednostki dzieli się bez reszty przez 60, zyskuje w następnej turze 2 [Wzrost Obrażeń Cięcia] i 2 [Wzrost Obrażeń Przebicia]
 
 ### Etap 14
 
@@ -2155,11 +2155,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Rescued Time** — na początku walki posiada 1000 [Skradziony Czas]
-- **Accelerated Regeneration** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
-- **'O Clock** — na koniec tury, jeżeli [Skradziony Czas] tej jednostki dzieli się bez reszty przez 60, zyskuje w następnej turze 2 [Wzrost Obrażeń Cięcia] i 2 [Wzrost Obrażeń Przebicia]
+- **Ocalony Czas** — na początku walki posiada 1000 [Skradziony Czas]
+- **Przyspieszona Regeneracja** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
+- **Pełna Godzina** — na koniec tury, jeżeli [Skradziony Czas] tej jednostki dzieli się bez reszty przez 60, zyskuje w następnej turze 2 [Wzrost Obrażeń Cięcia] i 2 [Wzrost Obrażeń Przebicia]
 
 ## Pula Część `tkt-re` — jednostki bez przypisanego etapu
 
@@ -2227,7 +2227,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Collective Achievement** — jeżeli cel staje się Przełamany od ataku tej jednostki lub [Wybuch Wstrząsu], wszyscy sojusznicy przywracają 10 Poczytalności
-- **For Everyone** — przy zdobywaniu [Wstrząs - Dystrybucja], nawet gdy nie ma żyjących sojuszników, traktuje tak, jakby był 1 inny żyjący sojusznik
+- **Wspólne Osiągnięcie** — jeżeli cel staje się Przełamany od ataku tej jednostki lub [Wybuch Wstrząsu], wszyscy sojusznicy przywracają 10 Poczytalności
+- **Dla Wszystkich** — przy zdobywaniu [Wstrząs - Dystrybucja], nawet gdy nie ma żyjących sojuszników, traktuje tak, jakby był 1 inny żyjący sojusznik
 jeżeli ta jednostka zyskuje [Wstrząs - Dystrybucja], gdy nie ma żyjących sojuszników, zyskuje 1 [Wrażliwość] w następnej turze
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.

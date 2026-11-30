@@ -54,9 +54,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Now's Our Chance** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
-- **Snake Venom** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Teraz Nasza Szansa** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
+- **Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Heishou Pack - Si : Shadestriker
 
@@ -104,9 +104,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Now's Our Chance** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
-- **Snake Venom** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Teraz Nasza Szansa** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
+- **Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Heishou Pack - Si : Depthstriker
 
@@ -154,10 +154,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **I See Your Weakness** — przy ataku [Ostrzał Bez Celowania], atakując tego samego celu, zadaje +20% obrażeń i nakłada o 1 więcej Siły albo Licznika [Rozdarcie]
-- **I Spy an Opportunity** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
-- **Snake Deathvenom** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 15%)
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Widzę Twoją Słabość** — przy ataku [Ostrzał Bez Celowania], atakując tego samego celu, zadaje +20% obrażeń i nakłada o 1 więcej Siły albo Licznika [Rozdarcie]
+- **Widzę Okazję** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
+- **Śmiertelny Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 15%)
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7 · Operacja Ratowania Głowy Rodu 2
 
@@ -209,9 +209,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Now's Our Chance** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
-- **Snake Venom** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Teraz Nasza Szansa** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
+- **Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Heishou Pack - Si : Shadestriker
 
@@ -259,9 +259,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Now's Our Chance** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
-- **Snake Venom** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Teraz Nasza Szansa** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
+- **Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Heishou Pack - Si : Depthstriker
 
@@ -309,10 +309,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **I See Your Weakness** — przy ataku [Ostrzał Bez Celowania], atakując tego samego celu, zadaje +20% obrażeń i nakłada o 1 więcej Siły albo Licznika [Rozdarcie]
-- **I Spy an Opportunity** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
-- **Snake Deathvenom** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 15%)
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Widzę Twoją Słabość** — przy ataku [Ostrzał Bez Celowania], atakując tego samego celu, zadaje +20% obrażeń i nakłada o 1 więcej Siły albo Licznika [Rozdarcie]
+- **Widzę Okazję** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
+- **Śmiertelny Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 15%)
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 8 · Adeptka
 
@@ -400,26 +400,26 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Former Heishou - Wu Adept** — Początek walki: SP tej jednostki zostaje ustalone na -15, zyskuje 3 [Kroczący【Wu】] i 1 [Szalone Kwitnienie]
+- **Była Heishou - Adeptka Wu** — Początek walki: SP tej jednostki zostaje ustalone na -15, zyskuje 3 [Kroczący【Wu】] i 1 [Szalone Kwitnienie]
 otrzymuje o 50% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] (zaokrąglane w dół)
 
 przy trafieniu rozbitym [Moneta Niezniszczalna]em nie uruchamia efektu [Rozdarcie] celu (nie zużywa też jego Licznika)
 
 zadaje +50% obrażeń Przełamanym wrogom
-- **I will trample... and crush you to mulch** — jeżeli jednostka ma [Kroczący【Wu】], nakłada 1 [Wstrząs Mózgu] na główny cel za każdym razem, gdy uruchamia na nim [Wybuch Wstrząsu]
-- **Soul Lost in Daylight (魂飛中天)** — jeżeli jednostka ma [Kroczący【Wu】], zyskuje 1 [Odrzut] przy trafieniu Umiejętnością uruchamiającą [Wybuch Wstrząsu] na celach bez [Wstrząs] (nie zyskuje [Odrzut], jeżeli Licznik osiągnął maksimum)
+- **Zdepczę… i zmiażdżę cię na miazgę** — jeżeli jednostka ma [Kroczący【Wu】], nakłada 1 [Wstrząs Mózgu] na główny cel za każdym razem, gdy uruchamia na nim [Wybuch Wstrząsu]
+- **Dusza Zagubiona w Biały Dzień (魂飛中天)** — jeżeli jednostka ma [Kroczący【Wu】], zyskuje 1 [Odrzut] przy trafieniu Umiejętnością uruchamiającą [Wybuch Wstrząsu] na celach bez [Wstrząs] (nie zyskuje [Odrzut], jeżeli Licznik osiągnął maksimum)
 
 na koniec tury, jeżeli Licznik [Odrzut] jednostki osiągnął maksimum, zużywa go cały, a następnie traci 1 [Kroczący【Wu】] w następnej turze
-- **I'll scrape every filthy scale off your skin...** — na Początku tury zyskuje 1 [Wzrost Poziomu Ataku] za każde 2 Szybkości tej jednostki (maks. 2)
+- **Zedrę ci z ciała każdą plugawą łuskę…** — na Początku tury zyskuje 1 [Wzrost Poziomu Ataku] za każde 2 Szybkości tej jednostki (maks. 2)
 przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Obrażeń Uderzenia]
-- **Intrepid trespasser...!** — po przegranej w Starciu: jeżeli Moneta celu była Monetą Plus, cel przywraca 5 SP; jeżeli była Monetą Minus, cel traci 5 SP (nie uruchamia się, jeżeli SP celu wynosi -40 lub mniej), a następnie daje 2 zasoby E.G.O Afinności Umiejętności użytej przez cel (3 razy na turę)
+- **Zuchwały intruzie…!** — po przegranej w Starciu: jeżeli Moneta celu była Monetą Plus, cel przywraca 5 SP; jeżeli była Monetą Minus, cel traci 5 SP (nie uruchamia się, jeżeli SP celu wynosi -40 lub mniej), a następnie daje 2 zasoby E.G.O Afinności Umiejętności użytej przez cel (3 razy na turę)
 - jeżeli Afinnością Umiejętności był Gniew albo Obżarstwo, dodatkowo daje 2 zasoby E.G.O Afinności, których ma najmniej
 
 ### Etap 9 · Mistrz
 
-- **Fala 1:** Night Drifter of the Drunken Palm ×1 (poz. 70)
+- **Fala 1:** Pijanica Nocny Wędrowiec ×1 (poz. 70)
 
-#### Night Drifter of the Drunken Palm
+#### Pijanica Nocny Wędrowiec
 
 *Wystąpienia: ×1 (poz. 70).*
 
@@ -495,9 +495,9 @@ przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Ob
 
 **Pasywki:**
 
-- **Well, well... Hic. This won't do** — przy 50% HP dochodzi do siebie z Przełamania i kończy tę turę.
+- **No, no… Hik. Tak nie może być** — przy 50% HP dochodzi do siebie z Przełamania i kończy tę turę.
 Szybkość w następnej turze jest ustalona na 10
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ### Etap 10 · Operacja Ratowania Głowy Rodu 3
@@ -550,9 +550,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:**
 
-- **Now's Our Chance** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
-- **Snake Venom** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Teraz Nasza Szansa** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
+- **Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Heishou Pack - Si : Shadestriker
 
@@ -600,9 +600,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:**
 
-- **Now's Our Chance** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
-- **Snake Venom** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Teraz Nasza Szansa** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
+- **Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Heishou Pack - Si : Depthstriker
 
@@ -650,10 +650,10 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:**
 
-- **I See Your Weakness** — przy ataku [Ostrzał Bez Celowania], atakując tego samego celu, zadaje +20% obrażeń i nakłada o 1 więcej Siły albo Licznika [Rozdarcie]
-- **I Spy an Opportunity** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
-- **Snake Deathvenom** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 15%)
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Widzę Twoją Słabość** — przy ataku [Ostrzał Bez Celowania], atakując tego samego celu, zadaje +20% obrażeń i nakłada o 1 więcej Siły albo Licznika [Rozdarcie]
+- **Widzę Okazję** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
+- **Śmiertelny Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 15%)
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 11 · Gdy Uczeń Przerasta Mistrza
 
@@ -753,7 +753,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Heishou Pack - Si : Veilstriker
@@ -814,7 +814,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Heishou Pack - Si : Shadestriker
 
@@ -874,7 +874,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Heishou Pack - Si : Depthstriker
 
@@ -934,4 +934,4 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:**
 
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.

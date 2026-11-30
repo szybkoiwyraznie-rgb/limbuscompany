@@ -329,7 +329,7 @@ Moneta 3: Zadaje +70% obrażeń Krytycznych
 
 Po wygranej Starciu zyskuje +1 Licznika Oddechu
 
-#### Pasywka bojowa: Poised
+#### Pasywka bojowa: Opanowanie
 
 *od ulepszenia 4; posiadane 4× Pycha*
 

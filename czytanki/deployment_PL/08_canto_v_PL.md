@@ -55,8 +55,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Bandana-wearing Twinhooks Pirate
@@ -105,8 +105,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 ### Etap 5-5 · Niesubordynacja
@@ -160,8 +160,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Bandana-wearing Twinhooks Pirate
@@ -210,8 +210,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 ### Etap 5-6 · Klub
@@ -264,8 +264,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Bandana-wearing Twinhooks Pirate
@@ -314,8 +314,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Agile Twinhooks Pirate
@@ -370,10 +370,10 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Ain't That a Prick?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
 ### Etap 5-7 · Klub 2
 
@@ -426,8 +426,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Bandana-wearing Twinhooks Pirate
@@ -476,8 +476,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Tough Twinhooks Pirate
@@ -532,11 +532,11 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **To the Front Lines!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
-- **Ain't That a Prick?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+- **Na Linię Frontu!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
+- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
 ### Etap 5-8 · Klub 3
 
@@ -589,8 +589,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Bandana-wearing Twinhooks Pirate
@@ -639,8 +639,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Agile Twinhooks Pirate
@@ -695,10 +695,10 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Ain't That a Prick?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
 #### Tough Twinhooks Pirate
 
@@ -752,11 +752,11 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **To the Front Lines!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
-- **Ain't That a Prick?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+- **Na Linię Frontu!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
+- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
 ### Etap 5-9 · Pierwsza Oficer
 
@@ -809,8 +809,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Bandana-wearing Twinhooks Pirate
@@ -859,8 +859,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Agile Twinhooks Pirate
@@ -915,10 +915,10 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Ain't That a Prick?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
 #### Tough Twinhooks Pirate
 
@@ -972,11 +972,11 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **To the Front Lines!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
-- **Ain't That a Prick?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+- **Na Linię Frontu!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
+- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
 ### Etap 5-10 · Pierwsza Oficer 2
 
@@ -1028,8 +1028,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Bandana-wearing Twinhooks Pirate
@@ -1078,8 +1078,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Agile Twinhooks Pirate
@@ -1134,10 +1134,10 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Ain't That a Prick?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
 #### Tough Twinhooks Pirate
 
@@ -1191,11 +1191,11 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **To the Front Lines!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
-- **Ain't That a Prick?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+- **Na Linię Frontu!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
+- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
 #### Twinhook Pirates First Mate Smee
 
@@ -1255,16 +1255,16 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 2 Wzrost Obrażeń i 1 Wzrost Mocy Ataku w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 2 Wzrost Obrażeń i 1 Wzrost Mocy Ataku w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 2 Spadek Obrażeń i 1 Spadek Mocy Ataku w następnej turze
-- **No... Get Away From Me!** — po przegranej w Starciu zyskuje 4 Oddechu i 3 Licznika Oddechu.
-- **Huzzah, Men!** — przy trafieniu krytycznym zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
+- **Nie… Odejdź ode Mnie!** — po przegranej w Starciu zyskuje 4 Oddechu i 3 Licznika Oddechu.
+- **Hurra, Ludzie!** — przy trafieniu krytycznym zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 przywraca 15 SP sobie.
 pozostali sojusznicy przywracają 10 SP
 (1 raz na turę)
-- **What Are You Doing?!** — pojmanie w tej walce powoduje utratę 30 SP przez wszystkich sojuszników
-- **Ain't That a Prick?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+- **Co Wy Wyprawiacie?!** — pojmanie w tej walce powoduje utratę 30 SP przez wszystkich sojuszników
+- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
 ### Etap 5-11 · Kontenery
 
@@ -1316,8 +1316,8 @@ pozostali sojusznicy przywracają 10 SP
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Bandana-wearing Twinhooks Pirate
@@ -1366,8 +1366,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Agile Twinhooks Pirate
@@ -1422,10 +1422,10 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Ain't That a Prick?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
 ### Etap 5-12 · Kontenery 2
 
@@ -1477,8 +1477,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Bandana-wearing Twinhooks Pirate
@@ -1527,8 +1527,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Agile Twinhooks Pirate
@@ -1583,10 +1583,10 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Ain't That a Prick?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
 #### Tough Twinhooks Pirate
 
@@ -1640,11 +1640,11 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **To the Front Lines!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
-- **Ain't That a Prick?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+- **Na Linię Frontu!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
+- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
 ### Etap 5-16 · Piraci
 
@@ -1696,8 +1696,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Bandana-wearing Twinhooks Pirate
@@ -1746,8 +1746,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Agile Twinhooks Pirate
@@ -1802,10 +1802,10 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Ain't That a Prick?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
 #### Tough Twinhooks Pirate
 
@@ -1859,11 +1859,11 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **To the Front Lines!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
-- **Ain't That a Prick?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+- **Na Linię Frontu!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
+- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
 ### Etap 5-17 · Piraci 2
 
@@ -1915,8 +1915,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Bandana-wearing Twinhooks Pirate
@@ -1965,8 +1965,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Tough Twinhooks Pirate
@@ -2021,11 +2021,11 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **To the Front Lines!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
-- **Ain't That a Prick?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+- **Na Linię Frontu!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
+- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
 #### Agile Twinhooks Pirate
 
@@ -2079,10 +2079,10 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Ain't That a Prick?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
 ### Etap 5-18 · Fale
 
@@ -2131,8 +2131,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Cetacean Strand** — gdy ta jednostka zostaje pokonana, zadaje obrażenia Whale of the Porous Hand
-- **Connected Pain** — po śmierci zadaje połączonym Syrenom 10 obrażeń i nakłada im 2 Wzrost Obrażeń w następnej turze.
+- **Więź z Wielorybem** — gdy ta jednostka zostaje pokonana, zadaje obrażenia Whale of the Porous Hand
+- **Połączony Ból** — po śmierci zadaje połączonym Syrenom 10 obrażeń i nakłada im 2 Wzrost Obrażeń w następnej turze.
 powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
 
 #### Whale of the Porous Hand Soldier Mermaid
@@ -2183,8 +2183,8 @@ powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
 
 **Pasywki:**
 
-- **Cetacean Strand** — gdy ta jednostka zostaje pokonana, zadaje obrażenia Whale of the Porous Hand
-- **Connected Pain** — po śmierci zadaje połączonym Syrenom 10 obrażeń i nakłada im 2 Wzrost Obrażeń w następnej turze.
+- **Więź z Wielorybem** — gdy ta jednostka zostaje pokonana, zadaje obrażenia Whale of the Porous Hand
+- **Połączony Ból** — po śmierci zadaje połączonym Syrenom 10 obrażeń i nakłada im 2 Wzrost Obrażeń w następnej turze.
 powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
 
 ### Etap 5-19 · Fale 2
@@ -2236,8 +2236,8 @@ powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
 
 **Pasywki:**
 
-- **Cetacean Strand** — gdy ta jednostka zostaje pokonana, zadaje obrażenia Whale of the Porous Hand
-- **Connected Pain** — po śmierci zadaje połączonym Syrenom 10 obrażeń i nakłada im 2 Wzrost Obrażeń w następnej turze.
+- **Więź z Wielorybem** — gdy ta jednostka zostaje pokonana, zadaje obrażenia Whale of the Porous Hand
+- **Połączony Ból** — po śmierci zadaje połączonym Syrenom 10 obrażeń i nakłada im 2 Wzrost Obrażeń w następnej turze.
 powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
 
 #### Whale of the Porous Hand Soldier Mermaid
@@ -2288,8 +2288,8 @@ powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
 
 **Pasywki:**
 
-- **Cetacean Strand** — gdy ta jednostka zostaje pokonana, zadaje obrażenia Whale of the Porous Hand
-- **Connected Pain** — po śmierci zadaje połączonym Syrenom 10 obrażeń i nakłada im 2 Wzrost Obrażeń w następnej turze.
+- **Więź z Wielorybem** — gdy ta jednostka zostaje pokonana, zadaje obrażenia Whale of the Porous Hand
+- **Połączony Ból** — po śmierci zadaje połączonym Syrenom 10 obrażeń i nakłada im 2 Wzrost Obrażeń w następnej turze.
 powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
 
 ## Pula Canto V · część 1 (`a1c5p1`) — jednostki bez przypisanego etapu
@@ -2444,7 +2444,7 @@ powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
 
 **Pasywki:**
 
-- **Last Struggle** — przy 15% HP Szybkość jednostki zostaje ustalona na 1 i zyskuje 1 Spadek Mocy Ataku.
+- **Ostatnia Walka** — przy 15% HP Szybkość jednostki zostaje ustalona na 1 i zyskuje 1 Spadek Mocy Ataku.
 nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Cries Seeking Something'.
 
 #### Stary Parasol
@@ -2483,7 +2483,7 @@ nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Cries S
 
 **Pasywki:**
 
-- **Old and Abandoned** — gdy ta jednostka zostaje pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.
+- **Stary i Porzucony** — gdy ta jednostka zostaje pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.
 wszystkie Części Drifting Fox otrzymują 2 Spętania i 1 Odłamki Parasola.
 
 #### Wróżkowy Dżentelmen
@@ -2571,8 +2571,8 @@ wszystkie Części Drifting Fox otrzymują 2 Spętania i 1 Odłamki Parasola.
 
 **Pasywki:**
 
-- **Booze Makes You Hicc!** — jeżeli 'I'll Have This!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.
-- **Stimulating Smell, Isn't It?** — tajemniczy zapach wydobywający się z wnętrza podnosi na duchu.
+- **Od Gorzały Czkawka!** — jeżeli 'I'll Have This!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.
+- **Pobudzający Zapach, Prawda?** — tajemniczy zapach wydobywający się z wnętrza podnosi na duchu.
 na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 #### Wino Wróżek
@@ -2795,7 +2795,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 **Pasywki:**
 
-- **Downed by the Horns** — gdy głowa zostaje zniszczona, wszystkie Części przechodzą w stan Przełamania w następnej turze. później, przez resztę walki wszystkie Części mają 3 Spadek Mocy Ataku.
+- **Powalony Rogami** — gdy głowa zostaje zniszczona, wszystkie Części przechodzą w stan Przełamania w następnej turze. później, przez resztę walki wszystkie Części mają 3 Spadek Mocy Ataku.
 
 #### kqe-1j-23
 
@@ -2880,7 +2880,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 **Pasywki:**
 
-- **Initiating Town Tour** — na początku tury, jeżeli ma 10+ Liczników Ładowania, zmienia wzór zachowania.
+- **Rozpoczęcie Wycieczki po Mieście** — na początku tury, jeżeli ma 10+ Liczników Ładowania, zmienia wzór zachowania.
 
 #### Serce Mieszkańca Miasteczka
 
@@ -2916,7 +2916,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 **Pasywki:**
 
-- **Damage Detected!** — gdy ta jednostka zostaje pokonana, Kqe-1j-23 otrzymuje 100 obrażeń i w następnej turze przechodzi w stan Przełamania.
+- **Wykryto Uszkodzenie!** — gdy ta jednostka zostaje pokonana, Kqe-1j-23 otrzymuje 100 obrażeń i w następnej turze przechodzi w stan Przełamania.
 później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 
 #### Szlochająca Ropucha
@@ -3054,9 +3054,9 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Skamieniały Strażnik Punktu Kontrolnego K Corp.
 
@@ -3098,9 +3098,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Zastraszony Pracownik 1. Klasy K Corp.
 
@@ -3148,9 +3148,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Zaniepokojony Pracownik 1. Klasy K Corp.
 
@@ -3198,9 +3198,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Terror Device** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Urządzenie Grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
 
 #### Zhakowany Dron Regeneracyjny K Corp.
 
@@ -3262,9 +3262,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Mechanical Mentality** — Poczytalność jest ustalona na 0.
-- **Caution: Unsteady** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
-- **Caution: Delicate** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
+- **Mechaniczna Mentalność** — Poczytalność jest ustalona na 0.
+- **Uwaga: Niestabilne** — Próg Przełamania tej jednostki rośnie o 50% bardziej, gdy jest objęta efektem Tremor Burst
+- **Uwaga: Delikatne** — Otrzymuje +30% obrażeń od Rozdarcia (zaokrąglone w dół)
 
 #### Ożywiony Strażnik K Corp.
 
@@ -3306,10 +3306,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Floods of Sorrow** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Overflowing Sorrow** — na koniec tury, traci 5 Poczytalności
+- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
 
 #### Ożywiony Strażnik K Corp.
 
@@ -3351,10 +3351,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Floods of Sorrow** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Overflowing Sorrow** — na koniec tury, traci 5 Poczytalności
+- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
 
 #### Ożywiony Pracownik 1. Klasy K Corp.
 
@@ -3402,10 +3402,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Floods of Sorrow** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Overflowing Sorrow** — na koniec tury, traci 5 Poczytalności
+- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
 
 #### Ożywiony Pracownik 1. Klasy K Corp.
 
@@ -3453,10 +3453,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **HP Bullets** — na początku tury przywraca 15 HP
+- **Pociski HP** — na początku tury przywraca 15 HP
 przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Floods of Sorrow** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Overflowing Sorrow** — na koniec tury, traci 5 Poczytalności
+- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
 
 #### Ożywiony Pracownik 3. Klasy K Corp. — Wzmocniony
 
@@ -3497,11 +3497,11 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Overloaded HP Bullet** — na początku tury, zyskuje 2 Wzrost Obrażeń i 2 Wrażliwości.
-- **Healing Ampule Injection** — na początku tury przywraca 20 HP.
-- **Emergency Ampule Administration** — przy mniej niż 25% HP, przywraca do 40% Maks. HP (maks. 1 raz)
-- **Floods of Sorrow** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
-- **Overflowing Sorrow** — na koniec tury, traci 5 Poczytalności
+- **Przeciążony Pocisk HP** — na początku tury, zyskuje 2 Wzrost Obrażeń i 2 Wrażliwości.
+- **Wstrzyknięcie Ampułki Leczącej** — na początku tury przywraca 20 HP.
+- **Podanie Awaryjnej Ampułki** — przy mniej niż 25% HP, przywraca do 40% Maks. HP (maks. 1 raz)
+- **Fale Smutku** — przy trafieniu Rewersem, nakłada 2 Zatonięcia
+- **Rozlewający się Smutek** — na koniec tury, traci 5 Poczytalności
 
 ## Część: Canto V · część 2 (`a1c5p2`)
 
@@ -3552,7 +3552,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Ineffable Shape** — gdy zostaje pokonana w walce, zadaje 10 obrażeń SP jednostce, która atakowała ją jako ostatnia
+- **Niewysłowiony Kształt** — gdy zostaje pokonana w walce, zadaje 10 obrażeń SP jednostce, która atakowała ją jako ostatnia
 
 ### Etap 5-23 · Przyjęcie na Wycieczkowcu 4
 
@@ -3601,7 +3601,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Ineffable Shape** — gdy zostaje pokonana w walce, zadaje 10 obrażeń SP jednostce, która atakowała ją jako ostatnia
+- **Niewysłowiony Kształt** — gdy zostaje pokonana w walce, zadaje 10 obrażeń SP jednostce, która atakowała ją jako ostatnia
 
 ### Etap 5-25 · Wielorybnik
 
@@ -3653,9 +3653,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Organic Breathing** — jeżeli to ta jednostka zadała cios kończący, nakłada 5 Oddechu wszystkim Zbielałym sojusznikom. Nakłada 1 Licznika Oddechu
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Organiczny Oddech** — jeżeli to ta jednostka zadała cios kończący, nakłada 5 Oddechu wszystkim Zbielałym sojusznikom. Nakłada 1 Licznika Oddechu
 
 #### Pallidified Thing-Hook
 
@@ -3703,9 +3703,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Organic Hardening** — jeżeli to ta jednostka zadała cios kończący, nakłada 1 Ochrony i 2 Wzrost Poziomu Obrony wszystkim sojusznikom.
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Organiczne Twardnienie** — jeżeli to ta jednostka zadała cios kończący, nakłada 1 Ochrony i 2 Wzrost Poziomu Obrony wszystkim sojusznikom.
 
 #### Pallid White Mermaid
 
@@ -3743,9 +3743,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Spreading Flames** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
 
 ### Etap 5-26 · Jezioro i Motyl
 
@@ -3797,10 +3797,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Cumulating Organic Material** — Poziom Obrony +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
-- **Disintegrating Inorganic Material** — jeżeli ginie sojusznik, zyskuje 1 Kruchości w następnej turze
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Gromadzący się Materiał Organiczny** — Poziom Obrony +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
+- **Rozpadający się Materiał Nieorganiczny** — jeżeli ginie sojusznik, zyskuje 1 Kruchości w następnej turze
 
 #### Pallid White Mermaid
 
@@ -3838,9 +3838,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Spreading Flames** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
 
 #### Pallidified Thing-Club
 
@@ -3882,10 +3882,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Intertwined Organic Material** — Poziom Ataku +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
-- **Scattered Inorganic Material** — jeżeli ginie sojusznik, zyskuje 1 Spadek Mocy Ataku w następnej turze
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Spleciony Materiał Organiczny** — Poziom Ataku +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
+- **Rozrzucony Materiał Nieorganiczny** — jeżeli ginie sojusznik, zyskuje 1 Spadek Mocy Ataku w następnej turze
 
 ### Etap 5-27 · Jezioro i Motyl 2
 
@@ -3927,9 +3927,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Spreading Flames** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
 
 #### Pallid Entwined Mermaid
 
@@ -3967,9 +3967,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Healing Resentment** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy pozostali Zbielali sojusznicy przywracają (liczba pozostałych Zbielałych sojuszników x 3) HP
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Leczenie Urazy** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy pozostali Zbielali sojusznicy przywracają (liczba pozostałych Zbielałych sojuszników x 3) HP
 
 ### Etap 5-29 · Jezioro i Motyl 3
 
@@ -4021,10 +4021,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Cumulating Organic Material** — Poziom Obrony +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
-- **Disintegrating Inorganic Material** — jeżeli ginie sojusznik, zyskuje 1 Kruchości w następnej turze
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Gromadzący się Materiał Organiczny** — Poziom Obrony +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
+- **Rozpadający się Materiał Nieorganiczny** — jeżeli ginie sojusznik, zyskuje 1 Kruchości w następnej turze
 
 #### Pallidified Thing-Pirate
 
@@ -4072,9 +4072,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Organic Breathing** — jeżeli to ta jednostka zadała cios kończący, nakłada 5 Oddechu wszystkim Zbielałym sojusznikom. Nakłada 1 Licznika Oddechu
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Organiczny Oddech** — jeżeli to ta jednostka zadała cios kończący, nakłada 5 Oddechu wszystkim Zbielałym sojusznikom. Nakłada 1 Licznika Oddechu
 
 #### Pallidified Thing-Club
 
@@ -4116,10 +4116,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Intertwined Organic Material** — Poziom Ataku +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
-- **Scattered Inorganic Material** — jeżeli ginie sojusznik, zyskuje 1 Spadek Mocy Ataku w następnej turze
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Spleciony Materiał Organiczny** — Poziom Ataku +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
+- **Rozrzucony Materiał Nieorganiczny** — jeżeli ginie sojusznik, zyskuje 1 Spadek Mocy Ataku w następnej turze
 
 #### Pallidified Thing-Hook
 
@@ -4167,9 +4167,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Organic Hardening** — jeżeli to ta jednostka zadała cios kończący, nakłada 1 Ochrony i 2 Wzrost Poziomu Obrony wszystkim sojusznikom.
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Organiczne Twardnienie** — jeżeli to ta jednostka zadała cios kończący, nakłada 1 Ochrony i 2 Wzrost Poziomu Obrony wszystkim sojusznikom.
 
 #### Pallid White Mermaid
 
@@ -4207,9 +4207,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Spreading Flames** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
 
 #### Pallid Entwined Mermaid
 
@@ -4247,9 +4247,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Healing Resentment** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy pozostali Zbielali sojusznicy przywracają (liczba pozostałych Zbielałych sojuszników x 3) HP
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Leczenie Urazy** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy pozostali Zbielali sojusznicy przywracają (liczba pozostałych Zbielałych sojuszników x 3) HP
 
 ### Etap 5-30 · Harpuny
 
@@ -4301,8 +4301,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Bandana-wearing Twinhooks Pirate
@@ -4351,8 +4351,8 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
 #### Agile Twinhooks Pirate
@@ -4407,10 +4407,10 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Ain't That a Prick?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
 #### Tough Twinhooks Pirate
 
@@ -4464,11 +4464,11 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Easy Breathing** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Two Sides Of a Coin** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
+- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
+- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **To the Front Lines!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
-- **Ain't That a Prick?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+- **Na Linię Frontu!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
+- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
 ### Etap 5-32 · Starszy Brat
 
@@ -4540,7 +4540,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 **Pasywki:**
 
 - **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **Little Vengeance** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
+- **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Stern Little Brother of the Middle
@@ -4607,7 +4607,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 **Pasywki:**
 
 - **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **Little Vengeance** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
+- **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Ricardo
@@ -4700,11 +4700,11 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 **Pasywki:**
 
 - **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **The Big Brother** — Początek tury: wszyscy sojusznicy (łącznie z tą jednostką) przywracają 10 SP
+- **Starszy Brat** — Początek tury: wszyscy sojusznicy (łącznie z tą jednostką) przywracają 10 SP
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze. (maks. 2)
-- **Domineer** — jeżeli wróg atakujący tę jednostkę nie zada jej ponad 12 obrażeń HP Umiejętnością, traci 10 SP
+- **Przytłaczanie** — jeżeli wróg atakujący tę jednostkę nie zada jej ponad 12 obrażeń HP Umiejętnością, traci 10 SP
 - **Otrząsnąć się** — gdy przechodzi w Panikę, na początku następnej tury dochodzi do siebie z Paniki i jej SP wraca do 0.
-- **In the World of Bristly** — po 3 przegranych Starciach zyskuje 6 Spadek Poziomu Obrony w następnej turze
+- **W Świecie Szczeciny** — po 3 przegranych Starciach zyskuje 6 Spadek Poziomu Obrony w następnej turze
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ### Etap 5-35 · Rafy
@@ -4747,9 +4747,9 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Spreading Flames** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
 
 #### Pallid and Blue Mermaid
 
@@ -4787,9 +4787,9 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Spreading Flames** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
 
 ### Etap 5-37 · Blady Wieloryb
 
@@ -4831,9 +4831,9 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Spreading Flames** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
 
 #### Pallid and Blue Mermaid
 
@@ -4871,9 +4871,9 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Spreading Flames** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
 
 ## Pula Canto V · część 2 (`a1c5p2`) — jednostki bez przypisanego etapu
 
@@ -4936,7 +4936,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 **Pasywki:**
 
 - **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **Little Vengeance** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
+- **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Stern Little Brother of the Middle
@@ -4998,7 +4998,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 **Pasywki:**
 
 - **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **Little Vengeance** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
+- **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
 #### Pallidified Thing-Club
@@ -5041,10 +5041,10 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Intertwined Organic Material** — Poziom Ataku +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
-- **Scattered Inorganic Material** — jeżeli ginie sojusznik, zyskuje 1 Spadek Mocy Ataku w następnej turze
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Spleciony Materiał Organiczny** — Poziom Ataku +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
+- **Rozrzucony Materiał Nieorganiczny** — jeżeli ginie sojusznik, zyskuje 1 Spadek Mocy Ataku w następnej turze
 
 #### Pallidified Thing-Shield
 
@@ -5092,10 +5092,10 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Cumulating Organic Material** — Poziom Obrony +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
-- **Disintegrating Inorganic Material** — jeżeli ginie sojusznik, zyskuje 1 Kruchości w następnej turze
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Gromadzący się Materiał Organiczny** — Poziom Obrony +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
+- **Rozpadający się Materiał Nieorganiczny** — jeżeli ginie sojusznik, zyskuje 1 Kruchości w następnej turze
 
 #### Pallidified Thing-Hook
 
@@ -5143,9 +5143,9 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Organic Breathing** — jeżeli to ta jednostka zadała cios kończący, nakłada 5 Oddechu wszystkim Zbielałym sojusznikom. Nakłada 1 Licznika Oddechu
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Organiczny Oddech** — jeżeli to ta jednostka zadała cios kończący, nakłada 5 Oddechu wszystkim Zbielałym sojusznikom. Nakłada 1 Licznika Oddechu
 
 #### Pallidified Thing-Pirate
 
@@ -5193,9 +5193,9 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Organic Hardening** — jeżeli to ta jednostka zadała cios kończący, nakłada 1 Ochrony i 2 Wzrost Poziomu Obrony wszystkim sojusznikom.
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Organiczne Twardnienie** — jeżeli to ta jednostka zadała cios kończący, nakłada 1 Ochrony i 2 Wzrost Poziomu Obrony wszystkim sojusznikom.
 
 #### Pallid White Mermaid
 
@@ -5233,9 +5233,9 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Spreading Flames** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
 
 #### Pallid Blue Mermaid
 
@@ -5273,9 +5273,9 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Spreading Flames** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
 
 #### Pallid Entwined Mermaid
 
@@ -5313,9 +5313,9 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Pasywki:**
 
-- **Pallidification** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Crashing Filth** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Healing Resentment** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy pozostali Zbielali sojusznicy przywracają (liczba pozostałych Zbielałych sojuszników x 3) HP
+- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
+- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
+- **Leczenie Urazy** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy pozostali Zbielali sojusznicy przywracają (liczba pozostałych Zbielałych sojuszników x 3) HP
 
 ## Część: Canto V · część 3 (`a1c5p3`)
 
@@ -5398,11 +5398,11 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 
 **Pasywki:**
 
-- **Suppressed Pallidification** — Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)
-- **Captain's Orders** — Początek tury: przy SP innym niż -45 przywraca (liczba innych żyjących sojuszników x 5) SP.
+- **Stłumione Pobladnienie** — Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)
+- **Rozkazy Kapitana** — Początek tury: przy SP innym niż -45 przywraca (liczba innych żyjących sojuszników x 5) SP.
 Początek tury: przy SP równym -45, na koniec tury dochodzi do siebie z Paniki i SP wraca do 0.
-- **Mutilated Tattoos** — za każdym razem, gdy ginie sojusznik frakcji Pequod Town, traci 1 Licznika Oddechu i 10 SP.
-- **The Indomitable Harpooneer** — im niższe HP tej jednostki, tym więcej obrażeń zadają jej Umiejętności.
+- **Okaleczone Tatuaże** — za każdym razem, gdy ginie sojusznik frakcji Pequod Town, traci 1 Licznika Oddechu i 10 SP.
+- **Niezłomny Harpunnik** — im niższe HP tej jednostki, tym więcej obrażeń zadają jej Umiejętności.
 - **Wstrzyknięta Nienawiść i Wrogość** — Koniec tury: przy 50% Maks. HP lub mniej przechodzi do Fazy 2.
 do rozpoczęcia Fazy 2 jej HP nie spada poniżej 1.
 Początek Fazy 2: przywraca HP do 50% Maks. HP i przywołuje 4 sojuszników; na początku każdej tury nakłada [Piętno Zdobyczy] na 1 wroga z najniższym procentem aktualnego HP.
@@ -5490,11 +5490,11 @@ Początek Fazy 2: przywraca HP do 50% Maks. HP i przywołuje 4 sojuszników; na 
 
 **Pasywki:**
 
-- **Suppressed Pallidification** — Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)
-- **Captain of the Pequod** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
+- **Stłumione Pobladnienie** — Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)
+- **Kapitan Pequoda** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
 Koniec tury: jeżeli jest w Panice, dochodzi do siebie i SP wraca do 0.
-- **Muddled Orders** — gdy ta jednostka przechodzi w Przełamanie, na koniec tury, jeżeli SP wszystkich pozostałych sojuszników jest poniżej 0, ich SP wraca do 0.
-- **Coldhearted Decision** — Początek Fazy 2: przywraca HP do maksimum; Queequeg i Starbuck nie uruchamiają już pasywki Captain's Orders. Ponadto Queequeg nie przechodzi w Przełamanie, nawet gdy wartość jej Bariery Wsparcia osiągnie 0.
+- **Zagmatwane Rozkazy** — gdy ta jednostka przechodzi w Przełamanie, na koniec tury, jeżeli SP wszystkich pozostałych sojuszników jest poniżej 0, ich SP wraca do 0.
+- **Bezduszna Decyzja** — Początek Fazy 2: przywraca HP do maksimum; Queequeg i Starbuck nie uruchamiają już pasywki Captain's Orders. Ponadto Queequeg nie przechodzi w Przełamanie, nawet gdy wartość jej Bariery Wsparcia osiągnie 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Effloresced E.G.O::GasHarpoon
@@ -5561,15 +5561,15 @@ Koniec tury: jeżeli jest w Panice, dochodzi do siebie i SP wraca do 0.
 
 **Pasywki:**
 
-- **Price of Nobility** — za każdym razem, gdy zyskuje Ego innych postaci, Poziom Ataku i Poziom Obrony rosną
+- **Cena Szlachetności** — za każdym razem, gdy zyskuje Ego innych postaci, Poziom Ataku i Poziom Obrony rosną
 po przegranej w Starciu z określoną Umiejętnością traci SP
 - **Ahab** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
 Koniec tury: jeżeli jest w Panice, dochodzi do siebie, SP wraca do 0, a w następnej turze zyskuje 2 Wzrost Mocy Ataku i 2 Wzrost Mocy Obrony.
-- **Starbuck's Fears** — Początek fazy: zyskuje 20 Ego Starbuck.
+- **Lęki Starbucka** — Początek fazy: zyskuje 20 Ego Starbuck.
 po przegranej w Starciu z celem mającym [Piętno Zdobyczy] traci 1 [Ego Starbucka] za każdą Monetę zniszczoną w Starciu.
 Początek tury: zyskuje 1 Ochrony za każde 5 Ego Starbuck.
 Koniec tury: jeżeli [Ego Starbucka] wynosi 0, przechodzi w Przełamanie w następnej turze.
-- **Puncturing Harpoon** — w tej fazie, przy trafieniu krytycznym, nakłada o 1 więcej negatywnych Efektów efektami Umiejętności.
+- **Przebijający Harpun** — w tej fazie, przy trafieniu krytycznym, nakłada o 1 więcej negatywnych Efektów efektami Umiejętności.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Effloresced E.G.O::GasHarpoon
@@ -5636,14 +5636,14 @@ Koniec tury: jeżeli [Ego Starbucka] wynosi 0, przechodzi w Przełamanie w nast�
 
 **Pasywki:**
 
-- **Price of Nobility** — za każdym razem, gdy zyskuje Ego innych postaci, Poziom Ataku i Poziom Obrony rosną
+- **Cena Szlachetności** — za każdym razem, gdy zyskuje Ego innych postaci, Poziom Ataku i Poziom Obrony rosną
 po przegranej w Starciu z określoną Umiejętnością traci SP
 - **Ahab** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
 Koniec tury: jeżeli jest w Panice, dochodzi do siebie, SP wraca do 0, a w następnej turze zyskuje 2 Wzrost Mocy Ataku i 2 Wzrost Mocy Obrony.
-- **Queequeg's Atonement** — Początek fazy: zyskuje 30 Ego Queequeg.
+- **Pokuta Queequega** — Początek fazy: zyskuje 30 Ego Queequeg.
 Koniec tury: jeżeli ta jednostka ma pozostałą Tarczę, odzyskuje 5 Ego Queequeg; jeżeli Tarczy nie ma, traci 10 [Ego Queequeg].
 Koniec tury: jeżeli [Ego Queequeg] wynosi 0, przechodzi w Przełamanie w następnej turze.
-- **The Indomitable Harpooneer** — w tej fazie im niższe HP tej jednostki, tym więcej obrażeń zadaje jej Umiejętnościami.
+- **Niezłomny Harpunnik** — w tej fazie im niższe HP tej jednostki, tym więcej obrażeń zadaje jej Umiejętnościami.
 zadaje o 1% więcej obrażeń za każde 0.75% utraconego HP
 (maks. 100%; maksimum przy 25% HP)
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
@@ -5727,10 +5727,10 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 
 **Pasywki:**
 
-- **Suppressed Pallidification** — Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)
-- **Captain's Orders** — Początek tury: przywraca (liczba innych żyjących sojuszników x 3) SP.
+- **Stłumione Pobladnienie** — Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)
+- **Rozkazy Kapitana** — Początek tury: przywraca (liczba innych żyjących sojuszników x 3) SP.
 - **Wstrzyknięta Nienawiść i Wrogość** — Koniec tury: przy 50% HP lub mniej zyskuje 1 Wzrost Mocy Ataku w następnej turze. (1 raz na walkę)
-- **Crashing Pallidification** — Koniec tury: przy SP poniżej 0, 50% szans na zmianę wzorca Umiejętności.
+- **Napierające Pobladnienie** — Koniec tury: przy SP poniżej 0, 50% szans na zmianę wzorca Umiejętności.
 
 #### Gagged Pequod Town Villager
 
@@ -5785,10 +5785,10 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 
 **Pasywki:**
 
-- **Suppressed Pallidification** — Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)
-- **Captain's Orders** — Początek tury: przywraca (liczba innych żyjących sojuszników x 3) SP.
+- **Stłumione Pobladnienie** — Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)
+- **Rozkazy Kapitana** — Początek tury: przywraca (liczba innych żyjących sojuszników x 3) SP.
 - **Wstrzyknięta Nienawiść i Wrogość** — Koniec tury: przy 50% HP lub mniej zyskuje 1 Wzrost Mocy Ataku w następnej turze. (1 raz na walkę)
-- **Crashing Pallidification** — Koniec tury: przy SP poniżej 0, 50% szans na zmianę wzorca Umiejętności.
+- **Napierające Pobladnienie** — Koniec tury: przy SP poniżej 0, 50% szans na zmianę wzorca Umiejętności.
 
 ## Spotkania z Anomalią — Canto V
 
@@ -5875,11 +5875,11 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 
 **Pasywki:**
 
-- **Suppressed Pallidification** — Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)
-- **Captain's Orders** — Początek tury: przy SP innym niż -45 przywraca (liczba innych żyjących sojuszników x 5) SP.
+- **Stłumione Pobladnienie** — Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)
+- **Rozkazy Kapitana** — Początek tury: przy SP innym niż -45 przywraca (liczba innych żyjących sojuszników x 5) SP.
 Początek tury: przy SP równym -45, na koniec tury dochodzi do siebie z Paniki i SP wraca do 0.
-- **Mutilated Tattoos** — za każdym razem, gdy ginie sojusznik frakcji Pequod Town, traci 1 Licznika Oddechu i 10 SP.
-- **The Indomitable Harpooneer** — im niższe HP tej jednostki, tym więcej obrażeń zadają jej Umiejętności.
+- **Okaleczone Tatuaże** — za każdym razem, gdy ginie sojusznik frakcji Pequod Town, traci 1 Licznika Oddechu i 10 SP.
+- **Niezłomny Harpunnik** — im niższe HP tej jednostki, tym więcej obrażeń zadają jej Umiejętności.
 - **Wstrzyknięta Nienawiść i Wrogość** — Koniec tury: przy 50% Maks. HP lub mniej przechodzi do Fazy 2.
 do rozpoczęcia Fazy 2 jej HP nie spada poniżej 1.
 Początek Fazy 2: przywraca HP do 50% Maks. HP i przywołuje 4 sojuszników; na początku każdej tury nakłada [Piętno Zdobyczy] na 1 wroga z najniższym procentem aktualnego HP.
@@ -5950,10 +5950,10 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 
 **Pasywki:**
 
-- **Suppressed Pallidification** — Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)
-- **Captain's Orders** — Początek tury: przywraca (liczba innych żyjących sojuszników x 3) SP.
+- **Stłumione Pobladnienie** — Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)
+- **Rozkazy Kapitana** — Początek tury: przywraca (liczba innych żyjących sojuszników x 3) SP.
 - **Wstrzyknięta Nienawiść i Wrogość** — Koniec tury: przy 50% HP lub mniej zyskuje 1 Wzrost Mocy Ataku w następnej turze. (1 raz na walkę)
-- **Crashing Pallidification** — Koniec tury: przy SP poniżej 0, 50% szans na zmianę wzorca Umiejętności.
+- **Napierające Pobladnienie** — Koniec tury: przy SP poniżej 0, 50% szans na zmianę wzorca Umiejętności.
 
 #### Gagged Pequod Town Villager
 
@@ -6020,14 +6020,14 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 
 **Pasywki:**
 
-- **Suppressed Pallidification** — Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)
-- **Captain's Orders** — Początek tury: przywraca (liczba innych żyjących sojuszników x 3) SP.
+- **Stłumione Pobladnienie** — Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)
+- **Rozkazy Kapitana** — Początek tury: przywraca (liczba innych żyjących sojuszników x 3) SP.
 - **Wstrzyknięta Nienawiść i Wrogość** — Koniec tury: przy 50% HP lub mniej zyskuje 1 Wzrost Mocy Ataku w następnej turze. (1 raz na walkę)
-- **Crashing Pallidification** — Koniec tury: przy SP poniżej 0, 50% szans na zmianę wzorca Umiejętności.
+- **Napierające Pobladnienie** — Koniec tury: przy SP poniżej 0, 50% szans na zmianę wzorca Umiejętności.
 
 ### Spotkanie 9
 
-- **Fala 1:** Ambling Pearl ×1 (poz. 39); Green Slime ×1 (poz. 39) (wsparcie)
+- **Fala 1:** Ambling Pearl ×1 (poz. 39); Zielony Śluz ×1 (poz. 39) (wsparcie)
 
 #### Ambling Pearl
 
@@ -6115,7 +6115,7 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 gdy dochodzi do siebie z Przełamania, zyskuje 10 Green Slime.
 - **Zbierający Się Śluz** — w turze użycia Devouring Fluid Szybkość tej części wynosi 1.
 
-#### Green Slime
+#### Zielony Śluz
 
 *Wystąpienia: ×1 (poz. 39) · też jako wsparcie.*
 
@@ -6129,7 +6129,7 @@ gdy dochodzi do siebie z Przełamania, zyskuje 10 Green Slime.
 
 **Części (anatomia):**
 
-##### Green Slime
+##### Zielony Śluz
 
 | Parametr   | Wartość                                                             |
 | ---------- | ------------------------------------------------------------------- |
@@ -6146,7 +6146,7 @@ gdy dochodzi do siebie z Przełamania, zyskuje 10 Green Slime.
 
 **Pasywki:**
 
-- **Green Slime** — gdy zostaje pokonana przez Ambling Pearl, Ambling Pearl zyskuje 3 Green Slime.
+- **Zielony Śluz** — gdy zostaje pokonana przez Ambling Pearl, Ambling Pearl zyskuje 3 Green Slime.
 - **Skażający Śluz** — Koniec tury: nakłada (2 + liczba żyjących Green Slime) Zatrucia wszystkim wrogom.
 
 ### Spotkanie 10
@@ -6344,7 +6344,7 @@ gdy dochodzi do siebie z Przełamania, zyskuje 10 Green Slime.
 
 **Pasywki:**
 
-- **Darkness Deterred** — co 4 tury od zgaszenia światła, jeżeli są zgaszone Candle, zapala je sama. HP wszystkich Candle spada do 1.
+- **Odparta Ciemność** — co 4 tury od zgaszenia światła, jeżeli są zgaszone Candle, zapala je sama. HP wszystkich Candle spada do 1.
 
 #### Candle
 
@@ -6385,9 +6385,9 @@ gdy dochodzi do siebie z Przełamania, zyskuje 10 Green Slime.
 
 **Pasywki:**
 
-- **Burning Embers** — HP nie spada poniżej 1.
+- **Płonące Żarzewie** — HP nie spada poniżej 1.
 przy 1 HP zapala Candle i używa Umiejętności ataku.
-- **Sinking Darkness** — gdy wszystkie Candle są zapalone, używa Umiejętności obrony.
+- **Pogrążająca Ciemność** — gdy wszystkie Candle są zapalone, używa Umiejętności obrony.
 gdy Tarcza się wyczerpie, Candle gasną w następnej turze.
 
 ### Spotkanie 13
@@ -6603,11 +6603,11 @@ gdy Tarcza się wyczerpie, Candle gasną w następnej turze.
 
 **Pasywki:**
 
-- **Expanding Oxygen** — gdy część Fluorescence zostaje zniszczona, nakłada [Odłamek Świetlówki] wszystkim wrogom.
+- **Rozprzestrzeniający się Tlen** — gdy część Fluorescence zostaje zniszczona, nakłada [Odłamek Świetlówki] wszystkim wrogom.
 część Fluorescence odrasta po 2 turach.
 - **Oddychanie Pod Wodą** — od 2. tury, jeżeli część Fluorescence nie jest zniszczona, zyskuje 8 Oddechu w tej turze.
 zwiększa Licznik Oddechu o 3. od 2. tury, jeżeli część Fluorescence jest zniszczona, zyskuje w tej turze 2 Paraliżu i 2 Spadek Obrażeń.
-- **Siltcurrent** — od 2. tury nakłada 1 Wiązania i 1 Paraliżu Tożsamościom bez [Odłamek Świetlówki]; Tożsamości bez [Odłamek Świetlówki] tracą 3 SP.
+- **Mętny Nurt** — od 2. tury nakłada 1 Wiązania i 1 Paraliżu Tożsamościom bez [Odłamek Świetlówki]; Tożsamości bez [Odłamek Świetlówki] tracą 3 SP.
 
 #### Flotsam
 
@@ -6640,10 +6640,10 @@ zwiększa Licznik Oddechu o 3. od 2. tury, jeżeli część Fluorescence jest zn
 
 **Pasywki:**
 
-- **Harden** — otrzymuje obrażenia tylko przy wartości równej lub wyższej niż 12.
+- **Utwardzenie** — otrzymuje obrażenia tylko przy wartości równej lub wyższej niż 12.
 obrażenia poniżej 12 są zerowane.
-- **Rolling Flotsam** — gdy Dream-Devouring Siltcurrent użyje Blind Obsession, a ta jednostka nie zostanie zniszczona do końca tury, zadaje 20 obrażeń losowej Tożsamości.
-- **Destroyed Flotsam** — przy śmierci HP nie spada poniżej 1.
+- **Toczące się Szczątki** — gdy Dream-Devouring Siltcurrent użyje Blind Obsession, a ta jednostka nie zostanie zniszczona do końca tury, zadaje 20 obrażeń losowej Tożsamości.
+- **Zniszczone Szczątki** — przy śmierci HP nie spada poniżej 1.
 staje się Destroyed Flotsam.
 
 ### Spotkanie 15
@@ -6732,10 +6732,10 @@ staje się Destroyed Flotsam.
 
 **Pasywki:**
 
-- **Suppressed Pallidification** — Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)
-- **Captain of the Pequod** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
+- **Stłumione Pobladnienie** — Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)
+- **Kapitan Pequoda** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
 Koniec tury: jeżeli jest w Panice, dochodzi do siebie i SP wraca do 0.
-- **Muddled Orders** — gdy ta jednostka przechodzi w Przełamanie, na koniec tury, jeżeli SP wszystkich pozostałych sojuszników jest poniżej 0, ich SP wraca do 0.
+- **Zagmatwane Rozkazy** — gdy ta jednostka przechodzi w Przełamanie, na koniec tury, jeżeli SP wszystkich pozostałych sojuszników jest poniżej 0, ich SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Queequeg
@@ -6821,13 +6821,13 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 
 **Pasywki:**
 
-- **Suppressed Pallidification** — Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)
-- **Captain's Orders** — Początek tury: przy SP innym niż -45 przywraca (liczba innych żyjących sojuszników x 5) SP.
+- **Stłumione Pobladnienie** — Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)
+- **Rozkazy Kapitana** — Początek tury: przy SP innym niż -45 przywraca (liczba innych żyjących sojuszników x 5) SP.
 Początek tury: przy SP równym -45, na koniec tury dochodzi do siebie z Paniki i SP wraca do 0.
-- **Mutilated Tattoos** — za każdym razem, gdy ginie sojusznik frakcji Pequod Town, traci 1 Licznika Oddechu i 10 SP.
-- **The Indomitable Harpooneer** — im niższe HP tej jednostki, tym więcej obrażeń zadają jej Umiejętności.
-- **Clouded Mind** — gdy przechodzi w Przełamanie i przy SP poniżej 0 na koniec tury, jej SP wraca do 0.
-- **Engraved Hatred and Animosity** — przy 1 HP przywraca HP do 50% Maks. HP i zyskuje 2 Wzrost Mocy Ataku w następnej turze. (1 raz na walkę)
+- **Okaleczone Tatuaże** — za każdym razem, gdy ginie sojusznik frakcji Pequod Town, traci 1 Licznika Oddechu i 10 SP.
+- **Niezłomny Harpunnik** — im niższe HP tej jednostki, tym więcej obrażeń zadają jej Umiejętności.
+- **Zmącony Umysł** — gdy przechodzi w Przełamanie i przy SP poniżej 0 na koniec tury, jej SP wraca do 0.
+- **Wyryta Nienawiść i Wrogość** — przy 1 HP przywraca HP do 50% Maks. HP i zyskuje 2 Wzrost Mocy Ataku w następnej turze. (1 raz na walkę)
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Starbuck
@@ -6913,12 +6913,12 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 
 **Pasywki:**
 
-- **Suppressed Pallidification** — Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)
-- **Captain's Orders** — Początek tury: przy SP innym niż -45 przywraca (liczba innych żyjących sojuszników x 5) SP.
+- **Stłumione Pobladnienie** — Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)
+- **Rozkazy Kapitana** — Początek tury: przy SP innym niż -45 przywraca (liczba innych żyjących sojuszników x 5) SP.
 Początek tury: przy SP równym -45, na koniec tury dochodzi do siebie z Paniki i SP wraca do 0.
-- **Puncturing Harpoon** — przy trafieniu krytycznym nakłada o 1 więcej negatywnych Efektów efektami Umiejętności.
-- **Clouded Mind** — gdy przechodzi w Przełamanie i przy SP poniżej 0 na koniec tury, jej SP wraca do 0.
-- **Engraved Hatred and Animosity** — Koniec tury: przy 50% HP lub mniej zyskuje 2 Pośpiechu i 2 Wzrost Mocy Ataku w następnej turze. (1 raz na walkę)
+- **Przebijający Harpun** — przy trafieniu krytycznym nakłada o 1 więcej negatywnych Efektów efektami Umiejętności.
+- **Zmącony Umysł** — gdy przechodzi w Przełamanie i przy SP poniżej 0 na koniec tury, jej SP wraca do 0.
+- **Wyryta Nienawiść i Wrogość** — Koniec tury: przy 50% HP lub mniej zyskuje 2 Pośpiechu i 2 Wzrost Mocy Ataku w następnej turze. (1 raz na walkę)
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ### Spotkanie 16
@@ -6989,11 +6989,11 @@ Początek tury: przy SP równym -45, na koniec tury dochodzi do siebie z Paniki 
 
 **Pasywki:**
 
-- **Price of Nobility** — za każdym razem, gdy zyskuje Ego innych postaci, Poziom Ataku i Poziom Obrony rosną
+- **Cena Szlachetności** — za każdym razem, gdy zyskuje Ego innych postaci, Poziom Ataku i Poziom Obrony rosną
 po przegranej w Starciu z określoną Umiejętnością traci SP
 - **Ahab** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
 Koniec tury: jeżeli jest w Panice, dochodzi do siebie, SP wraca do 0, a w następnej turze zyskuje 2 Wzrost Mocy Ataku i 2 Wzrost Mocy Obrony.
-- **Pip's Sin and Innocence** — Początek fazy: zyskuje 20 Pipów.
+- **Grzech i Niewinność Pipa** — Początek fazy: zyskuje 20 Pipów.
 Koniec tury: przywraca 3 SP za każde 1 Pipy.
 Koniec tury: jeżeli [Ego Pipa] wynosi 0, przechodzi w Przełamanie w następnej turze.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.

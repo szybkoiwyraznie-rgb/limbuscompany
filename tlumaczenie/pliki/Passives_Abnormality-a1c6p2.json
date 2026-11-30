@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=816401].name": {
-      "pl": "Self-loathing",
+      "pl": "Wstręt do Siebie",
       "kr_sha256": "20c98127bee269dcb04972b3e52e220c57a95100775c4d67ee5b2b3d04f75c04",
       "en_sha256": "3eb82622b8740ba0fb0ee63bd3fa2c905ec8af071170f11743c944094c36b085",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=816402].name": {
-      "pl": "Explosive Emotions",
+      "pl": "Wybuchowe Emocje",
       "kr_sha256": "5c99a1aadc3de7dc9f6d8fec2fe8c8050cb33ba2d397f70af72608c059372451",
       "en_sha256": "0a5b132bdfa46f18ba25e00598f0626b7007fa70d14610009acb99270f586f58",
       "origin": "ai"
@@ -55,19 +55,19 @@
       "origin": "ai"
     },
     "dataList[id=816403].name": {
-      "pl": "Deep Bereavement",
+      "pl": "Głęboka Żałoba",
       "kr_sha256": "5d01c7b3a6a699b97db0c2406461d95aa7f130a5b7c3a94e29d89bd6340fc746",
       "en_sha256": "24e5f72da90993c03641f240a1873c7e62e1fc9f51c7e4789bcb214433bce4e2",
       "origin": "ai"
     },
     "dataList[id=816404].desc": {
-      "pl": "NOTHING TO SEE HERE",
+      "pl": "NIC TU NIE MA",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
       "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131",
       "origin": "ai"
     },
     "dataList[id=816404].name": {
-      "pl": "NOTHING TO SEE HERE",
+      "pl": "NIC TU NIE MA",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
       "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=816405].name": {
-      "pl": "Spite-driven",
+      "pl": "Napędzany Złością",
       "kr_sha256": "9a9910bfc060995066ea22cdbecbc129521df8754db020ea692bbde468d31fa6",
       "en_sha256": "1e8d338b582991a3946acb5d8fe84cb01137d0e09f21fbd298e93a85ede157ab",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=816406].name": {
-      "pl": "Heart of Vengeance",
+      "pl": "Serce Zemsty",
       "kr_sha256": "f0f290237cbda61073e1fc1955e4da30e3f0cb120f5303519124d3369c5d5056",
       "en_sha256": "71f00642b29df532cfe3660c7ef825dc30475ccb12ad4b63ac973248a1a79354",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=816407].name": {
-      "pl": "Fathomless Wrath",
+      "pl": "Niezgłębiony Gniew",
       "kr_sha256": "aa1fc27012456ab23b5fe306aa8263a8094b7bc40e8801cc761d1fb681ce5a5d",
       "en_sha256": "323997003e72f2ead826841424074f78c19fd22d05889c119d6687d2a4dfeff9",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=816501].name": {
-      "pl": "Endless Insecurity",
+      "pl": "Nieustające Poczucie Niższości",
       "kr_sha256": "5e1a9207b002346af571521e7ab0349f4a35aa46cf28d5699977317a4049a740",
       "en_sha256": "7840863aa2a214615f4efe63bc5ea46f22a481a4f7cc924a9a1a3d98486d7516",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=816502].name": {
-      "pl": "Directed Wrath",
+      "pl": "Ukierunkowany Gniew",
       "kr_sha256": "ec50e87e207f163c375b28e605391a6312f5deb8896c77110cd6ea805599f53b",
       "en_sha256": "b5a34fa2fe4f9e68591b5afd4a463ebfa3d9f96eed8b9ff20ca8440073bc201e",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=816503].name": {
-      "pl": "Predation",
+      "pl": "Drapieżność",
       "kr_sha256": "92ea4bfceedd42c9edc5e86b5661716fa3b6787f01c3fed8604d5a58d79418b5",
       "en_sha256": "fa68705a68199e91029dbb5bd3247defb55760edbe26cf3010b1a14bbd429d29",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=816504].name": {
-      "pl": "Marked",
+      "pl": "Oznaczony",
       "kr_sha256": "7e8f90bd8ee5bc408867138e5704da86cac544457a56105612663e35710f72f0",
       "en_sha256": "9a2e1f2d2519b988e481b7e4f1188ff69bc4efbb9196d0ab2c9c22b215745eef",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=816505].name": {
-      "pl": "A Place for Me",
+      "pl": "Moje Miejsce",
       "kr_sha256": "62174ab666141eb77fa58f166c545dbe0ada11fbfd81f2a80cfb0ac17604015a",
       "en_sha256": "b7e385e37633e0eb011f148fff09c22358cbc805ecde3de526a16e06325eb50f",
       "origin": "ai"

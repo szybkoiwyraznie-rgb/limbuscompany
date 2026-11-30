@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=40003803].name": {
-      "pl": "Swiftblade",
+      "pl": "Szybkie Ostrze",
       "kr_sha256": "0c28f0c87c9e1b201421b7a5a0c72371289a0b0ccf3a4afb5bbe2e6eb0640ef5",
       "en_sha256": "7c70c6fe464aabf0ceb3238ac04018ddade68854108f211a570536343b076646",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=40003901].name": {
-      "pl": "Dimensional Bag [Ezra]",
+      "pl": "Torba Wymiarowa [Ezra]",
       "kr_sha256": "2521ab011458119466e922b86670be377ab362006469fc4ccdc5c7150d3a3961",
       "en_sha256": "bab561663ba855b8b143e57af5ca621cc530670b6e899dc0b8ce574fd9e53c16",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=40004001].name": {
-      "pl": "Fugitive",
+      "pl": "Zbieg",
       "kr_sha256": "0564865289f3804c3dae102007931f2f9fa41d86768aeae9ed98390d04bc2efa",
       "en_sha256": "c6457a1eae0cf4c4cd272a63105d398b8753124f101f6793f75b122bec70ab00",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=40004006].name": {
-      "pl": "Fate Lost",
+      "pl": "Utracony Los",
       "kr_sha256": "0c3443d129e717d19fcf6ce39ce1c37ce8a9aff67990b36e154f719d3b7d4217",
       "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591",
       "origin": "ai"

@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=809901].name": {
-      "pl": "The Big Brother",
+      "pl": "Starszy Brat",
       "kr_sha256": "ad9e1976f9faa93c80873d3ef710642b40235d7e2d4a6751f9969f6c5487acc8",
       "en_sha256": "7de59d22c9a12fa3a9361b572571bccfea142dce72b20a8179b5a37c73ca28a3",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=809903].name": {
-      "pl": "Domineer",
+      "pl": "Przytłaczanie",
       "kr_sha256": "87f9986f3c491022ccd643fdd2cd2179303643f554464813876ec0f91f49fced",
       "en_sha256": "2e1dce001f2501ca7f3460c1f3566e8506bd1a29522fc7d3d9c0269de5d1aa7b",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=809905].name": {
-      "pl": "In the World of Bristly",
+      "pl": "W Świecie Szczeciny",
       "kr_sha256": "e7e03c8959d6caee6c3bb0b8ef7daaf70e4477407a01e209d256211679e34cdb",
       "en_sha256": "46115ae63a054d59f74e64ce9c20a994d7b47f4ebc381094ebc7df6f00f6cfb3",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=9008801].name": {
-      "pl": "Ineffable Shape",
+      "pl": "Niewysłowiony Kształt",
       "kr_sha256": "05f1f4ded0737ba57b0f019a5c4cd774a9bd636514424f0ca62a5d5445908669",
       "en_sha256": "84ab7efc919b4ca1643e51408c0248293a7315fc96bc1890ebe61fc065e04ad0",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=9008901].name": {
-      "pl": "Pallidification",
+      "pl": "Pobladnienie",
       "kr_sha256": "4efad9903bd2bae3549463ec77b281aec2bfd6aec69b961b677f7aa3baefde38",
       "en_sha256": "87338deebe7410e7ef70c437744445a103cd8491a53619c25feafd22b487e280",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=9008902].name": {
-      "pl": "Crashing Filth",
+      "pl": "Napierający Brud",
       "kr_sha256": "bcc07a8414f40bb58677ea848dd4d496ebe8f8074dae8299a0f5972d08a82dfb",
       "en_sha256": "c8293d5bc16e57d8b4b2a4955588c890bd2d53d4209da9c0d186f03e806cdfbf",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=9008903].name": {
-      "pl": "Spreading Flames",
+      "pl": "Rozprzestrzeniający się Plugawy Ogień",
       "kr_sha256": "bf7d13a16ec835382eac7ef2bf1a36d1c07eaedc3a9e70c6cae4a34aefe98365",
       "en_sha256": "9e5ba0d17b66c982c46b56aca05408872e0f78c740160e74f1e02f85fedefb83",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=9009001].name": {
-      "pl": "Spreading Flames",
+      "pl": "Rozprzestrzeniający się Plugawy Ogień",
       "kr_sha256": "bf7d13a16ec835382eac7ef2bf1a36d1c07eaedc3a9e70c6cae4a34aefe98365",
       "en_sha256": "9e5ba0d17b66c982c46b56aca05408872e0f78c740160e74f1e02f85fedefb83",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=9009101].name": {
-      "pl": "Healing Resentment",
+      "pl": "Leczenie Urazy",
       "kr_sha256": "34c4d75a7cc407610d8cdbd44c18485312ad709275d906a60168f528cd67ce6f",
       "en_sha256": "a426e1fb54380ee24449b57bf2b8d78ee245491c15bc0d7809f69b704f89b4a4",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=9009201].name": {
-      "pl": "Cumulating Organic Material",
+      "pl": "Gromadzący się Materiał Organiczny",
       "kr_sha256": "2612237bdb2b50bc988dca29355b22c01d9dfc334271aa0efa253ad6b25afb16",
       "en_sha256": "86d4fa3d41084434e6031a4aa492f9496e6c742522b158d9f139243eb91a22df",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=9009202].name": {
-      "pl": "Disintegrating Inorganic Material",
+      "pl": "Rozpadający się Materiał Nieorganiczny",
       "kr_sha256": "369d7ba1fb0b100a954312cf8a28bd4af905aa4da0c6e27a8576b71a9603598a",
       "en_sha256": "d4a9b5323d59e1b4c19bc988f87ababcc63a5d4986a82fcc75e3bba95b3cb0ee",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=9009301].name": {
-      "pl": "Intertwined Organic Material",
+      "pl": "Spleciony Materiał Organiczny",
       "kr_sha256": "6b9fde6aa430461b66122799c1eb273222d67437f471886e873f2dd86dd26ca6",
       "en_sha256": "0a9af593ab224fe7a7d05605af39d3febcdbc7655b6f0c935b224e2a93f51311",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=9009302].name": {
-      "pl": "Scattered Inorganic Material",
+      "pl": "Rozrzucony Materiał Nieorganiczny",
       "kr_sha256": "cbcfd0b414190d7b3cc6be8ccf7221b9e4cac2cc6fafe1670424555004cfbd8f",
       "en_sha256": "c28b51f9a533b398c6c71a5214610c381b79a7d61bb1789b5110b670ab7ab367",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=9009401].name": {
-      "pl": "Organic Breathing",
+      "pl": "Organiczny Oddech",
       "kr_sha256": "bb825ab56f496f57b01cdcca2976e328f069befaf82a4b3d1993cf3738a913b8",
       "en_sha256": "d77bf92c7d31b8075a0a4f1691c4a72134a7d4071b8a2b07749fc6d00989a612",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=9009501].name": {
-      "pl": "Organic Hardening",
+      "pl": "Organiczne Twardnienie",
       "kr_sha256": "0b63057c759254a3f1af66f261f382dcbe4a3c592b59dfec4f2257249e55051e",
       "en_sha256": "03d8627b2ddd3e41757af0e4d3b380e1423fcecb4e390a060b1f0f63e074be14",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=9009602].name": {
-      "pl": "Little Vengeance",
+      "pl": "Mała Zemsta",
       "kr_sha256": "5443d4752dd0f4f545bcd4e605ba754331849c84afc8270abab1c25898c7dc03",
       "en_sha256": "03d93def196c479631b15086dbdad52f2061b50f56efba52c2ff331392b98136",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=9009603].name": {
-      "pl": "Multifold Retribution",
+      "pl": "Wielokrotny Odwet",
       "kr_sha256": "7403d4a9fc1db23096cf3091775d3c8e9c32f22decc803933cc8bae01c1ddcb6",
       "en_sha256": "cb25a2398d7d56e0cc3329858a2ce3722244d21b7037eb94f437a9c1f666a6de",
       "origin": "ai"

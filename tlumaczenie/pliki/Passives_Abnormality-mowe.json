@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=834801].name": {
-      "pl": "Burst Bloodbag",
+      "pl": "Pęknięty Worek Krwi",
       "kr_sha256": "28c0b9089beb36c027828df9f24c7decb85fc9bba91009349c44caf02b562b7a",
       "en_sha256": "46895d1faddac8eb67ad9e21b0313b47f9aea1357e1e273f678d5ee6ff4458f2",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=834802].name": {
-      "pl": "The Seventh Kindred",
+      "pl": "Siódmy Pokrewny",
       "kr_sha256": "96943e7e419fdd4205693e1f0edf8cc691c37f846a6db744569928260c05fb0d",
       "en_sha256": "af704d9ead67f2b3624e8ab6f4f54bf1d15a2386f724488752d4e6c2e25f0ee5",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=835001].name": {
-      "pl": "Stored Blood",
+      "pl": "Zgromadzona Krew",
       "kr_sha256": "4cddfc64fc89594089142ab57f64e0284e2372b3d62ca0c5cb8a5f96e7d010b5",
       "en_sha256": "7ee53fcd551fe6110cbc9814c3ee5ca453bfbd3d86a01699d68bbdcdb2f4c08f",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=835002].name": {
-      "pl": "Must Retain Blood",
+      "pl": "Nie Wolno Tracić Krwi",
       "kr_sha256": "9bac363768e0d8041f122503670575f239dd38b07c13c0fac01ce3a12df5e0fb",
       "en_sha256": "955f75e936ebfdb39ba0602335f015026c74b8b4efd1ea8cdd2fb070de721fa2",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=835003].name": {
-      "pl": "The Prince's Frenzy",
+      "pl": "Szał Księcia",
       "kr_sha256": "96de31879a0c77f765686fba7a44e386ddfb6c646e7b107f617c43f20f0b8a4f",
       "en_sha256": "ee969a3c1b89921d6885338adcd7770df81e22c24982985167eb85425b2b768d",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=835004].name": {
-      "pl": "Hardblood Glaive",
+      "pl": "Glewia z Twardej Krwi",
       "kr_sha256": "d60e8eb668fd41d16780710180de4aa7f0f447a11581985d4874b1a4529ac159",
       "en_sha256": "d9d54475f244d368e99b2b5079b4e24a7439473817c0b8f9dca257023ce1e413",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=835005].name": {
-      "pl": "Sanguivore - Coagulation",
+      "pl": "Krwiożerczość - Twardnienie",
       "kr_sha256": "b06b2173fcc697ae113c56d1735b75b28b60c8cef763b2c07713ce621b6b2611",
       "en_sha256": "4d3697b6026afabe384d5d888c637170aafea2a3c76911e6098cd863f1cb20fd",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=9014501].name": {
-      "pl": "Blood Coagulation",
+      "pl": "Twardnienie Krwi",
       "kr_sha256": "c8fe864e7f987789459277c524ddad7f8de09616f617ca989c4489bd65a1a828",
       "en_sha256": "e08cd13e7a8656e32f7a9a948280884c744cb6f5e62d8ede27aee63d8d434981",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=9014502].name": {
-      "pl": "Thirst for Blood",
+      "pl": "Pragnienie Krwi",
       "kr_sha256": "4b94694fdeed2eae338be4e399650f785ff8c4a6cda60d53e664485482d14e89",
       "en_sha256": "4559c8efe9157961877671bfb202a844aa6b98f0508b5e40d1628bdcba234abd",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=9014503].name": {
-      "pl": "Bloodsucking",
+      "pl": "Wysysanie Krwi",
       "kr_sha256": "1d211cba5340433939b6a5cf02fce6a7b29f309e1a66895d5eac14d58ef12065",
       "en_sha256": "a20c5b6b1308d41fdd4583fbeb77a3546e18587cceaa5efd16250e5eb44f35d1",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=9014801].name": {
-      "pl": "Rough Bloodsucking",
+      "pl": "Brutalne Wysysanie Krwi",
       "kr_sha256": "f390e715563aac214dc4dd9002da72e645033c52b18262c8950080d433315cb3",
       "en_sha256": "a01364ca5ae905765ae9c6909d46592301bb3a96273c9f27a720bf208f4eef73",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=9014802].name": {
-      "pl": "Power Leakage",
+      "pl": "Upływ Prądu",
       "kr_sha256": "83fd172972ee88c9c902f72dbb9227663c454dcefabfade3b8749e174e6d8e3a",
       "en_sha256": "358e536fefa3b3a82814d9f09a9350a794121058ea1d58b4195aecceb3b41076",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=9014803].name": {
-      "pl": "Tenacious",
+      "pl": "Wytrwałość",
       "kr_sha256": "071431c5f6cfca485d46d8e76fa2d3ef91648024ad500f49f71944911c800dae",
       "en_sha256": "bae5b8ace4432d798eada119f65d8b0714903e8a114f28693302fbeb41d1ee58",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=9015101].name": {
-      "pl": "Blood to Brain",
+      "pl": "Krew do Mózgu",
       "kr_sha256": "6fe6c094b049f5b5277d58ae061c3d053ba55fd647c6329ad2ce4e6e2fc654d9",
       "en_sha256": "cce2a2fd75153ec08fdbf7e34d5bb6f6f6c7c8ebeeb1a0d2d76abe2394cced56",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=9015102].name": {
-      "pl": "Prosthesis Model - L37",
+      "pl": "Model Protezy - L37",
       "kr_sha256": "e7679977f74e06ae62be01588e3097ec34d8f90153c68160d01189a7e445df90",
       "en_sha256": "bf7ecc627038593b0648f707f4cc767b337bbeec5e3f23b29d53e8b01da9391d",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=9015201].name": {
-      "pl": "A Young Kindred",
+      "pl": "Młody Pokrewny",
       "kr_sha256": "1bd03b99eb0c0eee9565922d8e65ab3d49287c146b89b7d888951ca7e902db3a",
       "en_sha256": "837acfdbf0236bcf8b65294eb09a3cb612561e9534dc595bb11016c7f8fcc25b",
       "origin": "ai"

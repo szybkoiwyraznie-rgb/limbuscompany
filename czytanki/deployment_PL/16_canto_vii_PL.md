@@ -54,11 +54,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Bloodfiend Hunter** — jeżeli cel to \<Bloodfiend> lub \<Bloodbag>, zadaje +10% obrażeń
-- **Aggressive Hunting Techniques** — przy trafieniu wroga Umiejętnością ataku 10% szans na nałożenie 2 Licznika [Rozdarcie]
-- **Anti-Bloodfiend Hammer** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
-- **Styptics** — Koniec tury: jeżeli ta jednostka ma [Krwawienie], traci 1 Licznika [Krwawienie]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Łowca Krwiożerców** — jeżeli cel to \<Bloodfiend> lub \<Bloodbag>, zadaje +10% obrażeń
+- **Agresywne Techniki Łowieckie** — przy trafieniu wroga Umiejętnością ataku 10% szans na nałożenie 2 Licznika [Rozdarcie]
+- **Młot na Krwiożerców** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
+- **Środki Hamujące Krwawienie** — Koniec tury: jeżeli ta jednostka ma [Krwawienie], traci 1 Licznika [Krwawienie]
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Prideful Fanghunt Office Fixer
 
@@ -106,11 +106,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Bloodfiend Hunter** — jeżeli cel to \<Bloodfiend> lub \<Bloodbag>, zadaje +10% obrażeń
-- **Aggressive Hunting Techniques** — przy trafieniu wroga Umiejętnością ataku 10% szans na nałożenie 2 Licznika [Rozdarcie]
-- **Anti-Bloodfiend Hammer** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
-- **Styptics** — Koniec tury: jeżeli ta jednostka ma [Krwawienie], traci 1 Licznika [Krwawienie]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Łowca Krwiożerców** — jeżeli cel to \<Bloodfiend> lub \<Bloodbag>, zadaje +10% obrażeń
+- **Agresywne Techniki Łowieckie** — przy trafieniu wroga Umiejętnością ataku 10% szans na nałożenie 2 Licznika [Rozdarcie]
+- **Młot na Krwiożerców** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
+- **Środki Hamujące Krwawienie** — Koniec tury: jeżeli ta jednostka ma [Krwawienie], traci 1 Licznika [Krwawienie]
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7-4 · O TYM, CO NAS SPOTKAŁO PO OPUSZCZENIU PIECZY CZERWONEGO SPOJRZENIA
 
@@ -162,11 +162,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Bloodfiend Hunter** — jeżeli cel to \<Bloodfiend> lub \<Bloodbag>, zadaje +10% obrażeń
-- **Aggressive Hunting Techniques** — przy trafieniu wroga Umiejętnością ataku 10% szans na nałożenie 2 Licznika [Rozdarcie]
-- **Anti-Bloodfiend Hammer** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
-- **Styptics** — Koniec tury: jeżeli ta jednostka ma [Krwawienie], traci 1 Licznika [Krwawienie]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Łowca Krwiożerców** — jeżeli cel to \<Bloodfiend> lub \<Bloodbag>, zadaje +10% obrażeń
+- **Agresywne Techniki Łowieckie** — przy trafieniu wroga Umiejętnością ataku 10% szans na nałożenie 2 Licznika [Rozdarcie]
+- **Młot na Krwiożerców** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
+- **Środki Hamujące Krwawienie** — Koniec tury: jeżeli ta jednostka ma [Krwawienie], traci 1 Licznika [Krwawienie]
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Prideful Fanghunt Office Fixer
 
@@ -214,11 +214,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Bloodfiend Hunter** — jeżeli cel to \<Bloodfiend> lub \<Bloodbag>, zadaje +10% obrażeń
-- **Aggressive Hunting Techniques** — przy trafieniu wroga Umiejętnością ataku 10% szans na nałożenie 2 Licznika [Rozdarcie]
-- **Anti-Bloodfiend Hammer** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
-- **Styptics** — Koniec tury: jeżeli ta jednostka ma [Krwawienie], traci 1 Licznika [Krwawienie]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Łowca Krwiożerców** — jeżeli cel to \<Bloodfiend> lub \<Bloodbag>, zadaje +10% obrażeń
+- **Agresywne Techniki Łowieckie** — przy trafieniu wroga Umiejętnością ataku 10% szans na nałożenie 2 Licznika [Rozdarcie]
+- **Młot na Krwiożerców** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
+- **Środki Hamujące Krwawienie** — Koniec tury: jeżeli ta jednostka ma [Krwawienie], traci 1 Licznika [Krwawienie]
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7-6 · O STRASZLIWYM POJEDYNKU, KTÓRY CINQ Z NASZĄ FIKSERKĄ STOCZYŁO
 
@@ -342,12 +342,12 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -397,12 +397,12 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -456,12 +456,12 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -511,12 +511,12 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -572,16 +572,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Blood-tinged Scissorblades** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7-11 · O BITWIE, KTÓRA STAŁA SIĘ UDZIAŁEM LIMBUS COMPANY I DON QUIXOTE
 
@@ -633,12 +633,12 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -688,12 +688,12 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -749,16 +749,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Blood-tinged Scissorblades** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Mad Fashionista Bloodfiend
 
@@ -812,16 +812,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Blood-tinged Scissorblades** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7-12 · O OPOWIEŚCI, KTÓREJ POLEGLI KRWIOŻERCY MIMO STARAŃ DOKOŃCZYĆ NIE ZDOŁALI
 
@@ -873,12 +873,12 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -928,12 +928,12 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -989,16 +989,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Blood-tinged Scissorblades** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Insane Fashionista Bloodfiend
 
@@ -1052,16 +1052,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Blood-tinged Scissorblades** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7-13 · W KTÓRYM TRWAJĄ DALEJ NARRACJA ATRAKCJI ORAZ ZAGADKI
 
@@ -1113,12 +1113,12 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -1168,12 +1168,12 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -1229,16 +1229,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Blood-tinged Scissorblades** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Mad Fashionista Bloodfiend
 
@@ -1292,16 +1292,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Blood-tinged Scissorblades** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7-14 · W KTÓRYM MOWA O NIESPODZIEWANYCH FAKTACH DOTYCZĄCYCH KRWIOŻERCÓW
 
@@ -1353,12 +1353,12 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -1408,12 +1408,12 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -1469,16 +1469,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Blood-tinged Scissorblades** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Mad Fashionista Bloodfiend
 
@@ -1532,16 +1532,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Blood-tinged Scissorblades** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7-15 · W KTÓRYM GRZESZNICY DZIELĄ SIĘ WRAŻENIAMI Z LA MANCHALANDU
 
@@ -1593,12 +1593,12 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -1654,16 +1654,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Blood-tinged Scissorblades** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Mad Fashionista Bloodfiend
 
@@ -1717,16 +1717,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Blood-tinged Scissorblades** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Embellished Bloodbag
 
@@ -1774,12 +1774,12 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -1869,16 +1869,16 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **I'll Cut You First!** — priorytet: [Cel Szycia].
-- **I Don't Need Ugly Things!!** — jeżeli istnieją wrogowie z HP równym 30% lub mniej, używa Umiejętności „I Don't Need Ugly Things!!”.
-- **Blood... Blood... Blood...!** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Ciebie Wytnę Pierwszego!** — priorytet: [Cel Szycia].
+- **Nie Potrzebuję Brzydkich Rzeczy!!** — jeżeli istnieją wrogowie z HP równym 30% lub mniej, używa Umiejętności „I Don't Need Ugly Things!!”.
+- **Krew... Krew... Krew...!** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
 przy dochodzeniu do siebie z Paniki:
 - zużywa 30 [Krwawa Uczta], by zyskać 2 [Wzrost Mocy Ataku] i 1 [Zakrwawione Ostrza Nożyc] w następnej turze, oraz przywraca 20 SP.
 - jeżeli nie udało się zużyć [Krwawa Uczta], zyskuje 30 [Krwawienie], natychmiast uruchamia obrażenia od [Krwawienie], po czym traci 3 Licznika [Krwawienie]. Następnie w następnej turze zyskuje 2 [Wzrost Mocy Ataku], 2 [Wzrost Obrażeń] i przywraca 20 SP.
-- **It's Not Over Yet** — przybiera nowy wzorzec przy 40% Maks. HP tej jednostki
+- **To Jeszcze Nie Koniec** — przybiera nowy wzorzec przy 40% Maks. HP tej jednostki
 po zmianie wzorca zyskuje co turę 10 [Krwawienie] i 2 [Zakrwawione Ostrza Nożyc].
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypływa na powierzchnię.
 
 ### Etap 7-17 · W KTÓRYM CIĄGNĄ SIĘ LICZNE DAWNE PRZYGODY DON QUIXOTE
@@ -1915,9 +1915,9 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Weakling Mark** — wygrana w Starciu: nakłada debuff [Słabeusz] na cel
-- **The Wicked Caitiffs** — uwielbia znęcać się nad słabszymi
-- **Bullies** — Moc Starcia +1 przy atakowaniu wroga z debuffem [Słabeusz]
+- **Znak Słabeusza** — wygrana w Starciu: nakłada debuff [Słabeusz] na cel
+- **Nikczemne Łotry** — uwielbia znęcać się nad słabszymi
+- **Łobuzy** — Moc Starcia +1 przy atakowaniu wroga z debuffem [Słabeusz]
 
 ### Etap 7-18 · O WYPRAWIE PO HEŁM MAMBRINA ORAZ ROZDANYCH ROLACH
 
@@ -1971,9 +1971,9 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **An Encounter of Moderate Difficulty** — zadaje +15% obrażeń
-- **The Man-eating Bear** — zadaje +25% obrażeń celom z 50% HP lub mniej
-- **Big & Scary** — podczas Starcia przeciwnik czasem traci 1 SP — może
+- **Starcie o Umiarkowanej Trudności** — zadaje +15% obrażeń
+- **Niedźwiedź Ludojad** — zadaje +25% obrażeń celom z 50% HP lub mniej
+- **Wielki i Straszny** — podczas Starcia przeciwnik czasem traci 1 SP — może
 
 ## Część: Canto VII · część 2 (`a1c7p2`)
 
@@ -2021,11 +2021,11 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -2069,11 +2069,11 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -2123,15 +2123,15 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7-22 · O UKRYTYCH KRWIOŻERCACH ORAZ FIKSERACH, KTÓRZY PRZESZLI TĘDY PIERWSI
 
@@ -2177,11 +2177,11 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -2225,11 +2225,11 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -2279,15 +2279,15 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### "Ghost" Bloodfiend of Prayers
 
@@ -2335,15 +2335,15 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7-23 · W KTÓRYM OPOWIEDZIANA ZOSTAJE HISTORIA „SAMOTNY KRÓL I NIEGDYŚ SZCZĘŚLIWA RODZINA”
 
@@ -2389,11 +2389,11 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -2437,11 +2437,11 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -2491,15 +2491,15 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### "Ghost" Bloodfiend of Prayers
 
@@ -2547,15 +2547,15 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7-24 · O KAJĄCYCH SIĘ KRWIOŻERCACH I OSOBLIWEJ ANKIECIE
 
@@ -2601,11 +2601,11 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -2649,11 +2649,11 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -2703,15 +2703,15 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### "Ghost" Bloodfiend of Prayers
 
@@ -2759,21 +2759,21 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7-26 · O ZAŻARTYM BOJU MIĘDZY RYCERZEM BIAŁEGO KSIĘŻYCA A DZIELNĄ DON QUIXOTE
 
-- **Fala 1:** The Knight of the White Moon ×1 (poz. 50)
+- **Fala 1:** Rycerz Białego Księżyca ×1 (poz. 50)
 
-#### The Knight of the White Moon
+#### Rycerz Białego Księżyca
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -2902,17 +2902,17 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Festive Sounds** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -2956,17 +2956,17 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Festive Sounds** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -3016,22 +3016,22 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Festive Mood** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Bloodfiend of the Joyful Parade
 
@@ -3079,22 +3079,22 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Festive Mood** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7-32 · W KTÓRYM OPOWIEDZIANO O NIEWDZIĘCZNOŚCI CASSETTIEGO I ŻAŁOSNYCH SŁOWACH PIEŚNI
 
@@ -3140,17 +3140,17 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Festive Sounds** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -3194,17 +3194,17 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Festive Sounds** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -3254,22 +3254,22 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Festive Mood** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Bloodfiend of the Joyful Parade
 
@@ -3317,22 +3317,22 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Festive Mood** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7-33 · W KTÓRYM TRWA DALEJ PARADA ROZPACZY
 
@@ -3378,17 +3378,17 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Festive Sounds** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -3432,17 +3432,17 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Festive Sounds** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -3492,22 +3492,22 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Festive Mood** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Bloodfiend of the Joyful Parade
 
@@ -3555,22 +3555,22 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Festive Mood** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7-34 · O TYM, CO PRZYTRAFIŁO SIĘ PIĘKNEJ DULCYNEI I DON QUIXOTE
 
@@ -3616,17 +3616,17 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Festive Sounds** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -3670,17 +3670,17 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Festive Sounds** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -3730,22 +3730,22 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Festive Mood** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Bloodfiend of the Joyful Parade
 
@@ -3793,22 +3793,22 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Festive Mood** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ### Etap 7-35 · CIĄG DALSZY, W KTÓRYM MOWA O WSPOMNIENIACH NIEZBĘDNYCH DO WYJAŚNIENIA TEJ OPOWIEŚCI PRZYGODOWEJ
 
@@ -3890,28 +3890,28 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Parade of Happiness** — przybiera nowy wzorzec, gdy HP tej jednostki po raz pierwszy spada do 66% lub mniej
+- **Parada Szczęścia** — przybiera nowy wzorzec, gdy HP tej jednostki po raz pierwszy spada do 66% lub mniej
 
 po zmianie wzorca:
 - Min. i Maks. Szybkość +1
 - zmienia własne [Kwitnące Ciernie] w [Krwawo Utkany Cierń]
 - co turę wszyscy sojusznicy zyskują 3 [Gorączka Święta] i 3 [Kwitnące Ciernie]
-- **Eternal Parade of Happiness** — przybiera nowy wzorzec, gdy HP tej jednostki po raz pierwszy spada do 33% lub mniej
+- **Wieczna Parada Szczęścia** — przybiera nowy wzorzec, gdy HP tej jednostki po raz pierwszy spada do 33% lub mniej
 
 po zmianie wzorca:
 - Min. i Maks. Szybkość +2
 - używa potężnej Umiejętności, po czym Osłabia Odporność na Cięcia, Przebicie i Uderzenie (+0.5)
 - zmienia własne [Kwitnące Ciernie] i [Krwawo Utkany Cierń] w [Ulepiony z Krwi Cierń]
 - co turę wszyscy sojusznicy zyskują 5 [Gorączka Święta] i 5 [Kwitnące Ciernie]
-- **The Parade Repeats for Eternity** — Koniec tury: przy 5+ [Niedoskonała Parada], używa w następnej turze potężnej Umiejętności
-- **The Parade's Lady** — Początek tury: zyskuje 8 [Ochrona]
+- **Parada Powtarza się Wiecznie** — Koniec tury: przy 5+ [Niedoskonała Parada], używa w następnej turze potężnej Umiejętności
+- **Pani Parady** — Początek tury: zyskuje 8 [Ochrona]
 - za każdą śmierć sojusznika zyskuje o 1 mniej [Ochrona] na Początku tury
 Koniec tury: jeżeli ta jednostka nie otrzymała obrażeń HP w tej turze, zyskuje 2 [Pośpiech] w następnej turze
-- **This isn't how it ends** — Koniec tury: jeżeli nie ma żyjących sojuszników ani sojuszników rezerwowych, w następnej turze zużywa całe [Gorączka Święta] i [Niedoskonała Parada] i przechodzi w Przełamanie (uruchamia się natychmiast, jeżeli na Początku tury nie ma żyjących sojuszników)
+- **To Nie Może się Tak Skończyć** — Koniec tury: jeżeli nie ma żyjących sojuszników ani sojuszników rezerwowych, w następnej turze zużywa całe [Gorączka Święta] i [Niedoskonała Parada] i przechodzi w Przełamanie (uruchamia się natychmiast, jeżeli na Początku tury nie ma żyjących sojuszników)
 
 w turze po Przełamaniu przywołuje 2 Kindred Bloodfiends
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki. gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypełnia powierzchnię.
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki. gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypełnia powierzchnię.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
 
 #### Bloodfiend of the Joyful Parade
 
@@ -3970,19 +3970,19 @@ w turze po Przełamaniu przywołuje 2 Kindred Bloodfiends
 
 **Pasywki:**
 
-- **Festive Mood** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
 
 #### Disgraced Bloodbag
 
@@ -4041,7 +4041,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 
 #### Bloodbag of the Painful Parade
@@ -4095,15 +4095,15 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 **Pasywki:**
 
-- **Festive Sounds** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Thirst for Blood** — priorytet: cele z [Krwawienie]
+- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -4164,7 +4164,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 
 #### Bloodbag of the Rear Parade
@@ -4218,15 +4218,15 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 **Pasywki:**
 
-- **Festive Sounds** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Thirst for Blood** — priorytet: cele z [Krwawienie]
+- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -4287,19 +4287,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Festive Mood** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
 
 ## Pula Canto VII · część 2 (`a1c7p2`) — jednostki bez przypisanego etapu
 
@@ -4453,7 +4453,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Last Struggle** — przy 15% HP Szybkość jednostki zostaje ustalona na 1 i zyskuje 1 Spadek Mocy Ataku.
+- **Ostatnia Walka** — przy 15% HP Szybkość jednostki zostaje ustalona na 1 i zyskuje 1 Spadek Mocy Ataku.
 nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Cries Seeking Something'.
 
 #### Stary Parasol
@@ -4492,7 +4492,7 @@ nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Cries S
 
 **Pasywki:**
 
-- **Old and Abandoned** — gdy ta jednostka zostaje pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.
+- **Stary i Porzucony** — gdy ta jednostka zostaje pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.
 wszystkie Części Drifting Fox otrzymują 2 Spętania i 1 Odłamki Parasola.
 
 #### Wróżkowy Dżentelmen
@@ -4580,8 +4580,8 @@ wszystkie Części Drifting Fox otrzymują 2 Spętania i 1 Odłamki Parasola.
 
 **Pasywki:**
 
-- **Booze Makes You Hicc!** — jeżeli 'I'll Have This!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.
-- **Stimulating Smell, Isn't It?** — tajemniczy zapach wydobywający się z wnętrza podnosi na duchu.
+- **Od Gorzały Czkawka!** — jeżeli 'I'll Have This!' trafi wroga z 5+ Pijackim Nastrojem, przechodzi w stan Przełamania.
+- **Pobudzający Zapach, Prawda?** — tajemniczy zapach wydobywający się z wnętrza podnosi na duchu.
 na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 #### Wino Wróżek
@@ -4804,7 +4804,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 **Pasywki:**
 
-- **Downed by the Horns** — gdy głowa zostaje zniszczona, wszystkie Części przechodzą w stan Przełamania w następnej turze. później, przez resztę walki wszystkie Części mają 3 Spadek Mocy Ataku.
+- **Powalony Rogami** — gdy głowa zostaje zniszczona, wszystkie Części przechodzą w stan Przełamania w następnej turze. później, przez resztę walki wszystkie Części mają 3 Spadek Mocy Ataku.
 
 #### Kqe-1j-23
 
@@ -4889,7 +4889,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 **Pasywki:**
 
-- **Initiating Town Tour** — na początku tury, jeżeli ma 10+ Liczników Ładowania, zmienia wzór zachowania.
+- **Rozpoczęcie Wycieczki po Mieście** — na początku tury, jeżeli ma 10+ Liczników Ładowania, zmienia wzór zachowania.
 
 #### Serce Mieszkańca Miasteczka
 
@@ -4925,7 +4925,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 **Pasywki:**
 
-- **Damage Detected!** — gdy ta jednostka zostaje pokonana, Kqe-1j-23 otrzymuje 100 obrażeń i w następnej turze przechodzi w stan Przełamania.
+- **Wykryto Uszkodzenie!** — gdy ta jednostka zostaje pokonana, Kqe-1j-23 otrzymuje 100 obrażeń i w następnej turze przechodzi w stan Przełamania.
 później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 
 #### Szlochająca Ropucha
@@ -5063,11 +5063,11 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 
 **Pasywki:**
 
-- **Clumsy Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 5~10% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Niezdarne Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 5~10% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Anti-Bloodfiend Hammer** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
+- **Młot na Krwiożerców** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
 
 #### Despairing Bloodbag
 
@@ -5115,11 +5115,11 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 **Pasywki:**
 
-- **Clumsy Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 5~10% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Niezdarne Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 5~10% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Anti-Bloodfiend Hammer** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
+- **Młot na Krwiożerców** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
 
 #### Insane Fashionista Bloodfiend
 
@@ -5173,16 +5173,16 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Blood-tinged Scissorblades** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Mad Fashionista Bloodfiend
 
@@ -5236,16 +5236,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Blood-tinged Scissorblades** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Bloodfiend of the Happy Parade
 
@@ -5293,22 +5293,22 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Festive Mood** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### Bloodfiend of the Joyful Parade
 
@@ -5356,22 +5356,22 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Festive Mood** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### "Ghost" Bloodfiend of Failed Penitence
 
@@ -5419,15 +5419,15 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 #### "Ghost" Bloodfiend of Prayers
 
@@ -5475,15 +5475,15 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
 ## Część: Canto VII · część 3 (`a1c7p3`)
 
@@ -5536,21 +5536,21 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 **Pasywki:**
 
 - **Carmilla** — Początek tury: zadaje losowemu wrogowi stałe obrażenia równe 5% jego HP.
-- **A Drop of Nourishment** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
+- **Kropla Pożywienia** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
 - przy 100% HP zyskuje 2 [Wzrost Poziomu Ataku] w następnej turze. (do 2 razy)
 w zależności od procentu przywróconego HP kumuluje następujące efekty:
 - przy wartości 1+: zyskuje 3 Wzrost Poziomu Obrony na każdym Początku tury
 - przy wartości 2+: zyskuje 3 [Wzrost Poziomu Ataku] na każdym Początku tury
 - przy wartości 3+: Min. i Maks. Szybkość +2
 - przy wartości 5+: zyskuje 3 [Wzrost Mocy Ataku] na każdym Początku tury
-- **A Single Strangling Flower** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
+- **Jeden Duszący Kwiat** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
 jeżeli cel ma [Krwawienie], po zakończeniu Ataku nakłada dodatkowo 1 [Mała Carmilla]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
@@ -5607,25 +5607,25 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 **Pasywki:**
 
 - **Carmilla** — Początek tury: zadaje losowemu wrogowi stałe obrażenia równe 5% jego HP.
-- **A Drop of Nourishment** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
+- **Kropla Pożywienia** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
 - przy 100% HP zyskuje 2 [Wzrost Poziomu Ataku] w następnej turze. (do 2 razy)
 w zależności od procentu przywróconego HP kumuluje następujące efekty:
 - przy wartości 1+: zyskuje 3 Wzrost Poziomu Obrony na każdym Początku tury
 - przy wartości 2+: zyskuje 3 [Wzrost Poziomu Ataku] na każdym Początku tury
 - przy wartości 3+: Min. i Maks. Szybkość +2
 - przy wartości 5+: zyskuje 3 [Wzrost Mocy Ataku] na każdym Początku tury
-- **A Single Strangling Flower** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
+- **Jeden Duszący Kwiat** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
 jeżeli cel ma [Krwawienie], po zakończeniu Ataku nakłada dodatkowo 1 [Mała Carmilla]
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Blood-tinged Scissorblades** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Blossomed Bloodfiend
@@ -5675,24 +5675,24 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 **Pasywki:**
 
 - **Carmilla** — Początek tury: zadaje losowemu wrogowi stałe obrażenia równe 5% jego HP.
-- **A Drop of Nourishment** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
+- **Kropla Pożywienia** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
 - przy 100% HP zyskuje 2 [Wzrost Poziomu Ataku] w następnej turze. (do 2 razy)
 w zależności od procentu przywróconego HP kumuluje następujące efekty:
 - przy wartości 1+: zyskuje 3 Wzrost Poziomu Obrony na każdym Początku tury
 - przy wartości 2+: zyskuje 3 [Wzrost Poziomu Ataku] na każdym Początku tury
 - przy wartości 3+: Min. i Maks. Szybkość +2
 - przy wartości 5+: zyskuje 3 [Wzrost Mocy Ataku] na każdym Początku tury
-- **A Single Strangling Flower** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
+- **Jeden Duszący Kwiat** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
 jeżeli cel ma [Krwawienie], po zakończeniu Ataku nakłada dodatkowo 1 [Mała Carmilla]
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 #### Bloomed Bloodfiend
@@ -5743,31 +5743,31 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 **Pasywki:**
 
 - **Carmilla** — Początek tury: zadaje losowemu wrogowi stałe obrażenia równe 5% jego HP.
-- **A Drop of Nourishment** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
+- **Kropla Pożywienia** — po zakończeniu Ataku: przywraca Korpusowi i Części HP równe połowę obrażeń zadanych własnymi Umiejętnościami ataku
 - przy 100% HP zyskuje 2 [Wzrost Poziomu Ataku] w następnej turze. (do 2 razy)
 w zależności od procentu przywróconego HP kumuluje następujące efekty:
 - przy wartości 1+: zyskuje 3 Wzrost Poziomu Obrony na każdym Początku tury
 - przy wartości 2+: zyskuje 3 [Wzrost Poziomu Ataku] na każdym Początku tury
 - przy wartości 3+: Min. i Maks. Szybkość +2
 - przy wartości 5+: zyskuje 3 [Wzrost Mocy Ataku] na każdym Początku tury
-- **A Single Strangling Flower** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
+- **Jeden Duszący Kwiat** — po zakończeniu Ataku nakłada 1 [Mała Carmilla]
 jeżeli cel ma [Krwawienie], po zakończeniu Ataku nakłada dodatkowo 1 [Mała Carmilla]
-- **Festive Mood** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Panic Recovery** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
 ## Spotkania z Anomalią — Canto VII
@@ -6107,8 +6107,8 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Bramble Steed** — zyskuje Szybkość równą liczbie utworzonych na polu jednostek „Barbed Lasso”
-- **Interlocking Brambles** — przy 40% HP lub mniej przybiera nowy wzorzec
+- **Rumak z Cierni** — zyskuje Szybkość równą liczbie utworzonych na polu jednostek „Barbed Lasso”
+- **Splecione Ciernie** — przy 40% HP lub mniej przybiera nowy wzorzec
 co turę nakłada [Rozdarcie] każdemu wrogowi w wysokości jego Szybkości
 nakłada 2 [Kolczaste Lasso]
 z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Poziomu Obrony] (maks. 12)
@@ -6364,8 +6364,8 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypływa na powierzchnię.
 
 #### The Barber
@@ -6438,16 +6438,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **I'll Cut You First!** — priorytet: [Cel Szycia].
-- **I Don't Need Ugly Things!!** — jeżeli istnieją wrogowie z HP równym 30% lub mniej, używa Umiejętności „I Don't Need Ugly Things!!”.
-- **Blood... Blood... Blood...!** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Ciebie Wytnę Pierwszego!** — priorytet: [Cel Szycia].
+- **Nie Potrzebuję Brzydkich Rzeczy!!** — jeżeli istnieją wrogowie z HP równym 30% lub mniej, używa Umiejętności „I Don't Need Ugly Things!!”.
+- **Krew... Krew... Krew...!** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
 przy dochodzeniu do siebie z Paniki:
 - zużywa 30 [Krwawa Uczta], by zyskać 2 [Wzrost Mocy Ataku] i 1 [Zakrwawione Ostrza Nożyc] w następnej turze, oraz przywraca 20 SP.
 - jeżeli nie udało się zużyć [Krwawa Uczta], zyskuje 30 [Krwawienie], natychmiast uruchamia obrażenia od [Krwawienie], po czym traci 3 Licznika [Krwawienie]. Następnie w następnej turze zyskuje 2 [Wzrost Mocy Ataku], 2 [Wzrost Obrażeń] i przywraca 20 SP.
-- **It's Not Over Yet** — przybiera nowy wzorzec przy 40% Maks. HP tej jednostki
+- **To Jeszcze Nie Koniec** — przybiera nowy wzorzec przy 40% Maks. HP tej jednostki
 po zmianie wzorca zyskuje co turę 10 [Krwawienie] i 2 [Zakrwawione Ostrza Nożyc].
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypływa na powierzchnię.
 
 #### Dulcinea
@@ -6526,21 +6526,21 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Parade of Happiness** — przybiera nowy wzorzec, gdy HP tej jednostki po raz pierwszy spada do 66% lub mniej
+- **Parada Szczęścia** — przybiera nowy wzorzec, gdy HP tej jednostki po raz pierwszy spada do 66% lub mniej
 
 po zmianie wzorca:
 - Min. i Maks. Szybkość +1
 - zmienia własne [Kwitnące Ciernie] w [Krwawo Utkany Cierń]
 - co turę wszyscy sojusznicy zyskują 3 [Gorączka Święta] i 3 [Kwitnące Ciernie]
-- **Eternal Parade of Happiness** — przybiera nowy wzorzec, gdy HP tej jednostki po raz pierwszy spada do 33% lub mniej
+- **Wieczna Parada Szczęścia** — przybiera nowy wzorzec, gdy HP tej jednostki po raz pierwszy spada do 33% lub mniej
 
 po zmianie wzorca:
 - Min. i Maks. Szybkość +2
 - używa potężnej Umiejętności, po czym Osłabia Odporność na Cięcia, Przebicie i Uderzenie (+0.5)
 - zmienia własne [Kwitnące Ciernie] i [Krwawo Utkany Cierń] w [Ulepiony z Krwi Cierń]
 - co turę wszyscy sojusznicy zyskują 5 [Gorączka Święta] i 5 [Kwitnące Ciernie]
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki. gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypełnia powierzchnię.
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki. gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypełnia powierzchnię.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
 
 ### Spotkanie 9
 
@@ -6646,9 +6646,9 @@ po zmianie wzorca:
 
 **Pasywki:**
 
-- **The Enthralling Tales, the Beating Passion** — przy 80%, 60% i 40% HP przestaje tracić HP i przybiera nowy wzorzec
+- **Porywające Opowieści, Bijące Serce** — przy 80%, 60% i 40% HP przestaje tracić HP i przybiera nowy wzorzec
 po zmianie wzorca dochodzi do siebie z Przełamania, a Szybkość w następnej turze wynosi 10
-- **In Dreams** — Początek walki: zyskuje [Senne Wahanie].
+- **We Śnie** — Początek walki: zyskuje [Senne Wahanie].
 Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększając [Krwawa Uczta] o 400.
 
 ### Spotkanie 10
@@ -6695,11 +6695,11 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Wygłodniały i Zwiędnięty]
-- **The Golden Bough's Forced Arbitration** — Początek walki: zyskuje [Przymusowy Arbitraż Złotej Gałęzi].
-- **Fix Core HP to 1** — HP Korpusu nie spada poniżej 1.
-- **La Manchaland, Abandoned and Festering** — generuje Gondole wypełnione Bloodfiendami i Bloodbagami w stałych odstępach. gdy Gondola się generuje, określona liczba Bloodfiendów i Bloodbagów może pojawić się na polu bitwy.
-- **Here we go... another lap.** — jeżeli [Wieczny Diabelski Młyn] wynosi 0 i nie ma wrogów do pojawienia się w następnej turze — na koniec tury lub podczas fazy walki — przechodzi do następnej Fazy.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Wygłodniały i Zwiędnięty]
+- **Przymusowy Arbitraż Złotej Gałęzi** — Początek walki: zyskuje [Przymusowy Arbitraż Złotej Gałęzi].
+- **HP Rdzenia Ustalone na 1** — HP Korpusu nie spada poniżej 1.
+- **La Manchaland, Porzucony i Gnijący** — generuje Gondole wypełnione Bloodfiendami i Bloodbagami w stałych odstępach. gdy Gondola się generuje, określona liczba Bloodfiendów i Bloodbagów może pojawić się na polu bitwy.
+- **No to… kolejne okrążenie.** — jeżeli [Wieczny Diabelski Młyn] wynosi 0 i nie ma wrogów do pojawienia się w następnej turze — na koniec tury lub podczas fazy walki — przechodzi do następnej Fazy.
 
 #### Gondola
 
@@ -6741,7 +6741,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 **Pasywki:**
 
-- **Shattering, Scattering Hardblood** — gdy jednostka ginie od ataku wroga lub obrażeń Efektu, zwiększa [Krwawa Uczta] o 30 i zwiększa o 2 zasób E.G.O losowej Afinności. nie uruchamia się, jeżeli jednostka zabiła się sama.
+- **Rozpryskująca się Twarda Krew** — gdy jednostka ginie od ataku wroga lub obrażeń Efektu, zwiększa [Krwawa Uczta] o 30 i zwiększa o 2 zasób E.G.O losowej Afinności. nie uruchamia się, jeżeli jednostka zabiła się sama.
 
 #### Gondola
 
@@ -6783,7 +6783,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 **Pasywki:**
 
-- **Shattering, Scattering Hardblood** — gdy jednostka ginie od ataku wroga lub obrażeń Efektu, zwiększa [Krwawa Uczta] o 30 i zwiększa o 2 zasób E.G.O losowej Afinności. nie uruchamia się, jeżeli jednostka zabiła się sama.
+- **Rozpryskująca się Twarda Krew** — gdy jednostka ginie od ataku wroga lub obrażeń Efektu, zwiększa [Krwawa Uczta] o 30 i zwiększa o 2 zasób E.G.O losowej Afinności. nie uruchamia się, jeżeli jednostka zabiła się sama.
 
 #### Gondola
 
@@ -6825,7 +6825,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 **Pasywki:**
 
-- **Shattering, Scattering Hardblood** — gdy jednostka ginie od ataku wroga lub obrażeń Efektu, zwiększa [Krwawa Uczta] o 30 i zwiększa o 2 zasób E.G.O losowej Afinności. nie uruchamia się, jeżeli jednostka zabiła się sama.
+- **Rozpryskująca się Twarda Krew** — gdy jednostka ginie od ataku wroga lub obrażeń Efektu, zwiększa [Krwawa Uczta] o 30 i zwiększa o 2 zasób E.G.O losowej Afinności. nie uruchamia się, jeżeli jednostka zabiła się sama.
 
 #### Gondola
 
@@ -6867,7 +6867,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 **Pasywki:**
 
-- **Shattering, Scattering Hardblood** — gdy jednostka ginie od ataku wroga lub obrażeń Efektu, zwiększa [Krwawa Uczta] o 30 i zwiększa o 2 zasób E.G.O losowej Afinności. nie uruchamia się, jeżeli jednostka zabiła się sama.
+- **Rozpryskująca się Twarda Krew** — gdy jednostka ginie od ataku wroga lub obrażeń Efektu, zwiększa [Krwawa Uczta] o 30 i zwiększa o 2 zasób E.G.O losowej Afinności. nie uruchamia się, jeżeli jednostka zabiła się sama.
 
 #### Gondola
 
@@ -6909,7 +6909,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 **Pasywki:**
 
-- **Shattering, Scattering Hardblood** — gdy jednostka ginie od ataku wroga lub obrażeń Efektu, zwiększa [Krwawa Uczta] o 30 i zwiększa o 2 zasób E.G.O losowej Afinności. nie uruchamia się, jeżeli jednostka zabiła się sama.
+- **Rozpryskująca się Twarda Krew** — gdy jednostka ginie od ataku wroga lub obrażeń Efektu, zwiększa [Krwawa Uczta] o 30 i zwiększa o 2 zasób E.G.O losowej Afinności. nie uruchamia się, jeżeli jednostka zabiła się sama.
 
 #### Gondola
 
@@ -6951,7 +6951,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 **Pasywki:**
 
-- **Shattering, Scattering Hardblood** — gdy jednostka ginie od ataku wroga lub obrażeń Efektu, zwiększa [Krwawa Uczta] o 30 i zwiększa o 2 zasób E.G.O losowej Afinności. nie uruchamia się, jeżeli jednostka zabiła się sama.
+- **Rozpryskująca się Twarda Krew** — gdy jednostka ginie od ataku wroga lub obrażeń Efektu, zwiększa [Krwawa Uczta] o 30 i zwiększa o 2 zasób E.G.O losowej Afinności. nie uruchamia się, jeżeli jednostka zabiła się sama.
 
 #### Gondola
 
@@ -6993,7 +6993,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 **Pasywki:**
 
-- **Shattering, Scattering Hardblood** — gdy jednostka ginie od ataku wroga lub obrażeń Efektu, zwiększa [Krwawa Uczta] o 30 i zwiększa o 2 zasób E.G.O losowej Afinności. nie uruchamia się, jeżeli jednostka zabiła się sama.
+- **Rozpryskująca się Twarda Krew** — gdy jednostka ginie od ataku wroga lub obrażeń Efektu, zwiększa [Krwawa Uczta] o 30 i zwiększa o 2 zasób E.G.O losowej Afinności. nie uruchamia się, jeżeli jednostka zabiła się sama.
 
 #### Well-dressed Bloodbag
 
@@ -7052,15 +7052,15 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Blood-tinged Scissorblades** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
-- **This Explosive Insanity!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
+- **Ten Wybuchowy Obłęd!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
 
 #### Insane Fashionista Bloodfiend
 
@@ -7125,15 +7125,15 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **This Explosive Insanity!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
+- **Ten Wybuchowy Obłęd!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
 
 #### Sinister Bloodbag
 
@@ -7192,14 +7192,14 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — cel: jednostki z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
-- **This Explosive Insanity!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
+- **Ten Wybuchowy Obłęd!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
 
 #### "Ghost" Bloodfiend of Prayers
 
@@ -7264,13 +7264,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **This Explosive Insanity!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
+- **Ten Wybuchowy Obłęd!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
 
 #### Bloodbag of the Rear Parade
 
@@ -7329,20 +7329,20 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Festive Sounds** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Świąteczne Dźwięki** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — priorytet: cele z [Krwawienie]
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Bloodbag** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
+- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
-- **This Explosive Insanity!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
+- **Ten Wybuchowy Obłęd!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
 
 #### Bloodfiend of the Happy Parade
 
@@ -7407,22 +7407,22 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Zwiędnięcie]
-- **Festive Mood** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
+- **Świąteczny Nastrój** — zyskuje 1 [Gorączka Święta] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)
 
 Początek tury: zyskuje [Gorączka Święta] równe liczbie innych sojuszników (maks. 3)
 Koniec tury: traci [Gorączka Święta] równe liczbie sojuszników poległych w tej turze
 Koniec tury: przywraca SP równe własnego [Gorączka Święta] (nie uruchamia się przy SP równym -45)
 
 Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej Umiejętności
-- **Bloodsucking** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
-- **Blood Coagulation** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Thirst for Blood** — - priorytet: cele z [Krwawienie]
+- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 20% zadanych obrażeń
+- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 5+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
+- **Pragnienie Krwi** — - priorytet: cele z [Krwawienie]
 - Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 Wzrost Poziomu Ataku w następnej turze
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
-- **This Explosive Insanity!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
+- **Ten Wybuchowy Obłęd!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
 
 #### Don Quixote
 
@@ -7540,16 +7540,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Starved and Withered** — Początek walki: zyskuje [Wygłodniały i Zwiędnięty]
-- **The Golden Bough's Forced Arbitration** — Początek walki: zyskuje [Przymusowy Arbitraż Złotej Gałęzi].
-- **For the Family...** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
+- **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Wygłodniały i Zwiędnięty]
+- **Przymusowy Arbitraż Złotej Gałęzi** — Początek walki: zyskuje [Przymusowy Arbitraż Złotej Gałęzi].
+- **Dla Rodziny…** — Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
 przy dochodzeniu do siebie z Paniki:
 - zużywa 30 [Krwawa Uczta], by zyskać 2 [Wzrost Mocy Ataku] i 1 [Pośpiech] w następnej turze, oraz przywraca 30 SP.
 - jeżeli nie udało się zużyć [Krwawa Uczta], zyskuje 40 [Krwawienie], natychmiast uruchamia [Krwawienie], po czym traci 5 Licznika [Krwawienie].
 - następnie w następnej turze zyskuje 2 [Wzrost Mocy Ataku] i przywraca 30 SP
-- **Please, try again** — przy zmianie wzorca zmniejsza o połowę Siłę [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] należące do Części tej jednostki.
+- **Spróbuj jeszcze raz** — przy zmianie wzorca zmniejsza o połowę Siłę [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] należące do Części tej jednostki.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Bloodfeast** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
+- **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypełnia powierzchnię po brzegi.
 
 #### Coagulated Dream
@@ -7585,13 +7585,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Pasywki:**
 
-- **Broken Fragment of a Futile, Naive Dream** — gdy ta jednostka zostaje usunięta, zwiększa [Krwawa Uczta] o 30
+- **Odłamek Daremnego, Naiwnego Snu** — gdy ta jednostka zostaje usunięta, zwiększa [Krwawa Uczta] o 30
 przy pokonaniu przez Grzesznika tworzy Memories of the Dreaming Adventure
-- **A Selfish Wish at the Expense of the Family** — gdy zostaje pokonana przez Don Quixote:
+- **Samolubne Życzenie Kosztem Rodziny** — gdy zostaje pokonana przez Don Quixote:
 - Don Quixote zyskuje 5 [Powracający Popęd Krwi].
 - wszyscy Grzesznicy otrzymują 30 obrażeń Żądzy i zyskują po 8 Siły i Licznika [Krwawienie].
-- **I never should've dreamed this irresponsible dream** — jeżeli ta jednostka ma [Nieodpowiedzialny Sen], Memories of the Dreaming Adventure nie zostaną utworzone przy śmierci
-- **The adventure ends here.** — Don Quixote zyskuje Tarczę na każdym Początku tury.
+- **Nigdy nie powinnam była śnić tego nieodpowiedzialnego snu** — jeżeli ta jednostka ma [Nieodpowiedzialny Sen], Memories of the Dreaming Adventure nie zostaną utworzone przy śmierci
+- **Przygoda kończy się tutaj.** — Don Quixote zyskuje Tarczę na każdym Początku tury.
 
 #### Impaling Spear
 
@@ -7626,11 +7626,11 @@ przy pokonaniu przez Grzesznika tworzy Memories of the Dreaming Adventure
 
 **Pasywki:**
 
-- **Hardblood Wedge Gaol** — gdy ta jednostka zostaje usunięta, w następnej turze sojusznik przebit przez tę jednostkę traci stan [Zastygająca Krew].
-- **Shattering, Scattering Hardblood** — gdy ta jednostka zostaje usunięta, zyskuje 3 sztuk najsłabiej posiadanego zasobu E.G.O oraz 3 losowe zasoby E.G.O.
-- **Internal Blood Crystallization** — jeżeli jednostka nie zostanie usunięta do następnej tury po utworzeniu, na koniec tej tury zostaje usunięta, uruchamiając swój efekt usunięcia.
+- **Klinowe Więzienie z Twardej Krwi** — gdy ta jednostka zostaje usunięta, w następnej turze sojusznik przebit przez tę jednostkę traci stan [Zastygająca Krew].
+- **Rozpryskująca się Twarda Krew** — gdy ta jednostka zostaje usunięta, zyskuje 3 sztuk najsłabiej posiadanego zasobu E.G.O oraz 3 losowe zasoby E.G.O.
+- **Krystalizacja Krwi od Środka** — jeżeli jednostka nie zostanie usunięta do następnej tury po utworzeniu, na koniec tej tury zostaje usunięta, uruchamiając swój efekt usunięcia.
 następnie sojusznik przebit przez tę jednostkę otrzymuje stałe obrażenia równe 30% Maks. HP i zyskuje 10 Siły [Krwawienie] oraz 5 Licznika [Krwawienie].
-- **Total Blood Coagulation** — gdy zostaje pokonana przez prawdziwego Don Quixote, uruchamia efekt przy śmierci, a sojusznik przebit przez tę jednostkę ginie.
+- **Całkowite Zakrzepnięcie Krwi** — gdy zostaje pokonana przez prawdziwego Don Quixote, uruchamia efekt przy śmierci, a sojusznik przebit przez tę jednostkę ginie.
 
 #### Memories of the Dreaming Adventure
 
@@ -7666,9 +7666,9 @@ następnie sojusznik przebit przez tę jednostkę otrzymuje stałe obrażenia r�
 
 **Pasywki:**
 
-- **Memories of the Journeys Past** — na każdym Początku tury wszyscy Grzesznicy przywracają 5 SP.
+- **Wspomnienia Minionych Podróży** — na każdym Początku tury wszyscy Grzesznicy przywracają 5 SP.
 nakłada specjalny efekt na Grzesznika Don Quixote
-- **Reminders of Determination** — gdy zostaje pokonana przez Don Quixote: Don Quixote zyskuje 3 [Spadek Mocy Ataku] w tej turze i następnej.
+- **Przypomnienie o Determinacji** — gdy zostaje pokonana przez Don Quixote: Don Quixote zyskuje 3 [Spadek Mocy Ataku] w tej turze i następnej.
 
 ### Spotkanie 11
 

@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=158004].name": {
-      "pl": "The Fixer at the Crack of Dawn",
+      "pl": "Fikser o Świcie",
       "kr_sha256": "9acb7d0c46c0560bab54a7544efd0d6f870ca5edca2be5ccc8d90d5e130394c9",
       "en_sha256": "7e50f4d19aa899e994e9cbea4c72822271b8227e35e01dbf8dd6b859aedf8efb",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=158104].name": {
-      "pl": "The Lone Fixer",
+      "pl": "Samotny Fikser",
       "kr_sha256": "ec698a149e919a48ebc1f79c120db1434398069cc2a6bd38eb85ea08cdf78c71",
       "en_sha256": "ba94931cee42791eca4020a57a72730eddf6da99060c9de97149ac1238ac55bd",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=158202].name": {
-      "pl": "Passion",
+      "pl": "Namiętność",
       "kr_sha256": "b00aa3ab3fe75872ae8b2f561d3765dff80e93a6351d8daa02284152e3070aff",
       "en_sha256": "8079e01915b63ec9f3f2247cf456976e634a13c3cab2cb7a8a030c56de719132",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=158301].name": {
-      "pl": "Unrelenting",
+      "pl": "Niezłomność",
       "kr_sha256": "ee6ad6be52463e4d5ec4682822ed68525d84fd93eba55c10e97acd5ad9991245",
       "en_sha256": "43da1d0a042ea19273c97e05f174cd7c3a8398fa6f19e49ef65b590dfd5979a6",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=158303].name": {
-      "pl": "Assistance of the Wedge",
+      "pl": "Wsparcie Klina",
       "kr_sha256": "07da7d8694870c20690cdc3b4ba73817028c703587c0b9c062329871a74f3090",
       "en_sha256": "90f7db30304e872817099dd141ecf6a21e706bc88670cb9151119eeb7d64584e",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=158304].name": {
-      "pl": "Wedge-style Spearmanship",
+      "pl": "Włócznia w Stylu Klina",
       "kr_sha256": "613f5aae946c70a235fa6b0bb8c97be5141dc9630ad8844cf985834f997200d9",
       "en_sha256": "1a9f15d5faec0ca674cd5a85097927ecc126b68319e1fbb5fd120857d5738546",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=158401].name": {
-      "pl": "Wedge Drive",
+      "pl": "Wbicie Klina",
       "kr_sha256": "44dfe4ba94e2cfa43545193987ec9c91a5f2e2c0abea0e23c76c3cb54c6bafa3",
       "en_sha256": "0a82783826f2216e5f776bed08fd2fd490d63f21d6a6c1284fc3ea1695c78a06",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=158402].name": {
-      "pl": "Hunters of the City",
+      "pl": "Łowcy Miasta",
       "kr_sha256": "8535d79c983d0cde08853a6db4912d842cc0ed56c6098b93e2f1911f651c951f",
       "en_sha256": "59e97f1270e5e9357313ce113f1280c871aef7e24b2a1e26c11bee188a6b80af",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=158501].name": {
-      "pl": "Wedge Drive",
+      "pl": "Wbicie Klina",
       "kr_sha256": "44dfe4ba94e2cfa43545193987ec9c91a5f2e2c0abea0e23c76c3cb54c6bafa3",
       "en_sha256": "0a82783826f2216e5f776bed08fd2fd490d63f21d6a6c1284fc3ea1695c78a06",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=158502].name": {
-      "pl": "Hunters of the City",
+      "pl": "Łowcy Miasta",
       "kr_sha256": "8535d79c983d0cde08853a6db4912d842cc0ed56c6098b93e2f1911f651c951f",
       "en_sha256": "59e97f1270e5e9357313ce113f1280c871aef7e24b2a1e26c11bee188a6b80af",
       "origin": "ai"
@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=158602].name": {
-      "pl": "Passion",
+      "pl": "Namiętność",
       "kr_sha256": "b00aa3ab3fe75872ae8b2f561d3765dff80e93a6351d8daa02284152e3070aff",
       "en_sha256": "8079e01915b63ec9f3f2247cf456976e634a13c3cab2cb7a8a030c56de719132",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=158701].name": {
-      "pl": "Passion",
+      "pl": "Namiętność",
       "kr_sha256": "b00aa3ab3fe75872ae8b2f561d3765dff80e93a6351d8daa02284152e3070aff",
       "en_sha256": "8079e01915b63ec9f3f2247cf456976e634a13c3cab2cb7a8a030c56de719132",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=158702].name": {
-      "pl": "Unstable Shell of Ego",
+      "pl": "Niestabilna Skorupa Ego",
       "kr_sha256": "ca39cac46e679f00c47eedc65f405ef95f6f021cf7d1be1c55867b5ae7f4ca79",
       "en_sha256": "2a93a6e5e50ab435783c3e2895eaac844837455341c13bf8aec6c6e7ffb113a8",
       "origin": "ai"
@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=158703].name": {
-      "pl": "Volatile Effloresced E.G.O::Waxen Pinion",
+      "pl": "Niestabilne Rozkwitłe E.G.O::Woskowe Skrzydło",
       "kr_sha256": "7d985975e7c31b4d943c8b649518a4d56d5e1a819f48b91090a7b9f9184a527f",
       "en_sha256": "07621a822a3c580019d5fe962566c0d7dd5074ac66dc4bd8093a1a90d2b6bded",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=158704].name": {
-      "pl": "The Conclusion Prewritten",
+      "pl": "Z Góry Zapisane Zakończenie",
       "kr_sha256": "f5739a142140e259d186e0a05cd3da893753e1d65758535690469b78eb816817",
       "en_sha256": "af78a61cd881663be92a5782ccd7ae78a897125578fe6fcdc853c2896d7dcef8",
       "origin": "ai"
