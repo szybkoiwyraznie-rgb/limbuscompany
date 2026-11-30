@@ -14,8 +14,10 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from tools.build_deployments import (Renderer, _ab_event_maps, _all_waves, _ab_pools, _dungeon_ab_ids,
-                                     _dungeons, _render_events, _sinner_text, _uid2static, _unit_events)
+from types import SimpleNamespace
+
+from tools.build_deployments import (Renderer, _ab_event_maps, _action_event_map, _all_waves, _ab_pools,
+                                     _dungeon_ab_ids, _dungeon_lines, _dungeons, _render_events, _sinner_text, _uid2static, _unit_events)
 from tools.lcb_text import Texts
 from tools.localize import Snapshot
 from tools.static_data import StaticData
@@ -44,6 +46,17 @@ class DeploymentEventTests(unittest.TestCase):
                 {"id": 10101, "stageList": [{"id": 10, "title": "Synthetic Hall"},
                                             {"id": 20, "title": "Synthetic Corridor"}]},
             ]),
+            "ActionEvents.json": _doc([
+                {"id": 101001, "name": "Synthetic Offering", "subDesc": "Synthetic dolls afar",
+                 "desc": "Synthetic dolls dig\\nCzy {0} zadziała?",
+                 "options": [
+                     {"message": "Synthetic give", "messageDesc": "Synthetic effect gain", "result": ["Synthetic pleased"]},
+                     {"message": "Synthetic refuse", "messageDesc": "Synthetic battle effect",
+                      "result": ["Synthetic attack A", "Synthetic attack B"]},
+                     {"message": "Synthetic offer", "messageDesc": "", "result": ["Synthetic angry"]}]},
+                {"id": 10100101, "name": "Synthetic Offering", "subDesc": "subDesc가 뭘까?",
+                 "desc": "Synthetic second thoughts", "options": [{"message": "Synthetic leave", "result": []}]},
+            ]),
             "AbEventsResultLog.json": _doc([
                 {"id": "900101_syn_success_1_1", "content": "<color=#ebcaa2>[{0}] broke</color>"},
                 {"id": "900101_syn_success_1_2", "content": "Synthetic gains {1} stacks"},
@@ -66,6 +79,16 @@ class DeploymentEventTests(unittest.TestCase):
             # event id 700101 → unit 7001 is not in the battle: first Abnormality gets it
             {"id": 100108, "abnormalityEventList": [700101, 6],
              "waveList": [{"unitList": [{"unitID": 1234}, {"unitID": 9002}]}]},
+            {"id": 100112, "waveList": [{"unitList": [{"unitID": 9001, "unitCount": 3, "unitLevel": 7}]}]},
+        ]}), encoding="utf-8")
+        (static / "abnormality-event").mkdir(parents=True)
+        (static / "abnormality-event" / "story-dungeon-action-choice-event1.json").write_text(json.dumps({"list": [
+            {"id": 101001, "eventType": "EVENT", "actionEvent": {"eachOptionList": [
+                {"index": 0, "resultList": [{"resultCondition": "Prob_100", "nextEventID": -1}]},
+                {"index": 1, "resultList": [{"eventResultDataList": [
+                    {"resultForm": {"resultEffect": "StartBattle", "nextBattleID": 100112}}]}]},
+                {"index": 2, "resultList": [{"nextEventID": 10100101}]}]}},
+            {"id": 10100101, "eventType": "EVENT", "actionEvent": {"eachOptionList": [{"index": 0}]}},
         ]}), encoding="utf-8")
         (static / "battle-dungeon").mkdir(parents=True)
         (static / "battle-dungeon" / "dungeonbattle1-1.json").write_text(json.dumps({"list": [
@@ -89,6 +112,7 @@ class DeploymentEventTests(unittest.TestCase):
                     {"sectorNumber": 1, "nodes": [{"id": "110", "encounter": "boss", "encounterId": 100108,
                                                    "adjacentNode": [{"nodeId": "111"}]},  # chain
                                                   {"id": "111", "encounter": "event", "encounterId": 5}]},
+                    {"sectorNumber": 2, "nodes": [{"id": "120", "encounter": "event", "encounterId": 101001}]},
                 ]},
             ]},
         ]}), encoding="utf-8")
@@ -164,10 +188,39 @@ class DeploymentEventTests(unittest.TestCase):
 
     def test_dungeon_ab_rows_leave_pools(self) -> None:
         used = _dungeon_ab_ids(self.static)
-        self.assertEqual(used, frozenset({100107, 100108}))
+        self.assertEqual(used, frozenset({100107, 100108, 100112}))  # + battle started by an event (E-100)
         self.assertEqual(_ab_pools(self.static, used), {})
-        self.assertEqual(len(_ab_pools(self.static)[1]), 2)
+        self.assertEqual(len(_ab_pools(self.static)[1]), 3)
         self.assertEqual(_all_waves(self.static, {}, used), {})
+
+
+    def test_dungeon_narrative_event_in_place(self) -> None:
+        """E-100: a narrative map event (no Anomaly) is woven in at its node,
+        with choices, outcomes, the battle it can start and its follow-up."""
+        dungeon = next(d for d in _dungeons(self.static, self.texts, {}) if d["id"] == 10101)
+        kinds = [(s["kind"], s["floor"], s["sector"]) for s in dungeon["steps"]]
+        self.assertEqual(kinds[-1], ("event", 2, 2))
+        self.assertIn(100112, dungeon["event_battles"])
+        self.assertIn(100112, _dungeon_ab_ids(self.static))  # leaves the Anomaly pool
+        events, _ = _ab_event_maps(self.texts)
+        ctx = SimpleNamespace(renderer=Renderer(self.texts, "pl"), lang="pl", events_loc=events,
+                              action_loc=_action_event_map(self.texts), enemies_loc={}, unit2nameid={})
+        out: list[str] = []
+        _dungeon_lines(ctx, out, dungeon)
+        text = "\n".join(out)
+        self.assertIn("**Wydarzenie · Synthetic Offering** (piętro 2, sektor 2)", text)
+        self.assertIn("*Zapowiedź:* Synthetic dolls afar", text)
+        self.assertIn("Czy Grzesznik zadziała?", text)
+        self.assertIn("**Wybór 2:** Synthetic refuse", text)
+        self.assertIn("*Wynik 1:* Synthetic attack A", text)
+        self.assertIn("*Walka po tym wyborze:*", text)
+        self.assertIn("(poz. 7)", text)
+        self.assertIn("**Synthetic Offering — ciąg dalszy** *(po wyborze „Synthetic offer”)*", text)
+        self.assertIn("Synthetic second thoughts", text)
+        # the event comes after the floor-2 boss, in map order
+        self.assertLess(text.index("Walka z bossem"), text.index("Wydarzenie · Synthetic"))
+        for gone in ("101001", "Synthetic effect gain", "messageDesc", "{0}", "\n>", "뭘까"):
+            self.assertNotIn(gone, text)
 
 
 if __name__ == "__main__":

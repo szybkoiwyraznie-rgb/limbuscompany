@@ -1107,9 +1107,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 1-11 · Filia D-02
 
-**Loch — walki**
+**Loch — walki i wydarzenia**
 
-*Walki lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden; pozostałe mogą być też wydarzeniami). Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
 
 **Spotkanie 1 · Walka** (piętro 1, sektor 1; ścieżka 1 z 3) — *Hol Zespołu Kontroli*
 
@@ -1152,6 +1152,57 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Lalka z Gliny Zagłady ×3 (poz. 5)
 
+**Wydarzenie · Ludzka Ofiara** (piętro 2, sektor 3) — *Aneks kuchenny*
+
+*Zapowiedź:* W dali dostrzegasz gliniane laleczki.
+
+Grzebią w zwłokach, jakby czegoś szukali.  
+Nieustanne głosy żądające ofiary dzwonią w uszach.  
+Wyglądają, jakby w każdej chwili mogli na nas rzucić się z góry.
+
+Nieopodal widać umierającego człowieka, łapiącego powietrze.  
+Czy poświęcić tę osobę?  
+A może…
+
+**Wybór 1:** Poświęcić osobę.
+
+Zadowolone gliniane laleczki zaniosły przyszłe zwłoki gdzieś w dal.
+
+**Wybór 2:** Nie poświęcać osoby.
+
+Rozgniewane waszą bezczynnością, gliniane laleczki rzuciły się na was.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Lalka z Gliny Zagłady ×3 (poz. 7)
+
+**Wybór 3:** Poświęcić Grzesznika.
+
+"Kierowniku, czy śruby ci się odkręciły?"
+
+Grzesznicy zdają się być rozgniewani twoją decyzją.
+
+*Dalej: Ludzka Ofiara (ciąg dalszy poniżej).*
+
+**Ludzka Ofiara — ciąg dalszy** *(po wyborze „Poświęcić Grzesznika.”)*
+
+Wygląda na to, że Grzesznicy nie wchodzą w grę.
+
+Czy poświęcić tę umierającą osobę?  
+A może…
+
+**Wybór 1:** Poświęcić osobę.
+
+Zadowolone gliniane laleczki zaniosły przyszłe zwłoki gdzieś w dal.
+
+**Wybór 2:** Nie poświęcać osoby.
+
+Rozgniewane waszą bezczynnością, gliniane laleczki rzuciły się na was.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Lalka z Gliny Zagłady ×3 (poz. 7)
+
 **Spotkanie 11 · Walka z bossem** (piętro 2, sektor 5) — *Blok Anomalii krytycznych*
 
 - **Fala 1:** Kalendarz Zagłady ×1 (poz. 6); Lalka z Gliny Zagłady ×2 (poz. 6); Lalka z Gliny Zagłady ×3 (poz. 6) (wsparcie); Płonąca Lalka z Gliny Zagłady ×4 (poz. 6) (wsparcie); Płonąca Lalka z Gliny Zagłady ×4 (poz. 6) (wsparcie)
@@ -1168,6 +1219,55 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Zdeformowany Żołnierz Ze Wspomnień ×1 (poz. 6); Rozpaczający Żołnierz Ze Wspomnień ×2 (poz. 6); Skorodowany Żołnierz Ze Wspomnień ×1 (poz. 6)
 
+**Wydarzenie · Wieczny Odpoczynek** (piętro 3, sektor 2; ścieżka 1 z 2) — *Linia obrony 23-7, 13:00*
+
+Słychać cichy głos.
+
+"Proszę, pomóżcie…"
+
+Pójdziemy za dźwiękiem? A może…
+
+**Wybór 1:** Sprawdzamy źródło głosu.
+
+Żołnierz zmiażdżony pod gruzem jęczy w agonii.
+
+"Zabijcie mnie, proszę… Zbyt to boli."
+
+Nie można zignorować tej osoby.  
+Kto dostanie rozkaz zesłać tego żołnierza w pokój?
+
+*Dalej: Wieczny Odpoczynek (ciąg dalszy poniżej).*
+
+**Wybór 2:** Ignorujemy głos.
+
+Może to tylko twoje zmysły grają na złość.  
+Nie jest rzadkością, że wycie wiatru bierze się za ludzki głos.
+
+Postanowiliśmy przyspieszyć krok.
+
+**Wieczny Odpoczynek — ciąg dalszy** *(po wyborze „Sprawdzamy źródło głosu.”)*
+
+Żołnierz przygnieciony przez gruz jęcza w agonii.
+
+'Proszę, po prostu mnie zabij… To zbyt boli.'
+
+Nie można tego człowieka zignorować.
+
+*Wybór:* Kto pomoże temu żołnierzowi zaznać spokoju?
+
+*Sukces:* "Dzięk…uję…"
+
+Sztylet w mgnieniu oka przebił serce żołnierza.  
+Rytm życia, czuty przez ostrze, wnet zamarł, a żołnierz zasnął z ulgą na twarzy.
+
+*Porażka:* "Gyaagh…!"
+
+Sztylet wszedł w niewłaściwe miejsce.  
+Krwawe jęki żołnierza i twarz pełna grozy ciągnęły się jak wieczność.
+
+Po jakimś czasie cierpiący żołnierz zgasł.  
+W oczach mu zostały tylko żal i nienawiść.
+
 **Spotkanie 15 · Walka** (piętro 3, sektor 2; ścieżka 2 z 2) — *Linia obrony 23-7, 13:00*
 
 - **Fala 1:** Zdeformowany Żołnierz Ze Wspomnień ×2 (poz. 6); Umocniony Rozbity Żołnierz ×2 (poz. 6)
@@ -1179,6 +1279,33 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 **Spotkanie 17 · Walka z Anomalią** (piętro 3, sektor 4; ścieżka 2 z 3) — *Linia obrony 23-7, 13:00*
 
 - **Fala 1:** Peccatulum Gniewu ×3 (poz. 6); Peccatulum Obżarstwa ×2 (poz. 6)
+
+**Wydarzenie · Spotkanie z Nieznośnym** (piętro 3, sektor 4; ścieżka 3 z 3) — *Linia obrony 23-7, 13:00*
+
+*Zapowiedź:* Szurające odgłosy podskórnie drą się na nerwy.
+
+W trakcie przemierzania wąskiego zaułka na drogę wypadła rojowisko karaluchów.  
+Szurający odgłos i widok wzbudzają niemal odruch wymiotny.
+
+Czy przejść obok nich? A może…
+
+**Wybór 1:** Ostrożnie omijamy obrzydliwe rojowisko.
+
+"Ewwww… Jeden mi wszedł na nogę!"
+
+Wszyscy zdołali przejść przez zaułek, lecz ich obrzydzenie jest wyraźnie widoczne.  
+Zdają się być zmęczeni tym doświadczeniem.
+
+**Wybór 2:** Wystarczy. Wraz z Grzesznikami miazżymy karaluchy.
+
+"Ck..."
+
+Gregor odwrócił głowę od tej masakry, zniechęcony.  
+Wkrótce potem rój rozzłoszczonych żołnierzy-robaków rzucił się na nas.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Zdeformowany Żołnierz Ze Wspomnień ×1 (poz. 6); Rozpaczający Żołnierz Ze Wspomnień ×2 (poz. 6); Skorodowany Żołnierz Ze Wspomnień ×1 (poz. 6)
 
 **Spotkanie 18 · Trudna walka** (piętro 3, sektor 5; ścieżka 1 z 2) — *Linia obrony 23-7, 13:00*
 
@@ -1766,7 +1893,7 @@ W każdym umyśle znajdziesz poczucie niższości, co lubi umniejszać samego si
 
 #### Lalka z Gliny Zagłady
 
-*Wystąpienia: ×10 (poz. 5, 6) · też jako wsparcie.*
+*Wystąpienia: ×13 (poz. 5, 6, 7) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1929,7 +2056,7 @@ Może przed naszą opaloną oczodołami rozpostre się kosmos.
 
 #### Rozpaczający Żołnierz Ze Wspomnień
 
-*Wystąpienia: ×7 (poz. 6).*
+*Wystąpienia: ×9 (poz. 6).*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -1965,7 +2092,7 @@ Może przed naszą opaloną oczodołami rozpostre się kosmos.
 
 #### Zdeformowany Żołnierz Ze Wspomnień
 
-*Wystąpienia: ×5 (poz. 6).*
+*Wystąpienia: ×6 (poz. 6).*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -2001,7 +2128,7 @@ Może przed naszą opaloną oczodołami rozpostre się kosmos.
 
 #### Skorodowany Żołnierz Ze Wspomnień
 
-*Wystąpienia: ×4 (poz. 6).*
+*Wystąpienia: ×5 (poz. 6).*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -2172,49 +2299,3 @@ Nieszczęście, ale nic nie poradzimy. Ranny jest już jeden z naszych.
 **Pasywki:**
 
 - **Pęknięte Złoto** — przywraca HP co turę proporcjonalnie do wartości Złotego Blasku.
-
-## Spotkania z Anomalią — Canto I
-
-Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkania; dane nie wskazują, przy której misji lub na którym piętrze lochu każde występuje.
-
-### Spotkanie 12
-
-- **Fala 1:** Lalka z Gliny Zagłady ×3 (poz. 7)
-
-#### Lalka z Gliny Zagłady
-
-*Wystąpienia: ×3 (poz. 7).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 6                     |
-| HP          | 35 (+0,89 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Głowa
-
-| Parametr   | Wartość                                                                                                                                          |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                |
-| HP         | 35 (+0,89 za poziom)                                                                                                                             |
-| Szybkość   | 1–4                                                                                                                                              |
-| Odporności | Obuch ×2; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Pchnięcie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          2 |         +6 |      1 |    1 |
-
-##### Umiejętność: Clawing
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          1 |         +3 |      2 |    1 |

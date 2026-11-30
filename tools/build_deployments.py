@@ -352,16 +352,108 @@ def _dungeon_maps(static: StaticData) -> list[tuple[str, dict]]:
 
 
 def _dungeon_ab_ids(static: StaticData) -> frozenset[int]:
-    """Id wierszy ``battle-ab`` użytych jako węzły map lochów."""
+    """Id wierszy ``battle-ab`` użytych w lochach: węzły map i walki
+    uruchamiane przez wydarzenia lochu (np. 100112 z „Ludzkiej Ofiary”)."""
     out = set()
-    for _, row in _dungeon_maps(static):
+    events = _choice_events(static)
+    in_dungeon = _battle_rows(static, "battle-dungeon")
+    for stem, row in _dungeon_maps(static):
         for floor in row["floors"]:
             for sector in floor.get("sectors") or []:
                 for node in sector.get("nodes") or []:
                     kind = str(node.get("encounter", "")).lower()
+                    eid = int(node.get("encounterId", 0) or 0)
                     if DUNGEON_BATTLES.get(kind, ("",))[0] == "battle-ab":
-                        out.add(int(node.get("encounterId", 0) or 0))
+                        out.add(eid)
+                    elif kind == "event":
+                        for entry in _event_chain(events, eid, stem):
+                            for _, _, battles in entry["branches"]:
+                                out.update(b for b in battles if b not in in_dungeon)
     return frozenset(out)
+
+
+# ----------------------------------------------------------------- wydarzenia lochów
+def _choice_events(static: StaticData) -> dict[int, list[tuple[str, dict]]]:
+    """id → [(plik, wiersz)] z ``abnormality-event`` (struktura wydarzeń wyboru:
+    opcje/wyniki, ``nextEventID``, ``nextBattleID``)."""
+    out: dict[int, list[tuple[str, dict]]] = {}
+    for path in static.files("abnormality-event"):
+        for row in _rows_file(static, f"abnormality-event/{path.name}"):
+            try:
+                out.setdefault(int(row["id"]), []).append((path.stem, row))
+            except (KeyError, TypeError, ValueError):
+                continue
+    return out
+
+
+def _pick_event(events: dict[int, list[tuple[str, dict]]], eid: int, map_stem: str) -> dict | None:
+    """Wiersz wydarzenia; przy duplikatach — z pliku części mapy (``…-a1c5p3``)."""
+    rows = events.get(eid) or []
+    if not rows:
+        return None
+    leaf = _family_of(map_stem, "dungeonMap")
+    for stem, row in rows:
+        if leaf != "common" and stem.endswith(leaf):
+            return row
+    return rows[0][1]
+
+
+def _links(obj: object) -> tuple[list[int], list[int]]:
+    """(``nextEventID``, ``nextBattleID``) > 0 w kolejności dokumentu."""
+    events: list[int] = []
+    battles: list[int] = []
+
+    def walk(node: object) -> None:
+        if isinstance(node, dict):
+            for key, value in node.items():
+                if key in ("nextEventID", "nextBattleID") and isinstance(value, int):
+                    bucket = events if key == "nextEventID" else battles
+                    if value > 0 and value not in bucket:
+                        bucket.append(value)
+                else:
+                    walk(value)
+        elif isinstance(node, list):
+            for item in node:
+                walk(item)
+
+    walk(obj)
+    return events, battles
+
+
+def _event_branches(row: dict) -> list[tuple[object, list[int], list[int]]]:
+    """Gałęzie wydarzenia: (klucz, dalsze wydarzenia, walki). Klucz = numer
+    opcji (``EVENT``) albo ``success``/``failure`` (``COIN_EVENT``)."""
+    out = []
+    action = row.get("actionEvent") or {}
+    for opt in sorted(action.get("eachOptionList") or [], key=lambda o: int(o.get("index", 0) or 0)):
+        out.append((int(opt.get("index", 0) or 0), *_links(opt)))
+    personality = row.get("personalityEvent") or {}
+    for res in personality.get("eventResults") or []:
+        out.append((str(res.get("eventResult", "")).lower(), *_links(res)))
+    return out
+
+
+def _event_chain(events: dict[int, list[tuple[str, dict]]], start: int, map_stem: str) -> list[dict]:
+    """Wydarzenie węzła i wszystkie dalsze (przez ``nextEventID``), każde raz."""
+    out: list[dict] = []
+    seen: set[int] = set()
+
+    def visit(eid: int, parent: tuple[int, object] | None) -> None:
+        if eid in seen:
+            return
+        seen.add(eid)
+        row = _pick_event(events, eid, map_stem)
+        if row is None:
+            return
+        entry = {"id": eid, "type": row.get("eventType") or "EVENT", "parent": parent,
+                 "branches": _event_branches(row)}
+        out.append(entry)
+        for key, nexts, _ in entry["branches"]:
+            for nxt in nexts:
+                visit(nxt, (eid, key))
+
+    visit(start, None)
+    return out
 
 
 def _dungeon_node_titles(texts: Texts) -> dict[int, dict[str, str]]:
@@ -413,7 +505,9 @@ def _dungeon_host(static: StaticData, texts: Texts, stage_fam: dict[int, str],
 def _dungeons(static: StaticData, texts: Texts, stage_fam: dict[int, str]) -> list[dict]:
     """Lochy z map ``dungeonMap``: walki węzłów (piętro, sektor, typ, fale)."""
     meta = _battle_rows(static, "dungeon")
-    tables = {folder: _battle_rows(static, folder) for folder in ("battle-dungeon", "battle-ab")}
+    tables = {folder: _battle_rows(static, folder)
+              for folder in ("battle-dungeon", "battle-ab", "battle-story")}
+    events = _choice_events(static)
     titles = _dungeon_node_titles(texts)
     names = {}
     for row in texts.family("DungeonName"):
@@ -425,7 +519,9 @@ def _dungeons(static: StaticData, texts: Texts, stage_fam: dict[int, str]) -> li
     for stem, row in _dungeon_maps(static):
         did = int(row["id"])
         floors = row["floors"]
-        battles = []
+        battles: list[dict] = []
+        steps: list[dict] = []
+        event_battles: dict[int, list] = {}
         for fi, floor in enumerate(floors, 1):
             for sector in floor.get("sectors") or []:
                 nodes = list(sector.get("nodes") or [])
@@ -435,22 +531,37 @@ def _dungeons(static: StaticData, texts: Texts, stage_fam: dict[int, str]) -> li
                             for a in n.get("adjacentNode") or [])
                 for vi, node in enumerate(nodes, 1):
                     kind = str(node.get("encounter", "")).lower()
+                    place = {"floor": fi, "floors": len(floors),
+                             "sector": int(sector.get("sectorNumber", 0) or 0),
+                             "variant": (1, 1) if chain else (vi, len(nodes)),
+                             "title": titles.get(did, {}).get(str(node.get("id")))}
+                    if kind == "event":
+                        entries = _event_chain(events, int(node.get("encounterId", 0) or 0), stem)
+                        if not entries:
+                            continue
+                        for entry in entries:
+                            for _, _, bids in entry["branches"]:
+                                for bid in bids:
+                                    battle = next((tables[f][bid] for f in tables if bid in tables[f]
+                                                   and tables[f][bid].get("waveList")), None)
+                                    if battle:
+                                        event_battles.setdefault(bid, battle["waveList"])
+                        steps.append({"kind": "event", **place, "chain": entries})
+                        continue
                     if kind not in DUNGEON_BATTLES:
                         continue
                     folder, label = DUNGEON_BATTLES[kind]
                     battle = tables[folder].get(int(node.get("encounterId", 0) or 0))
                     if not battle or not battle.get("waveList"):
                         continue
-                    battles.append({"floor": fi, "floors": len(floors),
-                                    "sector": int(sector.get("sectorNumber", 0) or 0),
-                                    "variant": (1, 1) if chain else (vi, len(nodes)), "label": label,
-                                    "title": titles.get(did, {}).get(str(node.get("id"))),
-                                    "waves": battle["waveList"]})
-        if not battles:
+                    step = {"kind": "battle", **place, "label": label, "waves": battle["waveList"]}
+                    battles.append(step)
+                    steps.append(step)
+        if not battles and not steps:
             continue
         host, fam = _dungeon_host(static, texts, stage_fam, meta.get(did, {}), did, stem)
         out.append({"id": did, "host": host, "fam": fam, "name": names.get(did, ""),
-                    "battles": battles})
+                    "battles": battles, "steps": steps, "event_battles": event_battles})
     return out
 
 
@@ -581,6 +692,18 @@ def _sinner_text(text: str) -> str:
         last = match.end()
     out.append(text[last:])
     return "".join(out)
+
+
+def _action_event_map(texts: Texts) -> dict[int, dict]:
+    """id → wiersz ``ActionEvents*`` (wydarzenia z opcjami: name/subDesc/desc/
+    options[message, messageDesc, result])."""
+    out: dict[int, dict] = {}
+    for row in texts.family("ActionEvents"):
+        try:
+            out.setdefault(int(row["id"]), row)
+        except (KeyError, TypeError, ValueError):
+            continue
+    return out
 
 
 def _event_text(renderer: "Renderer", text: object, lang: str) -> str:
@@ -887,6 +1010,7 @@ class Context:
         self.uid2static = _uid2static(self.static)
         self.unit_events = _unit_events(self.static, self.uid2static)
         self.events_loc, self.event_logs = _ab_event_maps(texts)
+        self.action_loc = _action_event_map(texts)
         self.panic_map = _panic_map(texts.snapshot)
         self.stage_fam = _stage_fam_map(texts)
         dungeon_ab = _dungeon_ab_ids(self.static)
@@ -912,7 +1036,7 @@ class Context:
         self.used_uids: set[int] = set()
         all_waves = [w for rec in self.waves.values() for w in _block_waves(rec)]
         all_waves += [w for recs in self.loose_dungeons.values()
-                      for d in recs for b in d["battles"] for w in b["waves"]]
+                      for d in recs for w in _dungeon_waves(d)]
         all_waves += [w for recs in self.pools.values()
                       for rec in recs for w in rec["waves"]]
         for wave in all_waves:
@@ -1032,48 +1156,160 @@ def _stage_block(ctx: Context, out: list[str], sid: int) -> None:
         ctx.card(out, uid, occ)
 
 
+def _dungeon_waves(dungeon: dict) -> list[dict]:
+    """Fale walk lochu: węzły mapy i walki uruchamiane przez wydarzenia."""
+    waves = [w for battle in dungeon["battles"] for w in battle["waves"]]
+    for bid_waves in (dungeon.get("event_battles") or {}).values():
+        waves += bid_waves
+    return waves
+
+
 def _block_waves(rec: dict) -> list[dict]:
     """Fale etapu razem z falami wszystkich walk jego lochów."""
     waves = list(rec["waves"])
     for dungeon in rec.get("dungeons") or []:
-        for battle in dungeon["battles"]:
-            waves += battle["waves"]
+        waves += _dungeon_waves(dungeon)
     return waves
 
 
-DUNGEON_INTRO = ("Walki lochu wg mapy gry: piętra i sektory po kolei."
-                 " „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz"
-                 " wybiera jeden; pozostałe mogą być też wydarzeniami)."
-                 " Karty wszystkich przeciwników lochu — poniżej.")
+DUNGEON_INTRO = ("Walki i wydarzenia lochu wg mapy gry: piętra i sektory po"
+                 " kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru"
+                 " (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami;"
+                 " walki, które mogą z nich wyniknąć, z falami. Karty wszystkich"
+                 " przeciwników lochu — poniżej.")
+
+
+def _place(step: dict) -> str:
+    where = f"sektor {step['sector']}"
+    if step["floors"] > 1:
+        where = f"piętro {step['floor']}, {where}"
+    vi, vn = step["variant"]
+    if vn > 1:
+        where += f"; ścieżka {vi} z {vn}"
+    return where
+
+
+def _waves_lines(ctx: Context, out: list[str], waves: list[dict]) -> None:
+    for wi, wave in enumerate(waves, 1):
+        out += [f"- **Fala {wi}:** {_wave_line(ctx.enemies_loc, ctx.unit2nameid, wave)}"]
+    out.append("")
 
 
 def _dungeon_lines(ctx: Context, out: list[str], dungeon: dict) -> None:
-    """Lista walk lochu (zwykłe, trudne, z Anomaliami, bossowie) z falami."""
-    title = f"**{dungeon['name']} — walki**" if dungeon["name"] else "**Loch — walki**"
+    """Walki (zwykłe, trudne, z Anomaliami, bossowie) i wydarzenia lochu."""
+    title = (f"**{dungeon['name']} — walki i wydarzenia**" if dungeon["name"]
+             else "**Loch — walki i wydarzenia**")
     out += [title, "", f"*{DUNGEON_INTRO}*", ""]
-    for number, battle in enumerate(dungeon["battles"], 1):
-        where = f"sektor {battle['sector']}"
-        if battle["floors"] > 1:
-            where = f"piętro {battle['floor']}, {where}"
-        line = f"**Spotkanie {number} · {battle['label']}** ({where}"
-        vi, vn = battle["variant"]
-        if vn > 1:
-            line += f"; ścieżka {vi} z {vn}"
-        line += ")"
-        if battle["title"]:
-            line += f" — *{battle['title']}*"
+    number = 0
+    for step in dungeon.get("steps") or dungeon["battles"]:
+        if step.get("kind") == "event":
+            _dungeon_event_lines(ctx, out, step, dungeon.get("event_battles") or {})
+            continue
+        number += 1
+        line = f"**Spotkanie {number} · {step['label']}** ({_place(step)})"
+        if step["title"]:
+            line += f" — *{step['title']}*"
         out += [line, ""]
-        for wi, wave in enumerate(battle["waves"], 1):
-            out += [f"- **Fala {wi}:** {_wave_line(ctx.enemies_loc, ctx.unit2nameid, wave)}"]
-        out.append("")
+        _waves_lines(ctx, out, step["waves"])
+
+
+def _clean(text: str) -> str:
+    """Tekst narracji bez roboczych notatek KR (np. „subDesc가 뭘까?”)."""
+    return "" if not text or HANGUL.search(text) else text
+
+
+def _dungeon_event_lines(ctx: Context, out: list[str], step: dict,
+                         battles: dict[int, list]) -> None:
+    """Wydarzenie węzła lochu i jego ciągi dalsze — sama narracja (E-099/E-100):
+    zapowiedź, opis, wybory i ich skutki fabularne; bez opisów efektów
+    (``messageDesc``) i bez id. Walki wynikające z wyboru — z falami."""
+    renderer, lang = ctx.renderer, ctx.lang
+    text = lambda value: _clean(_event_text(renderer, value, lang))  # noqa: E731
+    names: dict[int, str] = {}
+    options: dict[int, list] = {}
+    for entry in step["chain"]:
+        if entry["type"] == "COIN_EVENT":
+            row = ctx.events_loc.get(entry["id"]) or {}
+            title = one_line(text(row.get("title")))
+            if re.fullmatch(r"[A-Z][a-z]+(?:[A-Z][a-z]+)+", title or ""):
+                title = ""
+        else:
+            row = ctx.action_loc.get(entry["id"]) or {}
+            title = one_line(text(row.get("name")))
+            options[entry["id"]] = row.get("options") or []
+        names[entry["id"]] = title
+    for k, entry in enumerate(step["chain"]):
+        eid = entry["id"]
+        if k == 0:
+            head = (f"**Wydarzenie · {names[eid]}**" if names[eid] else "**Wydarzenie**") + f" ({_place(step)})"
+            if step["title"]:
+                head += f" — *{step['title']}*"
+        else:
+            pid, key = entry["parent"]
+            if key == "success":
+                after = "po sukcesie"
+            elif key == "failure":
+                after = "po porażce"
+            else:
+                opts = options.get(pid) or []
+                msg = one_line(text(opts[key].get("message"))) if isinstance(key, int) and key < len(opts) else ""
+                after = f"po wyborze „{msg}”" if msg else "dalej"
+            head = (f"**{names[eid]} — ciąg dalszy**" if names[eid] else "**Ciąg dalszy wydarzenia**") + f" *({after})*"
+        out += [head, ""]
+        branches = {key: (nexts, bids) for key, nexts, bids in entry["branches"]}
+
+        def tail(key: object, label: str) -> None:
+            nexts, bids = branches.get(key, ([], []))
+            for bid in bids:
+                if bid in battles:
+                    out.extend([f"*{label}*", ""])
+                    _waves_lines(ctx, out, battles[bid])
+            for nxt in nexts:
+                if nxt in names:
+                    label_next = f"{names[nxt]} (ciąg dalszy poniżej)" if names[nxt] else "ciąg dalszy poniżej"
+                    out.extend([f"*Dalej: {label_next}.*", ""])
+
+        if entry["type"] == "COIN_EVENT":
+            row = ctx.events_loc.get(eid) or {}
+            prev = text(row.get("prevDesc")) if k == 0 else ""
+            if prev:
+                out += ["*Zapowiedź:* " + _narration(prev), ""]
+            desc = text(row.get("eventDesc"))
+            if desc:
+                out += [_narration(desc), ""]
+            behave = text(row.get("behaveDesc"))
+            if behave:
+                out += ["*Wybór:* " + _narration(behave), ""]
+            for kind, lbl in (("success", "Sukces"), ("failure", "Porażka")):
+                for body in row.get(f"{kind}Desc") or []:
+                    body = text(body)
+                    if body:
+                        out += [f"*{lbl}:* " + _narration(body), ""]
+                tail(kind, f"Walka po {'sukcesie' if kind == 'success' else 'porażce'}:")
+            continue
+        row = ctx.action_loc.get(eid) or {}
+        sub = text(row.get("subDesc")) if k == 0 else ""
+        if sub:
+            out += ["*Zapowiedź:* " + _narration(sub), ""]
+        desc = text(row.get("desc"))
+        if desc:
+            out += [_narration(desc), ""]
+        for i, opt in enumerate(row.get("options") or []):
+            msg = one_line(text(opt.get("message")))
+            out += [f"**Wybór {i + 1}:** {msg}" if msg else f"**Wybór {i + 1}**", ""]
+            results = [text(r) for r in opt.get("result") or []]
+            results = [r for r in results if r]
+            for j, body in enumerate(results, 1):
+                prefix = f"*Wynik {j}:* " if len(results) > 1 else ""
+                out += [prefix + _narration(body), ""]
+            tail(i, "Walka po tym wyborze:")
 
 
 def _loose_dungeon_block(ctx: Context, out: list[str], dungeon: dict) -> int:
     """Loch bez etapu-gospodarza (wydarzenia) → liczba kart."""
     out += [f"### {dungeon['name'] or 'Loch ' + str(dungeon['id'])}", ""]
     _dungeon_lines(ctx, out, dungeon)
-    waves = [w for b in dungeon["battles"] for w in b["waves"]]
-    occ = _occurrences(ctx, waves)
+    occ = _occurrences(ctx, _dungeon_waves(dungeon))
     for uid, rec in occ.items():
         ctx.card(out, uid, rec)
     return len(occ)

@@ -117,6 +117,11 @@
     "pliki": 8,
     "bajty": 228519,
     "sha256": "ac4aa3f258eba8e94f2b97d1dc65096d24eb768e90634a83638b131446dc16b0"
+   },
+   "abnormality-event": {
+    "pliki": 47,
+    "bajty": 1155487,
+    "sha256": "b842c786a467a147796b4bad69d18697350894a47fb8a0e2b7eef4197b55d078"
    }
   }
  }

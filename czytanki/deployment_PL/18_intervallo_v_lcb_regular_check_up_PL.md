@@ -1530,9 +1530,49 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Rozdz. 7.5 — Loch Okresowych Badań LCB
 
-**Rozdz. 7.5 — Loch Okresowych Badań LCB — walki**
+**Rozdz. 7.5 — Loch Okresowych Badań LCB — walki i wydarzenia**
 
-*Walki lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden; pozostałe mogą być też wydarzeniami). Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
+
+**Wydarzenie** (sektor 1) — *Głębia Hohenheima*
+
+Jesteśmy na punkcie startowym Lochu Umysłu.
+
+Znaleźliśmy się w pokoju, który wygląda na warsztat sprzętów E.G.O.
+
+„Jeżeli w teście zdolności uzyskano poniżej 100% wskaźnika synchronizacji, weźcie stąd tylko jedno E.G.O.”
+
+Groźny znak ostrzegawczy wita nas wszystkich, a te same słowa powtarzają się bez końca z głośnika.
+
+Grzesznicy wszyscy ruszają, by się przyjrzeć, kuszeni znakiem, że możemy tu zabrać sprzęty E.G.O... lecz to, co tam znajdujemy, to podarunki E.G.O.
+
+„Co? To nie są sprzęty E.G.O. To są... te podarunki albo coś, prawda?”
+
+„Wygląda na to, że E.G.O manifestują się tu w kształcie podarunków E.G.O.”
+
+„Hm. Nie możemy zabrać ich wszystkich?”
+
+„To Loch Umysłu. Ponieważ różni się od zwyczajnych Lochów Lustra, wysoce zalecane jest, by trzymać się jego praw.
+
+Co robimy?
+
+**Wybór 1:** Bierzemy płonącą rękawicę.
+
+To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.
+
+Bierzemy podarunek E.G.O „Zapalające Rękawice”.
+
+**Wybór 2:** Bierzemy buty bojowe z kolczastymi dodatkami.
+
+To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.
+
+Bierzemy podarunek E.G.O „Kolczaste Buty Bojowe”.
+
+**Wybór 3:** Bierzemy spray czyszczący.
+
+To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.
+
+Bierzemy podarunek E.G.O „Iluzoryczne Polowanie”.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Hohenheima*
 
@@ -1542,6 +1582,104 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50)
 
+**Wydarzenie** (sektor 3; ścieżka 1 z 2) — *Głębia Hohenheima*
+
+Napotykamy grupę badaczy gorliwie przeglądających różne dokumenty.
+
+Toczą debatę o dwa tematy: emocjach i płomieniu.
+
+„Zwykłe płomienie nie zdają się bardzo krzywdzić Anomalii. Czemu więc to działa, dziwna sprawa...?”
+
+„Być może większy stopień gniewliwych emocji otwiera przestrzeń, by żar ognia dosięgnął Anomalii i Zniekształconych, obu bytów nieznajomych.”
+
+Museli spostrzec nas uważnie nasłuchujących ich rozmowy—jeden z nich podchodzi do nas z błyskiem w oczach.
+
+„Czy ty jesteś „próbką”, która zgodziła się na ten eksperyment?”
+
+„Jeśli tak, przymierz to.”
+
+W dłoniach badacza było coś, co wyglądało jak zapałka zapłonowa... albo maszyna testująca jakiegoś rodzaju.
+
+**Wybór 1:** Pomyliliście mnie z kimś innym.
+
+„Co? Nie jesteś próbką?”
+
+„To czego diabła robisz tutaj? Wynoś się, natychmiast!”
+
+Wyrzucono nas.
+
+**Wybór 2:** To my jesteśmy 'próbkami'.
+
+*Dalej: To my jesteśmy 'próbkami'. (ciąg dalszy poniżej).*
+
+**To my jesteśmy 'próbkami'. — ciąg dalszy** *(po wyborze „To my jesteśmy 'próbkami'.”)*
+
+*Wybór:* Kto wystąpi?
+
+*Sukces:* "Oho, ciekawa reakcja. Znośna synchronizacja również."
+
+Może naukowcowi spodobało się to, co zobaczył?
+
+Po skrobaniu swoich obserwacji na rozmaitych kartkach naukowiec wypuścił Grzesznika.
+
+Grzesznik zdjął sprzęt i podstawił go naukowcowi do zwrotu, lecz ten odmachał ręką.
+
+"Ten sprzęt chyba pasuje do ciebie idealnie. Zabierz go ze sobą."
+
+*Porażka:* "Hm, zbyt duże obciążenie dla ciała, co? Chyba to nie był dla ciebie dobry wybór."
+
+Naukowiec marszczy brew, wyraźnie niezadowolony z wyników.
+
+Grzesznik też krzywi minę — lecz głównie z bólu.
+
+"Cóż, może potrzeba ci czasu, by się do tego przyzwyczaić. Weź to ze sobą i spróbuj się oswoić."
+
+"Przymierz go parę razy, a jeśli uznasz, że nie do zniesienia, przynieś mi go z powrotem."
+
+**Wydarzenie** (sektor 3; ścieżka 2 z 2) — *Głębia Hohenheima*
+
+Kilku badaczy porusza się zajętym ruchem w gorączkowo wyglądającym laboratorium.
+
+Czy coś uciekło, czy coś?
+
+Gdy staliśmy tam osłupiając nad bałaganem, ktoś podszedł do Grzeszników.
+
+„Odsuńcie się z drogi!”
+
+„A-a właściwie, wiecie co? Idealny moment.”
+
+„Zjedzcie to. No, nie mamy wiele czasu do terminu raportu badania klinicznego!”
+
+**Wybór 1:** Zjedz to.
+
+*Dalej: Zjedz to. (ciąg dalszy poniżej).*
+
+**Wybór 2:** Nie zjemy tego, nie wiedząc nawet, co to jest.
+
+„No to wynoście się z drogi!”
+
+Badacz odepchnął nas na bok.
+
+**Zjedz to. — ciąg dalszy** *(po wyborze „Zjedz to.”)*
+
+*Wybór:* Kto wyjdzie na przód?
+
+*Sukces:* Twarz Grzesznik rozświetla się zaskoczeniem, ledwie wziął łyk eliksiru od naukowca.
+
+Eliksir zdaje się zdjąć z Grzesznika ogromną część ciężaru — oczy aż lśnią.
+
+"Test kliniczny zakończył się sukcesem. Dzięki za wolontariat."
+
+"Proszę, weź to. To jeden z naszych najnowszych leków."
+
+*Porażka:* Twarz Grzesznik marszczy się w bruzdy wstrętu, ledwie wziął łyk eliksiru od naukowca.
+
+Wygląda na to, że Grzesznik czuje się bardzo źle — co gorsza, nie potrafi przestać zwracać na smak.
+
+"Wyniki testu klinicznego chyba są porażką... Przykro mi."
+
+"Weź przynajmniej to. To jeden z naszych najnowszych leków."
+
 **Spotkanie 3 · Walka** (sektor 4; ścieżka 1 z 2) — *Głębia Hohenheima*
 
 - **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50)
@@ -1549,6 +1687,78 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 **Spotkanie 4 · Walka** (sektor 4; ścieżka 2 z 2) — *Głębia Hohenheima*
 
 - **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50)
+
+**Wydarzenie** (sektor 5; ścieżka 1 z 2) — *Głębia Hohenheima*
+
+Wewnątrz jednostki izolacyjnej widzimy Ćmę Szkarłatnego Płomienia.
+
+Małe, karmazynowe cząstki płomienia otaczają ją jak aura.
+
+Płonące skrzydła gasną na jedną chwilę, by w następnej wrzać z pełną siłą...
+
+Nieustająca próba podpalenia wszystkiego wokół niej.
+
+„Cóż za piękny okaz, ta Ćma Szkarłatnego Płomienia. Skończyliście obserwacje?”
+
+„Niedawno nauczyliśmy się bardzo dużo o tej Anomalii.”
+
+„Wciąż jest wiele nieznajomych, lecz i tak.”
+
+„Nawiasem mówiąc, pytanie na gorąco. Jaki podarunek E.G.O można zdobyć z Ćmy Szkarłatnego Płomienia?”
+
+**Wybór 1:** Podwodny Kwiat
+
+„.......”
+
+„Przypatrujcie się uważniej następnym razem.”
+
+Badacz przeczkał obok nas.
+
+**Wybór 2:** Sen Piekielnego Motyla
+
+„To była właśnie ta nazwa. Znacie Ćmę Szkarłatnego Płomienia bardzo dobrze.”
+
+„Lecz to nie wszystko. Niedawno zaczęła też wydawać te rzeczy.”
+
+„Weźcie to ze sobą. Po prostu cieszę się, że spotkałem pokrewną duszę.”
+
+Otrzymujecie płonący, migoczący płomień. Zdaje się pochodzić bezpośrednio od samej Ćmy Szkarłatnego Płomienia.
+
+**Wydarzenie** (sektor 5; ścieżka 2 z 2) — *Głębia Hohenheima*
+
+Wewnątrz jednostki izolacyjnej widzimy Faelantern.
+
+Wróżka o cyjanowym odcieniu leci ku powykręcanym, starożytnym gałęziom drzewa i mięko siada na jednej z nich.
+
+Gałąź, na której siedzi wróżka, kołysze się, jakby kusiła nas, byśmy podeszli bliżej...
+
+Jasne, niezliczone żółte oczy lśnią z cieni pod jej korzeniami.
+
+„Cóż za piękny okaz, ten Faelantern. Skończyliście obserwacje?”
+
+„Niedawno nauczyliśmy się bardzo dużo o tej Anomalii.”
+
+„Wciąż jest wiele nieznajomych, lecz i tak.”
+
+„Nawiasem mówiąc, pytanie na gorąco. Jaki podarunek E.G.O można zdobyć z Faelantern?”
+
+**Wybór 1:** Koszmara Środka Zimy
+
+„To była właśnie ta nazwa. Znacie Faelantern bardzo dobrze.”
+
+„Lecz to nie wszystko. Niedawno zaczęła też wydawać te rzeczy.”
+
+„Weźcie to ze sobą. Po prostu cieszę się, że spotkałem pokrewną duszę.”
+
+Otrzymujecie kostną gałązkę. Zdaje się pochodzić bezpośrednio od samego Faelantern.
+
+**Wybór 2:** Wklęśnięcie
+
+„.......”
+
+„Przypatrujcie się uważniej następnym razem.”
+
+Badacz przeczkał obok nas.
 
 **Spotkanie 5 · Walka z Anomalią** (sektor 6) — *Głębia Hohenheima*
 
@@ -1561,6 +1771,100 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 **Spotkanie 7 · Walka z Anomalią** (sektor 7; ścieżka 2 z 2) — *Głębia Hohenheima*
 
 - **Fala 1:** Peccatulum Lenistwa ×1 (poz. 50); Peccatula Lenistwa? ×1 (poz. 50); Peccatulum Pychy ×1 (poz. 50); Peccatula Pychy? ×1 (poz. 50)
+
+**Wydarzenie** (sektor 8; ścieżka 1 z 2) — *Głębia Hohenheima*
+
+Na końcu tego korytarza grupa badaczy prowadzi dyskusję przed nienaturalnie ciemnym miejscem.
+
+Spostrzegłszy naszą obecność, ich twarze jaśnieją, gdy podchodzą do nas.
+
+„Bądźcie łaskawi, zbadacie dla nas ten teren przed nami?”
+
+„Pomożemy z najlepszych naszych zdolności, jeżeli zaakceptujecie.”
+
+**Wybór 1:** Przyjmij i prowadź badania.
+
+*Dalej: Przyjmij i prowadź badania. (ciąg dalszy poniżej).*
+
+**Wybór 2:** Odmawiamy.
+
+„Dobrze, jeśli nie chcecie, to nic.”
+
+„To my nie jesteśmy tymi, którzy tracą okazję do dobrego interesu.”
+
+Badacze wszyscy odwrócili się bez chwili wahania.
+
+**Przyjmij i prowadź badania. — ciąg dalszy** *(po wyborze „Przyjmij i prowadź badania.”)*
+
+*Wybór:* Kto przyjmie?
+
+*Sukces:* "Lubię widzieć należny zapał. Tak... Podoba mi się wasza postawa. Weźcie to ze sobą."
+
+"Przyda się w waszych badaniach."
+
+Po wręczeniu nam sprzętu kilkoro naukowców podeszło do Grzeszników i zaczęło ich przeglądać.
+
+Gdy krótki czas minął, Grzesznicy wrócili do pełni formy.
+
+*Porażka:* "Chyba spróbujcie udawać choć trochę zapału, co?"
+
+"Cóż, przynajmniej doprowadzimy was do pełni sił. Nie krzywiącie się tak."
+
+Kilkoro naukowców podeszło do Grzeszników i zaczęło ich przeglądać.
+
+Gdy krótki czas minął, Grzesznicy wrócili do pełni formy.
+
+**Wydarzenie** (sektor 8; ścieżka 2 z 2) — *Głębia Hohenheima*
+
+Kilka nieuporządkowanych, rozpaczliwych liter wykrojonych jest w ścianie nożami.
+
+Praktycznie czuję czyste przerażenie i desperację ich autorów z dzikich liter.
+
+Przy bliższym przypatrzeniu głębokie znaki opowiadają opowieść napisaną w przerażeniu.
+
+'Szturmuja nas potwory slysze ich oddech zblizaja sie i zaraz nas wszystkich zabija'
+
+'Ratujcie prosze kogokolwiek cokolwiek ratujcie nie chce umrzec'
+
+'Strach pędzi ludzi do szaleństwa. Potwory są blisko, czuję dudnienie ich kroków. Właśnie nadchodzą…'
+
+Pośrodku widać niedokończone zdania.
+
+Śmierć wykroiła głębokie znaki pomiędzy nimi.
+
+**Wybór 1:** Ignorujemy i ruszamy dalej.
+
+Z rozglądania się w tym miejscu nic dobrego nie może wyniknąć. To nie będzie dobre dla Grzeszników.
+
+Postanowiliśmy szybko oddalić się od tego miejsca.
+
+**Wybór 2:** Rozglądamy się trochę dłużej.
+
+*Dalej: Rozglądaj się uważnie. (ciąg dalszy poniżej).*
+
+**Rozglądaj się uważnie. — ciąg dalszy** *(po wyborze „Rozglądamy się trochę dłużej.”)*
+
+*Wybór:* Komu zlecić poszukiwania?
+
+*Sukces:* Spostrzegłszy coś, Grzesznik wskazał miejsce na ścianie.
+
+W szczelinie między niezliczonymi naskrobanymi literami, gdy ostrożnie wsuwam tam rękę...
+
+Na czubku palców czuję kartę, którą ktoś chyba tam schował.
+
+Przyda się może później.
+
+*Porażka:* Spostrzegłszy coś, Grzesznik wskazał miejsce na ścianie.
+
+W szczelinie między niezliczonymi naskrobanymi literami, gdy ostrożnie wsuwam tam rękę...
+
+Na czubku palców czuję leczone ampułki poplamione krwią.
+
+Czy może toczyli się o nią spory?
+
+Wokół ampułki pełno śladów rozpaczy i śmierci.
+
+Użyliśmy ampułki i odeszliśmy, lecz miny Grzeszników nie wyglądają wcale najlepiej.
 
 **Spotkanie 8 · Walka z bossem** (sektor 9) — *Głębia Hohenheima*
 
@@ -3664,9 +3968,49 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Rozdz. 7.5 — Loch Okresowych Badań LCB (Trudny)
 
-**Rozdz. 7.5 — Loch Okresowych Badań LCB (Trudny) — walki**
+**Rozdz. 7.5 — Loch Okresowych Badań LCB (Trudny) — walki i wydarzenia**
 
-*Walki lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden; pozostałe mogą być też wydarzeniami). Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
+
+**Wydarzenie** (sektor 1) — *Głębia Hohenheima*
+
+Jesteśmy na punkcie startowym Lochu Umysłu.
+
+Znaleźliśmy się w pokoju, który wygląda na warsztat sprzętów E.G.O.
+
+„Jeżeli w teście zdolności uzyskano poniżej 100% wskaźnika synchronizacji, weźcie stąd tylko jedno E.G.O.”
+
+Groźny znak ostrzegawczy wita nas wszystkich, a te same słowa powtarzają się bez końca z głośnika.
+
+Grzesznicy wszyscy ruszają, by się przyjrzeć, kuszeni znakiem, że możemy tu zabrać sprzęty E.G.O... lecz to, co tam znajdujemy, to podarunki E.G.O.
+
+„Co? To nie są sprzęty E.G.O. To są... te podarunki albo coś, prawda?”
+
+„Wygląda na to, że E.G.O manifestują się tu w kształcie podarunków E.G.O.”
+
+„Hm. Nie możemy zabrać ich wszystkich?”
+
+„To Loch Umysłu. Ponieważ różni się od zwyczajnych Lochów Lustra, wysoce zalecane jest, by trzymać się jego praw.
+
+Co robimy?
+
+**Wybór 1:** Bierzemy płonącą rękawicę.
+
+To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.
+
+Bierzemy podarunek E.G.O „Zapalające Rękawice”.
+
+**Wybór 2:** Bierzemy buty bojowe z kolczastymi dodatkami.
+
+To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.
+
+Bierzemy podarunek E.G.O „Kolczaste Buty Bojowe”.
+
+**Wybór 3:** Bierzemy spray czyszczący.
+
+To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.
+
+Bierzemy podarunek E.G.O „Iluzoryczne Polowanie”.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Hohenheima*
 
@@ -3676,6 +4020,104 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60)
 
+**Wydarzenie** (sektor 3; ścieżka 1 z 2) — *Głębia Hohenheima*
+
+Napotykamy grupę badaczy gorliwie przeglądających różne dokumenty.
+
+Toczą debatę o dwa tematy: emocjach i płomieniu.
+
+„Zwykłe płomienie nie zdają się bardzo krzywdzić Anomalii. Czemu więc to działa, dziwna sprawa...?”
+
+„Być może większy stopień gniewliwych emocji otwiera przestrzeń, by żar ognia dosięgnął Anomalii i Zniekształconych, obu bytów nieznajomych.”
+
+Museli spostrzec nas uważnie nasłuchujących ich rozmowy—jeden z nich podchodzi do nas z błyskiem w oczach.
+
+„Czy ty jesteś „próbką”, która zgodziła się na ten eksperyment?”
+
+„Jeśli tak, przymierz to.”
+
+W dłoniach badacza było coś, co wyglądało jak zapałka zapłonowa... albo maszyna testująca jakiegoś rodzaju.
+
+**Wybór 1:** Pomyliliście mnie z kimś innym.
+
+„Co? Nie jesteś próbką?”
+
+„To czego diabła robisz tutaj? Wynoś się, natychmiast!”
+
+Wyrzucono nas.
+
+**Wybór 2:** To my jesteśmy 'próbkami'.
+
+*Dalej: To my jesteśmy 'próbkami'. (ciąg dalszy poniżej).*
+
+**To my jesteśmy 'próbkami'. — ciąg dalszy** *(po wyborze „To my jesteśmy 'próbkami'.”)*
+
+*Wybór:* Kto wystąpi?
+
+*Sukces:* "Oho, ciekawa reakcja. Znośna synchronizacja również."
+
+Może naukowcowi spodobało się to, co zobaczył?
+
+Po skrobaniu swoich obserwacji na rozmaitych kartkach naukowiec wypuścił Grzesznika.
+
+Grzesznik zdjął sprzęt i podstawił go naukowcowi do zwrotu, lecz ten odmachał ręką.
+
+"Ten sprzęt chyba pasuje do ciebie idealnie. Zabierz go ze sobą."
+
+*Porażka:* "Hm, zbyt duże obciążenie dla ciała, co? Chyba to nie był dla ciebie dobry wybór."
+
+Naukowiec marszczy brew, wyraźnie niezadowolony z wyników.
+
+Grzesznik też krzywi minę — lecz głównie z bólu.
+
+"Cóż, może potrzeba ci czasu, by się do tego przyzwyczaić. Weź to ze sobą i spróbuj się oswoić."
+
+"Przymierz go parę razy, a jeśli uznasz, że nie do zniesienia, przynieś mi go z powrotem."
+
+**Wydarzenie** (sektor 3; ścieżka 2 z 2) — *Głębia Hohenheima*
+
+Kilku badaczy porusza się zajętym ruchem w gorączkowo wyglądającym laboratorium.
+
+Czy coś uciekło, czy coś?
+
+Gdy staliśmy tam osłupiając nad bałaganem, ktoś podszedł do Grzeszników.
+
+„Odsuńcie się z drogi!”
+
+„A-a właściwie, wiecie co? Idealny moment.”
+
+„Zjedzcie to. No, nie mamy wiele czasu do terminu raportu badania klinicznego!”
+
+**Wybór 1:** Zjedz to.
+
+*Dalej: Zjedz to. (ciąg dalszy poniżej).*
+
+**Wybór 2:** Nie zjemy tego, nie wiedząc nawet, co to jest.
+
+„No to wynoście się z drogi!”
+
+Badacz odepchnął nas na bok.
+
+**Zjedz to. — ciąg dalszy** *(po wyborze „Zjedz to.”)*
+
+*Wybór:* Kto wyjdzie na przód?
+
+*Sukces:* Twarz Grzesznik rozświetla się zaskoczeniem, ledwie wziął łyk eliksiru od naukowca.
+
+Eliksir zdaje się zdjąć z Grzesznika ogromną część ciężaru — oczy aż lśnią.
+
+"Test kliniczny zakończył się sukcesem. Dzięki za wolontariat."
+
+"Proszę, weź to. To jeden z naszych najnowszych leków."
+
+*Porażka:* Twarz Grzesznik marszczy się w bruzdy wstrętu, ledwie wziął łyk eliksiru od naukowca.
+
+Wygląda na to, że Grzesznik czuje się bardzo źle — co gorsza, nie potrafi przestać zwracać na smak.
+
+"Wyniki testu klinicznego chyba są porażką... Przykro mi."
+
+"Weź przynajmniej to. To jeden z naszych najnowszych leków."
+
 **Spotkanie 3 · Walka** (sektor 4; ścieżka 1 z 2) — *Głębia Hohenheima*
 
 - **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60)
@@ -3684,9 +4126,204 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60)
 
+**Wydarzenie** (sektor 5; ścieżka 1 z 2) — *Głębia Hohenheima*
+
+Wewnątrz jednostki izolacyjnej widzimy Ćmę Szkarłatnego Płomienia.
+
+Małe, karmazynowe cząstki płomienia otaczają ją jak aura.
+
+Płonące skrzydła gasną na jedną chwilę, by w następnej wrzać z pełną siłą...
+
+Nieustająca próba podpalenia wszystkiego wokół niej.
+
+„Cóż za piękny okaz, ta Ćma Szkarłatnego Płomienia. Skończyliście obserwacje?”
+
+„Niedawno nauczyliśmy się bardzo dużo o tej Anomalii.”
+
+„Wciąż jest wiele nieznajomych, lecz i tak.”
+
+„Nawiasem mówiąc, pytanie na gorąco. Jaki podarunek E.G.O można zdobyć z Ćmy Szkarłatnego Płomienia?”
+
+**Wybór 1:** Podwodny Kwiat
+
+„.......”
+
+„Przypatrujcie się uważniej następnym razem.”
+
+Badacz przeczkał obok nas.
+
+**Wybór 2:** Sen Piekielnego Motyla
+
+„To była właśnie ta nazwa. Znacie Ćmę Szkarłatnego Płomienia bardzo dobrze.”
+
+„Lecz to nie wszystko. Niedawno zaczęła też wydawać te rzeczy.”
+
+„Weźcie to ze sobą. Po prostu cieszę się, że spotkałem pokrewną duszę.”
+
+Otrzymujecie płonący, migoczący płomień. Zdaje się pochodzić bezpośrednio od samej Ćmy Szkarłatnego Płomienia.
+
+**Wydarzenie** (sektor 5; ścieżka 2 z 2) — *Głębia Hohenheima*
+
+Wewnątrz jednostki izolacyjnej widzimy Faelantern.
+
+Wróżka o cyjanowym odcieniu leci ku powykręcanym, starożytnym gałęziom drzewa i mięko siada na jednej z nich.
+
+Gałąź, na której siedzi wróżka, kołysze się, jakby kusiła nas, byśmy podeszli bliżej...
+
+Jasne, niezliczone żółte oczy lśnią z cieni pod jej korzeniami.
+
+„Cóż za piękny okaz, ten Faelantern. Skończyliście obserwacje?”
+
+„Niedawno nauczyliśmy się bardzo dużo o tej Anomalii.”
+
+„Wciąż jest wiele nieznajomych, lecz i tak.”
+
+„Nawiasem mówiąc, pytanie na gorąco. Jaki podarunek E.G.O można zdobyć z Faelantern?”
+
+**Wybór 1:** Koszmara Środka Zimy
+
+„To była właśnie ta nazwa. Znacie Faelantern bardzo dobrze.”
+
+„Lecz to nie wszystko. Niedawno zaczęła też wydawać te rzeczy.”
+
+„Weźcie to ze sobą. Po prostu cieszę się, że spotkałem pokrewną duszę.”
+
+Otrzymujecie kostną gałązkę. Zdaje się pochodzić bezpośrednio od samego Faelantern.
+
+**Wybór 2:** Wklęśnięcie
+
+„.......”
+
+„Przypatrujcie się uważniej następnym razem.”
+
+Badacz przeczkał obok nas.
+
 **Spotkanie 5 · Walka z Anomalią** (sektor 6) — *Głębia Hohenheima*
 
 - **Fala 1:** Peccatulum Gniewu ×1 (poz. 60); Peccatulum Gniewu ×1 (poz. 60); Peccatula Gniewu? ×1 (poz. 60); Peccatulum Obżarstwa ×1 (poz. 60); Peccatulum Obżarstwa ×1 (poz. 60)
+
+**Wydarzenie · Ćma Szkarłatnego Płomienia — Naruszenie Izolacji** (sektor 7; ścieżka 1 z 3) — *Głębia Hohenheima*
+
+Chyba zarządzanie bezpieczeństwem jednostki izolacyjnej rozluźniało się.  
+Ćma Szkarłatnego Płomienia dryfuje leniwie wzdłuż korytarza, ciągnąc za sobą klaster jaskrawoczerwonych żarów i płomieni.
+
+Wkrótce system ogłoszeń obiektu wybucha ostrzeżeniami o naruszeniu izolacji. Badacze wbiegają korytarzem, rwąc się, by zareagować.
+
+Czy przyłaczymy się do tłumienia i pomożemy badaczom stłumić Anomalię, czy zostawimy im to i ruszymy w drogę?
+
+**Wybór 1:** Przyłączamy się do tłumienia.
+
+*Dalej: Ćma Szkarłatnego Płomienia — Naruszenie Izolacji (ciąg dalszy poniżej).*
+
+**Wybór 2:** Zostawiamy tłumienie badaczom.
+
+Uzbrojeni są po zęby w sprzęty E.G.O. Stłumienie Anomalii nie powinno stanowić dla nich większego zagrożenia.
+
+Naglimy kroku i ruszajmy w dalszą drogę.
+
+**Ćma Szkarłatnego Płomienia — Naruszenie Izolacji — ciąg dalszy** *(po wyborze „Przyłączamy się do tłumienia.”)*
+
+*Wybór:* Kto wyjdzie naprzód?
+
+*Sukces:* Grzesznik dołączył do naukowców i zręcznie pomógł stłumić Ćmę Szkarłatnego Płomienia.
+
+"Dziękujemy. Prawda jest taka, że ten sprzęt E.G.O wciąż przechodzi kalibrację. Trudno się go używa do Tłumienia..."
+
+"Wielu z nas skończyłoby ciężko rannych, gdybyście nie wkroczyli. Jesteśmy wdzięczni za pomoc, naprawdę."
+
+Naukowcy przekazali nam sprzęt E.G.O, który wciąż był testowany, nazywając go "małym znakiem wdzięczności".
+
+"Wierzcie mi, przyda się. Och, i będzie miło, jeśli przetestujecie sprzęt i dacie znać naszemu zespołowi badawczemu, jak sobie radzi na zewnątrz."
+
+*Porażka:* W oka mgnieniu trzepot skrzydeł Ćmy Szkarłatnego Płomienia pochłonął naukowców, nim Grzesznik zdążył zareagować.
+
+...Po czym, powoli, Anomalia obróciła się ku nam.
+
+*Walka po porażce:*
+
+- **Fala 1:** Ćma Szkarłatnego Płomienia ×1 (poz. 60)
+
+**Wydarzenie · Wstrząsowa Stonoga** (sektor 7; ścieżka 2 z 3) — *Głębia Hohenheima*
+
+Po szkle jednostki izolacyjnej widzimy Wstrząsową Stonogę.
+
+„Ah, pośrodku badania jest, jak Wstrząsowa Stonoga staje się efektywnie „nieśmiertelna” na krótką chwilę tuż przed stłumieniem.”
+
+„Zobaczcie, praca naukowa naszego zespołu skupia się na odkrywaniu potencjalnych źródeł energii, pozwalających na wysoce wydajne sprzęty ładujące.”
+
+„Wierzę, że wszyscy jesteście świadomi nazwy podarunku E.G.O wydobywanego z tej Anomalii?”
+
+... Co to było znowu?
+
+**Wybór 1:** Bezlimitowy Defibrylator
+
+„Zgadza się! Ponadto bezpiecznie zatrzymują tymczasowe przeładowania, jest też praktycznie żadnej straty w wyjściu! To rzeczywiście najbardziej niezwykłe zjawisko...”
+
+Badacz gawędził z radością szybkim tempem, po czym wyciągnął coś z szafki za nim.
+
+„Niedawno wdrożyliśmy nowy mechanizm kalibrowania Ekstrakcji—wyprodukował całkiem niezwykłą formę podarunku E.G.O.”
+
+„Może bylibyście gotowi wypróbować go? Och, docenilibyśmy też jakiekolwiek uwagi o jego działaniu...”
+
+**Wybór 2:** Bateria Niestandardowego Użytku
+
+„.......”
+
+„Sądziłem, że będziecie je pamiętać. Znaczy, korzystaliście z niego całkiem często...”
+
+„Chyba potrzebujecie więcej sesji obserwacyjnych.”
+
+Z długim, rozczarowanym westchnieniem badacz oddalił się od nas.
+
+**Wydarzenie · Faelantern — Naruszenie Izolacji** (sektor 7; ścieżka 3 z 3) — *Głębia Hohenheima*
+
+Fluorescencyjny, bijący odcień turkusowej barwy tańczy i faluje gdzieś w dół korytarza.
+
+Niewytłumaczalny impuls, by iść ku światłu, pogrąża nas.
+
+Lecz patrząc na badaczy rwących się ku niemu, jakby pociągnęła ich nieodparta przynęta, staje się jasne, że to dzieło Anomalii.
+
+Czy powstrzymamy badaczy i pomożemy stłumić Anomalię, czy ominiemy, co może być pułapką przed nami, i ruszymy dalej?
+
+**Wybór 1:** Przyłączamy się do tłumienia.
+
+*Dalej: Faelantern — Naruszenie Izolacji (ciąg dalszy poniżej).*
+
+**Wybór 2:** Unikamy pułapki.
+
+Anomalia, która wabi swą ofiarę światłem... może to oznaczać tylko Faelantern.
+
+Próbowanie skonfrontowania z nią bez jasnego poczucia, gdzie się czai, byłoby niebezpiecznym zakładem.
+
+Lepiej ominąć to miejsce i zachować naszą siłę bojową nienaruszoną.
+
+... Naglimy kroku i ruszajmy dalej.
+
+**Faelantern — Naruszenie Izolacji — ciąg dalszy** *(po wyborze „Przyłączamy się do tłumienia.”)*
+
+*Wybór:* Kto wyjdzie naprzód?
+
+*Sukces:* Grzesznik powinien być bardziej niż zdolny przywrócić zaczarowanym zmysły i bezpiecznie wyśledzić uciekinierkę, by ją stłumić.
+
+"*westchnienie* To nie pierwszy raz, gdy ta istota narusza izolację — mamy wszystkie dane, a jednak tu jesteśmy."
+
+"Wielu z nas skończyłoby ciężko rannych, gdybyście nie wkroczyli. Jesteśmy wdzięczni za pomoc, naprawdę."
+
+Naukowcy przekazali nam sprzęt E.G.O, który wciąż był testowany, nazywając go "małym znakiem wdzięczności".
+
+"Wierzcie mi, przyda się. Och, i będzie miło, jeśli przetestujecie sprzęt i dacie znać naszemu zespołowi badawczemu, jak sobie radzi na zewnątrz."
+
+*Porażka:* Grzesznik próbował otrząsnąć naukowców, lecz czar był zbyt silny — nie chcieli dojść do siebie.
+
+Może błądzenie korytarzami bez założenia odpowiedniego sprzętu E.G.O doprowadziło ich do tego nieszczęsnego losu...
+
+W końcu nie mogliśmy zrobić nic innego, niż patrzeć, jak Faelantern rzeźbi naukowców, zbyt zaczarowanych, by pomyśleć o ucieczce.
+
+...Przynajmniej osaczyliśmy Anomalię. Stłumienie jej będzie najmniejszym, co możemy uczynić ku ich pamięci.
+
+*Walka po porażce:*
+
+- **Fala 1:** Wróżkowa Latarnia ×1 (poz. 60)
 
 **Spotkanie 6 · Trudna walka z Anomalią** (sektor 8; ścieżka 1 z 2) — *Głębia Hohenheima*
 
@@ -3695,6 +4332,170 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 **Spotkanie 7 · Walka z Anomalią** (sektor 8; ścieżka 2 z 2) — *Głębia Hohenheima*
 
 - **Fala 1:** Peccatulum Lenistwa ×1 (poz. 60); Peccatula Lenistwa? ×1 (poz. 60); Peccatulum Pychy ×1 (poz. 60); Peccatula Pychy? ×1 (poz. 60)
+
+**Wydarzenie** (sektor 9; ścieżka 1 z 2) — *Głębia Hohenheima*
+
+Na końcu tego korytarza grupa badaczy prowadzi dyskusję przed nienaturalnie ciemnym miejscem.
+
+Spostrzegłszy naszą obecność, ich twarze jaśnieją, gdy podchodzą do nas.
+
+„Bądźcie łaskawi, zbadacie dla nas ten teren przed nami?”
+
+„Pomożemy z najlepszych naszych zdolności, jeżeli zaakceptujecie.”
+
+**Wybór 1:** Przyjmij i prowadź badania.
+
+*Dalej: Przyjmij i prowadź badania. (ciąg dalszy poniżej).*
+
+**Wybór 2:** Odmawiamy.
+
+„Dobrze, jeśli nie chcecie, to nic.”
+
+„To my nie jesteśmy tymi, którzy tracą okazję do dobrego interesu.”
+
+Badacze wszyscy odwrócili się bez chwili wahania.
+
+**Przyjmij i prowadź badania. — ciąg dalszy** *(po wyborze „Przyjmij i prowadź badania.”)*
+
+*Wybór:* Kto przyjmie?
+
+*Sukces:* "Lubię widzieć należny zapał. Tak... Podoba mi się wasza postawa. Weźcie to ze sobą."
+
+"Przyda się w waszych badaniach."
+
+Po wręczeniu nam sprzętu kilkoro naukowców podeszło do Grzeszników i zaczęło ich przeglądać.
+
+Gdy krótki czas minął, Grzesznicy wrócili do pełni formy.
+
+*Porażka:* "Chyba spróbujcie udawać choć trochę zapału, co?"
+
+"Cóż, przynajmniej doprowadzimy was do pełni sił. Nie krzywiącie się tak."
+
+Kilkoro naukowców podeszło do Grzeszników i zaczęło ich przeglądać.
+
+Gdy krótki czas minął, Grzesznicy wrócili do pełni formy.
+
+**Wydarzenie** (sektor 9; ścieżka 2 z 2) — *Głębia Hohenheima*
+
+Kilka nieuporządkowanych, rozpaczliwych liter wykrojonych jest w ścianie nożami.
+
+Praktycznie czuję czyste przerażenie i desperację ich autorów z dzikich liter.
+
+Przy bliższym przypatrzeniu głębokie znaki opowiadają opowieść napisaną w przerażeniu.
+
+'Szturmuja nas potwory slysze ich oddech zblizaja sie i zaraz nas wszystkich zabija'
+
+'Ratujcie prosze kogokolwiek cokolwiek ratujcie nie chce umrzec'
+
+'Strach pędzi ludzi do szaleństwa. Potwory są blisko, czuję dudnienie ich kroków. Właśnie nadchodzą…'
+
+Pośrodku widać niedokończone zdania.
+
+Śmierć wykroiła głębokie znaki pomiędzy nimi.
+
+**Wybór 1:** Ignorujemy i ruszamy dalej.
+
+Z rozglądania się w tym miejscu nic dobrego nie może wyniknąć. To nie będzie dobre dla Grzeszników.
+
+Postanowiliśmy szybko oddalić się od tego miejsca.
+
+**Wybór 2:** Rozglądamy się trochę dłużej.
+
+*Dalej: Rozglądaj się uważnie. (ciąg dalszy poniżej).*
+
+**Rozglądaj się uważnie. — ciąg dalszy** *(po wyborze „Rozglądamy się trochę dłużej.”)*
+
+*Wybór:* Komu zlecić poszukiwania?
+
+*Sukces:* Spostrzegłszy coś, Grzesznik wskazał miejsce na ścianie.
+
+W szczelinie między niezliczonymi naskrobanymi literami, gdy ostrożnie wsuwam tam rękę...
+
+Na czubku palców czuję kartę, którą ktoś chyba tam schował.
+
+Przyda się może później.
+
+*Porażka:* Spostrzegłszy coś, Grzesznik wskazał miejsce na ścianie.
+
+W szczelinie między niezliczonymi naskrobanymi literami, gdy ostrożnie wsuwam tam rękę...
+
+Na czubku palców czuję leczone ampułki poplamione krwią.
+
+Czy może toczyli się o nią spory?
+
+Wokół ampułki pełno śladów rozpaczy i śmierci.
+
+Użyliśmy ampułki i odeszliśmy, lecz miny Grzeszników nie wyglądają wcale najlepiej.
+
+**Wydarzenie · Rozwinięcie po wyborze** (sektor 10) — *Głębia Hohenheima*
+
+„Zobaczmy, co to powiada... „Wstęp Zabroniony”...?”
+
+Właśnie minęliśmy ścianę wykrojoną nieuporządkowanymi, rozpaczliwymi literami, gdy kolejne drzwi ukazały się nam.
+
+Drzwi były pokryte wgnieceniami, jakby coś masywnego wielokrotnie taranowało je brutalną siłą.
+
+„Nadal... sądzicie, że moglibyśmy po prostu sforsować je siłą?”
+
+„Nie, prąd wciąż płynie przez nie. Byłoby roztropniej otworzyć je właściwym środkiem i ustrzec się konsekwencji nieczułego obchodzenia.”
+
+Panel czytnika kart przylega obok zdewastowanych drzwi.
+
+Co robimy?
+
+**Wybór 1:** Otwieramy drzwi Kartą Autoryzacji Operacji. Wybór odblokowany z 'Kartą Autoryzacji Operacji'
+
+Metaliczny zgrzyt forsowania pokruszonych drzwi drapał nasze uszy, lecz ostatecznie wysiłek się opłacił.
+
+Co nas przywitało, to widok pokoju pokrytego warstwami krwi, obsypanego kawałkami i śladami rozpaczliwej walki.
+
+„... To zdaje się być karta pracownika.”
+
+Przyjrzałem się małej plastikowej karcie, którą przyniósł Grzesznik.
+
+Krew obeschła na karcie w takich grubych warstwach, że nie mogłem odczytać ani twarzy, ani imienia na niej wyrysowanego.
+
+... Może najlepiej będzie przytrzymać ją sobie na razie.
+
+**Wybór 2:** Forsujemy drzwi siłą.
+
+*Dalej: Rozwinięcie po wyborze (ciąg dalszy poniżej).*
+
+**Wybór 3:** Omijamy.
+
+Są ślady kogoś—lub *czegoś*—forsującego wejście do miejsca, które wyraźnie ostrzegało „Wstęp Zabroniony”.
+
+Szczelina jest dalece za mała dla człowieka, by mógł się przez nią przeczołgać, lecz mały pies czy ptak zdołałby wślizgnąć się w nią z łatwością.
+
+A jeśli to, co weszło przez tę szczelinę, jest Anomalią...
+
+Wtedy to, co czeka w środku, jest prawdopodobnie widokiem, którego nie życzylibyśmy sobie zobaczyć ani choć wyobrazić w głowie.
+
+Idąc dalej jest teraz najbezpieczniejszym wyborem.
+
+**Rozwinięcie po wyborze — ciąg dalszy** *(po wyborze „Forsujemy drzwi siłą.”)*
+
+*Wybór:* Kto wyjdzie naprzód?
+
+*Sukces:* Nie było to łatwe, lecz w końcu Grzesznik zdołał rozchylić drzwi.
+
+A w środku rozsypane były zeschnięte ślady krwi i ślady rozpaczliwej walki.
+
+"...To chyba identyfikator pracownika."
+
+Przyjrzałem się małej plastikowej karcie, którą przyniósł Grzesznik.
+
+Krew zaschła na karcie tak grubymi warstwami, że nie dało się odczytać ani twarzy, ani imienia.
+
+...Chyba najlepiej będzie ją na razie zatrzymać.
+
+*Porażka:* "Myślałem, że się otworzy..."
+
+Grzesznik usiłował przez całkiem długo, lecz drzwi nie dawały oznak ruchu.
+
+W pewnym momencie pojąłem, że marnujemy zbyt wiele czasu, forsując drzwi, nawet nie wiedząc, co może czekać w środku.
+
+...W końcu poklepałem Grzesznika po plecach dla otuchy i zdecydowałem, że ruszamy dalej.
 
 **Spotkanie 8 · Walka z bossem** (sektor 11) — *Głębia Hohenheima*
 
@@ -4316,3 +5117,166 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 (nie uruchamia się, gdy Hohenheim jest w Panice)
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+
+#### Ćma Szkarłatnego Płomienia
+
+*Wystąpienia: ×1 (poz. 60).*
+
+| Parametr    | Wartość                |
+| ----------- | ---------------------- |
+| Poziom      | —                      |
+| HP          | 538 (+24,12 za poziom) |
+| Sloty akcji | start: 6 · maks. 6     |
+| Odporności  | wszystkie ×1 (Zwykła)  |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Korpus
+
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 538 (+24,12 za poziom)                                                                                                                                   |
+| Szybkość          | 1–2                                                                                                                                                      |
+| Progi przełamania | 60% / 0% / -20%                                                                                                                                          |
+| Odporności        | Kłucie ×0,5; Gniew ×0,2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,2; Przygnębienie ×1,2; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Skrzydła
+
+| Parametr   | Wartość                                                                                                                                                                                |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                      |
+| HP         | 119 (+5,35 za poziom)                                                                                                                                                                  |
+| Szybkość   | 1–2                                                                                                                                                                                    |
+| Odporności | Cięcie ×1,5; Kłucie ×0,5; Gniew ×0,2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,5 (Słaba); Przygnębienie ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Uderzenie Ogniem
+
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Obuch |          5 |         +6 |      1 |    1 |
+
+##### Umiejętność: Skrzydła Rozżarzenia
+
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Obuch |          6 |         +6 |      1 |    1 |
+
+##### Umiejętność: Iskra
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Kłucie |          5 |         +4 |      2 |    1 |
+
+##### Umiejętność: Wybuch Pyłu
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Kłucie |          5 |         +5 |      2 |    1 |
+
+##### Umiejętność: Gwiazda Płomiennego Kwiatu
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Obuch |         10 |         +3 |      3 |    5 |
+
+##### Umiejętność: Unik
+
+| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Neutral | obrona: unik |          8 |         +8 |      1 |    1 |
+
+##### Umiejętność: Rozdmuchanie Płomieni
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Obuch |         10 |         +3 |      3 |    5 |
+
+**Pasywki:**
+
+- **Płonący Ognik** — zamienia Umiejętności o atrybucie innym niż Gniew, w liczbie równej wartości Ognika, na Atrybut Gniewu.
+- **Zazębujący się Szkarłatny Płomień** — przy trafieniu, nakłada [Podpalenie] w liczbie równej liczbie Umiejętności Atrybutu Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze.
+przy trafieniu, przywraca HP równe (liczba Umiejętności Atrybutu Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze x 2).
+- **Ostatni Ognik** — przy 30% HP lub mniej, zyskuje o 1 więcej [Ognik]
+
+#### Wróżkowa Latarnia
+
+*Wystąpienia: ×1 (poz. 60).*
+
+| Parametr   | Wartość                |
+| ---------- | ---------------------- |
+| Poziom     | 10                     |
+| HP         | 597 (+20,59 za poziom) |
+| Odporności | wszystkie ×1 (Zwykła)  |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Wróżka
+
+| Parametr          | Wartość                                                                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                   |
+| HP                | 53 (+1,83 za poziom)                                                                                                                                                |
+| Szybkość          | 1–1                                                                                                                                                                 |
+| Progi przełamania | 50% / 0%                                                                                                                                                            |
+| Odporności        | Cięcie ×2; Kłucie ×0,5; Żądza ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×0,5 (Nieskut.); Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                   |
+| HP                | 424 (+14,61 za poziom)                                                                                                                                              |
+| Szybkość          | 1–1                                                                                                                                                                 |
+| Progi przełamania | 70% / 40% / 0%                                                                                                                                                      |
+| Odporności        | Cięcie ×2; Kłucie ×0,5; Żądza ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×0,5 (Nieskut.); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Zahaczona Przynęta
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Obuch |          5 |         +6 |      1 |    1 |
+
+##### Umiejętność: Kopiące Korzenie
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Obuch |          5 |         +9 |      1 |    1 |
+
+##### Umiejętność: Rozrastające się Korzenie
+
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Obuch |          6 |         +8 |      1 |    2 |
+
+##### Umiejętność: Podżerające Pędy
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Obuch |          7 |         +8 |      1 |    5 |
+
+##### Umiejętność: Odsłonięta Otchłań
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Obuch |         10 |         +8 |      1 |    5 |
+
+**Pasywki:**
+
+- **Odsłonięta Otchłań** — odkrywa Korpus, gdy Wróżka zostaje zniszczona
+wszystkie Buffy i Debuffy wygasają, gdy Korpus ponownie się ukryje
+- **Zniszczony Pniak** — gdy Korpus zostaje zniszczony:
+- Wróżka będzie miała 60% Maks. HP po odrośnięciu
+- Core przywraca o 20 więcej HP z efektów Umiejętności

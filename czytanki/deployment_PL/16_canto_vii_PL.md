@@ -5489,18 +5489,489 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ### Etap 7-36 · Opowieść o Wielkim Fikserze, Który Sięgnął po Marzenie
 
-**Loch — walki**
+**Loch — walki i wydarzenia**
 
-*Walki lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden; pozostałe mogą być też wydarzeniami). Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
 
 **Spotkanie 1 · Walka z Anomalią** (sektor 1) — *Żałosna Klęska*
 
 - **Fala 1:** Peccatulum Pychy ×2 (poz. 46); Peccatulum Żądzy ×2 (poz. 46)
 - **Fala 2:** Peccatula Rozpusty? ×2 (poz. 46); Peccatula Pychy? ×2 (poz. 46)
 
+**Wydarzenie** (sektor 1) — *Żałosna Klęska*
+
+W tej zniekształconej przestrzeni podeszliśmy do wyblakłego szyldu.
+
+*Witamy w La Manchaland.*
+
+Pod tym napisem wypisano dwa rodzaje biletów i ich ceny.
+
+Wygląda na to, że by wejść do środka, trzeba tu kupić bilet...
+
+Który kupujemy?
+
+**Wybór 1:** Kupujemy Przepustkę Całodniową
+
+Każdy Grzesznik zapłacił za własną Przepustkę Całodniową krwią.
+
+Jedni mruknęli niezadowoleni, lecz na szczęście wszyscy zgodzili się na Przepustki Całodniowe.
+
+Z tym biletem powinniśmy móc doświadczyć każdej atrakcji w tym miejscu.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Kupujemy Przepustkę Standardową
+
+Może być niemądre tracić tyle krwi już przy wejściu.
+
+Po naradzie z Grzesznikami kupiliśmy Przepustkę Standardową, która nie wymaga płacenia krwią.
+
+Na bilecie widnieje zastrzeżenie: 'odwiedzający muszą zapłacić określoną ilość krwi przed skorzystaniem z atrakcji'.
+
+Możemy uzyskać więcej wartej naszej krwi, o ile będziemy rozważnie wybierać, na którą atrakcję pójdziemy.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Kupujemy Przepustkę Całodniową”)*
+
+Minęliśmy wjazd i wkroczyliśmy do La Manchaland.
+
+Którą Strefę odwiedzimy najpierw, by wydostać się z tego wesołego miasteczka-labiryntu?
+
+**Wybór 1:** Próbujemy sił w Fantasy Blood-shooting.
+
+Może droga wyjścia otworzy się, jeśli pokonamy jak najwięcej Bloodfiends.
+
+Zgodnie z sugestią kilku Grzeszników postanowiliśmy znowu spróbować sił w Fantasy Blood-shooting.
+
+*Przygodnikom, którzy dotrą do końca atrakcji, wręczymy Znak Zwycięstwa!*
+
+Z przed lat nagranego głosu dopinguje nas Bloodfiend.
+
+Skończyliśmy to już raz; pewnie damy radę i tym razem.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Elegancki Worek Krwi ×1 (poz. 45); Przystrojony Worek Krwi ×1 (poz. 45); Upiorny Worek Krwi ×1 (poz. 45); Złowrogi Worek Krwi ×1 (poz. 45); Obłąkany Krwiożerca Modniś ×1 (poz. 60); Szalony Krwiożerca Modniś ×1 (poz. 60); Elegancki Worek Krwi ×1 (poz. 45) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 45) (wsparcie); Upiorny Worek Krwi ×1 (poz. 45) (wsparcie); Złowrogi Worek Krwi ×1 (poz. 45) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Elegancki Worek Krwi ×1 (poz. 45) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 45) (wsparcie); Upiorny Worek Krwi ×1 (poz. 45) (wsparcie); Złowrogi Worek Krwi ×1 (poz. 45) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie)
+
+**Wybór 2:** Kierujemy się do Konfesjonału.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 3:** Oglądamy Paradę
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Kierujemy się do Konfesjonału.”)*
+
+Możemy może wrócić do konfesjonału; wcześniej niewiele tam zrobiliśmy.
+
+Kilku Grzeszników doradziło powrót do konfesjonału i tak też zrobiliśmy.
+
+*Prosimy podejść, kto pragnie wyznać swoje grzechy i odbyć konsultację.*
+
+Głos niesie się spośród wnętrza konfesjonału.
+
+Może, jeśli wyznamy nasze grzechy, przed nami otworzy się nowa droga.
+
+Który Grzesznik potrafi odsłonić swoje szczere serce?
+
+*Sukces:* Postać za przegrodą konfesjonału wyraża żal nad spowiedzią Grzesznika.
+
+*Twój grzech wymaga głębokiej refleksji.*
+
+*Karaj swój grzech tym biczem; to przyniesie ulgę.*
+
+Cierniowy bicz wysuwa się spod przegrody konfesjonału.
+
+Gdy podnosimy bicz, przestrzeń wokół nas faluje, a nowa droga się otwiera.
+
+*Porażka:* Grzesznik wyszedł naprzód, by wyznać grzechy, lecz wyraz jego twarzy stawał się coraz bardziej skrępowany.
+
+Pewnie nieprzyjemnie jest opowiadać o sobie prawdę całkiem obcej osobie.
+
+Kiedy opowieść Grzesznika się kończy, postać za przegrodą sypie słowa pocieszenia i rady.
+
+*Być może pomoże ci karanie grzechów tym biczem.*
+
+Cierniowy bicz łagodnie wysuwa się spod przegrody konfesjonału.
+
+Może to wyznanie było kluczem: przestrzeń wokół nas faluje i przed nami otwiera się nowa droga.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Oglądamy Paradę”)*
+
+Bez zwłoki ruszyliśmy w stronę Strefy Parady.
+
+Po chwili marszu wzdłuż Parady, zjawił się znikąd Bloodfiend i zagadał.
+
+"Może pamiątkowe zdjęcie na tle Parady?"  
+"Odrobina krwi, a ten moment zostanie z wami na wieki wieków!"
+
+Co robimy?
+
+**Wybór 1:** Płacimy krwią i robimy pamiątkowe zdjęcie.
+
+Kilku Grzeszników zgodziło się zapłacić krwią za kilka zdjęć.
+
+Gdy stojamy razem do zdjęcia grupowego, nie sposób nie czuć bólu po pustce, którą zostawił Don Quixote.
+
+Gdy odebraliśmy fotografię, która pojawiła się po błysku flesza, Parada odpłynęła daleko, a zniekształcona przestrzeń wróciła do normy.
+
+Fotografia w moich dłoniach znikła; w dłoni została jedynie maska Bloodfienda.
+
+**Wybór 2:** Wydostajemy się stąd.
+
+Nie ma czasu do trwonienia na zdjęcia.
+
+Postanowiliśmy maszerować dalej, mijając Paradę.
+
+**Wydarzenie** (sektor 1) — *Żałosna Klęska*
+
+Widzimy drzwi do gigantycznej komory izolacji.
+
+By wydostać się z tego labiryntu, musimy przejść właśnie tam.
+
+Po drodze do komory widnieje nieznana maszyna.
+
+Chyba maszyna losująca nagrody, której La Manchaland używało w okresie imprez.
+
+*Odrobina krwi za coś naprawdę użytecznego!*
+
+Reklama wypisana jest ozdobną typografią.
+
+Może znajdziemy tam 'coś naprawdę użytecznego'?
+
+**Wybór 1:** Płacimy krwią, by spróbować losowania.
+
+*Wynik 1:* Gdy Grzesznik zapłacił krwią, loszka zaczęła głośno szumieć.
+
+*Dostajecie... nic!*
+
+Ze smutnym dzwonekiem maszyna powoli stanęła i zamilkła.
+
+Szansa na wyciągnięcie tego, czego chcemy, jest chyba dość niska.
+
+*Wynik 2:* Gdy Grzesznik zapłacił krwią, loszka zaczęła głośno szumieć.
+
+*WYGRANA! WYGRANA!*
+
+Odzywa się głośna, radosna melodia, a z maszyny wyje sześcienny kryształ z krwi.
+
+Może się kiedyś przyda.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Niszczymy loszkę nagród.
+
+Nikogo w pobliżu nie było, kto mógłby nam przeszkodzić.
+
+Po co płacić krwią Grzeszników, by uruchomić tę loszkę?
+
+Nie możemy po prostu ją rozłupać i zabrać nagrodę w środku?
+
+Rozkazuję Grzesznikom rozbić maszynę, a niektórzy chętnie się do tego pocynu.
+
+Maszyna zaczyna się dziwacznie deformować — po czym przed nami zjawia się potężne Peccatulum.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Peccatula Gniewu?? ×1 (poz. 48)
+
+**Wybór 3:** Odpuszczamy.
+
+Wątpię, by znalazło się tam coś dla nas użytecznego.
+
+Postanowiliśmy zignorować loszkę i iść dalej.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Płacimy krwią, by spróbować losowania.”)*
+
+Odrobina krwi nie dała nam nic.
+
+Czy tekst reklamowy kłamie?
+
+A może po prostu mieliśmy pecha.
+
+Co robimy?
+
+**Wybór 1:** Płacimy krwią, by spróbować losowania.
+
+*Wynik 1:* Gdy Grzesznik zapłacił krwią, loszka zaczęła głośno szumieć.
+
+*Dostajecie... nic!*
+
+Ze smutnym dzwonekiem maszyna powoli stanęła i zamilkła.
+
+Szansa na wyciągnięcie tego, czego chcemy, jest chyba dość niska.
+
+*Wynik 2:* Gdy Grzesznik zapłacił krwią, loszka zaczęła głośno szumieć.
+
+*WYGRANA! WYGRANA!*
+
+Odzywa się głośna, radosna melodia, a z maszyny wyje sześcienny kryształ z krwi.
+
+Może się kiedyś przyda.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Niszczymy loszkę nagród.
+
+Nikogo w pobliżu nie było, kto mógłby nam przeszkodzić.
+
+Po co płacić krwią Grzeszników, by uruchomić tę loszkę?
+
+Nie możemy po prostu ją rozłupać i zabrać nagrodę w środku?
+
+Rozkazuję Grzesznikom rozbić maszynę, a niektórzy chętnie się do tego pocynu.
+
+Maszyna zaczyna się dziwacznie deformować — po czym przed nami zjawia się potężne Peccatulum.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Peccatula Gniewu?? ×1 (poz. 48)
+
+**Wybór 3:** Odpuszczamy.
+
+Wątpię, by znalazło się tam coś dla nas użytecznego.
+
+Postanowiliśmy zignorować loszkę i iść dalej.
+
 **Spotkanie 2 · Walka z bossem** (sektor 1) — *Żałosna Klęska*
 
 - **Fala 1:** Cierpiący Miś ×1 (poz. 48)
+
+**Wydarzenie** (sektor 1) — *Wielka Przygoda*
+
+"Gdy szlachetny Rycerz i jego Giermek trwali w swojej najcudowniejszej przygodzie..."
+
+"Reszta ich Rodziny czekała, nieruchomo żując to, co im dano za wyżywienie."
+
+"Choć nie wiadomo, czy to czekanie było warte zachodu."
+
+Znikąd rozbrzmiewa sarkastyczna, bezcielesna narracja.
+
+Przed Grzesznikami pojawia się owe 'pożywienie', którym Rodzina się żywiła.
+
+**Wybór 1:** Zjedz hemobar. (Jest niesmaczny.)
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Odpuszczamy.
+
+Przez chwilę czekaliśmy, odmawiając jedzenia owej rzeczy. Przestrzeń wokół nas zafalowała i pokręciła się, nim otworzyła drogę naprzód.
+
+Nie ma czasu na odpoczynek. Ruszajmy dalej.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Zjedz hemobar. (Jest niesmaczny.)”)*
+
+"Pożerają tę suchą, pozbawioną smaku 'żywność'."
+
+"Lecz ich głód nie jest tego typu, by nasyciły go takie substytuty."
+
+"Nie mogąc znieść tego pustego uczucia, próbują jeść więcej tej żywności."
+
+"Jakby próbowali samych siebie przekonać, że objadanie się tą rzeczą uwolni ich z tego głodu."
+
+**Wybór 1:** Zjedz hemobar.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Zjedz hemobar.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 3:** Przestajemy jeść.
+
+Przez chwilę czekaliśmy, odmawiając jedzenia owej rzeczy. Przestrzeń wokół nas zafalowała i pokręciła się, nim otworzyła drogę naprzód.
+
+Nie ma czasu na odpoczynek. Ruszajmy dalej.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Zjedz hemobar.”)*
+
+"Znów pożerają żywność."
+
+"Jedli, i jedli, i jedli, póki nie zdołali już wepchnąć sobie niczego więcej do ust."
+
+"Ale o, jak nieszczęśliwie... Oni wciąż byli *głodni*."
+
+"Rodzina raz jeszcze bezmyślnie zastawia stół tą pozbawioną smaku żywnością."
+
+**Wybór 1:** Zjedz dziesięć hemobarów.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Zjedz dziesięć hemobarów.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 3:** Zjedz dziesięć hemobarów.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 4:** Przestajemy jeść.
+
+Przez chwilę czekaliśmy, odmawiając jedzenia owej rzeczy. Przestrzeń wokół nas zafalowała i pokręciła się, nim otworzyła drogę naprzód.
+
+Nie ma czasu na odpoczynek. Ruszajmy dalej.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Zjedz dziesięć hemobarów.”)*
+
+"Wydaje się, że oni, w swojej niekończącej się naiwności, wciąż wierzą, że po prostu nie zjedli dość żywności."
+
+"Zobaczmy, jak długo potrwa ta... bezsensowna uczta."
+
+**Wybór 1:** Jedz hemobary dalej.
+
+"Rodzina jadła, i jadła, i jadła w tym rozpaczliwym pragnieniu."
+
+"Że ten bolesny głód może minąć."
+
+"Następnie zjawiło się pewne oczekiwanie."
+
+"Że być może, otóż być może, głód ten minie, gdy Rycerz i jego Giermek wrócą z przygody."
+
+"Ale nie minie."
+
+"Nigdy nie minie."
+
+Gdy narracja milknie, czujemy nagły, bezdenny głód.
+
+Każdy Grzesznik nagina się z głodu tak intensywnego, że stał się bólem.
+
+Lecz droga się otwiera, bez czasu, by napełnić brzuchy.
+
+Chyba nie zostaje nic innego, jak iść dalej.
+
+**Wybór 2:** Jedz hemobary dalej.
+
+"Rodzina jadła, i jadła, i jadła w tym rozpaczliwym pragnieniu."
+
+"Że ten bolesny głód może minąć."
+
+"Następnie zjawiło się pewne oczekiwanie."
+
+"Że być może, otóż być może, głód ten minie, gdy Rycerz i jego Giermek wrócą z przygody."
+
+"Ale nie minie."
+
+"Nigdy nie minie."
+
+Gdy narracja milknie, czujemy nagły, bezdenny głód.
+
+Każdy Grzesznik nagina się z głodu tak intensywnego, że stał się bólem.
+
+Lecz droga się otwiera, bez czasu, by napełnić brzuchy.
+
+Chyba nie zostaje nic innego, jak iść dalej.
+
+**Wybór 3:** Jedz hemobary dalej.
+
+"Rodzina jadła, i jadła, i jadła w tym rozpaczliwym pragnieniu."
+
+"Że ten bolesny głód może minąć."
+
+"Następnie zjawiło się pewne oczekiwanie."
+
+"Że być może, otóż być może, głód ten minie, gdy Rycerz i jego Giermek wrócą z przygody."
+
+"Ale nie minie."
+
+"Nigdy nie minie."
+
+Gdy narracja milknie, czujemy nagły, bezdenny głód.
+
+Każdy Grzesznik nagina się z głodu tak intensywnego, że stał się bólem.
+
+Lecz droga się otwiera, bez czasu, by napełnić brzuchy.
+
+Chyba nie zostaje nic innego, jak iść dalej.
+
+**Wybór 4:** Jedz hemobary dalej.
+
+"Rodzina jadła, i jadła, i jadła w tym rozpaczliwym pragnieniu."
+
+"Że ten bolesny głód może minąć."
+
+"Następnie zjawiło się pewne oczekiwanie."
+
+"Że być może, otóż być może, głód ten minie, gdy Rycerz i jego Giermek wrócą z przygody."
+
+"Ale nie minie."
+
+"Nigdy nie minie."
+
+Gdy narracja milknie, czujemy nagły, bezdenny głód.
+
+Każdy Grzesznik nagina się z głodu tak intensywnego, że stał się bólem.
+
+Lecz droga się otwiera, bez czasu, by napełnić brzuchy.
+
+Chyba nie zostaje nic innego, jak iść dalej.
+
+**Wydarzenie** (sektor 1) — *Wielka Przygoda*
+
+Kępa kolczastych zarośli o ostrych cierniach zagradza nam drogę.
+
+"Rycerz i Giermek bawili się w przygody przez długi, długi czas."
+
+"Razem przeżyli tyle przygód."
+
+"Która z nich była najciekawsza?"
+
+Narracja, znów.
+
+Co należy odpowiedzieć?
+
+**Wybór 1:** Zaprawdę, to była batalia z górującymi olbrzymami
+
+"Dawno, dawno temu Rycerz i Giermek toczyli wojny z olbrzymami."
+
+"Ale to nie było zbyt ekscytujące, bo zawsze kończyło się zwycięstwem Rycerza."
+
+"Ciekawe, jaka inna przygoda czeka."'
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** To było wybawienie nękanej wioski od zła, zaiste
+
+"Rycerz i Giermek wybawili nękaną wioskę."
+
+"Było to dla nich takie proste — w końcu to dwie potężne istoty ukrywające swe prawdziwe moce."
+
+"Ciekawe, jaka inna przygoda czeka."'
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 3:** Ach, to była wyprawa po hełm Mambrino
+
+"Po długiej, uciążliwej podróży Rycerz i Giermek przywłaszczyli sobie wielki hełm Mambrino."
+
+"Nie mając pojęcia o prawdziwych mocach hełmu."
+
+"Ciekawe, jaka inna przygoda czeka."'
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Zaprawdę, to była batalia z górującymi olbrzymami”)*
+
+"Jak żałować; nie czekały ich już żadne przygody."
+
+"Nadeszła pora, by Rycerz i Giermek wrócili do domu."
+
+"Do domu, gdzie ich Rod znosił tyle i czekał na ich powrót."
+
+"Jeśli chcecie dowiedzieć się, co działo się dalej, przebijcie się przez ciernie."
+
+*Wybór:* Który Grzesznik torować będzie drogę przez ciernie?
+
+*Sukces:* Grzesznik wszedł w ciernie i utorował nam przejście.
+
+Dzięki niemu pozostali Grzesznicy przeszli przez ciernie, ponosząc zaledwie drobne zadrapania.
+
+*Porażka:* Grzesznik wszedł w ciernie, próbując utorować drogę reszcie z nas.
+
+Ile by nie starał się przebić, krzaki były po prostu zbyt gęste, by przejść bez przelanej krwi.
+
+Gdy przebiliśmy się przez ciernie, każdy Grzesznik miał ciało nabite kolcami.
 
 **Spotkanie 3 · Walka z bossem** (sektor 1) — *Wielka Przygoda*
 
@@ -6352,7 +6823,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 #### Upiorny Worek Krwi
 
-*Wystąpienia: ×1 (poz. 45).*
+*Wystąpienia: ×4 (poz. 45) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                                                           |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -6400,7 +6871,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 #### Złowrogi Worek Krwi
 
-*Wystąpienia: ×1 (poz. 45).*
+*Wystąpienia: ×4 (poz. 45) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                                                           |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -6448,7 +6919,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 #### Elegancki Worek Krwi
 
-*Wystąpienia: ×1 (poz. 45).*
+*Wystąpienia: ×4 (poz. 45) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                                                         |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -6503,7 +6974,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 #### Przystrojony Worek Krwi
 
-*Wystąpienia: ×1 (poz. 45).*
+*Wystąpienia: ×4 (poz. 45) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                                                         |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -6670,7 +7141,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 #### Obłąkany Krwiożerca Modniś
 
-*Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
+*Wystąpienia: ×5 (poz. 60) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                                                        |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -6733,7 +7204,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 #### Szalony Krwiożerca Modniś
 
-*Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
+*Wystąpienia: ×5 (poz. 60) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                                                        |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -8408,6 +8879,55 @@ następnie sojusznik przebit przez tę jednostkę otrzymuje stałe obrażenia r�
 nakłada specjalny efekt na Grzesznika Don Quixote
 - **Przypomnienie o Determinacji** — gdy zostaje pokonana przez Don Quixote: Don Quixote zyskuje 3 [Spadek Mocy Ataku] w tej turze i następnej.
 
+#### Peccatula Gniewu??
+
+*Wystąpienia: ×1 (poz. 48).*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Poziom      | 5                     |
+| HP          | 237 (+9,82 za poziom) |
+| Sloty akcji | start: 6 · maks. 6    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+**Części (anatomia):**
+
+##### Korpus
+
+| Parametr          | Wartość                                                                                                                                                 |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                       |
+| HP                | 163 (+5,61 za poziom)                                                                                                                                   |
+| Szybkość          | 2–5                                                                                                                                                     |
+| Progi przełamania | 60% / 0%                                                                                                                                                |
+| Odporności        | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×0,8; Przygnębienie ×1,75; Pycha ×0,8 |
+
+*Opis:* Część
+
+##### Umiejętność: Kolejne Sztychy (×3)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Kłucie |          4 |         +7 |      1 |    1 |
+
+##### Umiejętność: Rąbanie (×2)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
+
+##### Umiejętność: Erupcja Wściekłości
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Obuch |          6 |         +4 |      3 |    1 |
+
+##### Umiejętność: Kontra
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | obrona: kontra |          6 |         +4 |      1 |    1 |
+
 ## Spotkania z Anomalią — Canto VII
 
 Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkania; dane nie wskazują, przy której misji lub na którym piętrze lochu każde występuje.
@@ -8448,59 +8968,6 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 |    1 | Gniew  | Kłucie |          4 |         +7 |      1 |    1 |
 
 ##### Umiejętność: Rąbanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Erupcja Wściekłości
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         +4 |      3 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          6 |         +4 |      1 |    1 |
-
-### Spotkanie 13
-
-- **Fala 1:** Peccatula Gniewu?? ×1 (poz. 48)
-
-#### Peccatula Gniewu??
-
-*Wystąpienia: ×1 (poz. 48).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 237 (+9,82 za poziom) |
-| Sloty akcji | start: 6 · maks. 6    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                       |
-| HP                | 163 (+5,61 za poziom)                                                                                                                                   |
-| Szybkość          | 2–5                                                                                                                                                     |
-| Progi przełamania | 60% / 0%                                                                                                                                                |
-| Odporności        | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×0,8; Przygnębienie ×1,75; Pycha ×0,8 |
-
-*Opis:* Część
-
-##### Umiejętność: Kolejne Sztychy (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Rąbanie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |

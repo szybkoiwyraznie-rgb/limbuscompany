@@ -1,6 +1,6 @@
 # Status
 
-Stan na **2026-11-30** (E-099).
+Stan na **2026-11-30** (E-100).
 
 ## Gdzie jesteśmy
 
@@ -71,6 +71,11 @@ Stan na **2026-11-30** (E-099).
   bossami — wg pięter, sektorów i ścieżek, z nazwami pomieszczeń i kartami
   przeciwników. Punkty wyboru Anomalii: tylko narracja (bez id, cytatów „>”,
   znacznika imienia i komunikatów efektów; „Grzesznik” bez imienia).
+- **Deploymenty: wydarzenia fabularne lochów (E-100):** wszystkie 124 węzły
+  wydarzeń z map lochów (248 wydarzeń z ciągami dalszymi: 149 z wyborami,
+  99 z testem monet) wplecione w przebieg lochu w miejscu na mapie — narracja,
+  wybory, ich skutki fabularne, walki wynikające z wyboru (29) z falami
+  (np. 1-11, piętro II, „Ludzka Ofiara”).
 - **AI-tymczasowe:** paczki `P01`–`P87` (D-11) i fala 4 (D-13: komentatorzy,
   piosenki, dymki, dzienniki obserwacji, zdarzenia Anomalii, kwestie E.G.O,
   lore Notatek Dantego, RPGSystem 6 742/6 742, kwestie 76 Tożsamości do
@@ -83,7 +88,7 @@ Stan na **2026-11-30** (E-099).
 - **Pakiety dla Tłumacza na Dysku:** bazowy `plik_dla_tlumacza_v2.zip`
   (`26652290`, E-008) i przyrostowy
   `pakiet_przyrostowy_26652290_do_26917622.zip` (E-013).
-- **Repozytorium:** decyzje `D-01`…`D-14` (otwarta `O-08`), 107/107 testów,
+- **Repozytorium:** decyzje `D-01`…`D-14` (otwarta `O-08`), 108/108 testów,
   CI Ubuntu + Windows × Python 3.11/3.12 (kontrola indeksu, testy, zgodność
   magazynu z rejestrem). Jedyna lista narzędzi: [WORKFLOW.md](WORKFLOW.md).
 
@@ -96,7 +101,8 @@ Stan na **2026-11-30** (E-099).
      wobec v32 kwestie komentatorów bez nadmiarowego „ — E-094; wobec v31 także 1 199
      nazw i opisów przeciwników i umiejętności po polsku — E-092, 1 937
      tekstów AI z formami Tłumacza i bez przecieków etykiet — E-093) i
-     przeczytać Czytanki v26 (nowości: wszystkie walki lochów ze zwykłymi
+     przeczytać Czytanki v27 (nowości: wydarzenia fabularne lochów w miejscu
+     na mapie — E-100; wszystkie walki lochów ze zwykłymi
      przeciwnikami i ich karty, wydarzenia Anomalii jako sama narracja — E-099;
      tutoriale lochu 1-11 w „Tekstach z misji” — E-095);
    - przekazywać kolejne zwrotki Tłumacza (`LC_PL5`…);

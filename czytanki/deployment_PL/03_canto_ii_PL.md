@@ -1692,9 +1692,9 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 ### Etap 2-19 · Filia J-03
 
-**Loch — walki**
+**Loch — walki i wydarzenia**
 
-*Walki lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden; pozostałe mogą być też wydarzeniami). Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
 
 **Spotkanie 1 · Walka z Anomalią** (piętro 1, sektor 1) — *Wejście do wyrobiska*
 
@@ -1741,9 +1741,175 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 - **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×2 (poz. 13); Zrobiłem Się Mocny! Serio? ×2 (poz. 13)
 
+**Wydarzenie · Podejrzanie Błyszczący Automat** (piętro 2, sektor 2; ścieżka 2 z 2) — *Sala pstrokatych automatów*
+
+W samym środku fabryki znajdujesz automat z wielkimi przyciskami.
+
+Kolorowe i efektowne…  
+Czujesz silną pokusę, by je przycisnąć.
+
+Który przyciśniesz?
+
+**Wybór 1:** Przyciskamy czerwony przycisk z ikoną pięści.
+
+"Gratulacje! Gratulacje!"
+
+Coś z hukiem sturlało się w dół zsuwu.
+
+Wygląda to na zabawkową pięść.
+
+**Wybór 2:** Przyciskamy żółty przycisk z ikoną stopy.
+
+"Gratulacje! Gratulacje!"
+
+Coś z hukiem sturlało się w dół zsuwu.
+
+Wygląda to na zabawkową stopę.
+
+**Wybór 3:** Przyciskamy zielony przycisk z ikoną serca.
+
+"Gratulacje! Gratulacje!"
+
+Coś z hukiem sturlało się w dół zsuwu.
+
+Wygląda to na zabawkową śrubę.
+
+**Wybór 4:** Przyciskamy wszystkie przyciski naraz.
+
+"Błąd! Błąd!"
+
+Automat nagle zaczął się gwałtownie trząść.
+
+"T-to czemu ta rzecz się tak zachowuje?"
+
+"Haa, więc nie należy być chciw—"
+
+Nim Grzesznik zdążył skończyć, maszyna wybuchła, ciskając w powietrze roje części zabawek.
+
+**Wybór 5:** Nie przyciskamy niczego.
+
+Tego rodzaju dziwne impulsy należy odrzucać.  
+Mieszać się z nieznanym to na pewno zły pomysł.
+
+Bez podjęcia jakiejkolwiek czynności oddalasz się od automatu.
+
 **Spotkanie 12 · Walka z bossem** (piętro 2, sektor 3) — *Montownia podzespołów*
 
 - **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×1 (poz. 13); Zrobiłem Się Mocny! Serio? ×1 (poz. 13); Chcesz oberwać? Mocno? ×1 (poz. 13)
+
+**Wydarzenie · Ekscytująca Edukacja z Nadmiarem Przemocy!** (piętro 2, sektor 5) — *Sala wesołej ruletki*
+
+Wychodząc z zaułka, dostrzegasz cyborgów zgromadzonych wokół wielkiej ruletki.
+
+"O. Wysoce. Pobudzeni. Zdecydowanie. Zabawni."  
+"GA. RA. O. ŻYCIE. I. ŚMIER—CI!"
+
+Zbliżają się, wykrzykując dziwnie zrytmizowane słowa.  
+Wygląda na to, że chcą, byśmy zagrali w ruletkę. Co robimy?
+
+**Wybór 1:** Podejmujemy wyzwanie.
+
+"Wiesz, to ja się tu błyszczę!"
+
+Rodya dźwięcznie ogłosiła, wysuwając się naprzód.  
+Na jej twarzy widać mieszaninę oczekiwania i podniecenia.
+
+*Dalej: Ekscytująca Edukacja z Nadmiarem Przemocy! (ciąg dalszy poniżej).*
+
+**Wybór 2:** Jaka gra! Miazżymy ich w walce.
+
+To nie jest czas na gry.  
+Po prostu rozprawimy się z tymi oszalałymi cyborgami i ruszymy dalej.
+
+"…Cm."
+
+Rodya mlaskała niezadowolona, lecz wiesz, że nie zawsze można spełnić każde życzenie każdego Grzesznika.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×2 (poz. 15); Zrobiłem Się Mocny! Serio? ×2 (poz. 15)
+
+**Ekscytująca Edukacja z Nadmiarem Przemocy! — ciąg dalszy** *(po wyborze „Podejmujemy wyzwanie.”)*
+
+"Lubić czerwony kolor! Lubić czerwony kolor! Lubić! Lubić!"
+
+Wzmocnieni krzyczeli w dziwnym rytmie.
+
+"Czerwona 4!!!"
+
+Jak tylko wykrzyczeli liczbę, mocno zakręcili ruletką.  
+A potem wciśnili Grzesznikowi w dłoń kulkę ruletki.
+
+*Wybór:* Chyba kulka musi trafić do czerwonego pola o liczbie wyższej niż 4.  
+Kto ma kręcić ruletką?
+
+*Sukces:* "Przegrana! Porażka!! Ugh-ack!"
+
+"Ulepszony" krupier upadł, iskrząc i bucząc.  
+Nawet jego ostatnie konwulsje brzmiały rytmicznie.
+
+*Dalej: Ekscytująca Edukacja z Nadmiarem Przemocy! (ciąg dalszy poniżej).*
+
+*Porażka:* "Bita! Bita, bita!"
+
+Zaledwie kulka wpadła do innego pola, wzmocniony, który kręcił ruletką, trzasnął Grzesznika wielką ręką.
+
+Próbowany Grzesznik osunął się na ziemię i gra nie mogła się dalej toczyć…
+
+**Ekscytująca Edukacja z Nadmiarem Przemocy! — ciąg dalszy** *(po sukcesie)*
+
+"Nie ma~ czasu~ na b. Ó. L!"
+
+Wzmocnieni chechocząc ponownie zakręcili ruletką.
+
+"Lubić żółty kolor! Lubić żółty kolor! Żółty! Żółty! Żółty!"
+
+"Żółta 6!!!"
+
+*Wybór:* Teraz kulka musi trafić do żółtego pola o liczbie wyższej niż 6.  
+Kto ma kręcić ruletką?
+
+*Sukces:* "Wszystko przegrane! Znowu lipa!! A-aaa-argh!"
+
+"Ulepszony" krupier upadł, iskrząc i bucząc.
+
+*Dalej: Ekscytująca Edukacja z Nadmiarem Przemocy! (ciąg dalszy poniżej).*
+
+*Porażka:* "Nadciąga pięść~! Gotów? Pędem-mędem-ledem!"
+
+Wzmocniony, który kręcił ruletką, wymachnął wielką ręką i trzasnął Grzesznika.
+
+Próbowany Grzesznik osunął się na ziemię i gra nie mogła się dalej toczyć…
+
+**Ekscytująca Edukacja z Nadmiarem Przemocy! — ciąg dalszy** *(po sukcesie)*
+
+"Zabawy nie można odmówić! Ani. Odrobinę!"
+
+Wzmocnieni, śpiewając, kręcą ruletką.
+
+"Lubić niebieski kolor! Lubić niebieski kolor! Niebieski! Niebieski! Niebieski!"
+
+"Niebieska 8!!!"
+
+*Wybór:* Teraz kulka musi trafić do niebieskiego pola o liczbie wyższej niż 8.  
+Kto ma kręcić ruletką?
+
+*Sukces:* "Wszystko! Wszystko przepadło!! Diabli!"
+
+"Ulepszony" krupier upadł, iskrząc i bucząc.
+
+Wszyscy pozostali wzmocnieni rozpadli się razem z nim w tej samej chwili.  
+Czy wygraliśmy…?
+
+W hałdzie cynowego złomu coś się lśniło.  
+Podnieśliśmy to ostrożnie.
+
+*Porażka:* "BACH!"
+
+Wzmocniony, który kręcił ruletką, wymachnął wielką ręką i trzasnął Grzesznika.
+
+"KONIEC GRY! Czas na nagrodę pocieszenia!"  
+Wzmocnieni cisnęli w nas coś, po czym gdzieś odeszli.
 
 **Spotkanie 13 · Walka** (piętro 2, sektor 5) — *Agregaty awaryjne*
 
@@ -2064,7 +2230,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 #### Czy Zostałem Silniejszy? Naprawdę?
 
-*Wystąpienia: ×11 (poz. 13).*
+*Wystąpienia: ×13 (poz. 13, 15).*
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
@@ -2119,7 +2285,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 #### Zrobiłem Się Mocny! Serio?
 
-*Wystąpienia: ×7 (poz. 13).*
+*Wystąpienia: ×9 (poz. 13, 15).*
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
@@ -3036,120 +3202,6 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 - **Chwiejne Pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
 - **Oplatające Pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-### Spotkanie 29
-
-- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×2 (poz. 15); Zrobiłem Się Mocny! Serio? ×2 (poz. 15)
-
-#### Czy Zostałem Silniejszy? Naprawdę?
-
-*Wystąpienia: ×2 (poz. 15).*
-
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                      |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                            |
-| HP                | 40 (+0,96 za poziom)                                                                                                                                                         |
-| Szybkość          | 2–5                                                                                                                                                                          |
-| Progi przełamania | 50%                                                                                                                                                                          |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Pycha ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Mocno Pracuj! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +9 |      1 |    1 |
-
-##### Umiejętność: Do Pracy…
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         −1 |      2 |    1 |
-
-##### Umiejętność: Zajęty...
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
-
-##### Umiejętność: A-L-A-R-M!!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
-
-#### Zrobiłem Się Mocny! Serio?
-
-*Wystąpienia: ×2 (poz. 15).*
-
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                      |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                            |
-| HP                | 40 (+0,96 za poziom)                                                                                                                                                         |
-| Szybkość          | 2–5                                                                                                                                                                          |
-| Progi przełamania | 50%                                                                                                                                                                          |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Pycha ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Najlepiej Skończyć z Tym… (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         −1 |      2 |    1 |
-
-##### Umiejętność: Sumiennie!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +2 |      3 |    1 |
-
-##### Umiejętność: Zajęty...
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
-
-##### Umiejętność: A-L-A-R-M!!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Musisz Stać się Silny** — na początku tury zyskuje 1 Ochrony.
 
 ### Spotkanie 30
 

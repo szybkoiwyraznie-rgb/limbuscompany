@@ -6371,9 +6371,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Etap 4-54 · Krąg Dziewięciu we Wspomnieniach
 
-**Loch — walki**
+**Loch — walki i wydarzenia**
 
-*Walki lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden; pozostałe mogą być też wydarzeniami). Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
 
 **Spotkanie 1 · Walka** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
@@ -6391,6 +6391,99 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Fala 1:** Ożywiony Pracownik 1. Klasy K Corp. ×2 (poz. 31); Ożywiony Strażnik K Corp. ×2 (poz. 31)
 
+**Wydarzenie · Poszukiwanie Drona** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+
+Zepsuty dron K Corp. toczy się po podłodze.  
+Dopóki nie ujrzę kolejnej gwiazdy, nie mogę wskrzesić Grzeszników, więc...  
+Gdyby to dobrze przeszukać, zdołalibyśmy znaleźć użyteczną ampułkę.
+
+**Wybór 1:** Przeszukujemy dron.
+
+*Dalej: Poszukiwanie Drona (ciąg dalszy poniżej).*
+
+**Wybór 2:** Odpuszczamy.
+
+"Czego tu szukasz? Widać gołym okiem, że nic tu nie ma."  
+... Dokładniejsze obejrzenie może coś znaleźć, lecz ostre kawałki i szczątki wyglądają na zdolne wywołać kontuzję, której można było uniknąć.  
+Cicho opuściliśmy pokój.
+
+**Poszukiwanie Drona — ciąg dalszy** *(po wyborze „Przeszukujemy dron.”)*
+
+Grzesznik z zacięciem do poszukiwań powinien się przydać.
+
+*Wybór:* Kto wykona to zadanie najsprawniej?
+
+*Sukces:* W dłoniach Grzesznika zostały rany, gdy przeszukiwał wraki.  
+Na szczęście znaleźliśmy w nich małą ampułkę.  
+"Tyle zamieszania…"  
+Pozostali Grzesznicy westchnęli nad ostatecznie bezużytecznym łupem.  
+…Opuściliśmy pokój, obiecując, że następnym razem odkręcę im zegar.
+
+*Porażka:* Rozbite odłamki były ostrzejsze, niż się spodziewano.  
+"…!"  
+W dłoniach Grzesznika zostały rany, gdy przeszukiwał wraki.  
+"Chyba niczego tu nie ma."  
+Jeszcze kilka minut szukania nie przyniosło niczego użytecznego.  
+"……."  
+W plecy czuję urażone spojrzenia Grzeszników.
+
+*Dalej: Poszukiwanie Drona (ciąg dalszy poniżej).*
+
+**Poszukiwanie Drona — ciąg dalszy** *(po porażce)*
+
+Spróbujemy z dronem jeszcze raz?
+
+**Wybór 1:** Przeszukujemy dron.
+
+*Dalej: Poszukiwanie Drona (ciąg dalszy poniżej).*
+
+**Wybór 2:** Znowu odchodzimy.
+
+Nie ma potrzeby ryzykować kolejnej kontuzji.  
+Opuszczamy pokój z małym pomrukiem.
+
+**Wydarzenie · Ampułka do Użycia** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+
+Jest zapełniony ampułkami K Corp.  
+"Eee~ Nieźle! Hej Dante, nie można by zabrać chociaż jednej z nich?"  
+"Negatywnie. Wstrzykiwacz ampułek jest tylko w tym pokoju, więc użycie ich poza tym miejscem nie będzie możliwe."  
+... Co robimy?
+
+**Wybór 1:** Używamy ampułki.
+
+*Dalej: Ampułka do Użycia (ciąg dalszy poniżej).*
+
+**Wybór 2:** Nie używamy ampułki.
+
+Nie jestem pewien, czy dobrze jest testować na Grzesznikach te rzeczy, których sam nie znam zbyt dobrze.  
+Po prostu postanowiliśmy opuścić pokój.
+
+**Ampułka do Użycia — ciąg dalszy** *(po wyborze „Używamy ampułki.”)*
+
+"Ostrzeżenia są wypisane na ampułkach!"  
+Przeglądając szklane butelki, dostrzegłem przymocowane do nich drobniutkie notatki.  
+Jednak tekst był zbyt gęsty, by odczytać go poprawnie.  
+"Brakujące części... niewystarczająco... stop? Nie pojmuję, co tu jest napisane."  
+"Managerze Esquire! Wygląda na to, że to urządzenie ma dwa tryby: pojedynczy i grupowy!"  
+Z pewnością wygląda na to, że wybór należy do mnie.  
+Co robimy?
+
+**Wybór 1:** Używamy ampułki na wszystkich.
+
+Szkodzić nie będzie, jeśli wszyscy Grzesznicy odniosą korzyść.  
+Nacisnąłem przycisk "grupowy".  
+"Ngh!"  
+"Dziwnie... nagle czuję się źle."  
+Kilku Grzeszników jęczało z bólu.  
+Gdy pomyślałem, co mieli wspólnego... zdałem sobie sprawę, że wszyscy byli bez kontuzji.  
+"To pewnie nie jest coś, co wolno podawać zdrowym osobom."  
+... Następnym razem bądźmy ostrożni.
+
+**Wybór 2:** Używamy ampułki na Grzeszniku w najgorszym stanie.
+
+{affectedTarget} wyglądał na Grzesznika w najbardziej żałosnym stanie, więc postawiliśmy go przy wstrzykiwaczu i nacisnęliśmy przycisk "pojedynczy".  
+... Grzesznik wydaje się czuć się znacznie lepiej!
+
 **Spotkanie 5 · Trudna walka** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
 - **Fala 1:** Ożywiony Pracownik 1. Klasy K Corp. ×2 (poz. 32); Ożywiony Strażnik K Corp. ×2 (poz. 32); Ożywiony Pracownik 3. Klasy K Corp. — Wzmocniony ×1 (poz. 32) (wsparcie); Ożywiony Strażnik K Corp. ×1 (poz. 32) (wsparcie); Ożywiony Pracownik 3. Klasy K Corp. — Wzmocniony ×1 (poz. 32) (wsparcie); Ożywiony Strażnik K Corp. ×1 (poz. 32) (wsparcie)
@@ -6398,6 +6491,47 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 **Spotkanie 6 · Walka z Anomalią** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
 - **Fala 1:** Peccatulum Obżarstwa ×4 (poz. 32)
+
+**Wydarzenie · Szturchanie Jaja** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+
+"To są... jaja?"  
+"Proszę być ostrożnym. To może być Anomalia."  
+Zastanowiwszy się, chyba słyszałem, że podziemne laboratorium K Corp. zarządzało też jajami z filii L Corp.  
+"He, stawcie... Czy to coś drga?"  
+Zgodnie z tym, co powiedział Grzesznik, jajko zaczyna się ruszać.  
+Co robimy?
+
+**Wybór 1:** Dotykamy jaj.
+
+*Dalej: Szturchanie Jaja (ciąg dalszy poniżej).*
+
+**Wybór 2:** Nie dotykamy jaj
+
+"A co innego? Bierzemy nogi za pas!"  
+Nikt by nie powiedział lepiej. Prędko uciekliśmy z pokoju.
+
+**Szturchanie Jaja — ciąg dalszy** *(po wyborze „Dotykamy jaj.”)*
+
+Mając na uwadze nasze doświadczenia z prezentami od Anomalii,  
+może uda nam się tu zdobyć coś, co pomoże nam przetrząsać te lochy.
+
+*Wybór:* Kto wykona to zadanie najskuteczniej?  
+Subtelniejsza ręka łatwiej sobie poradzi.
+
+*Sukces:* "Uwa!"  
+Gdy Grzesznik dotknął jaja, zaczęło ono świecić.  
+Po czym jajo w mgnieniu oka stwardniało i zamieniło się w kamień o kształcie klejnotu.  
+"To chyba warto zabrać."  
+Grzesznik wyglądał trochę na zmęczonego, lecz ciało, o ile mogliśmy dostrzec, nie nosiło śladów urazu.  
+Opuściliśmy miejsce z tym czymś, przypominającym klejnot.
+
+*Porażka:* "Uwa!"  
+Gdy Grzesznik dotknął jaja, zaczęło ono świecić.  
+Lecz jajo wnet rozkruszyło się w pył.  
+"Ugh..."  
+Na dłoni Grzesznika została tajemnicza rana.  
+A sam Grzesznik wyglądał też na zmęczonego.  
+…Opuściliśmy pokój, pocieszając Grzesznika.
 
 **Spotkanie 7 · Walka** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
@@ -6410,6 +6544,58 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 **Spotkanie 9 · Walka** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
 - **Fala 1:** Ożywione Lobotomy E.G.O::Czerwone Prześcieradło ×3 (poz. 31)
+
+**Wydarzenie · PickingRowAndColumn** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+
+Przestrzeń poskręcała się, a z niej ukazała się szafa.  
+Widzisz w jej szufladach jakieś przedmioty.
+
+**Wybór 1:** Przyglądamy się bliżej.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Przyglądamy się bliżej.”)*
+
+Gdy przyjrzeć się bliżej, wydaje się, że w środku kryje się coś jeszcze.  
+Grzesznik z przenikliwym okiem może zdobyć coś lepszego.
+
+*Wybór:* Kto się przyjrzy?
+
+*Sukces:* Grzesznik przyjrzał się gablocie.  
+Grzesznik odkrył ukrytą szufladę. W szufladzie znalazło się wiele użytecznych przedmiotów.  
+Chwilę później przestrzeń zlała się w mętność, a gablota zniknęła.
+
+*Dalej: Picking a Row and Column (ciąg dalszy poniżej).*
+
+*Porażka:* Grzesznik przyjrzał się gablocie.  
+Chyba zbyt długo się zastanawiał; przestrzeń zlała się w mętność, a gablota zniknęła.
+
+**Picking a Row and Column — ciąg dalszy** *(po sukcesie)*
+
+W ukrytej skrytce ukazało się wiele przedmiotów.  
+Jeśli je zabierzemy, mogą pomóc w nadchodzących potyczkach.  
+Co powinniśmy zabrać?
+
+**Wybór 1:** Wybieramy szufladę w drugim rzędzie, piątej kolumnie.
+
+Wyjęto przedmiot ze szuflady w drugim rzędzie, piątej kolumnie.  
+To tajemnicza zielona masa.  
+Gdy się jej przyjrzeć, zdaje się przypominać maskę.  
+Wkrótce przestrzeń zaczęła się rozmazywać, a szafa zniknęła.
+
+**Wybór 2:** Wybieramy szufladę w piątym rzędzie, ósmej kolumnie.
+
+Wyjęto przedmiot ze szuflady w piątym rzędzie, ósmej kolumnie.  
+To tajemnicza niebieska masa.  
+Gdy się jej przyjrzeć, zdaje się przypominać nóż.  
+Wkrótce przestrzeń zaczęła się rozmazywać, a szafa zniknęła.
+
+**Wybór 3:** Wybieramy szufladę w szóstym rzędzie, pierwszej kolumnie.
+
+Wyjęto przedmiot ze szuflady w szóstym rzędzie, pierwszej kolumnie.  
+To tajemnicza żółta masa.  
+Gdy się jej przyjrzeć, zdaje się przypominać kwiat.  
+Wkrótce przestrzeń zaczęła się rozmazywać, a szafa zniknęła.
 
 **Spotkanie 10 · Walka z Anomalią** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
@@ -6455,6 +6641,83 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Fala 1:** Peccatulum Obżarstwa ×3 (poz. 31); Peccatulum Lenistwa ×1 (poz. 31); Peccatulum Przygnębienia ×1 (poz. 31)
 
+**Wydarzenie · Wypowiedz życzenie** (piętro 2, sektor 1) — *Więdnący Krąg Dziewięciu*
+
+"Czy to tam... gwiazdy?"  
+Patrząc w górę, dostrzegliśmy przez pęknięcie scenę wyglądającą jak nocne niebo.  
+"O, spadająca gwiazda!!"  
+Słyszałem, że spełnianie życzenia, gdy spada gwiazda, może je spełnić.  
+Może i my spróbujemy?
+
+**Wybór 1:** Spełniamy życzenie.
+
+*Wynik 1:* "Romantycznie."  
+Wszyscy cicho spełnili życzenie z zamkniętymi oczami.  
+Czyżby to wywołało odpowiedź?  
+Gdy oczy się otworzyły, na ziemi leżał błyszczący odłamek.  
+"Hm, ciekawe, kto o to poprosił?"  
+Grzesznicy komentowali, ale to chyba nie było związane z życzeniami.  
+Zabraliśmy odłamek i opuściliśmy to miejsce.
+
+*Wynik 2:* "Romantycznie."  
+Wszyscy cicho spełnili życzenie z zamkniętymi oczami.  
+... Jednak nic się nie stało.  
+"Kto to był! Ktoś na pewno otworzył oczy w trakcie!"  
+Agując jednego wściekłego Grzesznika, opuściliśmy pokój.
+
+**Wybór 2:** Odpuszczamy.
+
+Gdyby ta przesądna bajka była naprawdę prawdziwa, dawno odzyskałbym swoją prawdziwą głowę.  
+Opuściliśmy pokój, wierząc, że ten wybór jest lepszy niż trwonienie czasu.
+
+**Wydarzenie · Spróbuj Zagadać** (piętro 2, sektor 1) — *Więdnący Krąg Dziewięciu*
+
+W oknie migają tajemnicze postacie.  
+Czy zrobimy coś?
+
+**Wybór 1:** Próbujemy rozmawiać.
+
+*Dalej: Spróbuj Zagadać (ciąg dalszy poniżej).*
+
+**Wybór 2:** Milczymy.
+
+Chciałbym, by ciszę skarczono.  
+Zdjęłobytochociażhałas,gdybyśrozerwałaciałoniebieskie.  
+Nagle okno pękło, a jego odłamki posypały się na Grzeszników.  
+Wszyscy Grzesznicy zostali ranni.  
+"... Fizycznie bolało."  
+Opuściliśmy pokój, część odłamków wciąż wpięta w nasze ciała.
+
+**Spróbuj Zagadać — ciąg dalszy** *(po wyborze „Próbujemy rozmawiać.”)*
+
+Wszyscy Grzesznicy zwrócili się ku oknu.
+
+*Wybór:* Kto zagada do postaci?
+
+*Sukces:* *Płakaćmusiałem.  
+O ▽ ! Boli.  
+Rozważamtakąmyśl:  
+Jakmuszępłakać.
+
+Gdy Grzesznik zagadał do postaci w oknie, wykręciły się i zniknęły.  
+Po chwili z okna odpadł odłamek.  
+Zabraliśmy go i opuściliśmy pokój.*
+
+*Sukces:* *Płakaćmusiałem.  
+O ▽ ! Boli.  
+Rozważamtakąmyśl:  
+Jakmuszępłakać.
+
+Gdy Grzesznik zagadał do postaci w oknie, wykręciły się i zniknęły.  
+Po chwili z okna odpadł odłamek.  
+Zabraliśmy go i opuściliśmy pokój.*
+
+*Porażka:* …………..  
+Grzesznik próbował zagadać, lecz brak było reakcji.  
+Wnet postaci wykręciły się i zniknęły.  
+"No co, może chcieli, żebyśmy zaśpiewali?"  
+Opuściliśmy pokój, słysząc poniewierki Grzeszników.
+
 **Spotkanie 21 · Walka** (piętro 2, sektor 1) — *Więdnący Krąg Dziewięciu*
 
 - **Fala 1:** Ożywiony Pracownik 3. Klasy K Corp. ×2 (poz. 32); Ożywiony Strażnik K Corp. ×1 (poz. 32); Ożywiony Pracownik 1. Klasy K Corp. ×1 (poz. 32); Ożywiony Pracownik 1. Klasy K Corp. ×1 (poz. 32)
@@ -6479,9 +6742,120 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Fala 1:** Ożywiony Pracownik 3. Klasy K Corp. — Wzmocniony ×3 (poz. 33)
 
+**Wydarzenie · Biegniemy** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
+
+Przestrzeń się skręca.  
+Jednocześnie zza pleców dobiega znajomy krzyk.  
+Jakimś cudem przypomina krzyk Anomalii, którą wcześniej zamieniliśmy w jajo.  
+"Biec!!"  
+Trzynastu Grzeszników na ślepo rzuciło się w dół ścieżki.  
+"Do tamtego!"  
+"T-To wygląda na ślepą uliczkę..."  
+Grzesznicy zdają się bać... Mimo wszystko wejdziemy tam?
+
+**Wybór 1:** Biegniemy.
+
+*Dalej: Biegniemy. (ciąg dalszy poniżej).*
+
+**Wybór 2:** Nie biegniemy
+
+Wpadek w ślepą uliczkę może skończyć się tylko jednym.  
+"Kgh!"  
+Anomalia taranowała Grzeszników.  
+"Ty uparty byku..."  
+Nie mamy wyboru. Trzeba go znowu zamienić w jajo.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Spiżowy Byk — Łzawiący ×1 (poz. 33)
+
+**Biegniemy. — ciąg dalszy** *(po wyborze „Biegniemy.”)*
+
+Pędzimy dalej w ślepą uliczkę.  
+"W- W ten sposób w końcu dostaniemy wypłatą!"  
+"Ten byk będzie tylko przyspieszał, im dłużej pogoni…"  
+Nie sposób ukryć niepokoju.  
+Co robimy?
+
+**Wybór 1:** Biegniemy.
+
+*Dalej: Biegniemy. (ciąg dalszy poniżej).*
+
+*Dalej: Biegniemy. (ciąg dalszy poniżej).*
+
+**Wybór 2:** Nie biegniemy
+
+Nie ma innego wyjścia.  
+Raczej przestaniemy biec i zaoszczędzimy choć trochę energii na nieuchronną walkę...  
+"Kgh!"  
+Anomalia taranowała Grzeszników.  
+"Ty uparty byku..."  
+Nie mamy wyboru. Trzeba go znowu zamienić w jajo.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Spiżowy Byk — Łzawiący ×1 (poz. 33)
+
+**Biegniemy. — ciąg dalszy** *(po wyborze „Biegniemy.”)*
+
+I tak pędzimy dalej.  
+"Lepiej, by nie było innych okoliczności."  
+Jeden Grzesznik nagle wypowiedział trudne do zrozumienia zdanie.  
+"E?!"  
+Wtem ściana przed nami zmieniła się w szeroką przestrzeń.  
+Co teraz robimy?
+
+**Wybór 1:** Biegniemy.
+
+Dalej pędziliśmy przez przejście.  
+Choć zupełnie nie wiedzieliśmy, dokąd może prowadzić...  
+"Co?"  
+Jak długo biegliśmy?  
+Skończyliśmy na arenie idealnej do walki z Anomalią.  
+"Ty uparty byku..."  
+Nie mamy wyboru. Trzeba go znowu zamienić w jajo.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Spiżowy Byk — Łzawiący ×1 (poz. 33)
+
+**Wybór 2:** Nie biegniemy
+
+Tu się kończy ucieczka.  
+Ta straszna rzecz na nas rzuci się, i wiemy, że tak zrobi, co czyni to podwójnie strasznym.  
+Lecz mimo to, jakimś cudem miałem uczucie, że będzie dobrze.  
+"Ah..."  
+Anomalia przepłynęła przez nas i zniknęła w nieznanym.  
+Po jej śladzie znaleźliśmy niebieski płyn.
+
 **Spotkanie 27 · Walka** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
 
 - **Fala 1:** Wyobrażony Zbieracz 3. Klasy T Corp. ×3 (poz. 34)
+
+**Wydarzenie · PodchodzenieDoKwiatu** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
+
+*DrzewoKwitnącestoi naśrodkuRówniny.  
+ŻadneInneDrzewoKwitnącieniejestwPobliżu(近處).  
+DrzewoKwitnącestało  
+ZKwiatamirozwitłymi wGorliwości(熱心)  
+PodobniejakmyśliODrzewachKwitnących wSwoichMyślach wGorliwości.*
+
+Co robimy?
+
+**Wybór 1:** Podchodzimy do kwiatu.
+
+*DrzewoKwitnąceniemożedojechaćdoDrzewaKwitnącegowSwoichMyślach.*
+
+Silna fala odrzuciła wszystkich, nie pozwalając nam się zbliżyć.
+
+**Wybór 2:** Odpuszczamy.
+
+*DrzewoKwitnąceniemożedojechaćdoDrzewaKwitnącegowSwoichMyślach.  
+Rozszalałemsię.  
+Jakbyrobiłotodla(爲)jednegoDrzewaKwitnącego,odwzorowałemtakąDziwacznaNaśladowczość.*
+
+W chwili, gdy mieliśmy odchodzić, drzewo rozsypało się i zniknęło.  
+Zabrano gałąź pozostawioną na jego miejscu.
 
 **Spotkanie 28 · Walka z Anomalią** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
 
@@ -8034,14 +8408,6 @@ Dongrang sam wbił głębiej broń tkwiącą w nim.
 **Pasywki:**
 
 - **Jaśniejące Pożądanie** — gdy ta jednostka jest obecna, Dongrang zyskuje 1 Wzrost Obrażeń i 1 Ochronę na początku każdej tury
-
-## Spotkania z Anomalią — Canto IV
-
-Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkania; dane nie wskazują, przy której misji lub na którym piętrze lochu każde występuje.
-
-### Spotkanie 91
-
-- **Fala 1:** Spiżowy Byk — Łzawiący ×1 (poz. 33)
 
 #### Spiżowy Byk — Łzawiący
 

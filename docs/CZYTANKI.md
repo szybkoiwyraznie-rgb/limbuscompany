@@ -280,6 +280,19 @@ powtarzają między etapami):
   Walka z bossem (piętro, sektor; ścieżka i z n)” z nazwą pomieszczenia
   (`DungeonNode*`) i falami, pod spodem karty wszystkich przeciwników lochu.
   Sektor, którego węzły łączą się ze sobą, to łańcuch (bez „ścieżki”).
+  Wydarzenia fabularne lochu (E-100): węzły `event` w kolejności mapy jako
+  „Wydarzenie · <nazwa> (piętro, sektor; ścieżka)” — struktura z
+  `abnormality-event` (`EVENT`: `actionEvent.eachOptionList`, `COIN_EVENT`:
+  `personalityEvent.eventResults`), tekst `EVENT` z `ActionEvents*` (`name`,
+  zapowiedź `subDesc`, `desc`, „Wybór N: `message`”, wyniki `result[]` — kilka
+  = „Wynik 1/2…” wariantów losowych), `COIN_EVENT` z `AbEvents*` jak punkty
+  wyboru (z Sukces/Porażka). Bez `messageDesc` (opis efektu), bez id;
+  robocze notatki z Hangul pomijane. Dalsze wydarzenia (`nextEventID`) —
+  „<nazwa> — ciąg dalszy (po wyborze „…” / po sukcesie / po porażce)”, każde
+  raz; walki uruchamiane wyborem (`nextBattleID` w `battle-dungeon`,
+  `battle-ab` lub `battle-story`) — „Walka po tym wyborze:” z falami, ich
+  przeciwnicy w kartach lochu, a wiersze `battle-ab` znikają z pul
+  „Spotkania z Anomalią”.
   Spotkania z Anomaliami rozdziałów głównych spoza map → sekcja „Spotkania
   z Anomalią — Canto N” na końcu pliku rozdziału (E-025);
 * karty bez technicznych identyfikatorów (E-023): nagłówki „Nazwa” zamiast

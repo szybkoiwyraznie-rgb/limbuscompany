@@ -34,7 +34,7 @@ STATIC_TABLES = ("storytheater-main", "storytheater-other", "storytheater-person
                  "story", "battle-story", "battle-ab", "RPGSystem", "personality", "skill", "personality-passive",
                  "passive", "enemy", "abnormality-unit", "abnormality-part",
                  "storytheater-dantenote", "storytheater-dantenote-detail",
-                 "battle-dungeon", "dungeon", "dungeonMap")
+                 "battle-dungeon", "dungeon", "dungeonMap", "abnormality-event")
 
 
 def _localize_members(source: Path, lang: str) -> list[tuple[str, bytes]]:

@@ -3213,9 +3213,9 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 ### Etap 3-22 · Filia K-02
 
-**Loch — walki**
+**Loch — walki i wydarzenia**
 
-*Walki lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden; pozostałe mogą być też wydarzeniami). Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
 
 **Spotkanie 1 · Walka z Anomalią** (piętro 1, sektor 1) — *Wejście do piwnicy*
 
@@ -3229,6 +3229,63 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 - **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 23); Uległy Inkwizytor N Corp. ×1 (poz. 23); Służący Inkwizytor N Corp. ×1 (poz. 23)
 
+**Wydarzenie · Stary Pokój z Mechanizmem Zegarowym** (piętro 1, sektor 2; ścieżka 1 z 3) — *Maszynownia*
+
+W tym opuszczonym pokoju stoi maszyna.  
+W samym środku urządzenia obleczonego sprężynami wielkimi i małymi umieszczona jest wielka, długa dźwignia.
+
+Pokusa... pociągnięcia... za nią... rośnie... coraz silniejsza.
+
+Co robimy.
+
+**Wybór 1:** Obsługujemy maszynę.
+
+*Dalej: Stary Pokój z Mechanizmem Zegarowym (ciąg dalszy poniżej).*
+
+**Wybór 2:** Opuszczamy pokój.
+
+Nie jesteś już dzieckiem. Potrafisz oprzeć się takim impulsom.  
+Uleganie pokusie bez zastanowienia to nigdy dobry pomysł.
+
+"Tak, dobrze pomyślane."
+
+Grzesznicy i ja opuściliśmy pokój.
+
+**Stary Pokój z Mechanizmem Zegarowym — ciąg dalszy** *(po wyborze „Obsługujemy maszynę.”)*
+
+Urzeczywistnić spontaniczną myśl to jak dla dziecka przyciągnięcie zakazanych pianek — impulsywne i bez zahamowań.
+
+Gdy pociągasz dźwignię w dół, zaraz dobiega stuknięcie.  
+Sprężyny zaczynają się obracać; jedne wolno, inne szybko.  
+Jedne zgodnie z ruchem wskazówek, inne przeciwnie.
+
+Wpatrując się w coraz dzikiejszy ryk maszyny, czujesz niepokój.
+
+**Wybór 1:** Pociągamy dźwignię.
+
+*Wynik 1:* Maszyna w końcu zatrzymała się.
+
+"Hę... Spójrzcie tylko!"
+
+Z podłogi, skrzypiąc, podniosła się mała drewniana skrzynia.  
+Ostrożnie ją otwierasz — w środku stos pochodni.
+
+Nie wiele, ale powinny dać na chwilę pociechę w ciemności.  
+Zabierasz pochodnie i wychodzisz z pokoju.
+
+*Wynik 2:* Maszyna w końcu zatrzymała się.
+
+"Co- co się dzieje?!"
+
+Jakby w zastępstwie jej ruchu, cały pokój zaczyna trząść się i trzeszczeć.  
+Chwilę później sufit rozszczepia się, a tysiące gwoździ spada w dół.
+
+"Na zewnątrz, szybko!"
+
+"Cholera, mówiłem, żeby się w to nie bawić!"
+
+Grzesznicy i ja prędko ewakuowaliśmy pokój, lecz nie bez szkód.
+
 **Spotkanie 4 · Walka** (piętro 1, sektor 2; ścieżka 2 z 3) — *Maszynownia*
 
 - **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 24); Uległy Inkwizytor N Corp. ×1 (poz. 24); Służący Inkwizytor N Corp. ×2 (poz. 24)
@@ -3240,6 +3297,210 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 **Spotkanie 6 · Walka z Anomalią** (piętro 1, sektor 3) — *Strefa izolacji*
 
 - **Fala 1:** Peccatulum Żądzy ×2 (poz. 24); Peccatulum Pychy ×1 (poz. 24)
+
+**Wydarzenie · Pierwsza Brama** (piętro 1, sektor 3) — *Brama 1*
+
+W dali dostrzegamy wielką bramę.  
+Ostra kolczasta krata i kamienne mury wzbudzają dziwaczny nastrój.
+
+Wygląda na jedyną drogę przez ten rejon, lecz strzeże jej mnóstwo Inkwizytorów.  
+Czy jest coś, co możemy z nimi zrobić?
+
+**Wybór 1:** Uderzamy od tyłu.
+
+*Dalej: Pierwsza Brama (ciąg dalszy poniżej).*
+
+**Wybór 2:** Zwracamy ich uwagę.
+
+*Dalej: Pierwsza Brama (ciąg dalszy poniżej).*
+
+**Wybór 3:** Przebijamy się na wprost.
+
+Czasem najprostsze rozwiązanie jest najlepsze.  
+Odsyłanie Grzesznika na jakieś głupie sztuczki może skończyć się dla nas gorszą pozycją.
+
+Rozbijamy ich na wprost.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 25); Uległy Inkwizytor N Corp. ×1 (poz. 25); Służący Inkwizytor N Corp. ×1 (poz. 25)
+- **Fala 2:** Przesłuchujący Inkwizytor N Corp. ×1 (poz. 25); Torturujący Inkwizytor N Corp. ×1 (poz. 25); Hołdujący Inkwizytor N Corp. ×1 (poz. 25); Uległy Inkwizytor N Corp. ×1 (poz. 25)
+- **Fala 3:** Nieustraszony Inkwizytor N Corp. ×2 (poz. 25); Sadystyczny Inkwizytor N Corp. ×2 (poz. 25)
+
+**Pierwsza Brama — ciąg dalszy** *(po wyborze „Uderzamy od tyłu.”)*
+
+Las jest dość gęsty, lecz nie pozbawiony szczelin.
+
+Umiejętnie go używając, możemy umknąć oczom Inkwizytorów i uderzyć od tyłu.  
+Jeśli się uda, sama walka przyjmie korzystniejszy przebieg.
+
+*Wybór:* Kto najlepiej skrada się przez las, by zadać cios od tyłu?
+
+*Sukces:* Grzesznik powoli wszedł w las.  
+Niebawem dwóch-trzech Inkwizytorów w mgnieniu oka powaliło się na ziemię.
+
+"Heretycy! Heretycy!"
+
+Choć nie pokonaliśmy wszystkich od razu, ich szyk już się załamał.  
+Gdy pokonamy nadchodzących, będzie można przejść.
+
+*Walka po sukcesie:*
+
+- **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 25); Uległy Inkwizytor N Corp. ×1 (poz. 25); Torturujący Inkwizytor N Corp. ×1 (poz. 25); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 25)
+- **Fala 2:** Nieustraszony Inkwizytor N Corp. ×2 (poz. 25); Sadystyczny Inkwizytor N Corp. ×2 (poz. 25)
+
+*Porażka:* Grzesznik powoli wszedł w las.  
+Niebawem przy bramie wybuchło zamieszanie.
+
+"Co to?"
+
+"Chyba heretyk; co on tu robi?"
+
+"Chyba się potknął."
+
+... Chyba zasadzka się nie udała.
+
+*Walka po porażce:*
+
+- **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 25); Uległy Inkwizytor N Corp. ×1 (poz. 25); Służący Inkwizytor N Corp. ×1 (poz. 25)
+- **Fala 2:** Przesłuchujący Inkwizytor N Corp. ×1 (poz. 25); Torturujący Inkwizytor N Corp. ×1 (poz. 25); Hołdujący Inkwizytor N Corp. ×1 (poz. 25); Uległy Inkwizytor N Corp. ×1 (poz. 25)
+- **Fala 3:** Nieustraszony Inkwizytor N Corp. ×2 (poz. 25); Sadystyczny Inkwizytor N Corp. ×2 (poz. 25)
+
+**Pierwsza Brama — ciąg dalszy** *(po wyborze „Zwracamy ich uwagę.”)*
+
+Możemy rozproszyć ich uwagę, wywołując gdzieś indziej zamieszanie.  
+Problem w tym, jak je wywołać…
+
+"Wysłuchajcie, wysłuchajcie — mam plan!"
+
+Chyba można jej dać głos.
+
+…Nie wiadomo, czy to naprawdę dobry pomysł, ale nie wygląda na zły.
+
+*Wybór:* A więc, kto ma przystąpić do wykonania tego planu?
+
+*Sukces:* Grzesznik przystąpił do wykonania planu.
+
+"W-wait…"  
+"Hej, sprawdźmy, co tam."
+
+Inkwizytorzy strzegący bramy ruszyli w stronę, gdzie był Grzesznik.
+
+"Dywersja wraca! Mówiłem przecież! Plan bez skazy, od pomysłu po wykonanie!"
+
+Mistrzyni intrygi dumnie oznajmia.
+
+Naprawdę nie spodziewałem się, że aż tak dobrze zadziała…  
+Gdy ogarniemy pozostałych Inkwizytorów, będzie można przejść.
+
+*Walka po sukcesie:*
+
+- **Fala 1:** Nieustraszony Inkwizytor N Corp. ×2 (poz. 25); Sadystyczny Inkwizytor N Corp. ×2 (poz. 25)
+
+*Porażka:* Grzesznik przystąpił do wykonania planu.
+
+"…! Heretyk! Rzucać gwoździe!"
+
+"Szli stamtąd; tam chmara heretyków."
+
+… Tak i miało być.  
+Nie ma wyjścia. Trzeba przebić się wprost.
+
+*Walka po porażce:*
+
+- **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 25); Uległy Inkwizytor N Corp. ×1 (poz. 25); Służący Inkwizytor N Corp. ×1 (poz. 25)
+- **Fala 2:** Przesłuchujący Inkwizytor N Corp. ×1 (poz. 25); Torturujący Inkwizytor N Corp. ×1 (poz. 25); Hołdujący Inkwizytor N Corp. ×1 (poz. 25); Uległy Inkwizytor N Corp. ×1 (poz. 25)
+- **Fala 3:** Nieustraszony Inkwizytor N Corp. ×2 (poz. 25); Sadystyczny Inkwizytor N Corp. ×2 (poz. 25)
+
+**Wydarzenie · Przed Zapieczętowanymi Drzwiami** (piętro 1, sektor 3) — *Zamknięte drzwi*
+
+Po jednej stronie pokoju stoi stalowe drzwi.  
+Wygląda zbyt grubo, by łatwo je przebić siłą.
+
+"Skoro tak szczelnie strzeżona, to za nią pewnie coś bezcennego~!"
+
+Grzesznik może mieć rację — za drzwiami może czekać skarb.  
+Co robimy?
+
+**Wybór 1:** Otwieramy ją siłą.
+
+*Dalej: Przed Zapieczętowanymi Drzwiami (ciąg dalszy poniżej).*
+
+**Wybór 2:** Rozejrzyjmy się za innym rozwiązaniem.
+
+*Dalej: Przed Zapieczętowanymi Drzwiami (ciąg dalszy poniżej).*
+
+**Wybór 3:** Opuszczamy pokój.
+
+Bezpieczniej trzymać się znanej drogi, niż narażać się niepotrzebnie.
+
+"Aww~ Przecież na pewno tam coś jest!!"
+
+Choć kilku Grzeszników pomarudziło, namówiliśmy ich do rezygnacji.
+
+**Przed Zapieczętowanymi Drzwiami — ciąg dalszy** *(po wyborze „Otwieramy ją siłą.”)*
+
+Stal jest gruba, lecz siła Grzeszników może i by dała radę.  
+Kto najlepiej się nadaje do tego zadania?
+
+*Wybór:* Kto otworzy te drzwi?
+
+*Sukces:* Grzesznik pchnął drzwi z całej siły.
+
+"Chrrr…"
+
+Drzwi lekko się poruszały, lecz siły wciąż brakowało.
+
+"Dość, przestań…"
+
+Chciałem powiedzieć Grzesznikowi, by przestał, lecz Grzesznik, jakby nie słysząc otoczenia, pchał drzwi z potworną koncentracją.
+
+Czas płynął…
+
+"Jest!"
+
+Drzwi w końcu się otworzyły.  
+Za nimi skrywała się ukryta droga.
+
+*Porażka:* Grzesznik pchnął drzwi z całej siły.
+
+"...Nie wyjdzie."
+
+Drzwi nie drgnęły ani na włos.
+
+Jakże ciekawe, co skrywają za sobą...  
+Ale nie było wyjścia: trzeba było opuścić pokój.
+
+**Przed Zapieczętowanymi Drzwiami — ciąg dalszy** *(po wyborze „Rozejrzyjmy się za innym rozwiązaniem.”)*
+
+Na pewno istnieje droga inna niż naiwnie frontalne uderzenie.  
+Może dokładne rozejrzenie się coś da.
+
+*Wybór:* Skrupulatny Grzesznik świetnie się tu sprawdzi…
+
+*Sukces:* Grzesznik rozejrzał się wokół drzwi.
+
+"……."
+
+Coś przy murze obok drzwi wyskrobywał i macał,  
+a potem Grzesznik wydał dźwięk narastającej siły.
+
+"Co to?!"
+
+I drzwi się otworzyły.
+
+Obok drzwi samotnie wystawała cegła.  
+Grzesznik oświadczył, że odepchnął ją na właściwe miejsce i drzwi się otworzyły, po czym przeszedł w środek, jakby nic.
+
+Za drzwiami skrywała się ukryta droga.
+
+*Porażka:* Grzesznik rozejrzał się wokół drzwi.
+
+Lecz choć czas mijał, nic nie znalazł.
+
+"Cóż…"
+
+Z żalem nie pozostało nic innego, jak opuścić pokój.
 
 **Spotkanie 7 · Walka z Anomalią** (piętro 1, sektor 3) — *Zapomniany korytarz*
 
@@ -3261,6 +3522,181 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 - **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 24); Uległy Inkwizytor N Corp. ×1 (poz. 24); Służący Inkwizytor N Corp. ×2 (poz. 24)
 
+**Wydarzenie · Pokój Pełen Skrzyń** (piętro 1, sektor 5) — *Stary magazyn*
+
+Dziesiątki starych, połamanych skrzynek zaśmiecały podłogę.
+
+"Eyuck, pajęczyny…"
+
+Oczyszczywszy okolicę, znalazłeś pod nimi trzy szczególnie duże skrzynie.
+
+"Te wszystkie są zablokowane."
+
+"Wygląda na to, że dziurki od klucza mają ten sam kształt!"
+
+"... Niestety, klucz jest z miękkiego materiału. Nie da się użyć go ponownie po włożeniu do zamka."
+
+Wygląda na to, że masz tylko jedną próbę.  
+Którą otworzyć?
+
+**Wybór 1:** Otwieramy pierwszą skrzynię.
+
+"To…"
+
+W skrzyni był stary hełm.
+
+"Oho?! To przecież właściwe wyposażenie rycerza, prawda?!"
+
+Jeden Grzesznik z wzruszeniem wyciera hełm.  
+Niezły łup, wszystko rozważając.  
+Zabraliśmy hełm (i Grzesznika zakochanego w nim) i opuściliśmy pokój.
+
+**Wybór 2:** Otwieramy drugą skrzynię.
+
+*Wynik 1:* "To…"
+
+W skrzyni był stary młot.  
+Pęknięcia na trzonku dodatkowo podważają jego użyteczność.
+
+"Do czego to niby użyć!"
+
+Grzesznicy westychali, że powinni byli wybrać coś innego.  
+Lecz, trudno to wyrazić słowami.  
+Młot zdaje się mówić: weź mnie.
+
+"Co, weźmiesz to ze sobą?"
+
+Choć Grzesznicy widzieli w tym śmieci,  
+wydawało się dobrze zabrać młot ze sobą.
+
+*Wynik 2:* "… Pusta?"
+
+W skrzyni nie było nic.  
+Tylko kilka drobin kurzu i brudu radośnie toczących się po zetknięciu ze świeżym powietrzem.
+
+"To mówiłem, że trzeba było wybrać tamten~"
+
+"Nie, i tamten byłby najwyżej pusty."
+
+Wyszliśmy z pokoju, usiłując ignorować marudzenia Grzeszników.
+
+**Wybór 3:** Otwieramy trzecią skrzynię.
+
+*Wynik 1:* "To…"
+
+W skrzyni był zardzewiały gwóźdź.  
+To nie wiązka gwoździ; leży tylko jeden, nieco większy, pokryty rdzą i kurzem.
+
+"Co za…"
+
+Grzesznicy z przerażeniem stwierdzili, że klucz zmarnowany na to.
+
+"Lecz szkoda wyrzucać łup. Jeśli nie zamierzasz tego użyć, oddaj mi."
+
+Lecz jeden z Grzeszników okazał zainteresowanie, więc przekazałeś mu gwóźdź i ruszyłeś dalej.
+
+*Wynik 2:* "… Pusta?"
+
+W skrzyni nie było nic.  
+Tylko kilka drobin kurzu i brudu radośnie toczących się po zetknięciu ze świeżym powietrzem.
+
+"To mówiłem, że trzeba było wybrać tamten~"
+
+"Nie, i tamten byłby najwyżej pusty."
+
+Wyszliśmy z pokoju, usiłując ignorować marudzenia Grzeszników.
+
+**Wydarzenie · Kto Sądzi Sędziego** (piętro 1, sektor 6) — *Sala tortur*
+
+Inkwizytorzy N Corp. byli zajęci katowaniem kogoś.
+
+"KRAAAAC!"
+
+Przefiltrowany krzyk wypełnia ciasny pokój.  
+Ich ofiary to ludzie z protezami.
+
+"……."
+
+Sinclair nie wydł słowa, lecz jego oczy pełne gniewu i strachu utkwione były w katownikach.  
+Oddychał ciężko w nierównych odstępach, ciało mu się trzęsło; wygląda, jakby mógł rzucić się na nich w każdej sekundzie.
+
+Zatrzymać go?  
+A może…
+
+**Wybór 1:** Czekamy, aż tortury się skończą.
+
+Choć scena jest przerażająca, nie jesteśmy dzielnymi rycerzami.  
+Rozsądny kierownik nie narażałby wszystkich Grzeszników przez jakiś młodzieńczy impuls.  
+W takim razie…
+
+"… Rozumiem."
+
+Sinclair spojrzał krzywdząco na kładącego mu rękę na ramieniu, lecz wkrótce skłonił głowę i przytaknął.
+
+… Chyba postąpiłem dobrze.  
+Na razie trzeba poczekać, aż tortury się skończą.
+
+**Wybór 2:** Przerywamy tortury.
+
+Może nie jesteśmy dzielnymi rycerzami.  
+Lecz nawet odłożywszy moralność na bok, by iść dalej, i tak trzeba będzie z nimi walczyć.
+
+"… Naprawdę?"
+
+Gdy tłumaczysz Sinclairowi plan, patrzy na ciebie ze zdumieniem.
+
+"Myślałem, że mnie zatrzymasz…"
+
+Mówi niepewnie, lecz z miejsca zdaje się zadowolony z decyzji.
+
+"Rozumiem. Dam radę."
+
+Sinclair, razem z innymi Grzesznikami, rzuca się biegiem ku miejscu, gdzie są Inkwizytorzy.
+
+*Dalej: Kto Sądzi Sędziego (ciąg dalszy poniżej).*
+
+**Kto Sądzi Sędziego — ciąg dalszy** *(po wyborze „Przerywamy tortury.”)*
+
+"Heretycy! Heretycy nadejść!"
+
+Gdy Grzesznicy się zbliżyli, Inkwizytor porzucił torturowanego człowieka i rzucił się na nas.
+
+"Ty skurwysynu!"
+
+Sinclair stanął przeciwko niemu na czele szyku.  
+Lecz ten wielki młot zdaje się przerastać broń Sinclaira.
+
+*Wybór:* Czy pozwolić, by Sinclair poradził sobie sam?  
+A może rozkazać innemu Grzesznikowi odbić atak?
+
+*Sukces:* Lepiej będzie poprosić Grzesznika.  
+Młot odbił się, a Inkwizytorzy, zaskoczeni kontratakiem, porozchodzili się poruszeni.
+
+Jeśli teraz przejmiemy inicjatywę, walka pójdzie o wiele łatwiej.
+
+*Sukces:* Mimo wszystko postanowiłem zaufać jemu.
+
+"Raaaah!!"
+
+Sinclair przyłożył halabardę do trzonu młota i osunął pędzący młot w bok.
+
+Młot odbił się, a Inkwizytorzy, zaskoczeni, porozchodzili się poruszeni.  
+Jeśli teraz przejmiemy inicjatywę, walka pójdzie o wiele łatwiej.
+
+*Walka po sukcesie:*
+
+- **Fala 1:** Obsesyjny Inkwizytor N Corp. ×2 (poz. 25); Najwyższej Radości Inkwizytor N Corp. ×2 (poz. 25)
+
+*Porażka:* Poprosiłem Grzesznika, lecz…  
+Wygląda na to, że machnięcie olbrzymiego młota przerastało jego możliwości.
+
+Wokół chwiejnego Grzesznika zaczęli się gromadzić Inkwizytorzy.  
+Nastawienie jest niekorzystne, ale walkę trzeba kontynuować.
+
+*Walka po porażce:*
+
+- **Fala 1:** Obsesyjny Inkwizytor N Corp. ×2 (poz. 25); Najwyższej Radości Inkwizytor N Corp. ×2 (poz. 25)
+
 **Spotkanie 12 · Walka z bossem** (piętro 1, sektor 6) — *Strefa zamknięta*
 
 - **Fala 1:** Czteronoga Bestia ×2 (poz. 25)
@@ -3273,6 +3709,65 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 - **Fala 1:** Służący Inkwizytor N Corp. ×3 (poz. 26)
 
+**Wydarzenie · Pamiątka Gnijącego Trupa** (piętro 2, sektor 1) — *Zamknięta modlitewnia*
+
+"Gehk, co to za odór…"
+
+Grzesznicy kręcą miny od nalotu zapachowego.  
+Patrząc w stronę ich spojrzeń, znajdujesz poległego Inkwizytora.
+
+"Na pewno martwy…"
+
+Zapach musiał dochodzić z gnijącego zwłok.  
+Podczas gdy wszyscy wahają się zbliżyć, dostrzegasz coś błyszczącego.
+
+Coś zdaje się być pośród wijących się grzyw…  
+Co robimy?
+
+**Wybór 1:** Badamy poległego Inkwizytora.
+
+*Dalej: Pamiątka Gnijącego Trupa (ciąg dalszy poniżej).*
+
+**Wybór 2:** Odchodzimy bez dotykania.
+
+Na pewno to nic.  
+Gdybyśmy naprawdę potrzebowali, zawsze można wrócić i zabrać.
+
+Nie chcesz naruszać psychik swoich Grzeszników dla czegoś tak niepewnego.
+
+**Pamiątka Gnijącego Trupa — ciąg dalszy** *(po wyborze „Badamy poległego Inkwizytora.”)*
+
+Grzesznik łatwo kuszący się od błyskotek i lichych ozdób pewnie przebi się przez ten makabryczny bałagan po przedmiot.  
+Z kolei Grzesznik obojętny na takie rzeczy przyjmie to polecenie niechętnie.
+
+*Wybór:* Któremu Grzesznikowi zlecić przyniesienie przedmiotu?
+
+*Sukces:* Grzesznik znalazł w grzywach pogiętą pieczęć N Corp.
+
+Warte to nie było tego, by grzebać w trupie, ale pewnie gdzieś się przyda.
+
+Zabrawszy pieczęć, opuściliśmy pokój, ukojając Grzeszników, co na ten widok ze wstrętem wywracali się.
+
+*Porażka:* Grzesznik starannie przetrząsał grzywy, lecz najwyraźniej niczego nie znalazł.
+
+"Hrk… Geh…"
+
+Im dłużej przeszukiwano trupa, tym bardziej Grzesznik wywracało mu na żołądek.  
+…Dalsze grzebanie nie miało już sensu.
+
+Powiedzieliśmy Grzesznikowi, że robił, co w jego mocy, i opuściliśmy pokój.  
+Straciliśmy, a nic nie zyskaliśmy.
+
+*Porażka:* Grzesznik starannie przetrząsał grzywy, lecz najwyraźniej niczego nie znalazł.
+
+"Hrk… Geh…"
+
+Im dłużej przeszukiwano trupa, tym bardziej Grzesznik wywracało mu na żołądek.  
+…Dalsze grzebanie nie miało już sensu.
+
+Powiedzieliśmy Grzesznikowi, że robił, co w jego mocy, i opuściliśmy pokój.  
+Straciliśmy, a nic nie zyskaliśmy.
+
 **Spotkanie 15 · Walka z Anomalią** (piętro 2, sektor 1) — *Korytarz podziemnego kościoła*
 
 - **Fala 1:** Peccatulum Żądzy ×1 (poz. 25); Peccatulum Pychy ×2 (poz. 25)
@@ -3281,6 +3776,154 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 - **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 26); Uległy Inkwizytor N Corp. ×1 (poz. 26); Sadystyczny Inkwizytor N Corp. ×1 (poz. 26)
 
+**Wydarzenie · [Po. Mó. Ż. Mi. Po. Mó. Ż.]** (piętro 2, sektor 2) — *Komnata krzyków*
+
+Za zamkniętymi drzwiami dobiegają urywane odgłosy maszyn.
+
+"Brzmi jak prośba o pomoc…"
+
+Gdy skupiasz uwagę, zaczynasz słyszeć kroki.
+
+"Stal… To brzęk stali…"
+
+Sinclair zamarł.  
+Wygląda na to, że nadchodzi Inkwizytor.  
+Co robimy?
+
+**Wybór 1:** Uwalniamy człowieka z protezami.
+
+*Wynik 1:* "… I tak, wierzyłem w ciebie."
+
+Sinclair skoczył do środka, nim skończyłeś mówić.  
+Jak się spodziewałeś, spora liczba ludzi z protezami była związana linami.
+
+"Szybko, uciekajcie!"
+
+Skoro tylko przeciął liny, rzucili się do ucieczki, niczego się nie oglądając.
+
+"Ck… Heretycy!"
+
+Odrobinę spóźnieni, Inkwizytorzy weszli do pokoju krzycząc.  
+Wygląda na to, że konflikt jest nieunikniony.
+
+*Wynik 2:* "… I tak, wierzyłem w ciebie."
+
+Sinclair skoczył do środka, nim skończyłeś mówić.  
+Jak się spodziewałeś, spora liczba ludzi z protezami była związana linami.
+
+"Szybko, uciekajcie!"
+
+Skoro tylko przeciął liny, rzucili się do ucieczki, niczego się nie oglądając.
+
+"Bastardy, nawet zwykłego dziękuję."
+
+Kilku Grzeszników pomarudziło,  
+lecz Sinclair wyglądał na zadowolonego z czynu.
+
+Uspokoiwszy nastroje, opuściliśmy pokój.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Inkwizytor Mający Wszystko ×1 (poz. 26); Inkwizytor Idący Naprzód ×1 (poz. 26)
+
+**Wybór 2:** Zostawiamy człowieka z protezami.
+
+"N—Nie… Jak mogłeś…"
+
+Sinclair wydaje się wstrząśnięty twoją odpowiedzią.  
+Choć to nieszczęśliwe, utrata sił przy próbie ratowania tych ludzi byłaby śmiertelna dla nadchodzących potyczek.
+
+[R. Ra. Ratun. R. Ra…]
+
+Opuściliśmy w pośpiechu, zostawiając za sobą ich żałosne krzyki.
+
+**Wydarzenie · Rytuał Zgnilizny** (piętro 2, sektor 3) — *Brama 2*
+
+Droga była rozżarzona na czerwono.
+
+"Uch, to roztopi mi buty!"
+
+Grzesznicy ostrożnie podeszli do drogi, by tylko cofnąć się przed przytłaczającym żarem.  
+Na znaku przed przejściem coś było napisane:
+
+Dowiecz człowieczeństwa  
+Przez słabość i wrzody  
+Wypalaj ścieżkę mobilizacją
+
+Nie trzeba było długo zastanawiać się nad znaczeniem.  
+… Co robimy?
+
+**Wybór 1:** Pokazujemy Pieczęć N Corp.
+
+"Już przecież dowiedliśmy, nieprawdaż?"
+
+Jeden Grzesznik rzucił takie słowa.  
+Przypomniało ci to, że nosisz dowód.
+
+"O… Pieczęć!"
+
+Przyłożenie pieczęci do znaku sprawiło, że rozżarzona droga w mgnieniu oka wystygła.  
+Przeszliśmy bez przeszkód.
+
+**Wybór 2:** Wchodzimy na rozżarzoną drogę.
+
+*Dalej: Rytuał Zgnilizny (ciąg dalszy poniżej).*
+
+**Wybór 3:** Szukamy innej drogi.
+
+*Wynik 1:* Zmuszanie Grzeszników do przejścia przez rozżarzoną drogę zdaje się zbyt ryzykowne.
+
+Nawet gdyby ktoś przeszedł, nie wiadomo, czy istnieje coś ułatwiającego przejście reszcie.  
+Uważasz, że można by iść inną drogą, byle nie zostać zauważonym.
+
+Niestety, grupa patrolujących Inkwizytorów cię zauważyła.
+
+*Wynik 2:* Zmuszanie Grzeszników do przejścia przez rozżarzoną drogę zdaje się zbyt ryzykowne.
+
+Nawet gdyby ktoś przeszedł, nie wiadomo, czy istnieje coś ułatwiającego przejście reszcie.  
+Uważasz, że można by iść inną drogą, byle nie zostać zauważonym.
+
+Na szczęście zdołaliśmy przejść, niezauważeni.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Służący Inkwizytor N Corp. ×3 (poz. 27); Sadystyczny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Służący Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Służący Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 27) (wsparcie)
+
+**Rytuał Zgnilizny — ciąg dalszy** *(po wyborze „Wchodzimy na rozżarzoną drogę.”)*
+
+"...Nie wychodzi. Inkwizytorzy zbyt licznie strzegą innej drogi."
+
+Grzesznik rozejrzał się po okolicy; wygląda na to, że ta droga jest najmniej ryzykowna.  
+Ktoś z płonącą wolą być może zniesie ten ból.
+
+*Wybór:* Kogo wysłać, by kroczył tą drogą?
+
+*Sukces:* Grzesznik pędził gołymi stopami po rozżarzonej drodze.  
+Pozostali krzywiły się od odrażającego fetoru palącego się ciała.
+
+Jęcząc w agonii, Grzesznik dotarł na drugi koniec…
+
+Przed nim wynurzył się ołtarz z czerwoną pieczęcią i dźwignią.  
+Gdy Grzesznik pociągnął dźwignię, droga szybko stygnęła.  
+Reszta z nas zdołała przejść drogę bezpiecznie.
+
+*Porażka:* Grzesznik pędził gołymi stopami po rozżarzonej drodze.  
+Pozostali krzywiły się od odrażającego fetoru palącego się ciała.
+
+Grzesznik dotarł niemal do połowy tej bolesnej drogi…
+
+Lecz nie móc już znieść, wrócił pędem.  
+Chyba nie pójdziemy tą drogą.  
+Musimy wrócić drugą, gdzie czekają tłumy Inkwizytorów.
+
+*Porażka:* Don Quixote oznajmia:
+
+'Nie będę kroczyć na bosaka!'
+
+*Walka po porażce:*
+
+- **Fala 1:** Służący Inkwizytor N Corp. ×3 (poz. 27); Sadystyczny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Służący Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Służący Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 27) (wsparcie)
+
 **Spotkanie 17 · Walka** (piętro 2, sektor 5) — *Wnętrze kościoła*
 
 - **Fala 1:** Sadystyczny Inkwizytor N Corp. ×1 (poz. 27); Służący Inkwizytor N Corp. ×2 (poz. 27)
@@ -3288,6 +3931,80 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 **Spotkanie 18 · Walka z Anomalią** (piętro 2, sektor 5) — *Wejście do kościoła*
 
 - **Fala 1:** Wijąca Się Bestia ×2 (poz. 24); Inkwizytor Idący Naprzód ×2 (poz. 24)
+
+**Wydarzenie · Naczynie Gorliwości** (piętro 2, sektor 5) — *Most kontemplacji*
+
+Widzisz podest zdobiony grawerunkiem gwoździa i młota.
+
+"Chyba ma to coś wspólnego z N Corp."
+
+Grzesznik bełkota, a ty się zgadzasz.  
+Czy spróbujemy zdobyć więcej informacji o N Corp? A może…
+
+**Wybór 1:** Przyjrzyjmy się księdze na podestach.
+
+Na podestach była księga, którą Inkwizytorzy N Corp. często nosili przy sobie.  
+Nie było jeszcze okazji, by przeczytać ją samodzielnie, więc przejrzeliśmy kilka stron…
+
+"Ugh…"
+
+Niezrozumiała treść sprawiała tylko ból głowy.  
+Zabieramy ją na razie i odraczamy czytanie na później.
+
+**Wybór 2:** Omijamy hałas i wychodzimy z pokoju.
+
+Informacji mamy już dość.  
+Lepiej nie zwiedzać podejrzanych miejsc bez potrzeby.
+
+**Wydarzenie · Rytuał Konfrontacji** (piętro 2, sektor 6) — *Ołtarz łez*
+
+Nad mocno zamkniętą bramą widnieje taki napis:
+
+Dowiecz przerażenia i strachów  
+Napełnij to naczynie łzami
+
+Rozejrzawszy się, znajdujesz podobno naczynie obok brzydko wyglądającego krzesła.  
+Co robimy?
+
+**Wybór 1:** Odprawiamy obrzęd.
+
+*Dalej: Rytuał Konfrontacji (ciąg dalszy poniżej).*
+
+**Wybór 2:** Opuszczamy pokój.
+
+Zbyt ryzykowne jest podejmowanie próby obrzędu, gdy nie ma nawet pojęcia, jak przebiega.  
+Opuszczamy pokój.
+
+**Rytuał Konfrontacji — ciąg dalszy** *(po wyborze „Odprawiamy obrzęd.”)*
+
+Chyba na tym krześle rozpoczyna się rytuał.  
+Nie wiadomo, jaki to rytuał… ale to jedyny sposób, by otworzyć bramę.
+
+*Wybór:* Którego Grzesznika posadzić?
+
+*Sukces:* Grzesznik usiadł na krześle.  
+…Potworny krzyk wypełnił pokój.  
+Nieustanny strumień łez spływał po twarzy Grzesznika.
+
+Wnet czara pełna była łez.  
+Gdy odstawiliśmy ją na ołtarz przy drzwiach, ołtarz zjechał w dół i droga stanęła otworem.
+
+"Uch, chhh… Hic."
+
+Oczy Grzesznika wciąż drżały.  
+Najlepiej nie pytać, co zobaczył.
+
+"…Za drzwiami jest pieczęć."
+
+Zabrawszy niebieską pieczęć, opuściliśmy pokój.
+
+*Porażka:* Grzesznik usiadł na krześle.  
+…Potworny krzyk wypełnił pokój.  
+Nieustanny strumień łez spływał po twarzy Grzesznika.
+
+Lecz nie wystarczyło, by napełnić czarę.  
+Wygląda na to, że Grzesznik tak się wstrząsnął, że nawet łzy ledwie wykręcały się z niego.  
+Opuściliśmy pokój, pomagając Grzesznikowi, zalanemu żalem, wstać.
 
 **Spotkanie 19 · Walka z bossem** (piętro 2, sektor 6) — *Zakrystia*
 
@@ -3301,9 +4018,171 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 - **Fala 1:** Obsesyjny Inkwizytor N Corp. ×2 (poz. 27); Najwyższej Radości Inkwizytor N Corp. ×2 (poz. 27); Nieustraszony Inkwizytor N Corp. ×1 (poz. 27)
 
+**Wydarzenie · Rytuał Pokuty** (piętro 2, sektor 6) — *Ołtarz pokuty*
+
+Nad wielką bramą widniał napis:
+
+Tylko ci, którzy się skrzą, mogą znaleźć ruch  
+Kłuj się cierniami, doznaj skruchy przez biczowanie
+
+Wygląda na to, że chce od nas wpatyczania się w kolce.  
+Co robimy.
+
+**Wybór 1:** Odprawiamy obrzęd.
+
+*Dalej: Rytuał Pokuty (ciąg dalszy poniżej).*
+
+**Wybór 2:** Opuszczamy pokój
+
+Po prostu zbyt wiele ryzyka.  
+Nie chce się wydawać rozkazu rzucania kogokolwiek na kolce bez powodu.
+
+Opuszczamy pokój.
+
+**Rytuał Pokuty — ciąg dalszy** *(po wyborze „Odprawiamy obrzęd.”)*
+
+Ktoś musi stanąć na kolcach i przebić własne kończyny.
+
+*Wybór:* Kogo wysłać na kolce?
+
+*Sukces:* Grzesznik wszedł na urządzenie nabite kolcami.  
+Gdy Grzesznik spojrzał na mnie z drżącymi oczami, cicho skinąłem głową.
+
+…Potworny krzyk rozbrzmiał w hali.
+
+Wnet drzwi otworzyły się z ciężkim brzękiem.  
+W środku czekała pomarańczowa pieczęć.  
+Zabraliśmy pieczęć, a przebitego kolcami Grzesznik wnieśliśmy z hali.
+
+*Porażka:* Grzesznik wszedł na urządzenie nabite kolcami.  
+Gdy Grzesznik spojrzał na mnie z drżącymi oczami, cicho skinąłem głową.
+
+…Potworny krzyk rozbrzmiał w hali.
+
+Lecz nic nie zareagowało.  
+Chyba cierpienie Grzesznika było zbyt krótkie?  
+Kazaliśmy Grzesznikowi próbować rytuału kilkakrotnie, lecz drzwi wciąż się nie otworzyły.
+
+**Wydarzenie · Ekspozycja Ludzkich Części** (piętro 2, sektor 7) — *Miejsce oczyszczenia*
+
+W rogu głównego rejonu odkryliśmy rząd szklanych pojemników.  
+Wewnątrz nich unosiły się wysuszone organy i kawałki życia, wciąż ożywienie się poruszające.
+
+"Żałosna ekspozycja…"
+
+Pojemniki łatwo można otworzyć. Jeśli chcesz, zdołasz zabrać jeden z kawałków.  
+Co tym razem zrobimy?
+
+**Wybór 1:** Zabieramy świecącą czaszkę.
+
+Zabrano świecącą czaszkę.  
+Miękko promienieje, a czujesz z niej jakieś dziwne ciepło.
+
+Inne pojemniki się nie otwierają. Wygląda na to, że można zabrać tylko jeden.  
+Opuściliśmy pojemniki z wybranym przedmiotem.
+
+**Wybór 2:** Zabieramy krwawiącą rękę.
+
+Krwawiący palce przyciągnęły twoją uwagę.  
+Gdy otwierasz pojemnik, by je chwycić, z przekroju wciąż kapie krew.  
+Podnosisz ją za wiecznie drgający palec.
+
+Inne pojemniki się nie otwierają. Wygląda na to, że można zabrać tylko jeden.  
+Opuściliśmy pojemniki z wybranym przedmiotem.
+
+**Wybór 3:** Zabieramy wijący się język.
+
+Wijący się język nieustannie kusi wzrok.  
+Gdy otwierasz pojemnik i chwytasz go, chlupocze w twojej dłoni.
+
+Czujesz, jakby język cię wyśmiewał, więc próbujesz wybrać inny, lecz…
+
+Inne pojemniki się nie otwierają. Wygląda na to, że można zabrać tylko jeden.  
+Trzeba opuścić pojemniki z wybranym przedmiotem.
+
+**Wybór 4:** Nie zabieramy niczego.
+
+Zdecydowaliśmy, że nic nie zabierzemy.
+
+Lepiej nie dotykać obrzydliwych organów bez potrzeby.  
+Opuściliśmy pojemniki.
+
 **Spotkanie 22 · Walka** (piętro 2, sektor 8) — *Wnętrze kościoła*
 
 - **Fala 1:** Sadystyczny Inkwizytor N Corp. ×3 (poz. 27)
+
+**Wydarzenie · Rytuał Końcowy** (piętro 2, sektor 8) — *Brama 3*
+
+Ohydnie zmutowani Inkwizytorzy N Corp. strzegli bramy.  
+Mieliśmy atakować, lecz nie sprawiali wrażenia wrogich w żadnej mierze.
+
+"Tylko. Wyjątkowi… ludzie. Są dopuszczeni. Do, tego, miejsca."
+
+"By… przejść. Ty, musisz. Dowiedść. Wartości."
+
+Nie wiadomo dokładnie, co oznaczają słowa "dowiedzeniu wartości".  
+Co byłoby najlepiej zrobić?
+
+**Wybór 1:** Pokazujemy dowód zaliczenia obrzędów.
+
+Przypomnieliśmy sobie, co dotąd zbieraliśmy.  
+Jeśli to, przez co przeszła nasza grupa, były "testami", to to, co otrzymaliśmy, musi być dowodem naszej "wartości".
+
+"… Możecie, przejść."
+
+Inkwizytorzy otworzyli bramę, zawodząc dziwacznymi głosami.
+
+"Weź, to. Ze… sobą."
+
+Przyjęwszy wręczany przedmiot, przeszliśmy przez drzwi.
+
+**Wybór 2:** Rozstrzygamy słowami.
+
+*Dalej: Rytuał Końcowy (ciąg dalszy poniżej).*
+
+**Wybór 3:** Rozstrzygamy siłą.
+
+Wygląda na to, że przemoc będzie naszym najbardziej oczywistym rozwiązaniem.
+
+"… He-etyk."
+
+Głos sączący się z drżącego żuchwa musi być czystą wrogością.
+
+"Zezwól, bym pomógł... Kierowniku."
+
+Sinclair zaciągnął chwyt na broni, determinacja cicho płonąca w jego oczach.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Czteronoga Bestia ×1 (poz. 27); Pełzający Inkwizytor ×2 (poz. 27)
+
+**Rytuał Końcowy — ciąg dalszy** *(po wyborze „Rozstrzygamy słowami.”)*
+
+Nie widać innej drogi; pozostaje nam tylko rozmowa.
+
+*Wybór:* Kto z nas wszystkich najlepiej przemawia?
+
+*Sukces:* Grzesznik podszedł do Inkwizytora.
+
+"…Ty, wymowny. Twoje słowa… były przekonujące."
+
+Po chwili rozmowy Inkwizytor, zadowolony, otworzył nam bramę.
+
+*Porażka:* Grzesznik podszedł do Inkwizytora.
+
+"……."
+
+Lecz Inkwizytor milczy.
+
+"…Odrzucam."
+
+Od czasu do czasu padały tylko słowa odmowy.  
+W końcu Grzesznik musiał zrezygnować z rozmowy i wrócić do nas.  
+…Chyba trzeba będzie rozprawiać pięściami.
+
+*Walka po porażce:*
+
+- **Fala 1:** Czteronoga Bestia ×1 (poz. 27); Pełzający Inkwizytor ×2 (poz. 27)
 
 **Spotkanie 23 · Walka** (piętro 2, sektor 8) — *Wnętrze kościoła*
 
@@ -3468,7 +4347,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 #### Hołdujący Inkwizytor N Corp.
 
-*Wystąpienia: ×5 (poz. 23, 24, 26, 27).*
+*Wystąpienia: ×8 (poz. 23, 24, 25, 26, 27).*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -3510,7 +4389,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 #### Uległy Inkwizytor N Corp.
 
-*Wystąpienia: ×6 (poz. 23, 24, 26, 27).*
+*Wystąpienia: ×9 (poz. 23, 24, 25, 26, 27).*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -3552,7 +4431,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 #### Służący Inkwizytor N Corp.
 
-*Wystąpienia: ×23 (poz. 23, 24, 26, 27, 28) · też jako wsparcie.*
+*Wystąpienia: ×29 (poz. 23, 24, 25, 26, 27, 28) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -3594,7 +4473,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 #### Inkwizytor Idący Naprzód
 
-*Wystąpienia: ×5 (poz. 24, 26).*
+*Wystąpienia: ×6 (poz. 24, 26).*
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -3652,7 +4531,7 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 #### Inkwizytor Mający Wszystko
 
-*Wystąpienia: ×4 (poz. 24, 26, 29).*
+*Wystąpienia: ×5 (poz. 24, 26, 29).*
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -3710,7 +4589,7 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 #### Pełzający Inkwizytor
 
-*Wystąpienia: ×2 (poz. 24, 28).*
+*Wystąpienia: ×4 (poz. 24, 27, 28).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -3761,7 +4640,7 @@ jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 
 #### Torturujący Inkwizytor N Corp.
 
-*Wystąpienia: ×2 (poz. 24, 28).*
+*Wystąpienia: ×4 (poz. 24, 25, 28).*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -3810,7 +4689,7 @@ jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 
 #### Czteronoga Bestia
 
-*Wystąpienia: ×3 (poz. 25, 28).*
+*Wystąpienia: ×4 (poz. 25, 27, 28).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -3874,7 +4753,7 @@ jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 
 #### Sadystyczny Inkwizytor N Corp.
 
-*Wystąpienia: ×13 (poz. 26, 27, 28) · też jako wsparcie.*
+*Wystąpienia: ×20 (poz. 25, 26, 27, 28) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -3980,7 +4859,7 @@ jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 
 #### Obsesyjny Inkwizytor N Corp.
 
-*Wystąpienia: ×5 (poz. 27, 28) · też jako wsparcie.*
+*Wystąpienia: ×8 (poz. 25, 27, 28) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -4029,7 +4908,7 @@ jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 
 #### Najwyższej Radości Inkwizytor N Corp.
 
-*Wystąpienia: ×6 (poz. 27, 28) · też jako wsparcie.*
+*Wystąpienia: ×9 (poz. 25, 27, 28) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -4078,7 +4957,7 @@ jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 
 #### Nieustraszony Inkwizytor N Corp.
 
-*Wystąpienia: ×1 (poz. 27).*
+*Wystąpienia: ×7 (poz. 25, 27).*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -4213,7 +5092,7 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 0 — defensywnych
 
 #### Przesłuchujący Inkwizytor N Corp.
 
-*Wystąpienia: ×1 (poz. 28).*
+*Wystąpienia: ×3 (poz. 25, 28).*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -4907,242 +5786,3 @@ jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +2 |      2 |    1 |
-
-### Spotkanie 38
-
-- **Fala 1:** Inkwizytor Mający Wszystko ×1 (poz. 26); Inkwizytor Idący Naprzód ×1 (poz. 26)
-
-#### Inkwizytor Mający Wszystko
-
-*Wystąpienia: ×1 (poz. 26).*
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | 10                    |
-| HP         | 167 (+5,19 za poziom) |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                          |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                |
-| HP                | 117 (+3,63 za poziom)                                                                                                                                            |
-| Szybkość          | 1–4                                                                                                                                                              |
-| Progi przełamania | 50%                                                                                                                                                              |
-| Odporności        | Cięcie ×0,5; Kłucie ×0,75; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziwne Oczy
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         −1 |      2 |    1 |
-
-##### Umiejętność: Niedoskonała Imitacja
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Poprawa Skorupy
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |        +10 |      1 |    1 |
-
-##### Umiejętność: Wybuch Kości
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +2 |      2 |    1 |
-
-**Pasywki:**
-
-- **Pulsujące Ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
-- **Uszkodzone Ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
-- **Regenerująca się Skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
-- **Obłąkane Oczy** — zachowanie zależy od Licznika Instynktów.
-przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — defensywnych.
-
-#### Inkwizytor Idący Naprzód
-
-*Wystąpienia: ×1 (poz. 26).*
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | 10                    |
-| HP         | 141 (+3,9 za poziom)  |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Prawe Ramię
-
-| Parametr          | Wartość                                                                                                                                                          |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                |
-| HP                | 99 (+2,73 za poziom)                                                                                                                                             |
-| Szybkość          | 1–4                                                                                                                                                              |
-| Progi przełamania | 50%                                                                                                                                                              |
-| Odporności        | Cięcie ×0,5; Kłucie ×0,75; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziwne Oczy
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         −1 |      2 |    1 |
-
-##### Umiejętność: Niedoskonała Imitacja
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Poprawa Skorupy
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |        +10 |      1 |    1 |
-
-##### Umiejętność: Wybuch Kości
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +2 |      2 |    1 |
-
-**Pasywki:**
-
-- **Pulsujące Ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
-- **Uszkodzone Ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
-- **Regenerująca się Skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
-- **Obłąkane Oczy** — zachowanie zależy od Licznika Instynktów.
-przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — defensywnych.
-
-### Spotkanie 39
-
-- **Fala 1:** Czteronoga Bestia ×1 (poz. 27); Pełzający Inkwizytor ×2 (poz. 27)
-
-#### Czteronoga Bestia
-
-*Wystąpienia: ×1 (poz. 27).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 203 (+6,3 za poziom)  |
-| Sloty akcji | start: 3 · maks. 4    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                       |
-| HP                | 203 (+6,3 za poziom)                                                                                                                                                    |
-| Szybkość          | 2–5                                                                                                                                                                     |
-| Progi przełamania | 25%                                                                                                                                                                     |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Gniew ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Gwałtowne Drapanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +1 |      3 |    1 |
-
-##### Umiejętność: Wściekły Taran
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +4 |      2 |    1 |
-
-##### Umiejętność: Poszarpanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +1 |      4 |    1 |
-
-##### Umiejętność: Wściekły Pościg
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |         13 |        −10 |      1 |    1 |
-
-##### Umiejętność: Ostra Czujność
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          2 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Spotęgowana Agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
-jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
-- **Szał** — w stanie Szału jednostka zyskuje 3 Wzrost Mocy Ataku i 3 Wrażliwości, zmienia wzór zachowania i nie zyskuje Instynktów przy trafieniach.
-- **Migoczący Gniew** — przy mniej niż 50% HP wchodzi w stan Szału co turę.
-
-#### Pełzający Inkwizytor
-
-*Wystąpienia: ×2 (poz. 27).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 131 (+3,16 za poziom) |
-| Sloty akcji | start: 3 · maks. 3    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                       |
-| HP                | 131 (+3,16 za poziom)                                                                                                                                                   |
-| Szybkość          | 2–5                                                                                                                                                                     |
-| Progi przełamania | 25%                                                                                                                                                                     |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Gniew ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Clawing
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          6 |         −3 |      1 |    1 |
-
-##### Umiejętność: Wypatrywanie
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          1 |         +8 |      1 |    1 |
-
-##### Umiejętność: Ślepy Szturm
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Spotęgowana Agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
-jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
-- **Szał** — w stanie Szału jednostka zyskuje 3 Wzrost Mocy Ataku i 3 Wrażliwości, zmienia wzór zachowania i nie zyskuje Instynktów przy trafieniach.

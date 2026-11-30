@@ -2188,3 +2188,32 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   narracji) — razem 107.
 - **Wydanie:** Czytanki v26 (112 MD, `3 093 980` B, SHA-256
   `52c1f0d6…3aff`); patch v36 bez zmian.
+
+## E-100 · 2026-11-30 · Deploymenty: wydarzenia fabularne lochów w miejscu na mapie — Czytanki v27
+
+- **Polecenie właściciela:** „Jestem na II poziomie dungeon 1-11. Doszedłem do
+  lokacji, gdzie Event nie jest powiązany z walką z anomalią tylko jest
+  elementem narracyjnym. Nie mam go nigdzie w Czytankach. Takie eventy
+  powinny być wplecione w deployment w miejscu gdzie występują.” (przykład:
+  „Grzebią w zwłokach, jakby czegoś szukali…” = wydarzenie 101001 „Ludzka
+  Ofiara”, 1-11, piętro 2, sektor 3).
+- **Przyczyna:** E-099 renderowało z map lochów tylko węzły walk; węzły
+  `event` pomijano (błędnie zakładając brak lokalizacji — teksty wydarzeń
+  z opcjami są w `ActionEvents*`, wydarzenia z testem monet w `AbEvents*`).
+- **Dane:** `import_data.py` importuje dodatkowo `abnormality-event` (logika
+  wydarzeń: opcje, `nextEventID`, `nextBattleID`) z tego samego lustra
+  OpenLethe `281f0bf9`; pozostałe tabele bez zmian, MANIFEST uzupełniony.
+- **Deploymenty:** węzły `event` w kolejności mapy (piętro, sektor, ścieżka)
+  jako „Wydarzenie · <nazwa>” z nazwą pomieszczenia; zapowiedź, opis,
+  „Wybór N” z narracją wyniku (kilka wyników = „Wynik 1/2…”), bez opisów
+  efektów (`messageDesc`), id i notatek z Hangul; `COIN_EVENT` jak punkty
+  wyboru Anomalii (z Sukces/Porażka — decyzja właściciela po E-099). Ciągi
+  dalsze (`nextEventID`) jako „— ciąg dalszy (po wyborze „…”)”; walki
+  uruchamiane wyborem (`nextBattleID`, np. 100112 po „Nie poświęcać osoby”)
+  z falami, przeciwnicy w kartach lochu, wiersze `battle-ab` (7) znikają z
+  pul „Spotkania z Anomalią”. Razem 124 węzły, 248 wydarzeń (149 z
+  wyborami, 99 z testem monet), 29 walk z wydarzeń; przy duplikatach id w
+  dwóch plikach — wiersz z pliku części mapy.
+- **Testy:** +1 (`test_dungeon_narrative_event_in_place`) — razem 108.
+- **Wydanie:** Czytanki v27 (112 MD, `3 207 596` B, SHA-256
+  `b63c14e4…f631`); patch v36 bez zmian.

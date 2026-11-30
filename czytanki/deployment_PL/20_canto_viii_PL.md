@@ -1303,9 +1303,9 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 ### Etap 8-20 · Druga Runda Oceny Głowy Rodu
 
-**Loch — walki**
+**Loch — walki i wydarzenia**
 
-*Walki lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden; pozostałe mogą być też wydarzeniami). Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
 
 **Spotkanie 1 · Walka z Anomalią** (piętro 1, sektor 0) — *Sala Przygotowawcza*
 
@@ -1314,6 +1314,33 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 **Spotkanie 2 · Walka z Anomalią** (piętro 1, sektor 0) — *Sala Przygotowawcza*
 
 - **Fala 1:** Peccatulum Obżarstwa ×1 (poz. 46); Peccatulum Obżarstwa ×1 (poz. 46); Peccatulum Pychy ×1 (poz. 46); Peccatulum Pychy ×1 (poz. 46)
+
+**Wydarzenie** (piętro 1, sektor 0) — *Sala Przygotowawcza*
+
+Zniszczona ściana zagradza nam drogę.  
+Widzimy na niej urządzenie z napisem "Odbierz swoje karty wstępu". Obok stoi jakieś pokrętło.
+
+'Wygląda na to, że nie życzą sobie łatwego przejścia.'  
+'Jest ktoś obeznany z takimi mechanizmami? Ja w tym kierunku jakoś nie...'
+
+**Wybór 1:** Obsługujemy urządzenie.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Obsługujemy urządzenie.”)*
+
+*Wybór:* Który Grzesznik pokręci tarczą?
+
+*Sukces:* Grzesznik chwilę pokręca tarczą, po czym, w huku kamienia o kamień, urządzenie się uruchamia.
+
+'Autoryzacja zakończona. Drukowanie karty wstępu...'
+
+Karta wstępu wysuwa się z urządzenia.  
+Skoro ją mamy... da się stąd trafić gdzieś indziej. Chyba.
+
+*Porażka:* Grzesznik przez dłuższą chwilę pokręca tarczą, lecz nic się nie dzieje.
+
+Decydujemy się zawrócić; zdaje się, że to dla nas ślepa uliczka.
 
 **Spotkanie 3 · Walka z bossem** (piętro 1, sektor 0) — *Ściany Coraz Bliżej*
 
@@ -1331,9 +1358,465 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 - **Fala 1:** Peccatulum Lenistwa ×1 (poz. 48); Peccatula Lenistwa? ×1 (poz. 48); Peccatulum Przygnębienia ×1 (poz. 48); Peccatula Przygnębienia? ×1 (poz. 48)
 
+**Wydarzenie** (piętro 1, sektor 0) — *Zrujnowane Laboratorium*
+
+Na popękanej ścianie przyklejonych jest mnóstwo talizmanów.
+
+Przez ledwo widoczne szczeliny czuć dmuchający wiatr.
+
+'Wygląda na to, że po drugiej stronie też jest jakaś przestrzeń.'
+
+Może tu jest ukryte przejście?
+
+Grzesznicy krótko przeszukują pomieszczenie i znajdują fragment ściany, na którym celowo rozmieszczono talizmany różnych barw.
+
+'Ahh~ To chyba barwy przypisane stronom świata~'  
+'Wygląda na to, że trzeba je odklejać we właściwej kolejności.'
+
+Spróbujemy odkleić talizmany?
+
+**Wybór 1:** Spróbujmy odkleić talizman.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Spróbujmy odkleić talizman.”)*
+
+Na niebieskim talizmanie przy ścianie zachodniej coś wypisano.
+
+Wygląda na to, że wskazują, iż to pierwszy talizman do odklejenia.
+
+Gdy odklejam talizman, ściany zaczynają się trząść.
+
+Który teraz odkleić?
+
+**Wybór 1:** Środek
+
+Ściany przestają się trząść, lecz coś wydaje się nie tak.
+
+I jak na zamówienie z głośników rozbrzmiewa donośny głos prowadzącego.
+
+'Zawodnicy, którzy nie rozwiązali zagadki, powinni zostać ukarani, nieprawdaż?'
+
+Rozległ się stukot o drewno...  
+I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48)
+
+**Wybór 2:** Wschód
+
+Ściany przestają się trząść, lecz coś wydaje się nie tak.
+
+I jak na zamówienie z głośników rozbrzmiewa donośny głos prowadzącego.
+
+'Zawodnicy, którzy nie rozwiązali zagadki, powinni zostać ukarani, nieprawdaż?'
+
+Rozległ się stukot o drewno...  
+I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48)
+
+**Wybór 3:** Południe
+
+Ściany przestają się trząść, lecz coś wydaje się nie tak.
+
+I jak na zamówienie z głośników rozbrzmiewa donośny głos prowadzącego.
+
+'Zawodnicy, którzy nie rozwiązali zagadki, powinni zostać ukarani, nieprawdaż?'
+
+Rozległ się stukot o drewno...  
+I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48)
+
+**Wybór 4:** Północ
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Północ”)*
+
+Odklejam czerwony talizman na północy.
+
+Ściany trzęsą się teraz z większą siłą.
+
+Który odkleić następny?
+
+**Wybór 1:** Środek
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Wschód
+
+Ściany przestają się trząść, lecz coś wydaje się nie tak.
+
+I jak na zamówienie z głośników rozbrzmiewa donośny głos prowadzącego.
+
+'Zawodnicy, którzy nie rozwiązali zagadki, powinni zostać ukarani, nieprawdaż?'
+
+Rozległ się stukot o drewno...  
+I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48)
+
+**Wybór 3:** Południe
+
+Ściany przestają się trząść, lecz coś wydaje się nie tak.
+
+I jak na zamówienie z głośników rozbrzmiewa donośny głos prowadzącego.
+
+'Zawodnicy, którzy nie rozwiązali zagadki, powinni zostać ukarani, nieprawdaż?'
+
+Rozległ się stukot o drewno...  
+I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48)
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Środek”)*
+
+Odklejam żółty talizman na środku.
+
+Ściany trzęsą się teraz z większą siłą.
+
+Który odkleić następny?
+
+**Wybór 1:** Wschód
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Południe
+
+Ściany przestają się trząść, lecz coś wydaje się nie tak.
+
+I jak na zamówienie z głośników rozbrzmiewa donośny głos prowadzącego.
+
+'Zawodnicy, którzy nie rozwiązali zagadki, powinni zostać ukarani, nieprawdaż?'
+
+Rozległ się stukot o drewno...  
+I kilka drzwi się otwiera, a z nich pędem wybiegają drewniane laleki.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48)
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Wschód”)*
+
+Odklejam biały talizman na wschodzie.
+
+Ściany trzęsą się, jakby miały runąć w każdej chwili.
+
+Został już tylko jeden talizman do odklejenia.
+
+**Wybór 1:** Południe
+
+Ściana runie, otwierając nową drogę naprzód.
+
+Wśród gruzów dostrzegam rozsypane, migoczące monety.
+
 **Spotkanie 7 · Walka z Anomalią** (piętro 1, sektor 0) — *Zrujnowane Laboratorium*
 
 - **Fala 1:** Peccatulum Gniewu ×1 (poz. 48); Peccatula Gniewu? ×1 (poz. 48); Peccatulum Przygnębienia ×1 (poz. 48); Peccatula Przygnębienia? ×1 (poz. 48)
+
+**Wydarzenie** (piętro 1, sektor 0) — *Zrujnowane Laboratorium*
+
+'Achum. Wy to pewnie Jia Baoyu... i jego klan, co?'
+
+'Ja, eee... odłączyłem się od mojej frakcji, gdy ściany nagle wyrwały się z ziemi.'
+
+'Część wciąż ze mną jest, ale chyba nie zajdę daleko, jeśli tak zostanie...'
+
+'Pomożecie mi znaleźć resztę mojej frakcji?'
+
+'Hej, jeśli dziś mi pomożecie, to gdy zostanę głową rodziny, przysłonię was.'
+
+'No dawaj, człowieku. Pomóż mi!'
+
+**Wybór 1:** Przekaż Kartę Wstępu. Wybór odblokowany z 'Wytartą Kartą Wstępu'
+
+Ten facet jest dość irytujący...
+
+Ale nie mamy powodu, by z nim walczyć, skoro nie wiemy, ile bitew przed nami. Zresztą nie przejawia wrogości.
+
+Zamiast wszczynać bójkę, przekazuję mu zużytą kartę wstępu.
+
+'My też znaleźliśmy coś podobnego, ale... okazało się to dość bezużyteczne.'
+
+'Mam nadzieję, że ta będzie lepsza. No cóż... Wymienię więc twoją kartę na moją. Wyrzuć ją albo zachowaj — jak chcesz.'
+
+'Ach, jeszcze jedno... Zabrałem ten dziwny Bolus innemu kandydatowi. Wydawał mi się podejrzany, więc... niech zajmiecie się nim wy.'
+
+'No, to wszystko. Hej, następnym razem nie okażę wam litości, więc uważajcie na siebie.'
+
+**Wybór 2:** Wyeliminuj go i zabierz jego monety.
+
+Właśnie gdy zamierzałem wytłumaczyć Grzesznikom, że niekoniecznie musimy walczyć...
+
+...to znaczy, czy koniecznie musimy mu pomagać?
+
+Zamiast tego sugeruję więc Grzesznikom, że pewnie lepiej po prostu go skatować i zabrać jego monety. Większość Grzeszników przytakuje.
+
+'Co-co? Serio? Chcecie ze mną walczyć? Wiecie w ogóle, kim jestem? Jestem znakomitej rodziny Shi—'
+
+Grzesznicy zaczynają go bić, nim rozmowa zdąży się jeszcze bardziej ciągnąć.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Zwinny Najemnik Rodu Shi ×1 (poz. 50); Zwinny Najemnik Rodu Shi ×1 (poz. 50); Zwinny Najemnik Rodu Shi ×1 (poz. 50); Ciężki Najemnik Rodu Shi ×1 (poz. 50)
+
+**Wydarzenie** (piętro 1, sektor 0) — *Zrujnowane Laboratorium*
+
+*Jedna wydaje jałowy jęk,  
+Druga daremnie trawi się w tęsknocie.  
+Jedna jest księżycem odbitym na wodzie,  
+Druga — obrazem kwiatu w lustrze.*
+
+Nad ciałami więźniów rozkwitły kwiaty.  
+Nie widzę żadnego ruchu... wygląda na to, że wszyscy nie żyją.
+
+'Te kwiaty posiadają... wzmacniające właściwości H Corp.'  
+'Najpewniej przyniosą przewagę w nadchodzących bitwach.'
+
+Który kwiat zerwać?
+
+**Wybór 1:** Lotos
+
+Zrywamy kwiat lotosu.  
+Zerwany kwiat zamienia się w mały Bolus,  
+a pozostałe kwiaty rozkwitają w lustrze.
+
+Oby więźniowie zaznali spokoju...  
+Po oddaniu czci zmarłym ruszamy w dalszą drogę.
+
+**Wybór 2:** Czerwona Lilia Pajęcza
+
+Zrywamy czerwoną lilię pajęczą.  
+Zerwany kwiat zamienia się w mały Bolus,  
+a pozostałe kwiaty rozkwitają w lustrze.
+
+Oby więźniowie zaznali spokoju...  
+Po oddaniu czci zmarłym ruszamy w dalszą drogę.
+
+**Wybór 3:** Bezimienne Ziele
+
+Zrywamy bezimienne ziele.  
+Zerwane ziele zamienia się w mały Bolus,  
+a pozostałe kwiaty rozkwitają w lustrze.
+
+Oby więźniowie zaznali spokoju...  
+Po oddaniu czci zmarłym ruszamy w dalszą drogę.
+
+**Wydarzenie** (piętro 1, sektor 0) — *Zrujnowane Laboratorium*
+
+Wchodzimy do nowego pokoju i widzimy przywiązanego więźnia obok Bolusa na stole.  
+Tam stoi kandydat, jakby czekał na czyjeś przybycie.
+
+'Ah, teraz mamy dość osób, by ta specjalna gra się rozpoczęła!'
+
+'Proszę spojrzeć na Bolus leżący na stole! Przyjrzyjcie mu się dobrze!'
+
+'To Bolus, który H Corp. wciąż ma w rozwoju; nie wszedł jeszcze do sprzedaży masowej.'
+
+'Podobno po spożyciu przywraca witalność, ale... sprawdźmy, ile w tym prawdy, dobrze?'
+
+'Czy uważacie, że to rzeczywiście udany nowy produkt, czy... porażka?'
+
+'Czas postawić swoje monety! Zgadnijcie — sukces, czy porażka?'
+
+'Kandydat, który odpowie dobrze, zdobywa wszystkie monety ze stawki!'
+
+**Wybór 1:** To sukces.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** To porażka.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Ciąg dalszy wydarzenia** *(po wyborze „To sukces.”)*
+
+Drugi kandydat stawia na 'porażkę'.
+
+Ile monet stawiamy?
+
+**Wybór 1:** 1 moneta. Wybór odblokowany przy posiadaniu 1 monety lub więcej
+
+*Wynik 1:* Stawiamy monetę, a drugi kandydat także stawia jedną monetę.
+
+'Dobrze, zobaczmy zatem, co się stanie!'
+
+Skazaniec połyka Bolus, lecz wygląda na spokojnego.  
+Gdy mija więcej czasu, kwiat rosnący z więźnia staje się coraz żywszy.
+
+'Cudownie! Wygląda na to, że Bolus okazał się sukcesem!'  
+'Kandydat, który postawił na sukces, zdobywa monety...'  
+'... a kandydat, który postawił na porażkę, musi oddać swoje monety!'
+
+*Wynik 2:* Stawiamy monetę, a drugi kandydat także stawia jedną monetę.
+
+'Dobrze, zobaczmy zatem, co się stanie!'
+
+Więzień połyka Bolus i natychmiast zaczyna krzyczeć z bólu.  
+Po dzikich wybuchach i miotaniu się przez minutę traci przytomność i pada na podłogę.
+
+'Ach, jaka szkoda. To była porażka.'  
+'Kandydat, który postawił na porażkę, zdobywa monety...'  
+'... a kandydat, który postawił na sukces, musi oddać swoje monety!'
+
+**Wybór 2:** 2 monety. Wybór odblokowany przy posiadaniu 2 monet lub więcej
+
+*Wynik 1:* Stawiamy dwie monety, a drugi kandydat także stawia dwie monety.
+
+'Dobrze, zobaczmy zatem, co się stanie!'
+
+Więzień połyka Bolus, lecz wygląda na spokojnego.  
+Gdy mija więcej czasu, kwiat rosnący ze skazańca staje się coraz żywszy.
+
+'Cudownie! Wygląda na to, że Bolus okazał się sukcesem!'  
+'Kandydat, który postawił na sukces, zdobywa monety...'  
+'... a kandydat, który postawił na porażkę, musi oddać swoje monety!'
+
+*Wynik 2:* Stawiamy dwie monety, a drugi kandydat także stawia dwie monety.
+
+'Dobrze, zobaczmy zatem, co się stanie!'
+
+Więzień połyka Bolus i natychmiast zaczyna krzyczeć z bólu.  
+Po dzikich wybuchach i miotaniu się przez minutę traci przytomność i pada na podłogę.
+
+'Ach, jaka szkoda. To była porażka.'  
+'Kandydat, który postawił na porażkę, zdobywa monety...'  
+'... a kandydat, który postawił na sukces, musi oddać swoje monety!'
+
+**Wybór 3:** 3 monety. Wybór odblokowany przy posiadaniu 3 monet lub więcej
+
+*Wynik 1:* Stawiamy trzy monety, a drugi kandydat także stawia trzy monety.
+
+'Dobrze, zobaczmy zatem, co się stanie!'
+
+Skazaniec połyka Bolus, lecz wygląda na spokojnego.  
+Gdy mija więcej czasu, kwiat rosnący ze skazańca staje się coraz żywszy.
+
+'Cudownie! Wygląda na to, że Bolus okazał się sukcesem!'  
+'Kandydat, który postawił na sukces, zdobędzie monety!'  
+'A oto dodatkowa moneta za waszą śmiałość!'  
+'Kandydat, który postawił na porażkę, proszę, oddaj swoje monety!'
+
+*Wynik 2:* Stawiamy trzy monety, a drugi kandydat także stawia trzy monety.
+
+'Dobrze, zobaczmy zatem, co się stanie!'
+
+Więzień połyka Bolus i natychmiast zaczyna krzyczeć z bólu.  
+Po dzikich wybuchach i miotaniu się przez minutę traci przytomność i pada na podłogę.
+
+'Ach, jaka szkoda. To była porażka.'  
+'Kandydat, który postawił na porażkę, zdobędzie monety!'  
+'A oto dodatkowa moneta za waszą śmiałość!'  
+'Kandydat, który postawił na sukces, proszę, oddaj swoje monety!'
+
+**Wybór 4:** Hazard nie jest wart ryzyka. Rezygnujemy.
+
+'Och nie... Czy ten mały hazard był dla was zbyt straszny?'
+
+'Będzie wam niezwykle trudno poruszać się po tej grze z taką tchórzliwą duszą!'
+
+Hazard zawsze niesie ryzyko.  
+Opuszczamy pokój, pozostawiając więźnia i drugiego kandydata.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „To porażka.”)*
+
+Drugi kandydat stawia na 'sukces'.
+
+Ile monet stawiamy?
+
+**Wybór 1:** 1 moneta. Wybór odblokowany przy posiadaniu 1 monety lub więcej
+
+*Wynik 1:* Stawiamy monetę, a drugi kandydat także stawia jedną monetę.
+
+'Dobrze, zobaczmy zatem, co się stanie!'
+
+Więzień połyka Bolus i natychmiast zaczyna krzyczeć z bólu.  
+Po dzikich wybuchach i miotaniu się przez minutę traci przytomność i pada na podłogę.
+
+'Ach, jaka szkoda. To była porażka.'  
+'Kandydat, który postawił na porażkę, zdobywa monety...'  
+'... a kandydat, który postawił na sukces, musi oddać swoje monety!'
+
+*Wynik 2:* Stawiamy monetę, a drugi kandydat także stawia jedną monetę.
+
+'Dobrze, zobaczmy zatem, co się stanie!'
+
+Więzień połyka Bolus, lecz wygląda na spokojnego.  
+Gdy mija więcej czasu, kwiat rosnący ze skazańca staje się coraz żywszy.
+
+'Cudownie! Wygląda na to, że Bolus okazał się sukcesem!'  
+'Kandydat, który postawił na sukces, zdobywa monety...'  
+'... a kandydat, który postawił na porażkę, musi oddać swoje monety!'
+
+**Wybór 2:** 2 monety. Wybór odblokowany przy posiadaniu 2 monet lub więcej
+
+*Wynik 1:* Stawiamy dwie monety, a drugi kandydat także stawia dwie monety.
+
+'Dobrze, zobaczmy zatem, co się stanie!'
+
+Więzień połyka Bolus i natychmiast zaczyna krzyczeć z bólu.  
+Po dzikich wybuchach i miotaniu się przez minutę traci przytomność i pada na podłogę.
+
+'Ach, jaka szkoda. To była porażka.'  
+'Kandydat, który postawił na porażkę, zdobywa monety...'  
+'... a kandydat, który postawił na sukces, musi oddać swoje monety!'
+
+*Wynik 2:* Stawiamy dwie monety, a drugi kandydat także stawia dwie monety.
+
+'Dobrze, zobaczmy zatem, co się stanie!'
+
+Więzień połyka Bolus, lecz wygląda na spokojnego.  
+Gdy mija więcej czasu, kwiat rosnący ze skazańca staje się coraz żywszy.
+
+'Cudownie! Wygląda na to, że Bolus okazał się sukcesem!'  
+'Kandydat, który postawił na sukces, zdobywa monety...'  
+'... a kandydat, który postawił na porażkę, musi oddać swoje monety!'
+
+**Wybór 3:** 3 monety. Wybór odblokowany przy posiadaniu 3 monet lub więcej
+
+*Wynik 1:* Stawiamy trzy monety, a drugi kandydat także stawia trzy monety.
+
+'Dobrze, zobaczmy zatem, co się stanie!'
+
+Więzień połyka Bolus i natychmiast zaczyna krzyczeć z bólu.  
+Po dzikich wybuchach i miotaniu się przez minutę traci przytomność i pada na podłogę.
+
+'Ach, jaka szkoda. To była porażka.'  
+'Kandydat, który postawił na porażkę, zdobędzie monety!'  
+'A oto dodatkowa moneta za waszą śmiałość!'  
+'Kandydat, który postawił na sukces, proszę, oddaj swoje monety!'
+
+*Wynik 2:* Stawiamy trzy monety, a drugi kandydat także stawia trzy monety.
+
+'Dobrze, zobaczmy zatem, co się stanie!'
+
+Skazaniec połyka Bolus, lecz wygląda na spokojnego.  
+Gdy mija więcej czasu, kwiat rosnący ze skazańca staje się coraz żywszy.
+
+'Cudownie! Wygląda na to, że Bolus okazał się sukcesem!'  
+'Kandydat, który postawił na sukces, zdobędzie monety!'  
+'A oto dodatkowa moneta za waszą śmiałość!'  
+'Kandydat, który postawił na porażkę, proszę, oddaj swoje monety!'
+
+**Wybór 4:** Hazard nie jest wart ryzyka. Rezygnujemy.
+
+'Och nie... Czy ten mały hazard był dla was zbyt straszny?'
+
+'Będzie wam niezwykle trudno poruszać się po tej grze z taką tchórzliwą duszą!'
+
+Hazard zawsze niesie ryzyko.  
+Opuszczamy pokój, pozostawiając więźnia i drugiego kandydata.
 
 **Spotkanie 8 · Walka** (piętro 1, sektor 0) — *Komnata Skazańca*
 
@@ -1346,6 +1829,68 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 **Spotkanie 10 · Walka z bossem** (piętro 1, sektor 0) — *Nic Już Nie Zostało*
 
 - **Fala 1:** Wang Qingshan ×1 (poz. 53); Niegodziwy Mnich Obrzędu Śmierci ×2 (poz. 53); Opętany Mnich Obrzędu Śmierci ×2 (poz. 53); Niegodziwy Mnich Obrzędu Śmierci ×1 (poz. 53) (wsparcie); Niegodziwy Mnich Obrzędu Śmierci ×1 (poz. 53) (wsparcie); Opętany Mnich Obrzędu Śmierci ×1 (poz. 53) (wsparcie); Niegodziwy Mnich Obrzędu Śmierci ×1 (poz. 53) (wsparcie); Niegodziwy Mnich Obrzędu Śmierci ×1 (poz. 53) (wsparcie)
+
+**Wydarzenie** (piętro 2, sektor 0) — *Pod Ziemię Grzechu*
+
+*Żadna mądrość ani cnota nie odmieni przeszłości ani przyszłości,  
+a więzi i los czynią z bliskich obcych.*
+
+'Witajcie, kandydaci! Gratulacje, dotarliście do piwnicy!'
+
+'Czy wiedzieliście, że tutaj na dole jest o wiele więcej okazji, by zebrać te monety, których wszyscy pragniecie?'
+
+'Właściwie jest ich tak dużo, że... jedna czeka tuż pod waszymi stopami, w tej dziurze!'
+
+'Kto odważy się zejść w ciemność, by zdobyć monety?!'
+
+Dziura prowadzi w głąb czarnego jak smoła mroku ruin. Nie musimy tam schodzić, by wiedzieć, że to pewnie dość ryzykowna wyprawa.
+
+Potrzebujemy monet, ale... to może być zbyt wielkie ryzyko. A gdybyśmy odnieśli obrażenia albo, co gorsza, zginęli?
+
+Co robimy?
+
+**Wybór 1:** Skaczemy w dół.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Nie skaczemy.
+
+Zbieranie monet jest ważne, lecz nie chcę tak wcześnie w grze ryzykować życiami Grzeszników na darmo. Zmiennych po prostu jest za dużo.  
+Postanawiamy iść dalej, nie schodząc do dziury.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Skaczemy w dół.”)*
+
+Żeby być drugim, nie wolno nam zmarnować ani jednej monety.  
+Wygląda to niebezpiecznie, ale... trzeba zaryzykować.
+
+*Wybór:* Kto zdoła zejść i wrócić cało?
+
+*Sukces:* Grzesznik wyprzedza inne rody i zaczyna szybko schodzić w dół.
+
+'O, zmagacze wystartowali!'  
+'Sprawdźmy, któremu z nich uda się zdobyć monety!'
+
+Z ciemności dobiegają gwarne odgłosy.  
+Potem coś dużego się wali; słychać już tylko krzyki zawodników.
+
+Czy... coś tam poszło nie tak?  
+Zaledwie poczynam się martwić, Grzesznik wychodzi z dziury samotnie.  
+Pozostali kandydaci nie dali rady.  
+Bierzemy monety, które Grzesznik zdołał podnieść w dziurze, i ruszamy dalej.
+
+*Porażka:* Grzesznik wyprzedza inne rody i zaczyna szybko schodzić w dół.
+
+'O, zmagacze wystartowali!'  
+'Sprawdźmy, któremu z nich uda się zdobyć monety!'
+
+Z ciemności dobiegają gwarne odgłosy.  
+Potem coś dużego się wali; słychać już tylko krzyki zawodników.
+
+Czy... coś tam poszło nie tak?  
+Zaledwie poczynam się martwić, z dziury wychodzi samotny kandydat.  
+Grzesznik nie wrócił...  
+Musimy znaleźć jego szczątki i przekręcić zegar...  
+... Pospiesznie schodzimy więc w dół, by odnaleźć ciało Grzesznika.
 
 **Spotkanie 11 · Walka z Anomalią** (piętro 2, sektor 0) — *Pod Ziemię Grzechu*
 
@@ -1366,6 +1911,162 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 **Spotkanie 15 · Walka z Anomalią** (piętro 2, sektor 0) — *Zeszlifowana Góra Serca*
 
 - **Fala 1:** Peccatulum Obżarstwa ×1 (poz. 50); Peccatula Obżarstwa? ×1 (poz. 50); Peccatulum Pychy ×1 (poz. 50); Peccatula Pychy? ×1 (poz. 50)
+
+**Wydarzenie** (piętro 2, sektor 0) — *Zeszlifowana Góra Serca*
+
+Wchodzimy do pokoju i widzimy przykutego do ściany skazańca z Hongyuan.  
+Przed nim leży mnóstwo karzącej broni, jak bicz czy pałki.
+
+'Człowiek siedzący przed wami to więzień H Corp. To skazaniec, który popełnił ciężką zbrodnię.'  
+'Ukarzcie skazańca, kandydaci, a nagrodzimy was monetami!'
+
+Co robimy?
+
+**Wybór 1:** Karamy skazańca.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Nie będziemy go karać. Odmawiamy gry według ich zasad.
+
+Więzień już teraz zdaje się tonąć w wielkim bólu — skutek uboczny jakiegoś eksperymentu.  
+Owszem, podobno jest jednym z Grzeszników, ale... nie sądzę, byśmy mieli i powód, i prawo go karać...  
+Po krótkiej naradzie z Grzesznikami postanawiam położyć kres jego cierpieniu.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Wbita Porażka ×1 (poz. 50); Rozkwitająca Porażka ×1 (poz. 50); Spleciona Porażka ×1 (poz. 50)
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Karamy skazańca.”)*
+
+Musimy zgromadzić tyle monet, ile się da, bez względu na cenę.  
+Przykro mi z powodu więźnia, ale...  
+... proszę Grzeszników, by i tak go ukarali.
+
+*Wybór:* Któremu Grzesznikowi powierzyć wymierzenie kary?
+
+*Sukces:* Grzesznik zamachuje się bronią z całej siły.  
+Niektórzy Grzesznicy zatykają uszy, by nie słyszeć jęków więźnia.
+
+'Cudownie!'  
+'To dopiero nazywam karą! Proszę o dodatkową monetę!'
+
+Podnosimy monetę, ale...  
+Grzesznik wcale nie wygląda na zadowolonego.
+
+'Nawet gdy ów człowiek zawinił, to... tym nie jest sprawiedliwość.'  
+'... Też tak. Czuję się paskudnie.
+
+*Dalej: ciąg dalszy poniżej.*
+
+*Porażka:* Grzesznik macha bronią, lecz wprost nie potrafi włożyć w nią siły.  
+Grzesznik odkłada broń, nie chcąc dalej karać Grzesznika. W nagrodę dostajemy drobny garść monet.
+
+Przyjęliśmy ją, ale...  
+Grzesznik wcale nie wygląda na zadowolonego.
+
+'Nawet gdy ów człowiek zawinił, to... tym nie jest sprawiedliwość.'  
+'... Też tak. Czuję się paskudnie.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Ciąg dalszy wydarzenia** *(po sukcesie)*
+
+'Oho, ale tu się nie kończy!'  
+'Ten więzień popełnił baaardzo poważne zbrodnie! Zasłużył na więcej kary, na dużo więcej!'  
+'Gotowi?'
+
+*Wybór:* Któremu Grzesznikowi powierzyć wymierzenie kary?
+
+*Sukces:* Grzesznik zamachuje się bronią z całej siły.  
+Niektórzy Grzesznicy zatykają uszy, by nie słyszeć jęków więźnia.
+
+'Cudownie!'  
+'To dopiero nazywam karą! Proszę o dodatkową monetę!'
+
+Podnosimy monetę, ale...  
+Grzesznik wcale nie wygląda na zadowolonego.
+
+'Przestań... przestań, błagam. Nie chcę dłużej przebywać w tym pokoju ani chwili.'  
+'Ta żołdra, co patrzą na nas z góry... jakbym się z nimi zetknął na drodze, zmłócę ich na śmierć.'
+
+Grzesznik osuwa się na ziemię. Już się nie rusza.  
+... Ruszajmy w inną izbę.
+
+*Porażka:* Grzesznik macha bronią, lecz wprost nie potrafi włożyć w nią siły.  
+Grzesznik odkłada broń, nie chcąc dalej karać Grzesznika. W nagrodę dostajemy drobny garść monet.
+
+Podnosimy monetę, ale...  
+Grzesznik wcale nie wygląda na zadowolonego.
+
+'Przestań... przestań, błagam. Nie chcę dłużej przebywać w tym pokoju ani chwili.'  
+'Ta żołdra, co patrzą na nas z góry... jakbym się z nimi zetknął na drodze, zmłócę ich na śmierć.'
+
+Więzień osuwa się na ziemię. Już się nie rusza.  
+... Ruszajmy w inną izbę.
+
+**Wydarzenie** (piętro 2, sektor 0) — *Z Zatopionej Nadziei*
+
+Wchodzimy do nowego pokoju ze zbiorem słoików w jego centrum.  
+Chyba to słoiki, których Xue Pan nie zdążył użyć?
+
+Zauważam, że jeden ze słoików jest uchylony.  
+Słychać z niego jakiś dźwięk...
+
+Może ktoś jest w nim uwięziony, lecz...  
+...nie wiem, czy dobrym pomysłem jest grzebać przy tych rzeczach.
+
+Co robimy?
+
+**Wybór 1:** Zaglądamy do słoika.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Rozbijamy słoik.
+
+Otwieranie i przeglądanie tych podejrzanych słoików to niepotrzebne ryzyko.  
+Pozostawienie ich tutaj zagrozi nie tylko nam, lecz... także każdemu, kto się z nimi zetknie.
+
+Po chwili namysłu postanawiamy rozbić wszystkie słoiki w tym pokoju.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Potwór z Dzbana z Talizmanem ×1 (poz. 53); Przybity Potwór z Dzbana ×1 (poz. 53); Spętany Potwór z Dzbana ×1 (poz. 53); Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem ×1 (poz. 53)
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Zaglądamy do słoika.”)*
+
+Ostrożnie podchodzimy, by przyjrzeć się wnętrzu naczynia...  
+Przez otwór sączy się silna, złowroga energia.  
+Im bliżej podchodzimy, tym głośniejszy staje się dziwaczny trzask wpełzający z głębi naczynia.
+
+*Wybór:* Kto zajrzy do naczynia?
+
+*Sukces:* Grzesznik zagląda do naczynia.
+
+'…!'  
+'…….'  
+'…?'
+
+Grzesznik zaczyna paprocić niezrozumiałe dźwięki.  
+Chyba dobrze, że w naczyniu nie ma nikogo uwięzionego, ale...  
+... cokolwiek to jest, patrzenie na to zbyt długo jest wyraźnie niebezpieczne.
+
+Z pewnym wysiłkiem zdołamy oderwać Grzesznika od naczynia.  
+W dłoni Grzesznika jakimś cudem znalazł się stary, podarty zwój.  
+Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
+
+*Porażka:* Grzesznik zagląda do naczynia.
+
+'!?#*$!'  
+'…*!&@^?!'  
+'@%#&…'
+
+Grzesznik zaczyna paprocić niezrozumiałe dźwięki.  
+Chyba dobrze, że w naczyniu nie ma nikogo uwięzionego, ale...  
+... cokolwiek to jest, patrzenie na to zbyt długo jest wyraźnie niebezpieczne.
+
+Z niemałym trudem zdołamy powstrzymać Grzesznika przed wpełzaniem do naczynia.  
+W dłoni Grzesznika jakimś cudem znalazł się stary, podarty zwój.  
+Może przyda się w nadchodzących bitwach, więc postanawiam go zabrać.
 
 **Spotkanie 16 · Walka** (piętro 2, sektor 0) — *Z Zatopionej Nadziei*
 
@@ -1391,13 +2092,284 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 - **Fala 1:** Peccatula Lenistwa?? ×1 (poz. 51); Peccatula Lenistwa?? ×1 (poz. 51)
 
+**Wydarzenie** (piętro 2, sektor 0) — *Gromowy Krzyk*
+
+*Ura jest cyklem odwetowym o nieskończonym ciężarze,  
+każde spotkanie i ponowne zjednanie niezmiennym losem;  
+toteż karma poprzedniego życia mierzy pobyt w świecie przed ostatnim lotem.*
+
+*Bogactwo u schyłku życia to fortuna najrzadsza;  
+którzy to pojęli, opuszczają dom dla świątyń,  
+a którzy się jej skusili, czas swój trawią na próżno.*
+
+*Ptaszki najedzone ziarnem fruną z powrotem do lasu;  
+pole białego śniegu pozostaje czyste, ani śladu stopy nie zmaże jego nieskazitelności.*
+
+'Widzę kandydata, który przed chwilą stracił kupę monet!'  
+'Ktoś z publiczności chce dać wam szansę na odwrot!'  
+'No cóż... Wygląda na to, że trzeba wysłać wam drewniane laleczki, by odzyskać stracone monety!'
+
+**Wybór 1:** Podejmujemy walkę.
+
+Musimy odzyskać stracone monety. Podejmijmy walkę z drewnianymi laleczkami.  
+Grzesznicy i ja jesteśmy zgodni.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Obandażowany Drewniany Manekin ×1 (poz. 53); Obandażowany Drewniany Manekin ×1 (poz. 53); Kolczasty Drewniany Manekin ×1 (poz. 53); Kolczasty Drewniany Manekin ×1 (poz. 53); Obandażowany Drewniany Manekin ×1 (poz. 53) (wsparcie); Obandażowany Drewniany Manekin ×1 (poz. 53) (wsparcie); Kolczasty Drewniany Manekin ×1 (poz. 53) (wsparcie); Kolczasty Drewniany Manekin ×1 (poz. 53) (wsparcie)
+
+**Wybór 2:** Nie podejmujemy walki.
+
+W tym momencie odpoczynek jest nam ważniejszy niż monety.
+
 **Spotkanie 22 · Walka** (piętro 2, sektor 0) — *Gromowy Krzyk*
 
 - **Fala 1:** Niegodziwy Mnich Obrzędu Śmierci ×1 (poz. 53); Niegodziwy Mnich Obrzędu Śmierci ×1 (poz. 53); Niegodziwy Mnich Obrzędu Śmierci ×1 (poz. 53); Opętany Mnich Obrzędu Śmierci ×1 (poz. 53); Opętany Mnich Obrzędu Śmierci ×1 (poz. 53)
 
+**Wydarzenie** (piętro 2, sektor 0) — *Płonące Pragnienie*
+
+*Strumienie czerwienią się od opadłych płatków,  
+a niewypowiedziany smutek staje się ogromnym, niezliczonym systemem korzeni;  
+toteż nierozwiązana uraza winą obarcza jedynie wiosenny wietrzyk.*
+
+W pokoju stoją dwa wielkie słoiki, a nad nimi wiszą dwie tajemnicze przyrządy.  
+Ledwie zbliżamy się do słoików, z głośników rozbrzmiewa donośny głos prowadzącego.
+
+'Kolejna okazja, by zdobyć monety!'  
+'Warunki są proste: pozostajcie w słoikach tak długo, jak zdołacie.'  
+'Jeśli wyślecie członka rodu, którego trudno speszyć, monety same wpadną wam w ręce! Łatwe, prawda?'
+
+**Wybór 1:** Wybieramy Grzesznika.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Wybieramy Grzesznika.”)*
+
+*Wybór:* Kto najlepiej znosi trwogę?
+
+*Sukces:* Grzesznik i członkowie rodów innych kandydatów wpełzają do naczyń.  
+Urządzenie się uruchamia, a z niego do naczyń sypią się wszelakie pełzające robactwo.  
+Grzesznik mimo grozy zdołał wytrwać w środku...  
+... lecz pozostali wyskakują z naczyń z krzykiem.
+
+'Cieszę się, że nasza droga widownia dobrze się bawiła.'  
+'No cóż... szkoda, lecz monety trafią tylko do odważnych, którzy wytrwali w naczyniu!'
+
+Monety spadają przy głośniku.  
+Niebawem i Grzesznik wydostaje się z naczynia z miną, której nie sposób opisać w kategoriach pozytywnych.
+
+*Porażka:* Grzesznik i członkowie rodów innych kandydatów wpełzają do naczyń.  
+Urządzenie się uruchamia, a z niego do naczyń sypią się wszelakie pełzające robactwo.  
+Grzesznik wywala się z naczynia, nie znosząc wrażenia pełzających owadów.
+
+'Cieszę się, że nasza droga widownia dobrze się bawiła.'  
+'No cóż... szkoda, lecz monety trafią tylko do odważnych, którzy wytrwali w naczyniu!'
+
+Monety spadają przy głośniku, lecz podnosi je inny kandydat.
+
+**Wydarzenie** (piętro 2, sektor 0) — *Płonące Pragnienie*
+
+*Wiosenny sen rozprasza się jak chmury na wietrze,  
+a opadłe płatki odpływają na strumieniu;  
+toteż każdemu synowi i córce zadajemy pytanie:  
+czemu szukać i błądzić za tak daremnym cierpieniem?*
+
+W tym pokoju stoi inny kandydat.  
+W momencie, gdy przekraczamy próg, drzwi zatraskują się za nami, a z głośników znów rozbrzmiewa donośny głos prowadzącego.
+
+'Pokonajcie przeciwnego kandydata, a czekać będzie na was szansa odnalezienia nowej drogi z *jeszcze lepszymi* okazjami!'
+
+'Lecz... nie chcemy, by ta walka była nudnawa, prawda? Dodajmy zmiennych.'
+
+Z ciężkim stukotem z podłoża zaczyna sączyć się podejrzany dym. Grzesznicy, którzy go natchnęli, zaczynają głośno kaszleć.  
+...To nie może skończyć się dobrze.
+
+**Wybór 1:** Podejmujemy walkę.
+
+Pokonajmy wrogów szybko, nim Grzesznicy poniosą zbyt ciężkie straty.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Zwinny Najemnik Rodu Shi ×1 (poz. 55); Zwinny Najemnik Rodu Shi ×1 (poz. 55); Doświadczony Najemnik Rodu Shi ×1 (poz. 55); Ciężki Najemnik Rodu Shi ×1 (poz. 55); Ciężki Najemnik Rodu Shi ×1 (poz. 55); Ciężki Najemnik Rodu Shi ×1 (poz. 55) (wsparcie); Doświadczony Najemnik Rodu Shi ×1 (poz. 55) (wsparcie); Doświadczony Najemnik Rodu Shi ×1 (poz. 55) (wsparcie); Ciężki Najemnik Rodu Shi ×1 (poz. 55) (wsparcie); Ciężki Najemnik Rodu Shi ×1 (poz. 55) (wsparcie)
+
+**Wybór 2:** Użyj Karty Wstępu, by otworzyć drzwi i wyjść. Wybór odblokowany z 'Czerwoną Kartą Wstępu'
+
+To nie jest dobry moment na walkę z innym kandydatem.
+
+Gdy głowimy się, czy istnieje jakieś wyjście, dostrzegamy zamek z czytnikiem kart.  
+Hej, może możemy użyć karty wstępu, którą dał nam kandydat spotkany wcześniej.  
+Na wszelki wypadek przykładam kartę do czytnika.
+
+*Wejście zatwierdzone.*
+
+Drzwi otwierają się z piknięciem.  
+Gdy tylko drzwi się otwierają, wymykamy się z pokoju razem z Grzesznikami...  
+... i oddalamy, nim drugi kandydat nas spostrzeże.
+
+**Wydarzenie** (piętro 2, sektor 0) — *Płonące Pragnienie*
+
+'Cóż, jakimkolwiek sposobem dotarliście do tego pokoju... należą się gratulacje!'  
+'Jako nagroda za odnalezienie tej tajnej komnaty... proszę zabrać pomocny artefakt! Tylko jeden, jasne.`  
+`Co więcej... niektóre artefakty mogą być niedostępne dla tych, którzy nie mają dość monet!'  
+'Proszę wybierać rozważnie. To bezcenne artefakty wielkich rodów.'
+
+Który wybieramy?
+
+**Wybór 1:** Artefakt rodziny Shi
+
+*Wynik 1:* Otwieram skrzynię skrajnie po lewej.  
+W środku topór — ten sam, którym posługują się ludzie rodziny Shi.
+
+O ile pamiętam, ten topór zdołuje się naładować i wywołać potężne fale...  
+Przyda się Grzesznikom.
+
+Bierzemy artefakt i opuszczamy pokój.
+
+*Wynik 2:* Otwieram skrzynię skrajnie po lewej.  
+W środku topór — ten sam, którym posługują się ludzie rodziny Shi.
+
+O ile pamiętam, ten topór zdołuje się naładować i wywołać potężne fale...  
+Przyda się Grzesznikom.
+
+Bierzemy artefakt i opuszczamy pokój.
+
+**Wybór 2:** Artefakt rodziny Wang Wybór odblokowany przy posiadaniu 10 lub więcej monet
+
+*Wynik 1:* Otwieram drugą skrzynię od lewej.  
+W środku talizman — ten sam, którym posługują się ludzie rodziny Wang.
+
+Każdy z tych talizmanów zdaje się mieć specjalną moc... będą z pewnością poręczne.  
+Przyda się Grzesznikom.
+
+Bierzemy artefakt i opuszczamy pokój.
+
+*Wynik 2:* Otwieram drugą skrzynię od lewej.  
+W środku talizman — ten sam, którym posługują się ludzie rodziny Wang.
+
+Każdy z tych talizmanów zdaje się mieć specjalną moc... będą z pewnością poręczne.  
+Przyda się Grzesznikom.
+
+Bierzemy artefakt i opuszczamy pokój.
+
+**Wybór 3:** Artefakt rodziny Xue Wybór odblokowany przy posiadaniu 20 lub więcej monet
+
+*Wynik 1:* Otwieram drugą skrzynię od prawej.  
+W środku podao — ta sama broń, którą posługują się włóczęgowskie wojowniki rodziny Xue.
+
+Olkbrzymi miecz, lecz... wymachiwali nim, jakby ważył tyle co piórko.  
+Przyda się Grzesznikom.
+
+Bierzemy artefakt i opuszczamy pokój.
+
+*Wynik 2:* Otwieram drugą skrzynię od prawej.  
+W środku podao — ta sama broń, którą posługują się włóczęgowskie wojowniki rodziny Xue.
+
+Olkbrzymi miecz, lecz... wymachiwali nim, jakby ważył tyle co piórko.  
+Przyda się Grzesznikom.
+
+Bierzemy artefakt i opuszczamy pokój.
+
+**Wybór 4:** Artefakt rodziny Jia Wybór odblokowany przy posiadaniu 25 lub więcej monet
+
+*Wynik 1:* Otwieram skrzynię skrajnie po prawej.  
+W środku Bolus pięknej barwy od rodziny Jia.
+
+Skoro to jedna z Singularities H Corp., powinien mieć imponujące właściwości.  
+Przyda się Grzesznikom.
+
+Bierzemy artefakt i opuszczamy pokój.
+
+*Wynik 2:* Otwieram skrzynię skrajnie po prawej.  
+W środku Bolus pięknej barwy od rodziny Jia.
+
+Skoro to jedna z Singularities H Corp., powinien mieć imponujące właściwości.  
+Przyda się Grzesznikom.
+
+Bierzemy artefakt i opuszczamy pokój.
+
 **Spotkanie 23 · Walka z Anomalią** (piętro 2, sektor 0) — *Zastałe i Zgniłe*
 
 - **Fala 1:** Peccatula Lenistwa? ×1 (poz. 52); Peccatula Lenistwa? ×1 (poz. 52); Peccatulum Lenistwa ×1 (poz. 52); Peccatulum Lenistwa ×1 (poz. 52); Peccatulum Lenistwa ×1 (poz. 52)
+
+**Wydarzenie** (piętro 2, sektor 0) — *Zastałe i Zgniłe*
+
+*Radość i śmiech to jedynie złudy.  
+Smutek i żałoba to także jedynie złudy.  
+Chciwość, tęsknota i żądza to tylko przejawy pustki.*
+
+W wąskim korytarzu natykamy się na klan innego kandydata.
+
+'Śmiało, możecie się zmierzyć, lecz... za zgodą obu kandydatów...'  
+'Myślę, że potrafimy obrócić tę bitwę w ciekawszą grę.'  
+'Decyzja należy jednak do was obojga!'
+
+**Wybór 1:** Walczymy.
+
+Nie trzeba hazardzić, skoro i tak najpewniej mamy przewagę.  
+Postanawiamy walczyć, jak zawsze.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Skryty Napastnik z Podao ×1 (poz. 54); Skryty Napastnik z Podao ×1 (poz. 54); Zwinny Napastnik z Podao ×1 (poz. 54); Wielki Napastnik z Podao ×1 (poz. 54); Wielki Napastnik z Podao ×1 (poz. 54)
+
+**Wybór 2:** Stawiamy zakład. Wybór odblokowany przy posiadaniu 5 lub więcej monet
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Stawiamy zakład. Wybór odblokowany przy posiadaniu 5 lub więcej monet”)*
+
+'Ach, obaj kandydaci życzą sobie 'zakładu'? No to *zakład*!'
+
+'Bardzo dobrze! Połóżcie pięć monet przed sobą, a potem...'
+
+'... wystawcie jednego z rodu, by wyłożył, czemu to jego 'kandydat' najbardziej zasługuje na godność Hierarchy Rodu!'
+
+'Obalajcie argumenty przeciwnika, a umacniajcie własne — a nasza droga widownia rozstrzygnie, kto wygra.'
+
+'No to działać! Wystawcie najbardziej elokwentnych i przekonujących przedstawicieli!'
+
+*Wybór:* Który z nas jest najlepszym dyskutantem?
+
+*Sukces:* Grzesznik miażdży argumenty przeciwnika z łatwością.
+
+Przedstawiciel przeciwnego kandydata osuwa się na kolana, wyraźnie skruszony porażką.
+
+'Gratulacje dla zwycięzcy!'
+
+Grzesznik zbiera wszystkie monety z ziemi.
+
+*Porażka:* Przedstawiciel przeciwnego rodu miażdży argumenty Grzesznika z łatwością...
+
+Tryumfując, podchodzi zabrać monety, które rozłożyliśmy na ziemi, podczas gdy Grzesznik wciąż stoi, przygnębiony.
+
+... Co robimy?
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Ciąg dalszy wydarzenia** *(po porażce)*
+
+Czy my *musimy* oddawać nasze monety?  
+Dlaczego by po prostu ich nie skatować i nie zabrać naszych monet z powrotem?  
+A właściwie... hej, nic nie stoi na przeszkodzie, by skatować ich i zabrać także *ich* monety!
+
+Pytanie brzmi... czy powinniśmy?
+
+**Wybór 1:** Walczymy.
+
+'Kolejny dzień, kolejna znakomita demonstracja wybornie rozeznanej decyzji, Wykonawczy Kierowniku!'  
+'Szeleste... Kierowniku Esquire... gdzież dopuszczasz się takiej nikczemności...?'
+
+Grzesznicy komentują moją decyzję, po czym ruszają na przeciwnego kandydata.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Skryty Napastnik z Podao ×1 (poz. 54); Skryty Napastnik z Podao ×1 (poz. 54); Zwinny Napastnik z Podao ×1 (poz. 54); Wielki Napastnik z Podao ×1 (poz. 54); Wielki Napastnik z Podao ×1 (poz. 54)
+
+**Wybór 2:** Wycofujemy się.
+
+Wygrali tę grę uczciwie i zgodnie z zasadami. Przyjmijmy porażkę z godnością i ruszajmy dalej.
+
+Zostawiamy monety i oddalamy się, choć niezbyt chętnie.
 
 **Spotkanie 24 · Walka** (piętro 2, sektor 0) — *Ten, Który Wstąpi ku Niebiosom*
 
@@ -1734,7 +2706,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 #### Wbita Porażka
 
-*Wystąpienia: ×11 (poz. 48, 50) · też jako wsparcie.*
+*Wystąpienia: ×12 (poz. 48, 50) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                                     |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1784,7 +2756,7 @@ po pierwszym przejściu w Przełamanie efekt ten znika, a na Początku tury od n
 
 #### Spleciona Porażka
 
-*Wystąpienia: ×10 (poz. 48, 50) · też jako wsparcie.*
+*Wystąpienia: ×11 (poz. 48, 50) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                             |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2102,7 +3074,7 @@ nie uruchamia się w Przełamaniu
 
 #### Rozkwitająca Porażka
 
-*Wystąpienia: ×9 (poz. 50) · też jako wsparcie.*
+*Wystąpienia: ×10 (poz. 50) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                                |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -2522,7 +3494,7 @@ wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (m
 
 #### Potwór z Dzbana z Talizmanem
 
-*Wystąpienia: ×2 (poz. 51).*
+*Wystąpienia: ×3 (poz. 51, 53).*
 
 | Parametr          | Wartość                                                                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2567,7 +3539,7 @@ jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
 #### Przybity Potwór z Dzbana
 
-*Wystąpienia: ×1 (poz. 51).*
+*Wystąpienia: ×2 (poz. 51, 53).*
 
 | Parametr          | Wartość                                                                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2613,7 +3585,7 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarc
 
 #### Spętany Potwór z Dzbana
 
-*Wystąpienia: ×1 (poz. 51).*
+*Wystąpienia: ×2 (poz. 51, 53).*
 
 | Parametr          | Wartość                                                                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2976,7 +3948,7 @@ jeżeli jednostka zabije się sama, nakłada 3 [Spadek Poziomu Obrony] wszystkim
 
 #### Skryty Napastnik z Podao
 
-*Wystąpienia: ×2 (poz. 52, 54).*
+*Wystąpienia: ×4 (poz. 52, 54).*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -3028,7 +4000,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 #### Zwinny Napastnik z Podao
 
-*Wystąpienia: ×2 (poz. 52, 54).*
+*Wystąpienia: ×3 (poz. 52, 54).*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -3080,7 +4052,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 #### Wielki Napastnik z Podao
 
-*Wystąpienia: ×5 (poz. 52, 54).*
+*Wystąpienia: ×7 (poz. 52, 54).*
 
 | Parametr          | Wartość                                                               |
 | ----------------- | --------------------------------------------------------------------- |
@@ -3384,7 +4356,7 @@ wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (m
 
 #### Zwinny Najemnik Rodu Shi
 
-*Wystąpienia: ×4 (poz. 55) · też jako wsparcie.*
+*Wystąpienia: ×9 (poz. 50, 55) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -3434,7 +4406,7 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 
 #### Doświadczony Najemnik Rodu Shi
 
-*Wystąpienia: ×2 (poz. 55) · też jako wsparcie.*
+*Wystąpienia: ×5 (poz. 55) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -3484,7 +4456,7 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 
 #### Ciężki Najemnik Rodu Shi
 
-*Wystąpienia: ×4 (poz. 55) · też jako wsparcie.*
+*Wystąpienia: ×10 (poz. 50, 55) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                               |
 | ----------------- | --------------------------------------------------------------------- |
@@ -4014,6 +4986,144 @@ przy trafieniu, gdy uruchamia się Deathrite celu, przywraca 3 SP za każdy uruc
 na Początku tury zyskuje do 500 Tarczy
 - HP jednostki nie spada poniżej 1
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+
+#### Obandażowany Drewniany Manekin
+
+*Wystąpienia: ×6 (poz. 48, 53) · też jako wsparcie.*
+
+| Parametr          | Wartość                                                                            |
+| ----------------- | ---------------------------------------------------------------------------------- |
+| Poziom            | 50                                                                                 |
+| HP                | 56 (+1,93 za poziom)                                                               |
+| Szybkość          | 1–4                                                                                |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                           |
+| Progi przełamania | 40% / 0%                                                                           |
+| Odporności        | Obuch ×0,8; Obżar. ×1,25; Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* jednostka
+
+##### Umiejętność: Punktowe Uderzenie
+
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
+
+##### Umiejętność: Okrężne Punktowe Kopnięcie
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Obuch |          3 |         +4 |      2 |    1 |
+
+##### Umiejętność: Okrężne Kopnięcie
+
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          3 |         +4 |      3 |    1 |
+
+##### Umiejętność: Kontra
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | obrona: kontra |          2 |         +4 |      1 |    1 |
+
+**Pasywki:**
+
+- **Ulepszalny Manekin Treningowy** — Koniec tury: jeżeli ta jednostka nie trafiła Umiejętnością, zyskuje [Wzrost Mocy Starcia] w następnej turze równy liczbie tur bez trafienia
+przy trafieniu wroga Umiejętnością powyższa liczba się resetuje
+- **Pamiętaj o Podstawach** — Koniec tury: jeżeli ta jednostka otrzymała trafienia od 4 lub więcej Umiejętności ataku, nakłada 1 [Wzrost Obrażeń] w następnej turze wszystkim wrogom, którzy ją zaatakowali, za każdą turę otrzymywania trafień
+jeżeli otrzymała trafienia od 3 lub mniej Umiejętności ataku, powyższa liczba się resetuje
+
+#### Kolczasty Drewniany Manekin
+
+*Wystąpienia: ×5 (poz. 48, 53) · też jako wsparcie.*
+
+| Parametr          | Wartość                                                                            |
+| ----------------- | ---------------------------------------------------------------------------------- |
+| Poziom            | 50                                                                                 |
+| HP                | 56 (+1,93 za poziom)                                                               |
+| Szybkość          | 1–4                                                                                |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                           |
+| Progi przełamania | 50% / 0%                                                                           |
+| Odporności        | Obuch ×0,8; Obżar. ×1,25; Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* jednostka
+
+##### Umiejętność: Cios w Środek
+
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
+
+##### Umiejętność: Półokrężne Punktowe Kopnięcie
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Obuch |          3 |         +4 |      2 |    1 |
+
+##### Umiejętność: Półokrężne Kopnięcie
+
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Obuch |          3 |         +4 |      3 |    1 |
+
+##### Umiejętność: Kontra
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | obrona: kontra |          2 |         +4 |      1 |    1 |
+
+**Pasywki:**
+
+- **Ulepszalny Manekin Treningowy** — Koniec tury: jeżeli ta jednostka nie trafiła Umiejętnością, zyskuje [Wzrost Mocy Starcia] w następnej turze równy liczbie tur bez trafienia
+przy trafieniu wroga Umiejętnością powyższa liczba się resetuje
+- **Pamiętaj o Podstawach** — Koniec tury: jeżeli ta jednostka otrzymała trafienia od 4 lub więcej Umiejętności ataku, nakłada 1 [Wzrost Obrażeń] w następnej turze wszystkim wrogom, którzy ją zaatakowali, za każdą turę otrzymywania trafień
+jeżeli otrzymała trafienia od 3 lub mniej Umiejętności ataku, powyższa liczba się resetuje
+
+#### Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem
+
+*Wystąpienia: ×1 (poz. 53).*
+
+| Parametr          | Wartość                                                                                                                                                              |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 50                                                                                                                                                                   |
+| HP                | 73 (+2,52 za poziom)                                                                                                                                                 |
+| Szybkość          | 3–5                                                                                                                                                                  |
+| Sloty akcji       | start: 2/2/2/2 · maks. 3                                                                                                                                             |
+| Progi przełamania | 60% / 0%                                                                                                                                                             |
+| Odporności        | Cięcie ×0,8; Obuch ×0,8; Gniew ×0,5 (Nieskut.); Żądza ×0,5 (Nieskut.); Obżar. ×1,3; Przygnębienie ×1,25; Zazdrość ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* jednostka
+
+##### Umiejętność: Drapanie Ran
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          4 |         +7 |      2 |    1 |
+
+##### Umiejętność: Dzieranie Mięsa
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Cięcie |          4 |         +4 |      1 |    1 |
+
+##### Umiejętność: Miętołenie w Samotności
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Cięcie |          4 |         +3 |      4 |    1 |
+
+##### Umiejętność: Kontra
+
+| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: kontra |          3 |         +2 |      1 |    1 |
+
+**Pasywki:**
+
+- **Chybiona Klątwa** — gdy ta jednostka przechodzi w Przełamanie, eliminuje Siłę [Rozdarcie] i Licznik [Rozdarcie] ostatnio przez nią trafionego celu
+- **Dzban Przeklętego Ducha** — przy trafieniu, jeżeli (Siła [Rozdarcie] celu + Licznik [Rozdarcie] celu) wynosi 5 lub więcej, nakłada 1 [Spadek Poziomu Obrony] (do 5 razy na turę)
+- **Klątwa Nawiedzająca Dzban** — Koniec tury: nakłada [Trucizna] wszystkim wrogom równy liczbie tur od dołączenia tej jednostki do walki (maks. 5)
+jeżeli jednostka zabije się sama, nakłada (liczba tur x 5) [Trucizna] wszystkim wrogom w następnej turze (maks. 25) oraz 2 Licznika [Rozdarcie]
 
 ## Pula Canto VIII · część 2 (`a1c8p2`) — jednostki bez przypisanego etapu
 

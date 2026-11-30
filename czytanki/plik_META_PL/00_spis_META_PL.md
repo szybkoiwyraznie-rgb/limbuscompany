@@ -19,11 +19,11 @@ Dla każdego etapu: fale przeciwników i pełne karty jednostek (statystyki, opi
 | Plik                                                | Część                                                            | Etapy | Karty jednostek |
 | --------------------------------------------------- | ---------------------------------------------------------------- | ----: | --------------: |
 | `01_prolog_PL.md`                                   | Prolog                                                           |     4 |              13 |
-| `02_canto_i_PL.md`                                  | Canto I: Nieprzynależny                                          |    11 |              58 |
-| `03_canto_ii_PL.md`                                 | Canto II: Niekochająca                                           |    20 |              69 |
-| `04_canto_iii_PL.md`                                | Canto III: Unikający                                             |    24 |             103 |
+| `02_canto_i_PL.md`                                  | Canto I: Nieprzynależny                                          |    10 |              57 |
+| `03_canto_ii_PL.md`                                 | Canto II: Niekochająca                                           |    19 |              67 |
+| `04_canto_iii_PL.md`                                | Canto III: Unikający                                             |    22 |              99 |
 | `05_intervallo_i_hells_chicken_PL.md`               | Intervallo I: Hell’s Chicken                                     |    12 |              53 |
-| `06_canto_iv_PL.md`                                 | Canto IV: Niezmienny                                             |    46 |             155 |
+| `06_canto_iv_PL.md`                                 | Canto IV: Niezmienny                                             |    45 |             155 |
 | `07_intervallo_ii_morze_PL.md`                      | Intervallo II: M.O.R.Z.E.                                        |     8 |              27 |
 | `08_canto_v_PL.md`                                  | Canto V: Uznana za zło                                           |    24 |             131 |
 | `09_intervallo_iii_miracle_in_district_20_PL.md`    | Intervallo III: Cud w Dystrykcie 20                              |    10 |              37 |
@@ -33,11 +33,11 @@ Dla każdego etapu: fale przeciwników i pełne karty jednostek (statystyki, opi
 | `13_intervallo_iv_timekilling_time_PL.md`           | Intervallo IV: Czas zabijania czasu                              |    17 |              53 |
 | `14_intervallo_iv_murder_on_the_warp_express_PL.md` | Intervallo IV: Morderstwo w Warp Expressie                       |    18 |             101 |
 | `15_walpurgis_4th_night_PL.md`                      | 4. Noc Walpurgii                                                 |     4 |              18 |
-| `16_canto_vii_PL.md`                                | Canto VII: Przebudzona                                           |    26 |             140 |
+| `16_canto_vii_PL.md`                                | Canto VII: Przebudzona                                           |    25 |             140 |
 | `17_walpurgis_5th_night_PL.md`                      | 5. Noc Walpurgii                                                 |     4 |              15 |
-| `18_intervallo_v_lcb_regular_check_up_PL.md`        | Intervallo V: Okresowe badania LCB                               |    20 |              94 |
+| `18_intervallo_v_lcb_regular_check_up_PL.md`        | Intervallo V: Okresowe badania LCB                               |    20 |              96 |
 | `19_intervallo_v_nocturnal_sweeping_PL.md`          | Intervallo V: Nocne zamiatanie                                   |     7 |              19 |
-| `20_canto_viii_PL.md`                               | Canto VIII: Skazany na patrzenie                                 |    20 |             104 |
+| `20_canto_viii_PL.md`                               | Canto VIII: Skazany na patrzenie                                 |    20 |             107 |
 | `21_walpurgis_6th_night_PL.md`                      | 6. Noc Walpurgii                                                 |     4 |              12 |
 | `22_intervallo_vi_spring_cultivation_PL.md`         | Intervallo VI: Wiosenne szlify                                   |     6 |              15 |
 | `23_8_5_ex_pilgrimage_of_compassion_PL.md`          | 8.5-EX: Pielgrzymka dobrej woli                                  |    22 |              88 |

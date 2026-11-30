@@ -5321,9 +5321,9 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 ### Etap 5-39 · W Kruczą Czerń
 
-**Loch — walki**
+**Loch — walki i wydarzenia**
 
-*Walki lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden; pozostałe mogą być też wydarzeniami). Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
 
 **Spotkanie 1 · Walka** (piętro 1, sektor 1) — *Długa Rzeka*
 
@@ -5353,13 +5353,254 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 - **Fala 1:** Pobladły Stwór - Pirat ×3 (poz. 37); Pobladły Stwór - Hak ×1 (poz. 37); Blada Spleciona Syrena ×1 (poz. 37)
 
+**Wydarzenie · Sprawdzenie łodzi** (piętro 2, sektor 1) — *Queequeg 2*
+
+Nie minęło wiele, odkąd statek ruszył...
+
+"Uwaga!"
+
+...Zaczęliśmy słyszeć, jak coś trzęsie pod kadłubem.
+
+"Co to takiego...?"
+
+"Zaprawdę, pod naszą burtą może drapać się jakiś wróg!
+
+"... No, wróży to nic dobrego. Lepiej sprawdzić."
+
+Co robimy?
+
+**Wybór 1:** Sprawdzamy dno statku.
+
+*Dalej: Sprawdzić dno łodzi (ciąg dalszy poniżej).*
+
+**Wybór 2:** Nie wiemy, co się stanie, jeśli zaczniemy. Zostajemy na miejscach.
+
+*Wynik 1:* "Mamy to zignorować? Co to w ogóle jest..."
+
+Zirytowany Grzesznik zaczynał coś wykrzyczeć... lecz w połowie słowa się zatrzymał. Chyba uznał to za stracony wysiłek.
+
+"...Drapanie coraz się nasila."
+
+Uczciwie mówiąc, to nie jest zwykły statek... więc może on po prostu od czasu do czasu wydaje takie dźwięki.
+
+"...Wygląda na to, że zamilkło."
+
+"Czasem bezczynność rzeczywiście bywa rozwiązaniem."
+
+Po chwili dźwięki drapania ucichły, jakby nigdy nie istniały.
+
+...Chyba to nie statek był ich źródłem. Mieliśmy szczęście.
+
+*Wynik 2:* "Mamy to zignorować? Co to w ogóle jest..."
+
+Zirytowany Grzesznik zaczynał coś wykrzyczeć... lecz w połowie słowa się zatrzymał. Chyba uznał to za stracony wysiłek.
+
+"...Drapanie coraz się nasila."
+
+Uczciwie mówiąc, to nie jest zwykły statek... więc może on po prostu od czasu do czasu wydaje takie dźwięki.
+
+A jeśli... nie...
+
+"Zaraz, to mi przypomina. Te statki pirackie..."
+
+"Chyba po to były te gwoździe wbite w dno."
+
+Drapanie wciąż się nasila, aż przesuwa się w stronę burty. Wkrótce jego źródło wychodzi na jaw.
+
+...Syreny.
+
+"Zaraza, jednak trzeba było sprawdzić."
+
+Nie miałem na to żadnej odpowiedzi.
+
+Trzeba było walczyć.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Pobladły Stwór - Tarcza ×1 (poz. 38); Pobladły Stwór - Pałka ×1 (poz. 38); Pobladły Stwór - Tarcza ×1 (poz. 38); Pobladły Stwór - Pałka ×1 (poz. 38); Blada Biała Syrena ×1 (poz. 38)
+
+**Sprawdzić dno łodzi — ciąg dalszy** *(po wyborze „Sprawdzamy dno statku.”)*
+
+„Jasne, że trzeba."  
+Skoro tylko postanowiliśmy sprawdzić dno łodzi, od rufy odbiło się potężne wstrząśnięcie.  
+„Syreny! Coś wspina się od spodu…"  
+„Jeśli ktoś wyjdzie i zrzuci je, zanim wejdą na pokład, zminimalizujemy straty."  
+Ledwie to padło, dwóch Grzeszników zerwało się z miejsc i podeszło do mnie.  
+„Ja pójdę, Kierowniku!"  
+„Nie. Ja lepiej nadam się do tego."  
+Dwóch Grzeszników zaczęło przekomarzać się, kto rozwiąże sprawę skuteczniej.
+
+*Wybór:* …Nie wiadomo, co się tam wydarzy, więc lepiej, żeby poszedł Grzesznik, który boi się mniej.
+
+*Sukces:* Grzesznik z trudem odbił Syrenę próbującą wspiąć się z wód.
+
+*Sukces:* Grzesznik w sekundzie po mojej decyzji rzucił się pędem i roztrzaskał głowę Syrenie, która dopiero co przekradała się na łódź.  
+„Nie można marnować czasu na takie syreny."  
+Za mówiącym Grzesznikiem odpadło coś o znajomym kształcie.  
+„……."  
+To odznaka pracownika LCCB… taka sama, jaką miał Pilot.  
+…Ciężko mi na sercu, ale trzeba iść dalej.
+
+*Porażka:* Grzesznik zamarł, gdy jego spojrzenie spotkało się ze spojrzeniem Syreny wspinającej się z wody.  
+„……."  
+A może zachwiało nim coś innego niż oczy.  
+„Czemu stoisz?!"  
+„Za chwilę wlecą stadami!"  
+…Najpierw trzeba rozprawić się z tymi, które już się wdrapały.  
+Powód dowiemy się później.
+
+*Walka po porażce:*
+
+- **Fala 1:** Pobladły Stwór - Tarcza ×1 (poz. 38); Pobladły Stwór - Pałka ×1 (poz. 38); Pobladły Stwór - Tarcza ×1 (poz. 38); Pobladły Stwór - Pałka ×1 (poz. 38); Blada Biała Syrena ×1 (poz. 38)
+
 **Spotkanie 8 · Walka** (piętro 2, sektor 1) — *Queequeg 3*
 
 - **Fala 1:** Pobladły Stwór - Pirat ×1 (poz. 37); Pobladły Stwór - Hak ×1 (poz. 37); Pobladły Stwór - Tarcza ×2 (poz. 37); Pobladły Stwór - Pałka ×1 (poz. 37)
 
+**Wydarzenie · W prawo czy w lewo** (piętro 2, sektor 1) — *Queequeg 4*
+
+Weszliśmy chyba w ciasny kanał.  
+„…Kierowniku."  
+Pod powierzchnią widać Syreny.  
+Syreny przyklejone do ścian także wpatrują się w nas.  
+„Trudno tu. Sterować. Pilnować. Kierunku. Naraz. Trudno."  
+Chyba ktoś będzie musiał wybrać drogę i pomóc w nawigacji.
+
+*Wybór:* Który Grzesznik będzie odpowiedni?
+
+*Sukces:* „W lewo!"  
+„…Trójdroże? O, wolne na godzinie drugiej!"  
+Dzięki jasnym wskazówkom Grzesznika sprawnie płynęliśmy kanałem.  
+„…Coś te ataki nie mają końca."  
+Ale Syreny wciąż się wspinają, a końca kanału nie widać.
+
+*Sukces:* „W lewo!"  
+„…Trójdroże? O, wolne na godzinie drugiej!"  
+Dzięki jasnym wskazówkom Grzesznika sprawnie płynęliśmy kanałem.  
+„…Dawno, nieprawdaż? Takiego czegoś."  
+„Bywało. Starbuck przy sterze. Ty i ja, krzyczący do Starbucka…"  
+„Tak…"  
+„…Coś te ataki nie mają końca."  
+Ale Syreny wciąż się wspinają, a końca kanału nie widać.
+
+*Dalej: W prawo czy w lewo (ciąg dalszy poniżej).*
+
+*Porażka:* „W pra— nie, w lewo! Chyba lewa jest wolna…"  
+„…Są trzy drogi. E… to znaczy…"  
+Grzesznik, jak się zdaje, słabo orientował się w trasie i nie zdążył przekazać kierunku…"  
+„Czat, do walki…!"  
+Wynik był oczywisty.
+
+*Walka po porażce:*
+
+- **Fala 1:** Blada Biała Syrena ×3 (poz. 38); Blada Spleciona Syrena ×2 (poz. 38); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Spleciona Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Spleciona Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie)
+
+**W prawo czy w lewo — ciąg dalszy** *(po sukcesie)*
+
+„Jeszcze. Wyjście. Daleko."
+
+*Wybór:* Chyba ktoś będzie musiał dalej trzymać kierunek. Tym razem też w ten sam sposób?
+
+*Sukces:* „Tutaj prosto!"  
+„…Teraz! Ster ostro w prawo!"  
+Dzięki jasnym wskazówkom Grzesznika sprawnie płynęliśmy kanałem.  
+„…Coś te ataki nie mają końca."  
+Ale Syreny wciąż się wspinają, a końca kanału nie widać.
+
+*Sukces:* „Tutaj prosto!"  
+„…Teraz! Ster ostro w prawo!"  
+Dzięki jasnym wskazówkom Grzesznika sprawnie płynęliśmy kanałem.  
+„…Dawno, nieprawdaż? Takiego czegoś."  
+„Bywało. Starbuck przy sterze. Ty i ja, krzyczący do Starbucka…"  
+„Tak…"  
+„…Coś te ataki nie mają końca."  
+Ale Syreny wciąż się wspinają, a końca kanału nie widać.
+
+*Dalej: W prawo czy w lewo (ciąg dalszy poniżej).*
+
+*Porażka:* „…Czy idzie się tędy tylko prosto?"  
+„A-acz! Chyba właśnie mijałem inną drogę i przegapiłem…"  
+Grzesznik, jak się zdaje, kiepsko orientował się w trasie i nie zdołał szybko przekazać kierunku…  
+„Czat, do walki…!"  
+Wynik był oczywisty.
+
+*Walka po porażce:*
+
+- **Fala 1:** Blada Biała Syrena ×3 (poz. 38); Blada Spleciona Syrena ×2 (poz. 38); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Spleciona Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Spleciona Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie)
+
+**W prawo czy w lewo — ciąg dalszy** *(po sukcesie)*
+
+„Finał. Zaraz. Wyjdziemy. Do następnej przestrzeni."  
+Wydaje się, że wyjście jest naprawdę blisko.
+
+*Wybór:* Do samego końca trzeba będzie dobrze wskazywać kierunek.
+
+*Sukces:* „Robi się szerzej… O! Wodospad! Trzymać przy powierzchni!"  
+„Uff… o! Znowu skały! Trzymać lewą… i ostro w prawo!"  
+Dzięki pewnym wskazówkom Grzesznik prześlizgnęliśmy się obok wszystkich nacierających Syren i wydostaliśmy się z kanału.
+
+*Sukces:* „Robi się szerzej… O! Wodospad! Trzymać przy powierzchni!"  
+„Uff… o! Znowu skały! Trzymać lewą… i ostro w prawo!"  
+Dzięki pewnym wskazówkom Grzesznik prześlizgnęliśmy się obok wszystkich nacierających Syren i wydostaliśmy się z kanału.  
+„…Dawno, nieprawdaż? Takiego czegoś."  
+„Bywało. Starbuck przy sterze. Ty i ja, krzyczący do Starbucka…"  
+„Tak…"  
+Po łodzi wsiąkła krew i olej Syren, których przebyliśmy po drodze.  
+„Przydadzą się. Te. Do beczki."  
+Gdy przelewałem do beczki olej rozlewający się po pokładzie, łódź sama dryfowała do następnej przestrzeni.
+
+*Porażka:* „…? A! Wodospad…?! T-to znaczy…"  
+„Hę, heee… n-nie widzę dobrze przed sobą…"  
+Grzesznik chyba robił, co mógł, ale chyba z wyczerpania nie potrafił podawać skutecznych wskazówek.  
+„Ugh… już prawie widać koniec…!"  
+Czyż do samego końca nie pozostaje nam nic innego, jak przygotować się do walki.
+
+*Walka po porażce:*
+
+- **Fala 1:** Blada Biała Syrena ×3 (poz. 38); Blada Spleciona Syrena ×2 (poz. 38); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Spleciona Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Spleciona Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie)
+
 **Spotkanie 9 · Walka z bossem** (piętro 2, sektor 1) — *Prawy Przedsionek*
 
 - **Fala 1:** Krocząca Perła ×1 (poz. 39); Zielony Śluz ×1 (poz. 39) (wsparcie)
+
+**Wydarzenie · W stronę Tętnicy** (piętro 2, sektor 1) — *Prawy Przedsionek 3*
+
+Po pokonaniu Anomalii płynęliśmy przez chwilę bez przeszkód, gdy…  
+„Ściana…"  
+…przed nami stanęła ściana o potężnej grubości.  
+„Za ścianą. Tętnica. Jest."  
+„Otwiera. Zamyka. Okno. Krótkie. Jeśli Syrena chwyci. Przetnie. Na dwoje."  
+Gdy tylko skończyła mówić, ściana nagle otworzyła się z potężnym wstrząsem.  
+„Zrzucać. Syreny. Jeśli zwolnimy. Połowa."  
+Jakby wyczuły drgania, Syreny, które dotąd czekały cicho, rzuciły się na naszą łódź.
+
+*Wybór:* Którego Grzesznika wystawić na czoło, by zrzucać Syreny?
+
+*Sukces:* Grzesznik wysuwa się na czoło i strzasa Syreny z łodzi.  
+„Wystarczy, tyle."  
+„Dobrze, że przeszliśmy cało…"  
+„Uff, ta ściana drga. Zaraz się zatrzaśnie…"  
+Zanim zdążono dokończyć, ledwie rufa naszej łodzi minęła ścianę, ta z hukiem się zatrzaskała.  
+…Płyńmy dalej w stronę Tętnicy.
+
+*Sukces:* Grzesznik wysuwa się na czoło i strzasa Syreny z łodzi.  
+„Wystarczy, tyle."  
+„Dobrze, że przeszliśmy cało…"  
+„Nie można tracić czujności. Skupcie się."  
+„Uff, ta ściana drga. Zaraz się zatrzaśnie…"  
+Zanim zdążono dokończyć, ledwie rufa naszej łodzi minęła ścianę, ta z hukiem się zatrzaskała.  
+…Płyńmy dalej w stronę Tętnicy.
+
+*Porażka:* Grzesznik wysuwa się na czoło i strzasa Syreny z łodzi.  
+Ale…  
+„Chyba jest ich więcej, niż myśleliśmy…?"  
+„Hej! Pomóż mu!"  
+„Agh, m-moment…!"  
+Grzesznicy, czując powagę sytuacji, rzucili się na Syreny, splątawszy się wzajemnie.  
+Dzięki temu zdołaliśmy jakoś przegonić Syreny i wydostać się, zanim szczelina się zamknie, ale…  
+„Haa…"  
+Wszyscy są wyczerpani, a niektórzy chyba odnieśli niespodziewane rany.  
+…Nie zostaje nic innego, niż płynąć dalej do Tętnicy.
 
 **Spotkanie 10 · Walka z Anomalią** (piętro 2, sektor 1) — *Prawa Komora*
 
@@ -5373,9 +5614,123 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 - **Fala 1:** Prorok Skóry ×1 (poz. 39); Świeca ×4 (poz. 39)
 
+**Wydarzenie · Tętnica** (piętro 2, sektor 1) — *Echo Bicia Serca*
+
+To na pewno tętnica, o której mówiła Ahab. Gdy to przecniemy... droga do centrum serca stanie otworem.
+
+**Wybór 1:** Przecinamy tętnicę.
+
+*Dalej: Tętnica Moby Dicka (ciąg dalszy poniżej).*
+
+**Tętnica Moby Dicka — ciąg dalszy** *(po wyborze „Przecinamy tętnicę.”)*
+
+„Grubsza, niż myślałem…"  
+I zgodnie z tym słowem — nie przypomina miękkiej i cienkiej Tętnicy, którą można sobie wyobrazić.  
+Jedno cięcie będzie trudne, a jeśli stracimy tu zbyt wiele czasu, ciężko będzie zdążyć na umówioną zbiórkę.
+
+*Wybór:* Czy jest… ktoś, kto zetnie ją jednym ruchem?
+
+*Sukces:* Grzesznik wyrównał oddech i skupił się…  
+„Ooo!"  
+i jednym cięciem rozciął Tętnicę na dobre.  
+„Wylewa się przerażającą siłą."  
+Zaledwie zdążyłem pomyśleć, że krew bucha strumieniem, gdy ciasno zatkana droga powoli zaczęła się otwierać.  
+…Płyńmy do Serca.
+
+*Porażka:* Grzesznik uderzył w Tętnicę z całej siły, ale…  
+„Tylko rysa…"  
+Tętnica nawet nie drgnęła.  
+„A czasu coraz mniej…"  
+Skonsternowany Grzesznik zaczął uderzać w Tętnicę raz za raz, tak gwałtownie, że mogło się to wydawać przesadą.  
+…Na szczęście zdołaliśmy przeciąć Tętnicę szybciej, niż myślałem, ale Grzesznik wygląda na porządnie zmęczonego.  
+„Wylewa się przerażającą siłą."  
+Zaledwie zdążyłem pomyśleć, że krew bucha strumieniem, gdy ciasno zatkana droga powoli zaczęła się otwierać.  
+…Płyńmy do Serca.
+
 **Spotkanie 13 · Walka z Anomalią** (piętro 2, sektor 1) — *Echo Bicia Serca 2*
 
 - **Fala 1:** Peccatulum Lenistwa ×2 (poz. 39); Peccatulum Przygnębienia ×1 (poz. 39); Peccatulum Pychy ×2 (poz. 39)
+
+**Wydarzenie · Skrzynie z zaopatrzeniem** (piętro 2, sektor 1) — *Echo Bicia Serca 3*
+
+"To... drewniana skrzynia?"
+
+Grzesznicy wypatrzyli chaotycznie porzuconą stertę skrzyń.
+
+"Po wyglądzie można wywnioskować, że służyć miały za skrzynie zaopatrzeniowe."
+
+Na niektórych widnieje logo Twinhook Pirates, na innych logo Before Team.
+
+Wieloryb musiał połknąć i te skrzynie.
+
+"Rozsądnie będzie zabrać kilka jako nasze zapasy!"
+
+Właśnie. Nie wiemy, co się wydarzy, gdy dotrzemy do serca.
+
+Zabrać kilka, na wszelki wypadek?
+
+**Wybór 1:** Przeszukujemy skrzynie z zaopatrzeniem.
+
+*Dalej: Skrzynia z Zaopatrzeniem 1 (ciąg dalszy poniżej).*
+
+**Wybór 2:** Odpuszczamy.
+
+Mieszanie w podejrzanych rzeczach typu ten nigdy nie kończyło się dobrze.
+
+Opuściliśmy pokój, zostawiając wszystko jak było.
+
+**Skrzynia z Zaopatrzeniem 1 — ciąg dalszy** *(po wyborze „Przeszukujemy skrzynie z zaopatrzeniem.”)*
+
+Stanęliśmy przed skrzynią z godłem Piratów z Podwójnym Haczykiem.  
+„Wygląda na zabezpieczoną zamkiem."  
+„Zardzewiała… rozłożenie jej wygląda na kłopot."  
+„W takich chwilach najlepiej po prostu ją rozbić!"  
+…Ale sama skrzynia wygląda kruchawo — gdy źle dozujemy siłę, możemy rozbić także zawartość.
+
+*Wybór:* Kto z Grzeszników potrafi dobrze opanować siłę uderzenia?
+
+*Sukces:* Grzesznik obejrzał skrzynię z każdej strony, po czym jednym powściągniętym uderzeniem rozbił tylko jej wieko.  
+W środku znalazł się zardzewiały haczyk, brudno opleciony białą błoną i krwią — chyba służył do łapania i zabijania Syren.  
+Nie wiem, do czego może się to przydać… ale nie zaszkodzi zabrać.  
+Obejrzymy też pozostałe skrzynie.
+
+*Dalej: Skrzynia z Zaopatrzeniem 2 (ciąg dalszy poniżej).*
+
+*Porażka:* „Ojej…"  
+Czy to dlatego, że siła poszła za daleko, czy że nawet nie próbował dozować…  
+Skrzynia roztrzaskała się okrutnie, a to, co w niej leżało, zniekształciło się nie do poznania.  
+Nie zostaje nic innego, niż obejrzeć inne skrzynie…
+
+**Skrzynia z Zaopatrzeniem 2 — ciąg dalszy** *(po sukcesie)*
+
+Ta skrzynia ma na sobie godło LCCB.  
+Nie wygląda na coś, co da się po prostu rozbić.  
+„Wygląda na wyrafinowany elektroniczny zamek."  
+„Nie wygląda, żeby dało się go otworzyć ot tak…"  
+„Chyba coś mi świta…"  
+A tak przy okazji — Grzesznik, który używał Tożsamości LCCB, może mieć jakiś trop.
+
+*Wybór:* Który Grzesznik nada się najbardziej?
+
+*Sukces:* „Chyba tak to szło…"  
+Grzesznik odblokował zamek i otworzył skrzynię.  
+„Wygląda na magazynek."  
+I rzeczywiście — w środku leżał magazynek pełen amunicji.  
+Zatrzymanie go na pewno się gdzieś przyda.  
+Nie ma już skrzyń wartych oględzin, więc ruszyliśmy do następnej przestrzeni.
+
+*Sukces:* Grzesznik odblokował zamek i otworzył skrzynię.  
+„Wygląda na magazynek."  
+I rzeczywiście — w środku leżał magazynek pełen amunicji.  
+Zatrzymanie go na pewno się gdzieś przyda.  
+Nie ma już skrzyń wartych oględzin, więc ruszyliśmy do następnej przestrzeni.
+
+*Porażka:* Grzesznik pokręcił się przy zamku, ale ten nie zareagował.  
+„Hm…"  
+Po kilku próbach skrzynia całkiem się zablokowała.  
+„Cóż, bywa."  
+Szkoda, ale nie wygląda na skrzynię, którą da się rozbić. Trzeba ją porzucić.  
+Nie ma już skrzyń wartych oględzin, więc ruszyliśmy do następnej przestrzeni.
 
 **Spotkanie 14 · Walka z bossem** (piętro 3, sektor 1) — *Miejsce Zbiórki przed Sercem*
 
@@ -5391,7 +5746,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 #### Blada Biała Syrena
 
-*Wystąpienia: ×5 (poz. 36, 38).*
+*Wystąpienia: ×12 (poz. 36, 38) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                 |
 | ----------------- | ------------------------------------------------------------------------------------------------------- |
@@ -5471,7 +5826,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 #### Pobladły Stwór - Tarcza
 
-*Wystąpienia: ×6 (poz. 36, 37, 38).*
+*Wystąpienia: ×8 (poz. 36, 37, 38).*
 
 | Parametr          | Wartość                                                                           |
 | ----------------- | --------------------------------------------------------------------------------- |
@@ -5522,7 +5877,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 #### Pobladły Stwór - Pałka
 
-*Wystąpienia: ×4 (poz. 36, 37, 38).*
+*Wystąpienia: ×6 (poz. 36, 37, 38).*
 
 | Parametr          | Wartość                                                                           |
 | ----------------- | --------------------------------------------------------------------------------- |
@@ -5567,7 +5922,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 #### Blada Spleciona Syrena
 
-*Wystąpienia: ×4 (poz. 36, 37, 38).*
+*Wystąpienia: ×8 (poz. 36, 37, 38) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                              |
 | ----------------- | ---------------------------------------------------------------------------------------------------- |

@@ -1804,9 +1804,45 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Rozdz. 3.5 — Loch Hell’s Chicken
 
-**Rozdz. 3.5 — Loch Hell’s Chicken — walki**
+**Rozdz. 3.5 — Loch Hell’s Chicken — walki i wydarzenia**
 
-*Walki lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden; pozostałe mogą być też wydarzeniami). Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
+
+**Wydarzenie · Odnowienie Lochu Hell's Chicken — wybór punktu startowego** (sektor 1) — *Za chrupiącym zapachem*
+
+Stoimy na wejściu do Lochu Umysłu.
+
+W pustej przestrzeni znajdujemy samotny automat.
+
+Skąd on ma prąd...?
+
+A poza tym, czemu to dziwne poczucie déjà vu...?
+
+Stojąc przed automatem, widzimy rzędy przycisków.
+
+**Wybór 1:** Przyciskamy jeden z przycisków w górnym rzędzie.
+
+Z automatem, z trzaskiem, wypada podarunek E.G.O.
+
+Na wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.
+
+Wciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.
+
+**Wybór 2:** Przyciskamy jeden z przycisków w środkowym rzędzie.
+
+Z automatem, z trzaskiem, wypada podarunek E.G.O.
+
+Na wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.
+
+Wciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.
+
+**Wybór 3:** Przyciskamy jeden z przycisków w dolnym rzędzie.
+
+Z automatem, z trzaskiem, wypada podarunek E.G.O.
+
+Na wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.
+
+Wciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 3) — *Za chrupiącym zapachem*
 
@@ -1820,9 +1856,122 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Fala 1:** Przytłoczony Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 25); Oszołomiony Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 25)
 
+**Wydarzenie · Spór o Kurczaka** (sektor 3) — *Za chrupiącym zapachem*
+
+Dostrzegamy tych, którzy zagradzają drogę.  
+Siedzą przy stole, wrzeszcząc na siebie.  
+"Spójrz na ten soczysty kawałek! Gęsty sok ściekający po włóknach wybornego mięsa... To jest to, czym jest kurczak!"  
+"Nie. Ten kawałek ma czysty smak, bez ani grama tłuszczu brudzącego język. To jest ten prawdziwy."  
+Obie osoby odwracają się naraz ku tobie.  
+"Ty tam! Powiedz nam, który jest lepszy!"
+
+**Wybór 1:** Kurczak to kurczak.
+
+"To jest... prawda."  
+"Niezaprzeczalny argument."  
+Opuscili wskazujące dłonie i uspokoili się.  
+"Głupio było o to walczyć, co."  
+"Prawda... Jedną prawdą jest to, że kurczak zawsze ma rację."  
+Po gorącym uścisku dłoni oboje wręczyli wam kubeł kurczaka.  
+"Mądry smakosz taki jak ty zasługuje na oba kawałki. Prosimy, weź to, nalegamy."
+
+**Wybór 2:** To muszą być udko-udka, soczyste i gęste.
+
+"No proszę! Udko jest lepsze!"  
+"Nie znasz się na dobrym smaku."  
+Trzymający pierś kurczaka westchnął z niedowierzaniem.  
+"Ey! Oto nagroda. Zasługujesz na własne udko."  
+Zadowolony, ten z udkiem wręczył ci inne z kubełka.  
+"Liczę na ciebie, że utrzymasz tę nogę w górze!"  
+Nie wiedząc, co to za zlecenie, opuściłeś stół z udkiem.
+
+**Wybór 3:** To pierś, rzecz jasna — nieskalana i krystaliczna.
+
+"Nie ma mowy! Zrezygnujesz z tej uczty soczystości...?"  
+"To nie sok, to tłuszcz. Pierś jest zdrowa, lekka, przychodzi w obfitych porcjach i łatwo się ją je — to oczywisty, rozsądny wybór."  
+Trzymający kawałek piersi kurczaka przyjemnie skwitował.  
+"Proszę, nagroda dla ciebie. Weź tę pierś."  
+Z kubełka wyjęto niemały kawałek.  
+"Powodzenia z przyrostami. Trzymam kciuki za zdrowie."  
+Nie wiedząc, co masz przyrastać, opuściłeś stół z piersią kurczaka.
+
 **Spotkanie 4 · Walka** (sektor 4) — *Za chrupiącym zapachem*
 
 - **Fala 1:** Skonfundowany Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 25); Przytłoczony Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 25); Oszołomiony Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 25); Oślepiony Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 25)
+
+**Wydarzenie · Tango Kurzej Namiętności** (sektor 5) — *Za chrupiącym zapachem*
+
+Jaśniejący reflektor oświetla część gwarliwego rejonu.  
+Wygląda na to, że kurczaki uczestniczą w... balu.  
+"To tango."  
+Wpatrując się w ich ruchy — czy to taniec, czy zapas — dostrzegasz, jak z jednego z nich wycieka sos.  
+Sam chyba się o tym nie dowiaduje...
+
+**Wybór 1:** Powiedzmy mu prawdę.
+
+"Baczcie!!!!! Z twego ciała wycieka sos!!!!!!"  
+"Nie krzycz tak głośno, głupku..."  
+Powiadomiony o wycieku kurczak prędko przemaszerował skrzydłami po swoim grzbiecie — raczej po tym, co uchodzi za jego grzbiet.  
+Niestety, węzeł na jego szwach poluzował się.  
+"Kieegh, kiiierg…"  
+Czy chodzi o to, że sam nie zdoła? Zbliżając się ze smugą kapającego sosu, trzymał w dłoniach — raczej skrzydłach — nić i igłę.  
+Chce, byśmy zaszyły jego grzbiet?
+
+*Dalej: Tango Kurzej Namiętności (ciąg dalszy poniżej).*
+
+**Wybór 2:** Nie widzieliśmy nic.
+
+"Nie powiedzieć mu?"  
+"Yeah, lecz~ Wygląda całkiem szczęśliwie teraz, nie? Co tam szkodzi posiedzieć i popatrzeć jeszcze chwilę, co?"  
+"Co będzie, gdy straci cały sos?"  
+"Może stanie po prostu słabo doprawionym kurczakiem."  
+Z czasem wyciek ustał.  
+"Kiehg!"  
+Chyba zauważył, że stał się lżejszy? Nagle zaprezentował skomplikowany ruch techniczny.  
+"Zdumiewające."  
+Kurczaki wokół przerwały swoje tańce i zapatrzyły się na jego występ. Wkrótce podszedł do wykonawcy, wydając głosy przypominające wiwaty.  
+Wyszły z reflektora, podrzucając tego wybitnego w górę i w dół w celebracji.  
+To, co zostało... to tylko rozlany sos.
+
+**Wybór 3:** Zauważalnie dajemy wskazówki.
+
+"Mm-mmm~ Ale czuję coś pysznego! Ciekawe, skąd ten zapach się ta~czy?!"  
+"... Widocznie głupotą byłoby oczekiwać bardziej wiarygodnej gry aktorskiej."  
+Głos Grzesznika sprawił, że kurczaki natychmiast przerwały swój żarliwy taniec.  
+Obmacykując sobie nawzajem grzbiety, wkrótce znalazły epicentrum wycieku.  
+"Kieh, kierg."  
+"Giiegh."  
+Bez paniki przyniosły nić i igłę, by zaszyć jego grzbiet — raczej to, co uchodzi za grzbiet.  
+Ich biegłość była nieskalana.  
+Gdy szycie się skończyło, zniknęły w mroku.  
+To, co zostało, to tylko nić i igła, których użyły.
+
+**Tango Kurzej Namiętności — ciąg dalszy** *(po wyborze „Powiedzmy mu prawdę.”)*
+
+Kura z akcesoriami do szycia błaga wypukłymi oczami.  
+Ktoś musi to zrobić. Tych oczu nie da się zignorować.
+
+*Wybór:* Czyje dłonie nadają się do tego zadania?
+
+*Sukces:* Grzesznik niepewnie ruszył naprzód.  
+"Mmh…"  
+Wziąwszy nitkę i igłę, Grzesznik usiadł za kurą.  
+Nieporadnymi, lecz ostrożnymi rękami zaczął zaszywać szew klasyczną metodą.  
+"Kieph."  
+Na szczęście chyba nie czuła bólu igły.  
+Gdy szycie dobiegło końca, wskoczyła Grzesznikowi na kolana, jakby dziękowała.  
+"Kieeh!"  
+Grzesznik był konsternowany, lecz zadowolony.
+
+*Porażka:* Grzesznik ruszył z dumą.  
+"No to proszę…"  
+Wziąwszy nitkę i igłę, Grzesznik usiadł za kurą.  
+Lecz mimo początkowej pewności szwy robiły się coraz krzywe.  
+"Kieerh!"  
+Zanim Grzesznik zdążył skończyć, kura odepchnęła Grzesznika.  
+"…Czemu od razu sama tego nie zrobiłaś?"  
+Wydarła przybory i sama się zaszyła, po czym zniknęła gdzieś w kącie.  
+Grzesznik został w konsternacji.
 
 **Spotkanie 5 · Walka z Anomalią** (sektor 6; ścieżka 1 z 3) — *Za chrupiącym zapachem*
 
@@ -2290,9 +2439,45 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Rozdz. 3.5 — Loch Hell’s Chicken (Trudny)
 
-**Rozdz. 3.5 — Loch Hell’s Chicken (Trudny) — walki**
+**Rozdz. 3.5 — Loch Hell’s Chicken (Trudny) — walki i wydarzenia**
 
-*Walki lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden; pozostałe mogą być też wydarzeniami). Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
+
+**Wydarzenie · Odnowienie Lochu Hell's Chicken — wybór punktu startowego** (sektor 1) — *Za chrupiącym zapachem*
+
+Stoimy na wejściu do Lochu Umysłu.
+
+W pustej przestrzeni znajdujemy samotny automat.
+
+Skąd on ma prąd...?
+
+A poza tym, czemu to dziwne poczucie déjà vu...?
+
+Stojąc przed automatem, widzimy rzędy przycisków.
+
+**Wybór 1:** Przyciskamy jeden z przycisków w górnym rzędzie.
+
+Z automatem, z trzaskiem, wypada podarunek E.G.O.
+
+Na wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.
+
+Wciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.
+
+**Wybór 2:** Przyciskamy jeden z przycisków w środkowym rzędzie.
+
+Z automatem, z trzaskiem, wypada podarunek E.G.O.
+
+Na wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.
+
+Wciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.
+
+**Wybór 3:** Przyciskamy jeden z przycisków w dolnym rzędzie.
+
+Z automatem, z trzaskiem, wypada podarunek E.G.O.
+
+Na wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.
+
+Wciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 3) — *Za chrupiącym zapachem*
 
@@ -2306,9 +2491,122 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Fala 1:** Przytłoczony Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 25); Oszołomiony Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 25)
 
+**Wydarzenie · Spór o Kurczaka** (sektor 3) — *Za chrupiącym zapachem*
+
+Dostrzegamy tych, którzy zagradzają drogę.  
+Siedzą przy stole, wrzeszcząc na siebie.  
+"Spójrz na ten soczysty kawałek! Gęsty sok ściekający po włóknach wybornego mięsa... To jest to, czym jest kurczak!"  
+"Nie. Ten kawałek ma czysty smak, bez ani grama tłuszczu brudzącego język. To jest ten prawdziwy."  
+Obie osoby odwracają się naraz ku tobie.  
+"Ty tam! Powiedz nam, który jest lepszy!"
+
+**Wybór 1:** Kurczak to kurczak.
+
+"To jest... prawda."  
+"Niezaprzeczalny argument."  
+Opuscili wskazujące dłonie i uspokoili się.  
+"Głupio było o to walczyć, co."  
+"Prawda... Jedną prawdą jest to, że kurczak zawsze ma rację."  
+Po gorącym uścisku dłoni oboje wręczyli wam kubeł kurczaka.  
+"Mądry smakosz taki jak ty zasługuje na oba kawałki. Prosimy, weź to, nalegamy."
+
+**Wybór 2:** To muszą być udko-udka, soczyste i gęste.
+
+"No proszę! Udko jest lepsze!"  
+"Nie znasz się na dobrym smaku."  
+Trzymający pierś kurczaka westchnął z niedowierzaniem.  
+"Ey! Oto nagroda. Zasługujesz na własne udko."  
+Zadowolony, ten z udkiem wręczył ci inne z kubełka.  
+"Liczę na ciebie, że utrzymasz tę nogę w górze!"  
+Nie wiedząc, co to za zlecenie, opuściłeś stół z udkiem.
+
+**Wybór 3:** To pierś, rzecz jasna — nieskalana i krystaliczna.
+
+"Nie ma mowy! Zrezygnujesz z tej uczty soczystości...?"  
+"To nie sok, to tłuszcz. Pierś jest zdrowa, lekka, przychodzi w obfitych porcjach i łatwo się ją je — to oczywisty, rozsądny wybór."  
+Trzymający kawałek piersi kurczaka przyjemnie skwitował.  
+"Proszę, nagroda dla ciebie. Weź tę pierś."  
+Z kubełka wyjęto niemały kawałek.  
+"Powodzenia z przyrostami. Trzymam kciuki za zdrowie."  
+Nie wiedząc, co masz przyrastać, opuściłeś stół z piersią kurczaka.
+
 **Spotkanie 4 · Walka** (sektor 4) — *Za chrupiącym zapachem*
 
 - **Fala 1:** Skonfundowany Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 25); Przytłoczony Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 25); Oszołomiony Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 25); Oślepiony Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 25)
+
+**Wydarzenie · Tango Kurzej Namiętności** (sektor 5) — *Za chrupiącym zapachem*
+
+Jaśniejący reflektor oświetla część gwarliwego rejonu.  
+Wygląda na to, że kurczaki uczestniczą w... balu.  
+"To tango."  
+Wpatrując się w ich ruchy — czy to taniec, czy zapas — dostrzegasz, jak z jednego z nich wycieka sos.  
+Sam chyba się o tym nie dowiaduje...
+
+**Wybór 1:** Powiedzmy mu prawdę.
+
+"Baczcie!!!!! Z twego ciała wycieka sos!!!!!!"  
+"Nie krzycz tak głośno, głupku..."  
+Powiadomiony o wycieku kurczak prędko przemaszerował skrzydłami po swoim grzbiecie — raczej po tym, co uchodzi za jego grzbiet.  
+Niestety, węzeł na jego szwach poluzował się.  
+"Kieegh, kiiierg…"  
+Czy chodzi o to, że sam nie zdoła? Zbliżając się ze smugą kapającego sosu, trzymał w dłoniach — raczej skrzydłach — nić i igłę.  
+Chce, byśmy zaszyły jego grzbiet?
+
+*Dalej: Tango Kurzej Namiętności (ciąg dalszy poniżej).*
+
+**Wybór 2:** Nie widzieliśmy nic.
+
+"Nie powiedzieć mu?"  
+"Yeah, lecz~ Wygląda całkiem szczęśliwie teraz, nie? Co tam szkodzi posiedzieć i popatrzeć jeszcze chwilę, co?"  
+"Co będzie, gdy straci cały sos?"  
+"Może stanie po prostu słabo doprawionym kurczakiem."  
+Z czasem wyciek ustał.  
+"Kiehg!"  
+Chyba zauważył, że stał się lżejszy? Nagle zaprezentował skomplikowany ruch techniczny.  
+"Zdumiewające."  
+Kurczaki wokół przerwały swoje tańce i zapatrzyły się na jego występ. Wkrótce podszedł do wykonawcy, wydając głosy przypominające wiwaty.  
+Wyszły z reflektora, podrzucając tego wybitnego w górę i w dół w celebracji.  
+To, co zostało... to tylko rozlany sos.
+
+**Wybór 3:** Zauważalnie dajemy wskazówki.
+
+"Mm-mmm~ Ale czuję coś pysznego! Ciekawe, skąd ten zapach się ta~czy?!"  
+"... Widocznie głupotą byłoby oczekiwać bardziej wiarygodnej gry aktorskiej."  
+Głos Grzesznika sprawił, że kurczaki natychmiast przerwały swój żarliwy taniec.  
+Obmacykując sobie nawzajem grzbiety, wkrótce znalazły epicentrum wycieku.  
+"Kieh, kierg."  
+"Giiegh."  
+Bez paniki przyniosły nić i igłę, by zaszyć jego grzbiet — raczej to, co uchodzi za grzbiet.  
+Ich biegłość była nieskalana.  
+Gdy szycie się skończyło, zniknęły w mroku.  
+To, co zostało, to tylko nić i igła, których użyły.
+
+**Tango Kurzej Namiętności — ciąg dalszy** *(po wyborze „Powiedzmy mu prawdę.”)*
+
+Kura z akcesoriami do szycia błaga wypukłymi oczami.  
+Ktoś musi to zrobić. Tych oczu nie da się zignorować.
+
+*Wybór:* Czyje dłonie nadają się do tego zadania?
+
+*Sukces:* Grzesznik niepewnie ruszył naprzód.  
+"Mmh…"  
+Wziąwszy nitkę i igłę, Grzesznik usiadł za kurą.  
+Nieporadnymi, lecz ostrożnymi rękami zaczął zaszywać szew klasyczną metodą.  
+"Kieph."  
+Na szczęście chyba nie czuła bólu igły.  
+Gdy szycie dobiegło końca, wskoczyła Grzesznikowi na kolana, jakby dziękowała.  
+"Kieeh!"  
+Grzesznik był konsternowany, lecz zadowolony.
+
+*Porażka:* Grzesznik ruszył z dumą.  
+"No to proszę…"  
+Wziąwszy nitkę i igłę, Grzesznik usiadł za kurą.  
+Lecz mimo początkowej pewności szwy robiły się coraz krzywe.  
+"Kieerh!"  
+Zanim Grzesznik zdążył skończyć, kura odepchnęła Grzesznika.  
+"…Czemu od razu sama tego nie zrobiłaś?"  
+Wydarła przybory i sama się zaszyła, po czym zniknęła gdzieś w kącie.  
+Grzesznik został w konsternacji.
 
 **Spotkanie 5 · Walka z Anomalią** (sektor 6; ścieżka 1 z 3) — *Za chrupiącym zapachem*
 

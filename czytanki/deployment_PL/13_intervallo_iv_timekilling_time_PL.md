@@ -1080,9 +1080,55 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 15 · Ostatnia Sprawa
 
-**Rozdz. 6.5 — Loch Czasu zabijania czasu — walki**
+**Rozdz. 6.5 — Loch Czasu zabijania czasu — walki i wydarzenia**
 
-*Walki lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden; pozostałe mogą być też wydarzeniami). Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
+
+**Wydarzenie · Punkt Startowy Odnowienia Lochu „Czas Zabijania Czasu”** (sektor 1) — *Głębia Rozpruwacza Czasu*
+
+Wkraczamy do Lochu Umysłu. Przypomina ulicę T Corp.
+
+Pośród tłumów zapracowanych przechodniów spostrzegamy świecącą maszynę sprzedającą nieopodal.
+
+Z ulicami całkowicie pozbawionymi barwy...
+
+... świat maszyny zdaje się rezonować o wiele żywiej z naszym sercem.
+
+Rozglądając się, inni przechodnie zdają się niczego niezwykłego nie zauważać.
+
+Na automacie widnieją rzędy przycisków.
+
+Co robimy?
+
+**Wybór 1:** Przyciskamy jeden z przycisków w górnym rzędzie.
+
+Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.
+
+Jesteśmy *tak* blisko odsłonięcia prawdy Czasu Zabijania Czasu.
+
+Dokładnie nie wiemy, jak ta sprawa się zakończy...
+
+... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.
+
+**Wybór 2:** Przyciskamy jeden z przycisków w środkowym rzędzie.
+
+Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.
+
+Jesteśmy *tak* blisko odsłonięcia prawdy Czasu Zabijania Czasu.
+
+Dokładnie nie wiemy, jak ta sprawa się zakończy...
+
+... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.
+
+**Wybór 3:** Przyciskamy jeden z przycisków w dolnym rzędzie.
+
+Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.
+
+Jesteśmy *tak* blisko odsłonięcia prawdy Czasu Zabijania Czasu.
+
+Dokładnie nie wiemy, jak ta sprawa się zakończy...
+
+... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
@@ -1092,9 +1138,161 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Agresywny Jurodiwy ×2 (poz. 45); Bystry Jurodiwy ×3 (poz. 45)
 
+**Wydarzenie · Robotnik Fabryki** (sektor 3; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
+
+Kolejny ruchliwy, ruchliwy zakład zegarkowy.
+
+„!@#$!#$#!$@#$!$#@$.”
+
+Mężczyzna w błyszczących sznurowych butach i schludnym garniturze, widać właściciel fabryki, wrzeszczy na pracowników w poplamionych, zaolejonych kombinezonach.
+
+Coś przyciąga jego wzrok, przez co mruży oczy na jednego z pracowników i krzyczy z gniewu.
+
+Pracownik, zajęty już swoją robotą, gubi się i próbuje coś powiedzieć, lecz jest tak spowolniony, że i na otwarcie ust potrzebuje mu wieków.
+
+Właściciel, umierający z frustracji, wyciąga magnetofon, by odtworzyć własny głos, lecz porozumiewać się nie udaje.
+
+„Sprawdziłem właśnie kamerę. Spałeś przez dwie pełne godziny! Masz coś na swoją obronę?”
+
+„F… … … a… … …”
+
+„… … b… … … r… … …”
+
+„No mów szybciej, człowieku!”
+
+Może gdzieś obok jest coś, co rozplącze tę sytuację?
+
+**Wybór 1:** Rozejrzyj się ogólnie po całej fabryce.
+
+*Dalej: Rozejrzyj się ogólnie po całej fabryce. (ciąg dalszy poniżej).*
+
+**Wybór 2:** Przyjrzyj się bliżej właścicielowi fabryki i pracownikowi.
+
+*Dalej: Przyjrzyj się bliżej właścicielowi fabryki i pracownikowi. (ciąg dalszy poniżej).*
+
+**Rozejrzyj się ogólnie po całej fabryce. — ciąg dalszy** *(po wyborze „Rozejrzyj się ogólnie po całej fabryce.”)*
+
+*Wybór:* Kto pomoże?
+
+*Sukces:* Rozejrzawszy się i pomyślawszy chwilę, Grzesznik spostrzegł, że maszyna w fabryce pracuje na wysokich obrotach.
+
+Grzesznik mówi, że dwie godziny snu mogły rzucać nadmierny ciężar na pozostałych pracowników...
+
+i nawet negatywnie odbić się na liniach produkcyjnych fabryki.
+
+"Masz wprawne oko do problemów."
+
+"Słyszeliście? Koniec z wymówkami — wracajcie do pracy."
+
+Właściciel fabryki mierzy wzrokiem pracownika, który powoli schodzi ze schodów, po czym wręcza nam coś.
+
+"Chciałem dać to mojemu pracownikowi w nagrodę za dobre wyniki, ale chyba nie dam. Proszę, weźcie."
+
+*Porażka:* Grzesznik ze zdziwieniem zauważył, że nikt, łącznie z samym pracownikiem, nie spostrzegł, iż ten przespał dwie pełne godziny.
+
+"Ck, ck. To rzuca cień na wizerunek naszej fabryki."
+
+"Zwalniam cię. Wynoś się."
+
+Coś było nie tak, lecz było już za późno.
+
+Pracownik bardzo powoli osunął się na kolana, łzy napierały mu do oczu, lecz właściciel fabryki nawet nie mrugnął, zanim odwrócił się i opuścił pomieszczenie.
+
+Pozostaliśmy sami z powolnym, rozdzierającym zawodzeniem pracownika.
+
+**Przyjrzyj się bliżej właścicielowi fabryki i pracownikowi. — ciąg dalszy** *(po wyborze „Przyjrzyj się bliżej właścicielowi fabryki i pracownikowi.”)*
+
+*Wybór:* Kto pomoże?
+
+*Sukces:* Grzesznik przechadzał chwilę między nimi dwojgiem, po czym pojął, że długość ich dni jest zupełnie różna.
+
+W oczach właściciela fabryki, który żyje ośmdziesięciogodzinnymi dniami, mogło wyglądać tak, jakby pracownik przespał dwie pełne godziny.
+
+Lecz dla pracownika, który żyje tylko sześciogodzinnymi dniami, musiała to być zaledwie dziewięciominutowa drzemka. Grzesznik przekazuje tę informację.
+
+"Hm. Ile godzin dziennie pracujesz?"
+
+"P...i...ę...ć... g...o...d...z...i...n..."
+
+"Hm, tak. Brzmi wiarygodnie. Tym razem przejdzie mi to płazem, lecz uważaj, by nie popełnić tego błędu ponownie."
+
+Po tych słowach właściciel mija pracownika.
+
+Pracownik bardzo powoli skłonił się przed nami z wdzięczności, po czym zostawił coś w naszych dłoniach.
+
+*Porażka:* Grzesznik podkreślił, że pracownik żyje krótszymi dniami niż właściciel.
+
+"I czemu miałbym to brać na siebie?"
+
+"Dziewięć minut, dwie godziny — nie ma różnicy. Nadal postanowiłeś spać w środku dnia pracy. Zwalniam cię."
+
+Coś było nie tak — lecz było już za późno.
+
+Pracownik bardzo powoli osunął się na kolana, łzy napierały mu do oczu, lecz właściciel fabryki nawet nie mrugnął, zanim odwrócił się i opuścił pomieszczenie.
+
+Pozostaliśmy sami z powolnym, rozdzierającym zawodzeniem pracownika.
+
 **Spotkanie 3 · Walka** (sektor 3; ścieżka 2 z 3) — *Głębia Rozpruwacza Czasu*
 
 - **Fala 1:** Poborca 2. Klasy T Corp. ×5 (poz. 45)
+
+**Wydarzenie · Pobór Podatków T Corp.** (sektor 3; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
+
+Znajdujemy się na przypadkowej ulicy T Corp. Pracownik Poboru zbiera podatki od obywatela.
+
+„Będziecie płacić w czasie, czy w gotówce?”
+
+„Jak już powiedzieliśmy, nasz Podatek Czasu już w całości zapłacony! Poza tym trzysta milionów Ahn? To absurd...!”
+
+„Zapisy stwierdzają, że nabraliście dodatkowych zobowiązań Podatku Czasu z tytułu podatku od darowizny.”
+
+„Nie wierzę. Czy to przez to, że rozdałem swój czas dzieciom z Zaułków?”
+
+„Podarowałem im tylko trzysta godzin, więc jak to nagle turli się w trzysta milionów Ahn podatku?! To nie ma żadnego sensu!”
+
+„Obliczenia podatkowe T Corp. są zawsze wyjątkowo dokładne.”
+
+Poborca Czasu kroczy ku obywatelowi, by go zneutralizować.
+
+**Wybór 1:** Zagadujemy.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Omijamy.
+
+Wygląda na to, że będzie się musiał jakoś bronić w Biurze Poboru.
+
+Nie tak, by twoja interwencja cokolwiek zmieniła.
+
+... Nagle zdajesz sobie sprawę, że to właśnie takie myśli uczyniły z T Corp. to miejsce. Odwracasz się gwałtownie i próbujesz interweniować...
+
+... Lecz Poborca Czasu zdążył już wydrzeć czas obywatelowi, spowalniając go do pełzania.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Zagadujemy.”)*
+
+*Wybór:* Kto przemówi?
+
+*Sukces:* Grzesznik twierdzi, że w ich rachubie jest coś nie tak.
+
+Pozostali Grzesznicy dodają, że powinniśmy chyba zweryfikować tę kwotę. Ktoś zauważa, że akurat w pobliżu znajduje się biuro poboru.
+
+Szeptana gromada rośnie wokół zamieszania, a Pobieracz czasu w końcu ustępuje.
+
+"Wygląda na to, że nie nosisz przy sobie zegarka."
+
+"Na twoim miejscu nie szukałbym kłopotów."
+
+Wyraźnie zirytowany przeszkodą Pobieracz czasu pomrukuje coś pod nosem i odchodzi; lecz najpierw przykleja coś do ubrania Grzesznika.
+
+*Porażka:* Grzesznik twierdzi, że w ich rachubie jest coś nie tak.
+
+Pozostali Grzesznicy dodają, że powinniśmy chyba zweryfikować tę kwotę. Ktoś zauważa, że akurat w pobliżu znajduje się biuro poboru.
+
+Szeptana gromada rośnie wokół zamieszania.
+
+"Wygląda na to, że nie nosisz przy sobie zegarka."
+
+"Co więcej, zakładasz spokój naszych poczciwych obywateli. Będę musiał pobrać od ciebie podatek."
 
 **Spotkanie 4 · Walka** (sektor 4; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
 
@@ -1108,6 +1306,40 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Poborca 2. Klasy T Corp. ×3 (poz. 45); Poborca 3. Klasy T Corp. - Neutralizacja ×2 (poz. 45)
 
+**Wydarzenie · Scena Zabójstwa Czasu** (sektor 5) — *Głębia Rozpruwacza Czasu*
+
+Widzisz ofiarę Time Rippera.
+
+Nie sposób jej nawet dotknąć przez zjawisko superpozycji przemieszczenia czasoprzestrzennego.
+
+Czy da się jakoś pomóc?
+
+**Wybór 1:** Próbujemy pomóc.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Ignorujemy i ruszamy dalej.
+
+Trzeba ruszyć w pogoń za Time Ripperem.
+
+Nie ma czasu do stracenia.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Próbujemy pomóc.”)*
+
+*Wybór:* Kto przemówi?
+
+*Sukces:* Zrobiliście wszystko, co mogliście, lecz nic z tego nie dało znaczącego skutku.
+
+Nie mogą się ruszać, a nie da się ich fizycznie dotknąć.
+
+Natomiast spod stopy ofiary wyjmujesz podejrzanie wyglądający paragon.
+
+To może być poszlaka.
+
+*Porażka:* Zrobiliście wszystko, co mogliście, lecz nic z tego nie dało znaczącego skutku.
+
+Nie mogą się ruszać, a nie da się ich fizycznie dotknąć.
+
 **Spotkanie 7 · Walka z Anomalią** (sektor 6; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
 - **Fala 1:** Poborca 2. Klasy T Corp. ×3 (poz. 45); Poborca 3. Klasy T Corp. - Neutralizacja ×2 (poz. 45)
@@ -1116,9 +1348,141 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Poborca 2. Klasy T Corp. ×3 (poz. 45); Poborca 3. Klasy T Corp. - Neutralizacja ×2 (poz. 45)
 
+**Wydarzenie · Tajna kryjówka Jurodiwych** (sektor 7; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
+
+Tajna kryjówka Yurodiviye. Yurodivy z zapałem recytuje teksty, które przekazał im Święty.
+
+„Staliśmy się niczym więcej niż trybikami w maszynie, która istnieje wyłącznie dla przemysłowców, burżuazji i Skrzydeł.”
+
+„Cóż innego, jakie inne ludzkie więzi pozostały między Obywatelami poza wąskim własnym interesem i bezdusznymi więzami tworzonymi przez kapitał?
+
+„Wobec tego odrzucimy zimny, pozbawiony uczuć metal, który nazywamy monetą; zamiast tego wymieniać się będziemy ciepłem, którego wzajemnie potrzebujemy!”
+
+„Dla mających prawa Gniazd są tarczami chroniącymi ich przywileje; dla nieposiadających są natomiast łańcuchami, które nas kują!”
+
+„Więc wzniecimy się przeciw prawom Gniazda! Pokażemy im gniew nieposiadających!”
+
+„Yurodiviye nie ma do stracenia nic prócz naszych łańcuchów; a do zdobycia — świat, w którym nikt nie zna głodu!”
+
+Yurodivy nagle wskazuje w naszą stronę.
+
+Wygląda na to, że będziemy musieli coś odpowiedzieć.
+
+**Wybór 1:** Y-Yurodiviye Miasta, zjednoczcie się!
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Ładna myśl, ale nie ma szans, by zadziałała.
+
+Ledwie Grzesznik kończy, w pokoju natychmiast robi się zimno i cicho.
+
+Yurodivy wyglądający na przywódcę wskazuje na drzwi i daje znak, byście wyszli.
+
+Opuszczacie miejsce, zanim coś się stanie.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Y-Yurodiviye Miasta, zjednoczcie się!”)*
+
+*Wybór:* Kto to zaniesie?
+
+*Sukces:* ZJEDNOCZCIE SIĘ!
+
+Yurodivy wyciąga kilka butelek alkoholu skradzionych bogaczom i nalewa go na stertę pucharów, nie przestając wykrzykiwać hasła.
+
+Alkohol przelewa się z najwyższego pucharu, spływając i napełniając puchary niższe.
+
+*Porażka:* To było bardzo niezręczne hasło. Wszyscy nagle mierzą cię podejrzliwym wzrokiem.
+
+Zbędnymi wymówkami o pilnych zajęciach błyskawicznie wymykasz się z kryjówki.
+
 **Spotkanie 9 · Walka z Anomalią** (sektor 7; ścieżka 2 z 3) — *Głębia Rozpruwacza Czasu*
 
 - **Fala 1:** Poborca 2. Klasy T Corp. ×2 (poz. 45); Poborca 3. Klasy T Corp. - Neutralizacja ×2 (poz. 45); Poborca 3. Klasy T Corp. - Tłumienie ×1 (poz. 45)
+
+**Wydarzenie · Ulice T Corp.** (sektor 7; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
+
+Ludzie każdego stanu, z różną liczbą godzin do dyspozycji w ciągu dnia, mówią i poruszają się w różnym tempie.
+
+Dźwięk tej dziwnej nierówności napełnia ulicę niespójnością.
+
+W tym chaosie dwoje ludzi przykuwa twoją uwagę.
+
+Bogato wyglądający młodzieniec, mimo oczywistego dostatku czasu, szybko rusza w stronę ulic...
+
+... a biednie wyglądający starzec, mimo oczywistego niedostatku czasu, powoli wchodzi do zaułka z pogodną miną.
+
+Kogo śledzić?
+
+**Wybór 1:** Śledzimy młodzieńca.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Śledzimy starca.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 3:** Nie śledzimy nikogo.
+
+Oni po prostu zajmują się swoimi sprawami, spędzając swój czas po swojemu.
+
+Czemu ich ścigać? My też wydamy nasz czas po swojemu.
+
+Rozmyślając o nierówności czasu, szliście dalej ulicą.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Śledzimy młodzieńca.”)*
+
+*Wybór:* Kto wyruszy?
+
+*Sukces:* Ledwo dogoniwszy młodzieńca, Grzesznik pyta, co go tak spieszy.
+
+Młodzieniec wciąż zerka na zegarek, wyraźnie niecierpliwiąc się nawet dokończeniem pytania Grzesznika. Co rusz przechadza się z miejsca na miejsce.
+
+"Musisz pracować szybko, żeby zdobyć więcej czasu!"
+
+"Ten właściciel fabryki? Pewno ma o dziesięć godzin życia więcej niż ja!"
+
+Grzesznik nachyla się i pyta młodzieńca: "na co zamierzasz zużyć cały ten czas?"
+
+"Im więcej czasu, tym więcej godzin mogę pracować! A, spóźniam się! Biegnę, pa!"
+
+Młodzieniec pośpiesznie wpada do budynku.
+
+Nigdy się nie dowiedzieliśmy, na co naprawdę chciał wydać cały ten czas.
+
+Wygląda na to, że w pośpiechu coś upuścił...
+
+Lecz jest już za daleko, by mu to oddać.
+
+*Porażka:* Nie zdołałeś dogonić młodzieńca.
+
+No cóż.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Śledzimy starca.”)*
+
+*Wybór:* Kto wyruszy?
+
+*Sukces:* Pytasz starca: "Jak możesz się tak uśmiechać, skoro jasne jest, że masz tak mało czasu?"
+
+Starzec łagodnie się uśmiecha, po czym zaczyna coś pisać na kartce.
+
+'Życie to nie kwestia tego, ile mamy czasu.'
+
+'Prawdziwie istotne jest to, jak zużywamy dany nam czas.'
+
+'Jakże mogłbym przybrać inną minę niż uśmiech, skoro w tej chwili przydana mi jest chwila wytchnienia w tak spieszącym się świecie?'
+
+Starzec powoli zawraca i odchodzi.
+
+Wygląda na to, że coś zostawił.
+
+Podnosisz wzrok, by mu to oddać... lecz starca już nie ma.
+
+*Porażka:* Pytasz starca: "Jak możesz się tak uśmiechać, skoro jasne jest, że masz tak mało czasu?"
+
+Starzec łagodnie się uśmiecha, po czym zaczyna coś pisać na kartce.
+
+Nie mamy czasu na te bzdury.
+
+Spieszysz swoją drogą, zostawiając starca za sobą.
 
 **Spotkanie 10 · Trudna walka** (sektor 8; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
@@ -1127,6 +1491,40 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 **Spotkanie 11 · Trudna walka** (sektor 8; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
 
 - **Fala 1:** Agresywny Jurodiwy ×3 (poz. 45); Bystry Jurodiwy ×2 (poz. 45); Agresywny Jurodiwy ×1 (poz. 45) (wsparcie); Agresywny Jurodiwy ×1 (poz. 45) (wsparcie); Bystry Jurodiwy ×1 (poz. 45) (wsparcie); Kapitan Jurodiwych z Dystryktu 20 ×1 (poz. 45) (wsparcie)
+
+**Wydarzenie · Odnowienie Lochu „Czas Zabijania Czasu” — Synteza** (sektor 9) — *Głębia Rozpruwacza Czasu*
+
+Zastajemy znajome miejsce odpoczynku.
+
+Wejście jest zamknięte, a na szklanych drzwiach przylepiona jest nota.
+
+„Przepraszamy. Z powodów osobistych właściciela nie jesteśmy dziś otwarci.”
+
+„W zamian urządzenie Syntezy pozostaje dostępne; klienci pragnący skorzystać z Syntezy uprzejmie proszeni są o użycie urządzenia obok wejścia!”
+
+Co robimy?
+
+**Wybór 1:** Spróbujemy włożyć Srebrną Kopertę Zegara i Grawerowane Wskazówki Zegara.
+
+Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.
+
+**Wybór 2:** Spróbujemy włożyć Srebrną Kopertę Zegara i Zardzewiałe Wskazówki Zegara.
+
+Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.
+
+**Wybór 3:** Spróbujemy włożyć Zblakłą Kopertę Zegara i Grawerowane Wskazówki Zegara.
+
+Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.
+
+**Wybór 4:** Spróbujemy włożyć Zblakłą Kopertę Zegara i Zardzewiałe Wskazówki Zegara.
+
+Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.
+
+**Wybór 5:** Nie ma niczego, co wydawałoby się właściwe do włożenia w to urządzenie.
+
+Nie posiadamy niczego szczególnie nadającego się do włożenia w urządzenie.
+
+Nie pozostaje nic innego, jak zawrócić na drogę.
 
 **Spotkanie 12 · Walka z bossem** (sektor 10) — *Głębia Rozpruwacza Czasu*
 
@@ -2649,9 +3047,55 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Rozdz. 6.5 — Loch Czasu zabijania czasu (Trudny)
 
-**Rozdz. 6.5 — Loch Czasu zabijania czasu (Trudny) — walki**
+**Rozdz. 6.5 — Loch Czasu zabijania czasu (Trudny) — walki i wydarzenia**
 
-*Walki lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden; pozostałe mogą być też wydarzeniami). Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
+
+**Wydarzenie · Punkt Startowy Odnowienia Lochu „Czas Zabijania Czasu”** (sektor 1) — *Głębia Rozpruwacza Czasu*
+
+Wkraczamy do Lochu Umysłu. Przypomina ulicę T Corp.
+
+Pośród tłumów zapracowanych przechodniów spostrzegamy świecącą maszynę sprzedającą nieopodal.
+
+Z ulicami całkowicie pozbawionymi barwy...
+
+... świat maszyny zdaje się rezonować o wiele żywiej z naszym sercem.
+
+Rozglądając się, inni przechodnie zdają się niczego niezwykłego nie zauważać.
+
+Na automacie widnieją rzędy przycisków.
+
+Co robimy?
+
+**Wybór 1:** Przyciskamy jeden z przycisków w górnym rzędzie.
+
+Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.
+
+Jesteśmy *tak* blisko odsłonięcia prawdy Czasu Zabijania Czasu.
+
+Dokładnie nie wiemy, jak ta sprawa się zakończy...
+
+... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.
+
+**Wybór 2:** Przyciskamy jeden z przycisków w środkowym rzędzie.
+
+Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.
+
+Jesteśmy *tak* blisko odsłonięcia prawdy Czasu Zabijania Czasu.
+
+Dokładnie nie wiemy, jak ta sprawa się zakończy...
+
+... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.
+
+**Wybór 3:** Przyciskamy jeden z przycisków w dolnym rzędzie.
+
+Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.
+
+Jesteśmy *tak* blisko odsłonięcia prawdy Czasu Zabijania Czasu.
+
+Dokładnie nie wiemy, jak ta sprawa się zakończy...
+
+... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
@@ -2661,9 +3105,323 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Agresywny Jurodiwy ×2 (poz. 55); Bystry Jurodiwy ×3 (poz. 55)
 
+**Wydarzenie · Robotnik Fabryki** (sektor 3; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
+
+Kolejny ruchliwy, ruchliwy zakład zegarkowy.
+
+„!@#$!#$#!$@#$!$#@$.”
+
+Mężczyzna w błyszczących sznurowych butach i schludnym garniturze, widać właściciel fabryki, wrzeszczy na pracowników w poplamionych, zaolejonych kombinezonach.
+
+Coś przyciąga jego wzrok, przez co mruży oczy na jednego z pracowników i krzyczy z gniewu.
+
+Pracownik, zajęty już swoją robotą, gubi się i próbuje coś powiedzieć, lecz jest tak spowolniony, że i na otwarcie ust potrzebuje mu wieków.
+
+Właściciel, umierający z frustracji, wyciąga magnetofon, by odtworzyć własny głos, lecz porozumiewać się nie udaje.
+
+„Sprawdziłem właśnie kamerę. Spałeś przez dwie pełne godziny! Masz coś na swoją obronę?”
+
+„F… … … a… … …”
+
+„… … b… … … r… … …”
+
+„No mów szybciej, człowieku!”
+
+Może gdzieś obok jest coś, co rozplącze tę sytuację?
+
+**Wybór 1:** Rozejrzyj się ogólnie po całej fabryce.
+
+*Dalej: Rozejrzyj się ogólnie po całej fabryce. (ciąg dalszy poniżej).*
+
+**Wybór 2:** Przyjrzyj się bliżej właścicielowi fabryki i pracownikowi.
+
+*Dalej: Przyjrzyj się bliżej właścicielowi fabryki i pracownikowi. (ciąg dalszy poniżej).*
+
+**Rozejrzyj się ogólnie po całej fabryce. — ciąg dalszy** *(po wyborze „Rozejrzyj się ogólnie po całej fabryce.”)*
+
+*Wybór:* Kto pomoże?
+
+*Sukces:* Rozejrzawszy się i pomyślawszy chwilę, Grzesznik spostrzegł, że maszyna w fabryce pracuje na wysokich obrotach.
+
+Grzesznik mówi, że dwie godziny snu mogły rzucać nadmierny ciężar na pozostałych pracowników...
+
+i nawet negatywnie odbić się na liniach produkcyjnych fabryki.
+
+"Masz wprawne oko do problemów."
+
+"Słyszeliście? Koniec z wymówkami — wracajcie do pracy."
+
+Właściciel fabryki mierzy wzrokiem pracownika, który powoli schodzi ze schodów, po czym wręcza nam coś.
+
+"Chciałem dać to mojemu pracownikowi w nagrodę za dobre wyniki, ale chyba nie dam. Proszę, weźcie."
+
+*Porażka:* Grzesznik ze zdziwieniem zauważył, że nikt, łącznie z samym pracownikiem, nie spostrzegł, iż ten przespał dwie pełne godziny.
+
+"Ck, ck. To rzuca cień na wizerunek naszej fabryki."
+
+"Zwalniam cię. Wynoś się."
+
+Coś było nie tak, lecz było już za późno.
+
+Pracownik bardzo powoli osunął się na kolana, łzy napierały mu do oczu, lecz właściciel fabryki nawet nie mrugnął, zanim odwrócił się i opuścił pomieszczenie.
+
+Pozostaliśmy sami z powolnym, rozdzierającym zawodzeniem pracownika.
+
+**Przyjrzyj się bliżej właścicielowi fabryki i pracownikowi. — ciąg dalszy** *(po wyborze „Przyjrzyj się bliżej właścicielowi fabryki i pracownikowi.”)*
+
+*Wybór:* Kto pomoże?
+
+*Sukces:* Grzesznik przechadzał chwilę między nimi dwojgiem, po czym pojął, że długość ich dni jest zupełnie różna.
+
+W oczach właściciela fabryki, który żyje ośmdziesięciogodzinnymi dniami, mogło wyglądać tak, jakby pracownik przespał dwie pełne godziny.
+
+Lecz dla pracownika, który żyje tylko sześciogodzinnymi dniami, musiała to być zaledwie dziewięciominutowa drzemka. Grzesznik przekazuje tę informację.
+
+"Hm. Ile godzin dziennie pracujesz?"
+
+"P...i...ę...ć... g...o...d...z...i...n..."
+
+"Hm, tak. Brzmi wiarygodnie. Tym razem przejdzie mi to płazem, lecz uważaj, by nie popełnić tego błędu ponownie."
+
+Po tych słowach właściciel mija pracownika.
+
+Pracownik bardzo powoli skłonił się przed nami z wdzięczności, po czym zostawił coś w naszych dłoniach.
+
+*Porażka:* Grzesznik podkreślił, że pracownik żyje krótszymi dniami niż właściciel.
+
+"I czemu miałbym to brać na siebie?"
+
+"Dziewięć minut, dwie godziny — nie ma różnicy. Nadal postanowiłeś spać w środku dnia pracy. Zwalniam cię."
+
+Coś było nie tak — lecz było już za późno.
+
+Pracownik bardzo powoli osunął się na kolana, łzy napierały mu do oczu, lecz właściciel fabryki nawet nie mrugnął, zanim odwrócił się i opuścił pomieszczenie.
+
+Pozostaliśmy sami z powolnym, rozdzierającym zawodzeniem pracownika.
+
 **Spotkanie 3 · Walka** (sektor 3; ścieżka 2 z 3) — *Głębia Rozpruwacza Czasu*
 
 - **Fala 1:** Poborca 2. Klasy T Corp. ×5 (poz. 55)
+
+**Wydarzenie · Pobór Podatków T Corp.** (sektor 3; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
+
+Znajdujemy się na przypadkowej ulicy T Corp. Pracownik Poboru zbiera podatki od obywatela.
+
+„Będziecie płacić w czasie, czy w gotówce?”
+
+„Jak już powiedzieliśmy, nasz Podatek Czasu już w całości zapłacony! Poza tym trzysta milionów Ahn? To absurd...!”
+
+„Zapisy stwierdzają, że nabraliście dodatkowych zobowiązań Podatku Czasu z tytułu podatku od darowizny.”
+
+„Nie wierzę. Czy to przez to, że rozdałem swój czas dzieciom z Zaułków?”
+
+„Podarowałem im tylko trzysta godzin, więc jak to nagle turli się w trzysta milionów Ahn podatku?! To nie ma żadnego sensu!”
+
+„Obliczenia podatkowe T Corp. są zawsze wyjątkowo dokładne.”
+
+Poborca Czasu kroczy ku obywatelowi, by go zneutralizować.
+
+**Wybór 1:** Zagadujemy.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Omijamy.
+
+Wygląda na to, że będzie się musiał jakoś bronić w Biurze Poboru.
+
+Nie tak, by twoja interwencja cokolwiek zmieniła.
+
+... Nagle zdajesz sobie sprawę, że to właśnie takie myśli uczyniły z T Corp. to miejsce. Odwracasz się gwałtownie i próbujesz interweniować...
+
+... Lecz Poborca Czasu zdążył już wydrzeć czas obywatelowi, spowalniając go do pełzania.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Zagadujemy.”)*
+
+*Wybór:* Kto przemówi?
+
+*Sukces:* Grzesznik twierdzi, że w ich rachubie jest coś nie tak.
+
+Pozostali Grzesznicy dodają, że powinniśmy chyba zweryfikować tę kwotę. Ktoś zauważa, że akurat w pobliżu znajduje się biuro poboru.
+
+Szeptana gromada rośnie wokół zamieszania, a Pobieracz czasu w końcu ustępuje.
+
+"Wygląda na to, że nie nosisz przy sobie zegarka."
+
+"Na twoim miejscu nie szukałbym kłopotów."
+
+Wyraźnie zirytowany przeszkodą Pobieracz czasu pomrukuje coś pod nosem i odchodzi; lecz najpierw przykleja coś do ubrania Grzesznika.
+
+*Porażka:* Grzesznik twierdzi, że w ich rachubie jest coś nie tak.
+
+Pozostali Grzesznicy dodają, że powinniśmy chyba zweryfikować tę kwotę. Ktoś zauważa, że akurat w pobliżu znajduje się biuro poboru.
+
+Szeptana gromada rośnie wokół zamieszania.
+
+"Wygląda na to, że nie nosisz przy sobie zegarka."
+
+"Co więcej, zakładasz spokój naszych poczciwych obywateli. Będę musiał pobrać od ciebie podatek."
+
+**Wydarzenie · Życie Codzienne** (sektor 4; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
+
+"Ach, tam...!"
+
+Odwracam wzrok i widzę kogoś chwiejnie kiwającego się przy poręczy... po czym spadającego w dół.
+
+Spadającego... jak piórko opadające z wysokości ani zbyt wielkiej, ani zbyt małej; jak ktoś powoli tonący w wodzie.
+
+"UWAGA!!!"
+
+Jeden z Grzeszników donośnie krzyczy, uprzedzając nas o niebezpieczeństwie.
+
+Wszyscy pognaliśmy w stronę miejsca, gdzie spadała ta osoba, lecz gdy dotarliśmy, wciąż powoli opadała z góry; nawet zdążyliśmy wyrównać oddech.
+
+Coś w tej masywności jej upadku każe mi zastanowić się, czy złapać ją będzie tak łatwo i lekko, jak pochwycić powoli opadający arkusz papieru.
+
+"... Masa jako czynnik nie do przecenienia w tym wypadku. Mimo ciężkiego tempa upadku, gdybyśmy zatrzymali ją nagle..."
+
+"Możemy przypatrywać się każdej milisekundzie jej kręgosłupa powoli zamieniającego się w pył, i późniejszej, zdecydowanie ostatecznej agonii, rozciągniętej na minuty."
+
+"Fy..."
+
+Mamy jeszcze trochę czasu, nim uderzy o ziemię. Trzeba znaleźć coś, co złagodzi upadek...
+
+**Wybór 1:** Znajdujemy coś, co złagodzi upadek.
+
+*Dalej: Życie Codzienne (ciąg dalszy poniżej).*
+
+**Wybór 2:** Wyciągamy ramiona, by pochwycić spadającego mieszkańca.
+
+*Wynik 1:* "Po co aż tyle. Ludzie, patrzcie, jak się to robi."
+
+Grzesznicy, jakby to było zbędne, zbierają się w krąg i z powodzeniem łapią spadającego.
+
+"D-dziękuję bardzo..."
+
+Podziękowawszy, przekazuje nam część tego, co niósł.
+
+...Bardzo powoli. Grzesznicy zdążyli się przyzwyczaić, więc wszyscy cierpliwie poczekali, po czym odprowadzili go.
+
+*Wynik 2:* "Po co aż tyle. Ludzie, patrzcie, jak się to robi."
+
+Grzesznicy, jakby to było zbędne, zbierają się w krąg i z powodzeniem łapią spadającego.
+
+"D-dziękuję bardzo..."
+
+Podziękowawszy, przekazuje nam część tego, co niósł.
+
+Lecz jestem niemal pewien, że widziałem, jak jednemu Grzesznikowi skręciła się kostka...
+
+**Życie Codzienne — ciąg dalszy** *(po wyborze „Znajdujemy coś, co złagodzi upadek.”)*
+
+*Wybór:* Kto pójdzie szukać poduszki?
+
+*Sukces:* Grzesznik wrócił, niosąc coś w dłoniach.
+
+Wygląda na miękką poduszkę.
+
+"Spróbujmy tak, by spadł na tę poduszkę, a nie chwytali go na własne ręce..."
+
+Pozostali Grzesznicy szybko odsunęli z okolic przewidywanego miejsca upadku wszystko, co groźne.
+
+I Grzesznik rozłożył poduszkę szeroko, czyniąc miejsce upadku mieszkańca bezpiecznym.
+
+... W końcu spadający człowiek miękko dosiadł na poduszkę. Brzmiało to przyjemnie.
+
+*Porażka:* Grzesznik wrócił, niosąc coś w dłoni.
+
+Wygląda na miękką poduszkę.
+
+Ale...
+
+"Ej, no co ty? Ale ta jest mała!"
+
+Ledwo starczyłaby na przykrycie czyjegoś tułowia.
+
+"N-no, w sumie lepiej to niż nie mieć nic do przełamania upadku!"
+
+Tak czy inaczej, nie było czasu szukać czegoś innego. Grzesznicy ustawili się w krąg, by przełamać upadek własnymi ciałami.
+
+... I w końcu upadł.
+
+Amortyzacja rozłożyła się na kilka ciał, a malutka poduszka przynajmniej obroniła plecy tego człowieka, ale...
+
+... gdy wszystko się skończyło, większość Grzeszników szwankowała na boku ze złamanymi rękami lub pękniętymi kręgosłupami.
+
+**Wydarzenie** (sektor 4; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
+
+"Zatrzymać! Ten rejon jest niedostępny dla obcych!"
+
+Człowiek w wysokim cylindrze — chyba pracownik T Corp. — zatrzymuje nas.
+
+"Tylko ci, którzy mają kontrakt z T Corp. albo specjalne przepustki, mogą tędy przechodzić."
+
+Widząc, że stoimy zdezorientowani, nie wiedząc, co począć, wskazuje w bok i kontynuuje.
+
+"Hmm, wygląda na to, że macie prawo tędy przechodzić. Chyba zgubiliście przepustkę."
+
+"Możecie złożyć wniosek o ponowne wydanie tam, obok. Spróbujcie tam swojego szczęścia."
+
+**Wybór 1:** Otrzymujemy przepustkę.
+
+*Dalej: Poborca T Corp. (ciąg dalszy poniżej).*
+
+**Wybór 2:** Przyjmujemy kontrakt.
+
+"Cóż, ostatnio w T Corp. nie brakuje kłopotliwych spraw. Chętnie przyjmiemy pomoc z zewnątrz."
+
+"Między innymi od Yurodiviye — ogłosili manifest czy coś tam, że zamierzają tutaj urządzić zamieszanie. Wyeliminujcie ich, a wręczymy wam odznakę bez przechodzenia procedury osobnej przepustki." Jak na zawołanie, otoczyła nas grupa ludzi w jaskrawych szalach.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Agresywny Jurodiwy ×3 (poz. 55); Bystry Jurodiwy ×2 (poz. 55)
+
+**Wybór 3:** Okazujemy Ostrzeżenie.
+
+"... Rozumiem? Ale... po co?"
+
+"Jaki pożytek moglibyście mieć z prezentowania tego Ostrzeżenia?"
+
+"Zresztą i tak miałem wyszukać wasze nazwiska w systemie, co pokazałoby, że jesteście ostrzeżeni; to znaczy, prędzej czy później i tak— zaraz, może chcialiście mi oszczędzić czasu?"
+
+"Doceniam taką troskę, drodzy państwo. Nie marnujmy więc więcej czasu i załatwmy to elegancko."
+
+Wtem, jak na zawołanie, przed punktem przyjęć opada żaluzja, a syrena zaczyna wyć.
+
+...Nie minęło długo, a już zostaliśmy otoczeni przez pracowników T Corp.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Poborca 2. Klasy T Corp. ×5 (poz. 55)
+
+**Poborca T Corp. — ciąg dalszy** *(po wyborze „Otrzymujemy przepustkę.”)*
+
+*Wybór:* Kto pójdzie po przepustkę?
+
+*Sukces:* "Przepustki przyjmuje się tutaj."
+
+Jak wskazał recepcjonista, Grzesznik bez wahania wypełnił zgłoszenie wydania przepustki.
+
+"Prosimy wypełnić tu, tu i jeszcze tu."
+
+Grzesznik wykonał zadanie jak gdyby nigdy nic.
+
+"Dla takiego celu pobytu opłata podana jest tutaj."
+
+"Ehh..."
+
+Grzesznik spojrzał ku nam z konsternacją.
+
+"Ale, tym razem zwycięzca Loterii Czasu przekazał wygraną na opłacenie przepustek cywilów. Cóż za szczodra dusza."
+
+"A teraz prosimy zapiąć tę odznakę. Po skończeniu sprawy prosimy ją osobiście zwrócić."
+
+Udało nam się uzyskać przepustkę bez wydawania ani jednego Ahn.
+
+*Porażka:* Postanowiliśmy załatwić przepustkę, lecz drzwi już się zamknięto.
+
+"Czas jest cenniejszy niż Ahn. Następnym razem prosimy przybyć przed godziną zamknięcia."
+
+Przed biurem recepcji witała nas tylko pospiesznie nakreślona i przybita kartka.
 
 **Spotkanie 4 · Walka** (sektor 5; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
 
@@ -2677,6 +3435,40 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Poborca 2. Klasy T Corp. ×3 (poz. 55); Poborca 3. Klasy T Corp. - Neutralizacja ×2 (poz. 55)
 
+**Wydarzenie · Scena Zabójstwa Czasu** (sektor 6) — *Głębia Rozpruwacza Czasu*
+
+Widzisz ofiarę Time Rippera.
+
+Nie sposób jej nawet dotknąć przez zjawisko superpozycji przemieszczenia czasoprzestrzennego.
+
+Czy da się jakoś pomóc?
+
+**Wybór 1:** Próbujemy pomóc.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Ignorujemy i ruszamy dalej.
+
+Trzeba ruszyć w pogoń za Time Ripperem.
+
+Nie ma czasu do stracenia.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Próbujemy pomóc.”)*
+
+*Wybór:* Kto przemówi?
+
+*Sukces:* Zrobiliście wszystko, co mogliście, lecz nic z tego nie dało znaczącego skutku.
+
+Nie mogą się ruszać, a nie da się ich fizycznie dotknąć.
+
+Natomiast spod stopy ofiary wyjmujesz podejrzanie wyglądający paragon.
+
+To może być poszlaka.
+
+*Porażka:* Zrobiliście wszystko, co mogliście, lecz nic z tego nie dało znaczącego skutku.
+
+Nie mogą się ruszać, a nie da się ich fizycznie dotknąć.
+
 **Spotkanie 7 · Walka z Anomalią** (sektor 7; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
 - **Fala 1:** Poborca 2. Klasy T Corp. ×3 (poz. 55); Poborca 3. Klasy T Corp. - Neutralizacja ×2 (poz. 55)
@@ -2685,9 +3477,275 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Poborca 2. Klasy T Corp. ×3 (poz. 55); Poborca 3. Klasy T Corp. - Neutralizacja ×2 (poz. 55)
 
+**Wydarzenie · Tajna kryjówka Jurodiwych** (sektor 8; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
+
+Tajna kryjówka Yurodiviye. Yurodivy z zapałem recytuje teksty, które przekazał im Święty.
+
+„Staliśmy się niczym więcej niż trybikami w maszynie, która istnieje wyłącznie dla przemysłowców, burżuazji i Skrzydeł.”
+
+„Cóż innego, jakie inne ludzkie więzi pozostały między Obywatelami poza wąskim własnym interesem i bezdusznymi więzami tworzonymi przez kapitał?
+
+„Wobec tego odrzucimy zimny, pozbawiony uczuć metal, który nazywamy monetą; zamiast tego wymieniać się będziemy ciepłem, którego wzajemnie potrzebujemy!”
+
+„Dla mających prawa Gniazd są tarczami chroniącymi ich przywileje; dla nieposiadających są natomiast łańcuchami, które nas kują!”
+
+„Więc wzniecimy się przeciw prawom Gniazda! Pokażemy im gniew nieposiadających!”
+
+„Yurodiviye nie ma do stracenia nic prócz naszych łańcuchów; a do zdobycia — świat, w którym nikt nie zna głodu!”
+
+Yurodivy nagle wskazuje w naszą stronę.
+
+Wygląda na to, że będziemy musieli coś odpowiedzieć.
+
+**Wybór 1:** Y-Yurodiviye Miasta, zjednoczcie się!
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Ładna myśl, ale nie ma szans, by zadziałała.
+
+Ledwie Grzesznik kończy, w pokoju natychmiast robi się zimno i cicho.
+
+Yurodivy wyglądający na przywódcę wskazuje na drzwi i daje znak, byście wyszli.
+
+Opuszczacie miejsce, zanim coś się stanie.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Y-Yurodiviye Miasta, zjednoczcie się!”)*
+
+*Wybór:* Kto to zaniesie?
+
+*Sukces:* ZJEDNOCZCIE SIĘ!
+
+Yurodivy wyciąga kilka butelek alkoholu skradzionych bogaczom i nalewa go na stertę pucharów, nie przestając wykrzykiwać hasła.
+
+Alkohol przelewa się z najwyższego pucharu, spływając i napełniając puchary niższe.
+
+*Porażka:* To było bardzo niezręczne hasło. Wszyscy nagle mierzą cię podejrzliwym wzrokiem.
+
+Zbędnymi wymówkami o pilnych zajęciach błyskawicznie wymykasz się z kryjówki.
+
+**Wydarzenie** (sektor 8; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
+
+Z daleka dobiega rozpaczliwy głos.
+
+"Przyłącz się do nas. Wspólnie rozbijemy to bezprawie."
+
+Odzywa się inny głos.
+
+"Ratujemy czas przed ich żałosną, nędzną śmiercią. To święty uczynek."
+
+Inny głos mówi podekscytowany.
+
+"Zostań fantomowym złodziejem. Fantomowym, rozumiesz? Sprawiedliwym złodziejem. Nie, raczej rozbójnikiem sprawiedliwości?"
+
+...Może wykorzystamy tę sposobność, by ich przechytrzyć.
+
+**Wybór 1:** Udajemy, że się przyłączamy.
+
+*Dalej: Jurodiwi (ciąg dalszy poniżej).*
+
+**Wybór 2:** Odmawiamy.
+
+"Odmowa...? Odrzuciliście naszą propozycję...?"
+
+"Nie, wręcz lepiej. Jeszcze nie nadszedł czas, by nasza istota wyszła na jaw."
+
+"Z początku i tak im nie wierzyłem!"
+
+"Trzeba było być ostrożniejszym! Już usłyszeli nasz cel!"
+
+Głosy zdają się chwilę kłócić między sobą, po czym postać w końcu podchodzi.
+
+"Zapomnijcie o tej rozmowie. Widocznie złożyliśmy propozycję w pośpiechu, bez porozumienia nawet wśród nas."
+
+**Jurodiwi — ciąg dalszy** *(po wyborze „Udajemy, że się przyłączamy.”)*
+
+*Wybór:* Kto udawać będzie chętnego?
+
+*Sukces:* Grzesznik skinął na mnie znak i ruszył naprzód.
+
+"Doskonały wybór! Usuniemy ci mózg i przyjmiemy cię do siebie."
+
+"Czas nagli. Na razie ofiarujemy ci to..."
+
+Grzesznik zwyczajnie chwyta to, co mu podają, i — nie oglądając się za siebie — tup-tup wraca do nas.
+
+"... A?"
+
+"M-musisz posłuchać do końca! Bo ty..."
+
+"Głupie stwory! Nie rozumiecie? Nas oszukali!"
+
+Nie zważaliśmy na nic i ruszyliśmy tam, gdzie mieliśmy początkowo iść.
+
+*Porażka:* Grzesznik skinął na mnie znak i ruszył naprzód.
+
+Wtedy rozległy się głosy — inne niż te sprzed chwili.
+
+"Zaraz, a czemu mamy im ufać?"
+
+"Machnęlibyśmy ręką i szli dalej! Przecież niezweryfikowanych nie..."
+
+"Przykro mi. Najwyraźniej zaproponowaliśmy, zanim sami doszliśmy do zgody. Zapomnijcie wszystko, co było."
+
+Grzesznik dołożył jeszcze parę słów obrony, jakby mu to na prawdę leżało...
+
+"A jeśli nie zapomnicie, będziemy musieli zabrać wasz czas."
+
+Ów człowiek najwyraźniej nie zamierzał zmieniać zdania; mknął obok nas bez zatrzymania.
+
+**Wydarzenie** (sektor 9; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
+
+Zawracamy za róg i natykamy się na dość topornie namalowany plakat.
+
+Na plakacie krótka treść obok małej notki z drogowskazem.
+
+'Czas ci siada na karku, a w środku tylko frustracja? Przyłącz się do Yurodiviye.
+
+Zgadzasz się żyć, pozwoliwszy bezprawiu deptać cię po twarzy?
+
+Czy wolisz żyć, by je zburzyć?
+
+Pragnij, pragnij mocno!
+
+Zabierz ten plakat; niech będzie twym biletem kolejowym.
+
+Pod *** zaułkiem, twarzą do *** drogi, idź w tempie 120 km na dzień. Sam.'
+
+**Wybór 1:** Zrywamy plakat i kierujemy się we wskazane miejsce.
+
+*Dalej: Jurodiwi (ciąg dalszy poniżej).*
+
+**Wybór 2:** Ignorujemy plakat.
+
+Ciekawi mnie, do czego Yurodiviye rekrutują, lecz trwonić tu czas wydaje się stratą.
+
+Odrywam wzrok od plakatu i spieszymy dalej z Grzesznikami.
+
+**Wybór 3:** Wymachujemy Chalice of Trickle-down
+
+Z daleka ktoś się zbliża.
+
+"Zaraz, ten kielich..."
+
+"No certo, słyszałem opowieści. Ktoś, kto pracuje ku redystrybucji bogactwa, choć nie nosi naszej barwy..."
+
+"Trudna droga, towarzyszu... ta maszyna się przyda, weź."
+
+Widocznie pomylił nas z kimś. Klepnął mnie w ramię i zostawił coś w moich dłoniach.
+
+**Jurodiwi — ciąg dalszy** *(po wyborze „Zrywamy plakat i kierujemy się we wskazane miejsce.”)*
+
+*Wybór:* Kto rozczyta wskazówki zbiórki?
+
+*Sukces:* Gdy my się kryliśmy, Grzesznik rozczytał szyfr z plakatu i ruszył w wyznaczone miejsce.
+
+Chwilę potem Grzesznik krótko porozmawiał z kimś i wrócił do nas z czymś, co wygląda na mechanizm jakiejś maszyny.
+
+*Porażka:* Gdy my się kryliśmy, Grzesznik rozczytał szyfr z plakatu i ruszył w wyznaczone miejsce.
+
+Ale...
+
+... nikt się nie zjawił.
+
+Zamiast tego zza pleców dostrzegliśmy bandę ludzi w dziwnych szalikach.
+
+"Wg zapisu, mieli przyjść w pojedynkę... wy, psy T Corp.?"
+
+... Wygląda na to, że walka będzie nieunikniona.
+
+*Walka po porażce:*
+
+- **Fala 1:** Agresywny Jurodiwy ×2 (poz. 55); Bystry Jurodiwy ×3 (poz. 55)
+
 **Spotkanie 9 · Walka z Anomalią** (sektor 9; ścieżka 2 z 3) — *Głębia Rozpruwacza Czasu*
 
 - **Fala 1:** Poborca 2. Klasy T Corp. ×2 (poz. 55); Poborca 3. Klasy T Corp. - Neutralizacja ×2 (poz. 55); Poborca 3. Klasy T Corp. - Tłumienie ×1 (poz. 55)
+
+**Wydarzenie · Ulice T Corp.** (sektor 9; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
+
+Ludzie każdego stanu, z różną liczbą godzin do dyspozycji w ciągu dnia, mówią i poruszają się w różnym tempie.
+
+Dźwięk tej dziwnej nierówności napełnia ulicę niespójnością.
+
+W tym chaosie dwoje ludzi przykuwa twoją uwagę.
+
+Bogato wyglądający młodzieniec, mimo oczywistego dostatku czasu, szybko rusza w stronę ulic...
+
+... a biednie wyglądający starzec, mimo oczywistego niedostatku czasu, powoli wchodzi do zaułka z pogodną miną.
+
+Kogo śledzić?
+
+**Wybór 1:** Śledzimy młodzieńca.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Śledzimy starca.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 3:** Nie śledzimy nikogo.
+
+Oni po prostu zajmują się swoimi sprawami, spędzając swój czas po swojemu.
+
+Czemu ich ścigać? My też wydamy nasz czas po swojemu.
+
+Rozmyślając o nierówności czasu, szliście dalej ulicą.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Śledzimy młodzieńca.”)*
+
+*Wybór:* Kto wyruszy?
+
+*Sukces:* Ledwo dogoniwszy młodzieńca, Grzesznik pyta, co go tak spieszy.
+
+Młodzieniec wciąż zerka na zegarek, wyraźnie niecierpliwiąc się nawet dokończeniem pytania Grzesznika. Co rusz przechadza się z miejsca na miejsce.
+
+"Musisz pracować szybko, żeby zdobyć więcej czasu!"
+
+"Ten właściciel fabryki? Pewno ma o dziesięć godzin życia więcej niż ja!"
+
+Grzesznik nachyla się i pyta młodzieńca: "na co zamierzasz zużyć cały ten czas?"
+
+"Im więcej czasu, tym więcej godzin mogę pracować! A, spóźniam się! Biegnę, pa!"
+
+Młodzieniec pośpiesznie wpada do budynku.
+
+Nigdy się nie dowiedzieliśmy, na co naprawdę chciał wydać cały ten czas.
+
+Wygląda na to, że w pośpiechu coś upuścił...
+
+Lecz jest już za daleko, by mu to oddać.
+
+*Porażka:* Nie zdołałeś dogonić młodzieńca.
+
+No cóż.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Śledzimy starca.”)*
+
+*Wybór:* Kto wyruszy?
+
+*Sukces:* Pytasz starca: "Jak możesz się tak uśmiechać, skoro jasne jest, że masz tak mało czasu?"
+
+Starzec łagodnie się uśmiecha, po czym zaczyna coś pisać na kartce.
+
+'Życie to nie kwestia tego, ile mamy czasu.'
+
+'Prawdziwie istotne jest to, jak zużywamy dany nam czas.'
+
+'Jakże mogłbym przybrać inną minę niż uśmiech, skoro w tej chwili przydana mi jest chwila wytchnienia w tak spieszącym się świecie?'
+
+Starzec powoli zawraca i odchodzi.
+
+Wygląda na to, że coś zostawił.
+
+Podnosisz wzrok, by mu to oddać... lecz starca już nie ma.
+
+*Porażka:* Pytasz starca: "Jak możesz się tak uśmiechać, skoro jasne jest, że masz tak mało czasu?"
+
+Starzec łagodnie się uśmiecha, po czym zaczyna coś pisać na kartce.
+
+Nie mamy czasu na te bzdury.
+
+Spieszysz swoją drogą, zostawiając starca za sobą.
 
 **Spotkanie 10 · Trudna walka** (sektor 10; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
 
@@ -2697,13 +3755,47 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Agresywny Jurodiwy ×1 (poz. 55); Agresywny Jurodiwy ×1 (poz. 55); Agresywny Jurodiwy ×1 (poz. 55); Bystry Jurodiwy ×1 (poz. 55); Bystry Jurodiwy ×1 (poz. 55); Agresywny Jurodiwy ×1 (poz. 55) (wsparcie); Agresywny Jurodiwy ×1 (poz. 55) (wsparcie); Bystry Jurodiwy ×1 (poz. 55) (wsparcie); Kapitan Jurodiwych z Dystryktu 20 ×1 (poz. 55) (wsparcie)
 
+**Wydarzenie · Odnowienie Lochu „Czas Zabijania Czasu” — Synteza** (sektor 11) — *Głębia Rozpruwacza Czasu*
+
+Zastajemy znajome miejsce odpoczynku.
+
+Wejście jest zamknięte, a na szklanych drzwiach przylepiona jest nota.
+
+„Przepraszamy. Z powodów osobistych właściciela nie jesteśmy dziś otwarci.”
+
+„W zamian urządzenie Syntezy pozostaje dostępne; klienci pragnący skorzystać z Syntezy uprzejmie proszeni są o użycie urządzenia obok wejścia!”
+
+Co robimy?
+
+**Wybór 1:** Spróbujemy włożyć Srebrną Kopertę Zegara i Grawerowane Wskazówki Zegara.
+
+Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.
+
+**Wybór 2:** Spróbujemy włożyć Srebrną Kopertę Zegara i Zardzewiałe Wskazówki Zegara.
+
+Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.
+
+**Wybór 3:** Spróbujemy włożyć Zblakłą Kopertę Zegara i Grawerowane Wskazówki Zegara.
+
+Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.
+
+**Wybór 4:** Spróbujemy włożyć Zblakłą Kopertę Zegara i Zardzewiałe Wskazówki Zegara.
+
+Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.
+
+**Wybór 5:** Nie ma niczego, co wydawałoby się właściwe do włożenia w to urządzenie.
+
+Nie posiadamy niczego szczególnie nadającego się do włożenia w urządzenie.
+
+Nie pozostaje nic innego, jak zawrócić na drogę.
+
 **Spotkanie 12 · Walka z bossem** (sektor 12) — *Głębia Rozpruwacza Czasu*
 
 - **Fala 1:** Rozpruwacz Czasu ×1 (poz. 55); Rozłożone Rozpruwacze Czasu ×3 (poz. 55); Rozpruwacz Czasu ×1 (poz. 55) (wsparcie)
 
 #### Agresywny Jurodiwy
 
-*Wystąpienia: ×15 (poz. 55) · też jako wsparcie.*
+*Wystąpienia: ×20 (poz. 55) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                            |
 | ----------------- | ------------------------------------------------------------------ |
@@ -2751,7 +3843,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Bystry Jurodiwy
 
-*Wystąpienia: ×11 (poz. 55) · też jako wsparcie.*
+*Wystąpienia: ×16 (poz. 55) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                            |
 | ----------------- | ------------------------------------------------------------------ |
@@ -2799,7 +3891,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Poborca 2. Klasy T Corp.
 
-*Wystąpienia: ×14 (poz. 55).*
+*Wystąpienia: ×19 (poz. 55).*
 
 | Parametr          | Wartość                                                               |
 | ----------------- | --------------------------------------------------------------------- |

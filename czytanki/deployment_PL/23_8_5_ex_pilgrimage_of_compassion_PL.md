@@ -1700,9 +1700,9 @@ na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakła
 
 ### Loch Pielgrzymki dobrej woli
 
-**Loch Pielgrzymki dobrej woli — walki**
+**Loch Pielgrzymki dobrej woli — walki i wydarzenia**
 
-*Walki lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden; pozostałe mogą być też wydarzeniami). Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
 
 **Spotkanie 1 · Walka** (sektor 1; ścieżka 1 z 3) — *Głębia Mayors*
 
@@ -1715,6 +1715,194 @@ na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakła
 **Spotkanie 3 · Walka** (sektor 1; ścieżka 3 z 3) — *Głębia Mayors*
 
 - **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×3 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
+
+**Wydarzenie** (sektor 2; ścieżka 1 z 2) — *Głębia Mayors*
+
+Na placu wsi huczy gwar.
+
+Mieszkańcy, zgromadzeni wokół jednej osoby, wymierzają w nią groźby.
+
+"Zły czarnoksiężnik zniknął, to czemu nieszczęście nie ustaje? Wyjaśnij!"
+
+"Mów prawdę! Nie mogłeś znieść blasku świetności Iberii, co?! Gdyby nie nieszczęście, które sprowadziliście, my..."
+
+"Ja... ja tylko... chciałem przekazać notatki badawcze..."
+
+"Co? Jak walczyć z morskimi potworami? A teraz chcecie nam pomagać? Wiadomość — jest za późno! Te skrawki papieru nic nam nie pomogą."
+
+Miejscowi są głęboko przekonani, że nieszczęście sprowadzili tu Ægirzy.
+
+**Wybór 1:** Odwracamy się od sceny.
+
+Istnienie jako Ægir stało się już zbrodnią.
+
+Jesteśmy obcy — nie nasza sprawa wtrącać się, nie znając tego, co się tu wydarzyło.
+
+Zanim się zdecydowaliśmy, jednostronna przemoc zaległa na Ægirianinie.
+
+Pobiegliśmy na pomoc, lecz jego serce, już starte na miazgę... wygląda na to, że — w przeciwieństwie do rozsypanych na ziemi notatek — nie da się go już podnieść.
+
+Aż do naszego odejścia samotny Ægirianin gapił się pustym wzrokiem w nic.
+
+**Wybór 2:** Najpierw trzeba ich powstrzymać.
+
+Czuję, że tłum zwraca się ku nam.
+
+"Zły czarnoksiężnik wywołał Wielką Ciszę."  
+"Udawał, że pracuje dla nas, ale w istocie pałał zazdrością o wspaniałą świetność Iberii."  
+"Nie próbujcie nas powstrzymywać, obcy."  
+"Oni też przybyli stamtąd, z tego samego morza co ów czarnoksiężnik."
+
+W oczach protestujących Grzeszników widziały się wygłodzone, wytarte twarze mieszkańców.
+
+Mieszkaniec, czule tulący puste zawiniątko z tkaniny.  
+Małe dziecko, w dłoniach trzymające laskę i kapelusz o rozmiarach zbyt wielkich na jego głowę.
+
+"... Ci ludzie stracili coś drogocennego."
+
+"A ci, którzy stracili coś drogocennego, nie widzą przed sobą nic."
+
+"Nie podołaliby, gdyby nie musieli wylewać emocji."
+
+W ten sposób oczyszczali swój smutek.
+
+W tej wielkiej katastrofie, która pochłonęła Iberię... nie dało się odczytać żadnych emocji ani zamiaru.
+
+Więc ostrzą swoją zatratę w bezwładny gniew ku tym, którzy przyszli z tego samego morza.
+
+"Dlatego... ktoś musi wyprostować kierunek, w który celują ich ostrza."
+
+\<Irene?>
+
+"Odstąpcie, obywatele."
+
+"Nawet gdybyśmy uznali, że ów Ægir ma na sumieniu zbrodnie, wykonanie kary należy do jurysdykcji Inkwizycji."
+
+"A jeśli Ægir jest niewinny... to zwroćcie uwagę, że wasze postępowanie jest nie do zaakceptowania."
+
+Zdawało się, że Irene zdołała zasiać w tłumie zadumę — powoli oddalali się od Ægirianina...
+
+Aż w końcu rozpłynęli się jak mgła.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Najpierw trzeba ich powstrzymać.”)*
+
+"Dziękuję."
+
+"... Jak widzicie, pochodzę z Ægir."
+
+"Od czasów Wielkiej Ciszy poświęciłem się badaniom nad Seabornami i Piętnem Morza Otchłani, by pomóc mieszkańcom lądu."
+
+"Nie wiem, gdzie podziali moi współpracownicy, ale..."
+
+"Cóż to już dziś za różnica?"
+
+"Nie chcą mojej pomocy, to po co mi ją dawać?
+
+Doświadczenie z Iberii zdaje się go przygnębić.
+
+**Wybór 1:** Im może na tym nie zależeć, lecz zawsze znajdzie się ktoś, kto potrzebuje pomocy.
+
+*Dalej: Iberczycy i Ægirowie - #3 (ciąg dalszy poniżej).*
+
+**Wybór 2:** Chyba lepiej wrócisz do Ægir.
+
+"Sytuacja w naszej ojczyźnie — to znaczy w Ægir — też nie wygląda najlepiej."
+
+"Na razie jakoś ich powstrzymujemy, ale... wkrótce będziemy u kresu sił."
+
+"Powinniśmy połączyć siły z mieszkańcami lądu... lecz przy tym stanie rzeczy to niczym marzenie."
+
+Spojrzał smutnym wzrokiem na swoje notatki badawcze.
+
+"Chyba będę musiał... poszukać drogi powrotnej do Ægir."
+
+"Choć to kruche, wciąż tęsknię za bezpiecznym domem w ojczyźnie."
+
+Ægirianin, tuląc notatki do piersi, odszedł gdzieś chwiejnym krokiem.
+
+**Iberczycy i Ægirowie - #3 — ciąg dalszy** *(po wyborze „Im może na tym nie zależeć, lecz zawsze znajdzie się ktoś, kto potrzebuje pomocy.”)*
+
+Im może na tym nie zależeć, lecz zawsze znajdzie się ktoś, kto potrzebuje pomocy.
+
+*Wybór:* Kto zabierze głos?
+
+*Sukces:* "... Możliwe. Może po prostu różnili się pragnienia."
+
+"Muszę podchodzić ostrożniej. I... kierunek badań... chyba nieco inaczej. '
+
+"Może szukać sposobu, by odbudować ziemię, którą wyniszczyła sól."
+
+"Ach, jeśli wybieracie się w morze, przyjmiecie to?"
+
+"To notatki badawcze zbierane latami o Sea Terrorach. Weźcie je; wam, może, znajdą większe zastosowanie niż mnie czy mieszkańcom lądu."
+
+Po wręczeniu notatek Ægir odchodzi, z ulgą na twarzy.
+
+*Porażka:* "Być może."
+
+"Ale... groźba morza nie zniknie, bo odwrócicie od niej wzrok."
+
+"Nie wolno jej lekceważyć, choćby na razie jej tu nie było."
+
+"Ægir ściśle przytula do piersi notatki badawcze i odchodzi, postanowiony."
+
+**Wydarzenie** (sektor 2; ścieżka 2 z 2) — *Głębia Mayors*
+
+Napotykamy jaskinię, w której spoczywają wraki statków i złote skarby naniesione przez fale.
+
+Rozmaite obce posągi i lśniące złote monety...
+
+Pełno tu nagromadzonych kosztowności.
+
+"Hej, zapiski mówią, że to statek żeglujący po całej Terra."
+
+"Chyba okręt podboju zbudowany w złotym wieku Iberii."
+
+"O, tu jest napisane, że to złoty puchar wykonany w Sargon."
+
+"Flota ze strzelistymi żaglami, niezrównana technika... i chciwość króla — oto rezultat."
+
+"Dziś to... chwała, którą ledwo zdołamy odzyskać."
+
+Na zewnątrz byłyby bezcenne, lecz nic z tego nie wygląda na użyteczne w obecnej sytuacji.
+
+Czy przyjrzeć się jeszcze raz, na wszelki wypadek?
+
+**Wybór 1:** To wystarczy. Ruszamy dalej.
+
+Wygląda na to, że przyglądaliśmy się już wystarczająco.
+
+**Wybór 2:** Przyglądamy się dłużej.
+
+*Dalej: Wspaniała Przeszłość Iberii (ciąg dalszy poniżej).*
+
+**Wspaniała Przeszłość Iberii — ciąg dalszy** *(po wyborze „Przyglądamy się dłużej.”)*
+
+*Wybór:* Kto wyjdzie naprzód?
+
+*Sukces:* Grzesznik wygrzebał ze znoszonej torby złoty kompas.
+
+Napis na kompasie wskazuje, że to artefakt z czasów wielkich ekspedycji, w który tkwi dziwna moc.
+
+"Jak ten artefakt mógł przetrwać tak nietknięty...?"
+
+"To miejsce jest jedynie mostem, złożonym z rzeczy wyrwanych z nieświadomości zbiorowej, najbardziej pasujących do głębin."
+
+"Może istnieć gdzieś naprawdę, ale jednocześnie może nie być rzeczywiste."
+
+Irene wpatruje się w kompas, kusząc się...
+
+... po czym odwraca głowę, jakby pogodziła się z tym, że artefakt nie jest prawdziwy.
+
+*Porażka:* Grzesznik przetrząsał okolicę przez chwilę, ale nic to nie dało.
+
+"Coś... chyba nic tu więcej nie znajdziemy."
+
+"Najlepiej wyruszać, póki słonko nie zajdzie."
+
+Postanowiliśmy ruszać dalej.
 
 **Spotkanie 4 · Walka z Anomalią** (sektor 3; ścieżka 1 z 3) — *Głębia Mayors*
 
@@ -1735,6 +1923,264 @@ na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakła
 **Spotkanie 8 · Trudna walka z Anomalią** (sektor 4; ścieżka 2 z 2) — *Głębia Mayors*
 
 - **Fala 1:** Biegacz Wybrzeża ×2 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Żniwiarz Morskiej Niecki ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie)
+
+**Wydarzenie** (sektor 5; ścieżka 1 z 3) — *Głębia Mayors*
+
+Na stromym, nadmorskim klifie...
+
+Starzec wpatruje się w daleki ocean przez porywisty wiatr.
+
+**Wybór 1:** Podchodzimy bliżej.
+
+Zapytaliśmy starca, co tu robi; obrócił się i otworzył usta z radosnym śmiechem.
+
+"Kiedyś byłem latarnikiem. Niosłem światło Oka Iberii na ciemne morze."
+
+"Więc teraz przypatruję się morzu i latarni poza hukiem fal."
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Oddalamy się.
+
+Odeszliśmy, zostawiając starca.
+
+Gdy się obejrzałem, na klifie nie było już śladu starca.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Podchodzimy bliżej.”)*
+
+W stronę, którą wskazuje starzec, nie widać żadnej latarni.
+
+Jedynie wysokie fale co chwilę uderzają o klif.
+
+"Bardzo tęsknię za tamtymi dniami, gdy jaśnieje oświetlałem ogromny ocean."
+
+"Gdy Wielka Cisza przyszła i minęła, Iberia stała się zbyt... cicha, zbyt ciemna."
+
+Starzec maca klucz w dłoni, patrząc na morze pełne tęsknoty.
+
+**Wybór 1:** Rzec starcowi, by odszedł od klifu; to niebezpieczne.
+
+"He he he..."
+
+"Nie martw się tak. Latarnia wznosiła się jeszcze wyżej niż ten klif."
+
+"Dla latarnika taka wysokość to nic."
+
+"No ale... tak, tak. Dzień się robi ciemny; chyba czas wracać."
+
+"Cudownej podróży, przyjaciele."
+
+Gdy po pożegnaniu ze starcem schodziliśmy z klifu, zza pleców dobiegł nas szum fal.
+
+Na klifie nie było już śladu starca.
+
+**Wybór 2:** Pytamy, czy ów klucz należał do latarni.
+
+*Dalej: Opowieść o latarnikach i Wielkiej Ciszy — #3 (ciąg dalszy poniżej).*
+
+**Opowieść o latarnikach i Wielkiej Ciszy — #3 — ciąg dalszy** *(po wyborze „Pytamy, czy ów klucz należał do latarni.”)*
+
+*Sukces:* "... To ostatni dowód w tym świecie, że to światło naprawdę istniało tam, na morzu."
+
+"Stróż latarni zawsze nosił przy sobie trzy klucze — jednym otwierał drzwi, drugim wysyłał rozkazy, a trzecim rozświetlał morze."
+
+"Teraz żadnego z tych zadań już nie spełnią."
+
+"... Weźcie."
+
+"Nie wiem, dokąd zmierzacie, ale może jeden z tych kluczy się przyda."
+
+Chcieliśmy odmówić, lecz starzec uparcie wciskał mi klucz w dłoń.
+
+"Pamiętajcie."
+
+"Pamiętajcie, że tu kiedyś stała latarnia. Że morze nie zawsze było ciemne."
+
+Gdy schodziliśmy ze skalnego urwiska po pożegnaniu ze starcem, od tyłu dobiegł huk rozbijających się fal.
+
+Na urwisku starca już nie było.
+
+*Porażka:* "... To ostatni dowód w tym świecie, że to światło naprawdę istniało tam, na morzu."
+
+"Hehe... nie musicie aż tak zasłuchiwać się w gadanie starego człowieka."
+
+"Po twarzach widzę, że ani wam to nie ciekawe, ani zbędne."
+
+"Zmierzcha. Raczcie wracać, dokąd trzeba."
+
+Gdy schodziliśmy ze skalnego urwiska po pożegnaniu ze starcem, od tyłu dobiegł huk rozbijających się fal.
+
+Na urwisku starca już nie było.
+
+**Wydarzenie** (sektor 5; ścieżka 2 z 3) — *Głębia Mayors*
+
+Przed naprężonym budynkiem ustawia się długa kolej ludzi.
+
+W środku ludzie w kapturach wręczają przybywającym coś z sobie znanych rzeczy.
+
+"To wszystko dzięki łasce oceanu."
+
+"Nie, nie. Chcemy tylko pomóc zapełnić wasze puste brzuchy... hm?"
+
+"Nie widzieliśmy was tu wcześniej. Wyglądacie na przybyłych z daleka — proszę, wejdźcie."
+
+"Jako nowym, prosimy wszystkich o wyrozumiałość."
+
+Ludzie w kapturach wlekli nas do środka.
+
+"Niewiele mamy, lecz... to powinno choć trochę zapełnić głód."
+
+Suszona ryba... Według Amiyi i Ireny to chyba jedzenie nazywane łuskozwierzem.
+
+**Wybór 1:** Ustępujemy miejsca innym.
+
+Z boków czuć głodne spojrzenia, więc cicho oddajemy jedzenie sąsiadującemu człowiekowi.
+
+Nim chwilę minęła, zaczął rzucać w siebie suszone kawałki, jakby kilka dni nie jadł.
+
+Bez zwolnienia tempa dostanie choroby żołądka...
+
+Nie mamy powodu, by tu zostawać; wyszliśmy na zewnątrz.
+
+W tej chwili poczułem na karku spojrzenie — jakby ludzie w kapturach wpatrywali się w nas, gdy odchodziliśmy...
+
+ale udało nam się przyspieszyć kroku i zniknąć.
+
+**Wybór 2:** Wsuwamy je do torby i udajemy, że zjedliśmy.
+
+*Dalej: Kościół Głębin rozdaje tu jedzenie z Sea Terrorów pod przykrywką pomocy, by zamienić Iberczyków w Sea Terrory (ciąg dalszy poniżej).*
+
+**Kościół Głębin rozdaje tu jedzenie z Sea Terrorów pod przykrywką pomocy, by zamienić Iberczyków w Sea Terrory — ciąg dalszy** *(po wyborze „Wsuwamy je do torby i udajemy, że zjedliśmy.”)*
+
+*Wybór:* Kto wyjdzie naprzód?
+
+*Sukces:* "Cieszę się, że posmakowaliście."
+
+"Ale... ciekawi mnie, czy naprawdę dobrze wam smakowało."
+
+Grzesznik spokojnie odparł: smak był wprawdzie osobliwy, ale bardzo nam smakowało.
+
+Wtedy gospodarz zdaje się zrzucać podejrzenia i odwraca głowę.
+
+"Bardzo mnie cieszy, że smakowało."
+
+"Zapraszamy znowu, wtedy poczęstujemy was więcej."
+
+Nie było powodu, by dłużej tu trwać, więc wyszliśmy na zewnątrz.
+
+W tej chwili poczułem na potylicy ukłucie, jakby ludzie w kapturach wpatrywali się w nas na odchodnym...
+
+... lecz przyspieszyliśmy kroku i zniknęliśmy.
+
+*Porażka:* "Cieszę się, że posmakowaliście."
+
+"Ale... ciekawi mnie, czy naprawdę dobrze wam smakowało."
+
+Grzesznik natychmiast odparł: smak był wprawdzie osobliwy, ale bardzo nam smakowało.
+
+Wtedy gospodarz zdaje się zrzucać podejrzenia i odwraca głowę...
+
+"... Widzę, że jednak nie posmakowaliście."
+
+"Ukryliście jedzenie, zamiast je zjeść."
+
+Wszystkie spojrzenia — także tych w kapturach — obracają się ku nam.
+
+Zamarliśmy na moment w tej upiornej atmosferze...
+
+... lecz gdy ludzie w kapturach ruszyli pędem w naszą stronę, prędko wycofaliśmy się z miejsca.
+
+**Wydarzenie** (sektor 5; ścieżka 3 z 3) — *Głębia Mayors*
+
+Wiatr morski wieje między śnieżnobiałymi budynkami.
+
+Ktoś trzyma rozświetloną lampę i rozgląda się wokół, rozświetlając góry ciał morskich potworów.
+
+Sądząc po niemal identycznym ubiorze co Irene... on też pewnie jest Inkwizytorem.
+
+"Czemu cywile zostali na pierwszej linii?"
+
+**Wybór 1:** Inkwizytor prowadzi naszą ewakuację.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Przybyliśmy, by pomóc Inkwizytorom.
+
+"Doceniam intencję."
+
+"Rolą cywila jest powrót w dobrym zdrowiu i przyczynienie się do odrodzenia Iberii."
+
+"Nie musicie poświęcać się na pierwszej linii, by powstrzymać samo morze... bo to rola nas, Inkwizytorów.
+
+Powiedziawszy to, Inkwizytor błyskawicznie ewakuował nas stąd.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Inkwizytor prowadzi naszą ewakuację.”)*
+
+*Wybór:* Kto wyjdzie naprzód?
+
+*Sukces:* "Ach... to Inkwizytor prowadzi was na ewakuację."
+
+"Wyglądacie na nowo przybyłych, Inkwizytorze. Nie zwalniajcie tempa."
+
+"... A, prośba jedna."
+
+"Zaniesiecie tę latarnię do Inkwizycji?"
+
+"Przekażcie, że był Inkwizytor, który przeszedł przez mgły, przez trudności, i... ostatecznie oddał swój los za kraj."
+
+Jasna i ciepła latarnia.
+
+To zapewne ten płomień, o który Inkwizytorzy Iberii walczą z oceanem.
+
+Bierzemy małą, lecz ciężką latarnię i ruszamy dalej.
+
+*Porażka:* "Nie kojarzę tej twarzy."
+
+"Nie wiem, skąd wzięliście się w stroju Inkwizytora, ale... prędko stąd uciekajcie."
+
+"Rolą cywila jest wrócić cało i przyczynić się do odbudowy Iberii."
+
+"Na najświeższym froncie, gdzie blokuje się inwazję morza, w zupełności wystarczą my Inkwizytorzy, którzy oddalismy wszystko dla kraju."
+
+Inkwizytor po tych słowach prędko przeprowadził nas w bezpieczne miejsce.
+
+**Wydarzenie** (sektor 6) — *Głębia Mayors*
+
+W centrum arki, która zdaje się uosabiać Miasto,
+
+w tym miejscu, gdzie wiruje olśniewające światło... pewnie znajduje się Mayors.
+
+"Zróbmy tu krótką przerwę."
+
+"Wszystko w porządku, Doktorze?"
+
+"Wystarczy, że odpocznę chwilę... i będzie dobrze..."
+
+"Fufu... Jeśli nie zadbasz o kondycję, pani Amiya będzie musiała nosić Pana na plecach."
+
+"Tak dobrze... kiedy wrócimy, będę ćwiczył, jak radziła Kal'tsit."
+
+"Hmph. Wykonawczy Kierowniku, gdyby do tego doszło, może Pan polegać na moich plecach."
+
+\<Nie trzeba.>
+
+Może bliskość wizji utopii Mayors i centrum światła coś zmieniła...
+
+Seaborni wokół nas jedynie rzucali nam spojrzenie, nie atakując, i przepływali obok.
+
+W ich spojrzeniu... coś jakby troska; Grzesznicy w większości odwracali wzrok z dziwnym poczuciem.
+
+"Czuję... smutek, żal... może to zaprzeczenia całego czasu, jaki spędziła na rozdrapywaniu tego."
+
+"Czy w ogóle zdołamy sprowadzić panią Mayors z powrotem?"
+
+\<Sprawimy, że wróci. Przecież po to tu weszliśmy.>
+
+\<Odpocznijmy chwilę i ruszajmy.>
+
+**Wybór 1:** Chwila na zebranie się w garść, potem ruszamy.
+
+Po wystarczającym odpoczynku kontynuujemy marsz ku refraktowemu światłu.
 
 **Spotkanie 9 · Walka z bossem** (sektor 7) — *Głębia Mayors*
 
@@ -3795,9 +4241,9 @@ na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakła
 
 ### Loch Pielgrzymki dobrej woli (Trudny)
 
-**Loch Pielgrzymki dobrej woli (Trudny) — walki**
+**Loch Pielgrzymki dobrej woli (Trudny) — walki i wydarzenia**
 
-*Walki lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden; pozostałe mogą być też wydarzeniami). Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
 
 **Spotkanie 1 · Walka** (sektor 1; ścieżka 1 z 3) — *Głębia Mayors*
 
@@ -3810,6 +4256,194 @@ na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakła
 **Spotkanie 3 · Walka** (sektor 1; ścieżka 3 z 3) — *Głębia Mayors*
 
 - **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×3 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
+
+**Wydarzenie** (sektor 2; ścieżka 1 z 2) — *Głębia Mayors*
+
+Na placu wsi huczy gwar.
+
+Mieszkańcy, zgromadzeni wokół jednej osoby, wymierzają w nią groźby.
+
+"Zły czarnoksiężnik zniknął, to czemu nieszczęście nie ustaje? Wyjaśnij!"
+
+"Mów prawdę! Nie mogłeś znieść blasku świetności Iberii, co?! Gdyby nie nieszczęście, które sprowadziliście, my..."
+
+"Ja... ja tylko... chciałem przekazać notatki badawcze..."
+
+"Co? Jak walczyć z morskimi potworami? A teraz chcecie nam pomagać? Wiadomość — jest za późno! Te skrawki papieru nic nam nie pomogą."
+
+Miejscowi są głęboko przekonani, że nieszczęście sprowadzili tu Ægirzy.
+
+**Wybór 1:** Odwracamy się od sceny.
+
+Istnienie jako Ægir stało się już zbrodnią.
+
+Jesteśmy obcy — nie nasza sprawa wtrącać się, nie znając tego, co się tu wydarzyło.
+
+Zanim się zdecydowaliśmy, jednostronna przemoc zaległa na Ægirianinie.
+
+Pobiegliśmy na pomoc, lecz jego serce, już starte na miazgę... wygląda na to, że — w przeciwieństwie do rozsypanych na ziemi notatek — nie da się go już podnieść.
+
+Aż do naszego odejścia samotny Ægirianin gapił się pustym wzrokiem w nic.
+
+**Wybór 2:** Najpierw trzeba ich powstrzymać.
+
+Czuję, że tłum zwraca się ku nam.
+
+"Zły czarnoksiężnik wywołał Wielką Ciszę."  
+"Udawał, że pracuje dla nas, ale w istocie pałał zazdrością o wspaniałą świetność Iberii."  
+"Nie próbujcie nas powstrzymywać, obcy."  
+"Oni też przybyli stamtąd, z tego samego morza co ów czarnoksiężnik."
+
+W oczach protestujących Grzeszników widziały się wygłodzone, wytarte twarze mieszkańców.
+
+Mieszkaniec, czule tulący puste zawiniątko z tkaniny.  
+Małe dziecko, w dłoniach trzymające laskę i kapelusz o rozmiarach zbyt wielkich na jego głowę.
+
+"... Ci ludzie stracili coś drogocennego."
+
+"A ci, którzy stracili coś drogocennego, nie widzą przed sobą nic."
+
+"Nie podołaliby, gdyby nie musieli wylewać emocji."
+
+W ten sposób oczyszczali swój smutek.
+
+W tej wielkiej katastrofie, która pochłonęła Iberię... nie dało się odczytać żadnych emocji ani zamiaru.
+
+Więc ostrzą swoją zatratę w bezwładny gniew ku tym, którzy przyszli z tego samego morza.
+
+"Dlatego... ktoś musi wyprostować kierunek, w który celują ich ostrza."
+
+\<Irene?>
+
+"Odstąpcie, obywatele."
+
+"Nawet gdybyśmy uznali, że ów Ægir ma na sumieniu zbrodnie, wykonanie kary należy do jurysdykcji Inkwizycji."
+
+"A jeśli Ægir jest niewinny... to zwroćcie uwagę, że wasze postępowanie jest nie do zaakceptowania."
+
+Zdawało się, że Irene zdołała zasiać w tłumie zadumę — powoli oddalali się od Ægirianina...
+
+Aż w końcu rozpłynęli się jak mgła.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Najpierw trzeba ich powstrzymać.”)*
+
+"Dziękuję."
+
+"... Jak widzicie, pochodzę z Ægir."
+
+"Od czasów Wielkiej Ciszy poświęciłem się badaniom nad Seabornami i Piętnem Morza Otchłani, by pomóc mieszkańcom lądu."
+
+"Nie wiem, gdzie podziali moi współpracownicy, ale..."
+
+"Cóż to już dziś za różnica?"
+
+"Nie chcą mojej pomocy, to po co mi ją dawać?
+
+Doświadczenie z Iberii zdaje się go przygnębić.
+
+**Wybór 1:** Im może na tym nie zależeć, lecz zawsze znajdzie się ktoś, kto potrzebuje pomocy.
+
+*Dalej: Iberczycy i Ægirowie - #3 (ciąg dalszy poniżej).*
+
+**Wybór 2:** Chyba lepiej wrócisz do Ægir.
+
+"Sytuacja w naszej ojczyźnie — to znaczy w Ægir — też nie wygląda najlepiej."
+
+"Na razie jakoś ich powstrzymujemy, ale... wkrótce będziemy u kresu sił."
+
+"Powinniśmy połączyć siły z mieszkańcami lądu... lecz przy tym stanie rzeczy to niczym marzenie."
+
+Spojrzał smutnym wzrokiem na swoje notatki badawcze.
+
+"Chyba będę musiał... poszukać drogi powrotnej do Ægir."
+
+"Choć to kruche, wciąż tęsknię za bezpiecznym domem w ojczyźnie."
+
+Ægirianin, tuląc notatki do piersi, odszedł gdzieś chwiejnym krokiem.
+
+**Iberczycy i Ægirowie - #3 — ciąg dalszy** *(po wyborze „Im może na tym nie zależeć, lecz zawsze znajdzie się ktoś, kto potrzebuje pomocy.”)*
+
+Im może na tym nie zależeć, lecz zawsze znajdzie się ktoś, kto potrzebuje pomocy.
+
+*Wybór:* Kto zabierze głos?
+
+*Sukces:* "... Możliwe. Może po prostu różnili się pragnienia."
+
+"Muszę podchodzić ostrożniej. I... kierunek badań... chyba nieco inaczej. '
+
+"Może szukać sposobu, by odbudować ziemię, którą wyniszczyła sól."
+
+"Ach, jeśli wybieracie się w morze, przyjmiecie to?"
+
+"To notatki badawcze zbierane latami o Sea Terrorach. Weźcie je; wam, może, znajdą większe zastosowanie niż mnie czy mieszkańcom lądu."
+
+Po wręczeniu notatek Ægir odchodzi, z ulgą na twarzy.
+
+*Porażka:* "Być może."
+
+"Ale... groźba morza nie zniknie, bo odwrócicie od niej wzrok."
+
+"Nie wolno jej lekceważyć, choćby na razie jej tu nie było."
+
+"Ægir ściśle przytula do piersi notatki badawcze i odchodzi, postanowiony."
+
+**Wydarzenie** (sektor 2; ścieżka 2 z 2) — *Głębia Mayors*
+
+Napotykamy jaskinię, w której spoczywają wraki statków i złote skarby naniesione przez fale.
+
+Rozmaite obce posągi i lśniące złote monety...
+
+Pełno tu nagromadzonych kosztowności.
+
+"Hej, zapiski mówią, że to statek żeglujący po całej Terra."
+
+"Chyba okręt podboju zbudowany w złotym wieku Iberii."
+
+"O, tu jest napisane, że to złoty puchar wykonany w Sargon."
+
+"Flota ze strzelistymi żaglami, niezrównana technika... i chciwość króla — oto rezultat."
+
+"Dziś to... chwała, którą ledwo zdołamy odzyskać."
+
+Na zewnątrz byłyby bezcenne, lecz nic z tego nie wygląda na użyteczne w obecnej sytuacji.
+
+Czy przyjrzeć się jeszcze raz, na wszelki wypadek?
+
+**Wybór 1:** To wystarczy. Ruszamy dalej.
+
+Wygląda na to, że przyglądaliśmy się już wystarczająco.
+
+**Wybór 2:** Przyglądamy się dłużej.
+
+*Dalej: Wspaniała Przeszłość Iberii (ciąg dalszy poniżej).*
+
+**Wspaniała Przeszłość Iberii — ciąg dalszy** *(po wyborze „Przyglądamy się dłużej.”)*
+
+*Wybór:* Kto wyjdzie naprzód?
+
+*Sukces:* Grzesznik wygrzebał ze znoszonej torby złoty kompas.
+
+Napis na kompasie wskazuje, że to artefakt z czasów wielkich ekspedycji, w który tkwi dziwna moc.
+
+"Jak ten artefakt mógł przetrwać tak nietknięty...?"
+
+"To miejsce jest jedynie mostem, złożonym z rzeczy wyrwanych z nieświadomości zbiorowej, najbardziej pasujących do głębin."
+
+"Może istnieć gdzieś naprawdę, ale jednocześnie może nie być rzeczywiste."
+
+Irene wpatruje się w kompas, kusząc się...
+
+... po czym odwraca głowę, jakby pogodziła się z tym, że artefakt nie jest prawdziwy.
+
+*Porażka:* Grzesznik przetrząsał okolicę przez chwilę, ale nic to nie dało.
+
+"Coś... chyba nic tu więcej nie znajdziemy."
+
+"Najlepiej wyruszać, póki słonko nie zajdzie."
+
+Postanowiliśmy ruszać dalej.
 
 **Spotkanie 4 · Walka z Anomalią** (sektor 3; ścieżka 1 z 3) — *Głębia Mayors*
 
@@ -3830,6 +4464,264 @@ na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakła
 **Spotkanie 8 · Trudna walka z Anomalią** (sektor 4; ścieżka 2 z 2) — *Głębia Mayors*
 
 - **Fala 1:** Biegacz Wybrzeża ×2 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Żniwiarz Morskiej Niecki ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie)
+
+**Wydarzenie** (sektor 5; ścieżka 1 z 3) — *Głębia Mayors*
+
+Na stromym, nadmorskim klifie...
+
+Starzec wpatruje się w daleki ocean przez porywisty wiatr.
+
+**Wybór 1:** Podchodzimy bliżej.
+
+Zapytaliśmy starca, co tu robi; obrócił się i otworzył usta z radosnym śmiechem.
+
+"Kiedyś byłem latarnikiem. Niosłem światło Oka Iberii na ciemne morze."
+
+"Więc teraz przypatruję się morzu i latarni poza hukiem fal."
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Oddalamy się.
+
+Odeszliśmy, zostawiając starca.
+
+Gdy się obejrzałem, na klifie nie było już śladu starca.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Podchodzimy bliżej.”)*
+
+W stronę, którą wskazuje starzec, nie widać żadnej latarni.
+
+Jedynie wysokie fale co chwilę uderzają o klif.
+
+"Bardzo tęsknię za tamtymi dniami, gdy jaśnieje oświetlałem ogromny ocean."
+
+"Gdy Wielka Cisza przyszła i minęła, Iberia stała się zbyt... cicha, zbyt ciemna."
+
+Starzec maca klucz w dłoni, patrząc na morze pełne tęsknoty.
+
+**Wybór 1:** Rzec starcowi, by odszedł od klifu; to niebezpieczne.
+
+"He he he..."
+
+"Nie martw się tak. Latarnia wznosiła się jeszcze wyżej niż ten klif."
+
+"Dla latarnika taka wysokość to nic."
+
+"No ale... tak, tak. Dzień się robi ciemny; chyba czas wracać."
+
+"Cudownej podróży, przyjaciele."
+
+Gdy po pożegnaniu ze starcem schodziliśmy z klifu, zza pleców dobiegł nas szum fal.
+
+Na klifie nie było już śladu starca.
+
+**Wybór 2:** Pytamy, czy ów klucz należał do latarni.
+
+*Dalej: Opowieść o latarnikach i Wielkiej Ciszy — #3 (ciąg dalszy poniżej).*
+
+**Opowieść o latarnikach i Wielkiej Ciszy — #3 — ciąg dalszy** *(po wyborze „Pytamy, czy ów klucz należał do latarni.”)*
+
+*Sukces:* "... To ostatni dowód w tym świecie, że to światło naprawdę istniało tam, na morzu."
+
+"Stróż latarni zawsze nosił przy sobie trzy klucze — jednym otwierał drzwi, drugim wysyłał rozkazy, a trzecim rozświetlał morze."
+
+"Teraz żadnego z tych zadań już nie spełnią."
+
+"... Weźcie."
+
+"Nie wiem, dokąd zmierzacie, ale może jeden z tych kluczy się przyda."
+
+Chcieliśmy odmówić, lecz starzec uparcie wciskał mi klucz w dłoń.
+
+"Pamiętajcie."
+
+"Pamiętajcie, że tu kiedyś stała latarnia. Że morze nie zawsze było ciemne."
+
+Gdy schodziliśmy ze skalnego urwiska po pożegnaniu ze starcem, od tyłu dobiegł huk rozbijających się fal.
+
+Na urwisku starca już nie było.
+
+*Porażka:* "... To ostatni dowód w tym świecie, że to światło naprawdę istniało tam, na morzu."
+
+"Hehe... nie musicie aż tak zasłuchiwać się w gadanie starego człowieka."
+
+"Po twarzach widzę, że ani wam to nie ciekawe, ani zbędne."
+
+"Zmierzcha. Raczcie wracać, dokąd trzeba."
+
+Gdy schodziliśmy ze skalnego urwiska po pożegnaniu ze starcem, od tyłu dobiegł huk rozbijających się fal.
+
+Na urwisku starca już nie było.
+
+**Wydarzenie** (sektor 5; ścieżka 2 z 3) — *Głębia Mayors*
+
+Przed naprężonym budynkiem ustawia się długa kolej ludzi.
+
+W środku ludzie w kapturach wręczają przybywającym coś z sobie znanych rzeczy.
+
+"To wszystko dzięki łasce oceanu."
+
+"Nie, nie. Chcemy tylko pomóc zapełnić wasze puste brzuchy... hm?"
+
+"Nie widzieliśmy was tu wcześniej. Wyglądacie na przybyłych z daleka — proszę, wejdźcie."
+
+"Jako nowym, prosimy wszystkich o wyrozumiałość."
+
+Ludzie w kapturach wlekli nas do środka.
+
+"Niewiele mamy, lecz... to powinno choć trochę zapełnić głód."
+
+Suszona ryba... Według Amiyi i Ireny to chyba jedzenie nazywane łuskozwierzem.
+
+**Wybór 1:** Ustępujemy miejsca innym.
+
+Z boków czuć głodne spojrzenia, więc cicho oddajemy jedzenie sąsiadującemu człowiekowi.
+
+Nim chwilę minęła, zaczął rzucać w siebie suszone kawałki, jakby kilka dni nie jadł.
+
+Bez zwolnienia tempa dostanie choroby żołądka...
+
+Nie mamy powodu, by tu zostawać; wyszliśmy na zewnątrz.
+
+W tej chwili poczułem na karku spojrzenie — jakby ludzie w kapturach wpatrywali się w nas, gdy odchodziliśmy...
+
+ale udało nam się przyspieszyć kroku i zniknąć.
+
+**Wybór 2:** Wsuwamy je do torby i udajemy, że zjedliśmy.
+
+*Dalej: Kościół Głębin rozdaje tu jedzenie z Sea Terrorów pod przykrywką pomocy, by zamienić Iberczyków w Sea Terrory (ciąg dalszy poniżej).*
+
+**Kościół Głębin rozdaje tu jedzenie z Sea Terrorów pod przykrywką pomocy, by zamienić Iberczyków w Sea Terrory — ciąg dalszy** *(po wyborze „Wsuwamy je do torby i udajemy, że zjedliśmy.”)*
+
+*Wybór:* Kto wyjdzie naprzód?
+
+*Sukces:* "Cieszę się, że posmakowaliście."
+
+"Ale... ciekawi mnie, czy naprawdę dobrze wam smakowało."
+
+Grzesznik spokojnie odparł: smak był wprawdzie osobliwy, ale bardzo nam smakowało.
+
+Wtedy gospodarz zdaje się zrzucać podejrzenia i odwraca głowę.
+
+"Bardzo mnie cieszy, że smakowało."
+
+"Zapraszamy znowu, wtedy poczęstujemy was więcej."
+
+Nie było powodu, by dłużej tu trwać, więc wyszliśmy na zewnątrz.
+
+W tej chwili poczułem na potylicy ukłucie, jakby ludzie w kapturach wpatrywali się w nas na odchodnym...
+
+... lecz przyspieszyliśmy kroku i zniknęliśmy.
+
+*Porażka:* "Cieszę się, że posmakowaliście."
+
+"Ale... ciekawi mnie, czy naprawdę dobrze wam smakowało."
+
+Grzesznik natychmiast odparł: smak był wprawdzie osobliwy, ale bardzo nam smakowało.
+
+Wtedy gospodarz zdaje się zrzucać podejrzenia i odwraca głowę...
+
+"... Widzę, że jednak nie posmakowaliście."
+
+"Ukryliście jedzenie, zamiast je zjeść."
+
+Wszystkie spojrzenia — także tych w kapturach — obracają się ku nam.
+
+Zamarliśmy na moment w tej upiornej atmosferze...
+
+... lecz gdy ludzie w kapturach ruszyli pędem w naszą stronę, prędko wycofaliśmy się z miejsca.
+
+**Wydarzenie** (sektor 5; ścieżka 3 z 3) — *Głębia Mayors*
+
+Wiatr morski wieje między śnieżnobiałymi budynkami.
+
+Ktoś trzyma rozświetloną lampę i rozgląda się wokół, rozświetlając góry ciał morskich potworów.
+
+Sądząc po niemal identycznym ubiorze co Irene... on też pewnie jest Inkwizytorem.
+
+"Czemu cywile zostali na pierwszej linii?"
+
+**Wybór 1:** Inkwizytor prowadzi naszą ewakuację.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Przybyliśmy, by pomóc Inkwizytorom.
+
+"Doceniam intencję."
+
+"Rolą cywila jest powrót w dobrym zdrowiu i przyczynienie się do odrodzenia Iberii."
+
+"Nie musicie poświęcać się na pierwszej linii, by powstrzymać samo morze... bo to rola nas, Inkwizytorów.
+
+Powiedziawszy to, Inkwizytor błyskawicznie ewakuował nas stąd.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Inkwizytor prowadzi naszą ewakuację.”)*
+
+*Wybór:* Kto wyjdzie naprzód?
+
+*Sukces:* "Ach... to Inkwizytor prowadzi was na ewakuację."
+
+"Wyglądacie na nowo przybyłych, Inkwizytorze. Nie zwalniajcie tempa."
+
+"... A, prośba jedna."
+
+"Zaniesiecie tę latarnię do Inkwizycji?"
+
+"Przekażcie, że był Inkwizytor, który przeszedł przez mgły, przez trudności, i... ostatecznie oddał swój los za kraj."
+
+Jasna i ciepła latarnia.
+
+To zapewne ten płomień, o który Inkwizytorzy Iberii walczą z oceanem.
+
+Bierzemy małą, lecz ciężką latarnię i ruszamy dalej.
+
+*Porażka:* "Nie kojarzę tej twarzy."
+
+"Nie wiem, skąd wzięliście się w stroju Inkwizytora, ale... prędko stąd uciekajcie."
+
+"Rolą cywila jest wrócić cało i przyczynić się do odbudowy Iberii."
+
+"Na najświeższym froncie, gdzie blokuje się inwazję morza, w zupełności wystarczą my Inkwizytorzy, którzy oddalismy wszystko dla kraju."
+
+Inkwizytor po tych słowach prędko przeprowadził nas w bezpieczne miejsce.
+
+**Wydarzenie** (sektor 6) — *Głębia Mayors*
+
+W centrum arki, która zdaje się uosabiać Miasto,
+
+w tym miejscu, gdzie wiruje olśniewające światło... pewnie znajduje się Mayors.
+
+"Zróbmy tu krótką przerwę."
+
+"Wszystko w porządku, Doktorze?"
+
+"Wystarczy, że odpocznę chwilę... i będzie dobrze..."
+
+"Fufu... Jeśli nie zadbasz o kondycję, pani Amiya będzie musiała nosić Pana na plecach."
+
+"Tak dobrze... kiedy wrócimy, będę ćwiczył, jak radziła Kal'tsit."
+
+"Hmph. Wykonawczy Kierowniku, gdyby do tego doszło, może Pan polegać na moich plecach."
+
+\<Nie trzeba.>
+
+Może bliskość wizji utopii Mayors i centrum światła coś zmieniła...
+
+Seaborni wokół nas jedynie rzucali nam spojrzenie, nie atakując, i przepływali obok.
+
+W ich spojrzeniu... coś jakby troska; Grzesznicy w większości odwracali wzrok z dziwnym poczuciem.
+
+"Czuję... smutek, żal... może to zaprzeczenia całego czasu, jaki spędziła na rozdrapywaniu tego."
+
+"Czy w ogóle zdołamy sprowadzić panią Mayors z powrotem?"
+
+\<Sprawimy, że wróci. Przecież po to tu weszliśmy.>
+
+\<Odpocznijmy chwilę i ruszajmy.>
+
+**Wybór 1:** Chwila na zebranie się w garść, potem ruszamy.
+
+Po wystarczającym odpoczynku kontynuujemy marsz ku refraktowemu światłu.
 
 **Spotkanie 9 · Walka z bossem** (sektor 7) — *Głębia Mayors*
 
