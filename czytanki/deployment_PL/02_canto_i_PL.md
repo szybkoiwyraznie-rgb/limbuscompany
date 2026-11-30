@@ -2037,7 +2037,7 @@ Może przed naszą opaloną oczodołami rozpostre się kosmos.
 
 **Pasywki:**
 
-- **Niech Popłynie Festiwal Krwi** — Bitwa przechodzi do następnej fazy po pokonaniu wszystkich Clay Dollów.
+- **Niech Popłynie Festiwal Krwi** — Bitwa przechodzi do następnej fazy po pokonaniu wszystkich Lalek z Gliny Zagłady.
 
 #### Płonąca Lalka z Gliny Zagłady
 

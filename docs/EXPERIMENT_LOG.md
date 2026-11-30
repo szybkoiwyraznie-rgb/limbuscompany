@@ -2287,3 +2287,27 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Testy:** +1 (`test_anomaly_action_event_with_follow_up`) — razem 110.
 - **Wydanie:** Czytanki v29 (112 MD, `3 223 456` B, SHA-256
   `6c23b69f…a9ac`); patch v37 bez zmian.
+
+## E-103 · 2026-11-30 · Lalka z Gliny Zagłady i Kalendarz Zagłady w pasywkach i umiejętnościach (K13) — patch v38, Czytanki v30
+
+- **Polecenie właściciela:** „Tak, ujednolicić” — po uwadze, że pasywka
+  Kalendarza Zagłady w Czytankach mówi „…po pokonaniu wszystkich Clay
+  Dollów”, a jednostka w kartach nazywa się „Lalka z Gliny Zagłady”.
+- **Zakres:** 종말 토우 (EN Clay Doll / Doomsday Clay Doll) = **Lalka z Gliny
+  Zagłady**, 종말의 달력 (EN Doomsday Calendar) = **Kalendarz Zagłady** — jak
+  nazwy jednostek (`Enemies` 8003/8713/8733, `AbnormalityGuides`). 9 adresów
+  AI: pasywka „Niech Popłynie Festiwal Krwi” (800201, 139001 — „po pokonaniu
+  wszystkich Lalek z Gliny Zagłady”, KR też 종말 토우), pasywka Lalki
+  (800301, 139101 w Lochach Lustra 7 Extreme — „Zostaje pokonana razem z
+  Kalendarzem Zagłady”), 5 umiejętności Lochów Lustra 7 Extreme („za każdą
+  inną żywą Lalkę z Gliny Zagłady”, rodzaj żeński zamiast „każdego innego
+  żywego”). Tabela `paczki_ai/K13_lalka_z_gliny.tsv`, zwrotka
+  `zwrotki/ai/K13_lalka_z_gliny` (`korekta_ai.py podmiany`; 0 wpisów
+  Tłumacza). W magazynie 0 „Clay Doll” i „Doomsday Calendar”.
+- **Zauważone, poza zakresem:** w opisach pasywek i umiejętności AI zostaje
+  więcej angielskich nazw jednostek (np. Candle of Retribution, Green Slime,
+  Fairy Wine, Tanned Prisoner, Steam Blaster, Sign of Roses) — do osobnej
+  decyzji właściciela.
+- **Wydanie:** patch v38 (`7 691 230` B, SHA-256 `022da8cc…95a5`; `114 982 /
+  193 309` liści, bez zmian liczby); Czytanki v30 (112 MD, `3 223 454` B,
+  SHA-256 `af629217…b9b3`; zmiana tylko w Canto I).

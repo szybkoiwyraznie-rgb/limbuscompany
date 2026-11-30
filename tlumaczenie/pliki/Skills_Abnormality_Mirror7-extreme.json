@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=139101].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Starcia +1 za każdego innego żywego Doomsday Clay Doll",
+      "pl": "[WhenUse] Moc Starcia +1 za każdą inną żywą Lalkę z Gliny Zagłady",
       "kr_sha256": "138f34f24c053635b436c54600eb129e6fd142194fadb07fb25a8576e7f3418b",
       "en_sha256": "82c5240a27857374c20aaf2bb3fd52be5725a79edf05277ae0c8a6f3e3388a47",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=139102].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Starcia +1 za każdego innego żywego Doomsday Clay Doll",
+      "pl": "[WhenUse] Moc Starcia +1 za każdą inną żywą Lalkę z Gliny Zagłady",
       "kr_sha256": "138f34f24c053635b436c54600eb129e6fd142194fadb07fb25a8576e7f3418b",
       "en_sha256": "82c5240a27857374c20aaf2bb3fd52be5725a79edf05277ae0c8a6f3e3388a47",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=139201].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Starcia +2 za każdego innego żywego Doomsday Clay Doll",
+      "pl": "[WhenUse] Moc Starcia +2 za każdą inną żywą Lalkę z Gliny Zagłady",
       "kr_sha256": "ea1508c6775c0bdf725eb24fe2bdff35de910887cd03563dc494cdb30faa571d",
       "en_sha256": "77bd2688b6933d41f5fedbd0c17e0c99ad35e838bbe2cde2fc8e8402e9145bb7",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=139202].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Starcia +2 za każdego innego żywego Doomsday Clay Doll",
+      "pl": "[WhenUse] Moc Starcia +2 za każdą inną żywą Lalkę z Gliny Zagłady",
       "kr_sha256": "ea1508c6775c0bdf725eb24fe2bdff35de910887cd03563dc494cdb30faa571d",
       "en_sha256": "77bd2688b6933d41f5fedbd0c17e0c99ad35e838bbe2cde2fc8e8402e9145bb7",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=139203].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Starcia +2 za każdego innego żywego Doomsday Clay Doll",
+      "pl": "[WhenUse] Moc Starcia +2 za każdą inną żywą Lalkę z Gliny Zagłady",
       "kr_sha256": "ea1508c6775c0bdf725eb24fe2bdff35de910887cd03563dc494cdb30faa571d",
       "en_sha256": "77bd2688b6933d41f5fedbd0c17e0c99ad35e838bbe2cde2fc8e8402e9145bb7",
       "origin": "ai"

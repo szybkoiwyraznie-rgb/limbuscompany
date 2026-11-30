@@ -1,14 +1,14 @@
 # Status
 
-Stan na **2026-11-30** (E-102).
+Stan na **2026-11-30** (E-103).
 
 ## Gdzie jesteśmy
 
-- **Paczka do gry — patch v37:** `LCB_PL_Polski_26917622.zip` (`7 691 214` B,
-  SHA-256 `5e343ab1…ba16`, build Steam **`26917622`**): `2 422` pliki JSON,
+- **Paczka do gry — patch v38:** `LCB_PL_Polski_26917622.zip` (`7 691 230` B,
+  SHA-256 `022da8cc…95a5`, build Steam **`26917622`**): `2 422` pliki JSON,
   **`114 982 / 193 309` = `59,48%`** liści po polsku, fallback EN dla reszty,
   0 znaczników diagnostycznych. Zbudowana z repozytorium (`build_lang.py`).
-- **Czytanki PL v29:** `LCB_Czytanki_PL_2026-11-30_v29.zip` — 112 plików MD w
+- **Czytanki PL v30:** `LCB_Czytanki_PL_2026-11-30_v30.zip` — 112 plików MD w
   6 seriach (fabuła, plik ID, E.G.O, META, Historie Grzeszników, deploymenty),
   jedno polecenie `build_czytanki.py`. W Gicie także fabuła i plik ID EN/KR.
 - **Magazyn przekładów (`tlumaczenie/`):** `1 552` pliki, **`11 934` wpisy
@@ -85,6 +85,9 @@ Stan na **2026-11-30** (E-102).
   rodzaje wydarzeń — test monet (`AbEvents`) i zwykły wybór (`ActionEvents`,
   zapowiedź z `AbEvents`) — z ciągami dalszymi pod wydarzeniem; wszystkie 63
   wydarzenia walk obecne w Czytankach.
+- **Lalka z Gliny Zagłady (E-103):** `K13` — 종말 토우 / 종말의 달력 jak w
+  nazwach jednostek (Lalka z Gliny Zagłady, Kalendarz Zagłady) zamiast
+  angielskich Clay Doll / Doomsday Calendar w 9 opisach pasywek i umiejętności.
 - **AI-tymczasowe:** paczki `P01`–`P87` (D-11) i fala 4 (D-13: komentatorzy,
   piosenki, dymki, dzienniki obserwacji, zdarzenia Anomalii, kwestie E.G.O,
   lore Notatek Dantego, RPGSystem 6 742/6 742, kwestie 76 Tożsamości do
@@ -104,13 +107,13 @@ Stan na **2026-11-30** (E-102).
 ## Następny krok
 
 1. **Właściciel:**
-   - zainstalować i przetestować w grze patch v37 (wobec v36: Jurodiwi/Jurodiwy zamiast Yurodiviye/Yurodivy, opisy bossów Canto X po polsku — E-101; wobec v35: nazwy ustalone z koreańskiego według zasad a/b/c — Sea Terror, Atrybut, Pomocnik, Postawa Dobycia… — E-098;
+   - zainstalować i przetestować w grze patch v38 (wobec v37: Lalka z Gliny Zagłady i Kalendarz Zagłady zamiast Clay Doll / Doomsday Calendar w pasywkach i umiejętnościach — E-103; wobec v36: Jurodiwi/Jurodiwy zamiast Yurodiviye/Yurodivy, opisy bossów Canto X po polsku — E-101; wobec v35: nazwy ustalone z koreańskiego według zasad a/b/c — Sea Terror, Atrybut, Pomocnik, Postawa Dobycia… — E-098;
      wobec v34: polskie nazwy własne w tekstach wydarzeń i pasywek — E-097;
      wobec v33: polskie nazwy Anomalii w Kompendium — E-096;
      wobec v32 kwestie komentatorów bez nadmiarowego „ — E-094; wobec v31 także 1 199
      nazw i opisów przeciwników i umiejętności po polsku — E-092, 1 937
      tekstów AI z formami Tłumacza i bez przecieków etykiet — E-093) i
-     przeczytać Czytanki v29 (nowości: wszystkie wydarzenia Anomalii w walkach, także zwykłe wybory z `ActionEvents` z ciągami dalszymi, np. Kalendarz Zagłady — E-102; Jurodiwi, bez koreańskich notatek z danych gry, przynależność Tożsamości po polsku — E-101; wydarzenia fabularne lochów w miejscu
+     przeczytać Czytanki v30 (nowości: Lalka z Gliny Zagłady w pasywce Kalendarza — E-103; wszystkie wydarzenia Anomalii w walkach, także zwykłe wybory z `ActionEvents` z ciągami dalszymi, np. Kalendarz Zagłady — E-102; Jurodiwi, bez koreańskich notatek z danych gry, przynależność Tożsamości po polsku — E-101; wydarzenia fabularne lochów w miejscu
      na mapie — E-100; wszystkie walki lochów ze zwykłymi
      przeciwnikami i ich karty, wydarzenia Anomalii jako sama narracja — E-099;
      tutoriale lochu 1-11 w „Tekstach z misji” — E-095);

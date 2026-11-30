@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=139001].desc": {
-      "pl": "Bitwa przechodzi do następnej fazy po pokonaniu wszystkich Clay Dollów",
+      "pl": "Bitwa przechodzi do następnej fazy po pokonaniu wszystkich Lalek z Gliny Zagłady",
       "kr_sha256": "3df25a3e0f77d530ce76ca03f755fe860473b56f17d5c1a9f7f8d80c82238c73",
       "en_sha256": "3266657002a3e484df7929d34fac6991c3f24241cfc28b0d5d4d219ecfc62daa",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=139101].desc": {
-      "pl": "nie ginie przy 0 HP; zamiast tego pozostaje na arenie jako jednostka niezdolna do działania, której nie można wybrać jako celu.\nZostaje pokonana razem z Doomsday Calendar",
+      "pl": "nie ginie przy 0 HP; zamiast tego pozostaje na arenie jako jednostka niezdolna do działania, której nie można wybrać jako celu.\nZostaje pokonana razem z Kalendarzem Zagłady",
       "kr_sha256": "cece458fffa6b103732411be6ada8806093a45c2710235073dd90c769834bd9b",
       "en_sha256": "b138138d3d86f921372a9285bf94f5fe7fc36456480800c85052b2f0c78af5fc",
       "origin": "ai"

@@ -173,6 +173,14 @@
     "zwrotki/ai/K12_jurodiwi"
    ],
    "opis": "Korekta (E-101): 유로지비 według kanonu Tłumacza — organizacja Jurodiwi (l.mn.: Jurodiwych, Jurodiwym), członek Jurodiwy — zamiast angielskich Yurodiviye/Yurodivy w tekstach AI (wydarzenia lochu T Corp. i Lochów Lustra, Kompendium, podarunki E.G.O, model postaci, komentator); przy okazji „Tożsamości/należy do Jurodiwi” → dopełniacz „Jurodiwych”. 28 adresów. Tabela paczki_ai/K12_jurodiwi.tsv, tools/korekta_ai.py podmiany (tylko origin: ai — teksty Tłumacza nietknięte). Wpisy zostają origin: ai."
+  },
+  {
+   "id": "K13",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K13_lalka_z_gliny"
+   ],
+   "opis": "Korekta (E-103): 종말 토우 = Lalka z Gliny Zagłady, 종말의 달력 = Kalendarz Zagłady (jak nazwy jednostek w Enemies i AbnormalityGuides) zamiast angielskich Clay Doll / Doomsday Calendar w opisach pasywek i umiejętności Kalendarza Zagłady (Canto I, Lochy Lustra 7 Extreme). 9 adresów. Tabela paczki_ai/K13_lalka_z_gliny.tsv, tools/korekta_ai.py podmiany (tylko origin: ai). Wpisy zostają origin: ai."
   }
  ]
 }
