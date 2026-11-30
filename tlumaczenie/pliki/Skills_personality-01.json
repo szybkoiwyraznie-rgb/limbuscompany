@@ -1291,7 +1291,7 @@
       "origin": "ai"
     },
     "dataList[id=1011002].levelList[level=1].name": {
-      "pl": "Uroczysty Lament dla Żywych",
+      "pl": "Uroczysta Żałoba dla Żywych",
       "kr_sha256": "127ff2bb7395c4d45cb003b1e80f8ec8db705ecae6651982701cdfba2f9642cd",
       "en_sha256": "92d8da8e84e77ce43d1a4358c05a26a97ff4a24642815552240583514b77f85c",
       "origin": "ai"
@@ -1327,7 +1327,7 @@
       "origin": "ai"
     },
     "dataList[id=1011002].levelList[level=2].name": {
-      "pl": "Uroczysty Lament dla Żywych",
+      "pl": "Uroczysta Żałoba dla Żywych",
       "kr_sha256": "127ff2bb7395c4d45cb003b1e80f8ec8db705ecae6651982701cdfba2f9642cd",
       "en_sha256": "92d8da8e84e77ce43d1a4358c05a26a97ff4a24642815552240583514b77f85c",
       "origin": "ai"
@@ -1363,7 +1363,7 @@
       "origin": "ai"
     },
     "dataList[id=1011002].levelList[level=4].name": {
-      "pl": "Uroczysty Lament dla Żywych",
+      "pl": "Uroczysta Żałoba dla Żywych",
       "kr_sha256": "127ff2bb7395c4d45cb003b1e80f8ec8db705ecae6651982701cdfba2f9642cd",
       "en_sha256": "92d8da8e84e77ce43d1a4358c05a26a97ff4a24642815552240583514b77f85c",
       "origin": "ai"
@@ -3973,7 +3973,7 @@
       "origin": "ai"
     },
     "dataList[id=1011702].levelList[level=1].name": {
-      "pl": "Splitting",
+      "pl": "Rozszczepianie",
       "kr_sha256": "e25d5e36212f3042e6518283f625d2f87d1182b4dddf9efb36efc012565fdad0",
       "en_sha256": "56f1d512baead8e090fe38a52a7f6a3bda83a2afc5ded484a532b9da64834c5a",
       "origin": "ai"
@@ -4021,7 +4021,7 @@
       "origin": "ai"
     },
     "dataList[id=1011702].levelList[level=2].name": {
-      "pl": "Splitting",
+      "pl": "Rozszczepianie",
       "kr_sha256": "e25d5e36212f3042e6518283f625d2f87d1182b4dddf9efb36efc012565fdad0",
       "en_sha256": "56f1d512baead8e090fe38a52a7f6a3bda83a2afc5ded484a532b9da64834c5a",
       "origin": "ai"
@@ -4069,7 +4069,7 @@
       "origin": "ai"
     },
     "dataList[id=1011702].levelList[level=4].name": {
-      "pl": "Splitting",
+      "pl": "Rozszczepianie",
       "kr_sha256": "e25d5e36212f3042e6518283f625d2f87d1182b4dddf9efb36efc012565fdad0",
       "en_sha256": "56f1d512baead8e090fe38a52a7f6a3bda83a2afc5ded484a532b9da64834c5a",
       "origin": "ai"
@@ -4261,7 +4261,7 @@
       "origin": "ai"
     },
     "dataList[id=1011705].levelList[level=3].name": {
-      "pl": "Punishing Burnishing Finishing",
+      "pl": "Karzące Polerujące Wykończenie",
       "kr_sha256": "19faa98c5bf566a864ade49fd3ab417fa3d02cb0662e5217b641522a69420cbb",
       "en_sha256": "a955b35ac75fd46e57ec403c7d443d88a170878136645d9701698239c1a20aba",
       "origin": "ai"
@@ -4303,7 +4303,7 @@
       "origin": "ai"
     },
     "dataList[id=1011705].levelList[level=4].name": {
-      "pl": "Punishing Burnishing Finishing",
+      "pl": "Karzące Polerujące Wykończenie",
       "kr_sha256": "19faa98c5bf566a864ade49fd3ab417fa3d02cb0662e5217b641522a69420cbb",
       "en_sha256": "a955b35ac75fd46e57ec403c7d443d88a170878136645d9701698239c1a20aba",
       "origin": "ai"

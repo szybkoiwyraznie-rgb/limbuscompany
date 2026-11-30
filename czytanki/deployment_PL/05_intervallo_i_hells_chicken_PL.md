@@ -235,9 +235,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Etap 3 · Hell’s Chicken
 
-- **Fala 1:** Głowokurczak a.k.a. Bongy ×4 (poz. 28); Głowokurczak a.k.a. Bongy ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 28) (wsparcie)
+- **Fala 1:** Głowokurczak a.k.a. Bongi ×4 (poz. 28); Głowokurczak a.k.a. Bongi ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 28) (wsparcie)
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×6 (poz. 28) · też jako wsparcie.*
 
@@ -264,19 +264,19 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Umiejętność: Bawkbawbawbawk (×6)
+##### Umiejętność: Kokokokok (×6)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Babawbawk (×2)
+##### Umiejętność: Kokokok (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Keghgh (×2)
+##### Umiejętność: Kghgh (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -284,9 +284,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×2 (poz. 28) · też jako wsparcie.*
 
@@ -313,13 +313,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Umiejętność: Baaawkbawk (×6)
+##### Umiejętność: Koookok (×6)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Bawkbabawk (×2)
+##### Umiejętność: Kokokook (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -333,13 +333,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 ### Etap 4 · Hell’s Chicken 2
 
-- **Fala 1:** Głowokurczak a.k.a. Bongy ×2 (poz. 28); Głowokurczak a.k.a. Bongy ×2 (poz. 28); Głowokurczak a.k.a. Bongy ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 28) (wsparcie)
+- **Fala 1:** Głowokurczak a.k.a. Bongi ×2 (poz. 28); Głowokurczak a.k.a. Bongi ×2 (poz. 28); Głowokurczak a.k.a. Bongi ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 28) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 28) (wsparcie)
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×3 (poz. 28) · też jako wsparcie.*
 
@@ -366,19 +366,19 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Umiejętność: Bawkbawbawbawk (×6)
+##### Umiejętność: Kokokokok (×6)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Babawbawk (×2)
+##### Umiejętność: Kokokok (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Keghgh (×2)
+##### Umiejętność: Kghgh (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -386,9 +386,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×4 (poz. 28) · też jako wsparcie.*
 
@@ -415,13 +415,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Umiejętność: Baaawkbawk (×6)
+##### Umiejętność: Koookok (×6)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Bawkbabawk (×2)
+##### Umiejętność: Kokokook (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -435,9 +435,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×2 (poz. 28) · też jako wsparcie.*
 
@@ -470,7 +470,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
 
-##### Umiejętność: Kawkbaawk! (×2)
+##### Umiejętność: Kokooo! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -484,14 +484,14 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 ### Etap 5 · Danie z kurczaka, poproszę
 
-- **Fala 1:** Głowokurczak a.k.a. Bongy ×1 (poz. 28); Głowokurczak a.k.a. Bongy ×2 (poz. 28); Głowokurczak a.k.a. Bongy ×2 (poz. 28)
-- **Fala 2:** Tata Bongy ×1 (poz. 28); Głowokurczak a.k.a. Bongy ×1 (poz. 28); Głowokurczak a.k.a. Bongy ×1 (poz. 28)
+- **Fala 1:** Głowokurczak a.k.a. Bongi ×1 (poz. 28); Głowokurczak a.k.a. Bongi ×2 (poz. 28); Głowokurczak a.k.a. Bongi ×2 (poz. 28)
+- **Fala 2:** Tata Bongi ×1 (poz. 28); Głowokurczak a.k.a. Bongi ×1 (poz. 28); Głowokurczak a.k.a. Bongi ×1 (poz. 28)
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×2 (poz. 28).*
 
@@ -518,19 +518,19 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Umiejętność: Bawkbawbawbawk (×6)
+##### Umiejętność: Kokokokok (×6)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Babawbawk (×2)
+##### Umiejętność: Kokokok (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Keghgh (×2)
+##### Umiejętność: Kghgh (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -538,9 +538,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×2 (poz. 28).*
 
@@ -567,13 +567,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Umiejętność: Baaawkbawk (×6)
+##### Umiejętność: Koookok (×6)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Bawkbabawk (×2)
+##### Umiejętność: Kokokook (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -587,9 +587,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×3 (poz. 28).*
 
@@ -622,7 +622,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
 
-##### Umiejętność: Kawkbaawk! (×2)
+##### Umiejętność: Kokooo! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -636,9 +636,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
-#### Tata Bongy
+#### Tata Bongi
 
 *Wystąpienia: ×1 (poz. 28).*
 
@@ -689,13 +689,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +2 |      4 |    1 |
 
-##### Umiejętność: Keghgh! (×2)
+##### Umiejętność: Kghgh! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          8 |         +6 |      1 |    1 |
 
-##### Umiejętność: Keghgh… (×2)
+##### Umiejętność: Kghgh… (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -709,9 +709,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Etap 6 · Danie z kurczaka, poproszę 2
 
-- **Fala 1:** Głowokurczak a.k.a. Bongy ×3 (poz. 25); Głowokurczak a.k.a. Bongy ×1 (poz. 25); Głowokurczak a.k.a. Bongy ×1 (poz. 25); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie)
+- **Fala 1:** Głowokurczak a.k.a. Bongi ×3 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie)
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×4 (poz. 25) · też jako wsparcie.*
 
@@ -738,13 +738,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Umiejętność: Baaawkbawk (×6)
+##### Umiejętność: Koookok (×6)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Bawkbabawk (×2)
+##### Umiejętność: Kokokook (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -758,9 +758,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×3 (poz. 25) · też jako wsparcie.*
 
@@ -793,7 +793,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
 
-##### Umiejętność: Kawkbaawk! (×2)
+##### Umiejętność: Kokooo! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -807,9 +807,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×2 (poz. 25) · też jako wsparcie.*
 
@@ -842,7 +842,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
 
-##### Umiejętność: Khgaawahk (×2)
+##### Umiejętność: Khgaaok (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -856,10 +856,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
-- **Bongy Nabiera Krzepy** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Nabiera Krzepy** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×1 (poz. 25) · też jako wsparcie.*
 
@@ -886,19 +886,19 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Umiejętność: Bawkbawbawbawk (×6)
+##### Umiejętność: Kokokokok (×6)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Babawbawk (×2)
+##### Umiejętność: Kokokok (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Keghgh (×2)
+##### Umiejętność: Kghgh (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -906,13 +906,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 ### Etap 7 · Kurczakowy MasterChef
 
-- **Fala 1:** Głowokurczak a.k.a. Bongy ×4 (poz. 25); Głowokurczak a.k.a. Bongy ×1 (poz. 25); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie)
+- **Fala 1:** Głowokurczak a.k.a. Bongi ×4 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie)
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×6 (poz. 25) · też jako wsparcie.*
 
@@ -945,7 +945,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
 
-##### Umiejętność: Kawkbaawk! (×2)
+##### Umiejętność: Kokooo! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -959,9 +959,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×3 (poz. 25) · też jako wsparcie.*
 
@@ -994,7 +994,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
 
-##### Umiejętność: Khgaawahk (×2)
+##### Umiejętność: Khgaaok (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1008,10 +1008,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
-- **Bongy Nabiera Krzepy** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Nabiera Krzepy** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×1 (poz. 25) · też jako wsparcie.*
 
@@ -1038,19 +1038,19 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Umiejętność: Bawkbawbawbawk (×6)
+##### Umiejętność: Kokokokok (×6)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Babawbawk (×2)
+##### Umiejętność: Kokokok (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Keghgh (×2)
+##### Umiejętność: Kghgh (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1058,13 +1058,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 ### Etap 8 · Kurczakowy MasterChef
 
-- **Fala 1:** Głowokurczak a.k.a. Bongy ×1 (poz. 25); Głowokurczak a.k.a. Bongy ×2 (poz. 25); Głowokurczak a.k.a. Bongy ×1 (poz. 25); Głowokurczak a.k.a. Bongy ×1 (poz. 25); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie)
+- **Fala 1:** Głowokurczak a.k.a. Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×2 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie)
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×2 (poz. 25) · też jako wsparcie.*
 
@@ -1091,19 +1091,19 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Umiejętność: Bawkbawbawbawk (×6)
+##### Umiejętność: Kokokokok (×6)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Babawbawk (×2)
+##### Umiejętność: Kokokok (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Keghgh (×2)
+##### Umiejętność: Kghgh (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1111,9 +1111,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×3 (poz. 25) · też jako wsparcie.*
 
@@ -1140,13 +1140,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Umiejętność: Baaawkbawk (×6)
+##### Umiejętność: Koookok (×6)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Bawkbabawk (×2)
+##### Umiejętność: Kokokook (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1160,9 +1160,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×2 (poz. 25) · też jako wsparcie.*
 
@@ -1195,7 +1195,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
 
-##### Umiejętność: Kawkbaawk! (×2)
+##### Umiejętność: Kokooo! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1209,9 +1209,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×3 (poz. 25) · też jako wsparcie.*
 
@@ -1244,7 +1244,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
 
-##### Umiejętność: Khgaawahk (×2)
+##### Umiejętność: Khgaaok (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1258,14 +1258,14 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
-- **Bongy Nabiera Krzepy** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Nabiera Krzepy** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
 
 ### Etap 9 · Głębie właściciela: wersja łagodna
 
-- **Fala 1:** Tata Bongy ×1 (poz. 25); Głowokurczak a.k.a. Bongy ×1 (poz. 25); Głowokurczak a.k.a. Bongy ×1 (poz. 25); Głowokurczak a.k.a. Bongy ×1 (poz. 25); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie)
+- **Fala 1:** Tata Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie)
 
-#### Tata Bongy
+#### Tata Bongi
 
 *Wystąpienia: ×1 (poz. 25).*
 
@@ -1316,13 +1316,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +2 |      4 |    1 |
 
-##### Umiejętność: Keghgh! (×2)
+##### Umiejętność: Kghgh! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          8 |         +6 |      1 |    1 |
 
-##### Umiejętność: Keghgh… (×2)
+##### Umiejętność: Kghgh… (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1334,7 +1334,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Kruchy Kurczak** — gdy Część zostaje zniszczona, co turę zyskuje 1 Wrażliwości za każdą Raw Chicken, która padła przed zniszczeniem tej Części.
 - **Potężny Kurczak** — jeżeli Część nie jest zniszczona, co turę zyskuje 1 Wzrost Obrażeń za każdą żywą Raw Chicken.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×2 (poz. 25) · też jako wsparcie.*
 
@@ -1361,13 +1361,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Umiejętność: Baaawkbawk (×6)
+##### Umiejętność: Koookok (×6)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Bawkbabawk (×2)
+##### Umiejętność: Kokokook (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1381,9 +1381,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×2 (poz. 25) · też jako wsparcie.*
 
@@ -1416,7 +1416,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
 
-##### Umiejętność: Kawkbaawk! (×2)
+##### Umiejętność: Kokooo! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1430,9 +1430,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×2 (poz. 25) · też jako wsparcie.*
 
@@ -1465,7 +1465,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
 
-##### Umiejętność: Khgaawahk (×2)
+##### Umiejętność: Khgaaok (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1479,10 +1479,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
-- **Bongy Nabiera Krzepy** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Nabiera Krzepy** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×1 (poz. 25) · też jako wsparcie.*
 
@@ -1509,19 +1509,19 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Umiejętność: Bawkbawbawbawk (×6)
+##### Umiejętność: Kokokokok (×6)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Babawbawk (×2)
+##### Umiejętność: Kokokok (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Keghgh (×2)
+##### Umiejętność: Kghgh (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1529,13 +1529,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
 ### Etap 10 · Głębie właściciela: wersja ostra
 
-- **Fala 1:** Przyprawiony Tata Bongy ×1 (poz. 25); Głowokurczak a.k.a. Bongy ×1 (poz. 25); Głowokurczak a.k.a. Bongy ×1 (poz. 25); Głowokurczak a.k.a. Bongy ×1 (poz. 25); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongy ×1 (poz. 25) (wsparcie)
+- **Fala 1:** Przyprawiony Tata Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie); Głowokurczak a.k.a. Bongi ×1 (poz. 25) (wsparcie)
 
-#### Przyprawiony Tata Bongy
+#### Przyprawiony Tata Bongi
 
 *Wystąpienia: ×1 (poz. 25).*
 
@@ -1586,13 +1586,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +2 |      4 |    1 |
 
-##### Umiejętność: Keghgh! (×2)
+##### Umiejętność: Kghgh! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          8 |         +6 |      1 |    1 |
 
-##### Umiejętność: Keghgh… (×2)
+##### Umiejętność: Kghgh… (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1605,7 +1605,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Kruchy Kurczak** — gdy Część zostaje zniszczona, co turę zyskuje 1 Wrażliwości za każdą Raw Chicken, która padła przed zniszczeniem tej Części.
 - **Potężny Kurczak** — jeżeli Część nie jest zniszczona, co turę zyskuje 1 Wzrost Obrażeń za każdą żywą Raw Chicken.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×2 (poz. 25) · też jako wsparcie.*
 
@@ -1632,13 +1632,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Umiejętność: Baaawkbawk (×6)
+##### Umiejętność: Koookok (×6)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Bawkbabawk (×2)
+##### Umiejętność: Kokokook (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1652,9 +1652,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×2 (poz. 25) · też jako wsparcie.*
 
@@ -1687,7 +1687,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
 
-##### Umiejętność: Kawkbaawk! (×2)
+##### Umiejętność: Kokooo! (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1701,9 +1701,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×2 (poz. 25) · też jako wsparcie.*
 
@@ -1736,7 +1736,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          7 |         +6 |      1 |    1 |
 
-##### Umiejętność: Khgaawahk (×2)
+##### Umiejętność: Khgaaok (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -1750,10 +1750,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
-- **Bongy Nabiera Krzepy** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Nabiera Krzepy** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
 
-#### Głowokurczak a.k.a. Bongy
+#### Głowokurczak a.k.a. Bongi
 
 *Wystąpienia: ×1 (poz. 25) · też jako wsparcie.*
 
@@ -1780,19 +1780,19 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Opis:* Część
 
-##### Umiejętność: Bawkbawbawbawk (×6)
+##### Umiejętność: Kokokokok (×6)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Babawbawk (×2)
+##### Umiejętność: Kokokok (×2)
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Keghgh (×2)
+##### Umiejętność: Kghgh (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1800,4 +1800,4 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Bongy Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Bongi Kroczy Dumnie** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.

@@ -13,13 +13,13 @@
       "origin": "ai"
     },
     "dataList[id=19427].simpleDesc[abilityID=194271].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje w następnej turze Wartość Prowokacji 6 i Wzrost Poziomu Obrony 4",
+      "pl": "Zyskuje w następnej turze Wartość Prowokacji 6 i Wzrost Poziomu Obrony 4",
       "kr_sha256": "5f9b025df1d2eab54ff9178ab6298c7e6dd9e3ab90ae03621ddc54e3c07293ed",
       "en_sha256": "64128544b4b880086f4ea1e391b7ab5f97d71017082efd4b2d27b0a3f389f3a6",
       "origin": "ai"
     },
     "dataList[id=19427].simpleDesc[abilityID=19427].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 1 Wzrost Mocy Ataku w następnej turze",
+      "pl": "Zyskuje 1 Wzrost Mocy Ataku w następnej turze",
       "kr_sha256": "ccb38797577bfea7794a093e4858d3bd9393249c45db803c45462ea4ebc75249",
       "en_sha256": "bad2df4cae123133eb7d0087924aff79defe3c9835a47bef50d347bf22ee7afb",
       "origin": "ai"
@@ -37,19 +37,19 @@
       "origin": "ai"
     },
     "dataList[id=19431].simpleDesc[abilityID=194311].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Leczenia HP",
+      "pl": "Zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Leczenia HP",
       "kr_sha256": "640cfe35231db29750a175f51bbf07fb6f456b88448d0ae8762c91fc13cdb72a",
       "en_sha256": "84b2fac768e52438e609bfe43b622c877a83118dd5a78cfd9a02a7e771597da2",
       "origin": "ai"
     },
     "dataList[id=19431].simpleDesc[abilityID=194312].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje więcej obrażeń w zależności od liczby Starć",
+      "pl": "Zadaje więcej obrażeń w zależności od liczby Starć",
       "kr_sha256": "8e492cb829fb3dacc024cc9c7ddde372be569062ada02e953629b7bc7cd6c8a6",
       "en_sha256": "0ef8a3ab7cf88b9e39ffd3a78c8063bdc9dc34cc378a58fa12347faa0362d166",
       "origin": "ai"
     },
     "dataList[id=19431].simpleDesc[abilityID=19431].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Leczenia HP",
+      "pl": "Zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Leczenia HP",
       "kr_sha256": "640cfe35231db29750a175f51bbf07fb6f456b88448d0ae8762c91fc13cdb72a",
       "en_sha256": "84b2fac768e52438e609bfe43b622c877a83118dd5a78cfd9a02a7e771597da2",
       "origin": "ai"
@@ -67,13 +67,13 @@
       "origin": "ai"
     },
     "dataList[id=19435].simpleDesc[abilityID=194351].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje więcej obrażeń w zależności od poziomu Przełamania celu",
+      "pl": "Zadaje więcej obrażeń w zależności od poziomu Przełamania celu",
       "kr_sha256": "58021e2d7a0350bb71e6daa1b4f435dd7f70f2ab8efb86bb929c1e3a375e06bf",
       "en_sha256": "625978e9ad11d8c7336594ec36caaed61c5f7b610efd74a63b4d3753acb14ea9",
       "origin": "ai"
     },
     "dataList[id=19435].simpleDesc[abilityID=19435].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 2 Spętania na wroga, który doszedł do siebie z Przełamania",
+      "pl": "Nakłada 2 Spętania na wroga, który doszedł do siebie z Przełamania",
       "kr_sha256": "788f653b50d06dbd766221bdceeeb51fc1dc24d17995e4d84f638b94805dbae6",
       "en_sha256": "70b44ea2686945fdfa03e8e5dd7ca4121d91c2634d66e0e1e52124e33577ee5e",
       "origin": "ai"
@@ -91,19 +91,19 @@
       "origin": "ai"
     },
     "dataList[id=19440].simpleDesc[abilityID=1944051].simpleDesc": {
-      "pl": "— opis skrócony] Wywołuje Krwawienie na wszystkich wrogach raz (zmniejsza ich Licznik Krwawienia o 1)",
+      "pl": "Wywołuje Krwawienie na wszystkich wrogach raz (zmniejsza ich Licznik Krwawienia o 1)",
       "kr_sha256": "8e25a1532468d4ceaf038ac9bc9f4694fdc7490fa82e5586829a998311a004ee",
       "en_sha256": "1e5b582eb6457aeeb5d142ebdd9ca444743dbd9f4ae6479bb57c086540a90e84",
       "origin": "ai"
     },
     "dataList[id=19440].simpleDesc[abilityID=194405].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 5 Krwawień i 3 Licznika Krwawienia na wrogów z posiłkami",
+      "pl": "Nakłada 5 Krwawień i 3 Licznika Krwawienia na wrogów z posiłkami",
       "kr_sha256": "e4dae1febc0eec31f963ed37cf1c0a5bd69adcb9ad6f10df91bd3277d69600a7",
       "en_sha256": "be934f2edb22b91b94441dcfbd6439197941d41dbe1e65c6b001a3d9835df446",
       "origin": "ai"
     },
     "dataList[id=19440].simpleDesc[abilityID=94402].simpleDesc": {
-      "pl": "— opis skrócony] Moc Monet Podstawowych Umiejętności +1",
+      "pl": "Moc Monet Podstawowych Umiejętności +1",
       "kr_sha256": "c3928a61eb891c30286567a1bd5c381bd0cd03f6eba8690b9dc1f9dc0e9e557b",
       "en_sha256": "9921ef2c2b852421a19ca08d2053f715cc2bd158820c0ac5078f0dfb74248ff8",
       "origin": "ai"
@@ -121,13 +121,13 @@
       "origin": "ai"
     },
     "dataList[id=29427].simpleDesc[abilityID=294271].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje w następnej turze Wartość Prowokacji 6 i Wzrost Poziomu Obrony 4",
+      "pl": "Zyskuje w następnej turze Wartość Prowokacji 6 i Wzrost Poziomu Obrony 4",
       "kr_sha256": "5f9b025df1d2eab54ff9178ab6298c7e6dd9e3ab90ae03621ddc54e3c07293ed",
       "en_sha256": "64128544b4b880086f4ea1e391b7ab5f97d71017082efd4b2d27b0a3f389f3a6",
       "origin": "ai"
     },
     "dataList[id=29427].simpleDesc[abilityID=29427].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 1 Wzrost Mocy Ataku w następnej turze",
+      "pl": "Zyskuje 1 Wzrost Mocy Ataku w następnej turze",
       "kr_sha256": "ccb38797577bfea7794a093e4858d3bd9393249c45db803c45462ea4ebc75249",
       "en_sha256": "bad2df4cae123133eb7d0087924aff79defe3c9835a47bef50d347bf22ee7afb",
       "origin": "ai"
@@ -145,19 +145,19 @@
       "origin": "ai"
     },
     "dataList[id=29431].simpleDesc[abilityID=294311].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Leczenia HP",
+      "pl": "Zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Leczenia HP",
       "kr_sha256": "640cfe35231db29750a175f51bbf07fb6f456b88448d0ae8762c91fc13cdb72a",
       "en_sha256": "84b2fac768e52438e609bfe43b622c877a83118dd5a78cfd9a02a7e771597da2",
       "origin": "ai"
     },
     "dataList[id=29431].simpleDesc[abilityID=294312].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje więcej obrażeń w zależności od liczby Starć",
+      "pl": "Zadaje więcej obrażeń w zależności od liczby Starć",
       "kr_sha256": "8e492cb829fb3dacc024cc9c7ddde372be569062ada02e953629b7bc7cd6c8a6",
       "en_sha256": "0ef8a3ab7cf88b9e39ffd3a78c8063bdc9dc34cc378a58fa12347faa0362d166",
       "origin": "ai"
     },
     "dataList[id=29431].simpleDesc[abilityID=29431].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Leczenia HP",
+      "pl": "Zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Leczenia HP",
       "kr_sha256": "640cfe35231db29750a175f51bbf07fb6f456b88448d0ae8762c91fc13cdb72a",
       "en_sha256": "84b2fac768e52438e609bfe43b622c877a83118dd5a78cfd9a02a7e771597da2",
       "origin": "ai"
@@ -175,13 +175,13 @@
       "origin": "ai"
     },
     "dataList[id=29435].simpleDesc[abilityID=294351].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje więcej obrażeń w zależności od poziomu Przełamania celu",
+      "pl": "Zadaje więcej obrażeń w zależności od poziomu Przełamania celu",
       "kr_sha256": "58021e2d7a0350bb71e6daa1b4f435dd7f70f2ab8efb86bb929c1e3a375e06bf",
       "en_sha256": "625978e9ad11d8c7336594ec36caaed61c5f7b610efd74a63b4d3753acb14ea9",
       "origin": "ai"
     },
     "dataList[id=29435].simpleDesc[abilityID=29435].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 3 Spętania na wroga, który doszedł do siebie z Przełamania",
+      "pl": "Nakłada 3 Spętania na wroga, który doszedł do siebie z Przełamania",
       "kr_sha256": "a6a950e627f9d6c576353209a0dd2947fe578fc2a5fbc74e156119a9d67b1468",
       "en_sha256": "f7f896dabb1f9d8d4aea6cc7ad77372a93afdf4a00d5a66e8b2eddbd112fcbf9",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=9427].simpleDesc[abilityID=9427].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 1 Wzrost Mocy Ataku w następnej turze",
+      "pl": "Zyskuje 1 Wzrost Mocy Ataku w następnej turze",
       "kr_sha256": "ccb38797577bfea7794a093e4858d3bd9393249c45db803c45462ea4ebc75249",
       "en_sha256": "bad2df4cae123133eb7d0087924aff79defe3c9835a47bef50d347bf22ee7afb",
       "origin": "ai"
@@ -217,19 +217,19 @@
       "origin": "ai"
     },
     "dataList[id=9428].simpleDesc[abilityID=94281].simpleDesc": {
-      "pl": "— opis skrócony] Szansa na zyskanie [PenetrateResultUp] w następnej turze",
+      "pl": "Szansa na zyskanie [PenetrateResultUp] w następnej turze",
       "kr_sha256": "6169965ef3ee5777c425342c16dc565d50a1ab699da81bdc160199867218c73e",
       "en_sha256": "e03145655c6b8957edce06b057bb4e3240d749f528600b4d00dfe5029754feb2",
       "origin": "ai"
     },
     "dataList[id=9428].simpleDesc[abilityID=94282].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada o 1 więcej wartości negatywnego efektu",
+      "pl": "Nakłada o 1 więcej wartości negatywnego efektu",
       "kr_sha256": "72f4c53ff8efdd47ac1328cfa51f1ad2ef0866564245b51662814698d697c704",
       "en_sha256": "c252ff2b84f246277d7efcc945235fde422d8c11c42181646b610a1122da7412",
       "origin": "ai"
     },
     "dataList[id=9428].simpleDesc[abilityID=9428].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 1 Oddechu",
+      "pl": "Zyskuje 1 Oddechu",
       "kr_sha256": "b5f741db77a76bbb3459a0cc4323d56a7885487163fcf6dd36bb15a9a4cd2f64",
       "en_sha256": "a3076a4355d3997776f80576d30fff5ca213b512d1bb8ba593c0c260db827860",
       "origin": "ai"
@@ -247,13 +247,13 @@
       "origin": "ai"
     },
     "dataList[id=9431].simpleDesc[abilityID=94311].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Leczenia HP",
+      "pl": "Zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Leczenia HP",
       "kr_sha256": "640cfe35231db29750a175f51bbf07fb6f456b88448d0ae8762c91fc13cdb72a",
       "en_sha256": "84b2fac768e52438e609bfe43b622c877a83118dd5a78cfd9a02a7e771597da2",
       "origin": "ai"
     },
     "dataList[id=9431].simpleDesc[abilityID=9431].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Leczenia HP",
+      "pl": "Zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Leczenia HP",
       "kr_sha256": "640cfe35231db29750a175f51bbf07fb6f456b88448d0ae8762c91fc13cdb72a",
       "en_sha256": "84b2fac768e52438e609bfe43b622c877a83118dd5a78cfd9a02a7e771597da2",
       "origin": "ai"
@@ -271,13 +271,13 @@
       "origin": "ai"
     },
     "dataList[id=9432].simpleDesc[abilityID=94321].simpleDesc": {
-      "pl": "— opis skrócony] Zwiększa Licznik Zatonięcia o 2 wroga z najmniejszym Licznikiem Zatonięcia",
+      "pl": "Zwiększa Licznik Zatonięcia o 2 wroga z najmniejszym Licznikiem Zatonięcia",
       "kr_sha256": "36228cbb8753f300589e2278e73e6ef113e23ed21f3680f7ce80c8879294d838",
       "en_sha256": "284408a066b5e08c2289aa4c8e7f73b2f193b58138ccef6b889943de6d02e756",
       "origin": "ai"
     },
     "dataList[id=9432].simpleDesc[abilityID=9432].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada w następnej turze 4 Moc Zatonięcia i 4 Licznika Zatonięcia na wszystkich wrogów",
+      "pl": "Nakłada w następnej turze 4 Moc Zatonięcia i 4 Licznika Zatonięcia na wszystkich wrogów",
       "kr_sha256": "b5077b6a650e10aa3bf3f02177f2e23dbb8c7d1950236e14699fbafe9c3572cd",
       "en_sha256": "ea1cb122be14626781bad0e18899ae5682fbca9da43fdc59f83bd92a5c141093",
       "origin": "ai"
@@ -295,13 +295,13 @@
       "origin": "ai"
     },
     "dataList[id=9435].simpleDesc[abilityID=94351].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje więcej obrażeń w zależności od poziomu Przełamania celu",
+      "pl": "Zadaje więcej obrażeń w zależności od poziomu Przełamania celu",
       "kr_sha256": "58021e2d7a0350bb71e6daa1b4f435dd7f70f2ab8efb86bb929c1e3a375e06bf",
       "en_sha256": "625978e9ad11d8c7336594ec36caaed61c5f7b610efd74a63b4d3753acb14ea9",
       "origin": "ai"
     },
     "dataList[id=9435].simpleDesc[abilityID=9435].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 1 Spętania na wroga, który doszedł do siebie z Przełamania",
+      "pl": "Nakłada 1 Spętania na wroga, który doszedł do siebie z Przełamania",
       "kr_sha256": "d105eaaf7ab8b9c0ae5ac660fa6a906524a97b0e37c2f14940dddab590247401",
       "en_sha256": "1bd8bf2e4968d5cad893fc7486cfc493d029e3e813c64596f91f1d9aeb874b50",
       "origin": "ai"
@@ -319,13 +319,13 @@
       "origin": "ai"
     },
     "dataList[id=9436].simpleDesc[abilityID=94361].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje obrażenia Przygnębienia w zależności od Zatonięcia celu",
+      "pl": "Zadaje obrażenia Przygnębienia w zależności od Zatonięcia celu",
       "kr_sha256": "4d6ac0840fad9089ca0197c5c696308c0a512bac5182ba7771db19c311042a5c",
       "en_sha256": "f1f095dd7698a20192cd823ee0144383dde3d33741cd9ab2393f5832391e90b5",
       "origin": "ai"
     },
     "dataList[id=9436].simpleDesc[abilityID=9436].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje obrażenia Przygnębienia w zależności od Zatonięcia celu",
+      "pl": "Zadaje obrażenia Przygnębienia w zależności od Zatonięcia celu",
       "kr_sha256": "4d6ac0840fad9089ca0197c5c696308c0a512bac5182ba7771db19c311042a5c",
       "en_sha256": "f1f095dd7698a20192cd823ee0144383dde3d33741cd9ab2393f5832391e90b5",
       "origin": "ai"
@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=9437].simpleDesc[abilityID=9437].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 1 Moc Oddechu i Licznik Oddechu",
+      "pl": "Zyskuje 1 Moc Oddechu i Licznik Oddechu",
       "kr_sha256": "f86ef60b9e285ff771c76ea43e3ba7a1db774c73857961adfe6ca7668c6bc946",
       "en_sha256": "eb89f48cdd68f220e4f1e44d830edb78f792a139ad250259a8921cd9bb93a1c1",
       "origin": "ai"
@@ -361,13 +361,13 @@
       "origin": "ai"
     },
     "dataList[id=9438].simpleDesc[abilityID=9438#2].simpleDesc": {
-      "pl": "— opis skrócony] Losowy sojusznik zyskuje w następnej turze 2 Wzrostu Poziomu Ataku",
+      "pl": "Losowy sojusznik zyskuje w następnej turze 2 Wzrostu Poziomu Ataku",
       "kr_sha256": "e1fbf579107ffd031793029a593471ca11ae77d611ccc47885096076225054d2",
       "en_sha256": "e2bbbea47cda7b0e0b049ec8a6cb727d6a0b6f142706441e177ea67cb44893fc",
       "origin": "ai"
     },
     "dataList[id=9438].simpleDesc[abilityID=9438].simpleDesc": {
-      "pl": "— opis skrócony] Odzyskuje 3 Poczytalności",
+      "pl": "Odzyskuje 3 Poczytalności",
       "kr_sha256": "5474f2e8734d6663dce210a40aa286bc427eac8a47b018a8a140106b50dbac17",
       "en_sha256": "977f209a75a1ff3f8914b86f1caddc411a0a283c3eb3cfa0f72ad065487eb248",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=9439].simpleDesc[abilityID=9439].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 1 losowy zasób E.G.O",
+      "pl": "Zyskuje 1 losowy zasób E.G.O",
       "kr_sha256": "554ad3da5bd1bf79f045b56caedccb2c2543f26ccc4b1ac2b1540a016cdf0284",
       "en_sha256": "899b8647a9b86698963a49348d3217ff777b830640c4c1d943660a537a3d77e7",
       "origin": "ai"
@@ -403,19 +403,19 @@
       "origin": "ai"
     },
     "dataList[id=9440].simpleDesc[abilityID=94401].simpleDesc": {
-      "pl": "— opis skrócony] Wywołuje Krwawienie na wszystkich wrogach raz (zmniejsza ich Licznik Krwawienia o 1)",
+      "pl": "Wywołuje Krwawienie na wszystkich wrogach raz (zmniejsza ich Licznik Krwawienia o 1)",
       "kr_sha256": "8e25a1532468d4ceaf038ac9bc9f4694fdc7490fa82e5586829a998311a004ee",
       "en_sha256": "1e5b582eb6457aeeb5d142ebdd9ca444743dbd9f4ae6479bb57c086540a90e84",
       "origin": "ai"
     },
     "dataList[id=9440].simpleDesc[abilityID=94402].simpleDesc": {
-      "pl": "— opis skrócony] Moc Monet Podstawowych Umiejętności +1",
+      "pl": "Moc Monet Podstawowych Umiejętności +1",
       "kr_sha256": "c3928a61eb891c30286567a1bd5c381bd0cd03f6eba8690b9dc1f9dc0e9e557b",
       "en_sha256": "9921ef2c2b852421a19ca08d2053f715cc2bd158820c0ac5078f0dfb74248ff8",
       "origin": "ai"
     },
     "dataList[id=9440].simpleDesc[abilityID=9440].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 3 Krwawienia i 3 Licznika Krwawienia na wrogów z posiłkami",
+      "pl": "Nakłada 3 Krwawienia i 3 Licznika Krwawienia na wrogów z posiłkami",
       "kr_sha256": "ee1afb259dab020fc46e0dec630ca557b2ff2bd8df09bcda4241c5fda131502d",
       "en_sha256": "42315be70b267fe8d931c8751d1e9cf042b049b039729fb10acc790028fe3fd5",
       "origin": "ai"

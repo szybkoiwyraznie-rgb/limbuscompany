@@ -389,13 +389,13 @@ Moneta 1: [Przy Zabiciu] zyskuje +2 Licznika [Ładowanie]
 *Od ulepszenia 1:* zadaje +1% obrażeń za każde 3 Licznika [Podpalenie] na celu (maks. 10%)  
 [Przed Atakiem] przy 0 [Zaczarowana Kula], zyskuje 1 [Zaczarowana Kula].  
 - wartość [Zaczarowana Kula] określa wystrzeliwany pocisk.  
-· [Pierwsza Magiczna Amunicja]  
-· [Druga Magiczna Amunicja]  
-· [Trzecia Magiczna Amunicja]  
-· [Czwarta Magiczna Amunicja]  
-· [Piąta Magiczna Amunicja]  
-· [Szósta Magiczna Amunicja]  
-· [Siódma Magiczna Amunicja]  
+· [Pierwsza Zaczarowana Kula]  
+· [Druga Zaczarowana Kula]  
+· [Trzecia Zaczarowana Kula]  
+· [Czwarta Zaczarowana Kula]  
+· [Piąta Zaczarowana Kula]  
+· [Szósta Zaczarowana Kula]  
+· [Siódma Zaczarowana Kula]  
 [Koniec Ataku] zyskuje tyle [Zaczarowana Kula], ile wynosi najwyższy Rezonans (min. 1, maks. 4)  
 [Koniec Ataku] jeżeli cel główny został pokonany, nakłada 2 [Czarny Płomień] na wszystkich wrogów z [Podpalenie]  
 Moneta 1: [Przy Trafieniu] nakłada tyle [Podpalenie], ile wynosi [Zaczarowana Kula]  
@@ -404,13 +404,13 @@ Moneta 1: [Przy Trafieniu] nakłada tyle [Czarny Płomień], ile wynosi [Zaczaro
 *Od ulepszenia 3:* zadaje +2% obrażeń za każde 3 Licznika [Podpalenie] na celu (maks. 20%)  
 [Przed Atakiem] przy 0 [Zaczarowana Kula], zyskuje 1 [Zaczarowana Kula].  
 - wartość [Zaczarowana Kula] określa wystrzeliwany pocisk.  
-· [Pierwsza Magiczna Amunicja]  
-· [Druga Magiczna Amunicja]  
-· [Trzecia Magiczna Amunicja]  
-· [Czwarta Magiczna Amunicja]  
-· [Piąta Magiczna Amunicja]  
-· [Szósta Magiczna Amunicja]  
-· [Siódma Magiczna Amunicja]  
+· [Pierwsza Zaczarowana Kula]  
+· [Druga Zaczarowana Kula]  
+· [Trzecia Zaczarowana Kula]  
+· [Czwarta Zaczarowana Kula]  
+· [Piąta Zaczarowana Kula]  
+· [Szósta Zaczarowana Kula]  
+· [Siódma Zaczarowana Kula]  
 [Koniec Ataku] zyskuje tyle [Zaczarowana Kula], ile wynosi najwyższy Rezonans (min. 1, maks. 4)  
 [Koniec Ataku] jeżeli cel główny został pokonany, nakłada 3 [Czarny Płomień] na wszystkich wrogów z [Podpalenie]  
 Moneta 1: [Przy Trafieniu] nakłada tyle [Podpalenie], ile wynosi [Zaczarowana Kula]  
@@ -419,13 +419,13 @@ Moneta 1: [Przy Trafieniu] nakłada tyle [Czarny Płomień], ile wynosi [Zaczaro
 *Od ulepszenia 4:* zadaje +3% obrażeń za każde 3 Licznika [Podpalenie] na celu (maks. 30%)  
 [Przed Atakiem] przy 0 [Zaczarowana Kula], zyskuje 1 [Zaczarowana Kula].  
 - wartość [Zaczarowana Kula] określa wystrzeliwany pocisk.  
-· [Pierwsza Magiczna Amunicja]  
-· [Druga Magiczna Amunicja]  
-· [Trzecia Magiczna Amunicja]  
-· [Czwarta Magiczna Amunicja]  
-· [Piąta Magiczna Amunicja]  
-· [Szósta Magiczna Amunicja]  
-· [Siódma Magiczna Amunicja]  
+· [Pierwsza Zaczarowana Kula]  
+· [Druga Zaczarowana Kula]  
+· [Trzecia Zaczarowana Kula]  
+· [Czwarta Zaczarowana Kula]  
+· [Piąta Zaczarowana Kula]  
+· [Szósta Zaczarowana Kula]  
+· [Siódma Zaczarowana Kula]  
 [Koniec Ataku] zyskuje tyle [Zaczarowana Kula], ile wynosi najwyższy Rezonans (min. 1, maks. 4)  
 [Koniec Ataku] jeżeli cel główny został pokonany, nakłada 4 [Czarny Płomień] na wszystkich wrogów z [Podpalenie]  
 Moneta 1: [Przy Trafieniu] nakłada tyle [Podpalenie], ile wynosi [Zaczarowana Kula]  
@@ -442,13 +442,13 @@ Atakuje losowy cel
 zadaje +1% obrażeń za każde 3 Licznika [Podpalenie] na celu (maks. 10%)  
 [Przed Atakiem] przy 0 [Zaczarowana Kula], zyskuje 1 [Zaczarowana Kula].  
 - wartość [Zaczarowana Kula] określa wystrzeliwany pocisk.  
-· [Pierwsza Magiczna Amunicja]  
-· [Druga Magiczna Amunicja]  
-· [Trzecia Magiczna Amunicja]  
-· [Czwarta Magiczna Amunicja]  
-· [Piąta Magiczna Amunicja]  
-· [Szósta Magiczna Amunicja]  
-· [Siódma Magiczna Amunicja]  
+· [Pierwsza Zaczarowana Kula]  
+· [Druga Zaczarowana Kula]  
+· [Trzecia Zaczarowana Kula]  
+· [Czwarta Zaczarowana Kula]  
+· [Piąta Zaczarowana Kula]  
+· [Szósta Zaczarowana Kula]  
+· [Siódma Zaczarowana Kula]  
 [Koniec Ataku] zyskuje tyle [Zaczarowana Kula], ile wynosi najwyższy Rezonans (min. 1, maks. 4)  
 [Koniec Ataku] jeżeli cel główny został pokonany, nakłada 3 [Czarny Płomień] na wszystkich wrogów z [Podpalenie]  
 Moneta 1: [Przy Trafieniu] nakłada tyle [Podpalenie], ile wynosi [Zaczarowana Kula]  
@@ -459,13 +459,13 @@ Atakuje losowy cel
 zadaje +2% obrażeń za każde 3 Licznika [Podpalenie] na celu (maks. 20%)  
 [Przed Atakiem] przy 0 [Zaczarowana Kula], zyskuje 1 [Zaczarowana Kula].  
 - wartość [Zaczarowana Kula] określa wystrzeliwany pocisk.  
-· [Pierwsza Magiczna Amunicja]  
-· [Druga Magiczna Amunicja]  
-· [Trzecia Magiczna Amunicja]  
-· [Czwarta Magiczna Amunicja]  
-· [Piąta Magiczna Amunicja]  
-· [Szósta Magiczna Amunicja]  
-· [Siódma Magiczna Amunicja]  
+· [Pierwsza Zaczarowana Kula]  
+· [Druga Zaczarowana Kula]  
+· [Trzecia Zaczarowana Kula]  
+· [Czwarta Zaczarowana Kula]  
+· [Piąta Zaczarowana Kula]  
+· [Szósta Zaczarowana Kula]  
+· [Siódma Zaczarowana Kula]  
 [Koniec Ataku] zyskuje tyle [Zaczarowana Kula], ile wynosi najwyższy Rezonans (min. 1, maks. 4)  
 [Koniec Ataku] jeżeli cel główny został pokonany, nakłada 5 [Czarny Płomień] na wszystkich wrogów z [Podpalenie]  
 Moneta 1: [Przy Trafieniu] nakłada tyle [Podpalenie], ile wynosi [Zaczarowana Kula]  
@@ -477,13 +477,13 @@ Atakuje losowy cel
 zadaje +3% obrażeń za każde 3 Licznika [Podpalenie] na celu (maks. 30%)  
 [Przed Atakiem] przy 0 [Zaczarowana Kula], zyskuje 1 [Zaczarowana Kula].  
 - wartość [Zaczarowana Kula] określa wystrzeliwany pocisk.  
-· [Pierwsza Magiczna Amunicja]  
-· [Druga Magiczna Amunicja]  
-· [Trzecia Magiczna Amunicja]  
-· [Czwarta Magiczna Amunicja]  
-· [Piąta Magiczna Amunicja]  
-· [Szósta Magiczna Amunicja]  
-· [Siódma Magiczna Amunicja]  
+· [Pierwsza Zaczarowana Kula]  
+· [Druga Zaczarowana Kula]  
+· [Trzecia Zaczarowana Kula]  
+· [Czwarta Zaczarowana Kula]  
+· [Piąta Zaczarowana Kula]  
+· [Szósta Zaczarowana Kula]  
+· [Siódma Zaczarowana Kula]  
 [Koniec Ataku] zyskuje tyle [Zaczarowana Kula], ile wynosi najwyższy Rezonans (min. 1, maks. 4)  
 [Koniec Ataku] jeżeli cel główny został pokonany, nakłada 7 [Czarny Płomień] na wszystkich wrogów z [Podpalenie]  
 Moneta 1: [Przy Trafieniu] nakłada tyle [Podpalenie], ile wynosi [Zaczarowana Kula]  

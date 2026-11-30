@@ -1951,7 +1951,7 @@
       "origin": "ai"
     },
     "dataList[id=CondensedBlood].name": {
-      "pl": "Splamiona Krew",
+      "pl": "Skażona Krew",
       "kr_sha256": "b569ab6e268ce1c9162bc14c75e9ce7bd1978737325330694619ebde0d8442c2",
       "en_sha256": "e2b488585407fd7c5e5281e5b98eaad0cd557e484892c96aa8f7e74ddfbf8dff",
       "origin": "ai"
@@ -2173,7 +2173,7 @@
       "origin": "ai"
     },
     "dataList[id=Cromer_Target].name": {
-      "pl": "Spojrzenie Tej, Która Ściska",
+      "pl": "Spojrzenie Dzierżącej",
       "kr_sha256": "19496d34dee99833246c0725461a2612b081e800d69fcaa2cdd5961231f3f997",
       "en_sha256": "274aa85fe164ab0b5b8fd2ca9f083e4a091e0197347c5450a19ad479199888c1",
       "origin": "ai"
@@ -3007,7 +3007,7 @@
       "origin": "ai"
     },
     "dataList[id=DragonLance].desc": {
-      "pl": "Wartość bazowa: 0\nMaks.: 3\n- Wszystkie monety skrajnie lewej bazowej Umiejętności ataku na panelu stają się Monetami Niezniszczalnymi\n- Na początku tury za każdą wartość: 2 Wzrosty Poziomu Ataku i 2 Spadki Poziomu Obrony\n- Na początku tury, przy wartości 3 lub wyższej, zyskuje 1 Splamionej Krwi (raz na walkę)\n- Na koniec tury wartość rośnie o 1\n※ Efekt rośnie wyłącznie dzięki powyższym regułom\n- Znika po śmierci lub Odwrócie\n\n- Gdy jednostka otrzyma obrażenia redukujące HP do 0: zamiast utraty HP poniżej 1, przełamania lub śmierci, używa na samym końcu tej tury Umiejętności „Łzy Splamionej Krwi - Kres”. Po zakończeniu Umiejętności Klin Pogrzebania Kwiatów znika.\nGdy na koniec tury jednostka otrzyma obrażenia redukujące HP do 1, w następnej turze użyje Umiejętności „Łzy Splamionej Krwi - Kres” według własnej Szybkości",
+      "pl": "Wartość bazowa: 0\nMaks.: 3\n- Wszystkie monety skrajnie lewej bazowej Umiejętności ataku na panelu stają się Monetami Niezniszczalnymi\n- Na początku tury za każdą wartość: 2 Wzrosty Poziomu Ataku i 2 Spadki Poziomu Obrony\n- Na początku tury, przy wartości 3 lub wyższej, zyskuje 1 Skażonej Krwi (raz na walkę)\n- Na koniec tury wartość rośnie o 1\n※ Efekt rośnie wyłącznie dzięki powyższym regułom\n- Znika po śmierci lub Odwrócie\n\n- Gdy jednostka otrzyma obrażenia redukujące HP do 0: zamiast utraty HP poniżej 1, przełamania lub śmierci, używa na samym końcu tej tury Umiejętności „Łzy Skażonej Krwi - Kres”. Po zakończeniu Umiejętności Klin Pogrzebania Kwiatów znika.\nGdy na koniec tury jednostka otrzyma obrażenia redukujące HP do 1, w następnej turze użyje Umiejętności „Łzy Skażonej Krwi - Kres” według własnej Szybkości",
       "kr_sha256": "8a7dde7db4a506f21220472d03d279b0cd7ea912986b656a11458d7a686c2015",
       "en_sha256": "010d3ccf6e6b17ee11a9c935f96ae1bb2287435285e1394c041cf2bf630d6c5c",
       "origin": "ai"
@@ -3079,7 +3079,7 @@
       "origin": "ai"
     },
     "dataList[id=DuelEdgeAlly].desc": {
-      "pl": "- Wpływa na Umiejętności i efekty pasywów Dom Pajęczyn: Uczeń Kciuka Heathcliff\n- Można zyskać do 3 wartości na turę\n- Maks.: 5",
+      "pl": "- Wpływa na Umiejętności i efekty pasywów Dom Pająków: Uczeń z Kciuka Heathcliff\n- Można zyskać do 3 wartości na turę\n- Maks.: 5",
       "kr_sha256": "dc4495185d91ea6f67709ae82af5ba9500eda77f897e2714f71dffb1ed672ef4",
       "en_sha256": "43836c48718c6a49eb333fe9997b03a0bbcc55e85fa1a338d092f0fc4168ea97",
       "origin": "ai"
@@ -3091,7 +3091,7 @@
       "origin": "ai"
     },
     "dataList[id=DuelEdgeAlly].summary": {
-      "pl": "Wpływa na Umiejętności i efekty pasywów Dom Pajęczyn: Uczeń Kciuka Heathcliff",
+      "pl": "Wpływa na Umiejętności i efekty pasywów Dom Pająków: Uczeń z Kciuka Heathcliff",
       "kr_sha256": "7711ea035e1afa154920e6aaab8e080dae46f8ff05e8b7e07e115ba068815afc",
       "en_sha256": "b796d9e2a530b50006dd8b90ab54eb86dde381c0f79d1c5ca85712fb45628454",
       "origin": "ai"
@@ -3691,7 +3691,7 @@
       "origin": "ai"
     },
     "dataList[id=FreischutzShotCount].desc": {
-      "pl": "- Maks.: 7\n- Wartość zmienia się pod wpływem określonych efektów Umiejętności.\n- [Lobotomy E.G.O::Magiczna Amunicja — tylko dla osobowości Outis]\n· Im wyższa wartość, tym wyższe Moc Bazowa i moc monet Umiejętności 3",
+      "pl": "- Maks.: 7\n- Wartość zmienia się pod wpływem określonych efektów Umiejętności.\n- [Lobotomy E.G.O::Zaczarowana Kula — tylko dla osobowości Outis]\n· Im wyższa wartość, tym wyższe Moc Bazowa i moc monet Umiejętności 3",
       "kr_sha256": "80521b7ad941008baac83fad45eff81d9bb634bf266f240b2054a1fe6dc8f853",
       "en_sha256": "20cf7987fe5d044dc52dc6074a8ef48e56dbb1c6bec743da7eb044b6bfd6a48f",
       "origin": "ai"
@@ -3721,7 +3721,7 @@
       "origin": "ai"
     },
     "dataList[id=FreishutzOutisEgoBullet_1st].name": {
-      "pl": "Pierwsza Magiczna Amunicja",
+      "pl": "Pierwsza Zaczarowana Kula",
       "kr_sha256": "5bdaf232b1038218017c5d3f570de3760a507ce6dc77d86a203a94789b751610",
       "en_sha256": "ee31b9a4b02203d5bb3777de3c21df1a2dfc459ffdfbe6b4a3a0369808b6927e",
       "origin": "ai"
@@ -3733,7 +3733,7 @@
       "origin": "ai"
     },
     "dataList[id=FreishutzOutisEgoBullet_2nd].name": {
-      "pl": "Druga Magiczna Amunicja",
+      "pl": "Druga Zaczarowana Kula",
       "kr_sha256": "41faa70c8d56f6f16c23e083f94c7fc4bafe251d29f19ad22cc9a4f8ec1b2d06",
       "en_sha256": "d3976e3fbab74a82422e1e43df2aae560645bee159f3a6e8669c60d5941c3703",
       "origin": "ai"
@@ -3745,7 +3745,7 @@
       "origin": "ai"
     },
     "dataList[id=FreishutzOutisEgoBullet_3rd].name": {
-      "pl": "Trzecia Magiczna Amunicja",
+      "pl": "Trzecia Zaczarowana Kula",
       "kr_sha256": "381dde95f2a18b65df45b0931cca893abd39702ca05f05bba3bd545c7ada2187",
       "en_sha256": "03e519df73ebaa36d9ddde38d2ba07b9065d81176a17778e5c5e4f3059697a57",
       "origin": "ai"
@@ -3757,7 +3757,7 @@
       "origin": "ai"
     },
     "dataList[id=FreishutzOutisEgoBullet_4th].name": {
-      "pl": "Czwarta Magiczna Amunicja",
+      "pl": "Czwarta Zaczarowana Kula",
       "kr_sha256": "c26c3f1b7242ee72248e4c1dc9e13106649ccd573b25dbf60dbc921528592146",
       "en_sha256": "8744cbf970a061751594ce8720babda3f331d7f65beeea0aa19773888c62c223",
       "origin": "ai"
@@ -3769,7 +3769,7 @@
       "origin": "ai"
     },
     "dataList[id=FreishutzOutisEgoBullet_5th].name": {
-      "pl": "Piąta Magiczna Amunicja",
+      "pl": "Piąta Zaczarowana Kula",
       "kr_sha256": "7d742ab27f5aabc5cd8c67001240a5a1572e6fcb496a92a5eb2a7c6d8054e409",
       "en_sha256": "7ceb599109cdfa3384d1959176c501860d4ac1ab9cd49dd07d26e62d65358a0a",
       "origin": "ai"
@@ -3781,7 +3781,7 @@
       "origin": "ai"
     },
     "dataList[id=FreishutzOutisEgoBullet_6th].name": {
-      "pl": "Szósta Magiczna Amunicja",
+      "pl": "Szósta Zaczarowana Kula",
       "kr_sha256": "0f68a39caf3ada6237afbf2a62ca3be4551c59df1e4d7c2ecb206b62afb19547",
       "en_sha256": "404abae2d1fed86fb11a6e7798cfda2f3d8f23f36cb0cb66d7b50d11bb5c5018",
       "origin": "ai"
@@ -3793,7 +3793,7 @@
       "origin": "ai"
     },
     "dataList[id=FreishutzOutisEgoBullet_7th].name": {
-      "pl": "Siódma Magiczna Amunicja",
+      "pl": "Siódma Zaczarowana Kula",
       "kr_sha256": "ff1f3f1d2a51126570e48ca057fcaea6dc602eaf035d29c9c7dc532c088e10c3",
       "en_sha256": "6d0dbba2115bf2e00113b864bddbdc2ddb838111eb991ff0f8ccb41556d1b55c",
       "origin": "ai"
@@ -3967,7 +3967,7 @@
       "origin": "ai"
     },
     "dataList[id=GoldenOpportunity].desc": {
-      "pl": "- Jeśli na polu jest Dom Pajęczyn: Uczeń Serdecznego Faust, na początku tury zyskuje 2 Ochrony\n- Na koniec tury wartość maleje o 2",
+      "pl": "- Jeśli na polu jest Dom Pająków: Uczeń z Serdecznego Palca Faust, na początku tury zyskuje 2 Ochrony\n- Na koniec tury wartość maleje o 2",
       "kr_sha256": "68ab96e807c9924987a4d576b9b8cae03aabd9dbbb72c84f16498277d0f7bf7e",
       "en_sha256": "b85da522310a7bfbca1857161291f066dc00e2c13109d4ef827933365bff42b3",
       "origin": "ai"
@@ -5089,7 +5089,7 @@
       "origin": "ai"
     },
     "dataList[id=MiddleFatherGutsOutis].desc": {
-      "pl": "- Maks.: 3\n- Przywraca każdą Odporność na Typy Ataku powyżej Normalnej (1.0) do Normalnej (1.0) (poza Stanem Przełamania)\n- Otrzymuje -(30 + (wartość Środkowy - Tatuaż Zemsty [<s>Wielka Siostra</s>] x 4))% obrażeń od Umiejętności (maks. 50%, zaokrąglona w dół)\n- Przy wygranej Starciu regeneruje dodatkowo (liczba Starć x 5) Poczytalności (maks. 15)\n- Na koniec tury, jeśli w tej turze Poczytalność tej jednostki spadła z powodu jej własnych Umiejętności, zadaje w następnej turze +10% obrażeń bazowymi Umiejętnościami (raz na turę)\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 3\n- Przywraca każdą Odporność na Typy Ataku powyżej Normalnej (1.0) do Normalnej (1.0) (poza Stanem Przełamania)\n- Otrzymuje -(30 + (wartość Środkowy - Tatuaż urazy [<s>Wielka Siostra</s>] x 4))% obrażeń od Umiejętności (maks. 50%, zaokrąglona w dół)\n- Przy wygranej Starciu regeneruje dodatkowo (liczba Starć x 5) Poczytalności (maks. 15)\n- Na koniec tury, jeśli w tej turze Poczytalność tej jednostki spadła z powodu jej własnych Umiejętności, zadaje w następnej turze +10% obrażeń bazowymi Umiejętnościami (raz na turę)\n- Na koniec tury maleje o 1",
       "kr_sha256": "9260247cd3c4413d9c84f181dfdfc3fcba2b5cea2acf5088749dbf5938033c8f",
       "en_sha256": "9b75a6705cf2b2cac84bf137fb95b95028ddc17968cc1e4dc29dc37250c6523d",
       "origin": "ai"
@@ -6115,7 +6115,7 @@
       "origin": "ai"
     },
     "dataList[id=ReinforcedTattooSpiderOutis].name": {
-      "pl": "Środkowy - Tatuaż Zemsty [<s>Wielka Siostra</s>]",
+      "pl": "Środkowy - Tatuaż urazy [<s>Wielka Siostra</s>]",
       "kr_sha256": "9c6da1497c65bd42e361a7aedba9c58fbfd7a13412e8ad0f8bdeeb0794fc4d00",
       "en_sha256": "6d9bf592c7d871ab57866950d31d63cc3e787715bcdc9f3943c8627d642c362c",
       "origin": "ai"
@@ -6247,13 +6247,13 @@
       "origin": "ai"
     },
     "dataList[id=RetaliationBookSpiderOutis].desc": {
-      "pl": "- Gdy Dom Pajęczyn: Ojciec Środkowego Outis lub Dom Pajęczyn: Uczeń Środkowego Ishmael trafi Umiejętnością jednostkę z tym efektem, regeneruje 5 Poczytalności (raz na Umiejętność, 2 razy na turę)\n- Gdy ta jednostka trafi Umiejętnością Dom Pajęczyn: Ojciec Środkowego Outis, zyskuje ona dodatkowo 1 wartości Środkowy - Uraza (raz na Umiejętność, 2 razy na turę, osobno dla każdej osobowości)\n- Gdy ta jednostka trafi Umiejętnością Dom Pajęczyn: Uczeń Środkowego Ishmael, zyskuje ona dodatkowo 1 wartości Środkowy - Uraza (raz na Umiejętność, 2 razy na turę, osobno dla każdej osobowości)\n- Znika na koniec tury",
+      "pl": "- Gdy Dom Pająków: Piastun ze Środkowego Palca Outis lub Dom Pająków: Uczeń ze Środkowego Palca Ishmael trafi Umiejętnością jednostkę z tym efektem, regeneruje 5 Poczytalności (raz na Umiejętność, 2 razy na turę)\n- Gdy ta jednostka trafi Umiejętnością Dom Pająków: Piastun ze Środkowego Palca Outis, zyskuje ona dodatkowo 1 wartości Środkowy - Uraza (raz na Umiejętność, 2 razy na turę, osobno dla każdej osobowości)\n- Gdy ta jednostka trafi Umiejętnością Dom Pająków: Uczeń ze Środkowego Palca Ishmael, zyskuje ona dodatkowo 1 wartości Środkowy - Uraza (raz na Umiejętność, 2 razy na turę, osobno dla każdej osobowości)\n- Znika na koniec tury",
       "kr_sha256": "0bdc68e33f09f90becf74b6e5bdd018d8e73c9c6339648c19c907a632f7b6715",
       "en_sha256": "99d5808f6ca769a7bdc4a8721b851444baf521f75dd6a77eccf7f7fffbbab7ff",
       "origin": "ai"
     },
     "dataList[id=RetaliationBookSpiderOutis].name": {
-      "pl": "Rejestr Odwetu [Dom Pajęczyn]",
+      "pl": "Rejestr Odwetu [Dom Pająków]",
       "kr_sha256": "19479c2e4f8b915eda198ea45772b53a95f2ec2d41a154dd4eea5c7c82c62f7c",
       "en_sha256": "5fdc860d19ed39f0c355902a42e7088194aff9b664910a1c75acb6ca791717ab",
       "origin": "ai"
@@ -6343,7 +6343,7 @@
       "origin": "ai"
     },
     "dataList[id=RougeFamilySinclair].desc": {
-      "pl": "Gdy sojusznicy Le Rouge poza tą jednostką spełnią warunki, aktywują następujące efekty\n- Efekty pozostają aktywne nawet, jeśli dany sojusznik polegnie\n\nHaute Couture::Butik Le Rouge Ishmael\n- Jeśli Ishmael jest w stanie Nowych Szat, maks. HP Sinclaira rośnie o 10%. Przy trafieniu bazową Umiejętnością ataku Sinclair regeneruje HP równe 5% swojego maks. HP (zaokrąglona w górę, 5 razy na turę)\n\nHaute Couture::Król Szycia Le Rouge Heathcliff\n- Przy trafieniu monetami Umiejętności „La Demande” zyskuje 1 Licznik Pulsacji i regeneruje 5% HP\n\nHaute Couture::Le Rouge B2F Gniazdo Klębu Gregor\n- Maksimum Liczników Pulsacji +5\nZyskuje 5 Liczników Pulsacji przed użyciem Umiejętności „La Voracité” i „La Castration”",
+      "pl": "Gdy sojusznicy Le Rouge poza tą jednostką spełnią warunki, aktywują następujące efekty\n- Efekty pozostają aktywne nawet, jeśli dany sojusznik polegnie\n\nHaute Couture::Boutique du Rouge Ishmael\n- Jeśli Ishmael jest w stanie Nowych Szat, maks. HP Sinclaira rośnie o 10%. Przy trafieniu bazową Umiejętnością ataku Sinclair regeneruje HP równe 5% swojego maks. HP (zaokrąglona w górę, 5 razy na turę)\n\nHaute Couture::Król Szycia Le Rouge Heathcliff\n- Przy trafieniu monetami Umiejętności „La Demande” zyskuje 1 Licznik Pulsacji i regeneruje 5% HP\n\nHaute Couture::Le Rouge B2F Gniazdo Klębu Gregor\n- Maksimum Liczników Pulsacji +5\nZyskuje 5 Liczników Pulsacji przed użyciem Umiejętności „La Voracité” i „La Castration”",
       "kr_sha256": "2cca8c41be511dc80b06cbd3b2e94491b81efb9082ed209119ffd0cc6837f5c1",
       "en_sha256": "e9a6aa5a98764152150f6666ebf296ed24a25e0596e1e9d4e9881e733163a1f4",
       "origin": "ai"
@@ -7135,7 +7135,7 @@
       "origin": "ai"
     },
     "dataList[id=SojiRyoshuEchoFuture].desc": {
-      "pl": "- Maks.: 1\n- Otrzymuje +5% obrażeń od bazowych Umiejętności ataku Ostrza Domu Pajęczyn Ryośu",
+      "pl": "- Maks.: 1\n- Otrzymuje +5% obrażeń od bazowych Umiejętności ataku Ostrza Domu Pająków Ryośu",
       "kr_sha256": "9c1aa67aded143a0bf2018bd2dd30df17583f8993bf1f6d89ae1957d7a9948b6",
       "en_sha256": "aaf867e16ce92a41b6aa7080541bfc3ae9205af737b63374beda7e6f2485cb1c",
       "origin": "ai"
@@ -7171,7 +7171,7 @@
       "origin": "ai"
     },
     "dataList[id=SojiRyoshuEntangle].desc": {
-      "pl": "- Maks.: 4\n- Zyskuje 1 wartości za każdą pokonaną osobowość sojuszniczego Ojca Domu Pajęczyn\n- Zyskuje unikalny efekt zależnie od tego, która sojusznicza osobowość Domu Pajęczyn poległa\n- Otrzymuje -7,5% obrażeń za każdą wartość",
+      "pl": "- Maks.: 4\n- Zyskuje 1 wartości za każdą pokonaną osobowość sojuszniczego Ojca Domu Pająków\n- Zyskuje unikalny efekt zależnie od tego, która sojusznicza osobowość Domu Pająków poległa\n- Otrzymuje -7,5% obrażeń za każdą wartość",
       "kr_sha256": "67bf6a346b090fafa7ec53acee0188a87d67b51be9a975729ef05816032755d5",
       "en_sha256": "d83156b110fbb492078d7319af583212859fe9a25a749eb832fba15165bd9da9",
       "origin": "ai"
@@ -7579,7 +7579,7 @@
       "origin": "ai"
     },
     "dataList[id=TeachersPreyRodion].desc": {
-      "pl": "- Otrzymuje +15% obrażeń od bazowych Umiejętności Dom Pajęczyn: Ojciec Kciuka Rodion",
+      "pl": "- Otrzymuje +15% obrażeń od bazowych Umiejętności Dom Pająków: Piastun z Kciuka Rodion",
       "kr_sha256": "8313fe37eedf57d4da82bd70fa05735782b9af880693e0045b6030ef13fbddc6",
       "en_sha256": "7970bdd0cc0b07415686036ccd98c27c00c61cb0f8479a32030bd4cba1377ea1",
       "origin": "ai"

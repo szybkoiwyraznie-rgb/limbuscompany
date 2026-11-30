@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=ObservationTheRingsHidden].desc": {
-      "pl": "- Bazowy Poziom Ataku -20\n- Bazowy Poziom Obrony -20\n- Jeśli Uczeń Pierścienia może walczyć, otrzymuje -70% obrażeń końcowych (bez części dziesiętnych, bez minimum)",
+      "pl": "- Bazowy Poziom Ataku -20\n- Bazowy Poziom Obrony -20\n- Jeśli Uczeń z Serdecznego Palca może walczyć, otrzymuje -70% obrażeń końcowych (bez części dziesiętnych, bez minimum)",
       "kr_sha256": "79e954636aed6b3dc7f7533cc96357fd5053cda5777d1d321b134366114b3a62",
       "en_sha256": "404866fb3514b58d0015db7e1f8afee2ebb795150f9de8fcac70ed2609070848",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=TeachersPreyMirror].desc": {
-      "pl": "Szybkość zostaje zablokowana na wartości 1; jednostka zostaje głównym celem Umiejętności ataku 'Likwidacja' używanej przez 'Ojca Kciuka - Valencinę'",
+      "pl": "Szybkość zostaje zablokowana na wartości 1; jednostka zostaje głównym celem Umiejętności ataku 'Likwidacja' używanej przez 'Piastuna z Kciuka - Valencinę'",
       "kr_sha256": "ba41f84aef2b263f96e3bd8cef24f7fde70ec34f73281e936cea9ea7c83ca04a",
       "en_sha256": "58e642a701531921c2751f57dcf54adafdb1e8559aca5f47843db893908c39cf",
       "origin": "ai"

@@ -337,7 +337,7 @@
       "origin": "ai"
     },
     "dataList[id=K사3등급전투원].name": {
-      "pl": "Pracownik Ekstrakcji 3. Klasy K Corp.",
+      "pl": "Pracownik ekscyzji 3. klasy K Corp.",
       "kr_sha256": "81c55849f0ac6b14a1cd39cec534052e40d5e8347b97a9a0cd953c9558ab009a",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
@@ -997,7 +997,7 @@
       "origin": "ai"
     },
     "dataList[id=검지아비2].nickName": {
-      "pl": "Ojciec Zastępczy The Index",
+      "pl": "Piastun ze Wskaziciela",
       "kr_sha256": "ca18108b68d08d265a4550fc575af7cea97b138ee40d99e662ab4b85d556e4df",
       "en_sha256": "e8e988350b03f03b5bc0ed6db0333a972c2cdce1d3ffe6356877d9dc655264a7",
       "origin": "ai"
@@ -1009,7 +1009,7 @@
       "origin": "ai"
     },
     "dataList[id=검지아비3].nickName": {
-      "pl": "Ojciec Zastępczy The Index",
+      "pl": "Piastun ze Wskaziciela",
       "kr_sha256": "ca18108b68d08d265a4550fc575af7cea97b138ee40d99e662ab4b85d556e4df",
       "en_sha256": "e8e988350b03f03b5bc0ed6db0333a972c2cdce1d3ffe6356877d9dc655264a7",
       "origin": "ai"
@@ -1021,7 +1021,7 @@
       "origin": "ai"
     },
     "dataList[id=검지아비].nickName": {
-      "pl": "Ojciec Zastępczy The Index",
+      "pl": "Piastun ze Wskaziciela",
       "kr_sha256": "ca18108b68d08d265a4550fc575af7cea97b138ee40d99e662ab4b85d556e4df",
       "en_sha256": "e8e988350b03f03b5bc0ed6db0333a972c2cdce1d3ffe6356877d9dc655264a7",
       "origin": "ai"
@@ -1033,7 +1033,7 @@
       "origin": "ai"
     },
     "dataList[id=검지아비상].nickName": {
-      "pl": "Ojciec Zastępczy The Index",
+      "pl": "Piastun ze Wskaziciela",
       "kr_sha256": "ca18108b68d08d265a4550fc575af7cea97b138ee40d99e662ab4b85d556e4df",
       "en_sha256": "e8e988350b03f03b5bc0ed6db0333a972c2cdce1d3ffe6356877d9dc655264a7",
       "origin": "ai"
@@ -1057,7 +1057,7 @@
       "origin": "ai"
     },
     "dataList[id=검지제자3].nickName": {
-      "pl": "Uczeń The Index",
+      "pl": "Uczeń ze Wskaziciela",
       "kr_sha256": "06f0a31a6ab360e0c56cdd653a3154b83161495ffb66e183806eb09febd528b3",
       "en_sha256": "34c7775feb639d064ea69b75db947661996da2dcf6eee9bf3d44dea4e6f0c767",
       "origin": "ai"
@@ -1069,7 +1069,7 @@
       "origin": "ai"
     },
     "dataList[id=검지제자].nickName": {
-      "pl": "Uczeń The Index",
+      "pl": "Uczeń ze Wskaziciela",
       "kr_sha256": "06f0a31a6ab360e0c56cdd653a3154b83161495ffb66e183806eb09febd528b3",
       "en_sha256": "34c7775feb639d064ea69b75db947661996da2dcf6eee9bf3d44dea4e6f0c767",
       "origin": "ai"
@@ -1927,7 +1927,7 @@
       "origin": "ai"
     },
     "dataList[id=다친시간살인마변신].name": {
-      "pl": "The Time Ripper",
+      "pl": "Rozpruwacz Czasu",
       "kr_sha256": "b1b59c590de456e802a3b9d44e5b148b638e1f2bf856f45d8c6a131586244e78",
       "en_sha256": "f385f98dcb3224d134be8b31a02b27c1d3a16d5e21ecef90a59516f0d16278b1",
       "origin": "ai"
@@ -3001,7 +3001,7 @@
       "origin": "ai"
     },
     "dataList[id=마왕히스클리프2].name": {
-      "pl": "Erlking Heathcliff",
+      "pl": "Król Olch Heathcliff",
       "kr_sha256": "0215b6aae4924317c73242213ee8a7bf07c77e66ebcfa596c84417c9d57ca2d1",
       "en_sha256": "f5055ae8872cdab767f38651fc6a7d9078c6e772729b6592429e7eeddd15f009",
       "origin": "ai"
@@ -3013,7 +3013,7 @@
       "origin": "ai"
     },
     "dataList[id=마왕히스클리프3].name": {
-      "pl": "Erlking Heathcliff",
+      "pl": "Król Olch Heathcliff",
       "kr_sha256": "0215b6aae4924317c73242213ee8a7bf07c77e66ebcfa596c84417c9d57ca2d1",
       "en_sha256": "f5055ae8872cdab767f38651fc6a7d9078c6e772729b6592429e7eeddd15f009",
       "origin": "ai"
@@ -3025,7 +3025,7 @@
       "origin": "ai"
     },
     "dataList[id=마왕히스클리프말].name": {
-      "pl": "Erlking Heathcliff",
+      "pl": "Król Olch Heathcliff",
       "kr_sha256": "0215b6aae4924317c73242213ee8a7bf07c77e66ebcfa596c84417c9d57ca2d1",
       "en_sha256": "f5055ae8872cdab767f38651fc6a7d9078c6e772729b6592429e7eeddd15f009",
       "origin": "ai"
@@ -4039,7 +4039,7 @@
       "origin": "ai"
     },
     "dataList[id=소지아비2].nickName": {
-      "pl": "Ojciec Zastępczy Małego Palca",
+      "pl": "Piastun z Małego Palca",
       "kr_sha256": "b1ca1bc0a1d0a26308fff2951d4ebea68f3e238cde9d5a861118b7352595c09c",
       "en_sha256": "ed182b141891ddbde6cf7f623ed63e181b53b6adf027cc2cdb93768acc6e3e10",
       "origin": "ai"
@@ -4051,7 +4051,7 @@
       "origin": "ai"
     },
     "dataList[id=소지아비3].nickName": {
-      "pl": "Ojciec Zastępczy Małego Palca",
+      "pl": "Piastun z Małego Palca",
       "kr_sha256": "b1ca1bc0a1d0a26308fff2951d4ebea68f3e238cde9d5a861118b7352595c09c",
       "en_sha256": "ed182b141891ddbde6cf7f623ed63e181b53b6adf027cc2cdb93768acc6e3e10",
       "origin": "ai"
@@ -4063,7 +4063,7 @@
       "origin": "ai"
     },
     "dataList[id=소지아비B1].nickName": {
-      "pl": "Ojciec Zastępczy Małego Palca",
+      "pl": "Piastun z Małego Palca",
       "kr_sha256": "b1ca1bc0a1d0a26308fff2951d4ebea68f3e238cde9d5a861118b7352595c09c",
       "en_sha256": "ed182b141891ddbde6cf7f623ed63e181b53b6adf027cc2cdb93768acc6e3e10",
       "origin": "ai"
@@ -4075,7 +4075,7 @@
       "origin": "ai"
     },
     "dataList[id=소지아비B2].nickName": {
-      "pl": "Ojciec Zastępczy Małego Palca",
+      "pl": "Piastun z Małego Palca",
       "kr_sha256": "b1ca1bc0a1d0a26308fff2951d4ebea68f3e238cde9d5a861118b7352595c09c",
       "en_sha256": "ed182b141891ddbde6cf7f623ed63e181b53b6adf027cc2cdb93768acc6e3e10",
       "origin": "ai"
@@ -4087,7 +4087,7 @@
       "origin": "ai"
     },
     "dataList[id=소지아비].nickName": {
-      "pl": "Ojciec Zastępczy Małego Palca",
+      "pl": "Piastun z Małego Palca",
       "kr_sha256": "b1ca1bc0a1d0a26308fff2951d4ebea68f3e238cde9d5a861118b7352595c09c",
       "en_sha256": "ed182b141891ddbde6cf7f623ed63e181b53b6adf027cc2cdb93768acc6e3e10",
       "origin": "ai"
@@ -4099,7 +4099,7 @@
       "origin": "ai"
     },
     "dataList[id=소지아비얼굴].nickName": {
-      "pl": "Ojciec Zastępczy Małego Palca",
+      "pl": "Piastun z Małego Palca",
       "kr_sha256": "b1ca1bc0a1d0a26308fff2951d4ebea68f3e238cde9d5a861118b7352595c09c",
       "en_sha256": "ed182b141891ddbde6cf7f623ed63e181b53b6adf027cc2cdb93768acc6e3e10",
       "origin": "ai"
@@ -4111,7 +4111,7 @@
       "origin": "ai"
     },
     "dataList[id=소지제자].nickName": {
-      "pl": "Uczeń Małego Palca",
+      "pl": "Uczeń z Małego Palca",
       "kr_sha256": "4d6c5b38c34fd9b191f0f0425f7ce76cf88ad610781bce95358143574201a598",
       "en_sha256": "9aab8fb624848f09af69f8fd5db8ec7ab0fcc0dff994eefe60e9a790b6c30165",
       "origin": "ai"
@@ -4237,7 +4237,7 @@
       "origin": "ai"
     },
     "dataList[id=시간살인마].name": {
-      "pl": "The Time Ripper",
+      "pl": "Rozpruwacz Czasu",
       "kr_sha256": "b1b59c590de456e802a3b9d44e5b148b638e1f2bf856f45d8c6a131586244e78",
       "en_sha256": "f385f98dcb3224d134be8b31a02b27c1d3a16d5e21ecef90a59516f0d16278b1",
       "origin": "ai"
@@ -4249,7 +4249,7 @@
       "origin": "ai"
     },
     "dataList[id=시간살인마변신].name": {
-      "pl": "The Time Ripper",
+      "pl": "Rozpruwacz Czasu",
       "kr_sha256": "b1b59c590de456e802a3b9d44e5b148b638e1f2bf856f45d8c6a131586244e78",
       "en_sha256": "f385f98dcb3224d134be8b31a02b27c1d3a16d5e21ecef90a59516f0d16278b1",
       "origin": "ai"
@@ -4789,7 +4789,7 @@
       "origin": "ai"
     },
     "dataList[id=약지아비2].nickName": {
-      "pl": "Ojciec Zastępczy The Ring",
+      "pl": "Piastun z Serdecznego Palca",
       "kr_sha256": "df0667860bcf0ecba40646cfc2d0fc776283268c69bb9a2e51a50d96977538df",
       "en_sha256": "f758e2489d6f1530a8b6f2aa8b4789dce9cad2f317c7b64fe09658e9e3d92e14",
       "origin": "ai"
@@ -4801,7 +4801,7 @@
       "origin": "ai"
     },
     "dataList[id=약지아비].nickName": {
-      "pl": "Ojciec Zastępczy The Ring",
+      "pl": "Piastun z Serdecznego Palca",
       "kr_sha256": "df0667860bcf0ecba40646cfc2d0fc776283268c69bb9a2e51a50d96977538df",
       "en_sha256": "f758e2489d6f1530a8b6f2aa8b4789dce9cad2f317c7b64fe09658e9e3d92e14",
       "origin": "ai"
@@ -4813,7 +4813,7 @@
       "origin": "ai"
     },
     "dataList[id=약지아비상].nickName": {
-      "pl": "Ojciec Zastępczy The Ring",
+      "pl": "Piastun z Serdecznego Palca",
       "kr_sha256": "df0667860bcf0ecba40646cfc2d0fc776283268c69bb9a2e51a50d96977538df",
       "en_sha256": "f758e2489d6f1530a8b6f2aa8b4789dce9cad2f317c7b64fe09658e9e3d92e14",
       "origin": "ai"
@@ -4837,7 +4837,7 @@
       "origin": "ai"
     },
     "dataList[id=약지제자1].nickName": {
-      "pl": "Uczeń The Ring",
+      "pl": "Uczeń z Serdecznego Palca",
       "kr_sha256": "282373904ede131d46a50ecf86e9332448a89b68c75e2d455a408f05c284e39c",
       "en_sha256": "6f1546c7d35e455972cec69672c3169227cd54ac30b61c992dad3f08a48f2131",
       "origin": "ai"
@@ -4849,7 +4849,7 @@
       "origin": "ai"
     },
     "dataList[id=약지제자2].nickName": {
-      "pl": "Uczeń The Ring",
+      "pl": "Uczeń z Serdecznego Palca",
       "kr_sha256": "282373904ede131d46a50ecf86e9332448a89b68c75e2d455a408f05c284e39c",
       "en_sha256": "6f1546c7d35e455972cec69672c3169227cd54ac30b61c992dad3f08a48f2131",
       "origin": "ai"
@@ -4861,7 +4861,7 @@
       "origin": "ai"
     },
     "dataList[id=약지제자3].nickName": {
-      "pl": "Uczeń The Ring",
+      "pl": "Uczeń z Serdecznego Palca",
       "kr_sha256": "282373904ede131d46a50ecf86e9332448a89b68c75e2d455a408f05c284e39c",
       "en_sha256": "6f1546c7d35e455972cec69672c3169227cd54ac30b61c992dad3f08a48f2131",
       "origin": "ai"
@@ -5227,7 +5227,7 @@
       "origin": "ai"
     },
     "dataList[id=엄지아비].nickName": {
-      "pl": "Ojciec Zastępczy The Thumb",
+      "pl": "Piastun z Kciuka",
       "kr_sha256": "708833628b6d3b18796dedf84294243482568b70f2a8a969fd82a590e0a28e2f",
       "en_sha256": "99c0fe7fa701b0f4c7b314d3e6e373a9b19a527c6d01edf4859353b24310fe12",
       "origin": "ai"
@@ -5239,7 +5239,7 @@
       "origin": "ai"
     },
     "dataList[id=엄지아비피].nickName": {
-      "pl": "Ojciec Zastępczy The Thumb",
+      "pl": "Piastun z Kciuka",
       "kr_sha256": "708833628b6d3b18796dedf84294243482568b70f2a8a969fd82a590e0a28e2f",
       "en_sha256": "99c0fe7fa701b0f4c7b314d3e6e373a9b19a527c6d01edf4859353b24310fe12",
       "origin": "ai"
@@ -5251,7 +5251,7 @@
       "origin": "ai"
     },
     "dataList[id=엄지제자].nickName": {
-      "pl": "Uczeń The Thumb",
+      "pl": "Uczeń z Kciuka",
       "kr_sha256": "82630e6e4103226122a5a66050e8e51a7268587fd088fc2a10995973fc0e2d35",
       "en_sha256": "27e6b082b0eae7b508799cc15af968666ba55da760177482f13ea0ad7d39f1a6",
       "origin": "ai"
@@ -5263,7 +5263,7 @@
       "origin": "ai"
     },
     "dataList[id=엄지제자다침].nickName": {
-      "pl": "Uczeń The Thumb",
+      "pl": "Uczeń z Kciuka",
       "kr_sha256": "82630e6e4103226122a5a66050e8e51a7268587fd088fc2a10995973fc0e2d35",
       "en_sha256": "27e6b082b0eae7b508799cc15af968666ba55da760177482f13ea0ad7d39f1a6",
       "origin": "ai"
@@ -6397,7 +6397,7 @@
       "origin": "ai"
     },
     "dataList[id=중지아비2].nickName": {
-      "pl": "Ojciec Zastępczy The Middle",
+      "pl": "Piastun ze Środkowego Palca",
       "kr_sha256": "df195f8bb05cea8cf95cdd682d68d9b9689bc96c44c6dcbc4a4c0270e6321726",
       "en_sha256": "ed41d8d6f5a647e0340080001ea6c9c5a63f84868ee16287c8fcf8c1bebdb746",
       "origin": "ai"
@@ -6409,7 +6409,7 @@
       "origin": "ai"
     },
     "dataList[id=중지아비].nickName": {
-      "pl": "Ojciec Zastępczy The Middle",
+      "pl": "Piastun ze Środkowego Palca",
       "kr_sha256": "df195f8bb05cea8cf95cdd682d68d9b9689bc96c44c6dcbc4a4c0270e6321726",
       "en_sha256": "ed41d8d6f5a647e0340080001ea6c9c5a63f84868ee16287c8fcf8c1bebdb746",
       "origin": "ai"
@@ -6421,7 +6421,7 @@
       "origin": "ai"
     },
     "dataList[id=중지제자].nickName": {
-      "pl": "Uczeń The Middle",
+      "pl": "Uczeń ze Środkowego Palca",
       "kr_sha256": "304d9b936c2461115aacb792e3d52dbcd43b021584ee987fee4e448b3827401b",
       "en_sha256": "8f0f4d8636eac0ee926e718adb93214204e3be5fcf3ffd3b2354ba3b45cc628e",
       "origin": "ai"
@@ -7111,7 +7111,7 @@
       "origin": "ai"
     },
     "dataList[id=퍼티].name": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"

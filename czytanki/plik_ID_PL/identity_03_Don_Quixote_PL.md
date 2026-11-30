@@ -3189,7 +3189,7 @@ Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu] 2 razy. Zmniejsza Liczni
 
 W oknie składu drużyny:  
 - Przy wybraniu Fiksera Biura Klin Don Quixote Tożsamość Sinclaira zostaje automatycznie ustawiona jako Fikser Biura Klin Sinclair  
-- Przy odłożeniu Fiksera Biura Klin Sinclair automatycznie zostaje ustawiona ostatnio wybrana Tożsamość Sinclaira, która nie jest Fikserem Biura Klin Don Quixote (jeżeli w momencie wejścia do okna składu drużyny wybraną Tożsamością był już Fikser Biura Klin Don Quixote, po odłożeniu tej Tożsamości automatycznie ustawia się LCB Grzesznik Don Quixote)  
+- Przy odłożeniu Fiksera Biura Klin Sinclair automatycznie zostaje ustawiona ostatnio wybrana Tożsamość Sinclaira, która nie jest Fikserem Biura Klin Don Quixote (jeżeli w momencie wejścia do okna składu drużyny wybraną Tożsamością był już Fikser Biura Klin Don Quixote, po odłożeniu tej Tożsamości automatycznie ustawia się Grzesznik LCB Don Quixote)  
   
 Od początku tury do rozpoczęcia walki: jeżeli Szybkość tej jednostki jest niższa niż Szybkość sojuszniczej Tożsamości Fiksera Biura Klin Sinclair, jej Szybkość rośnie do ich zrównania (efekt nie działa, gdy którakolwiek z tych Tożsamości ma -45 Poczytalności albo jest pod efektem blokującym Szybkość)
 
@@ -3220,7 +3220,7 @@ Gdy sojusznicza Tożsamość Fikserki Biura Świtu Faust użyje Umiejętności �
 
 W oknie składu drużyny:  
 - Przy wybraniu Fiksera Biura Klin Don Quixote Tożsamość Sinclaira zostaje automatycznie ustawiona jako Fikser Biura Klin Sinclair  
-- Przy odłożeniu Fiksera Biura Klin Sinclair automatycznie zostaje ustawiona ostatnio wybrana Tożsamość Sinclaira, która nie jest Fikserem Biura Klin Don Quixote (jeżeli w momencie wejścia do okna składu drużyny wybraną Tożsamością był już Fikser Biura Klin Don Quixote, po odłożeniu tej Tożsamości automatycznie ustawia się LCB Grzesznik Don Quixote)  
+- Przy odłożeniu Fiksera Biura Klin Sinclair automatycznie zostaje ustawiona ostatnio wybrana Tożsamość Sinclaira, która nie jest Fikserem Biura Klin Don Quixote (jeżeli w momencie wejścia do okna składu drużyny wybraną Tożsamością był już Fikser Biura Klin Don Quixote, po odłożeniu tej Tożsamości automatycznie ustawia się Grzesznik LCB Don Quixote)  
   
 Od początku tury do rozpoczęcia walki: jeżeli Szybkość tej jednostki jest niższa niż Szybkość sojuszniczej Tożsamości Fiksera Biura Klin Sinclair, jej Szybkość rośnie do ich zrównania (efekt nie działa, gdy którakolwiek z tych Tożsamości ma -45 Poczytalności albo jest pod efektem blokującym Szybkość)
 
@@ -3259,7 +3259,7 @@ Przy ponad 20 Mocy [Oddech] podstawowe Umiejętności zadają +(nadwyżka)% wię
 
 W oknie składu drużyny:  
 - Przy wybraniu Fiksera Biura Klin Don Quixote Tożsamość Sinclaira zostaje automatycznie ustawiona jako Fikser Biura Klin Sinclair  
-- Przy odłożeniu Fiksera Biura Klin Sinclair automatycznie zostaje ustawiona ostatnio wybrana Tożsamość Sinclaira, która nie jest Fikserem Biura Klin Don Quixote (jeżeli w momencie wejścia do okna składu drużyny wybraną Tożsamością był już Fikser Biura Klin Don Quixote, po odłożeniu tej Tożsamości automatycznie ustawia się LCB Grzesznik Don Quixote)  
+- Przy odłożeniu Fiksera Biura Klin Sinclair automatycznie zostaje ustawiona ostatnio wybrana Tożsamość Sinclaira, która nie jest Fikserem Biura Klin Don Quixote (jeżeli w momencie wejścia do okna składu drużyny wybraną Tożsamością był już Fikser Biura Klin Don Quixote, po odłożeniu tej Tożsamości automatycznie ustawia się Grzesznik LCB Don Quixote)  
   
 Od początku tury do rozpoczęcia walki: jeżeli Szybkość tej jednostki jest niższa niż Szybkość sojuszniczej Tożsamości Fiksera Biura Klin Sinclair, jej Szybkość rośnie do ich zrównania (efekt nie działa, gdy którakolwiek z tych Tożsamości ma -45 Poczytalności albo jest pod efektem blokującym Szybkość)
 

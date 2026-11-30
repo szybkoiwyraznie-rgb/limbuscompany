@@ -168,7 +168,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Fala 1:** Owoc Zrozumienia ×2 (poz. 45); Owoc Zrozumienia ×1 (poz. 45)
 - **Fala 2:** Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia ×1 (poz. 45)
 - **Fala 3:** Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia ×2 (poz. 45)
-- **Fala 4:** Grant Us Love ×1 (poz. 45)
+- **Fala 4:** Obdarz Nas Miłością ×1 (poz. 45)
 
 #### Owoc Zrozumienia
 
@@ -323,7 +323,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
-#### Grant Us Love
+#### Obdarz Nas Miłością
 
 *Wystąpienia: ×1 (poz. 45).*
 
@@ -572,7 +572,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Fala 1:** Owoc Zrozumienia ×2 (poz. 45); Owoc Zrozumienia ×1 (poz. 45)
 - **Fala 2:** Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia ×1 (poz. 45)
 - **Fala 3:** Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia ×2 (poz. 45)
-- **Fala 4:** Grant Us Love ×1 (poz. 45)
+- **Fala 4:** Obdarz Nas Miłością ×1 (poz. 45)
 
 #### Owoc Zrozumienia
 
@@ -727,7 +727,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
-#### Grant Us Love
+#### Obdarz Nas Miłością
 
 *Wystąpienia: ×1 (poz. 45).*
 
@@ -967,7 +967,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Bliski Rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
-#### Grant Us Love
+#### Obdarz Nas Miłością
 
 *Wystąpienia: ×0 (poz. —).*
 

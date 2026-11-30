@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=130502].levelList[level=1].name": {
-      "pl": "Hardblood Reflux",
+      "pl": "Cofnięcie Krwi z Twardej Krwi",
       "kr_sha256": "12fd00b4f86ee4b4cb236d5db3a0207cad6d76d1ece86873229659d68c822e88",
       "en_sha256": "0839a677d1c9ddefb4d093afff14f5e69f9f26286a0dccf63f9ae367db2b0a7d",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=130505].levelList[level=1].name": {
-      "pl": "Hardblood Transfusion",
+      "pl": "Transfuzja z Twardej Krwi",
       "kr_sha256": "993b91d6d95fe6ebd55bb35f76a534ea9be6cb04c1ee3c383ad117e232144755",
       "en_sha256": "00370886ab158dab12a99a64a14de38226ef2f22640161e3767f56dbf746d1fe",
       "origin": "ai"

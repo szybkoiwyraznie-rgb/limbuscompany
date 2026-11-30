@@ -1981,11 +1981,11 @@ Zadaje +5% obrażeń za każde 1 [Heishou - Zakażenie [黑獣丸染]] (maks. 55
 
 Na początku walki jeżeli nie wyposażyła Umiejętności obrony i jest celem nadchodzącego ataku nieopartego, nakłada 1 [Straż Władcy] na (najwyższy Rezonans / 3) losowych sojuszniczych Watah Heishou z najmniejszą liczbą stosów [Obrona Wsparcia] (maks. 2 sojuszników; 1 raz na Tożsamość; wyłączając Tożsamości z Umiejętnościami zyskującymi [Obrona Wsparcia])  
   
-W tym spotkaniu, gdy ta jednostka otrzymuje obrażenia redukujące HP do 0, unieważnia te obrażenia; jej HP nie spada poniżej 1 w tej turze i zyskuje 1 [Splamiona Krew] (1 raz na spotkanie)  
+W tym spotkaniu, gdy ta jednostka otrzymuje obrażenia redukujące HP do 0, unieważnia te obrażenia; jej HP nie spada poniżej 1 w tej turze i zyskuje 1 [Skażona Krew] (1 raz na spotkanie)  
   
-Umiejętności tej jednostki zadają +3% obrażeń za każde 1 [Splamiona Krew]  
+Umiejętności tej jednostki zadają +3% obrażeń za każde 1 [Skażona Krew]  
   
-Przy uruchomieniu Umiejętności E.G.O „Łzy Splamionej Krwi - Kres” na koniec ataku efekt śmierci nie uruchamia się, zamiast tego odzyskuje 60% Maks. HP. Od następnej tury zyskuje 1 [Wzrost Obrażeń] na początku każdej tury (1 raz na spotkanie)
+Przy uruchomieniu Umiejętności E.G.O „Łzy Skażonej Krwi - Kres” na koniec ataku efekt śmierci nie uruchamia się, zamiast tego odzyskuje 60% Maks. HP. Od następnej tury zyskuje 1 [Wzrost Obrażeń] na początku każdej tury (1 raz na spotkanie)
 
 #### Pasywka wsparcia: Nie zostawiaj śladów po swoich uczynkach.
 
@@ -2664,7 +2664,7 @@ Gdy 1 Sojusznik przydzielony najwcześniej na pozycji atakuje wroga z [Spętanie
 | Słowa kluczowe            | Oddech, Podpalenie                                             |
 | Data aktualizacji         | 20260820                                                       |
 
-#### Umiejętność 1 (×3): Fa Jin
+#### Umiejętność 1 (×3): Skupione Uderzenie
 
 | Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |

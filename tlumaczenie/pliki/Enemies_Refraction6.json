@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=9550].name": {
-      "pl": "Załamany Ojciec Małego Palca - Shiomi Yoru",
+      "pl": "Załamany Piastun z Małego Palca - Shiomi Yoru",
       "kr_sha256": "030ab3c11cd3c8c18729c05b7326276a8fc4ffe747ef188a7ad89dad6091bd85",
       "en_sha256": "a20948647201bcf2ff5ee7efb27a02332b5c36605309ead87e1ebf5a6612b7ce",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=9551].name": {
-      "pl": "Załamany Ojciec Wskaziciela - Rien",
+      "pl": "Załamany Piastun ze Wskaziciela - Rien",
       "kr_sha256": "49e35cd187ecd4d774b80286f08f9dba7b274e16562cae109be635532ae88fd2",
       "en_sha256": "1e952ed65106eb7336e081b94a22ecd9f4f0fac9fcf4af11ac6f74ecb4518253",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=9552].name": {
-      "pl": "Załamany Ojciec Wskaziciela - Rien",
+      "pl": "Załamany Piastun ze Wskaziciela - Rien",
       "kr_sha256": "49e35cd187ecd4d774b80286f08f9dba7b274e16562cae109be635532ae88fd2",
       "en_sha256": "1e952ed65106eb7336e081b94a22ecd9f4f0fac9fcf4af11ac6f74ecb4518253",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=9554].name": {
-      "pl": "Załamany Ojciec Serdecznego - Callisto",
+      "pl": "Załamany Piastun z Serdecznego Palca - Callisto",
       "kr_sha256": "bd4a69c9f7d7dc3ba6d9512d9927c5edea54745df8bf66cb93d6e587878e7559",
       "en_sha256": "b8f3b289c7c5ecd52da2dd0d635525e532cd31185bceb1de9ace0574d46f3167",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=9555].name": {
-      "pl": "Załamana Uczennica Serdecznego - Albina",
+      "pl": "Załamana Uczennica z Serdecznego Palca - Albina",
       "kr_sha256": "671d1346dc8fd21f17928e5c866acdef08cae24c740c14a6e0c7f74a437f7f28",
       "en_sha256": "a4505968b2f36c7538f3e5e9d1476aa1baca74cc21143c71e7fe47b1bd6b8af0",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=956801].name": {
-      "pl": "Inverted Scale",
+      "pl": "Odwrócona Łuska",
       "kr_sha256": "99aa6f6f9be0f401ef4cc213f1bf7418fdffca3399d656c9e043b05ac4f8b27c",
       "en_sha256": "36ec327b26b587db481584b0e370e6870708aca592a703561c06a8c8b8842e32",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=956901].name": {
-      "pl": "Flower-burying Wedge",
+      "pl": "Klin Grzebiący Kwiaty",
       "kr_sha256": "b6fd4c34d0bb67882689845d323da85b595b6717802286cb188ebd7b911b45ee",
       "en_sha256": "e0ee53e8c8ed972218457df99e538b54c9d196f7eb0e1d6fac793a7e82cd49cc",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=956902].name": {
-      "pl": "Inverted Scale",
+      "pl": "Odwrócona Łuska",
       "kr_sha256": "99aa6f6f9be0f401ef4cc213f1bf7418fdffca3399d656c9e043b05ac4f8b27c",
       "en_sha256": "36ec327b26b587db481584b0e370e6870708aca592a703561c06a8c8b8842e32",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=957001].name": {
-      "pl": "Hongyu, the Crimson Jade",
+      "pl": "Hongyu, Karmazynowy Nefryt",
       "kr_sha256": "e565669be0ce17d1a2e703ff1cff4727ea7e8cb1fc8fde797a84bbd7273b0f38",
       "en_sha256": "74fd56c157ee36a31f3afd123a3a6ee4f163fe4eeeea8165643d77360bec3a78",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=957101].name": {
-      "pl": "Flower-burying Pin",
+      "pl": "Szpila Grzebiąca Kwiaty",
       "kr_sha256": "bfe0a8359a731d80705b44e4b1b6c06d20bc169e8c84d2bc836720a2c39bad85",
       "en_sha256": "dacaa1e58a8cc5b62aafb945ec5f14a522edc3bdf357106ab4d7420e40e0161c",
       "origin": "ai"

@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=148504].levelList[level=1].flavor": {
-      "pl": "\"Mannequins are singing...\"",
+      "pl": "„Manekiny śpiewają…”",
       "kr_sha256": "bdc519317cb2ffea038047255e58188378b28e339274ffa920148caf92e3f2ac",
       "en_sha256": "f86e2776f536238d22daaf92fc7d7e04b50144d2ef6764eeb9b22bf3073ba521",
       "origin": "ai"
@@ -919,7 +919,7 @@
       "origin": "ai"
     },
     "dataList[id=151701].levelList[level=1].flavor": {
-      "pl": "Excrete.",
+      "pl": "Wydalić.",
       "kr_sha256": "a599f92f32ccfb1d2ab75e50b57b5d260446383b33509781eec4a61c3454b409",
       "en_sha256": "7239d32366500995ee5a04cb0e111f3008ec459563a0cde84040d04b311e91db",
       "origin": "ai"
@@ -949,7 +949,7 @@
       "origin": "ai"
     },
     "dataList[id=151702].levelList[level=1].flavor": {
-      "pl": "Vomit.",
+      "pl": "Zwymiotować.",
       "kr_sha256": "49888238c45cbebe2385521ded4315fdad46a7c2e3145f8cf182d191941059da",
       "en_sha256": "386bfd16eae7a7c8e3c15286740b38c0d0af8e376e84a786c861e298fff407bc",
       "origin": "ai"
@@ -991,7 +991,7 @@
       "origin": "ai"
     },
     "dataList[id=151703].levelList[level=1].flavor": {
-      "pl": "And cast it to the world.",
+      "pl": "I rzucić to w świat.",
       "kr_sha256": "513917fa1c19addee189b0143f4a4564a4eae0c8f8f9125dcfc9ff64000ed2cc",
       "en_sha256": "92754b4f8ba28ea55f0327b640e539b2964333e2403a20a40a901d8e6cd94c9a",
       "origin": "ai"
@@ -2077,7 +2077,7 @@
       "origin": "ai"
     },
     "dataList[id=152404].levelList[level=1].flavor": {
-      "pl": "Meur, you need to execute the gimmick right.",
+      "pl": "Meur, mechanikę trzeba wykonać porządnie.",
       "kr_sha256": "ca23ca67884e93aef9781020a8d36f9a2c5ff8f94a48c10d4fbc8a452c9f8330",
       "en_sha256": "3089ff2a45e04c62b56747c374a30bcfc2b6db909ed9dc0ac7046cc58804d6dd",
       "origin": "ai"
@@ -2161,7 +2161,7 @@
       "origin": "ai"
     },
     "dataList[id=152501].levelList[level=1].flavor": {
-      "pl": "This is not a department store blueprint.",
+      "pl": "To nie jest plan domu towarowego.",
       "kr_sha256": "138d1ce0d991722cafc6002a4a66e84fc8f3e670bd08ea2b3076e74c578fe85d",
       "en_sha256": "9e5b12a37934e914ffc4b0e36e128b8642fc56a5c5319e7437ca5adb967f7f64",
       "origin": "ai"

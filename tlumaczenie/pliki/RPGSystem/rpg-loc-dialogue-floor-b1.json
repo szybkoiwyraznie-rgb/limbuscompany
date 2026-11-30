@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1006].texts[#0].speaker": {
-      "pl": "Thirsty Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"
@@ -409,7 +409,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1007].texts[#0].speaker": {
-      "pl": "Hungry Kaki",
+      "pl": "Głodny Kaki",
       "kr_sha256": "9198c387fbc2b258b047c2a94d87d9ab0ff9141d495e57d70dcd580e92065e33",
       "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1",
       "origin": "ai"
@@ -421,7 +421,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1008].texts[#0].speaker": {
-      "pl": "Hungry Kaki",
+      "pl": "Głodny Kaki",
       "kr_sha256": "9198c387fbc2b258b047c2a94d87d9ab0ff9141d495e57d70dcd580e92065e33",
       "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1",
       "origin": "ai"
@@ -3505,7 +3505,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1102].texts[#0].speaker": {
-      "pl": "Thirsty Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"
@@ -3517,7 +3517,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1102].texts[#1].speaker": {
-      "pl": "Hungry Kaki",
+      "pl": "Głodny Kaki",
       "kr_sha256": "9198c387fbc2b258b047c2a94d87d9ab0ff9141d495e57d70dcd580e92065e33",
       "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1",
       "origin": "ai"
@@ -3529,7 +3529,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1102].texts[#2].speaker": {
-      "pl": "Thirsty Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"
@@ -3541,7 +3541,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1102].texts[#3].speaker": {
-      "pl": "Hungry Kaki",
+      "pl": "Głodny Kaki",
       "kr_sha256": "9198c387fbc2b258b047c2a94d87d9ab0ff9141d495e57d70dcd580e92065e33",
       "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1",
       "origin": "ai"
@@ -3553,7 +3553,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1102].texts[#4].speaker": {
-      "pl": "Thirsty Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"
@@ -3601,7 +3601,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1102].texts[#8].speaker": {
-      "pl": "Thirsty Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"
@@ -3619,7 +3619,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1103].texts[#10].speaker": {
-      "pl": "Hungry Kaki",
+      "pl": "Głodny Kaki",
       "kr_sha256": "9198c387fbc2b258b047c2a94d87d9ab0ff9141d495e57d70dcd580e92065e33",
       "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1",
       "origin": "ai"
@@ -3631,7 +3631,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1103].texts[#11].speaker": {
-      "pl": "Thirsty Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"
@@ -3643,7 +3643,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1103].texts[#12].speaker": {
-      "pl": "Hungry Kaki",
+      "pl": "Głodny Kaki",
       "kr_sha256": "9198c387fbc2b258b047c2a94d87d9ab0ff9141d495e57d70dcd580e92065e33",
       "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1",
       "origin": "ai"
@@ -3679,7 +3679,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1103].texts[#15].speaker": {
-      "pl": "Hungry Kaki",
+      "pl": "Głodny Kaki",
       "kr_sha256": "9198c387fbc2b258b047c2a94d87d9ab0ff9141d495e57d70dcd580e92065e33",
       "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1",
       "origin": "ai"
@@ -3703,7 +3703,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1103].texts[#17].speaker": {
-      "pl": "Thirsty Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"
@@ -3751,7 +3751,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1103].texts[#20].speaker": {
-      "pl": "Thirsty Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"
@@ -3793,7 +3793,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1103].texts[#2].speaker": {
-      "pl": "Hungry Kaki",
+      "pl": "Głodny Kaki",
       "kr_sha256": "9198c387fbc2b258b047c2a94d87d9ab0ff9141d495e57d70dcd580e92065e33",
       "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1",
       "origin": "ai"
@@ -3805,7 +3805,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1103].texts[#3].speaker": {
-      "pl": "Thirsty Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"
@@ -3871,7 +3871,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1103].texts[#9].speaker": {
-      "pl": "Thirsty Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"

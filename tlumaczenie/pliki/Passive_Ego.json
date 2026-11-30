@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=2020711].name": {
-      "pl": "Rozprzestrzeniająca się Lasso",
+      "pl": "Rozprzestrzeniająca się Pętla",
       "kr_sha256": "3ae8d591a1fc68ae480b9b1466e231c78a6063017fed0c557eda2347789d335f",
       "en_sha256": "8b5cf32f65de195fdb2ec79ce1e1e4093538083f1f6bfe7aaef8e886def6463a",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=2020911].desc": {
-      "pl": "Na początku tury leczy siebie i 1 sojusznika z najniższym procentem HP o ([CuredFilm] Stos)% Maks. HP tej jednostki\n- jeżeli HP tej jednostki jest pełne, zamiast tego leczy 2 innych sojuszników z najniższym procentem HP\n- jeżeli HP leczonych jednostek wynosi 25% lub mniej albo są Przełamane, mnoży leczenie tego efektu x 1,5\n\nNa koniec tury jeżeli ostatnią Umiejętnością E.G.O użytą przez Faust w tej walce było Rozkaz : Roztopienie, na koniec tury [CuredFilm] traci zamiast tego tylko 1 Stos\n- ten efekt działa już w turze użycia Umiejętności E.G.O",
+      "pl": "Na początku tury leczy siebie i 1 sojusznika z najniższym procentem HP o ([CuredFilm] Stos)% Maks. HP tej jednostki\n- jeżeli HP tej jednostki jest pełne, zamiast tego leczy 2 innych sojuszników z najniższym procentem HP\n- jeżeli HP leczonych jednostek wynosi 25% lub mniej albo są Przełamane, mnoży leczenie tego efektu x 1,5\n\nNa koniec tury jeżeli ostatnią Umiejętnością E.G.O użytą przez Faust w tej walce było Rozkaz: Stopienie, na koniec tury [CuredFilm] traci zamiast tego tylko 1 Stos\n- ten efekt działa już w turze użycia Umiejętności E.G.O",
       "kr_sha256": "7b78bf769f7453225acb0e5a6d7eaa4874cd52ce7c8128ffc31e9c0c1ed2648d",
       "en_sha256": "a93301c7379d04815778da492e7d880056feea8fe4f76f21cbc6faaacacc96c1",
       "origin": "ai"
@@ -589,7 +589,7 @@
       "origin": "ai"
     },
     "dataList[id=2050211].desc": {
-      "pl": "przy HP niższym niż 25% użycie Umiejętności E.G.O <Cios Wywalonej Śruby> daje tej jednostce co turę 3 zwiększenia Mocy Umiejętności, Wytrzymałości i Szybkości, ale umiera ona po 3 turach",
+      "pl": "przy HP niższym niż 25% użycie Umiejętności E.G.O <Cios bez Piątej Klepki> daje tej jednostce co turę 3 zwiększenia Mocy Umiejętności, Wytrzymałości i Szybkości, ale umiera ona po 3 turach",
       "kr_sha256": "a9a0feb6169e145ec6f26ea6de4e136108fa65bb52ecd432584e272e7004929c",
       "en_sha256": "c32197032b5dc97049f810a7884ede5ee251b61531dbefce8ad66d14956ed6a7",
       "origin": "ai"
@@ -1465,7 +1465,7 @@
       "origin": "ai"
     },
     "dataList[id=2110811].desc": {
-      "pl": "przy trafieniu Podstawową Umiejętnością Ataku, nakłada tyle [Combustion], ile wynosi ([FreischutzShotCount] / 3) (maks. 3 na turę)\n- w przypadku Tożsamości Outis Lobotomy E.G.O::Magic Bullet[TabExplain], zamiast tego nakłada tyle [Combustion], ile wynosi [FreischutzShotCount] (maks. 3 na turę)\n- jeżeli Siła [Combustion] celu wynosi 30 lub więcej, zamiast tego nakłada 1 [DarkFlame] (maks. 2 na turę)",
+      "pl": "przy trafieniu Podstawową Umiejętnością Ataku, nakłada tyle [Combustion], ile wynosi ([FreischutzShotCount] / 3) (maks. 3 na turę)\n- w przypadku Tożsamości Outis Lobotomy E.G.O::Zaczarowana Kula[TabExplain], zamiast tego nakłada tyle [Combustion], ile wynosi [FreischutzShotCount] (maks. 3 na turę)\n- jeżeli Siła [Combustion] celu wynosi 30 lub więcej, zamiast tego nakłada 1 [DarkFlame] (maks. 2 na turę)",
       "kr_sha256": "8f3c696b483e608845cd42ca0e824a76825f2cd511f32d9571937587a8490238",
       "en_sha256": "489dda28dfab77e91706aec3dcf51f8f102635c7eca9630a3ca4efaa6d0dcbc2",
       "origin": "ai"
@@ -1627,7 +1627,7 @@
       "origin": "ai"
     },
     "dataList[id=50001].summary": {
-      "pl": "— podsumowanie] (2) Tożsamości/E.G.O „Magiczna Dziewczynka\" zadają +10% obrażeń Umiejętnościami",
+      "pl": "(2) Tożsamości/E.G.O „Magiczna Dziewczynka\" zadają +10% obrażeń Umiejętnościami",
       "kr_sha256": "b5a4eb44feb4df6bfdeb7bc9f194e9b723535d57703d82714e7385b796036811",
       "en_sha256": "f28f7ba3df3cbac49ab07f034f43691f62f3f29db41fa7f55fbd47013195ed59",
       "origin": "ai"
@@ -1645,13 +1645,13 @@
       "origin": "ai"
     },
     "dataList[id=50002].summary": {
-      "pl": "— podsumowanie] (3) Umiejętności sojuszników z Monetą Minus zadają +10% obrażeń\nna koniec ataku „The Sword Sharpened with Tears\", nakłada 1 [DespairKnightEGOAlly]",
+      "pl": "(3) Umiejętności sojuszników z Monetą Minus zadają +10% obrażeń\nna koniec ataku „The Sword Sharpened with Tears\", nakłada 1 [DespairKnightEGOAlly]",
       "kr_sha256": "3095d4924f757f7dd3cb4907a8b9fd60c61cdc4cc5e247eea64a20851c709495",
       "en_sha256": "c1f1227d14d5c16bdf9190d14714d2f6bc98f422d573bb9707a5e2ed554d7bee",
       "origin": "ai"
     },
     "dataList[id=50003].desc": {
-      "pl": "[SynergyActivationConditions]\nwywołuje [SynergyActivationEffect] w zależności od liczby wyposażonych E.G.O „4. Płomyk Zapałki\" spełniających warunki z [SynergyActivationConditions_ForthMatchFlame] (wliczając Tożsamości nieuczestniczące w walce)\n\n[SynergyActivationEffect]\n(2) jeżeli w Oknie Składu wyposażono 3/5/7/10 lub więcej [PersonalityCombustion], E.G.O „4. Płomyk Zapałki\" zadaje +20%/+40%/+60%/+80% obrażeń\n- wliczając Tożsamości nieuczestniczące w walce\n- zadaje +20% obrażeń za każdego 1 celu poniżej Wagi Ataku tej Umiejętności E.G.O",
+      "pl": "[SynergyActivationConditions]\nwywołuje [SynergyActivationEffect] w zależności od liczby wyposażonych E.G.O „Płomień Czwartej Zapałki\" spełniających warunki z [SynergyActivationConditions_ForthMatchFlame] (wliczając Tożsamości nieuczestniczące w walce)\n\n[SynergyActivationEffect]\n(2) jeżeli w Oknie Składu wyposażono 3/5/7/10 lub więcej [PersonalityCombustion], E.G.O „Płomień Czwartej Zapałki\" zadaje +20%/+40%/+60%/+80% obrażeń\n- wliczając Tożsamości nieuczestniczące w walce\n- zadaje +20% obrażeń za każdego 1 celu poniżej Wagi Ataku tej Umiejętności E.G.O",
       "kr_sha256": "0e50af1da8c83a6cd2e8059340c753927274a519979fff3d3c58eba4411131ac",
       "en_sha256": "da6d46ed53eaa05af2ff95846724c140b3804697a254274ca71e4b7b25f5a41f",
       "origin": "ai"
@@ -1663,13 +1663,13 @@
       "origin": "ai"
     },
     "dataList[id=50003].summary": {
-      "pl": "— podsumowanie] (2) Umiejętności E.G.O „4. Płomyk Zapałki\" zadają więcej obrażeń[TabExplain]",
+      "pl": "(2) Umiejętności E.G.O „Płomień Czwartej Zapałki\" zadają więcej obrażeń[TabExplain]",
       "kr_sha256": "a0818cde0124a9bc78849e933bc4e9eb39ccfe020cb2b4107c9526ffa6219cf6",
       "en_sha256": "27c714810dcb04bd0957d9892310e7cfb14af1d3612e6123c3f996ad114e28d7",
       "origin": "ai"
     },
     "dataList[id=50004].desc": {
-      "pl": "(3) na koniec ataku Umiejętności E.G.O „4. Płomyk Zapałki\", zwiększa Licznik [BurningMatch] wszystkich trafionych celów o 1 i losowo rozdziela 25 Siły [BurningMatch] między trafionych celów (uruchamia się 1 raz na turę na każde E.G.O)",
+      "pl": "(3) na koniec ataku Umiejętności E.G.O „Płomień Czwartej Zapałki\", zwiększa Licznik [BurningMatch] wszystkich trafionych celów o 1 i losowo rozdziela 25 Siły [BurningMatch] między trafionych celów (uruchamia się 1 raz na turę na każde E.G.O)",
       "kr_sha256": "2db84379527edffc5a78c3175e7fc2e391c2bf0e8b4281ff2f9b6c64be01df3d",
       "en_sha256": "3b10810787c99c90abc2a2dfaa5b4bda1361729e6e34551077164e3a905866d4",
       "origin": "ai"
@@ -1681,7 +1681,7 @@
       "origin": "ai"
     },
     "dataList[id=50004].summary": {
-      "pl": "— podsumowanie] (3) na koniec ataku Umiejętności E.G.O „4. Płomyk Zapałki\", nakłada [BurningMatch] na trafione cele",
+      "pl": "(3) na koniec ataku Umiejętności E.G.O „Płomień Czwartej Zapałki\", nakłada [BurningMatch] na trafione cele",
       "kr_sha256": "14d54e2e89cedc5a8aab012cde3bc278bbf31408a346eb52c0984d9360b131aa",
       "en_sha256": "790501c85bd3951110dbbf526a3fa76c2d9563f163b075106b6dc8edad17c72d",
       "origin": "ai"

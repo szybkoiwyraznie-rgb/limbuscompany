@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=107903].levelList[level=1].name": {
-      "pl": "Don Quixote Hardblood Arts 4 - Sundering",
+      "pl": "Sztuka Twardej Krwi Don Quixote nr 4 - Rozpłatanie",
       "kr_sha256": "71bd270ded170cfdccd8d485afc75c04cf86f9bbdc9fc7061c9a94ff40aaaab6",
       "en_sha256": "cf0d541b3506ec7f62f4a73d3e217bdd940ce2edae90bda41f96ea1f08b7ae69",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=107904].levelList[level=1].name": {
-      "pl": "Don Quixote Hardblood Arts 11 - Impaling",
+      "pl": "Sztuka Twardej Krwi Don Quixote nr 11 - Przebicie",
       "kr_sha256": "60e35397f2f6b529b6af0348ee75474dd6a785214f98432bb419fb37d8d39de9",
       "en_sha256": "77f18f800c81c15b4442ff68f90b020a5b2a18b4681eed284a6d64b9d0e5317a",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=107907].levelList[level=1].name": {
-      "pl": "Don Quixote Hardblood Arts 2 - Hardblood",
+      "pl": "Sztuka Twardej Krwi Don Quixote nr 2 - Twarda Krew",
       "kr_sha256": "e099607a318c82bbd5b2c4db3c6d613a05c17f7e35791613fcb6bc1cf829988b",
       "en_sha256": "2d14da69be48adda6bd881a060ac984a0e44ed7493f5fa72fa3b9ea2bee480d6",
       "origin": "ai"

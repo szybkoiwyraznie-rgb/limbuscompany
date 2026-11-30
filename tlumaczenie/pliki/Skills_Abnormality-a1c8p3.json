@@ -781,7 +781,7 @@
       "origin": "ai"
     },
     "dataList[id=114506].levelList[level=1].name": {
-      "pl": "Tanglecleaver [快刀亂麻]",
+      "pl": "Tnący Splątanie [快刀亂麻]",
       "kr_sha256": "97aec544f191ea3f9a75bc6b312ce81b668d03cbbe305920aba6cdfb41418218",
       "en_sha256": "08c8321429f59020ababe542b67c56347e6486fda3a7c98ab44048a43cc54741",
       "origin": "ai"
@@ -961,7 +961,7 @@
       "origin": "ai"
     },
     "dataList[id=114601].levelList[level=1].name": {
-      "pl": "Completed Heixian Bolus - Wei [未]",
+      "pl": "Ukończona Pigułka Heixian - Wei [未]",
       "kr_sha256": "8f0fc583c357d972765e818bb0c5376082d733fff3b115997174f79e9403a1e5",
       "en_sha256": "846f9a5f37892937750aaffbe6189f6800bf4255c391b28ddc32cb9c5aa45f92",
       "origin": "ai"
@@ -991,7 +991,7 @@
       "origin": "ai"
     },
     "dataList[id=114602].levelList[level=1].name": {
-      "pl": "Completed Heixian Bolus - Yin [寅]",
+      "pl": "Ukończona Pigułka Heixian - Yin [寅]",
       "kr_sha256": "527f683e97bc49c5ca742dc1e0cfee066e0d0e5853e6ab0d633236283fd1db46",
       "en_sha256": "75884337bc68a2f33e933c26d36a881a009d6faaaa7e63a0fc08f2ff3440744e",
       "origin": "ai"
@@ -1021,7 +1021,7 @@
       "origin": "ai"
     },
     "dataList[id=114603].levelList[level=1].name": {
-      "pl": "Completed Heixian Bolus - Si [巳]",
+      "pl": "Ukończona Pigułka Heixian - Si [巳]",
       "kr_sha256": "210cbb37d1f33799a4b6f85cfb99974ab1a2be1355c8d7397aaa9600088ba583",
       "en_sha256": "390ccf1f808a1fbe45f881bd54ed133a83939890660c122cb4da6994f0658680",
       "origin": "ai"
@@ -1087,7 +1087,7 @@
       "origin": "ai"
     },
     "dataList[id=114604].levelList[level=1].name": {
-      "pl": "Completed Heixian Bolus - You [酉]",
+      "pl": "Ukończona Pigułka Heixian - You [酉]",
       "kr_sha256": "440cd16d5051ed35578f4df31ddf4ec04a8bb8fe572aed43127d42fba7ffbdfe",
       "en_sha256": "694b5ecf95ed9b4fd937720e92ba6c16c3ce1f8c41200dd79b761431025d5c26",
       "origin": "ai"
@@ -1141,7 +1141,7 @@
       "origin": "ai"
     },
     "dataList[id=114605].levelList[level=1].name": {
-      "pl": "Completed Heixian Bolus - Hun [混]",
+      "pl": "Ukończona Pigułka Heixian - Hun [混]",
       "kr_sha256": "f8f130cae4bc2518d4a1ded67d90828d227402b5783aced0c3f3d0c4ac9472c8",
       "en_sha256": "e0f1d4111040e9c7dc63781da43b9ccc7d697e5785e37025be6c7dbc6538886b",
       "origin": "ai"
@@ -1159,7 +1159,7 @@
       "origin": "ai"
     },
     "dataList[id=114606].levelList[level=1].name": {
-      "pl": "Completed Heixian Bolus - You [酉] - Defense",
+      "pl": "Ukończona Pigułka Heixian - You [酉] - Obrona",
       "kr_sha256": "c022a5db8171d71ae10dc40ef445f279b672fad9a62d8308c2f718d88b23ef0e",
       "en_sha256": "f7b9669539aca9ee6d85f280e8da1635e5a8c2cd16d7d3eb8ed287e5bb46b522",
       "origin": "ai"
@@ -1507,7 +1507,7 @@
       "origin": "ai"
     },
     "dataList[id=115211].levelList[level=1].name": {
-      "pl": "O Xianren...!",
+      "pl": "O, Xianrenie…!",
       "kr_sha256": "01699d0cb776c5525981062af597897f5007e3f91b8b12e57bb4ee045fd37416",
       "en_sha256": "46d810742cc4d663255ef16fb31275d8cb865c757f9a5e0accafda5834bfbde2",
       "origin": "ai"

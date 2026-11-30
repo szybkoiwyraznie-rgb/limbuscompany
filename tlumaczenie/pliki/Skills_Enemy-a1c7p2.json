@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=9015801].levelList[level=1].name": {
-      "pl": "Hardblood Slam",
+      "pl": "Grzmotnięcie z Twardej Krwi",
       "kr_sha256": "36a6ba9951733dd340502560b0b9567cb27f4f3110283da3999d2622c304669b",
       "en_sha256": "1f8328267472d792828b24ed44f941b398fcdd8c738dfcfc1d1fc777923398c1",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=9015901].levelList[level=1].name": {
-      "pl": "Hardblood Slam",
+      "pl": "Grzmotnięcie z Twardej Krwi",
       "kr_sha256": "36a6ba9951733dd340502560b0b9567cb27f4f3110283da3999d2622c304669b",
       "en_sha256": "1f8328267472d792828b24ed44f941b398fcdd8c738dfcfc1d1fc777923398c1",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=9016901].levelList[level=1].name": {
-      "pl": "Hardblood Thrash",
+      "pl": "Smagnięcie z Twardej Krwi",
       "kr_sha256": "05ea0e53509854ff6751ae81e9cb4c75a4dd8501dbbd557532ea5c28657dfc5f",
       "en_sha256": "197986e8970dede6b277d9e90b9ce6481aab258b0c4d100e99f61f165fea5ff9",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=9016902].levelList[level=1].name": {
-      "pl": "Hardblood Lash",
+      "pl": "Wymach z Twardej Krwi",
       "kr_sha256": "5908988883955ef907dcea6694c604ac835fa31d0b725566dd9ccc8ed93d7157",
       "en_sha256": "9145122c58dc25b258899fba4c535906cfc9696352e49cb98ef17451f73a7dd4",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=9016903].levelList[level=1].name": {
-      "pl": "Hardblood Strike",
+      "pl": "Uderzenie z Twardej Krwi",
       "kr_sha256": "49fcfbc572eacfe5578f91ad925866e3c2f341a763df4586413de27c727bd8bb",
       "en_sha256": "b7b59b4ec88aa70b64cfe20e86b1c4d6172653bbe8326e44791dc99f305e44f3",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "origin": "ai"
     },
     "dataList[id=9017001].levelList[level=1].name": {
-      "pl": "Hardblood Thrash",
+      "pl": "Smagnięcie z Twardej Krwi",
       "kr_sha256": "05ea0e53509854ff6751ae81e9cb4c75a4dd8501dbbd557532ea5c28657dfc5f",
       "en_sha256": "197986e8970dede6b277d9e90b9ce6481aab258b0c4d100e99f61f165fea5ff9",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=9017002].levelList[level=1].name": {
-      "pl": "Hardblood Lash",
+      "pl": "Wymach z Twardej Krwi",
       "kr_sha256": "5908988883955ef907dcea6694c604ac835fa31d0b725566dd9ccc8ed93d7157",
       "en_sha256": "9145122c58dc25b258899fba4c535906cfc9696352e49cb98ef17451f73a7dd4",
       "origin": "ai"
@@ -445,7 +445,7 @@
       "origin": "ai"
     },
     "dataList[id=9017003].levelList[level=1].name": {
-      "pl": "Hardblood Strike",
+      "pl": "Uderzenie z Twardej Krwi",
       "kr_sha256": "49fcfbc572eacfe5578f91ad925866e3c2f341a763df4586413de27c727bd8bb",
       "en_sha256": "b7b59b4ec88aa70b64cfe20e86b1c4d6172653bbe8326e44791dc99f305e44f3",
       "origin": "ai"
@@ -751,7 +751,7 @@
       "origin": "ai"
     },
     "dataList[id=9017301].levelList[level=1].name": {
-      "pl": "Hardblood Downward Cut",
+      "pl": "Cięcie w Dół z Twardej Krwi",
       "kr_sha256": "8344f39408d97020be657525beb82b295481fb04b067711030059924c9412596",
       "en_sha256": "69f65a4cdcf9492742f37cc61ad3da9b791ef6f0a290531e5f1c920398ace150",
       "origin": "ai"
@@ -781,7 +781,7 @@
       "origin": "ai"
     },
     "dataList[id=9017302].levelList[level=1].name": {
-      "pl": "Hardblood Carve",
+      "pl": "Struganie z Twardej Krwi",
       "kr_sha256": "acc9edd0c75225c5d4749b2775af1033cd4012ad73d1b6b7543ad147b14bd006",
       "en_sha256": "1c377d31fdd08fdf8ae69200db9b12e37038455561097f32fc780e60085f9fee",
       "origin": "ai"
@@ -811,7 +811,7 @@
       "origin": "ai"
     },
     "dataList[id=9017303].levelList[level=1].name": {
-      "pl": "Hardblood Power Unfurling",
+      "pl": "Wzmocnione Rozpostarcie z Twardej Krwi",
       "kr_sha256": "8e6c65002c39adb77461b7ee0b9f41736262a660aab3195f0b8ecd3cc7d49d66",
       "en_sha256": "011c12ac42421403c4a0fc8e61c167a9351e3b371c6272a1214067d2c6d13840",
       "origin": "ai"
@@ -847,7 +847,7 @@
       "origin": "ai"
     },
     "dataList[id=9017401].levelList[level=1].name": {
-      "pl": "Hardblood Lash",
+      "pl": "Wymach z Twardej Krwi",
       "kr_sha256": "5908988883955ef907dcea6694c604ac835fa31d0b725566dd9ccc8ed93d7157",
       "en_sha256": "9145122c58dc25b258899fba4c535906cfc9696352e49cb98ef17451f73a7dd4",
       "origin": "ai"
@@ -877,7 +877,7 @@
       "origin": "ai"
     },
     "dataList[id=9017402].levelList[level=1].name": {
-      "pl": "Hardblood Wild Jag",
+      "pl": "Dzikie Dźganie z Twardej Krwi",
       "kr_sha256": "26b10c084b279137bb8ffaf294efea2ef9c0ae2784616ee10cf79da75010f9c0",
       "en_sha256": "658ddfb6729a0bc079734b285e249b6b96a1abfceab89bc83cd05f15b0ed8cf5",
       "origin": "ai"
@@ -907,7 +907,7 @@
       "origin": "ai"
     },
     "dataList[id=9017403].levelList[level=1].name": {
-      "pl": "Hardblood Power Unfurling",
+      "pl": "Wzmocnione Rozpostarcie z Twardej Krwi",
       "kr_sha256": "8e6c65002c39adb77461b7ee0b9f41736262a660aab3195f0b8ecd3cc7d49d66",
       "en_sha256": "011c12ac42421403c4a0fc8e61c167a9351e3b371c6272a1214067d2c6d13840",
       "origin": "ai"

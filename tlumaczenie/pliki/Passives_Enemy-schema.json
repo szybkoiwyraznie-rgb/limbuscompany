@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=601101].desc": {
-      "pl": "Część „Telepole” zyskuje 10 [ElectricPolePower] w określone tury\njeżeli [ElectricPolePower] spadnie do 0 przez swoje efekty, Część „Telepole” zostaje zniszczona\njeżeli [ElectricPolePower] utrzyma się do końca tury, jednostka używa potężnej Umiejętności w następnej turze",
+      "pl": "Część „Słup Telegraficzny” zyskuje 10 [ElectricPolePower] w określone tury\njeżeli [ElectricPolePower] spadnie do 0 przez swoje efekty, Część „Słup Telegraficzny” zostaje zniszczona\njeżeli [ElectricPolePower] utrzyma się do końca tury, jednostka używa potężnej Umiejętności w następnej turze",
       "kr_sha256": "6ee29c03e317cfbf840cc60226c1bcfd4629e52832d2e7e3bd31c22343e25c45",
       "en_sha256": "d1b7654d4349eba8435d2f9bbeef06d3f9408ec64b2527d6f9b056d580b0bd6f",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=601103].desc": {
-      "pl": "dopóki Telepole nie zostanie zniszczony, zyskuje 1 [DogThunder] po ataku\nza każdym razem, gdy Telepole zostanie trafiony atakiem, traci 1 [DogThunder]",
+      "pl": "dopóki Słup Telegraficzny nie zostanie zniszczony, zyskuje 1 [DogThunder] po ataku\nza każdym razem, gdy Słup Telegraficzny zostanie trafiony atakiem, traci 1 [DogThunder]",
       "kr_sha256": "fbb3fdb37e3da696535e3b1de3f1d8263b5ac9bfa4fc659bf1b4f2f46f4f7911",
       "en_sha256": "b94f8e67c57004a49ab9b2eb0e1b66d55edfbb10699d037b2ef6a7f2a8c4be07",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=601104].desc": {
-      "pl": "gdy Telepole zostaje Przełamany lub zniszczony, [DogThunder] spada do 0;\nwszystkie Umiejętności ataku Alleyway Watchdog zostają w tej turze anulowane",
+      "pl": "gdy Słup Telegraficzny zostaje Przełamany lub zniszczony, [DogThunder] spada do 0;\nwszystkie Umiejętności ataku Alleyway Watchdog zostają w tej turze anulowane",
       "kr_sha256": "4414433ccf3e78a9a557b4f5dfc02f4ddd48c64dbf43a9eb7d8ce91470df6285",
       "en_sha256": "c0357a96b2866dd883953bc947a9b0065f82f12d2eeabcd208a3243ea80e6201",
       "origin": "ai"

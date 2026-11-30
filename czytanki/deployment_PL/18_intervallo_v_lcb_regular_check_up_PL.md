@@ -6,40 +6,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 1 · Zbieranie Danych
 
-- **Fala 1:** Peccatulum Invidiae ×1 (poz. 47); Peccatulum Invidiae ×1 (poz. 47); Peccatulum Invidiae ×1 (poz. 47); Peccatulum Invidiae ×1 (poz. 47); Peccatulum Invidiae ×1 (poz. 47); Peccatulum Invidiae ×1 (poz. 47)
+- **Fala 1:** Peccatula Zazdrości ×1 (poz. 47); Peccatula Zazdrości ×1 (poz. 47); Peccatula Zazdrości ×1 (poz. 47); Peccatula Zazdrości ×1 (poz. 47); Peccatula Zazdrości ×1 (poz. 47); Peccatula Zazdrości ×1 (poz. 47)
 
-#### Peccatulum Invidiae
-
-*Wystąpienia: ×1 (poz. 47).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×1 (poz. 47).*
 
@@ -70,7 +39,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×1 (poz. 47).*
 
@@ -101,7 +70,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×1 (poz. 47).*
 
@@ -132,7 +101,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×1 (poz. 47).*
 
@@ -163,7 +132,38 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
+
+*Wystąpienia: ×1 (poz. 47).*
+
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
+
+
+*Opis:* Korpus
+
+**Części (anatomia):**
+
+##### Korpus
+
+| Parametr   | Wartość               |
+| ---------- | --------------------- |
+| Poziom     | —                     |
+| HP         | — (+— za poziom)      |
+| Odporności | wszystkie ×1 (Zwykła) |
+
+*Opis:* Część
+
+##### Umiejętności
+
+*Brak danych o umiejętnościach.*
+
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×1 (poz. 47).*
 
@@ -196,7 +196,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 4 · Hohenheim
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 45); Peccatulum Gniewu ×1 (poz. 45); Peccatulum Irae? ×1 (poz. 45); Peccatulum Irae? ×1 (poz. 45)
+- **Fala 1:** Peccatulum Gniewu ×1 (poz. 45); Peccatulum Gniewu ×1 (poz. 45); Peccatula Gniewu? ×1 (poz. 45); Peccatula Gniewu? ×1 (poz. 45)
 - **Fala 2:** Peccatulum Obżarstwa ×1 (poz. 45); Peccatulum Obżarstwa ×1 (poz. 45); Peccatulum Przygnębienia ×1 (poz. 45); Peccatulum Przygnębienia ×1 (poz. 45)
 - **Fala 3:** Peccatulum Pychy ×1 (poz. 45); Peccatulum Pychy ×1 (poz. 45); Peccatulum Pychy ×1 (poz. 45); Peccatulum Żądzy ×1 (poz. 45)
 
@@ -239,7 +239,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×2 (poz. 45).*
 
@@ -448,7 +448,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 5 · Asystentka
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 50); Peccatulum Gniewu ×1 (poz. 50); Peccatulum Irae? ×1 (poz. 50); Peccatulum Obżarstwa ×1 (poz. 50); Peccatulum Obżarstwa ×1 (poz. 50)
+- **Fala 1:** Peccatulum Gniewu ×1 (poz. 50); Peccatulum Gniewu ×1 (poz. 50); Peccatula Gniewu? ×1 (poz. 50); Peccatulum Obżarstwa ×1 (poz. 50); Peccatulum Obżarstwa ×1 (poz. 50)
 
 #### Peccatulum Gniewu
 
@@ -489,7 +489,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -582,8 +582,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 ### Etap 6 · Bezcelowy Gniew
 
 - **Fala 1:** Peccatulum Gniewu ×1 (poz. 50); Peccatulum Gniewu ×1 (poz. 50); Peccatulum Gniewu ×1 (poz. 50); Peccatulum Gniewu ×1 (poz. 50); Peccatulum Gniewu ×1 (poz. 50)
-- **Fala 2:** Peccatulum Irae? ×1 (poz. 50); Peccatulum Irae? ×1 (poz. 50); Peccatulum Irae? ×1 (poz. 50)
-- **Fala 3:** Peccatulum Irae?? ×1 (poz. 50)
+- **Fala 2:** Peccatula Gniewu? ×1 (poz. 50); Peccatula Gniewu? ×1 (poz. 50); Peccatula Gniewu? ×1 (poz. 50)
+- **Fala 3:** Peccatula Gniewu?? ×1 (poz. 50)
 
 #### Peccatulum Gniewu
 
@@ -624,7 +624,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×3 (poz. 50).*
 
@@ -675,7 +675,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-#### Peccatulum Irae??
+#### Peccatula Gniewu??
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -727,8 +727,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 ### Etap 7 · Bezładne Lenistwo
 
 - **Fala 1:** Peccatulum Lenistwa ×1 (poz. 50); Peccatulum Lenistwa ×1 (poz. 50); Peccatulum Lenistwa ×1 (poz. 50); Peccatulum Lenistwa ×1 (poz. 50); Peccatulum Lenistwa ×1 (poz. 50)
-- **Fala 2:** Peccatulum Pigritiae? ×1 (poz. 50); Peccatulum Pigritiae? ×1 (poz. 50); Peccatulum Pigritiae? ×1 (poz. 50)
-- **Fala 3:** Peccatulum Pigritiae?? ×1 (poz. 50)
+- **Fala 2:** Peccatula Lenistwa? ×1 (poz. 50); Peccatula Lenistwa? ×1 (poz. 50); Peccatula Lenistwa? ×1 (poz. 50)
+- **Fala 3:** Peccatula Lenistwa?? ×1 (poz. 50)
 
 #### Peccatulum Lenistwa
 
@@ -769,7 +769,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +1 |      1 |    1 |
 
-#### Peccatulum Pigritiae?
+#### Peccatula Lenistwa?
 
 *Wystąpienia: ×3 (poz. 50).*
 
@@ -818,7 +818,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
 
-#### Peccatulum Pigritiae??
+#### Peccatula Lenistwa??
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -873,8 +873,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 ### Etap 8 · Dobrowolne Zatonięcie
 
 - **Fala 1:** Peccatulum Obżarstwa ×1 (poz. 50); Peccatulum Obżarstwa ×1 (poz. 50); Peccatulum Przygnębienia ×1 (poz. 50); Peccatulum Przygnębienia ×1 (poz. 50); Peccatulum Przygnębienia ×1 (poz. 50)
-- **Fala 2:** Peccatulum Gulae? ×1 (poz. 50); Peccatulum Gulae? ×1 (poz. 50); Peccatulum Morositatis? ×1 (poz. 50); Peccatulum Morositatis? ×1 (poz. 50)
-- **Fala 3:** Peccatulum Morositatis?? ×1 (poz. 50)
+- **Fala 2:** Peccatula Obżarstwa? ×1 (poz. 50); Peccatula Obżarstwa? ×1 (poz. 50); Peccatula Przygnębienia? ×1 (poz. 50); Peccatula Przygnębienia? ×1 (poz. 50)
+- **Fala 3:** Peccatula Przygnębienia?? ×1 (poz. 50)
 
 #### Peccatulum Obżarstwa
 
@@ -954,7 +954,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-#### Peccatulum Gulae?
+#### Peccatula Obżarstwa?
 
 *Wystąpienia: ×2 (poz. 50).*
 
@@ -1003,7 +1003,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
 
-#### Peccatulum Morositatis?
+#### Peccatula Przygnębienia?
 
 *Wystąpienia: ×2 (poz. 50).*
 
@@ -1054,7 +1054,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
 
-#### Peccatulum Morositatis??
+#### Peccatula Przygnębienia??
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -1109,7 +1109,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 ### Etap 9 · Stępiony Harpun
 
 - **Fala 1:** Peccatulum Pychy ×1 (poz. 50); Peccatulum Pychy ×1 (poz. 50); Peccatulum Pychy ×1 (poz. 50); Peccatulum Pychy ×1 (poz. 50); Peccatulum Żądzy ×1 (poz. 50)
-- **Fala 2:** Peccatulum Luxuriae? ×1 (poz. 50); Peccatulum Luxuriae? ×1 (poz. 50); Peccatulum Superbiae? ×1 (poz. 50)
+- **Fala 2:** Peccatula Rozpusty? ×1 (poz. 50); Peccatula Rozpusty? ×1 (poz. 50); Peccatula Pychy? ×1 (poz. 50)
 
 #### Peccatulum Pychy
 
@@ -1189,7 +1189,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
 
-#### Peccatulum Luxuriae?
+#### Peccatula Rozpusty?
 
 *Wystąpienia: ×2 (poz. 50).*
 
@@ -1240,7 +1240,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: blok |         10 |        +10 |      1 |    1 |
 
-#### Peccatulum Superbiae?
+#### Peccatula Pychy?
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -1293,45 +1293,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 10 · Ukłucie
 
-- **Fala 1:** Peccatulum Invidiae? ×1 (poz. 50); Peccatulum Invidiae? ×1 (poz. 50)
-- **Fala 2:** Peccatulum Invidiae? ×1 (poz. 50); Peccatulum Invidiae? ×1 (poz. 50)
+- **Fala 1:** Peccatula Zazdrości? ×1 (poz. 50); Peccatula Zazdrości? ×1 (poz. 50)
+- **Fala 2:** Peccatula Zazdrości? ×1 (poz. 50); Peccatula Zazdrości? ×1 (poz. 50)
 
-#### Peccatulum Invidiae?
-
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-**Pasywki:**
-
-- **Peccatulum Zazdrości 2. stadium** — zadaje +15% obrażeń i otrzymuje o 15% mniej obrażeń
-
-#### Peccatulum Invidiae?
+#### Peccatula Zazdrości?
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -1366,7 +1331,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Peccatulum Zazdrości 2. stadium** — zadaje +15% obrażeń i otrzymuje o 15% mniej obrażeń
 
-#### Peccatulum Invidiae?
+#### Peccatula Zazdrości?
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -1401,7 +1366,42 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Peccatulum Zazdrości 2. stadium** — zadaje +15% obrażeń i otrzymuje o 15% mniej obrażeń
 
-#### Peccatulum Invidiae?
+#### Peccatula Zazdrości?
+
+*Wystąpienia: ×1 (poz. 50).*
+
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 3 · maks. 3                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
+
+
+*Opis:* Korpus
+
+**Części (anatomia):**
+
+##### Korpus
+
+| Parametr   | Wartość               |
+| ---------- | --------------------- |
+| Poziom     | —                     |
+| HP         | — (+— za poziom)      |
+| Odporności | wszystkie ×1 (Zwykła) |
+
+*Opis:* Część
+
+##### Umiejętności
+
+*Brak danych o umiejętnościach.*
+
+**Pasywki:**
+
+- **Peccatulum Zazdrości 2. stadium** — zadaje +15% obrażeń i otrzymuje o 15% mniej obrażeń
+
+#### Peccatula Zazdrości?
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -1484,13 +1484,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Don Quixote Hardblood Arts 4 - Sundering
+##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 4 - Rozpłatanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Don Quixote Hardblood Arts 11 - Impaling
+##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 11 - Przebicie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1508,7 +1508,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          2 |         +4 |      3 |    1 |
 
-##### Umiejętność: Don Quixote Hardblood Arts 2 - Hardblood
+##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 2 - Twarda Krew
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1532,40 +1532,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 1 · Zbieranie Danych
 
-- **Fala 1:** Peccatulum Invidiae ×1 (poz. 60); Peccatulum Invidiae ×1 (poz. 60); Peccatulum Invidiae ×1 (poz. 60); Peccatulum Invidiae ×1 (poz. 60); Peccatulum Invidiae ×1 (poz. 60); Peccatulum Invidiae ×1 (poz. 60)
+- **Fala 1:** Peccatula Zazdrości ×1 (poz. 60); Peccatula Zazdrości ×1 (poz. 60); Peccatula Zazdrości ×1 (poz. 60); Peccatula Zazdrości ×1 (poz. 60); Peccatula Zazdrości ×1 (poz. 60); Peccatula Zazdrości ×1 (poz. 60)
 
-#### Peccatulum Invidiae
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×1 (poz. 60).*
 
@@ -1596,7 +1565,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×1 (poz. 60).*
 
@@ -1627,7 +1596,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×1 (poz. 60).*
 
@@ -1658,7 +1627,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×1 (poz. 60).*
 
@@ -1689,7 +1658,38 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
+
+*Wystąpienia: ×1 (poz. 60).*
+
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
+
+
+*Opis:* Korpus
+
+**Części (anatomia):**
+
+##### Korpus
+
+| Parametr   | Wartość               |
+| ---------- | --------------------- |
+| Poziom     | —                     |
+| HP         | — (+— za poziom)      |
+| Odporności | wszystkie ×1 (Zwykła) |
+
+*Opis:* Część
+
+##### Umiejętności
+
+*Brak danych o umiejętnościach.*
+
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×1 (poz. 60).*
 
@@ -1722,7 +1722,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 4 · Hohenheim
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 60); Peccatulum Gniewu ×1 (poz. 60); Peccatulum Irae? ×1 (poz. 60); Peccatulum Irae? ×1 (poz. 60)
+- **Fala 1:** Peccatulum Gniewu ×1 (poz. 60); Peccatulum Gniewu ×1 (poz. 60); Peccatula Gniewu? ×1 (poz. 60); Peccatula Gniewu? ×1 (poz. 60)
 - **Fala 2:** Peccatulum Obżarstwa ×1 (poz. 60); Peccatulum Obżarstwa ×1 (poz. 60); Peccatulum Przygnębienia ×1 (poz. 60); Peccatulum Przygnębienia ×1 (poz. 60)
 - **Fala 3:** Peccatulum Pychy ×1 (poz. 60); Peccatulum Pychy ×1 (poz. 60); Peccatulum Pychy ×1 (poz. 60); Peccatulum Żądzy ×1 (poz. 60)
 
@@ -1765,7 +1765,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×2 (poz. 60).*
 
@@ -1974,7 +1974,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 5 · Asystentka
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 60); Peccatulum Gniewu ×1 (poz. 60); Peccatulum Irae? ×1 (poz. 60); Peccatulum Obżarstwa ×1 (poz. 60); Peccatulum Obżarstwa ×1 (poz. 60)
+- **Fala 1:** Peccatulum Gniewu ×1 (poz. 60); Peccatulum Gniewu ×1 (poz. 60); Peccatula Gniewu? ×1 (poz. 60); Peccatulum Obżarstwa ×1 (poz. 60); Peccatulum Obżarstwa ×1 (poz. 60)
 
 #### Peccatulum Gniewu
 
@@ -2015,7 +2015,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×1 (poz. 60).*
 
@@ -2108,8 +2108,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 ### Etap 6 · Bezcelowy Gniew
 
 - **Fala 1:** Peccatulum Gniewu ×1 (poz. 60); Peccatulum Gniewu ×1 (poz. 60); Peccatulum Gniewu ×1 (poz. 60); Peccatulum Gniewu ×1 (poz. 60); Peccatulum Gniewu ×1 (poz. 60)
-- **Fala 2:** Peccatulum Irae? ×1 (poz. 60); Peccatulum Irae? ×1 (poz. 60); Peccatulum Irae? ×1 (poz. 60)
-- **Fala 3:** Peccatulum Irae?? ×1 (poz. 60)
+- **Fala 2:** Peccatula Gniewu? ×1 (poz. 60); Peccatula Gniewu? ×1 (poz. 60); Peccatula Gniewu? ×1 (poz. 60)
+- **Fala 3:** Peccatula Gniewu?? ×1 (poz. 60)
 
 #### Peccatulum Gniewu
 
@@ -2150,7 +2150,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×3 (poz. 60).*
 
@@ -2201,7 +2201,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-#### Peccatulum Irae??
+#### Peccatula Gniewu??
 
 *Wystąpienia: ×1 (poz. 60).*
 
@@ -2253,8 +2253,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 ### Etap 7 · Bezładne Lenistwo
 
 - **Fala 1:** Peccatulum Lenistwa ×1 (poz. 60); Peccatulum Lenistwa ×1 (poz. 60); Peccatulum Lenistwa ×1 (poz. 60); Peccatulum Lenistwa ×1 (poz. 60); Peccatulum Lenistwa ×1 (poz. 60)
-- **Fala 2:** Peccatulum Pigritiae? ×1 (poz. 60); Peccatulum Pigritiae? ×1 (poz. 60); Peccatulum Pigritiae? ×1 (poz. 60)
-- **Fala 3:** Peccatulum Pigritiae?? ×1 (poz. 60)
+- **Fala 2:** Peccatula Lenistwa? ×1 (poz. 60); Peccatula Lenistwa? ×1 (poz. 60); Peccatula Lenistwa? ×1 (poz. 60)
+- **Fala 3:** Peccatula Lenistwa?? ×1 (poz. 60)
 
 #### Peccatulum Lenistwa
 
@@ -2295,7 +2295,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +1 |      1 |    1 |
 
-#### Peccatulum Pigritiae?
+#### Peccatula Lenistwa?
 
 *Wystąpienia: ×3 (poz. 60).*
 
@@ -2344,7 +2344,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
 
-#### Peccatulum Pigritiae??
+#### Peccatula Lenistwa??
 
 *Wystąpienia: ×1 (poz. 60).*
 
@@ -2399,8 +2399,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 ### Etap 8 · Dobrowolne Zatonięcie
 
 - **Fala 1:** Peccatulum Obżarstwa ×1 (poz. 60); Peccatulum Obżarstwa ×1 (poz. 60); Peccatulum Przygnębienia ×1 (poz. 60); Peccatulum Przygnębienia ×1 (poz. 60); Peccatulum Przygnębienia ×1 (poz. 60)
-- **Fala 2:** Peccatulum Gulae? ×1 (poz. 60); Peccatulum Gulae? ×1 (poz. 60); Peccatulum Morositatis? ×1 (poz. 60); Peccatulum Morositatis? ×1 (poz. 60)
-- **Fala 3:** Peccatulum Morositatis?? ×1 (poz. 60)
+- **Fala 2:** Peccatula Obżarstwa? ×1 (poz. 60); Peccatula Obżarstwa? ×1 (poz. 60); Peccatula Przygnębienia? ×1 (poz. 60); Peccatula Przygnębienia? ×1 (poz. 60)
+- **Fala 3:** Peccatula Przygnębienia?? ×1 (poz. 60)
 
 #### Peccatulum Obżarstwa
 
@@ -2480,7 +2480,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-#### Peccatulum Gulae?
+#### Peccatula Obżarstwa?
 
 *Wystąpienia: ×2 (poz. 60).*
 
@@ -2529,7 +2529,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
 
-#### Peccatulum Morositatis?
+#### Peccatula Przygnębienia?
 
 *Wystąpienia: ×2 (poz. 60).*
 
@@ -2580,7 +2580,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
 
-#### Peccatulum Morositatis??
+#### Peccatula Przygnębienia??
 
 *Wystąpienia: ×1 (poz. 60).*
 
@@ -2635,7 +2635,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 ### Etap 9 · Stępiony Harpun
 
 - **Fala 1:** Peccatulum Pychy ×1 (poz. 60); Peccatulum Pychy ×1 (poz. 60); Peccatulum Pychy ×1 (poz. 60); Peccatulum Pychy ×1 (poz. 60); Peccatulum Żądzy ×1 (poz. 60)
-- **Fala 2:** Peccatulum Luxuriae? ×1 (poz. 60); Peccatulum Luxuriae? ×1 (poz. 60); Peccatulum Superbiae? ×1 (poz. 60)
+- **Fala 2:** Peccatula Rozpusty? ×1 (poz. 60); Peccatula Rozpusty? ×1 (poz. 60); Peccatula Pychy? ×1 (poz. 60)
 
 #### Peccatulum Pychy
 
@@ -2715,7 +2715,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
 
-#### Peccatulum Luxuriae?
+#### Peccatula Rozpusty?
 
 *Wystąpienia: ×2 (poz. 60).*
 
@@ -2766,7 +2766,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: blok |         10 |        +10 |      1 |    1 |
 
-#### Peccatulum Superbiae?
+#### Peccatula Pychy?
 
 *Wystąpienia: ×1 (poz. 60).*
 
@@ -2819,45 +2819,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 10 · Ukłucie
 
-- **Fala 1:** Peccatulum Invidiae? ×1 (poz. 60); Peccatulum Invidiae? ×1 (poz. 60)
-- **Fala 2:** Peccatulum Invidiae? ×1 (poz. 60); Peccatulum Invidiae? ×1 (poz. 60)
+- **Fala 1:** Peccatula Zazdrości? ×1 (poz. 60); Peccatula Zazdrości? ×1 (poz. 60)
+- **Fala 2:** Peccatula Zazdrości? ×1 (poz. 60); Peccatula Zazdrości? ×1 (poz. 60)
 
-#### Peccatulum Invidiae?
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-**Pasywki:**
-
-- **Peccatulum Zazdrości 2. stadium** — zadaje +15% obrażeń i otrzymuje o 15% mniej obrażeń
-
-#### Peccatulum Invidiae?
+#### Peccatula Zazdrości?
 
 *Wystąpienia: ×1 (poz. 60).*
 
@@ -2892,7 +2857,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Peccatulum Zazdrości 2. stadium** — zadaje +15% obrażeń i otrzymuje o 15% mniej obrażeń
 
-#### Peccatulum Invidiae?
+#### Peccatula Zazdrości?
 
 *Wystąpienia: ×1 (poz. 60).*
 
@@ -2927,7 +2892,42 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Peccatulum Zazdrości 2. stadium** — zadaje +15% obrażeń i otrzymuje o 15% mniej obrażeń
 
-#### Peccatulum Invidiae?
+#### Peccatula Zazdrości?
+
+*Wystąpienia: ×1 (poz. 60).*
+
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 3 · maks. 3                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
+
+
+*Opis:* Korpus
+
+**Części (anatomia):**
+
+##### Korpus
+
+| Parametr   | Wartość               |
+| ---------- | --------------------- |
+| Poziom     | —                     |
+| HP         | — (+— za poziom)      |
+| Odporności | wszystkie ×1 (Zwykła) |
+
+*Opis:* Część
+
+##### Umiejętności
+
+*Brak danych o umiejętnościach.*
+
+**Pasywki:**
+
+- **Peccatulum Zazdrości 2. stadium** — zadaje +15% obrażeń i otrzymuje o 15% mniej obrażeń
+
+#### Peccatula Zazdrości?
 
 *Wystąpienia: ×1 (poz. 60).*
 
@@ -3010,13 +3010,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Don Quixote Hardblood Arts 4 - Sundering
+##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 4 - Rozpłatanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Don Quixote Hardblood Arts 11 - Impaling
+##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 11 - Przebicie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3034,7 +3034,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          2 |         +4 |      3 |    1 |
 
-##### Umiejętność: Don Quixote Hardblood Arts 2 - Hardblood
+##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 2 - Twarda Krew
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |

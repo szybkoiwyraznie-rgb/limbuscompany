@@ -6,9 +6,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 7-3 · O TYM, JAK GRZESZNICY OBYCZAJEM MIASTA UZNANIE WŚRÓD FIKSERÓW ZDOBYWAJĄ
 
-- **Fala 1:** Combative Fanghunt Office Fixer ×3 (poz. 40); Prideful Fanghunt Office Fixer ×1 (poz. 40); Combative Fanghunt Office Fixer ×1 (poz. 40) (wsparcie); Prideful Fanghunt Office Fixer ×1 (poz. 40) (wsparcie); Combative Fanghunt Office Fixer ×1 (poz. 40) (wsparcie); Combative Fanghunt Office Fixer ×1 (poz. 40) (wsparcie); Prideful Fanghunt Office Fixer ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Wojowniczy Fikser Biura Łowców Kłów ×3 (poz. 40); Dumny Fikser Biura Łowców Kłów ×1 (poz. 40); Wojowniczy Fikser Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Dumny Fikser Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Wojowniczy Fikser Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Wojowniczy Fikser Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Dumny Fikser Biura Łowców Kłów ×1 (poz. 40) (wsparcie)
 
-#### Combative Fanghunt Office Fixer
+#### Wojowniczy Fikser Biura Łowców Kłów
 
 *Wystąpienia: ×6 (poz. 40) · też jako wsparcie.*
 
@@ -60,7 +60,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Środki Hamujące Krwawienie** — Koniec tury: jeżeli ta jednostka ma [Krwawienie], traci 1 Licznika [Krwawienie]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Prideful Fanghunt Office Fixer
+#### Dumny Fikser Biura Łowców Kłów
 
 *Wystąpienia: ×3 (poz. 40) · też jako wsparcie.*
 
@@ -114,9 +114,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 7-4 · O TYM, CO NAS SPOTKAŁO PO OPUSZCZENIU PIECZY CZERWONEGO SPOJRZENIA
 
-- **Fala 1:** Combative Fanghunt Office Fixer ×3 (poz. 40); Prideful Fanghunt Office Fixer ×1 (poz. 40); Combative Fanghunt Office Fixer ×1 (poz. 40) (wsparcie); Prideful Fanghunt Office Fixer ×1 (poz. 40) (wsparcie); Combative Fanghunt Office Fixer ×1 (poz. 40) (wsparcie); Combative Fanghunt Office Fixer ×1 (poz. 40) (wsparcie); Prideful Fanghunt Office Fixer ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Wojowniczy Fikser Biura Łowców Kłów ×3 (poz. 40); Dumny Fikser Biura Łowców Kłów ×1 (poz. 40); Wojowniczy Fikser Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Dumny Fikser Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Wojowniczy Fikser Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Wojowniczy Fikser Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Dumny Fikser Biura Łowców Kłów ×1 (poz. 40) (wsparcie)
 
-#### Combative Fanghunt Office Fixer
+#### Wojowniczy Fikser Biura Łowców Kłów
 
 *Wystąpienia: ×6 (poz. 40) · też jako wsparcie.*
 
@@ -168,7 +168,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Środki Hamujące Krwawienie** — Koniec tury: jeżeli ta jednostka ma [Krwawienie], traci 1 Licznika [Krwawienie]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Prideful Fanghunt Office Fixer
+#### Dumny Fikser Biura Łowców Kłów
 
 *Wystąpienia: ×3 (poz. 40) · też jako wsparcie.*
 
@@ -222,9 +222,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 7-6 · O STRASZLIWYM POJEDYNKU, KTÓRY CINQ Z NASZĄ FIKSERKĄ STOCZYŁO
 
-- **Fala 1:** Cinq West Section 3 Camille ×1 (poz. 45)
+- **Fala 1:** Camille z Zachodniej Sekcji 3 Stowarzyszenia Cinq ×1 (poz. 45)
 
-#### Cinq West Section 3 Camille
+#### Camille z Zachodniej Sekcji 3 Stowarzyszenia Cinq
 
 *Wystąpienia: ×1 (poz. 45).*
 
@@ -294,9 +294,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 7-9 · W KTÓRYM ROZSTRZYGA SIĘ SPOSÓB PRZEPROWADZENIA WYPRAWY DZIELNYCH FIKSERÓW
 
-- **Fala 1:** Well-dressed Bloodbag ×3 (poz. 41); Embellished Bloodbag ×1 (poz. 41); Well-dressed Bloodbag ×1 (poz. 41) (wsparcie); Well-dressed Bloodbag ×1 (poz. 41) (wsparcie); Well-dressed Bloodbag ×1 (poz. 41) (wsparcie); Embellished Bloodbag ×1 (poz. 41) (wsparcie)
+- **Fala 1:** Elegancki Worek Krwi ×3 (poz. 41); Przystrojony Worek Krwi ×1 (poz. 41); Elegancki Worek Krwi ×1 (poz. 41) (wsparcie); Elegancki Worek Krwi ×1 (poz. 41) (wsparcie); Elegancki Worek Krwi ×1 (poz. 41) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 41) (wsparcie)
 
-#### Well-dressed Bloodbag
+#### Elegancki Worek Krwi
 
 *Wystąpienia: ×6 (poz. 41) · też jako wsparcie.*
 
@@ -316,19 +316,19 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Stab
+##### Umiejętność: Dźgnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Cleave
+##### Umiejętność: Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powercleave
+##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -351,7 +351,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Embellished Bloodbag
+#### Przystrojony Worek Krwi
 
 *Wystąpienia: ×2 (poz. 41) · też jako wsparcie.*
 
@@ -371,19 +371,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Wedge
+##### Umiejętność: Klin z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Chop
+##### Umiejętność: Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powerchop
+##### Umiejętność: Wzmocnione Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -408,9 +408,9 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 ### Etap 7-10 · O NIEBEZPIECZEŃSTWACH W LA MANCHALANDZIE I SPOTKANIU Z KRWIOŻERCAMI
 
-- **Fala 1:** Well-dressed Bloodbag ×2 (poz. 42); Embellished Bloodbag ×2 (poz. 42); Well-dressed Bloodbag ×1 (poz. 42) (wsparcie); Well-dressed Bloodbag ×1 (poz. 42) (wsparcie); Embellished Bloodbag ×1 (poz. 42) (wsparcie); Insane Fashionista Bloodfiend ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Elegancki Worek Krwi ×2 (poz. 42); Przystrojony Worek Krwi ×2 (poz. 42); Elegancki Worek Krwi ×1 (poz. 42) (wsparcie); Elegancki Worek Krwi ×1 (poz. 42) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 42) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie)
 
-#### Well-dressed Bloodbag
+#### Elegancki Worek Krwi
 
 *Wystąpienia: ×4 (poz. 42) · też jako wsparcie.*
 
@@ -430,19 +430,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Stab
+##### Umiejętność: Dźgnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Cleave
+##### Umiejętność: Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powercleave
+##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -465,7 +465,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Embellished Bloodbag
+#### Przystrojony Worek Krwi
 
 *Wystąpienia: ×3 (poz. 42) · też jako wsparcie.*
 
@@ -485,19 +485,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Wedge
+##### Umiejętność: Klin z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Chop
+##### Umiejętność: Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powerchop
+##### Umiejętność: Wzmocnione Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -520,7 +520,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Insane Fashionista Bloodfiend
+#### Obłąkany Krwiożerca Modniś
 
 *Wystąpienia: ×1 (poz. 60) · też jako wsparcie.*
 
@@ -585,9 +585,9 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ### Etap 7-11 · O BITWIE, KTÓRA STAŁA SIĘ UDZIAŁEM LIMBUS COMPANY I DON QUIXOTE
 
-- **Fala 1:** Well-dressed Bloodbag ×2 (poz. 43); Embellished Bloodbag ×1 (poz. 43); Insane Fashionista Bloodfiend ×1 (poz. 60); Well-dressed Bloodbag ×1 (poz. 43) (wsparcie); Embellished Bloodbag ×1 (poz. 43) (wsparcie); Insane Fashionista Bloodfiend ×1 (poz. 60) (wsparcie); Insane Fashionista Bloodfiend ×1 (poz. 60) (wsparcie); Mad Fashionista Bloodfiend ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Elegancki Worek Krwi ×2 (poz. 43); Przystrojony Worek Krwi ×1 (poz. 43); Obłąkany Krwiożerca Modniś ×1 (poz. 60); Elegancki Worek Krwi ×1 (poz. 43) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 43) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie)
 
-#### Well-dressed Bloodbag
+#### Elegancki Worek Krwi
 
 *Wystąpienia: ×3 (poz. 43) · też jako wsparcie.*
 
@@ -607,19 +607,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Stab
+##### Umiejętność: Dźgnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Cleave
+##### Umiejętność: Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powercleave
+##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -642,7 +642,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Embellished Bloodbag
+#### Przystrojony Worek Krwi
 
 *Wystąpienia: ×2 (poz. 43) · też jako wsparcie.*
 
@@ -662,19 +662,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Wedge
+##### Umiejętność: Klin z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Chop
+##### Umiejętność: Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powerchop
+##### Umiejętność: Wzmocnione Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -697,7 +697,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Insane Fashionista Bloodfiend
+#### Obłąkany Krwiożerca Modniś
 
 *Wystąpienia: ×3 (poz. 60) · też jako wsparcie.*
 
@@ -760,7 +760,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Mad Fashionista Bloodfiend
+#### Szalony Krwiożerca Modniś
 
 *Wystąpienia: ×1 (poz. 60) · też jako wsparcie.*
 
@@ -825,9 +825,9 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ### Etap 7-12 · O OPOWIEŚCI, KTÓREJ POLEGLI KRWIOŻERCY MIMO STARAŃ DOKOŃCZYĆ NIE ZDOŁALI
 
-- **Fala 1:** Well-dressed Bloodbag ×1 (poz. 44); Embellished Bloodbag ×2 (poz. 44); Mad Fashionista Bloodfiend ×1 (poz. 60); Embellished Bloodbag ×1 (poz. 44) (wsparcie); Embellished Bloodbag ×1 (poz. 44) (wsparcie); Insane Fashionista Bloodfiend ×1 (poz. 60) (wsparcie); Insane Fashionista Bloodfiend ×1 (poz. 60) (wsparcie); Mad Fashionista Bloodfiend ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Elegancki Worek Krwi ×1 (poz. 44); Przystrojony Worek Krwi ×2 (poz. 44); Szalony Krwiożerca Modniś ×1 (poz. 60); Przystrojony Worek Krwi ×1 (poz. 44) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 44) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie)
 
-#### Well-dressed Bloodbag
+#### Elegancki Worek Krwi
 
 *Wystąpienia: ×1 (poz. 44).*
 
@@ -847,19 +847,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Stab
+##### Umiejętność: Dźgnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Cleave
+##### Umiejętność: Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powercleave
+##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -882,7 +882,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Embellished Bloodbag
+#### Przystrojony Worek Krwi
 
 *Wystąpienia: ×4 (poz. 44) · też jako wsparcie.*
 
@@ -902,19 +902,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Wedge
+##### Umiejętność: Klin z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Chop
+##### Umiejętność: Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powerchop
+##### Umiejętność: Wzmocnione Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -937,7 +937,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Mad Fashionista Bloodfiend
+#### Szalony Krwiożerca Modniś
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
@@ -1000,7 +1000,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Insane Fashionista Bloodfiend
+#### Obłąkany Krwiożerca Modniś
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
@@ -1065,9 +1065,9 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ### Etap 7-13 · W KTÓRYM TRWAJĄ DALEJ NARRACJA ATRAKCJI ORAZ ZAGADKI
 
-- **Fala 1:** Well-dressed Bloodbag ×2 (poz. 45); Embellished Bloodbag ×2 (poz. 45); Insane Fashionista Bloodfiend ×2 (poz. 60); Well-dressed Bloodbag ×1 (poz. 45) (wsparcie); Embellished Bloodbag ×1 (poz. 45) (wsparcie); Insane Fashionista Bloodfiend ×1 (poz. 60) (wsparcie); Mad Fashionista Bloodfiend ×1 (poz. 60) (wsparcie); Embellished Bloodbag ×1 (poz. 45) (wsparcie); Well-dressed Bloodbag ×1 (poz. 45) (wsparcie); Insane Fashionista Bloodfiend ×1 (poz. 60) (wsparcie); Mad Fashionista Bloodfiend ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Elegancki Worek Krwi ×2 (poz. 45); Przystrojony Worek Krwi ×2 (poz. 45); Obłąkany Krwiożerca Modniś ×2 (poz. 60); Elegancki Worek Krwi ×1 (poz. 45) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 45) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 45) (wsparcie); Elegancki Worek Krwi ×1 (poz. 45) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie)
 
-#### Well-dressed Bloodbag
+#### Elegancki Worek Krwi
 
 *Wystąpienia: ×4 (poz. 45) · też jako wsparcie.*
 
@@ -1087,19 +1087,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Stab
+##### Umiejętność: Dźgnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Cleave
+##### Umiejętność: Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powercleave
+##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1122,7 +1122,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Embellished Bloodbag
+#### Przystrojony Worek Krwi
 
 *Wystąpienia: ×4 (poz. 45) · też jako wsparcie.*
 
@@ -1142,19 +1142,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Wedge
+##### Umiejętność: Klin z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Chop
+##### Umiejętność: Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powerchop
+##### Umiejętność: Wzmocnione Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1177,7 +1177,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Insane Fashionista Bloodfiend
+#### Obłąkany Krwiożerca Modniś
 
 *Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
 
@@ -1240,7 +1240,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Mad Fashionista Bloodfiend
+#### Szalony Krwiożerca Modniś
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
@@ -1305,9 +1305,9 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ### Etap 7-14 · W KTÓRYM MOWA O NIESPODZIEWANYCH FAKTACH DOTYCZĄCYCH KRWIOŻERCÓW
 
-- **Fala 1:** Well-dressed Bloodbag ×2 (poz. 46); Embellished Bloodbag ×1 (poz. 46); Insane Fashionista Bloodfiend ×3 (poz. 60); Well-dressed Bloodbag ×1 (poz. 46) (wsparcie); Embellished Bloodbag ×1 (poz. 46) (wsparcie); Insane Fashionista Bloodfiend ×1 (poz. 60) (wsparcie); Embellished Bloodbag ×1 (poz. 46) (wsparcie); Well-dressed Bloodbag ×1 (poz. 46) (wsparcie); Insane Fashionista Bloodfiend ×1 (poz. 60) (wsparcie); Mad Fashionista Bloodfiend ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Elegancki Worek Krwi ×2 (poz. 46); Przystrojony Worek Krwi ×1 (poz. 46); Obłąkany Krwiożerca Modniś ×3 (poz. 60); Elegancki Worek Krwi ×1 (poz. 46) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 46) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 46) (wsparcie); Elegancki Worek Krwi ×1 (poz. 46) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie)
 
-#### Well-dressed Bloodbag
+#### Elegancki Worek Krwi
 
 *Wystąpienia: ×4 (poz. 46) · też jako wsparcie.*
 
@@ -1327,19 +1327,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Stab
+##### Umiejętność: Dźgnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Cleave
+##### Umiejętność: Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powercleave
+##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1362,7 +1362,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Embellished Bloodbag
+#### Przystrojony Worek Krwi
 
 *Wystąpienia: ×3 (poz. 46) · też jako wsparcie.*
 
@@ -1382,19 +1382,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Wedge
+##### Umiejętność: Klin z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Chop
+##### Umiejętność: Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powerchop
+##### Umiejętność: Wzmocnione Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1417,7 +1417,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Insane Fashionista Bloodfiend
+#### Obłąkany Krwiożerca Modniś
 
 *Wystąpienia: ×5 (poz. 60) · też jako wsparcie.*
 
@@ -1480,7 +1480,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Mad Fashionista Bloodfiend
+#### Szalony Krwiożerca Modniś
 
 *Wystąpienia: ×1 (poz. 60) · też jako wsparcie.*
 
@@ -1545,9 +1545,9 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ### Etap 7-15 · W KTÓRYM GRZESZNICY DZIELĄ SIĘ WRAŻENIAMI Z LA MANCHALANDU
 
-- **Fala 1:** Well-dressed Bloodbag ×2 (poz. 47); Insane Fashionista Bloodfiend ×2 (poz. 60); Mad Fashionista Bloodfiend ×2 (poz. 60); Well-dressed Bloodbag ×1 (poz. 47) (wsparcie); Insane Fashionista Bloodfiend ×1 (poz. 60) (wsparcie); Mad Fashionista Bloodfiend ×1 (poz. 60) (wsparcie); Well-dressed Bloodbag ×1 (poz. 47) (wsparcie); Embellished Bloodbag ×1 (poz. 47) (wsparcie); Embellished Bloodbag ×1 (poz. 47) (wsparcie); Insane Fashionista Bloodfiend ×1 (poz. 60) (wsparcie); Mad Fashionista Bloodfiend ×1 (poz. 60) (wsparcie); Insane Fashionista Bloodfiend ×1 (poz. 60) (wsparcie); Mad Fashionista Bloodfiend ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Elegancki Worek Krwi ×2 (poz. 47); Obłąkany Krwiożerca Modniś ×2 (poz. 60); Szalony Krwiożerca Modniś ×2 (poz. 60); Elegancki Worek Krwi ×1 (poz. 47) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Elegancki Worek Krwi ×1 (poz. 47) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 47) (wsparcie); Przystrojony Worek Krwi ×1 (poz. 47) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Szalony Krwiożerca Modniś ×1 (poz. 60) (wsparcie)
 
-#### Well-dressed Bloodbag
+#### Elegancki Worek Krwi
 
 *Wystąpienia: ×4 (poz. 47) · też jako wsparcie.*
 
@@ -1567,19 +1567,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Stab
+##### Umiejętność: Dźgnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Cleave
+##### Umiejętność: Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powercleave
+##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1602,7 +1602,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Insane Fashionista Bloodfiend
+#### Obłąkany Krwiożerca Modniś
 
 *Wystąpienia: ×5 (poz. 60) · też jako wsparcie.*
 
@@ -1665,7 +1665,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Mad Fashionista Bloodfiend
+#### Szalony Krwiożerca Modniś
 
 *Wystąpienia: ×5 (poz. 60) · też jako wsparcie.*
 
@@ -1728,7 +1728,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Embellished Bloodbag
+#### Przystrojony Worek Krwi
 
 *Wystąpienia: ×2 (poz. 47) · też jako wsparcie.*
 
@@ -1748,19 +1748,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Wedge
+##### Umiejętność: Klin z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Chop
+##### Umiejętność: Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powerchop
+##### Umiejętność: Wzmocnione Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1883,9 +1883,9 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ### Etap 7-17 · W KTÓRYM CIĄGNĄ SIĘ LICZNE DAWNE PRZYGODY DON QUIXOTE
 
-- **Fala 1:** No-good Bandit ×6 (poz. 44); No-good Bandit ×1 (poz. 44) (wsparcie); No-good Bandit ×1 (poz. 44) (wsparcie); No-good Bandit ×1 (poz. 44) (wsparcie); No-good Bandit ×1 (poz. 44) (wsparcie); No-good Bandit ×1 (poz. 44) (wsparcie); No-good Bandit ×1 (poz. 44) (wsparcie)
+- **Fala 1:** Nicponiowaty Bandyta ×6 (poz. 44); Nicponiowaty Bandyta ×1 (poz. 44) (wsparcie); Nicponiowaty Bandyta ×1 (poz. 44) (wsparcie); Nicponiowaty Bandyta ×1 (poz. 44) (wsparcie); Nicponiowaty Bandyta ×1 (poz. 44) (wsparcie); Nicponiowaty Bandyta ×1 (poz. 44) (wsparcie); Nicponiowaty Bandyta ×1 (poz. 44) (wsparcie)
 
-#### No-good Bandit
+#### Nicponiowaty Bandyta
 
 *Wystąpienia: ×12 (poz. 44) · też jako wsparcie.*
 
@@ -1921,9 +1921,9 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ### Etap 7-18 · O WYPRAWIE PO HEŁM MAMBRINA ORAZ ROZDANYCH ROLACH
 
-- **Fala 1:** Big, Scary Bear ×1 (poz. 46)
+- **Fala 1:** Straszliwy Niedźwiedź ×1 (poz. 46)
 
-#### Big, Scary Bear
+#### Straszliwy Niedźwiedź
 
 *Wystąpienia: ×1 (poz. 46).*
 
@@ -1939,13 +1939,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: "Grrr..."
+##### Umiejętność: „Grrr…”
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: "Krrr..."
+##### Umiejętność: „Krrr…”
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1979,9 +1979,9 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ### Etap 7-21 · O PRZYGODZIE GRZESZNIKÓW W PRZYBYTKU „NAWIEDZONA KRWAWA MARY”, CO DO KTÓREGO NIE WIADOMO, CZY JEST DOMEM DUCHÓW, CZY SIEDLISKIEM KRWIOŻERCÓW
 
-- **Fala 1:** Eerie Bloodbag ×3 (poz. 44); Sinister Bloodbag ×1 (poz. 44); Eerie Bloodbag ×1 (poz. 44) (wsparcie); Sinister Bloodbag ×1 (poz. 44) (wsparcie); "Ghost" Bloodfiend of Failed Penitence ×1 (poz. 60) (wsparcie); Eerie Bloodbag ×1 (poz. 44) (wsparcie); Eerie Bloodbag ×1 (poz. 44) (wsparcie)
+- **Fala 1:** Upiorny Worek Krwi ×3 (poz. 44); Złowrogi Worek Krwi ×1 (poz. 44); Upiorny Worek Krwi ×1 (poz. 44) (wsparcie); Złowrogi Worek Krwi ×1 (poz. 44) (wsparcie); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60) (wsparcie); Upiorny Worek Krwi ×1 (poz. 44) (wsparcie); Upiorny Worek Krwi ×1 (poz. 44) (wsparcie)
 
-#### Eerie Bloodbag
+#### Upiorny Worek Krwi
 
 *Wystąpienia: ×6 (poz. 44) · też jako wsparcie.*
 
@@ -2001,13 +2001,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Thrash
+##### Umiejętność: Smagnięcie z Twardej Krwi
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Lash
+##### Umiejętność: Wymach z Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2029,7 +2029,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Sinister Bloodbag
+#### Złowrogi Worek Krwi
 
 *Wystąpienia: ×2 (poz. 44) · też jako wsparcie.*
 
@@ -2049,13 +2049,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Thrash
+##### Umiejętność: Smagnięcie z Twardej Krwi
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Lash
+##### Umiejętność: Wymach z Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2077,7 +2077,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### "Ghost" Bloodfiend of Failed Penitence
+#### Krwiożerca „Duch” Nieudanej Pokuty
 
 *Wystąpienia: ×1 (poz. 60) · też jako wsparcie.*
 
@@ -2135,9 +2135,9 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ### Etap 7-22 · O UKRYTYCH KRWIOŻERCACH ORAZ FIKSERACH, KTÓRZY PRZESZLI TĘDY PIERWSI
 
-- **Fala 1:** Eerie Bloodbag ×3 (poz. 45); Sinister Bloodbag ×1 (poz. 45); Sinister Bloodbag ×1 (poz. 45) (wsparcie); "Ghost" Bloodfiend of Failed Penitence ×1 (poz. 60) (wsparcie); "Ghost" Bloodfiend of Failed Penitence ×1 (poz. 60) (wsparcie); "Ghost" Bloodfiend of Prayers ×1 (poz. 60) (wsparcie); "Ghost" Bloodfiend of Prayers ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Upiorny Worek Krwi ×3 (poz. 45); Złowrogi Worek Krwi ×1 (poz. 45); Złowrogi Worek Krwi ×1 (poz. 45) (wsparcie); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60) (wsparcie); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60) (wsparcie); Krwiożerca „Duch” Modlitw ×1 (poz. 60) (wsparcie); Krwiożerca „Duch” Modlitw ×1 (poz. 60) (wsparcie)
 
-#### Eerie Bloodbag
+#### Upiorny Worek Krwi
 
 *Wystąpienia: ×3 (poz. 45).*
 
@@ -2157,13 +2157,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Thrash
+##### Umiejętność: Smagnięcie z Twardej Krwi
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Lash
+##### Umiejętność: Wymach z Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2185,7 +2185,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Sinister Bloodbag
+#### Złowrogi Worek Krwi
 
 *Wystąpienia: ×2 (poz. 45) · też jako wsparcie.*
 
@@ -2205,13 +2205,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Thrash
+##### Umiejętność: Smagnięcie z Twardej Krwi
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Lash
+##### Umiejętność: Wymach z Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2233,7 +2233,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### "Ghost" Bloodfiend of Failed Penitence
+#### Krwiożerca „Duch” Nieudanej Pokuty
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
@@ -2289,7 +2289,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### "Ghost" Bloodfiend of Prayers
+#### Krwiożerca „Duch” Modlitw
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
@@ -2347,9 +2347,9 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ### Etap 7-23 · W KTÓRYM OPOWIEDZIANA ZOSTAJE HISTORIA „SAMOTNY KRÓL I NIEGDYŚ SZCZĘŚLIWA RODZINA”
 
-- **Fala 1:** Eerie Bloodbag ×2 (poz. 46); Sinister Bloodbag ×1 (poz. 46); "Ghost" Bloodfiend of Failed Penitence ×1 (poz. 60); Sinister Bloodbag ×1 (poz. 46) (wsparcie); Sinister Bloodbag ×1 (poz. 46) (wsparcie); "Ghost" Bloodfiend of Failed Penitence ×1 (poz. 60) (wsparcie); "Ghost" Bloodfiend of Prayers ×1 (poz. 60) (wsparcie); "Ghost" Bloodfiend of Prayers ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Upiorny Worek Krwi ×2 (poz. 46); Złowrogi Worek Krwi ×1 (poz. 46); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60); Złowrogi Worek Krwi ×1 (poz. 46) (wsparcie); Złowrogi Worek Krwi ×1 (poz. 46) (wsparcie); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60) (wsparcie); Krwiożerca „Duch” Modlitw ×1 (poz. 60) (wsparcie); Krwiożerca „Duch” Modlitw ×1 (poz. 60) (wsparcie)
 
-#### Eerie Bloodbag
+#### Upiorny Worek Krwi
 
 *Wystąpienia: ×2 (poz. 46).*
 
@@ -2369,13 +2369,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Thrash
+##### Umiejętność: Smagnięcie z Twardej Krwi
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Lash
+##### Umiejętność: Wymach z Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2397,7 +2397,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Sinister Bloodbag
+#### Złowrogi Worek Krwi
 
 *Wystąpienia: ×3 (poz. 46) · też jako wsparcie.*
 
@@ -2417,13 +2417,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Thrash
+##### Umiejętność: Smagnięcie z Twardej Krwi
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Lash
+##### Umiejętność: Wymach z Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2445,7 +2445,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### "Ghost" Bloodfiend of Failed Penitence
+#### Krwiożerca „Duch” Nieudanej Pokuty
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
@@ -2501,7 +2501,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### "Ghost" Bloodfiend of Prayers
+#### Krwiożerca „Duch” Modlitw
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
@@ -2559,9 +2559,9 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ### Etap 7-24 · O KAJĄCYCH SIĘ KRWIOŻERCACH I OSOBLIWEJ ANKIECIE
 
-- **Fala 1:** Eerie Bloodbag ×1 (poz. 47); Sinister Bloodbag ×1 (poz. 47); "Ghost" Bloodfiend of Failed Penitence ×1 (poz. 60); "Ghost" Bloodfiend of Prayers ×2 (poz. 60); Sinister Bloodbag ×1 (poz. 47) (wsparcie); Sinister Bloodbag ×1 (poz. 47) (wsparcie); "Ghost" Bloodfiend of Failed Penitence ×1 (poz. 60) (wsparcie); "Ghost" Bloodfiend of Prayers ×1 (poz. 60) (wsparcie); "Ghost" Bloodfiend of Prayers ×1 (poz. 60) (wsparcie); "Ghost" Bloodfiend of Prayers ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Upiorny Worek Krwi ×1 (poz. 47); Złowrogi Worek Krwi ×1 (poz. 47); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60); Krwiożerca „Duch” Modlitw ×2 (poz. 60); Złowrogi Worek Krwi ×1 (poz. 47) (wsparcie); Złowrogi Worek Krwi ×1 (poz. 47) (wsparcie); Krwiożerca „Duch” Nieudanej Pokuty ×1 (poz. 60) (wsparcie); Krwiożerca „Duch” Modlitw ×1 (poz. 60) (wsparcie); Krwiożerca „Duch” Modlitw ×1 (poz. 60) (wsparcie); Krwiożerca „Duch” Modlitw ×1 (poz. 60) (wsparcie)
 
-#### Eerie Bloodbag
+#### Upiorny Worek Krwi
 
 *Wystąpienia: ×1 (poz. 47).*
 
@@ -2581,13 +2581,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Thrash
+##### Umiejętność: Smagnięcie z Twardej Krwi
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Lash
+##### Umiejętność: Wymach z Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2609,7 +2609,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Sinister Bloodbag
+#### Złowrogi Worek Krwi
 
 *Wystąpienia: ×3 (poz. 47) · też jako wsparcie.*
 
@@ -2629,13 +2629,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Thrash
+##### Umiejętność: Smagnięcie z Twardej Krwi
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Lash
+##### Umiejętność: Wymach z Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -2657,7 +2657,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### "Ghost" Bloodfiend of Failed Penitence
+#### Krwiożerca „Duch” Nieudanej Pokuty
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
@@ -2713,7 +2713,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### "Ghost" Bloodfiend of Prayers
+#### Krwiożerca „Duch” Modlitw
 
 *Wystąpienia: ×5 (poz. 60) · też jako wsparcie.*
 
@@ -2828,13 +2828,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         10 |        +10 |      2 |    1 |
 
-##### Umiejętność: Red Arwe
+##### Umiejętność: Czerwona Strzała
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          7 |        +12 |      2 |    1 |
 
-##### Umiejętność: Blak Arwe
+##### Umiejętność: Czarna Strzała
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -2852,7 +2852,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: blok |         20 |        +10 |      1 |    1 |
 
-##### Umiejętność: Arwe
+##### Umiejętność: Strzała
 
 | Poz. | Grzech  | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -2860,9 +2860,9 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ### Etap 7-31 · O WALKACH GRZESZNIKÓW W DRODZE NA CZOŁO PARADY
 
-- **Fala 1:** Bloodbag of the Painful Parade ×2 (poz. 46); Bloodbag of the Rear Parade ×2 (poz. 46); Bloodfiend of the Happy Parade ×1 (poz. 63); Bloodfiend of the Joyful Parade ×1 (poz. 63); Bloodbag of the Painful Parade ×1 (poz. 46) (wsparcie); Bloodbag of the Rear Parade ×1 (poz. 46) (wsparcie); Bloodbag of the Painful Parade ×1 (poz. 46) (wsparcie); Bloodbag of the Rear Parade ×1 (poz. 46) (wsparcie)
+- **Fala 1:** Worek Krwi z Bolesnej Parady ×2 (poz. 46); Worek Krwi z Tylnej Parady ×2 (poz. 46); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63); Krwiożerca z Radosnej Parady ×1 (poz. 63); Worek Krwi z Bolesnej Parady ×1 (poz. 46) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 46) (wsparcie); Worek Krwi z Bolesnej Parady ×1 (poz. 46) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 46) (wsparcie)
 
-#### Bloodbag of the Painful Parade
+#### Worek Krwi z Bolesnej Parady
 
 *Wystąpienia: ×4 (poz. 46) · też jako wsparcie.*
 
@@ -2882,13 +2882,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Downward Cut
+##### Umiejętność: Cięcie w Dół z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hardblood Carve
+##### Umiejętność: Struganie z Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -2916,7 +2916,7 @@ Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wra�
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Bloodbag of the Rear Parade
+#### Worek Krwi z Tylnej Parady
 
 *Wystąpienia: ×4 (poz. 46) · też jako wsparcie.*
 
@@ -2936,13 +2936,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Lash
+##### Umiejętność: Wymach z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hardblood Wild Jag
+##### Umiejętność: Dzikie Dźganie z Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -2970,7 +2970,7 @@ Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wra�
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Bloodfiend of the Happy Parade
+#### Krwiożerca ze Szczęśliwej Parady
 
 *Wystąpienia: ×1 (poz. 63).*
 
@@ -3033,7 +3033,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Bloodfiend of the Joyful Parade
+#### Krwiożerca z Radosnej Parady
 
 *Wystąpienia: ×1 (poz. 63).*
 
@@ -3098,9 +3098,9 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ### Etap 7-32 · W KTÓRYM OPOWIEDZIANO O NIEWDZIĘCZNOŚCI CASSETTIEGO I ŻAŁOSNYCH SŁOWACH PIEŚNI
 
-- **Fala 1:** Bloodbag of the Painful Parade ×2 (poz. 47); Bloodbag of the Rear Parade ×2 (poz. 47); Bloodfiend of the Happy Parade ×1 (poz. 63); Bloodfiend of the Joyful Parade ×1 (poz. 63); Bloodbag of the Painful Parade ×1 (poz. 47) (wsparcie); Bloodbag of the Rear Parade ×1 (poz. 47) (wsparcie); Bloodfiend of the Happy Parade ×1 (poz. 63) (wsparcie); Bloodfiend of the Joyful Parade ×1 (poz. 63) (wsparcie); Bloodbag of the Rear Parade ×1 (poz. 47) (wsparcie); Bloodbag of the Painful Parade ×1 (poz. 47) (wsparcie)
+- **Fala 1:** Worek Krwi z Bolesnej Parady ×2 (poz. 47); Worek Krwi z Tylnej Parady ×2 (poz. 47); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63); Krwiożerca z Radosnej Parady ×1 (poz. 63); Worek Krwi z Bolesnej Parady ×1 (poz. 47) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 47) (wsparcie); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63) (wsparcie); Krwiożerca z Radosnej Parady ×1 (poz. 63) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 47) (wsparcie); Worek Krwi z Bolesnej Parady ×1 (poz. 47) (wsparcie)
 
-#### Bloodbag of the Painful Parade
+#### Worek Krwi z Bolesnej Parady
 
 *Wystąpienia: ×4 (poz. 47) · też jako wsparcie.*
 
@@ -3120,13 +3120,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Downward Cut
+##### Umiejętność: Cięcie w Dół z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hardblood Carve
+##### Umiejętność: Struganie z Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -3154,7 +3154,7 @@ Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wra�
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Bloodbag of the Rear Parade
+#### Worek Krwi z Tylnej Parady
 
 *Wystąpienia: ×4 (poz. 47) · też jako wsparcie.*
 
@@ -3174,13 +3174,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Lash
+##### Umiejętność: Wymach z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hardblood Wild Jag
+##### Umiejętność: Dzikie Dźganie z Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -3208,7 +3208,7 @@ Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wra�
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Bloodfiend of the Happy Parade
+#### Krwiożerca ze Szczęśliwej Parady
 
 *Wystąpienia: ×2 (poz. 63) · też jako wsparcie.*
 
@@ -3271,7 +3271,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Bloodfiend of the Joyful Parade
+#### Krwiożerca z Radosnej Parady
 
 *Wystąpienia: ×2 (poz. 63) · też jako wsparcie.*
 
@@ -3336,9 +3336,9 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ### Etap 7-33 · W KTÓRYM TRWA DALEJ PARADA ROZPACZY
 
-- **Fala 1:** Bloodbag of the Painful Parade ×1 (poz. 48); Bloodbag of the Rear Parade ×2 (poz. 48); Bloodfiend of the Happy Parade ×1 (poz. 63); Bloodfiend of the Joyful Parade ×2 (poz. 63); Bloodbag of the Painful Parade ×1 (poz. 48) (wsparcie); Bloodbag of the Painful Parade ×1 (poz. 48) (wsparcie); Bloodfiend of the Happy Parade ×1 (poz. 63) (wsparcie); Bloodfiend of the Joyful Parade ×1 (poz. 63) (wsparcie); Bloodbag of the Rear Parade ×1 (poz. 48) (wsparcie); Bloodbag of the Rear Parade ×1 (poz. 48) (wsparcie); Bloodfiend of the Joyful Parade ×1 (poz. 63) (wsparcie); Bloodfiend of the Happy Parade ×1 (poz. 63) (wsparcie)
+- **Fala 1:** Worek Krwi z Bolesnej Parady ×1 (poz. 48); Worek Krwi z Tylnej Parady ×2 (poz. 48); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63); Krwiożerca z Radosnej Parady ×2 (poz. 63); Worek Krwi z Bolesnej Parady ×1 (poz. 48) (wsparcie); Worek Krwi z Bolesnej Parady ×1 (poz. 48) (wsparcie); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63) (wsparcie); Krwiożerca z Radosnej Parady ×1 (poz. 63) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 48) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 48) (wsparcie); Krwiożerca z Radosnej Parady ×1 (poz. 63) (wsparcie); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63) (wsparcie)
 
-#### Bloodbag of the Painful Parade
+#### Worek Krwi z Bolesnej Parady
 
 *Wystąpienia: ×3 (poz. 48) · też jako wsparcie.*
 
@@ -3358,13 +3358,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Downward Cut
+##### Umiejętność: Cięcie w Dół z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hardblood Carve
+##### Umiejętność: Struganie z Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -3392,7 +3392,7 @@ Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wra�
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Bloodbag of the Rear Parade
+#### Worek Krwi z Tylnej Parady
 
 *Wystąpienia: ×4 (poz. 48) · też jako wsparcie.*
 
@@ -3412,13 +3412,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Lash
+##### Umiejętność: Wymach z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hardblood Wild Jag
+##### Umiejętność: Dzikie Dźganie z Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -3446,7 +3446,7 @@ Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wra�
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Bloodfiend of the Happy Parade
+#### Krwiożerca ze Szczęśliwej Parady
 
 *Wystąpienia: ×3 (poz. 63) · też jako wsparcie.*
 
@@ -3509,7 +3509,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Bloodfiend of the Joyful Parade
+#### Krwiożerca z Radosnej Parady
 
 *Wystąpienia: ×4 (poz. 63) · też jako wsparcie.*
 
@@ -3574,9 +3574,9 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ### Etap 7-34 · O TYM, CO PRZYTRAFIŁO SIĘ PIĘKNEJ DULCYNEI I DON QUIXOTE
 
-- **Fala 1:** Bloodbag of the Painful Parade ×1 (poz. 49); Bloodbag of the Rear Parade ×1 (poz. 49); Bloodfiend of the Happy Parade ×2 (poz. 63); Bloodfiend of the Joyful Parade ×2 (poz. 63); Bloodfiend of the Happy Parade ×1 (poz. 63) (wsparcie); Bloodfiend of the Joyful Parade ×1 (poz. 63) (wsparcie); Bloodbag of the Painful Parade ×1 (poz. 49) (wsparcie); Bloodbag of the Rear Parade ×1 (poz. 49) (wsparcie); Bloodfiend of the Joyful Parade ×1 (poz. 63) (wsparcie); Bloodfiend of the Happy Parade ×1 (poz. 63) (wsparcie); Bloodbag of the Rear Parade ×1 (poz. 49) (wsparcie); Bloodbag of the Painful Parade ×1 (poz. 49) (wsparcie); Bloodfiend of the Happy Parade ×1 (poz. 63) (wsparcie); Bloodfiend of the Joyful Parade ×1 (poz. 63) (wsparcie)
+- **Fala 1:** Worek Krwi z Bolesnej Parady ×1 (poz. 49); Worek Krwi z Tylnej Parady ×1 (poz. 49); Krwiożerca ze Szczęśliwej Parady ×2 (poz. 63); Krwiożerca z Radosnej Parady ×2 (poz. 63); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63) (wsparcie); Krwiożerca z Radosnej Parady ×1 (poz. 63) (wsparcie); Worek Krwi z Bolesnej Parady ×1 (poz. 49) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 49) (wsparcie); Krwiożerca z Radosnej Parady ×1 (poz. 63) (wsparcie); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 49) (wsparcie); Worek Krwi z Bolesnej Parady ×1 (poz. 49) (wsparcie); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63) (wsparcie); Krwiożerca z Radosnej Parady ×1 (poz. 63) (wsparcie)
 
-#### Bloodbag of the Painful Parade
+#### Worek Krwi z Bolesnej Parady
 
 *Wystąpienia: ×3 (poz. 49) · też jako wsparcie.*
 
@@ -3596,13 +3596,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Downward Cut
+##### Umiejętność: Cięcie w Dół z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hardblood Carve
+##### Umiejętność: Struganie z Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -3630,7 +3630,7 @@ Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wra�
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Bloodbag of the Rear Parade
+#### Worek Krwi z Tylnej Parady
 
 *Wystąpienia: ×3 (poz. 49) · też jako wsparcie.*
 
@@ -3650,13 +3650,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Lash
+##### Umiejętność: Wymach z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hardblood Wild Jag
+##### Umiejętność: Dzikie Dźganie z Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -3684,7 +3684,7 @@ Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wra�
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Bloodfiend of the Happy Parade
+#### Krwiożerca ze Szczęśliwej Parady
 
 *Wystąpienia: ×5 (poz. 63) · też jako wsparcie.*
 
@@ -3747,7 +3747,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Bloodfiend of the Joyful Parade
+#### Krwiożerca z Radosnej Parady
 
 *Wystąpienia: ×5 (poz. 63) · też jako wsparcie.*
 
@@ -3812,9 +3812,9 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ### Etap 7-35 · CIĄG DALSZY, W KTÓRYM MOWA O WSPOMNIENIACH NIEZBĘDNYCH DO WYJAŚNIENIA TEJ OPOWIEŚCI PRZYGODOWEJ
 
-- **Fala 1:** Dulcinea ×1 (poz. 85); Bloodfiend of the Joyful Parade ×1 (poz. 63); Disgraced Bloodbag ×1 (poz. 50); Bloodbag of the Painful Parade ×1 (poz. 50); Disgraced Bloodbag ×1 (poz. 50) (wsparcie); Despairing Bloodbag ×1 (poz. 50) (wsparcie); Bloodbag of the Painful Parade ×1 (poz. 50) (wsparcie); Bloodbag of the Rear Parade ×1 (poz. 50) (wsparcie); Bloodfiend of the Happy Parade ×1 (poz. 63) (wsparcie); Bloodfiend of the Joyful Parade ×1 (poz. 63) (wsparcie)
+- **Fala 1:** Dulcynea ×1 (poz. 85); Krwiożerca z Radosnej Parady ×1 (poz. 63); Zhańbiony Worek Krwi ×1 (poz. 50); Worek Krwi z Bolesnej Parady ×1 (poz. 50); Zhańbiony Worek Krwi ×1 (poz. 50) (wsparcie); Zrozpaczony Worek Krwi ×1 (poz. 50) (wsparcie); Worek Krwi z Bolesnej Parady ×1 (poz. 50) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 50) (wsparcie); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63) (wsparcie); Krwiożerca z Radosnej Parady ×1 (poz. 63) (wsparcie)
 
-#### Dulcinea
+#### Dulcynea
 
 *Wystąpienia: ×1 (poz. 85).*
 
@@ -3913,7 +3913,7 @@ w turze po Przełamaniu przywołuje 2 Kindred Bloodfiends
 - **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki. gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypełnia powierzchnię.
 - **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
 
-#### Bloodfiend of the Joyful Parade
+#### Krwiożerca z Radosnej Parady
 
 *Wystąpienia: ×2 (poz. 63) · też jako wsparcie.*
 
@@ -3984,7 +3984,7 @@ Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej U
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
 - **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
 
-#### Disgraced Bloodbag
+#### Zhańbiony Worek Krwi
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
@@ -4015,7 +4015,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* Część
 
-##### Umiejętność: Hardblood Slam
+##### Umiejętność: Grzmotnięcie z Twardej Krwi
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -4044,7 +4044,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 
-#### Bloodbag of the Painful Parade
+#### Worek Krwi z Bolesnej Parady
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
@@ -4075,13 +4075,13 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 *Opis:* Część
 
-##### Umiejętność: Hardblood Downward Cut
+##### Umiejętność: Cięcie w Dół z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hardblood Carve
+##### Umiejętność: Struganie z Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -4107,7 +4107,7 @@ Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wra�
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Despairing Bloodbag
+#### Zrozpaczony Worek Krwi
 
 *Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
 
@@ -4138,7 +4138,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* Część
 
-##### Umiejętność: Hardblood Slam
+##### Umiejętność: Grzmotnięcie z Twardej Krwi
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -4167,7 +4167,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 - **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 
-#### Bloodbag of the Rear Parade
+#### Worek Krwi z Tylnej Parady
 
 *Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
 
@@ -4198,13 +4198,13 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 *Opis:* Część
 
-##### Umiejętność: Hardblood Lash
+##### Umiejętność: Wymach z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hardblood Wild Jag
+##### Umiejętność: Dzikie Dźganie z Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -4230,7 +4230,7 @@ Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wra�
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Bloodfiend of the Happy Parade
+#### Krwiożerca ze Szczęśliwej Parady
 
 *Wystąpienia: ×1 (poz. 63) · też jako wsparcie.*
 
@@ -4917,7 +4917,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 | Odporności        | Gniew ×0,75 (Odporna); Żądza ×0,75 (Odporna); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×0,5 (Nieskut.); Pycha ×2 (Zabójcza); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 |
 |                   |   (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                                       |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Umiejętności
 
@@ -4966,7 +4966,7 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 | Odporności        | Gniew ×0,5 (Nieskut.); Żądza ×0,75 (Odporna); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×0,5 (Nieskut.); Zazdrość ×2 (Zabójcza); Szaleń. ×2 |
 |                   |   (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                                       |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Prawe Oko
 
@@ -4979,7 +4979,7 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 | Odporności        | Gniew ×0,5 (Nieskut.); Żądza ×0,75 (Odporna); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×0,5 (Nieskut.); Zazdrość ×2 (Zabójcza); Szaleń. ×2 |
 |                   |   (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                                       |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Umiejętność: (bez nazwy) (×2)
 
@@ -5017,7 +5017,7 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          7 |         +5 |      1 |    1 |
 
-#### Disgraced Bloodbag
+#### Zhańbiony Worek Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5037,7 +5037,7 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Slam
+##### Umiejętność: Grzmotnięcie z Twardej Krwi
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -5069,7 +5069,7 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Młot na Krwiożerców** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
 
-#### Despairing Bloodbag
+#### Zrozpaczony Worek Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5089,7 +5089,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Slam
+##### Umiejętność: Grzmotnięcie z Twardej Krwi
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -5121,7 +5121,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Młot na Krwiożerców** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozdarcie], zamiast nakładać [Rozdarcie] zadaje +30% obrażeń
 
-#### Insane Fashionista Bloodfiend
+#### Obłąkany Krwiożerca Modniś
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5184,7 +5184,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Mad Fashionista Bloodfiend
+#### Szalony Krwiożerca Modniś
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5247,7 +5247,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Zakrwawione Ostrza Nożyc** — przy 2+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Bloodfiend of the Happy Parade
+#### Krwiożerca ze Szczęśliwej Parady
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5310,7 +5310,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Bloodfiend of the Joyful Parade
+#### Krwiożerca z Radosnej Parady
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5373,7 +5373,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Wygłodniały i Zwiędnięty** — Początek walki: zyskuje [Zwiędnięcie]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### "Ghost" Bloodfiend of Failed Penitence
+#### Krwiożerca „Duch” Nieudanej Pokuty
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5429,7 +5429,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### "Ghost" Bloodfiend of Prayers
+#### Krwiożerca „Duch” Modlitw
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5489,7 +5489,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ## Pula Canto VII · część 3 (`a1c7p3`) — jednostki bez przypisanego etapu
 
-#### Budding Bloodbag
+#### Pączkujący Worek Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5509,19 +5509,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Stab
+##### Umiejętność: Dźgnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Cleave
+##### Umiejętność: Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powercleave
+##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -5554,7 +5554,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Budding Bloodfiend
+#### Pączkujący Krwiożerca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5628,7 +5628,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Blossomed Bloodfiend
+#### Rozwinięty Krwiożerca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5695,7 +5695,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Bloomed Bloodfiend
+#### Rozkwitły Krwiożerca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5777,7 +5777,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 ### Spotkanie 1
 
 - **Fala 1:** Peccatulum Pychy ×2 (poz. 46); Peccatulum Żądzy ×2 (poz. 46)
-- **Fala 2:** Peccatulum Luxuriae? ×2 (poz. 46); Peccatulum Superbiae? ×2 (poz. 46)
+- **Fala 2:** Peccatula Rozpusty? ×2 (poz. 46); Peccatula Pychy? ×2 (poz. 46)
 
 #### Peccatulum Pychy
 
@@ -5857,7 +5857,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
 
-#### Peccatulum Luxuriae?
+#### Peccatula Rozpusty?
 
 *Wystąpienia: ×2 (poz. 46).*
 
@@ -5908,7 +5908,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: blok |         10 |        +10 |      1 |    1 |
 
-#### Peccatulum Superbiae?
+#### Peccatula Pychy?
 
 *Wystąpienia: ×2 (poz. 46).*
 
@@ -5961,9 +5961,9 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ### Spotkanie 2
 
-- **Fala 1:** Hurting Teddy Bear ×1 (poz. 48)
+- **Fala 1:** Cierpiący Miś ×1 (poz. 48)
 
-#### Hurting Teddy Bear
+#### Cierpiący Miś
 
 *Wystąpienia: ×1 (poz. 48).*
 
@@ -6034,9 +6034,9 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ### Spotkanie 3
 
-- **Fala 1:** Rose Hunter ×1 (poz. 49); Barbed Lasso ×1 (poz. 49) (wsparcie)
+- **Fala 1:** Łowca Róż ×1 (poz. 49); Kolczasta Pętla ×1 (poz. 49) (wsparcie)
 
-#### Rose Hunter
+#### Łowca Róż
 
 *Wystąpienia: ×1 (poz. 49).*
 
@@ -6087,7 +6087,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +3 |      4 |    3 |
 
-##### Umiejętność: Kolczaste Lasso
+##### Umiejętność: Kolczasta Pętla
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -6099,7 +6099,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +10 |      1 |    1 |
 
-##### Umiejętność: Lasso Chwytające
+##### Umiejętność: Pętla Chwytająca
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -6107,13 +6107,13 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **Rumak z Cierni** — zyskuje Szybkość równą liczbie utworzonych na polu jednostek „Barbed Lasso”
+- **Rumak z Cierni** — zyskuje Szybkość równą liczbie utworzonych na polu jednostek „Kolczasta Pętla”
 - **Splecione Ciernie** — przy 40% HP lub mniej przybiera nowy wzorzec
 co turę nakłada [Rozdarcie] każdemu wrogowi w wysokości jego Szybkości
-nakłada 2 [Kolczaste Lasso]
+nakłada 2 [Kolczasta Pętla]
 z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Poziomu Obrony] (maks. 12)
 
-#### Barbed Lasso
+#### Kolczasta Pętla
 
 *Wystąpienia: ×1 (poz. 49) · też jako wsparcie.*
 
@@ -6148,13 +6148,13 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 **Pasywki:**
 
-- **Barbed Lasso** — przy śmierci [Kolczaste Lasso] wroga związanego z tą jednostką znika
+- **Kolczasta Pętla** — przy śmierci [Kolczasta Pętla] wroga związanego z tą jednostką znika
 
 ### Spotkanie 6
 
-- **Fala 1:** Budding Cinq West Fixer ×1 (poz. 50); Budding Zwei Fixer ×1 (poz. 50)
+- **Fala 1:** Pączkujący Fikser Zachodniego Cinq ×1 (poz. 50); Pączkujący Fikser Zwei ×1 (poz. 50)
 
-#### Budding Cinq West Fixer
+#### Pączkujący Fikser Zachodniego Cinq
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -6216,13 +6216,13 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Knhhh
+##### Umiejętność: Kchhh
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: unik |          3 |        +13 |      1 |    1 |
 
-#### Budding Zwei Fixer
+#### Pączkujący Fikser Zwei
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -6254,7 +6254,7 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 *Opis:* Część
 
-##### Umiejętność: Keeehhhhnnhhh
+##### Umiejętność: Kiiihhhhnnhhh
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -6280,9 +6280,9 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 ### Spotkanie 8
 
-- **Fala 1:** The Priest ×1 (poz. 70); The Barber ×1 (poz. 70); Dulcinea ×1 (poz. 85)
+- **Fala 1:** Ksiądz ×1 (poz. 70); Golibroda ×1 (poz. 70); Dulcynea ×1 (poz. 85)
 
-#### The Priest
+#### Ksiądz
 
 *Wystąpienia: ×1 (poz. 70).*
 
@@ -6368,7 +6368,7 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 - **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypływa na powierzchnię.
 
-#### The Barber
+#### Golibroda
 
 *Wystąpienia: ×1 (poz. 70).*
 
@@ -6450,7 +6450,7 @@ po zmianie wzorca zyskuje co turę 10 [Krwawienie] i 2 [Zakrwawione Ostrza Noży
 - **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypływa na powierzchnię.
 
-#### Dulcinea
+#### Dulcynea
 
 *Wystąpienia: ×1 (poz. 85).*
 
@@ -6602,19 +6602,19 @@ po zmianie wzorca:
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Don Quixote Hardblood Arts 4 - Sundering
+##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 4 - Rozpłatanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +5 |      2 |    1 |
 
-##### Umiejętność: Don Quixote Hardblood Arts 11 - Impaling
+##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 11 - Przebicie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Don Quixote Hardblood Arts 2 - Hardblood
+##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 2 - Twarda Krew
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -6653,7 +6653,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 ### Spotkanie 10
 
-- **Fala 1:** Don Quixote ×1 (poz. 90); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Well-dressed Bloodbag ×1 (poz. 45) (wsparcie); Insane Fashionista Bloodfiend ×1 (poz. 60) (wsparcie); Sinister Bloodbag ×1 (poz. 45) (wsparcie); "Ghost" Bloodfiend of Prayers ×1 (poz. 60) (wsparcie); Bloodbag of the Rear Parade ×1 (poz. 45) (wsparcie); Bloodfiend of the Happy Parade ×1 (poz. 63) (wsparcie); Don Quixote ×1 (poz. 90) (wsparcie); Coagulated Dream ×1 (poz. 45) (wsparcie); Impaling Spear ×1 (poz. 45) (wsparcie); Memories of the Dreaming Adventure ×1 (poz. 45) (wsparcie)
+- **Fala 1:** Don Quixote ×1 (poz. 90); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Gondola ×1 (poz. 45) (wsparcie); Elegancki Worek Krwi ×1 (poz. 45) (wsparcie); Obłąkany Krwiożerca Modniś ×1 (poz. 60) (wsparcie); Złowrogi Worek Krwi ×1 (poz. 45) (wsparcie); Krwiożerca „Duch” Modlitw ×1 (poz. 60) (wsparcie); Worek Krwi z Tylnej Parady ×1 (poz. 45) (wsparcie); Krwiożerca ze Szczęśliwej Parady ×1 (poz. 63) (wsparcie); Don Quixote ×1 (poz. 90) (wsparcie); Skrzepnięty Sen ×1 (poz. 45) (wsparcie); Przebijająca Włócznia ×1 (poz. 45) (wsparcie); Wspomnienia Śnionej Przygody ×1 (poz. 45) (wsparcie)
 
 #### Don Quixote
 
@@ -6670,7 +6670,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 **Części (anatomia):**
 
-##### The Wheel of La Manchaland
+##### Diabelski Młyn La Manchalandu
 
 | Parametr   | Wartość                                                                                           |
 | ---------- | ------------------------------------------------------------------------------------------------- |
@@ -6995,7 +6995,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 - **Rozpryskująca się Twarda Krew** — gdy jednostka ginie od ataku wroga lub obrażeń Efektu, zwiększa [Krwawa Uczta] o 30 i zwiększa o 2 zasób E.G.O losowej Afinności. nie uruchamia się, jeżeli jednostka zabiła się sama.
 
-#### Well-dressed Bloodbag
+#### Elegancki Worek Krwi
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -7026,19 +7026,19 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 *Opis:* Część
 
-##### Umiejętność: Hardblood Stab (×2)
+##### Umiejętność: Dźgnięcie z Twardej Krwi (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Cleave
+##### Umiejętność: Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powercleave
+##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -7062,7 +7062,7 @@ zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 - **Ten Wybuchowy Obłęd!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
 
-#### Insane Fashionista Bloodfiend
+#### Obłąkany Krwiożerca Modniś
 
 *Wystąpienia: ×1 (poz. 60) · też jako wsparcie.*
 
@@ -7135,7 +7135,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
 - **Ten Wybuchowy Obłęd!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
 
-#### Sinister Bloodbag
+#### Złowrogi Worek Krwi
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -7166,19 +7166,19 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Opis:* Część
 
-##### Umiejętność: Hardblood Thrash (×2)
+##### Umiejętność: Smagnięcie z Twardej Krwi (×2)
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Lash
+##### Umiejętność: Wymach z Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Strike
+##### Umiejętność: Uderzenie z Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -7201,7 +7201,7 @@ zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 - **Ten Wybuchowy Obłęd!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
 
-#### "Ghost" Bloodfiend of Prayers
+#### Krwiożerca „Duch” Modlitw
 
 *Wystąpienia: ×1 (poz. 60) · też jako wsparcie.*
 
@@ -7272,7 +7272,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 - Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP
 - **Ten Wybuchowy Obłęd!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
 
-#### Bloodbag of the Rear Parade
+#### Worek Krwi z Tylnej Parady
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -7303,13 +7303,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* Część
 
-##### Umiejętność: Hardblood Lash
+##### Umiejętność: Wymach z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hardblood Wild Jag
+##### Umiejętność: Dzikie Dźganie z Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -7344,7 +7344,7 @@ zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy trac
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 - **Ten Wybuchowy Obłęd!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
 
-#### Bloodfiend of the Happy Parade
+#### Krwiożerca ze Szczęśliwej Parady
 
 *Wystąpienia: ×1 (poz. 63) · też jako wsparcie.*
 
@@ -7472,13 +7472,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Don Quixote Hardblood Arts 2 - Stake
+##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 2 - Pal
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Wedge
+##### Umiejętność: Klin z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -7496,13 +7496,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          3 |         +7 |      1 |   12 |
 
-##### Umiejętność: Don Quixote Hardblood Arts 4 - Sundering
+##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 4 - Rozpłatanie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |         10 |         +3 |      1 |    7 |
 
-##### Umiejętność: Don Quixote Hardblood Arts 14: Mantle
+##### Umiejętność: Sztuka Twardej Krwi Don Quixote nr 14: Płaszcz
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -7514,7 +7514,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: kontra |         16 |         −6 |      2 |    1 |
 
-##### Umiejętność: Bloody-Merry-Go-Round
+##### Umiejętność: Krwawa Karuzela
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -7526,13 +7526,13 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Ascendant Don Quixote Hardblood Arts - The Sphere
+##### Umiejętność: Wyższa Sztuka Twardej Krwi Don Quixote - Kula
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |         26 |         +2 |      2 |   12 |
 
-##### Umiejętność: Ascendant Don Quixote Hardblood Arts - La Sangre
+##### Umiejętność: Wyższa Sztuka Twardej Krwi Don Quixote - La Sangre
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -7552,7 +7552,7 @@ przy dochodzeniu do siebie z Paniki:
 - **Krwawa Uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa Uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypełnia powierzchnię po brzegi.
 
-#### Coagulated Dream
+#### Skrzepnięty Sen
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -7567,7 +7567,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Części (anatomia):**
 
-##### Dreamshard
+##### Okruch Snu
 
 | Parametr          | Wartość                                                                                         |
 | ----------------- | ----------------------------------------------------------------------------------------------- |
@@ -7593,7 +7593,7 @@ przy pokonaniu przez Grzesznika tworzy Memories of the Dreaming Adventure
 - **Nigdy nie powinnam była śnić tego nieodpowiedzialnego snu** — jeżeli ta jednostka ma [Nieodpowiedzialny Sen], Memories of the Dreaming Adventure nie zostaną utworzone przy śmierci
 - **Przygoda kończy się tutaj.** — Don Quixote zyskuje Tarczę na każdym Początku tury.
 
-#### Impaling Spear
+#### Przebijająca Włócznia
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -7608,7 +7608,7 @@ przy pokonaniu przez Grzesznika tworzy Memories of the Dreaming Adventure
 
 **Części (anatomia):**
 
-##### Hardblood Fragment
+##### Odłamek Twardej Krwi
 
 | Parametr          | Wartość                                                                                         |
 | ----------------- | ----------------------------------------------------------------------------------------------- |
@@ -7632,7 +7632,7 @@ przy pokonaniu przez Grzesznika tworzy Memories of the Dreaming Adventure
 następnie sojusznik przebit przez tę jednostkę otrzymuje stałe obrażenia równe 30% Maks. HP i zyskuje 10 Siły [Krwawienie] oraz 5 Licznika [Krwawienie].
 - **Całkowite Zakrzepnięcie Krwi** — gdy zostaje pokonana przez prawdziwego Don Quixote, uruchamia efekt przy śmierci, a sojusznik przebit przez tę jednostkę ginie.
 
-#### Memories of the Dreaming Adventure
+#### Wspomnienia Śnionej Przygody
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -7647,7 +7647,7 @@ następnie sojusznik przebit przez tę jednostkę otrzymuje stałe obrażenia r�
 
 **Części (anatomia):**
 
-##### Memories of the Adventure
+##### Wspomnienia Przygody
 
 | Parametr   | Wartość                                                                                         |
 | ---------- | ----------------------------------------------------------------------------------------------- |
@@ -7672,9 +7672,9 @@ nakłada specjalny efekt na Grzesznika Don Quixote
 
 ### Spotkanie 11
 
-- **Fala 1:** Peccatulum Irae?? ×1 (poz. 50)
+- **Fala 1:** Peccatula Gniewu?? ×1 (poz. 50)
 
-#### Peccatulum Irae??
+#### Peccatula Gniewu??
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -7725,9 +7725,9 @@ nakłada specjalny efekt na Grzesznika Don Quixote
 
 ### Spotkanie 13
 
-- **Fala 1:** Peccatulum Irae?? ×1 (poz. 48)
+- **Fala 1:** Peccatula Gniewu?? ×1 (poz. 48)
 
-#### Peccatulum Irae??
+#### Peccatula Gniewu??
 
 *Wystąpienia: ×1 (poz. 48).*
 

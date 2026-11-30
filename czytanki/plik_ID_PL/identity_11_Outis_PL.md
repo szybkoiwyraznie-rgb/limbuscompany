@@ -2110,16 +2110,16 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]
 [Przy Użyciu] Odzyskuje 5 Poczytalności  
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Jeżeli ma [Środkowy - Tatuaż Zemsty [Wielka Siostra]], nakłada 1 [Spętanie] w następnej turze (1 raz na turę)
+Moneta 2: [Przy Trafieniu] Jeżeli ma [Środkowy - Tatuaż urazy [Wielka Siostra]], nakłada 1 [Spętanie] w następnej turze (1 raz na turę)
 
 *Od ulepszenia 4:* Moc Monet +1 za każde 6 (suma [Podpalenie] i [Krwawienie] celu) (maks. 2)  
 [Przed Użyciem] Jeżeli jej miecz jest w stanie [Lævateinn], uruchamia się jako „Wyprę Cię jak Rybę”  
-[Przy Użyciu] Jeżeli ma [Środkowy - Tatuaż Zemsty [Wielka Siostra]], moneta 2 staje się [Moneta Niezniszczalna]em  
+[Przy Użyciu] Jeżeli ma [Środkowy - Tatuaż urazy [Wielka Siostra]], moneta 2 staje się [Moneta Niezniszczalna]em  
 [Przy Użyciu] Odzyskuje 5 Poczytalności  
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
 Moneta 1: [Przy Trafieniu] Podnosi Próg Przełamania o 5  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Jeżeli ma [Środkowy - Tatuaż Zemsty [Wielka Siostra]], nakłada 1 [Spętanie] w następnej turze (1 raz na turę)
+Moneta 2: [Przy Trafieniu] Jeżeli ma [Środkowy - Tatuaż urazy [Wielka Siostra]], nakłada 1 [Spętanie] w następnej turze (1 raz na turę)
 
 #### Umiejętność 2 (×2): Nie Daj Się Złamać Takim Czemś!
 
@@ -2154,12 +2154,12 @@ Moneta 1: [Przy Trafieniu] Nakłada 1 [Krwawienie]
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Spętanie] w następnej turze (1 raz na turę)  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 3: [Przy Trafieniu] Jeżeli ma [Środkowy - Tatuaż Zemsty [Wielka Siostra]], zadaje obrażenia Uderzenia równe (suma [Podpalenie] i [Krwawienie] celu)% końcowych obrażeń tej monety (maks. 20%)
+Moneta 3: [Przy Trafieniu] Jeżeli ma [Środkowy - Tatuaż urazy [Wielka Siostra]], zadaje obrażenia Uderzenia równe (suma [Podpalenie] i [Krwawienie] celu)% końcowych obrażeń tej monety (maks. 20%)
 
 *Od ulepszenia 4:* Moc Monet +1 za każde 6 (suma [Podpalenie] i [Krwawienie] celu) (maks. 2)  
 [Przed Użyciem] Jeżeli ma [Lævateinn], uruchamia się jako „Cios w Brzuch”  
 [Przy Użyciu] Zwiększa Poziom Ataku tej Umiejętności o (najwyższy Rezonans / 2) (maks. 3, zaokrąglone w dół)  
-[Przy Użyciu] Zamienia monety tej Umiejętności w [Moneta Niezniszczalna]y według stosów [Środkowy - Tatuaż Zemsty [Wielka Siostra]], poczynając od monety 3  
+[Przy Użyciu] Zamienia monety tej Umiejętności w [Moneta Niezniszczalna]y według stosów [Środkowy - Tatuaż urazy [Wielka Siostra]], poczynając od monety 3  
 [Przy Użyciu] Jeżeli jej miecz jest w stanie [Zdjęta Pierwsza Pieczęć] lub [Zdjęta Druga Pieczęć], przy trafieniu monetą nakłada [Podpalenie] równy bazowej wartości [Krwawienie] nakładanej przez Umiejętność  
 [Przy Użyciu] Ten slot zyskuje 5 [Wartość Prowokacji] w następnej turze  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
@@ -2167,7 +2167,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 1 [Spętanie] w następnej turze (1 raz na t
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Paraliż] w następnej turze (1 raz na turę)  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 3: [Przy Trafieniu] Jeżeli ma [Środkowy - Tatuaż Zemsty [Wielka Siostra]], zadaje obrażenia Uderzenia równe (suma [Podpalenie] i [Krwawienie] celu)% końcowych obrażeń tej monety (maks. 20%)
+Moneta 3: [Przy Trafieniu] Jeżeli ma [Środkowy - Tatuaż urazy [Wielka Siostra]], zadaje obrażenia Uderzenia równe (suma [Podpalenie] i [Krwawienie] celu)% końcowych obrażeń tej monety (maks. 20%)
 
 #### Umiejętność 3 (×1): Pieczątka Zemsty
 
@@ -2179,7 +2179,7 @@ Moneta 3: [Przy Trafieniu] Jeżeli ma [Środkowy - Tatuaż Zemsty [Wielka Siostr
 *Od ulepszenia 3:* Moc Końcowa +1 za każde 4 (suma [Podpalenie] i [Krwawienie] celu) (maks. 3)  
 [Przed Użyciem] Jeżeli ma [Lævateinn], uruchamia się jako „Całkowita Zagłada”  
 [Przy Użyciu] Zwiększa Poziom Ataku tej Umiejętności o (najwyższy Rezonans) (maks. 6)  
-[Przy Użyciu] Moc Końcowa +1 za każde 1 stosu [Środkowy - Tatuaż Zemsty [Wielka Siostra]] (maks. 3)  
+[Przy Użyciu] Moc Końcowa +1 za każde 1 stosu [Środkowy - Tatuaż urazy [Wielka Siostra]] (maks. 3)  
 [Przy Użyciu] Jeżeli jej miecz jest w stanie [Zdjęta Pierwsza Pieczęć] lub [Zdjęta Druga Pieczęć], przy trafieniu monetą nakłada [Podpalenie] równy bazowej wartości [Krwawienie] nakładanej przez Umiejętność  
 [Koniec Ataku] Zużywa cały [Środkowy - Uraza]  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
@@ -2192,8 +2192,8 @@ Moneta 4: [Przy Trafieniu] Nakłada +1 Licznik [Krwawienie]
 Przy 6+ Pełnych Rezonansach Zazdrości Moc Monet +1  
 [Przed Użyciem] Jeżeli ma [Lævateinn], uruchamia się jako „Całkowita Zagłada”  
 [Przy Użyciu] Zwiększa Poziom Ataku tej Umiejętności o (najwyższy Rezonans) (maks. 6)  
-[Przy Użyciu] Moc Końcowa +1 za każde 1 stosu [Środkowy - Tatuaż Zemsty [Wielka Siostra]] (maks. 3)  
-[Przy Użyciu] Zamienia monety tej Umiejętności w [Moneta Niezniszczalna]y według stosów [Środkowy - Tatuaż Zemsty [Wielka Siostra]], poczynając od monety 3  
+[Przy Użyciu] Moc Końcowa +1 za każde 1 stosu [Środkowy - Tatuaż urazy [Wielka Siostra]] (maks. 3)  
+[Przy Użyciu] Zamienia monety tej Umiejętności w [Moneta Niezniszczalna]y według stosów [Środkowy - Tatuaż urazy [Wielka Siostra]], poczynając od monety 3  
 [Przy Użyciu] Jeżeli jej miecz jest w stanie [Zdjęta Pierwsza Pieczęć] lub [Zdjęta Druga Pieczęć], przy trafieniu monetą nakłada [Podpalenie] równy bazowej wartości [Krwawienie] nakładanej przez Umiejętność  
 [Koniec Ataku] Zużywa cały [Środkowy - Uraza]  
 [Koniec Ataku] Jeżeli ta Umiejętność została uruchomiona jako Kontra, zyskuje 1 [Wzrost Obrażeń Uderzenia] w następnej turze (1 raz na turę)  
@@ -2220,12 +2220,12 @@ Moneta 1: [Przy Trafieniu] Nakłada +2 Licznik [Krwawienie]
 Moneta 1: [Przy Trafieniu] Podnosi Próg Przełamania o 5  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Przy Trafieniu] Nakłada 4 [Podpalenie] i zwiększa Licznik [Podpalenie] o 2  
-Moneta 2: [Przy Trafieniu] Jeżeli ma [Środkowy - Tatuaż Zemsty [Wielka Siostra]], nakłada 1 [Spętanie] w następnej turze (1 raz na turę)
+Moneta 2: [Przy Trafieniu] Jeżeli ma [Środkowy - Tatuaż urazy [Wielka Siostra]], nakłada 1 [Spętanie] w następnej turze (1 raz na turę)
 
 *Od ulepszenia 4:* [Lævateinn] Umiejętność wyłącznie dla tego stanu  
 Moc Monet +1 za każde 6 (suma [Podpalenie] i [Krwawienie] celu) (maks. 2)  
 [Przy Użyciu] Zwiększa Poziom Ataku tej Umiejętności o (najwyższy Rezonans / 2) (maks. 3, zaokrąglone w dół)  
-[Przy Użyciu] Jeżeli ma [Środkowy - Tatuaż Zemsty [Wielka Siostra]], przy trafieniu monetą nakłada 1 Mocy [Krwawienie]  
+[Przy Użyciu] Jeżeli ma [Środkowy - Tatuaż urazy [Wielka Siostra]], przy trafieniu monetą nakłada 1 Mocy [Krwawienie]  
 [Przed Atakiem] Zyskuje [Podpalenie] równy liczbie monet tej Umiejętności  
 [Koniec Ataku] Traci 5 Poczytalności  
 Moneta 1: [Moneta Niezniszczalna]  
@@ -2233,7 +2233,7 @@ Moneta 1: [Przy Trafieniu] Nakłada +2 Licznik [Krwawienie]
 Moneta 1: [Przy Trafieniu] Podnosi Próg Przełamania o 10  
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Przy Trafieniu] Nakłada 4 [Podpalenie] i zwiększa Licznik [Podpalenie] o 2  
-Moneta 2: [Przy Trafieniu] Jeżeli ma [Środkowy - Tatuaż Zemsty [Wielka Siostra]], nakłada 1 [Spętanie] i 1 [Paraliż] w następnej turze (1 raz na turę)
+Moneta 2: [Przy Trafieniu] Jeżeli ma [Środkowy - Tatuaż urazy [Wielka Siostra]], nakłada 1 [Spętanie] i 1 [Paraliż] w następnej turze (1 raz na turę)
 
 #### Umiejętność 5 (×0): Cios w Brzuch [Lævateinn]
 
@@ -2287,7 +2287,7 @@ Moneta 5: [Przy Trafieniu] Nakłada 1 [Spętanie] i 1 [Paraliż] w następnej tu
 Moc Końcowa +1 za każde 4 (suma [Podpalenie] i [Krwawienie] celu) (maks. 3)  
 Zadaje +1% obrażeń za każde 1 (suma [Podpalenie] i [Krwawienie] celu) (maks. 20%)  
 [Przy Użyciu] Zwiększa Poziom Ataku tej Umiejętności o (najwyższy Rezonans) (maks. 6)  
-[Przy Użyciu] Jeżeli ma [Środkowy - Tatuaż Zemsty [Wielka Siostra]], Moc Monet +1  
+[Przy Użyciu] Jeżeli ma [Środkowy - Tatuaż urazy [Wielka Siostra]], Moc Monet +1  
 [Przed Atakiem] Zyskuje [Podpalenie] równy liczbie monet tej Umiejętności  
 [Koniec Ataku] Traci 5 Poczytalności  
 [Koniec Ataku] Zużywa cały [Środkowy - Uraza]  
@@ -2307,8 +2307,8 @@ Moneta 5: [Przy Trafieniu] Zadaje obrażenia Uderzenia równe (suma [Podpalenie]
 Moc Końcowa +1 za każde 4 (suma [Podpalenie] i [Krwawienie] celu) (maks. 3)  
 Zadaje +1% obrażeń za każde 1 (suma [Podpalenie] i [Krwawienie] celu) (maks. 40%)  
 [Przy Użyciu] Zwiększa Poziom Ataku tej Umiejętności o (najwyższy Rezonans) (maks. 6)  
-[Przy Użyciu] Jeżeli ma [Środkowy - Tatuaż Zemsty [Wielka Siostra]], Moc Monet +1  
-[Przy Użyciu] Jeżeli ma [Środkowy - Tatuaż Zemsty [Wielka Siostra]], przy trafieniu monetą nakłada 1 Mocy [Krwawienie]  
+[Przy Użyciu] Jeżeli ma [Środkowy - Tatuaż urazy [Wielka Siostra]], Moc Monet +1  
+[Przy Użyciu] Jeżeli ma [Środkowy - Tatuaż urazy [Wielka Siostra]], przy trafieniu monetą nakłada 1 Mocy [Krwawienie]  
 [Przed Atakiem] Zyskuje [Podpalenie] równy liczbie monet tej Umiejętności  
 [Koniec Ataku] Traci 5 Poczytalności  
 [Koniec Ataku] Zużywa cały [Środkowy - Uraza]  
@@ -2345,7 +2345,7 @@ Moneta 4: [Moneta Niezniszczalna]
 Moneta 4: [Przy Trafieniu] Nakłada 2 [Wrażliwość na Zazdrość] w następnej turze
 
 *Od ulepszenia 3:* Zewnętrzne efekty nie mogą ponownie użyć tej Umiejętności  
-[Przy Użyciu] Jeżeli ma [Środkowy - Tatuaż Zemsty [Wielka Siostra]], przy trafieniu monetą zadaje obrażenia Sieczne równe 25% końcowych obrażeń każdej monety  
+[Przy Użyciu] Jeżeli ma [Środkowy - Tatuaż urazy [Wielka Siostra]], przy trafieniu monetą zadaje obrażenia Sieczne równe 25% końcowych obrażeń każdej monety  
 [Koniec Ataku] Zdejmuje następną pieczęć z miecza  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Podpalenie]  
@@ -2367,8 +2367,8 @@ Moneta 4: [Przy Trafieniu] Nakłada 2 [Wrażliwość na Zazdrość] w następnej
 [Stały Cel]  
 Zewnętrzne efekty nie mogą ponownie użyć tej Umiejętności i nie uruchamia ona Umiejętności obrony  
 Moc Końcowa +1 za każde 4 (suma [Podpalenie] i [Krwawienie] głównego celu) (maks. 3)  
-[Przy Użyciu] Moc Końcowa +1 i zadaje +10% obrażeń za każde 1 stosu [Środkowy - Tatuaż Zemsty [Wielka Siostra]] (maks. 3, maks. 100%)  
-[Przy Użyciu] Jeżeli wśród celów ataku jest Dom Pajęczyn: Uczennica Środkowego Ishmael, zadaje +100% obrażeń  
+[Przy Użyciu] Moc Końcowa +1 i zadaje +10% obrażeń za każde 1 stosu [Środkowy - Tatuaż urazy [Wielka Siostra]] (maks. 3, maks. 100%)  
+[Przy Użyciu] Jeżeli wśród celów ataku jest Dom Pająków: Uczennica ze Środkowego Palca Ishmael, zadaje +100% obrażeń  
 [Koniec Ataku] Zużywa cały [Środkowy - Uraza] i zyskuje 5 [Środkowy - Uraza]  
 [Koniec Ataku] Jeżeli celujący sojusznik ginie, zyskuje 10 [Środkowy - Uraza]  
 Moneta 1: [Moneta Niezniszczalna]  
@@ -2426,11 +2426,11 @@ Przy HP poniżej 80% na koniec Umiejętności stosuje „Czas Rozpakować!” ja
 
 *od ulepszenia 1*
 
-Jeżeli Dom Pajęczyn: Uczeń Środkowego Ishmael jest na polu bitwy wraz z tą jednostką, uruchamia poniższe efekty:  
+Jeżeli Dom Pająków: Uczeń ze Środkowego Palca Ishmael jest na polu bitwy wraz z tą jednostką, uruchamia poniższe efekty:  
 - Przy wygranej w starciu zyskuje 1 [Dobrze się Przyjrzyj, Córeczko!] (1 raz na turę; jeżeli była to pierwsza użyta Umiejętność w tej turze, zyskuje dodatkowo 1)  
 - Przy trafieniu Umiejętnością zyskuje 1 [Dobrze się Przyjrzyj, Córeczko!] (1 raz na turę; nie zyskuje przy użyciu popękanych monet)  
   
-【Efekt działa wyłącznie na Dom Pajęczyn: Uczeń Środkowego Ishmael】  
+【Efekt działa wyłącznie na Dom Pająków: Uczeń ze Środkowego Palca Ishmael】  
 - Przy wygranej starcia przez Ishmael zyskuje on 1 [Dostałam Pochwałę!] (1 raz na turę; jeżeli była to pierwsza Umiejętność Ishmael w tej turze, zyskuje dodatkowo 1)  
 - Przy trafieniu Umiejętnością Ishmael zyskuje 1 [Dostałam Pochwałę!] (1 raz na turę; nie zyskuje przy użyciu popękanych monet; jeżeli Umiejętność 3 była użyta jako Kontra, zyskuje dodatkowo 1)
 
@@ -2438,7 +2438,7 @@ Jeżeli Dom Pajęczyn: Uczeń Środkowego Ishmael jest na polu bitwy wraz z tą 
 
 *od ulepszenia 1*
 
-Jeżeli ginie na początku sceny albo podczas spotkania, Miecz Domu Pajęczyn Ryōshū zyskuje poniższe efekty:  
+Jeżeli ginie na początku sceny albo podczas spotkania, Miecz Domu Pająków Ryōshū zyskuje poniższe efekty:  
 - Zyskuje 1 [Splot]  
 - Otrzymuje -20% obrażeń  
 - Przy trafieniu zyskuje 1 [Wzrost Poziomu Ataku] (2 razy na turę)
@@ -2462,11 +2462,11 @@ Przy HP poniżej 80% na koniec Umiejętności stosuje „Czas Rozpakować!” ja
 
 *od ulepszenia 2*
 
-Jeżeli Dom Pajęczyn: Uczeń Środkowego Ishmael jest na polu bitwy wraz z tą jednostką, uruchamia poniższe efekty:  
+Jeżeli Dom Pająków: Uczeń ze Środkowego Palca Ishmael jest na polu bitwy wraz z tą jednostką, uruchamia poniższe efekty:  
 - Przy wygranej w starciu zyskuje 1 [Dobrze się Przyjrzyj, Córeczko!] (1 raz na turę; jeżeli była to pierwsza użyta Umiejętność w tej turze, zyskuje dodatkowo 1)  
 - Przy trafieniu Umiejętnością zyskuje 1 [Dobrze się Przyjrzyj, Córeczko!] (1 raz na turę; nie zyskuje przy użyciu popękanych monet)  
   
-【Efekt działa wyłącznie na Dom Pajęczyn: Uczeń Środkowego Ishmael】  
+【Efekt działa wyłącznie na Dom Pająków: Uczeń ze Środkowego Palca Ishmael】  
 - Przy wygranej starcia przez Ishmael zyskuje on 1 [Dostałam Pochwałę!] (1 raz na turę; jeżeli była to pierwsza Umiejętność Ishmael w tej turze, zyskuje dodatkowo 1)  
 - Przy trafieniu Umiejętnością Ishmael zyskuje 1 [Dostałam Pochwałę!] (1 raz na turę; nie zyskuje przy użyciu popękanych monet; jeżeli Umiejętność 3 była użyta jako Kontra, zyskuje dodatkowo 1)
 
@@ -2474,35 +2474,35 @@ Jeżeli Dom Pajęczyn: Uczeń Środkowego Ishmael jest na polu bitwy wraz z tą 
 
 *od ulepszenia 2*
 
-Jeżeli ginie na początku sceny albo podczas spotkania, Miecz Domu Pajęczyn Ryōshū zyskuje poniższe efekty:  
+Jeżeli ginie na początku sceny albo podczas spotkania, Miecz Domu Pająków Ryōshū zyskuje poniższe efekty:  
 - Zyskuje 1 [Splot]  
 - Otrzymuje -20% obrażeń  
 - Przy trafieniu zyskuje 1 [Wzrost Poziomu Ataku] (2 razy na turę)
 
-#### Pasywka bojowa: Księga Zemsty - Specjalny Paragraf Domu Pajęczyn
+#### Pasywka bojowa: Księga Zemsty - Specjalny Paragraf Domu Pająków
 
 *od ulepszenia 2; posiadane 3× Zazdrość*
 
 Na koniec tury:  
 - Nakłada [Cel Odwetu] na jednostkę, która zadała najwięcej obrażeń Umiejętnościami sojusznikowi  
-- Nakłada [Rejestr Odwetu [Dom Pajęczyn]] na jednostkę, która zadała najwięcej obrażeń Umiejętnościami tej jednostce  
+- Nakłada [Rejestr Odwetu [Dom Pająków]] na jednostkę, która zadała najwięcej obrażeń Umiejętnościami tej jednostce  
   
 Na początku walki zyskuje 1 [Środkowy - Uraza] za każde 1 Rezonansu Zazdrości (maks. 7)  
   
 Podczas fazy walki, po spełnieniu poniższych warunków, zyskuje 2 [Środkowy - Uraza]  
 - Gdy zostanie trafiona Umiejętnością innej jednostki (2 razy na turę)  
-- Gdy Dom Pajęczyn: Uczeń Środkowego Ishmael zostanie trafiony Umiejętnością innej jednostki (1 raz na turę)  
+- Gdy Dom Pająków: Uczeń ze Środkowego Palca Ishmael zostanie trafiony Umiejętnością innej jednostki (1 raz na turę)  
   
-Podczas fazy walki, po spełnieniu poniższych warunków, zyskuje 1 [Środkowy - Uraza] (ta jednostka i trafienia Domu Pajęczyn: Uczeń Środkowego Ishmael nie liczą się do żadnego z poniższych warunków)  
+Podczas fazy walki, po spełnieniu poniższych warunków, zyskuje 1 [Środkowy - Uraza] (ta jednostka i trafienia Domu Pająków: Uczeń ze Środkowego Palca Ishmael nie liczą się do żadnego z poniższych warunków)  
 - Gdy sojusznik Środkowego zostanie trafiony Umiejętnością innej jednostki (1 raz na turę na Tożsamość)  
-- Gdy sojusznik Domu Pajęczyn zostanie trafiony Umiejętnością innej jednostki (1 raz na turę na Tożsamość)  
+- Gdy sojusznik Domu Pająków zostanie trafiony Umiejętnością innej jednostki (1 raz na turę na Tożsamość)  
   
 Zyskując [Środkowy - Uraza], jeżeli cel ma [Cel Odwetu], zyskuje dodatkowo 1 stos  
   
-Zyskuje 1 [Środkowy - Tatuaż Zemsty [Wielka Siostra]] za każde zużycie 5 [Środkowy - Uraza]  
+Zyskuje 1 [Środkowy - Tatuaż urazy [Wielka Siostra]] za każde zużycie 5 [Środkowy - Uraza]  
   
-【Efekt działa wyłącznie na Dom Pajęczyn: Uczeń Środkowego Ishmael】  
-Gdy Dom Pajęczyn: Środkowa Niania-Ojciec Outis zostanie trafiona Umiejętnością innej jednostki, Ishmael zyskuje 2 [Środkowy - Uraza] (1 raz na turę)
+【Efekt działa wyłącznie na Dom Pająków: Uczeń ze Środkowego Palca Ishmael】  
+Gdy Dom Pająków: Piastun ze Środkowego Palca Outis zostanie trafiona Umiejętnością innej jednostki, Ishmael zyskuje 2 [Środkowy - Uraza] (1 raz na turę)
 
 #### Pasywka bojowa: Zapach Krwi i Ognia
 
@@ -2542,11 +2542,11 @@ Na początku tury, przy 15 [Środkowy - Uraza], zamienia jedną podstawową Umie
 
 *od ulepszenia 3*
 
-Jeżeli Dom Pajęczyn: Uczeń Środkowego Ishmael jest na polu bitwy wraz z tą jednostką, uruchamia poniższe efekty:  
+Jeżeli Dom Pająków: Uczeń ze Środkowego Palca Ishmael jest na polu bitwy wraz z tą jednostką, uruchamia poniższe efekty:  
 - Przy wygranej w starciu zyskuje 1 [Dobrze się Przyjrzyj, Córeczko!] (1 raz na turę; jeżeli była to pierwsza użyta Umiejętność w tej turze, zyskuje dodatkowo 1)  
 - Przy trafieniu Umiejętnością zyskuje 1 [Dobrze się Przyjrzyj, Córeczko!] (1 raz na turę; nie zyskuje przy użyciu popękanych monet)  
   
-【Efekt działa wyłącznie na Dom Pajęczyn: Uczeń Środkowego Ishmael】  
+【Efekt działa wyłącznie na Dom Pająków: Uczeń ze Środkowego Palca Ishmael】  
 - Przy wygranej starcia przez Ishmael zyskuje on 1 [Dostałam Pochwałę!] (1 raz na turę; jeżeli była to pierwsza Umiejętność Ishmael w tej turze, zyskuje dodatkowo 1)  
 - Przy trafieniu Umiejętnością Ishmael zyskuje 1 [Dostałam Pochwałę!] (1 raz na turę; nie zyskuje przy użyciu popękanych monet; jeżeli Umiejętność 3 była użyta jako Kontra, zyskuje dodatkowo 1)
 
@@ -2554,7 +2554,7 @@ Jeżeli Dom Pajęczyn: Uczeń Środkowego Ishmael jest na polu bitwy wraz z tą 
 
 *od ulepszenia 3*
 
-Jeżeli ginie na początku sceny albo podczas spotkania, Miecz Domu Pajęczyn Ryōshū zyskuje poniższe efekty:  
+Jeżeli ginie na początku sceny albo podczas spotkania, Miecz Domu Pająków Ryōshū zyskuje poniższe efekty:  
 - Zyskuje 1 [Splot]  
 - Otrzymuje -20% obrażeń  
 - Przy trafieniu zyskuje 1 [Wzrost Poziomu Ataku] (2 razy na turę)
@@ -2564,35 +2564,35 @@ Jeżeli ginie na początku sceny albo podczas spotkania, Miecz Domu Pajęczyn Ry
 *od ulepszenia 3*
 
 W stanie [Lævateinn], gdy sojusznik z HP poniżej 20% przegrywa starcie z wrogiem, stosuje „Dobra Dziewczynka. Twoja Ofiara dla Rodziny Nie Zostanie Zapomniana.” celującego w tego wroga jako główny cel i tego sojusznika jako cel dodatkowy (1 raz na spotkanie)  
-- Dom Pajęczyn: Uczeń Środkowego Ishmael zamiast tego traktuje warunek HP jako 30%  
+- Dom Pająków: Uczeń ze Środkowego Palca Ishmael zamiast tego traktuje warunek HP jako 30%  
   
 Jeżeli ta Umiejętność pokonuje sojusznika Środkowego, zyskuje 1 [Wzrost Obrażeń Zazdrości] w następnej turze  
-- Jeżeli pokonuje Dom Pajęczyn: Uczeń Środkowego Ishmael, zamiast tego zyskuje [Zemsta Rodziny] w następnej turze
+- Jeżeli pokonuje Dom Pająków: Uczeń ze Środkowego Palca Ishmael, zamiast tego zyskuje [Zemsta Rodziny] w następnej turze
 
-#### Pasywka bojowa: Księga Zemsty - Specjalny Paragraf Domu Pajęczyn
+#### Pasywka bojowa: Księga Zemsty - Specjalny Paragraf Domu Pająków
 
 *od ulepszenia 3; posiadane 3× Zazdrość*
 
 Na koniec tury:  
 - Nakłada [Cel Odwetu] na jednostkę, która zadała najwięcej obrażeń Umiejętnościami sojusznikowi  
-- Nakłada [Rejestr Odwetu [Dom Pajęczyn]] na jednostkę, która zadała najwięcej obrażeń Umiejętnościami tej jednostce  
+- Nakłada [Rejestr Odwetu [Dom Pająków]] na jednostkę, która zadała najwięcej obrażeń Umiejętnościami tej jednostce  
   
 Na początku walki zyskuje 1 [Środkowy - Uraza] za każde 1 Rezonansu Zazdrości (maks. 7)  
   
 Podczas fazy walki, po spełnieniu poniższych warunków, zyskuje 2 [Środkowy - Uraza]  
 - Gdy zostanie trafiona Umiejętnością innej jednostki (2 razy na turę)  
-- Gdy Dom Pajęczyn: Uczeń Środkowego Ishmael zostanie trafiony Umiejętnością innej jednostki (1 raz na turę)  
+- Gdy Dom Pająków: Uczeń ze Środkowego Palca Ishmael zostanie trafiony Umiejętnością innej jednostki (1 raz na turę)  
   
-Podczas fazy walki, po spełnieniu poniższych warunków, zyskuje 1 [Środkowy - Uraza] (ta jednostka i trafienia Domu Pajęczyn: Uczeń Środkowego Ishmael nie liczą się do żadnego z poniższych warunków)  
+Podczas fazy walki, po spełnieniu poniższych warunków, zyskuje 1 [Środkowy - Uraza] (ta jednostka i trafienia Domu Pająków: Uczeń ze Środkowego Palca Ishmael nie liczą się do żadnego z poniższych warunków)  
 - Gdy sojusznik Środkowego zostanie trafiony Umiejętnością innej jednostki (1 raz na turę na Tożsamość)  
-- Gdy sojusznik Domu Pajęczyn zostanie trafiony Umiejętnością innej jednostki (1 raz na turę na Tożsamość)  
+- Gdy sojusznik Domu Pająków zostanie trafiony Umiejętnością innej jednostki (1 raz na turę na Tożsamość)  
   
 Zyskując [Środkowy - Uraza], jeżeli cel ma [Cel Odwetu], zyskuje dodatkowo 1 stos  
   
-Zyskuje 1 [Środkowy - Tatuaż Zemsty [Wielka Siostra]] za każde zużycie 5 [Środkowy - Uraza]  
+Zyskuje 1 [Środkowy - Tatuaż urazy [Wielka Siostra]] za każde zużycie 5 [Środkowy - Uraza]  
   
-【Efekt działa wyłącznie na Dom Pajęczyn: Uczeń Środkowego Ishmael】  
-Gdy Dom Pajęczyn: Środkowa Niania-Ojciec Outis zostanie trafiona Umiejętnością innej jednostki, Ishmael zyskuje 2 [Środkowy - Uraza] (1 raz na turę)
+【Efekt działa wyłącznie na Dom Pająków: Uczeń ze Środkowego Palca Ishmael】  
+Gdy Dom Pająków: Piastun ze Środkowego Palca Outis zostanie trafiona Umiejętnością innej jednostki, Ishmael zyskuje 2 [Środkowy - Uraza] (1 raz na turę)
 
 #### Pasywka wsparcia: Kto Ruszył Rodzinę?
 

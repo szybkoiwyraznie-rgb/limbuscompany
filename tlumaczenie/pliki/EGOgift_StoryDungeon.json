@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=1001].simpleDesc[abilityID=1001].simpleDesc": {
-      "pl": "— opis skrócony] Poziom Obrony +5",
+      "pl": "Poziom Obrony +5",
       "kr_sha256": "42efc8f71d3d24daad0dbff7628df9e3cd3c294c029f64a207c942804827bd10",
       "en_sha256": "34034e60b23be1b992aded843297411ff424d96077499dcede4570e384827a1f",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=1003].simpleDesc[abilityID=1003].simpleDesc": {
-      "pl": "— opis skrócony] Sojusznicy z HP poniżej 50% odzyskują 5 HP",
+      "pl": "Sojusznicy z HP poniżej 50% odzyskują 5 HP",
       "kr_sha256": "d2d2acfc4c69bf947735c9e541885983a3a0ad3ebe9714c1028706e4c8e0130b",
       "en_sha256": "a1019a9bc6858d8369fa7df00dd39e4b5d6239a91a50bdb1e24598d91c5389c2",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=1005].simpleDesc[abilityID=1005].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 2 Spętania",
+      "pl": "Nakłada 2 Spętania",
       "kr_sha256": "3796133149c70e50ae8789c0a1e80159f2f9f9e660df14f3b50922dcdcb65aa2",
       "en_sha256": "c33bc4f6fb9ee5818bac0bbe68f9e66bf8dbda0e6b5db61e09469577c66196da",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=1006].simpleDesc[abilityID=1006].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 1 Podpalenie",
+      "pl": "Nakłada 1 Podpalenie",
       "kr_sha256": "2727e873cc996f6cdb05564d26e0e96520916a6f8bbd0b3130c28844eb9c4e5f",
       "en_sha256": "52b1283518d4c70785af0667326fff1b7867804c9b63e39fd2cedc6bf19f405d",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=1011].simpleDesc[abilityID=1011].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje +10% obrażeń",
+      "pl": "Zadaje +10% obrażeń",
       "kr_sha256": "faf5b0bc5ee77ce387f2b5419afeb4c3899454ac914182dde518806d4feb4910",
       "en_sha256": "d3f4887274c39f2165ceeab1e5333f54d1cf50d9ce5fd06ada45c8d10a25d7f7",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=1013].abnormalityName": {
-      "pl": "— nazwa Anomalii] Cyborg",
+      "pl": "Cyborg",
       "kr_sha256": "eaa2dd8d027bfaea69b800679cff57b14af30c84ea03c110a98820ed211807b4",
       "en_sha256": "b98c9f3a387273e945501726f15b464faa86213f0e899d246d62eafb25544ed2",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=1014].simpleDesc[abilityID=1014].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 2 Ochrony",
+      "pl": "Zyskuje 2 Ochrony",
       "kr_sha256": "f61021a34679ba18b0cbc7a4e15bc4bfad0348ad69eced39b29df5949683cf35",
       "en_sha256": "1dbfeb5e5e6b7027de56b2ade966c49fd6d2b65c0df2235c14765731aebc992a",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=1015].simpleDesc[abilityID=1015].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 1 Ochrony",
+      "pl": "Zyskuje 1 Ochrony",
       "kr_sha256": "d0f54b749e87075742caf4a9897a06de4365c0fd393810b1ebc305ecfdf69d4a",
       "en_sha256": "cdd2e970490ea79dd28f802b3bc22839e7e73bd958ffe9a2bfea4b9e3ab4247a",
       "origin": "ai"
@@ -217,13 +217,13 @@
       "origin": "ai"
     },
     "dataList[id=1016].simpleDesc[abilityID=10161].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 3 Zabiegów",
+      "pl": "Zyskuje 3 Zabiegów",
       "kr_sha256": "a2c64910f0f7efd8328e8dd5e1d4a5b6b25d3d7b6bf7c7f1360ec917dfc73951",
       "en_sha256": "f6628f5979a4529cbc9b09295ae67cf39ebd74e94382a338bb6ee88b3aac9fca",
       "origin": "ai"
     },
     "dataList[id=1016].simpleDesc[abilityID=1016].simpleDesc": {
-      "pl": "— opis skrócony] Odzyskuje pełne HP",
+      "pl": "Odzyskuje pełne HP",
       "kr_sha256": "39e0ee3769f7a3eb6ab3858151edc68077d6af05dec98f562d36d22679fd3348",
       "en_sha256": "545ea7353411219cd50a0cf11dd797fbc0593e30bc1b010f521e6f4363851f49",
       "origin": "ai"
@@ -241,13 +241,13 @@
       "origin": "ai"
     },
     "dataList[id=1018].simpleDesc[abilityID=10181].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 1 Wrażliwości",
+      "pl": "Nakłada 1 Wrażliwości",
       "kr_sha256": "98496d0f89ecafbd00491029c4539727e36b634bb27a7cf9ec8bdca4980bbdde",
       "en_sha256": "a1c00a898acc16074f6f148515484e37ab6dc3058d0e7d5f3e72e7313c4a0c52",
       "origin": "ai"
     },
     "dataList[id=1018].simpleDesc[abilityID=1018].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 1 Spętania",
+      "pl": "Nakłada 1 Spętania",
       "kr_sha256": "a0e20bfeb45b8e2a358a2b59c07f771192dca935265e0dd251e3c38b01c8f7b1",
       "en_sha256": "d5aaa46bbbd496d332ddd94cc79f905b0a9d66e6eb247dcd30d2bc8da3b21943",
       "origin": "ai"
@@ -337,7 +337,7 @@
       "origin": "ai"
     },
     "dataList[id=1032].simpleDesc[abilityID=1032].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 3 Pośpiechu",
+      "pl": "Zyskuje 3 Pośpiechu",
       "kr_sha256": "96e62de9eed821ff52e3fbda72d9ae879a0abfdad2d1a57d91d11f63471d1812",
       "en_sha256": "db8611d7e0593e520ae6c233aa945161bd2e5615193024553c5f6bed5b2bd6fe",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=1033].simpleDesc[abilityID=1033].simpleDesc": {
-      "pl": "— opis skrócony] Używa w wydarzeniach",
+      "pl": "Używa w wydarzeniach",
       "kr_sha256": "8931719c0aaffbf948264c20cd4c09d4cef5d03df7b8ee36395fd246e4bfe6a6",
       "en_sha256": "292be20fa5a2e23f59aaf1bd1a439aacd610f83c09768e6db9ee98cda7862a05",
       "origin": "ai"
@@ -373,13 +373,13 @@
       "origin": "ai"
     },
     "dataList[id=1034].simpleDesc[abilityID=10341].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 2 Spętania i 2 Wzrostu Mocy Ataku",
+      "pl": "Zyskuje 2 Spętania i 2 Wzrostu Mocy Ataku",
       "kr_sha256": "80117c24648cd71e5369fd9ca9b23f2d8a560e3d0aae3edd0816aebca441da62",
       "en_sha256": "79c4c30c7b8fe36b71782863e814377a00e7d439f08588fdf4d5cb1ce0ef5abd",
       "origin": "ai"
     },
     "dataList[id=1034].simpleDesc[abilityID=1034].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 2 Pośpiechu i 2 Wzrostu Mocy Obrony",
+      "pl": "Zyskuje 2 Pośpiechu i 2 Wzrostu Mocy Obrony",
       "kr_sha256": "3c87ef2980e5dfb2d789f09b6be7be16bc2f5e1885437d8ba2173ee052f21a85",
       "en_sha256": "44bf38c29bb652172f4dcb18e0603d5e1ddbc5607728369eea81d5918ff81424",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=1037].simpleDesc[abilityID=1037].simpleDesc": {
-      "pl": "— opis skrócony] Używa w wydarzeniach",
+      "pl": "Używa w wydarzeniach",
       "kr_sha256": "8931719c0aaffbf948264c20cd4c09d4cef5d03df7b8ee36395fd246e4bfe6a6",
       "en_sha256": "292be20fa5a2e23f59aaf1bd1a439aacd610f83c09768e6db9ee98cda7862a05",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=1038].simpleDesc[abilityID=1038].simpleDesc": {
-      "pl": "— opis skrócony] Moc Umiejętności Grzechu Gniewu +2",
+      "pl": "Moc Umiejętności Grzechu Gniewu +2",
       "kr_sha256": "b984eb3a460cce68d93612433c2e940adbf2537a881b874f9d1c6fa49acb0195",
       "en_sha256": "78057d13003df9e87c163ebeb8f76d799a0cd8ade9ab5c7f0aeb5b852bbaa7d7",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=1039].simpleDesc[abilityID=1039].simpleDesc": {
-      "pl": "— opis skrócony] Moc Umiejętności Grzechu Przygnębienia +2",
+      "pl": "Moc Umiejętności Grzechu Przygnębienia +2",
       "kr_sha256": "5011af5c63930c466393274b4314327df1c609c29aeccfe734a4487a3f067600",
       "en_sha256": "eaa898c4a2ad4d145afe55e603803f58c712aa3895be98abda3d3733902fdf4a",
       "origin": "ai"
@@ -451,7 +451,7 @@
       "origin": "ai"
     },
     "dataList[id=1040].simpleDesc[abilityID=1040].simpleDesc": {
-      "pl": "— opis skrócony] Odzyskuje 5-15 HP",
+      "pl": "Odzyskuje 5-15 HP",
       "kr_sha256": "f1a026bebdb5640582f21d946472cf061b05184585af604c8615c0fd670f6f69",
       "en_sha256": "582f17b68bb87ed586a938be1e0cc302ede9f960da25e0080f991fd95b298464",
       "origin": "ai"
@@ -487,7 +487,7 @@
       "origin": "ai"
     },
     "dataList[id=1042].simpleDesc[abilityID=1042].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje +10% obrażeń",
+      "pl": "Zadaje +10% obrażeń",
       "kr_sha256": "faf5b0bc5ee77ce387f2b5419afeb4c3899454ac914182dde518806d4feb4910",
       "en_sha256": "d3f4887274c39f2165ceeab1e5333f54d1cf50d9ce5fd06ada45c8d10a25d7f7",
       "origin": "ai"
@@ -505,7 +505,7 @@
       "origin": "ai"
     },
     "dataList[id=1043].simpleDesc[abilityID=1043].simpleDesc": {
-      "pl": "— opis skrócony] Moc Umiejętności Grzechu Żądzy +2",
+      "pl": "Moc Umiejętności Grzechu Żądzy +2",
       "kr_sha256": "2a73bd87d796f66cb65de0055f33c65ca935ff5b31c5fa09ff23157a06806c6e",
       "en_sha256": "4e35789d0556f2d69710a5ba18f057f38a6c96ffc74cf7f562145defeaeded8d",
       "origin": "ai"
@@ -523,7 +523,7 @@
       "origin": "ai"
     },
     "dataList[id=1044].simpleDesc[abilityID=1044].simpleDesc": {
-      "pl": "— opis skrócony] Otrzymywane obrażenia -20%",
+      "pl": "Otrzymywane obrażenia -20%",
       "kr_sha256": "50698ef95218510cae02e3a27efa9f03a22df6b35c463471e2ac9bb41ff2a2be",
       "en_sha256": "5810a1e3817eee13d11c533c81d8bd874d7bbf0ae89b5918983a93082808f6ff",
       "origin": "ai"
@@ -541,7 +541,7 @@
       "origin": "ai"
     },
     "dataList[id=1046].simpleDesc[abilityID=1046].simpleDesc": {
-      "pl": "— opis skrócony] Odzyskuje 50% Maks. HP",
+      "pl": "Odzyskuje 50% Maks. HP",
       "kr_sha256": "ba00a6b6b08e4beb7dd4d32d0361c691c506217aea7bd658ecbf2363d4980f8b",
       "en_sha256": "58796c13d7aa52dfb539e2ac2bb19892a5e4b91de350bf11a811122838a46847",
       "origin": "ai"
@@ -559,7 +559,7 @@
       "origin": "ai"
     },
     "dataList[id=1048].simpleDesc[abilityID=1048].simpleDesc": {
-      "pl": "— opis skrócony] Moc Umiejętności obronnych +1",
+      "pl": "Moc Umiejętności obronnych +1",
       "kr_sha256": "d4b6aa18f22d086f9aee8953e9ff568a003416cb170c8b9c473397812d0bbe9b",
       "en_sha256": "2ca2256e2ec9848d927faaa1f202d1767dfc43c7b3877642bf37c6c9e57279e9",
       "origin": "ai"
@@ -577,7 +577,7 @@
       "origin": "ai"
     },
     "dataList[id=1049].simpleDesc[abilityID=1049].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 1 dodatkowy Wstrząs",
+      "pl": "Nakłada 1 dodatkowy Wstrząs",
       "kr_sha256": "01d5dc5d4fc19dd91e2352dce70a73ad85f5914f2b329a6a298a848498da1865",
       "en_sha256": "2d6d142cb70ed9ed59eb9be4d817b10fda9524ef1e196a3299857ee18b77df8c",
       "origin": "ai"
@@ -595,7 +595,7 @@
       "origin": "ai"
     },
     "dataList[id=1050].simpleDesc[abilityID=1050].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 1 dodatkowe Krwawienie",
+      "pl": "Nakłada 1 dodatkowe Krwawienie",
       "kr_sha256": "2db6bf5c6b61575c5f51828d1e8ea6eecfcd7a2544949156249463c3ffc06641",
       "en_sha256": "66cf1ee514987683afb615dd217d9b8f1d5cdd9ad6b24ffcba5758445485e618",
       "origin": "ai"
@@ -613,13 +613,13 @@
       "origin": "ai"
     },
     "dataList[id=1051].simpleDesc[abilityID=10511].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętności Pychy zadają +5% obrażeń",
+      "pl": "Umiejętności Pychy zadają +5% obrażeń",
       "kr_sha256": "de34ea9721ecbd7792c98081dac7cbe997ecabe8523b64dd2805ed01c223750f",
       "en_sha256": "d36af8a8de668d49ab6571c943c6d7e81951b049cf0b0d8e54df4d6923cbe307",
       "origin": "ai"
     },
     "dataList[id=1051].simpleDesc[abilityID=1051].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętności Pychy kosztują 5 Poczytalności",
+      "pl": "Umiejętności Pychy kosztują 5 Poczytalności",
       "kr_sha256": "e2f95164ebb244c9f0d0772cde96d37c02fd59189a11e775263e9d07ed5a5e1b",
       "en_sha256": "045d196c957009eef79fd41b67226340d3675ee6cda1d0c98ae94a2e781cb911",
       "origin": "ai"

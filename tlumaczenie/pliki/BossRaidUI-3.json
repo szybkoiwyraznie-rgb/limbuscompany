@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=boss_raid_reward_ui_desc_10003].content": {
-      "pl": "Ukończ Walkę Projekcyjną][ąnjyckejorP ęklaW — Pamięć doświadczeń, by zdobyć <color=#f8c200>[Rozwiniętą Kliszę]</color>.\n\nWymieniaj <color=#f8c200>[Rozwinięte Klisze]</color> na nagrody.",
+      "pl": "Ukończ Bój odbić][ćibdo jóB — Pamięć doświadczeń, by zdobyć <color=#f8c200>[Rozwiniętą Kliszę]</color>.\n\nWymieniaj <color=#f8c200>[Rozwinięte Klisze]</color> na nagrody.",
       "kr_sha256": "c92d3122e1b6540ffc69a27d1a5b44e729f9d59c98668e6fb81e382d034a8b0b",
       "en_sha256": "6a46150ef058c089129668f12552b743c63fd69a745b4bbc1e8f25c44e19ae0f",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=boss_raid_rule_popup_desc_10003].content": {
-      "pl": "- „Walka Projekcyjna][anjyckejorP aklaW” to <color=#ff0000>wyzwanie o wysokim poziomie trudności</color>.\nZalecamy przystąpienie do walki dopiero po <color=#ff0000>odpowiednim rozwinięciu Tożsamości i E.G.O</color> zgodnie z zalecanymi parametrami.\n(※ Nie można korzystać z Tożsamości Wsparcia.)\n\n- Każda walka z bossem posiada unikalne efekty.\nEfekty Odbicia działają na wszystkich poziomach trudności, natomiast <color=#f8c200>Próby wyłącznie na poziomie Trudnym</color>.\n\n- W walce można użyć kolejno maksymalnie <color=#f8c200>3 składów drużyny</color>.\nTożsamości użyte we wcześniejszym składzie nie mogą jednak zostać wybrane ponownie w kolejnych składach.\n\n- Każdy skład drużyny może walczyć przez maksymalnie <color=#f8c200>12 tur</color>.\nPo przekroczeniu 12 tur lub ręcznym zakończeniu walki dla bieżącego składu\nzapisane zostaną <color=#f8c200>faza bossa, schemat ataków, wybrane efekty, PŻ, SP oraz zasoby E.G.O</color>,\nco pozwoli kontynuować starcie kolejnym składem.\n\n- Począwszy od drugiego składu, przy wejściu do walki proporcjonalnie do łącznej liczby tur\n<color=#f8c200>wzrasta początkowe SP</color> sojuszników (※ +5 za turę).\n\nW przypadku Tożsamości z Monetami Ujemnymi początkowe SP przyjmuje wartości ujemne (※ -5 za turę, min. -25).",
+      "pl": "- „Bój odbić][ćibdo jóB” to <color=#ff0000>wyzwanie o wysokim poziomie trudności</color>.\nZalecamy przystąpienie do walki dopiero po <color=#ff0000>odpowiednim rozwinięciu Tożsamości i E.G.O</color> zgodnie z zalecanymi parametrami.\n(※ Nie można korzystać z Tożsamości Wsparcia.)\n\n- Każda walka z bossem posiada unikalne efekty.\nEfekty Odbicia działają na wszystkich poziomach trudności, natomiast <color=#f8c200>Próby wyłącznie na poziomie Trudnym</color>.\n\n- W walce można użyć kolejno maksymalnie <color=#f8c200>3 składów drużyny</color>.\nTożsamości użyte we wcześniejszym składzie nie mogą jednak zostać wybrane ponownie w kolejnych składach.\n\n- Każdy skład drużyny może walczyć przez maksymalnie <color=#f8c200>12 tur</color>.\nPo przekroczeniu 12 tur lub ręcznym zakończeniu walki dla bieżącego składu\nzapisane zostaną <color=#f8c200>faza bossa, schemat ataków, wybrane efekty, PŻ, SP oraz zasoby E.G.O</color>,\nco pozwoli kontynuować starcie kolejnym składem.\n\n- Począwszy od drugiego składu, przy wejściu do walki proporcjonalnie do łącznej liczby tur\n<color=#f8c200>wzrasta początkowe SP</color> sojuszników (※ +5 za turę).\n\nW przypadku Tożsamości z Monetami Ujemnymi początkowe SP przyjmuje wartości ujemne (※ -5 za turę, min. -25).",
       "kr_sha256": "5fbe5a082237e73fecda75c05ec13bf395e2f768d8c84baf52379392776f035a",
       "en_sha256": "f8f5fd6629239cf2ac7b10200116952b54e066aa539767a9586120082cb607b8",
       "origin": "ai"

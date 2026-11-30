@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=90083].name": {
-      "pl": "Whale of the Porous Hand Mermaid",
+      "pl": "Syrena Wieloryb Porowatej Dłoni",
       "kr_sha256": "ffbe883739b26772d3bbf9305ec5a0bf76317684ed546765a5437080f252545c",
       "en_sha256": "72075f099fa55c8498c463488fc22832b4230736c747ca19112b3a20cd287ca8",
       "origin": "ai"
@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=90084].name": {
-      "pl": "Moustachioed Twinhooks Pirate",
+      "pl": "Wąsaty Pirat Dwóch Haków",
       "kr_sha256": "5a57f4c9d2e346248a87a5befc4e60241522e4eebd82372a1b87613b2d55753f",
       "en_sha256": "f2e8f15a0789a8edc09fc5a22cf4e6af50059966c524939cfe27ec14228f21e6",
       "origin": "ai"
@@ -391,7 +391,7 @@
       "origin": "ai"
     },
     "dataList[id=90085].name": {
-      "pl": "Bandana-wearing Twinhooks Pirate",
+      "pl": "Pirat Dwóch Haków w Bandanie",
       "kr_sha256": "6ce5010582fa6f6fcbbba1054187570c9cded73841b4edc08633ff3e5472fe84",
       "en_sha256": "4dc11c5c47a633975c91da177944416fab06f9aa909bdafbe85170161f173ebf",
       "origin": "ai"
@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=90086].name": {
-      "pl": "Agile Twinhooks Pirate",
+      "pl": "Zwinny Pirat Dwóch Haków",
       "kr_sha256": "a740f5ee74709f84fe7f1b583fb34d0c54f3207fd44aaf55a8c433d751ee829b",
       "en_sha256": "679c2015f643d5cd6d5ab0a075ef5a4ee59df0a983efba933cc327b260c4a586",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=90087].name": {
-      "pl": "Tough Twinhooks Pirate",
+      "pl": "Krzepki Pirat Dwóch Haków",
       "kr_sha256": "39190eca92982321319a6e6bab518f4eb54c5d38317d35d903ff3d6235796b66",
       "en_sha256": "5352aa838cfaa99bcd5c18c4f11e2ab6da2901f921ebf1ad6bd30967c5570703",
       "origin": "ai"
@@ -427,7 +427,7 @@
       "origin": "ai"
     },
     "dataList[id=91011].name": {
-      "pl": "Whale of the Porous Hand Soldier Mermaid",
+      "pl": "Syrena Żołnierz Wieloryb Porowatej Dłoni",
       "kr_sha256": "c13bea25bbbac8a6bf80ff000b9618bbb74e2ec74e95e7ea965ae45eaf4b45ab",
       "en_sha256": "2e5e597dfcee81e32cc0c960d2be207291163e3a0b97adcba0e3940ef4366f5a",
       "origin": "ai"
@@ -439,7 +439,7 @@
       "origin": "ai"
     },
     "dataList[id=91012].name": {
-      "pl": "Twinhook Pirates First Mate Smee",
+      "pl": "Pierwszy Oficer Piratów Dwóch Haków Smee",
       "kr_sha256": "21ff17fe9ddeaab4d75ec893fcbf4abd6c365e7cc8f97456b44d6dbdd16ea6e0",
       "en_sha256": "313df867ae47a27c3fd1bbbec1ed54bc68a2bd63d91d97389a39f316cb949b38",
       "origin": "ai"

@@ -637,7 +637,7 @@
       "origin": "ai"
     },
     "dataList[id=1011301].desc": {
-      "pl": "Jeżeli podczas walki ta jednostka zabiła atakiem sojusznika, zyskuje [FellBulletPersonality] na następną turę (w tym Korozję E.G.O tej jednostki i ataki na sojuszników)\nGdy ta jednostka używa swojego E.G.O „Mroczny Pocisk” i zużywa [BoseProjektil]: w następnej turze zyskuje [BoseProjektil] równe ilości zużytej do końca ostatniej tury",
+      "pl": "Jeżeli podczas walki ta jednostka zabiła atakiem sojusznika, zyskuje [FellBulletPersonality] na następną turę (w tym Korozję E.G.O tej jednostki i ataki na sojuszników)\nGdy ta jednostka używa swojego E.G.O „Złowieszcza Kula” i zużywa [BoseProjektil]: w następnej turze zyskuje [BoseProjektil] równe ilości zużytej do końca ostatniej tury",
       "kr_sha256": "3a87e26190c58ae5b6cc2b896509b01842b42aa3b5b222beb1ba89c090b7da48",
       "en_sha256": "801f4af6cf3917b893618611277f86921ba3147def9b1122ee1d2e503d0c6b7b",
       "origin": "ai"
@@ -787,7 +787,7 @@
       "origin": "ai"
     },
     "dataList[id=1011504].name": {
-      "pl": "Ojciec Wskaziciela",
+      "pl": "Piastun ze Wskaziciela",
       "kr_sha256": "ca18108b68d08d265a4550fc575af7cea97b138ee40d99e662ab4b85d556e4df",
       "en_sha256": "e8e988350b03f03b5bc0ed6db0333a972c2cdce1d3ffe6356877d9dc655264a7",
       "origin": "ai"
@@ -1153,7 +1153,7 @@
       "origin": "ai"
     },
     "dataList[id=1020701].name": {
-      "pl": "Wymuszona Skrucha",
+      "pl": "Wymuszony Żal",
       "kr_sha256": "79505ccda894745c3685922a0e75218bf534d17d3b345201042067d11ee1905a",
       "en_sha256": "ef1f5446bf2954a057f514844f02cd8bbd18ac79dd7290d73d619cb13625c3e3",
       "origin": "ai"
@@ -1165,7 +1165,7 @@
       "origin": "ai"
     },
     "dataList[id=1020711].name": {
-      "pl": "Wymuszona Skrucha",
+      "pl": "Wymuszony Żal",
       "kr_sha256": "79505ccda894745c3685922a0e75218bf534d17d3b345201042067d11ee1905a",
       "en_sha256": "ef1f5446bf2954a057f514844f02cd8bbd18ac79dd7290d73d619cb13625c3e3",
       "origin": "ai"
@@ -1363,7 +1363,7 @@
       "origin": "ai"
     },
     "dataList[id=1021111].desc": {
-      "pl": "Na początku walki, jeżeli brakuje tej jednostce 80%+ HP i [Combustion] jest poniżej 30, zyskuje [Combustion] do 30. (1 raz na spotkanie)\n\nNa koniec tury zyskuje w następnej turze 1 [AttackUp] za każde 6 [Combustion] (maks. 5)\n\nPo śmierci uruchamia następujące efekty:\n- Nakłada 2 [Combustion] na wszystkich wrogów i dzieli własne [Combustion] między nich (maks. 3 na wroga)\n- Zyskuje po 2 zasoby E.G.O dla 2 atrybutów o najmniejszym stanie\n\nJeżeli ta jednostka umarła wskutek efektu Umiejętności „Maks. Dostrojenie Gwiazdy Żarzącego Kwiatu 【Degradacja】”, efekt jest wzmocniony:\n- Nakłada 3 [Combustion] na wszystkich wrogów i dzieli własne [Combustion] między nich (maks. 5 na wroga)\n- Zyskuje po 2 zasoby E.G.O dla 2 atrybutów o najmniejszym stanie\n- Jeżeli ta jednostka miała 30+ [Combustion], nakłada 3 [AttackUp] na 1 Sojusznika wchodzącego z rezerwy",
+      "pl": "Na początku walki, jeżeli brakuje tej jednostce 80%+ HP i [Combustion] jest poniżej 30, zyskuje [Combustion] do 30. (1 raz na spotkanie)\n\nNa koniec tury zyskuje w następnej turze 1 [AttackUp] za każde 6 [Combustion] (maks. 5)\n\nPo śmierci uruchamia następujące efekty:\n- Nakłada 2 [Combustion] na wszystkich wrogów i dzieli własne [Combustion] między nich (maks. 3 na wroga)\n- Zyskuje po 2 zasoby E.G.O dla 2 atrybutów o najmniejszym stanie\n\nJeżeli ta jednostka umarła wskutek efektu Umiejętności „Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Degradacja】”, efekt jest wzmocniony:\n- Nakłada 3 [Combustion] na wszystkich wrogów i dzieli własne [Combustion] między nich (maks. 5 na wroga)\n- Zyskuje po 2 zasoby E.G.O dla 2 atrybutów o najmniejszym stanie\n- Jeżeli ta jednostka miała 30+ [Combustion], nakłada 3 [AttackUp] na 1 Sojusznika wchodzącego z rezerwy",
       "kr_sha256": "dd635a73447548f366d34e3d0213df07ea8f869e9808a072b6be8a016fcc5dae",
       "en_sha256": "0ac65a23af93d3308d037ec7a963e9f1e9ba1e090d5fce663c1589c26f622090",
       "origin": "ai"
@@ -2485,7 +2485,7 @@
       "origin": "ai"
     },
     "dataList[id=1031602].desc": {
-      "pl": "W oknie składu drużyny:\n- Przy wybraniu Fiksera Biura Klin Don Quixote Tożsamość Sinclaira zostaje automatycznie ustawiona jako Fikser Biura Klin Sinclair\n- Przy odłożeniu Fiksera Biura Klin Sinclair automatycznie zostaje ustawiona ostatnio wybrana Tożsamość Sinclaira, która nie jest Fikserem Biura Klin Don Quixote (jeżeli w momencie wejścia do okna składu drużyny wybraną Tożsamością był już Fikser Biura Klin Don Quixote, po odłożeniu tej Tożsamości automatycznie ustawia się LCB Grzesznik Don Quixote)\n\nOd początku tury do rozpoczęcia walki: jeżeli Szybkość tej jednostki jest niższa niż Szybkość sojuszniczej Tożsamości Fiksera Biura Klin Sinclair, jej Szybkość rośnie do ich zrównania (efekt nie działa, gdy którakolwiek z tych Tożsamości ma -45 Poczytalności albo jest pod efektem blokującym Szybkość)",
+      "pl": "W oknie składu drużyny:\n- Przy wybraniu Fiksera Biura Klin Don Quixote Tożsamość Sinclaira zostaje automatycznie ustawiona jako Fikser Biura Klin Sinclair\n- Przy odłożeniu Fiksera Biura Klin Sinclair automatycznie zostaje ustawiona ostatnio wybrana Tożsamość Sinclaira, która nie jest Fikserem Biura Klin Don Quixote (jeżeli w momencie wejścia do okna składu drużyny wybraną Tożsamością był już Fikser Biura Klin Don Quixote, po odłożeniu tej Tożsamości automatycznie ustawia się Grzesznik LCB Don Quixote)\n\nOd początku tury do rozpoczęcia walki: jeżeli Szybkość tej jednostki jest niższa niż Szybkość sojuszniczej Tożsamości Fiksera Biura Klin Sinclair, jej Szybkość rośnie do ich zrównania (efekt nie działa, gdy którakolwiek z tych Tożsamości ma -45 Poczytalności albo jest pod efektem blokującym Szybkość)",
       "kr_sha256": "574d3379650c8073c9e99c70861b97c942f840508eb09ca65912e04fa8ec2aa2",
       "en_sha256": "b67565281aea8a7ceeb5ae4c2089c85e85b3e2f52691ac8f34415dfce130e2b8",
       "origin": "ai"
@@ -2917,7 +2917,7 @@
       "origin": "ai"
     },
     "dataList[id=1041001].summary": {
-      "pl": "Monety zyskujące Czerwone Oko zadają więcej obrażeń; jeżeli cel ma Krwawienie, zyskuje 1 Czerwone Oko\nMonety zyskujące Pokutę zadają więcej obrażeń; przy Poczytalności 20+ zyskuje 1 Pokuty",
+      "pl": "Monety zyskujące Czerwone Oczy zadają więcej obrażeń; jeżeli cel ma Krwawienie, zyskuje 1 Czerwone Oczy\nMonety zyskujące Skruchę zadają więcej obrażeń; przy Poczytalności 20+ zyskuje 1 Skruchy",
       "kr_sha256": "67bc1cb972514882a1ca12ae685a1d476e14df5fab0c2fe67b62290fc7875783",
       "en_sha256": "774a49f0af4c1f28c9935c96daed792f2894201cb2cf8f75fc007c747c411d81",
       "origin": "ai"
@@ -2935,7 +2935,7 @@
       "origin": "ai"
     },
     "dataList[id=1041002].summary": {
-      "pl": "Zyskując Licznik Ładowania, zamiast tego zyskuje Czerwone Oko lub Pokutę",
+      "pl": "Zyskując Licznik Ładowania, zamiast tego zyskuje Czerwone Oczy lub Skruchę",
       "kr_sha256": "167e7d9049e34f95f533fe4931c5884b4ba95e8aa0ea8e108776c891e291b0ea",
       "en_sha256": "6a67ac433c75cbf8f442d976c4568a29c0e314c010192622e611c30900e8ea6d",
       "origin": "ai"
@@ -2953,7 +2953,7 @@
       "origin": "ai"
     },
     "dataList[id=1041011].summary": {
-      "pl": "Monety zyskujące Czerwone Oko zadają więcej obrażeń; jeżeli cel ma Krwawienie, zyskuje 1 Czerwone Oko\nMonety zyskujące Pokutę zadają więcej obrażeń; przy Poczytalności 20+ zyskuje 1 Pokuty\nPrzy trafieniu przez wroga zyskuje 1 Pokuty (maks. 3)",
+      "pl": "Monety zyskujące Czerwone Oczy zadają więcej obrażeń; jeżeli cel ma Krwawienie, zyskuje 1 Czerwone Oczy\nMonety zyskujące Skruchę zadają więcej obrażeń; przy Poczytalności 20+ zyskuje 1 Skruchy\nPrzy trafieniu przez wroga zyskuje 1 Skruchy (maks. 3)",
       "kr_sha256": "33b377ac106a88a70fcd2a1d22fd708ce30a93a9dd7518a33256ee1893854f3e",
       "en_sha256": "33035c0b0b9569d6b332ed74fac5d98fa4ed4414417f61b14b9c446df8d83206",
       "origin": "ai"
@@ -3079,7 +3079,7 @@
       "origin": "ai"
     },
     "dataList[id=1041301].desc": {
-      "pl": "Jeżeli sojusznik ginie od ataku wroga lub jego HP po ataku spada poniżej 25%, na koniec tego ataku Wędrowne Ostrze Hongyuan Ryōshū używa „Cios Wsparcia” jako ataku nieopartego na tym wrogu (1 raz na spotkanie)\n- Władca Hongyuan Hong Lu może dodatkowo uruchomić ten efekt 1 raz ponad limit\n\nGdy „Hej, Odstąp” uruchamia się dzięki pasywce „I. L. T. L. T.”, ta Umiejętność zadaje +30% obrażeń przy trafieniu krytycznym i odzyskuje 2–4 Poczytalności 1 innemu Sojusznikowi z najniższą Poczytalnością (1 raz na turę; wyłączając sojuszników z Poczytalnością -40 lub niższą)",
+      "pl": "Jeżeli sojusznik ginie od ataku wroga lub jego HP po ataku spada poniżej 25%, na koniec tego ataku Wędrowny szermierz z Hongyuan Ryōshū używa „Cios Wsparcia” jako ataku nieopartego na tym wrogu (1 raz na spotkanie)\n- Władca Hongyuan Hong Lu może dodatkowo uruchomić ten efekt 1 raz ponad limit\n\nGdy „Hej, Odstąp” uruchamia się dzięki pasywce „I. L. T. L. T.”, ta Umiejętność zadaje +30% obrażeń przy trafieniu krytycznym i odzyskuje 2–4 Poczytalności 1 innemu Sojusznikowi z najniższą Poczytalnością (1 raz na turę; wyłączając sojuszników z Poczytalnością -40 lub niższą)",
       "kr_sha256": "c30e01a1fe1167437f41b93039ec9732b12a4fd87f3f3273f3e2de5b65458e91",
       "en_sha256": "3e86ed6540c44b29600d81660bd194dda70f9baeca9b70faa3b82f4aec847de6",
       "origin": "ai"
@@ -3217,7 +3217,7 @@
       "origin": "ai"
     },
     "dataList[id=1041502].desc": {
-      "pl": "Przy pierwszym pojawieniu się na polu zyskuje 0 [SojiRyoshuEchoPast] i 0 [SojiRyoshuEntangle]\n\nPrzy pierwszym pojawieniu się na polu, za każde 3 Tożsamości Domu Pajęczyn w składzie (łącznie z tą jednostką), podnosi minimalny i maksymalny stos [SojiRyoshuEchoPast] o 1 (maks. 3)\n\nJeżeli jakakolwiek sojusznicza Tożsamość Domu Pajęczyn jest na polu, przenosi otrzymane obrażenia HP na sojuszniczą Tożsamość Domu Pajęczyn z najniższym obecnym procentem HP\n\nGdy ta jednostka otrzymuje obrażenia redukujące HP do 0, jej HP nie spada poniżej 1 w tej turze (1 raz na spotkanie)\n\nGdy sojusznicza Tożsamość Domu Pajęczyn ginie, stosuje poniższe efekty:\n- Zyskuje 1 [SojiRyoshuEchoPast]\n- Na czas tego spotkania zyskuje dodatkowe efekty zależnie od tego, która Tożsamość Domu Pajęczyn została pokonana\n · Wyroczni Abi Yi Sang Domu Pajęczyn: przy użyciu podstawowej Umiejętności ataku ostatnia moneta zmienia się w [SuperCoin]. Zadaje +10% obrażeń monetami [SuperCoin] podstawowych Umiejętności ataku\n · Pełnomocnik Wskaziciela - Rozkwita E.G.O::Pełnomocnictwo Don Quixote: przy użyciu podstawowej Umiejętności ataku zyskuje 2 [Breath]. Przy trafieniu krytycznym podstawowymi Umiejętnościami ataku nakłada 1 [Sinking]\n · Środkowego Uczeń Ishmael Domu Pajęczyn: Poziom obrony +2. Nakłada o 1 więcej Mocy [Combustion] podstawowymi Umiejętnościami\n · Ringu Abi Hong Lu Domu Pajęczyn: zyskuje [MelodyBodyArt]\n · Ringu Uczeń Faust Domu Pajęczyn: na początku każdej tury zyskuje Tarczę równą 10% HP\n · Wyroczni Mały Palec Uczeń Sinclair Domu Pajęczyn: na początku każdej tury zyskuje +1 Licznika [Breath] i 1 [CriticalDamageUp]\n\nGdy nie ma już Tożsamości do Wejścia z rezerwy lub Powrotu, Ostrze Domu Pajęczyn Ryōshū zyskuje +1 slot Umiejętności za każde 3 pokonane sojusznicze Tożsamości Domu Pajęczyn (maks. 3 razy)\n- Ten efekt nie może zwiększyć slotów Umiejętności ponad maksymalny limit slotów tego spotkania\n- Dla niektórych treści ten efekt może się uruchomić, ignorując ograniczenie zwiększania slotów Umiejętności tych treści\n\nTa Tożsamość liczy się wyłącznie jako „Tożsamość nakładająca [Combustion], [Laceration] i [Breath]”[TabExplain]\n\nPo spełnieniu warunków zmienia muzykę walki na czas tego spotkania (wyłączając niektóre walki)",
+      "pl": "Przy pierwszym pojawieniu się na polu zyskuje 0 [SojiRyoshuEchoPast] i 0 [SojiRyoshuEntangle]\n\nPrzy pierwszym pojawieniu się na polu, za każde 3 Tożsamości Domu Pająków w składzie (łącznie z tą jednostką), podnosi minimalny i maksymalny stos [SojiRyoshuEchoPast] o 1 (maks. 3)\n\nJeżeli jakakolwiek sojusznicza Tożsamość Domu Pająków jest na polu, przenosi otrzymane obrażenia HP na sojuszniczą Tożsamość Domu Pająków z najniższym obecnym procentem HP\n\nGdy ta jednostka otrzymuje obrażenia redukujące HP do 0, jej HP nie spada poniżej 1 w tej turze (1 raz na spotkanie)\n\nGdy sojusznicza Tożsamość Domu Pająków ginie, stosuje poniższe efekty:\n- Zyskuje 1 [SojiRyoshuEchoPast]\n- Na czas tego spotkania zyskuje dodatkowe efekty zależnie od tego, która Tożsamość Domu Pająków została pokonana\n · Wyroczni Abi Yi Sang Domu Pająków: przy użyciu podstawowej Umiejętności ataku ostatnia moneta zmienia się w [SuperCoin]. Zadaje +10% obrażeń monetami [SuperCoin] podstawowych Umiejętności ataku\n · Pełnomocnik Wskaziciela - Rozkwita E.G.O::Pełnomocnictwo Don Quixote: przy użyciu podstawowej Umiejętności ataku zyskuje 2 [Breath]. Przy trafieniu krytycznym podstawowymi Umiejętnościami ataku nakłada 1 [Sinking]\n · Środkowego Uczeń Ishmael Domu Pająków: Poziom obrony +2. Nakłada o 1 więcej Mocy [Combustion] podstawowymi Umiejętnościami\n · Ringu Abi Hong Lu Domu Pająków: zyskuje [MelodyBodyArt]\n · Ringu Uczeń Faust Domu Pająków: na początku każdej tury zyskuje Tarczę równą 10% HP\n · Wyroczni Mały Palec Uczeń Sinclair Domu Pająków: na początku każdej tury zyskuje +1 Licznika [Breath] i 1 [CriticalDamageUp]\n\nGdy nie ma już Tożsamości do Wejścia z rezerwy lub Powrotu, Ostrze Domu Pająków Ryōshū zyskuje +1 slot Umiejętności za każde 3 pokonane sojusznicze Tożsamości Domu Pająków (maks. 3 razy)\n- Ten efekt nie może zwiększyć slotów Umiejętności ponad maksymalny limit slotów tego spotkania\n- Dla niektórych treści ten efekt może się uruchomić, ignorując ograniczenie zwiększania slotów Umiejętności tych treści\n\nTa Tożsamość liczy się wyłącznie jako „Tożsamość nakładająca [Combustion], [Laceration] i [Breath]”[TabExplain]\n\nPo spełnieniu warunków zmienia muzykę walki na czas tego spotkania (wyłączając niektóre walki)",
       "kr_sha256": "70ee4026a7db930d2f26fa9b2966b80ab51e8a20a04e0f251df5dee645370404",
       "en_sha256": "3f09841dac8202779553a6e0ab61d2951b0037c8daf1815f8f9d66fbc9c6f65e",
       "origin": "ai"
@@ -3235,7 +3235,7 @@
       "origin": "ai"
     },
     "dataList[id=1041502].summary": {
-      "pl": "Przenosi otrzymane obrażenia na Tożsamości Domu Pajęczyn",
+      "pl": "Przenosi otrzymane obrażenia na Tożsamości Domu Pająków",
       "kr_sha256": "4c3678b0321f6a0f46d336a8ef16f295ad63163980f5061e8bfb8b55035add8d",
       "en_sha256": "e6df45ce60da226bc2a4ff9f263dc541d308a1d186234cad3de2b1a81ecf4b04",
       "origin": "ai"
@@ -3259,7 +3259,7 @@
       "origin": "ai"
     },
     "dataList[id=1041504].desc": {
-      "pl": "Na początku tury nakłada [SojiRyoshuEchoFuture] na 1 losowego wroga (w walce skupionej: na trzon)\n- Za każde 3 pokonane sojusznicze Tożsamości Domu Pajęczyn nakłada dodatkowo [SojiRyoshuEchoFuture] na 1 losowego wroga (maks. 3)\n- Na początku walki jeżeli wrogowie z [SojiRyoshuEchoFuture] są głównym celem podstawowych Umiejętności ataku tej jednostki, przed użyciem tej Umiejętności używa „Nieuchronnej Egzekucji” jako ataku nieopartego (1 raz na turę)\n- Przy użyciu podstawowej Umiejętności ataku na celu z [SojiRyoshuEchoFuture],\n · wszystkie monety tej Umiejętności zmieniają się w [SuperCoin] i zyskuje Moc Końcową +1\n · zyskuje 1 [SojiRyoshuEchoPast] (1 raz na turę)",
+      "pl": "Na początku tury nakłada [SojiRyoshuEchoFuture] na 1 losowego wroga (w walce skupionej: na trzon)\n- Za każde 3 pokonane sojusznicze Tożsamości Domu Pająków nakłada dodatkowo [SojiRyoshuEchoFuture] na 1 losowego wroga (maks. 3)\n- Na początku walki jeżeli wrogowie z [SojiRyoshuEchoFuture] są głównym celem podstawowych Umiejętności ataku tej jednostki, przed użyciem tej Umiejętności używa „Nieuchronnej Egzekucji” jako ataku nieopartego (1 raz na turę)\n- Przy użyciu podstawowej Umiejętności ataku na celu z [SojiRyoshuEchoFuture],\n · wszystkie monety tej Umiejętności zmieniają się w [SuperCoin] i zyskuje Moc Końcową +1\n · zyskuje 1 [SojiRyoshuEchoPast] (1 raz na turę)",
       "kr_sha256": "ca2c4c64ac2a21f7f3e4f02c9606d592c7cf36603605d95f52ec6744a1b5e6a8",
       "en_sha256": "7a171b116aa5e1e78b1e3a02e903da7689c54a2a7fa200fe817c1fa277e6cf8e",
       "origin": "ai"
@@ -3961,13 +3961,13 @@
       "origin": "ai"
     },
     "dataList[id=1051502].desc": {
-      "pl": "Przy trafieniu podstawową Umiejętnością nakłada 1 [BearClawWoundAlly]\n- Ten efekt liczy się jako „nakładanie negatywnych efektów Umiejętnością”\n\nNa koniec tury jeżeli nakładanie 10+ [BearClawWoundAlly] w tym spotkaniu, zyskuje [FaubismMaskMeursault]\n\nNa początku monety Umiejętności „Krytyka” Ringu Fauwista Docentki Rodion, Ringu Fauwista Student Meursault zyskuje [TestWaitingMeursault]",
+      "pl": "Przy trafieniu podstawową Umiejętnością nakłada 1 [BearClawWoundAlly]\n- Ten efekt liczy się jako „nakładanie negatywnych efektów Umiejętnością”\n\nNa koniec tury jeżeli nakładanie 10+ [BearClawWoundAlly] w tym spotkaniu, zyskuje [FaubismMaskMeursault]\n\nNa początku monety Umiejętności „Krytyka” Tożsamości Docent fowizmu Serdecznego Palca Rodion Tożsamość Student fowizmu Serdecznego Palca Meursault zyskuje [TestWaitingMeursault]",
       "kr_sha256": "95cd06180493a188557d6615db956dca820022278995d580d7f9148d7f764a4c",
       "en_sha256": "e8606de6d2113071554f94831d85d587f05a401863d870249bbc4a2e53467b0d",
       "origin": "ai"
     },
     "dataList[id=1051502].name": {
-      "pl": "Ringu Fauwista Student",
+      "pl": "Student fowizmu Serdecznego Palca",
       "kr_sha256": "9592450efae9d0d8cb97d86f492dae9529f01139d33ca3aeab4f9ad0a40f229c",
       "en_sha256": "03bfb277d1c58ec3f0071f10c374254e6f614b4677acd4d697cd6805e432946d",
       "origin": "ai"
@@ -4345,7 +4345,7 @@
       "origin": "ai"
     },
     "dataList[id=1061301].desc": {
-      "pl": "Na początku walki jeżeli nie wyposażyła Umiejętności obrony i jest celem nadchodzącego ataku nieopartego, nakłada 1 [HeishouSupportProtect] na (najwyższy Rezonans / 3) losowych sojuszniczych Watah Heishou z najmniejszą liczbą stosów [SupportProtect] (maks. 2 sojuszników; 1 raz na Tożsamość; wyłączając Tożsamości z Umiejętnościami zyskującymi [SupportProtect])\n\nW tym spotkaniu, gdy ta jednostka otrzymuje obrażenia redukujące HP do 0, unieważnia te obrażenia; jej HP nie spada poniżej 1 w tej turze i zyskuje 1 [CondensedBlood] (1 raz na spotkanie)\n\nUmiejętności tej jednostki zadają +3% obrażeń za każde 1 [CondensedBlood]\n\nPrzy uruchomieniu Umiejętności E.G.O „Łzy Splamionej Krwi - Kres” na koniec ataku efekt śmierci nie uruchamia się, zamiast tego odzyskuje 60% Maks. HP. Od następnej tury zyskuje 1 [AttackDmgUp] na początku każdej tury (1 raz na spotkanie)",
+      "pl": "Na początku walki jeżeli nie wyposażyła Umiejętności obrony i jest celem nadchodzącego ataku nieopartego, nakłada 1 [HeishouSupportProtect] na (najwyższy Rezonans / 3) losowych sojuszniczych Watah Heishou z najmniejszą liczbą stosów [SupportProtect] (maks. 2 sojuszników; 1 raz na Tożsamość; wyłączając Tożsamości z Umiejętnościami zyskującymi [SupportProtect])\n\nW tym spotkaniu, gdy ta jednostka otrzymuje obrażenia redukujące HP do 0, unieważnia te obrażenia; jej HP nie spada poniżej 1 w tej turze i zyskuje 1 [CondensedBlood] (1 raz na spotkanie)\n\nUmiejętności tej jednostki zadają +3% obrażeń za każde 1 [CondensedBlood]\n\nPrzy uruchomieniu Umiejętności E.G.O „Łzy Skażonej Krwi - Kres” na koniec ataku efekt śmierci nie uruchamia się, zamiast tego odzyskuje 60% Maks. HP. Od następnej tury zyskuje 1 [AttackDmgUp] na początku każdej tury (1 raz na spotkanie)",
       "kr_sha256": "58b9eb187640922fcbe8d6e628cbc272b74b1503edf17c0f571c01223a2b577d",
       "en_sha256": "681f9f15c4300f9e041edc98fe9d50bafd70fdbbfaa9cac06d5c4b229349436b",
       "origin": "ai"
@@ -4357,7 +4357,7 @@
       "origin": "ai"
     },
     "dataList[id=1061301].summary": {
-      "pl": "Gdy otrzymuje obrażenia redukujące HP do 0, nie ginie i zyskuje [CondensedBlood]\nPrzy uruchomieniu „Łzy Splamionej Krwi - Kres” ignoruje efekt śmierci, odzyskuje HP i zyskuje [AttackDmgUp]",
+      "pl": "Gdy otrzymuje obrażenia redukujące HP do 0, nie ginie i zyskuje [CondensedBlood]\nPrzy uruchomieniu „Łzy Skażonej Krwi - Kres” ignoruje efekt śmierci, odzyskuje HP i zyskuje [AttackDmgUp]",
       "kr_sha256": "5b13ebedcb827f7864ef6a0d1797d87f335dc7907471c77f3bb09906f5ad473e",
       "en_sha256": "9c2f7ea2d47c237f867f76fd30b973cd5ed2fcd70f453a77c24c31739f8ac8d3",
       "origin": "ai"
@@ -5287,7 +5287,7 @@
       "origin": "ai"
     },
     "dataList[id=1071503].name": {
-      "pl": "Rezonans Tatuażu Zemsty",
+      "pl": "Rezonans Tatuażu urazy",
       "kr_sha256": "33170ff1d686e0b84efe0da04a7142d25b69e88000b3a9bd0a2314e0d6f98d1a",
       "en_sha256": "f7a0a43e88e3e0377232b5ab03244ee11b7359e7aaa53269c09e5520969098c6",
       "origin": "ai"
@@ -5341,7 +5341,7 @@
       "origin": "ai"
     },
     "dataList[id=1071603].desc": {
-      "pl": "Jeżeli Dom Pajęczyn: Abi Kciuka Rodion jest na polu, uruchamia poniższe efekty:\n(nie aktywuje w turze Paniki albo Przełamania tej jednostki)\n- Gdy Abi Kciuka Rodion (posiadająca [FutureEyeOnRodion]) trafia wroga podstawową Umiejętnością, na koniec tego ataku podąża „La Spada di Palermo” jako atak nieoparty przeciwko celowi (1 raz na turę)\n- Na początku walki, jeżeli Abi Kciuka Rodion (posiadająca [FutureEyeOffRodion]) jest celem ataku nieopartego wroga, Uczeń Kciuka Heathcliff zyskuje 1 [SupportProtect]\n(ten [SupportProtect] uruchamia się wyłącznie dla Dom Pajęczyn: Abi Kciuka Rodion)",
+      "pl": "Jeżeli Dom Pająków: Piastun z Kciuka Rodion jest na polu, uruchamia poniższe efekty:\n(nie aktywuje w turze Paniki albo Przełamania tej jednostki)\n- Gdy Abi Kciuka Rodion (posiadająca [FutureEyeOnRodion]) trafia wroga podstawową Umiejętnością, na koniec tego ataku podąża „La Spada di Palermo” jako atak nieoparty przeciwko celowi (1 raz na turę)\n- Na początku walki, jeżeli Abi Kciuka Rodion (posiadająca [FutureEyeOffRodion]) jest celem ataku nieopartego wroga, Uczeń z Kciuka Heathcliff zyskuje 1 [SupportProtect]\n(ten [SupportProtect] uruchamia się wyłącznie dla Dom Pająków: Piastun z Kciuka Rodion)",
       "kr_sha256": "22b2407567d46bcfdba1b6e8a0acb5eebb4d08c42be56129fff133ab1572a767",
       "en_sha256": "148a06ec4e0b5dd06f401ee24be2af3977d4955cf66bd0988c51277809260152",
       "origin": "ai"
@@ -5353,7 +5353,7 @@
       "origin": "ai"
     },
     "dataList[id=1071604].desc": {
-      "pl": "Jeżeli ginie na początku spotkania albo podczas walki, Ostrze Domu Pajęczyn Ryōshū zyskuje poniższe efekty:\n- Zyskuje 1 [SojiRyoshuEchoPast]\n- Przy wygranej w starciu podstawową Umiejętnością nakłada 2 [Vibration] i wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1 (2 razy na turę)",
+      "pl": "Jeżeli ginie na początku spotkania albo podczas walki, Ostrze Domu Pająków Ryōshū zyskuje poniższe efekty:\n- Zyskuje 1 [SojiRyoshuEchoPast]\n- Przy wygranej w starciu podstawową Umiejętnością nakłada 2 [Vibration] i wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1 (2 razy na turę)",
       "kr_sha256": "8ea6dbb4baefd0a1a0b53bb0b6165c60c3c201019f511aa0794a1336627f092c",
       "en_sha256": "e9939085ce6e60ba24271e54318c403112fa4964e4fa72bc1b96b44c822a7891",
       "origin": "ai"
@@ -6697,7 +6697,7 @@
       "origin": "ai"
     },
     "dataList[id=1091602].desc": {
-      "pl": "Przy pierwszym wejściu na pole spotkania zyskuje 30 [FutureEyeOnRodion]\nPrzy 0 stosów [FutureEyeOnRodion], [FutureEyeOnRodion] zamienia się w [FutureEyeOffRodion]\n\nPrzy posiadaniu [FutureEyeOnRodion] uruchamia poniższe efekty:\n- W starciu zyskuje 1 [LookingFutureRodion] przy każdym starciu (5 razy na Umiejętność)\n- Przy otrzymaniu ataku nieopartego, ataku [SuperCoin] albo przegranej w starciu z Umiejętnością ataku stosuje Umiejętność „Przeczuwanie” (1 raz na turę)\n\n[FutureEyeOnRodion] zmniejsza się w następujących warunkach:\n- Traci 1 [FutureEyeOnRodion] przy każdym starciu\n- Przy stosowaniu Umiejętności „Przeczuwanie” przez pasywny efekt z powodu otrzymania ataku nieopartego albo ataku [SuperCoin] traci 3 [FutureEyeOnRodion]\n- Przy stosowaniu Umiejętności „Przeczuwanie” przez pasywny efekt z powodu przegranej w starciu traci 5 [FutureEyeOnRodion]\n\nPoniższe warunki powodują zyskanie [ObsessionAndGreedRodion] w następnej turze:\n- Jeżeli stos [FutureEyeOnRodion] spadnie do 0\n- Jeżeli zostanie Przełamana\n- Jeżeli Dom Pajęczyn: Uczeń Kciuka Heathcliff ginie (jeżeli ta Tożsamość już nie żyje, gdy ta jednostka Wchodzi z rezerwy, zyskuje [ObsessionAndGreedRodion] na początku tury)\n\nNa koniec tury, jeżeli po raz pierwszy w tym spotkaniu zostaje Przełamana, dochodzi z Przełamania (z wyłączeniem wymuszonego Przełamania)",
+      "pl": "Przy pierwszym wejściu na pole spotkania zyskuje 30 [FutureEyeOnRodion]\nPrzy 0 stosów [FutureEyeOnRodion], [FutureEyeOnRodion] zamienia się w [FutureEyeOffRodion]\n\nPrzy posiadaniu [FutureEyeOnRodion] uruchamia poniższe efekty:\n- W starciu zyskuje 1 [LookingFutureRodion] przy każdym starciu (5 razy na Umiejętność)\n- Przy otrzymaniu ataku nieopartego, ataku [SuperCoin] albo przegranej w starciu z Umiejętnością ataku stosuje Umiejętność „Przeczuwanie” (1 raz na turę)\n\n[FutureEyeOnRodion] zmniejsza się w następujących warunkach:\n- Traci 1 [FutureEyeOnRodion] przy każdym starciu\n- Przy stosowaniu Umiejętności „Przeczuwanie” przez pasywny efekt z powodu otrzymania ataku nieopartego albo ataku [SuperCoin] traci 3 [FutureEyeOnRodion]\n- Przy stosowaniu Umiejętności „Przeczuwanie” przez pasywny efekt z powodu przegranej w starciu traci 5 [FutureEyeOnRodion]\n\nPoniższe warunki powodują zyskanie [ObsessionAndGreedRodion] w następnej turze:\n- Jeżeli stos [FutureEyeOnRodion] spadnie do 0\n- Jeżeli zostanie Przełamana\n- Jeżeli Dom Pająków: Uczeń z Kciuka Heathcliff ginie (jeżeli ta Tożsamość już nie żyje, gdy ta jednostka Wchodzi z rezerwy, zyskuje [ObsessionAndGreedRodion] na początku tury)\n\nNa koniec tury, jeżeli po raz pierwszy w tym spotkaniu zostaje Przełamana, dochodzi z Przełamania (z wyłączeniem wymuszonego Przełamania)",
       "kr_sha256": "df2ca834fae92450b2fefdf668d5096a5264e1c0ed4c728f4aaddf6f18c8bb70",
       "en_sha256": "d0698a51ea6efadbbd47e1310e7e0e2400dfdfa9e3041ed417ae7a55f12b0664",
       "origin": "ai"
@@ -6721,7 +6721,7 @@
       "origin": "ai"
     },
     "dataList[id=1091604].desc": {
-      "pl": "Jeżeli ginie na początku spotkania albo podczas walki, Ostrze Domu Pajęczyn Ryōshū zyskuje poniższe efekty:\n- Zyskuje 1 [SojiRyoshuEchoPast]\n- Moc Monet Umiejętności obrony +1, podstawowe Umiejętności ataku zadają +10% obrażeń celom posiadającym Tarczę",
+      "pl": "Jeżeli ginie na początku spotkania albo podczas walki, Ostrze Domu Pająków Ryōshū zyskuje poniższe efekty:\n- Zyskuje 1 [SojiRyoshuEchoPast]\n- Moc Monet Umiejętności obrony +1, podstawowe Umiejętności ataku zadają +10% obrażeń celom posiadającym Tarczę",
       "kr_sha256": "c6edc56230910a6ecec9a12d2c72254d1d9bc5cb4967a8e0bd6675ab10b4a73e",
       "en_sha256": "91d5954d95dd1fe5c36308d58b607e28df27138e46fb7a1d8169e34eb11f13d5",
       "origin": "ai"
@@ -6733,7 +6733,7 @@
       "origin": "ai"
     },
     "dataList[id=1091612].desc": {
-      "pl": "Przy pierwszym wejściu na pole spotkania zyskuje 30 [FutureEyeOnRodion]\nPrzy 0 stosów [FutureEyeOnRodion], [FutureEyeOnRodion] zamienia się w [FutureEyeOffRodion]\n\nPrzy posiadaniu [FutureEyeOnRodion] uruchamia poniższe efekty:\n- W starciu zyskuje 1 [LookingFutureRodion] przy każdym starciu (5 razy na Umiejętność)\n- Przy otrzymaniu ataku nieopartego, ataku [SuperCoin] albo przegranej w starciu z Umiejętnością ataku stosuje Umiejętność „Przeczuwanie” (1 raz na turę)\n\n[FutureEyeOnRodion] zmniejsza się w następujących warunkach:\n- Traci 1 [FutureEyeOnRodion] przy każdym starciu\n- Przy stosowaniu Umiejętności „Przeczuwanie” przez pasywny efekt z powodu otrzymania ataku nieopartego albo ataku [SuperCoin] traci 3 [FutureEyeOnRodion]\n- Przy stosowaniu Umiejętności „Przeczuwanie” przez pasywny efekt z powodu przegranej w starciu traci 5 [FutureEyeOnRodion]\n\n<style=\"highlight\">Na koniec tury, w której [FutureEyeOnRodion] zamieniło się w [FutureEyeOffRodion], uruchamia poniższe efekty:\n- [FullReload] (1 raz na spotkanie)\n- Na początku następnej tury, jeżeli nie ma „Utylizacji” na panelu, zamienia jedną podstawową Umiejętność na „Utylizacja” (najpierw górna Umiejętność lewego slotu)</style>\n\nPoniższe warunki powodują zyskanie [ObsessionAndGreedRodion] w następnej turze:\n- Jeżeli stos [FutureEyeOnRodion] spadnie do 0\n- Jeżeli zostanie Przełamana\n- Jeżeli Dom Pajęczyn: Uczeń Kciuka Heathcliff ginie (jeżeli ta Tożsamość już nie żyje, gdy ta jednostka Wchodzi z rezerwy, zyskuje [ObsessionAndGreedRodion] na początku tury)\n\nNa koniec tury, jeżeli po raz pierwszy w tym spotkaniu zostaje Przełamana obrażeniami, dochodzi z Przełamania (z wyłączeniem wymuszonego Przełamania)",
+      "pl": "Przy pierwszym wejściu na pole spotkania zyskuje 30 [FutureEyeOnRodion]\nPrzy 0 stosów [FutureEyeOnRodion], [FutureEyeOnRodion] zamienia się w [FutureEyeOffRodion]\n\nPrzy posiadaniu [FutureEyeOnRodion] uruchamia poniższe efekty:\n- W starciu zyskuje 1 [LookingFutureRodion] przy każdym starciu (5 razy na Umiejętność)\n- Przy otrzymaniu ataku nieopartego, ataku [SuperCoin] albo przegranej w starciu z Umiejętnością ataku stosuje Umiejętność „Przeczuwanie” (1 raz na turę)\n\n[FutureEyeOnRodion] zmniejsza się w następujących warunkach:\n- Traci 1 [FutureEyeOnRodion] przy każdym starciu\n- Przy stosowaniu Umiejętności „Przeczuwanie” przez pasywny efekt z powodu otrzymania ataku nieopartego albo ataku [SuperCoin] traci 3 [FutureEyeOnRodion]\n- Przy stosowaniu Umiejętności „Przeczuwanie” przez pasywny efekt z powodu przegranej w starciu traci 5 [FutureEyeOnRodion]\n\n<style=\"highlight\">Na koniec tury, w której [FutureEyeOnRodion] zamieniło się w [FutureEyeOffRodion], uruchamia poniższe efekty:\n- [FullReload] (1 raz na spotkanie)\n- Na początku następnej tury, jeżeli nie ma „Utylizacji” na panelu, zamienia jedną podstawową Umiejętność na „Utylizacja” (najpierw górna Umiejętność lewego slotu)</style>\n\nPoniższe warunki powodują zyskanie [ObsessionAndGreedRodion] w następnej turze:\n- Jeżeli stos [FutureEyeOnRodion] spadnie do 0\n- Jeżeli zostanie Przełamana\n- Jeżeli Dom Pająków: Uczeń z Kciuka Heathcliff ginie (jeżeli ta Tożsamość już nie żyje, gdy ta jednostka Wchodzi z rezerwy, zyskuje [ObsessionAndGreedRodion] na początku tury)\n\nNa koniec tury, jeżeli po raz pierwszy w tym spotkaniu zostaje Przełamana obrażeniami, dochodzi z Przełamania (z wyłączeniem wymuszonego Przełamania)",
       "kr_sha256": "3996dbd8bd46d42fecd2f3eff06f6356dbcae4003a5f8cf98767cfd46eab8763",
       "en_sha256": "a1d5ccc467e054ab1ade59b005bc93d501af19aea135b16c47e4d948437fdf43",
       "origin": "ai"
@@ -7453,7 +7453,7 @@
       "origin": "ai"
     },
     "dataList[id=1101702].desc": {
-      "pl": "W menu wyposażenia drużyny:\n- Wybranie <noparse>Wedge Office</noparse> Fikser Sinclair automatycznie wybiera Tożsamość Don Quixote jako <noparse>Wedge Office</noparse> Fikser Don Quixote\n- Odwołanie <noparse>Wedge Office</noparse> Fikser Don Quixote automatycznie wybiera Tożsamość Sinclair jako najnowszą wybraną Tożsamość, która nie jest <noparse>Wedge Office</noparse> Fikser Sinclair (jeżeli Tożsamość <noparse>Wedge Office</noparse> Fikser Sinclair była już wybrana przy wejściu do menu wyposażenia, jej odwołanie automatycznie wybierze LCB Grzesznik Sinclair)\n\nOd początku tury do rozpoczęcia walki, jeżeli Szybkość jest niższa niż Szybkość sojusznika Tożsamości <noparse>Wedge Office</noparse> Fikser Don Quixote, Szybkość rośnie, aż wartości się zrównają (ten efekt nie uruchamia się, jeżeli którakolwiek z tych dwóch Tożsamości ma -45 Poczytalności albo działa na nią efekt unieruchamiający Szybkość)",
+      "pl": "W menu wyposażenia drużyny:\n- Wybranie <noparse>Wedge Office</noparse> Fikser Sinclair automatycznie wybiera Tożsamość Don Quixote jako <noparse>Wedge Office</noparse> Fikser Don Quixote\n- Odwołanie <noparse>Wedge Office</noparse> Fikser Don Quixote automatycznie wybiera Tożsamość Sinclair jako najnowszą wybraną Tożsamość, która nie jest <noparse>Wedge Office</noparse> Fikser Sinclair (jeżeli Tożsamość <noparse>Wedge Office</noparse> Fikser Sinclair była już wybrana przy wejściu do menu wyposażenia, jej odwołanie automatycznie wybierze Grzesznik LCB Sinclair)\n\nOd początku tury do rozpoczęcia walki, jeżeli Szybkość jest niższa niż Szybkość sojusznika Tożsamości <noparse>Wedge Office</noparse> Fikser Don Quixote, Szybkość rośnie, aż wartości się zrównają (ten efekt nie uruchamia się, jeżeli którakolwiek z tych dwóch Tożsamości ma -45 Poczytalności albo działa na nią efekt unieruchamiający Szybkość)",
       "kr_sha256": "44e99803b6cad63bcf2feea937827ffb35e1423a9103089328ee9c4c96c28567",
       "en_sha256": "2b124a2e8975003e21506700a8b519767ed4811bc393e2f35af6ab12cc159f34",
       "origin": "ai"
@@ -8119,13 +8119,13 @@
       "origin": "ai"
     },
     "dataList[id=1111501].desc": {
-      "pl": "Na koniec tury:\n- Nakłada [RetaliationBook] na jednostkę, która zadała najwięcej obrażeń Umiejętnościami sojusznikowi\n- Nakłada [RetaliationBookSpiderOutis] na jednostkę, która zadała najwięcej obrażeń Umiejętnościami tej jednostce\n\nNa początku walki zyskuje 1 [ResentmentSpiderOutis] za każde 1 Rezonansu Zazdrości (maks. 7)\n\nPodczas fazy walki, po spełnieniu poniższych warunków, zyskuje 2 [ResentmentSpiderOutis]\n- Gdy zostanie trafiona Umiejętnością innej jednostki (2 razy na turę)\n- Gdy Dom Pajęczyn: Uczeń Środkowego Ishmael zostanie trafiony Umiejętnością innej jednostki (1 raz na turę)\n\nPodczas fazy walki, po spełnieniu poniższych warunków, zyskuje 1 [ResentmentSpiderOutis] (ta jednostka i trafienia Domu Pajęczyn: Uczeń Środkowego Ishmael nie liczą się do żadnego z poniższych warunków)\n- Gdy sojusznik Środkowego zostanie trafiony Umiejętnością innej jednostki (1 raz na turę na Tożsamość)\n- Gdy sojusznik Domu Pajęczyn zostanie trafiony Umiejętnością innej jednostki (1 raz na turę na Tożsamość)\n\nZyskując [ResentmentSpiderOutis], jeżeli cel ma [RetaliationBook], zyskuje dodatkowo 1 stos\n\nZyskuje 1 [ReinforcedTattooSpiderOutis] za każde zużycie 5 [ResentmentSpiderOutis]\n\n【Efekt działa wyłącznie na Dom Pajęczyn: Uczeń Środkowego Ishmael】\nGdy Dom Pajęczyn: Środkowa Niania-Ojciec Outis zostanie trafiona Umiejętnością innej jednostki, Ishmael zyskuje 2 [ResentmentIshmael] (1 raz na turę)",
+      "pl": "Na koniec tury:\n- Nakłada [RetaliationBook] na jednostkę, która zadała najwięcej obrażeń Umiejętnościami sojusznikowi\n- Nakłada [RetaliationBookSpiderOutis] na jednostkę, która zadała najwięcej obrażeń Umiejętnościami tej jednostce\n\nNa początku walki zyskuje 1 [ResentmentSpiderOutis] za każde 1 Rezonansu Zazdrości (maks. 7)\n\nPodczas fazy walki, po spełnieniu poniższych warunków, zyskuje 2 [ResentmentSpiderOutis]\n- Gdy zostanie trafiona Umiejętnością innej jednostki (2 razy na turę)\n- Gdy Dom Pająków: Uczeń ze Środkowego Palca Ishmael zostanie trafiony Umiejętnością innej jednostki (1 raz na turę)\n\nPodczas fazy walki, po spełnieniu poniższych warunków, zyskuje 1 [ResentmentSpiderOutis] (ta jednostka i trafienia Domu Pająków: Uczeń ze Środkowego Palca Ishmael nie liczą się do żadnego z poniższych warunków)\n- Gdy sojusznik Środkowego zostanie trafiony Umiejętnością innej jednostki (1 raz na turę na Tożsamość)\n- Gdy sojusznik Domu Pająków zostanie trafiony Umiejętnością innej jednostki (1 raz na turę na Tożsamość)\n\nZyskując [ResentmentSpiderOutis], jeżeli cel ma [RetaliationBook], zyskuje dodatkowo 1 stos\n\nZyskuje 1 [ReinforcedTattooSpiderOutis] za każde zużycie 5 [ResentmentSpiderOutis]\n\n【Efekt działa wyłącznie na Dom Pająków: Uczeń ze Środkowego Palca Ishmael】\nGdy Dom Pająków: Piastun ze Środkowego Palca Outis zostanie trafiona Umiejętnością innej jednostki, Ishmael zyskuje 2 [ResentmentIshmael] (1 raz na turę)",
       "kr_sha256": "0fb95f7cf47c66b25266defea26f5f37b963dbaebd611ee6c4dee54af504b3a3",
       "en_sha256": "0ebc4d89e86db4f20dd4ad65da421d1e29082a5a7526db4f9a537f376b92b5e9",
       "origin": "ai"
     },
     "dataList[id=1111501].name": {
-      "pl": "Księga Zemsty - Specjalny Paragraf Domu Pajęczyn",
+      "pl": "Księga Zemsty - Specjalny Paragraf Domu Pająków",
       "kr_sha256": "03ed040331e361895b00424af2aa98b4dbe9bda03aab8fbc311cdca053a162b7",
       "en_sha256": "00bb2dc7d9c2d6da8bc8c1b63cf2127601016410800380fd7a3320091fcc380a",
       "origin": "ai"
@@ -8161,7 +8161,7 @@
       "origin": "ai"
     },
     "dataList[id=1111504].desc": {
-      "pl": "Jeżeli Dom Pajęczyn: Uczeń Środkowego Ishmael jest na polu bitwy wraz z tą jednostką, uruchamia poniższe efekty:\n- Przy wygranej w starciu zyskuje 1 [DaughterEducationSpiderOutis] (1 raz na turę; jeżeli była to pierwsza użyta Umiejętność w tej turze, zyskuje dodatkowo 1)\n- Przy trafieniu Umiejętnością zyskuje 1 [DaughterEducationSpiderOutis] (1 raz na turę; nie zyskuje przy użyciu popękanych monet)\n\n【Efekt działa wyłącznie na Dom Pajęczyn: Uczeń Środkowego Ishmael】\n- Przy wygranej starcia przez Ishmael zyskuje on 1 [GotAComplimentIshmael] (1 raz na turę; jeżeli była to pierwsza Umiejętność Ishmael w tej turze, zyskuje dodatkowo 1)\n- Przy trafieniu Umiejętnością Ishmael zyskuje 1 [GotAComplimentIshmael] (1 raz na turę; nie zyskuje przy użyciu popękanych monet; jeżeli Umiejętność 3 była użyta jako Kontra, zyskuje dodatkowo 1)",
+      "pl": "Jeżeli Dom Pająków: Uczeń ze Środkowego Palca Ishmael jest na polu bitwy wraz z tą jednostką, uruchamia poniższe efekty:\n- Przy wygranej w starciu zyskuje 1 [DaughterEducationSpiderOutis] (1 raz na turę; jeżeli była to pierwsza użyta Umiejętność w tej turze, zyskuje dodatkowo 1)\n- Przy trafieniu Umiejętnością zyskuje 1 [DaughterEducationSpiderOutis] (1 raz na turę; nie zyskuje przy użyciu popękanych monet)\n\n【Efekt działa wyłącznie na Dom Pająków: Uczeń ze Środkowego Palca Ishmael】\n- Przy wygranej starcia przez Ishmael zyskuje on 1 [GotAComplimentIshmael] (1 raz na turę; jeżeli była to pierwsza Umiejętność Ishmael w tej turze, zyskuje dodatkowo 1)\n- Przy trafieniu Umiejętnością Ishmael zyskuje 1 [GotAComplimentIshmael] (1 raz na turę; nie zyskuje przy użyciu popękanych monet; jeżeli Umiejętność 3 była użyta jako Kontra, zyskuje dodatkowo 1)",
       "kr_sha256": "530f4595b45f9bfcb86df6b34c987decbad4d22f6edeee434705d20b1d18477f",
       "en_sha256": "066d5abd3fda3df92a6ed455e97d062f661287db4b14508e2a6730aaa32265f3",
       "origin": "ai"
@@ -8173,7 +8173,7 @@
       "origin": "ai"
     },
     "dataList[id=1111505].desc": {
-      "pl": "Jeżeli ginie na początku sceny albo podczas spotkania, Miecz Domu Pajęczyn Ryōshū zyskuje poniższe efekty:\n- Zyskuje 1 [SojiRyoshuEchoPast]\n- Otrzymuje -20% obrażeń\n- Przy trafieniu zyskuje 1 [AttackUp] (2 razy na turę)",
+      "pl": "Jeżeli ginie na początku sceny albo podczas spotkania, Miecz Domu Pająków Ryōshū zyskuje poniższe efekty:\n- Zyskuje 1 [SojiRyoshuEchoPast]\n- Otrzymuje -20% obrażeń\n- Przy trafieniu zyskuje 1 [AttackUp] (2 razy na turę)",
       "kr_sha256": "862aed56412ce4ed8d1537e3da339ae50c1a9012fd1c18427f0138b77b49b3ce",
       "en_sha256": "a452fff7a9f035399a68ea505c3306df6f3ef585cdbcffbb57faa2ff6934cfcd",
       "origin": "ai"
@@ -8185,7 +8185,7 @@
       "origin": "ai"
     },
     "dataList[id=1111506].desc": {
-      "pl": "W stanie [MiddleFatherSwordFourOutis], gdy sojusznik z HP poniżej 20% przegrywa starcie z wrogiem, stosuje „Dobra Dziewczynka. Twoja Ofiara dla Rodziny Nie Zostanie Zapomniana.” celującego w tego wroga jako główny cel i tego sojusznika jako cel dodatkowy (1 raz na spotkanie)\n- Dom Pajęczyn: Uczeń Środkowego Ishmael zamiast tego traktuje warunek HP jako 30%\n\nJeżeli ta Umiejętność pokonuje sojusznika Środkowego, zyskuje 1 [VioletDamageUp] w następnej turze\n- Jeżeli pokonuje Dom Pajęczyn: Uczeń Środkowego Ishmael, zamiast tego zyskuje [MidFamilyOutis] w następnej turze",
+      "pl": "W stanie [MiddleFatherSwordFourOutis], gdy sojusznik z HP poniżej 20% przegrywa starcie z wrogiem, stosuje „Dobra Dziewczynka. Twoja Ofiara dla Rodziny Nie Zostanie Zapomniana.” celującego w tego wroga jako główny cel i tego sojusznika jako cel dodatkowy (1 raz na spotkanie)\n- Dom Pająków: Uczeń ze Środkowego Palca Ishmael zamiast tego traktuje warunek HP jako 30%\n\nJeżeli ta Umiejętność pokonuje sojusznika Środkowego, zyskuje 1 [VioletDamageUp] w następnej turze\n- Jeżeli pokonuje Dom Pająków: Uczeń ze Środkowego Palca Ishmael, zamiast tego zyskuje [MidFamilyOutis] w następnej turze",
       "kr_sha256": "9e7338ba933da9067a130550ba2c43aafeda5b73332e8b8e8d1dedd5dd246336",
       "en_sha256": "f607b13a4b8c52178a1a9ac137a4b6ed3adc969c1cab5e3be03dd051290b42f3",
       "origin": "ai"
@@ -8761,7 +8761,7 @@
       "origin": "ai"
     },
     "dataList[id=1121302].desc": {
-      "pl": "Umiejętność „Mercé” Szydła Nocy Capitano Gregor może być użyta maks. 2 razy na turę, z wyjątkiem ponownego użycia zewnętrznymi efektami",
+      "pl": "Umiejętność „Mercé” Tożsamości Capitano Nocnych Szydeł Gregor może być użyta maks. 2 razy na turę, z wyjątkiem ponownego użycia zewnętrznymi efektami",
       "kr_sha256": "ee742909b7cc537629c9c7a98ed8d7643782afd07dd834c29fd0b7a288c949b7",
       "en_sha256": "86e6d20b9b28218bf1ea5f499dfb90a615ebfe6e2fe036fa63790c94577f95d1",
       "origin": "ai"
@@ -9091,7 +9091,7 @@
       "origin": "ai"
     },
     "dataList[id=999901].name": {
-      "pl": "— tytuł] Czerwone Spojrzenie",
+      "pl": "Czerwone Spojrzenie",
       "kr_sha256": "39739d74dd388d350cb97d9784b92b0fc0b9470086a39193d9c718185630adef",
       "en_sha256": "fa336e27323267f1a91043514b671f3038f70b1975a51c9c901b7dab3ef5e650",
       "origin": "ai"

@@ -2469,7 +2469,7 @@ Moc Końcowa +1 za każde 2 Rezonansu Zazdrości (maks. 3)
 [Przy Użyciu] Przy 6+ Pełnym Rezonansie Zazdrości Waga ataku +1  
 [Przy Użyciu] Przy 20+ [Rejestr Odwetu [Heathcliff]] Waga ataku +1  
 [Przy Użyciu] Zadaje +60% obrażeń za każdego nadmiarowego celu ataku poza Wagą ataku tej Umiejętności (w walkach skupionych sądzi się w Partach)  
-[Przy Zabiciu] Za każdego wroga zabitego tą Umiejętnością zyskuje 2 Tatuaże Zemsty (maks. 6 na turę)  
+[Przy Zabiciu] Za każdego wroga zabitego tą Umiejętnością zyskuje 2 Tatuaże urazy (maks. 6 na turę)  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Nakłada 5 [Krwawienie]  
 Moneta 1: [Przy Trafieniu] Nakłada 5 [Podpalenie]  
@@ -2535,7 +2535,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]
 Gdy ta jednostka albo sojusznik frakcji Środkowego zostaje trafiony przez wroga, nakłada 1 [Cel Zemsty] na tego wroga i zyskuje 1 [Rejestr Odwetu [Heathcliff]] (1 raz na Umiejętność)  
 Gdy Tożsamość sojusznika ginie, zyskuje 3 [Rejestr Odwetu [Heathcliff]]
 
-#### Pasywka bojowa: Rezonans Tatuażu Zemsty
+#### Pasywka bojowa: Rezonans Tatuażu urazy
 
 *od ulepszenia 1*
 
@@ -2551,7 +2551,7 @@ Na początku walki przy 4+ Rezonansie Zazdrości Tożsamości frakcji Środkoweg
 Gdy ta jednostka albo sojusznik frakcji Środkowego zostaje trafiony przez wroga, nakłada 1 [Cel Zemsty] na tego wroga i zyskuje 1 [Rejestr Odwetu [Heathcliff]] (1 raz na Umiejętność)  
 Gdy Tożsamość sojusznika ginie, zyskuje 3 [Rejestr Odwetu [Heathcliff]]
 
-#### Pasywka bojowa: Rezonans Tatuażu Zemsty
+#### Pasywka bojowa: Rezonans Tatuażu urazy
 
 *od ulepszenia 2*
 
@@ -2583,7 +2583,7 @@ Na początku tury przy 15+ [Tatuaż urazy] stosuje poniższe efekty:
 Na początku walki w turze Wejścia z rezerwy albo Powrotu używa „MOJE KUPONY NA FRYZUROOOOOOO!!!!” na losowym celu  
 - Na koniec ataku tej Umiejętności nakłada 1 [Wzrost Poziomu Ataku] i 1 [Wzrost Poziomu Obrony] na wszystkich sojuszników frakcji Środkowego
 
-#### Pasywka bojowa: Rezonans Tatuażu Zemsty
+#### Pasywka bojowa: Rezonans Tatuażu urazy
 
 *od ulepszenia 4*
 
@@ -2821,17 +2821,17 @@ Na początku starcia z celem mającym [Eskalacja Pojedynku], odzyskuje Poczytaln
 
 *od ulepszenia 1*
 
-Jeżeli Dom Pajęczyn: Abi Kciuka Rodion jest na polu, uruchamia poniższe efekty:  
+Jeżeli Dom Pająków: Piastun z Kciuka Rodion jest na polu, uruchamia poniższe efekty:  
 (nie aktywuje w turze Paniki albo Przełamania tej jednostki)  
 - Gdy Abi Kciuka Rodion (posiadająca [Oko Prekognicji]) trafia wroga podstawową Umiejętnością, na koniec tego ataku podąża „La Spada di Palermo” jako atak nieoparty przeciwko celowi (1 raz na turę)  
-- Na początku walki, jeżeli Abi Kciuka Rodion (posiadająca [Oko Prekognicji - Przegrzanie]) jest celem ataku nieopartego wroga, Uczeń Kciuka Heathcliff zyskuje 1 [Obrona Wsparcia]  
-(ten [Obrona Wsparcia] uruchamia się wyłącznie dla Dom Pajęczyn: Abi Kciuka Rodion)
+- Na początku walki, jeżeli Abi Kciuka Rodion (posiadająca [Oko Prekognicji - Przegrzanie]) jest celem ataku nieopartego wroga, Uczeń z Kciuka Heathcliff zyskuje 1 [Obrona Wsparcia]  
+(ten [Obrona Wsparcia] uruchamia się wyłącznie dla Dom Pająków: Piastun z Kciuka Rodion)
 
 #### Pasywka bojowa: Saikai [再会] - Kciuk
 
 *od ulepszenia 1*
 
-Jeżeli ginie na początku spotkania albo podczas walki, Ostrze Domu Pajęczyn Ryōshū zyskuje poniższe efekty:  
+Jeżeli ginie na początku spotkania albo podczas walki, Ostrze Domu Pająków Ryōshū zyskuje poniższe efekty:  
 - Zyskuje 1 [Splot]  
 - Przy wygranej w starciu podstawową Umiejętnością nakłada 2 [Wstrząs] i wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1 (2 razy na turę)
 
@@ -2849,17 +2849,17 @@ Na początku starcia z celem mającym [Eskalacja Pojedynku], odzyskuje Poczytaln
 
 *od ulepszenia 2*
 
-Jeżeli Dom Pajęczyn: Abi Kciuka Rodion jest na polu, uruchamia poniższe efekty:  
+Jeżeli Dom Pająków: Piastun z Kciuka Rodion jest na polu, uruchamia poniższe efekty:  
 (nie aktywuje w turze Paniki albo Przełamania tej jednostki)  
 - Gdy Abi Kciuka Rodion (posiadająca [Oko Prekognicji]) trafia wroga podstawową Umiejętnością, na koniec tego ataku podąża „La Spada di Palermo” jako atak nieoparty przeciwko celowi (1 raz na turę)  
-- Na początku walki, jeżeli Abi Kciuka Rodion (posiadająca [Oko Prekognicji - Przegrzanie]) jest celem ataku nieopartego wroga, Uczeń Kciuka Heathcliff zyskuje 1 [Obrona Wsparcia]  
-(ten [Obrona Wsparcia] uruchamia się wyłącznie dla Dom Pajęczyn: Abi Kciuka Rodion)
+- Na początku walki, jeżeli Abi Kciuka Rodion (posiadająca [Oko Prekognicji - Przegrzanie]) jest celem ataku nieopartego wroga, Uczeń z Kciuka Heathcliff zyskuje 1 [Obrona Wsparcia]  
+(ten [Obrona Wsparcia] uruchamia się wyłącznie dla Dom Pająków: Piastun z Kciuka Rodion)
 
 #### Pasywka bojowa: Saikai [再会] - Kciuk
 
 *od ulepszenia 2*
 
-Jeżeli ginie na początku spotkania albo podczas walki, Ostrze Domu Pajęczyn Ryōshū zyskuje poniższe efekty:  
+Jeżeli ginie na początku spotkania albo podczas walki, Ostrze Domu Pająków Ryōshū zyskuje poniższe efekty:  
 - Zyskuje 1 [Splot]  
 - Przy wygranej w starciu podstawową Umiejętnością nakłada 2 [Wstrząs] i wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1 (2 razy na turę)
 
@@ -3063,7 +3063,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Gwoździk]
 Moneta 3: [Przy Trafieniu] Zwiększa własny Licznik [Pulsacja] o 1  
 Moneta 3: [Przy Trafieniu] Nakłada 2 [Gwoździk]
 
-#### Obrona: Gnnnngh...
+#### Obrona: Gnnnngh…
 
 | Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |

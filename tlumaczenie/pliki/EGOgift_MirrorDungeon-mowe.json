@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=9732].simpleDesc[abilityID=9732].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje +1 Pośpiechu w następnej turze",
+      "pl": "Zyskuje +1 Pośpiechu w następnej turze",
       "kr_sha256": "721253f4841de6fecae97eaac35a3abb7502b08e10918574b12625afa300fc1b",
       "en_sha256": "11c66c30bb2c3c0afd1c80df080d123f54e8433900f9d7f15fb52c464d1c06e9",
       "origin": "ai"
@@ -31,13 +31,13 @@
       "origin": "ai"
     },
     "dataList[id=9733].simpleDesc[abilityID=97331].simpleDesc": {
-      "pl": "— opis skrócony] Wzmacnia efekt Leczenia HP Umiejętności E.G.O",
+      "pl": "Wzmacnia efekt Leczenia HP Umiejętności E.G.O",
       "kr_sha256": "b1cde48ec7c071a186c38ceaae9db22f8022e1d3359a41c51e3a1b3d94423295",
       "en_sha256": "f048b2d4459eda060eb98501fd804fa0d32a7cc8e8ef34ec60e417df413d830e",
       "origin": "ai"
     },
     "dataList[id=9733].simpleDesc[abilityID=9733].simpleDesc": {
-      "pl": "— opis skrócony] Odzyskuje HP na początku następnej tury",
+      "pl": "Odzyskuje HP na początku następnej tury",
       "kr_sha256": "d3ecccd24e9d83f458890e78270d80fe01ea4a732cc37f3786dd7fe54fbb050d",
       "en_sha256": "d53cbec823af53f8d8821f4b461054ebb837f6c79a46a25017f0e2f432b58e9a",
       "origin": "ai"
@@ -55,19 +55,19 @@
       "origin": "ai"
     },
     "dataList[id=9734].simpleDesc[abilityID=97341].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętność 1 zyskuje Moc Starcia i zadaje więcej obrażeń",
+      "pl": "Umiejętność 1 zyskuje Moc Starcia i zadaje więcej obrażeń",
       "kr_sha256": "7d3e353a453429e9922fd569510a56115a019bd4e9b76b5bc5bbd03cdb0f3b94",
       "en_sha256": "9ef30c3aa955f8fa7a5aa6cd58973bd1bea60d5d814207712219e6eaf3bfdbea",
       "origin": "ai"
     },
     "dataList[id=9734].simpleDesc[abilityID=97342].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 2 Spadku Leczenia HP",
+      "pl": "Nakłada 2 Spadku Leczenia HP",
       "kr_sha256": "ebae4fca1cbdc1899ef74465b0b53ee7fe913ef3964ad1268fdc518b0153de8e",
       "en_sha256": "6328a20869497b4b06ce8d997b07894cd84be924d3a41e82840b487ced23ca5b",
       "origin": "ai"
     },
     "dataList[id=9734].simpleDesc[abilityID=9734].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętność 1 zyskuje Moc Starcia i zadaje więcej obrażeń",
+      "pl": "Umiejętność 1 zyskuje Moc Starcia i zadaje więcej obrażeń",
       "kr_sha256": "26cb36ba9cfa807def2cf96bd3ac0868131561f93a9cf147607f5fadc82e9646",
       "en_sha256": "9ef30c3aa955f8fa7a5aa6cd58973bd1bea60d5d814207712219e6eaf3bfdbea",
       "origin": "ai"
@@ -85,13 +85,13 @@
       "origin": "ai"
     },
     "dataList[id=9735].simpleDesc[abilityID=97351].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Bariery Ładunku",
+      "pl": "Zyskuje Bariery Ładunku",
       "kr_sha256": "350bc46c7a8e707c57165f117e33e86a097c4cbb41c0e54bb9b97a0de5f04ba3",
       "en_sha256": "11fa60aaf1da7b36dd73e8ffaf7ced1d284765a76eec2521a5c56908742f5300",
       "origin": "ai"
     },
     "dataList[id=9735].simpleDesc[abilityID=9735].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętność 1 zyskuje Moc Starcia i Licznik Ładowania oraz Bariery Ładunku",
+      "pl": "Umiejętność 1 zyskuje Moc Starcia i Licznik Ładowania oraz Bariery Ładunku",
       "kr_sha256": "da473cd2804588055707b0a4a8ac1bd19bea8bec925f4ba050fb7bcf2fea63ac",
       "en_sha256": "45e3fee5e8539a5bb8194c3fe6e7e6eb09b4dd8c581094735d4eaacc5f9c0b02",
       "origin": "ai"
@@ -109,13 +109,13 @@
       "origin": "ai"
     },
     "dataList[id=9736].simpleDesc[abilityID=97361].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Pośpiech",
+      "pl": "Zyskuje Pośpiech",
       "kr_sha256": "9519eae5d4f921e6c677171ffb7e1baaff912704aae1e344f8053fd0b60ad8a9",
       "en_sha256": "8216425cbeb959021c94e54f1f749979f0fa48d231d7f7f2561e263b1d8530bf",
       "origin": "ai"
     },
     "dataList[id=9736].simpleDesc[abilityID=97362].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Wzrost Poziomu Ataku",
+      "pl": "Zyskuje Wzrost Poziomu Ataku",
       "kr_sha256": "3d0bc661ada0d77b8b47726499b5a19e22b382cf0985a282122a1e6128ac34bb",
       "en_sha256": "31f25d248dbbbf4144f785f6d92f2fc24f81d27b20c25d73476078a2d29cebe9",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=9737].simpleDesc[abilityID=97371].simpleDesc": {
-      "pl": "— opis skrócony] Odzyskuje HP proporcjonalnie do HP straconego w poprzedniej turze",
+      "pl": "Odzyskuje HP proporcjonalnie do HP straconego w poprzedniej turze",
       "kr_sha256": "48e5ebc94371e9c91eb96fa09cd82ed299806a2931efabab677c661b98165a86",
       "en_sha256": "b0a8f2baf375346401b720598382da53024fca719f8358bf07fdb892f9663c8d",
       "origin": "ai"
@@ -163,13 +163,13 @@
       "origin": "ai"
     },
     "dataList[id=9738].simpleDesc[abilityID=97381].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje dodatkowo Licznika Ładowania",
+      "pl": "Zyskuje dodatkowo Licznika Ładowania",
       "kr_sha256": "83ef0e0a3b48bf7c9de0baf25b16ea35bac821894cdb04724f230ffe924ecb58",
       "en_sha256": "40d7390f594319bf5372993f93191aa8ad8e78e218ca9f616ef04d610fb4c0c8",
       "origin": "ai"
     },
     "dataList[id=9738].simpleDesc[abilityID=9738].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Pośpiech i Licznik Ładowania",
+      "pl": "Zyskuje Pośpiech i Licznik Ładowania",
       "kr_sha256": "fa45e41f82b7077b0c536d0f4515bbabe79046014f369b555909f1839a144a18",
       "en_sha256": "ae6c5d4fc0bf810f706e0365cf6ec43975e7b89ff9e80a5241c9a3fb66414f9f",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=9739].simpleDesc[abilityID=9739].simpleDesc": {
-      "pl": "— opis skrócony] Zmniejsza Moc Krwawienia o połowę i odzyskuje HP",
+      "pl": "Zmniejsza Moc Krwawienia o połowę i odzyskuje HP",
       "kr_sha256": "9a2138595c9361258f3dd1594f37a6e5e2beb29d22be5840979350d00096c9ec",
       "en_sha256": "047b84872ebc563e844f8d0f7d427f30126cb3898b0394663c96c5e9747126ac",
       "origin": "ai"
@@ -205,19 +205,19 @@
       "origin": "ai"
     },
     "dataList[id=9740].simpleDesc[abilityID=97401].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Pośpiech i Wzrost Obrażeń w następnej turze",
+      "pl": "Zyskuje Pośpiech i Wzrost Obrażeń w następnej turze",
       "kr_sha256": "0ae9912faf15aeeb2641e6e7a19e3494b8aacffdcee9fc384b71479f5a4dedf4",
       "en_sha256": "e1710ea0707f092cd13c738e81c10639b78920be8b51337928d6b68729055f6b",
       "origin": "ai"
     },
     "dataList[id=9740].simpleDesc[abilityID=97402].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Monet",
+      "pl": "Zyskuje Moc Monet",
       "kr_sha256": "bf5c2f7caf0566d5727d3311c773e60fc5d72f182b7b3d22268aa293e274bd3f",
       "en_sha256": "8e383fecb177f664831ae26c492a26e77c42d41f19fbc22373011662524bb135",
       "origin": "ai"
     },
     "dataList[id=9740].simpleDesc[abilityID=9740].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Monet/Moc Bazową i zadaje więcej obrażeń",
+      "pl": "Zyskuje Moc Monet/Moc Bazową i zadaje więcej obrażeń",
       "kr_sha256": "85f5c5cd9d0d3e990cdc083b4a6fbd4ea975cb4efa0a4d80dc8ca740dca4eec8",
       "en_sha256": "b154e16e38e5259eb272fcc9fb2b24c73f8452dd7df701c012f4a8eec9c77fd2",
       "origin": "ai"
@@ -235,19 +235,19 @@
       "origin": "ai"
     },
     "dataList[id=9741].simpleDesc[abilityID=97411].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Starcia; zyskuje Licznik Ładowania przy wygranej w starciu, traci przy przegranej",
+      "pl": "Zyskuje Moc Starcia; zyskuje Licznik Ładowania przy wygranej w starciu, traci przy przegranej",
       "kr_sha256": "fa6ba901d5a2a64fc47e08d65ec0877c7cba66c97f997f633e6d8762c9a961a8",
       "en_sha256": "0f7bdd79349d1ef610c262f5f1da9886e1cc14cb81c8cd34f5beffd68a6246b5",
       "origin": "ai"
     },
     "dataList[id=9741].simpleDesc[abilityID=97412].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Wrażliwość Żądzy",
+      "pl": "Nakłada Wrażliwość Żądzy",
       "kr_sha256": "e4c93b527cc6e33569f8afe4381653a6be5d81772cf8fe1f0a677e83ddb5264c",
       "en_sha256": "ef3adb8c62931b25f885f2b95339677a0584b259817d69179098c0e9dea8e277",
       "origin": "ai"
     },
     "dataList[id=9741].simpleDesc[abilityID=9741].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Monet/Moc Bazową i zadaje więcej obrażeń",
+      "pl": "Zyskuje Moc Monet/Moc Bazową i zadaje więcej obrażeń",
       "kr_sha256": "85f5c5cd9d0d3e990cdc083b4a6fbd4ea975cb4efa0a4d80dc8ca740dca4eec8",
       "en_sha256": "b154e16e38e5259eb272fcc9fb2b24c73f8452dd7df701c012f4a8eec9c77fd2",
       "origin": "ai"
@@ -265,19 +265,19 @@
       "origin": "ai"
     },
     "dataList[id=9742].simpleDesc[abilityID=97421].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Starcia i Wzrost Poziomu Ataku",
+      "pl": "Zyskuje Moc Starcia i Wzrost Poziomu Ataku",
       "kr_sha256": "21fe51a8e460aea0d433746f0cf2a14f0b66a0d46935e15fe882343cc15e7f6f",
       "en_sha256": "33a110f11192523a26ed3c6dc471eecc67260e8da5df6f6ae27a716c3d8efcf8",
       "origin": "ai"
     },
     "dataList[id=9742].simpleDesc[abilityID=97422].simpleDesc": {
-      "pl": "— opis skrócony] Tuż przed śmiercią zużywa Licznik Ładowania, by natychmiast odzyskać HP i Ochronę",
+      "pl": "Tuż przed śmiercią zużywa Licznik Ładowania, by natychmiast odzyskać HP i Ochronę",
       "kr_sha256": "a11cdf68eb44389ae6b0058b034eb8424a52916a72f05bc269032a10fa0eb261",
       "en_sha256": "5b43ae67fec0039ecc4f35586835bbfddbefeecf2855ea5bd34c0b59bd40d85c",
       "origin": "ai"
     },
     "dataList[id=9742].simpleDesc[abilityID=9742].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Monet/Moc Bazową i zadaje więcej obrażeń",
+      "pl": "Zyskuje Moc Monet/Moc Bazową i zadaje więcej obrażeń",
       "kr_sha256": "85f5c5cd9d0d3e990cdc083b4a6fbd4ea975cb4efa0a4d80dc8ca740dca4eec8",
       "en_sha256": "b154e16e38e5259eb272fcc9fb2b24c73f8452dd7df701c012f4a8eec9c77fd2",
       "origin": "ai"
@@ -295,19 +295,19 @@
       "origin": "ai"
     },
     "dataList[id=9743].simpleDesc[abilityID=97431].simpleDesc": {
-      "pl": "— opis skrócony] Zużywa dodatkowo Licznik Ładowania, by zadać dodatkowe obrażenia",
+      "pl": "Zużywa dodatkowo Licznik Ładowania, by zadać dodatkowe obrażenia",
       "kr_sha256": "a21070e9d1ba8795e2f37191fdffc674b21b78f5600810c6f21ded0563737820",
       "en_sha256": "b468bb87e0295765b501469d632227d7c93100dada2989d63596a344ff5b91dd",
       "origin": "ai"
     },
     "dataList[id=9743].simpleDesc[abilityID=97432].simpleDesc": {
-      "pl": "— opis skrócony] Maks. Licznik Ładowania +5",
+      "pl": "Maks. Licznik Ładowania +5",
       "kr_sha256": "3bd4a1089fec15bd42686d7eb2247e51379d07d916654059cbd0989109f64290",
       "en_sha256": "2d66e667bf80032c3c357250f594adadd585acf040b9471f98e25257b409e41e",
       "origin": "ai"
     },
     "dataList[id=9743].simpleDesc[abilityID=9743].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Monet/Moc Bazową i zadaje więcej obrażeń",
+      "pl": "Zyskuje Moc Monet/Moc Bazową i zadaje więcej obrażeń",
       "kr_sha256": "85f5c5cd9d0d3e990cdc083b4a6fbd4ea975cb4efa0a4d80dc8ca740dca4eec8",
       "en_sha256": "b154e16e38e5259eb272fcc9fb2b24c73f8452dd7df701c012f4a8eec9c77fd2",
       "origin": "ai"

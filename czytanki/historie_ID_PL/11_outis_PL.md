@@ -156,7 +156,7 @@ And...
 She had to, of course.
 It was no mere boast. She was certainly skilled enough to back up her own claims.
 
-## Lobotomy E.G.O::Magiczny Pocisk: historia Outis — Lobotomy E.G.O:: Zaczarowana Kula
+## Lobotomy E.G.O::Zaczarowana Kula: historia Outis — Lobotomy E.G.O:: Zaczarowana Kula
 
 'An ordeal is coming.'
 The child scoffed lightly despite the Marksman's serious declaration.
@@ -1042,7 +1042,7 @@ I will conclude my report here.
 | 11104 | Dyrektor Południowej Sekcji 6 Stowarzyszenia Seven: historia Outis | PL |
 | 11105 | Fikserka Biura Trzonowca: historia Outis | EN (fallback) |
 | 11106 | Południowa Sekcja 4 Stowarzyszenia Cinq: historia Outis | EN (fallback) |
-| 11107 | Lobotomy E.G.O::Magiczny Pocisk: historia Outis | EN (fallback) |
+| 11107 | Lobotomy E.G.O::Zaczarowana Kula: historia Outis | EN (fallback) |
 | 11108 | Główna Kamerdynerka Wichrowych Wzgórz: historia Outis | EN (fallback) |
 | 11109 | Studentka Pointylizmu Serdecznego: historia Outis | EN (fallback) |
 | 11110 | P11110 | EN (fallback) |

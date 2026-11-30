@@ -3637,7 +3637,7 @@
       "origin": "ai"
     },
     "dataList[id=1111509].levelList[level=3].desc": {
-      "pl": "[MiddleFatherSwordFourOutis] Umiejętność wyłącznie dla tego stanu\n[CantDuel]\n[CantChangeTarget]\nZewnętrzne efekty nie mogą ponownie użyć tej Umiejętności i nie uruchamia ona Umiejętności obrony\nMoc Końcowa +1 za każde 4 (suma [Combustion] i [Laceration] głównego celu) (maks. 3)\n[WhenUse] Moc Końcowa +1 i zadaje +10% obrażeń za każde 1 stosu [ReinforcedTattooSpiderOutis] (maks. 3, maks. 100%)\n[WhenUse] Jeżeli wśród celów ataku jest Dom Pajęczyn: Uczennica Środkowego Ishmael, zadaje +100% obrażeń\n[EndSkill] Zużywa cały [ResentmentSpiderOutis] i zyskuje 5 [ResentmentSpiderOutis]\n[EndSkill] Jeżeli celujący sojusznik ginie, zyskuje 10 [ResentmentSpiderOutis]",
+      "pl": "[MiddleFatherSwordFourOutis] Umiejętność wyłącznie dla tego stanu\n[CantDuel]\n[CantChangeTarget]\nZewnętrzne efekty nie mogą ponownie użyć tej Umiejętności i nie uruchamia ona Umiejętności obrony\nMoc Końcowa +1 za każde 4 (suma [Combustion] i [Laceration] głównego celu) (maks. 3)\n[WhenUse] Moc Końcowa +1 i zadaje +10% obrażeń za każde 1 stosu [ReinforcedTattooSpiderOutis] (maks. 3, maks. 100%)\n[WhenUse] Jeżeli wśród celów ataku jest Dom Pająków: Uczennica ze Środkowego Palca Ishmael, zadaje +100% obrażeń\n[EndSkill] Zużywa cały [ResentmentSpiderOutis] i zyskuje 5 [ResentmentSpiderOutis]\n[EndSkill] Jeżeli celujący sojusznik ginie, zyskuje 10 [ResentmentSpiderOutis]",
       "kr_sha256": "9142a81f74147be6edcc26ec703374aff470917c46365c629f58ad260774b020",
       "en_sha256": "0a2dc2cfc80ec8b669d3b17cd5ee46980f95d3c16d0f891fbffdb593a1a7d584",
       "origin": "ai"

@@ -4747,7 +4747,7 @@
       "origin": "ai"
     },
     "dataList[id=40501].skinItemTitle": {
-      "pl": "[Fasadowe] Nocne Pożegnanie z Domem",
+      "pl": "[Fasadowe] Noc, gdy trzeba było opuścić dom",
       "kr_sha256": "5780c48868c6548ec21e1442a2ff5f126af059f19d0da71ddd0fa8f29b01be5f",
       "en_sha256": "f01fc4afa9e161f5992e6fe36d867d1c4d0362b812f28c338aa72d31b4a2a8c1",
       "origin": "ai"
@@ -4765,7 +4765,7 @@
       "origin": "ai"
     },
     "dataList[id=9999].title": {
-      "pl": "— tytuł] Czerwone Spojrzenie",
+      "pl": "Czerwone Spojrzenie",
       "kr_sha256": "39739d74dd388d350cb97d9784b92b0fc0b9470086a39193d9c718185630adef",
       "en_sha256": "fa336e27323267f1a91043514b671f3038f70b1975a51c9c901b7dab3ef5e650",
       "origin": "ai"

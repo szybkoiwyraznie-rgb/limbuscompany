@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=19210].simpleDesc[abilityID=19210].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje [ParryingResultUp]",
+      "pl": "Zyskuje [ParryingResultUp]",
       "kr_sha256": "19d684adf56d53dd27cba6c5f592801021b2380d7fea968bd7127c58329ea7bb",
       "en_sha256": "7134cfe858e0676e4b3a1437ffe7ec116180ad5b2cf9a65ac13738501e671ce5",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=19219].simpleDesc[abilityID=19219].simpleDesc": {
-      "pl": "— opis skrócony] Cel staje się podatniejszy na dany typ ataku",
+      "pl": "Cel staje się podatniejszy na dany typ ataku",
       "kr_sha256": "b4ad40dab12d2cdad39b87498a2ba241b5e352fd0cb6d1f5418900084e0ebf30",
       "en_sha256": "904fc328319e1b038dbfcecc092ac0172a4e31aba31e6bc943a1f929a829cce3",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=19225].simpleDesc[abilityID=19225].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętność 3 zadaje więcej obrażeń",
+      "pl": "Umiejętność 3 zadaje więcej obrażeń",
       "kr_sha256": "6206eb33c6c324549932b20cd602953d81096bb1036ec1e2026ffed49981727b",
       "en_sha256": "ce615ddfe5e151a97f55fae5ed8e5b2ee6fabeb9352d9918b3af035c03324411",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=29210].simpleDesc[abilityID=29210].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje [ParryingResultUp]",
+      "pl": "Zyskuje [ParryingResultUp]",
       "kr_sha256": "19d684adf56d53dd27cba6c5f592801021b2380d7fea968bd7127c58329ea7bb",
       "en_sha256": "7134cfe858e0676e4b3a1437ffe7ec116180ad5b2cf9a65ac13738501e671ce5",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=29219].simpleDesc[abilityID=29219].simpleDesc": {
-      "pl": "— opis skrócony] Cel staje się podatniejszy na dany typ ataku",
+      "pl": "Cel staje się podatniejszy na dany typ ataku",
       "kr_sha256": "b4ad40dab12d2cdad39b87498a2ba241b5e352fd0cb6d1f5418900084e0ebf30",
       "en_sha256": "904fc328319e1b038dbfcecc092ac0172a4e31aba31e6bc943a1f929a829cce3",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=29225].simpleDesc[abilityID=29225].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętność 3 zadaje więcej obrażeń",
+      "pl": "Umiejętność 3 zadaje więcej obrażeń",
       "kr_sha256": "6206eb33c6c324549932b20cd602953d81096bb1036ec1e2026ffed49981727b",
       "en_sha256": "ce615ddfe5e151a97f55fae5ed8e5b2ee6fabeb9352d9918b3af035c03324411",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=9207].simpleDesc[abilityID=9207].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętności E.G.O zadają więcej (lub mniej) obrażeń",
+      "pl": "Umiejętności E.G.O zadają więcej (lub mniej) obrażeń",
       "kr_sha256": "5a314b71659ae8b4e11ca01c34cdf6d4623768e2e8134278b7b39a6767b95c5b",
       "en_sha256": "5707c6b620a932c4a9b485a278e06ff1b9c8ca8aa8bde4e528c954476ecddfbd",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=9208].simpleDesc[abilityID=9208].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Końcową",
+      "pl": "Zyskuje Moc Końcową",
       "kr_sha256": "2bc31f59ee2ff488a9edef17642ea1b967fc924ec0246be220fe6c9f1c330608",
       "en_sha256": "836b906012f799234574810e3ee46bf38df66715e871b9f58f1e200c6f4816b3",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=9210].simpleDesc[abilityID=9210].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje [ParryingResultUp]",
+      "pl": "Zyskuje [ParryingResultUp]",
       "kr_sha256": "19d684adf56d53dd27cba6c5f592801021b2380d7fea968bd7127c58329ea7bb",
       "en_sha256": "7134cfe858e0676e4b3a1437ffe7ec116180ad5b2cf9a65ac13738501e671ce5",
       "origin": "ai"
@@ -193,19 +193,19 @@
       "origin": "ai"
     },
     "dataList[id=9211].simpleDesc[abilityID=92111].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętności Zatonięcia zadają więcej obrażeń",
+      "pl": "Umiejętności Zatonięcia zadają więcej obrażeń",
       "kr_sha256": "535f8a01e2d10318e46ff11516bf37b0b97c53ffa87eeb87074c3e5ebd35f41c",
       "en_sha256": "967d58539f9cea9b5313aadba719f5b0a7a5f470ff9e351d7a270c6d82debf6e",
       "origin": "ai"
     },
     "dataList[id=9211].simpleDesc[abilityID=92112].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętności Zatonięcia zyskują Moc Monet/Bazową",
+      "pl": "Umiejętności Zatonięcia zyskują Moc Monet/Bazową",
       "kr_sha256": "1d5588c68b952cf2998a6853ea63cccc08005b742750e9a50b9f4e731c704b7a",
       "en_sha256": "2468cad88d45e5ab7e735ded543310b8525553e9b0a77163a409552ec236d46d",
       "origin": "ai"
     },
     "dataList[id=9211].simpleDesc[abilityID=9211].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętności Zatonięcia zyskują Moc Końcową",
+      "pl": "Umiejętności Zatonięcia zyskują Moc Końcową",
       "kr_sha256": "f229a8ad448bcb8c3311ed673a7413d8101d7bf97f277d825c2719499fd1ea49",
       "en_sha256": "62c5cef9d4badb75f65407e35bd03751cb3ceab2b37bca5a81ac26e7cf5ea03c",
       "origin": "ai"
@@ -223,13 +223,13 @@
       "origin": "ai"
     },
     "dataList[id=9212].simpleDesc[abilityID=92121].simpleDesc": {
-      "pl": "— opis skrócony] Przy Trafieniu Krytycznym z pewną szansą zyskuje [PenetrateResultUp] na następną turę; gdy warunek spełniony, zyskuje [PlusCoinValueUp] i zwiększa wartość ujemnych efektów",
+      "pl": "Przy Trafieniu Krytycznym z pewną szansą zyskuje [PenetrateResultUp] na następną turę; gdy warunek spełniony, zyskuje [PlusCoinValueUp] i zwiększa wartość ujemnych efektów",
       "kr_sha256": "71b2e95e293d0fc3f6c10eee39bd811c87f7153797b08afe8385a30f3a2c2b9a",
       "en_sha256": "922b0890ef870e3447c454bfbed4ffc8245bfa28e88680ac06aced82bf33e104",
       "origin": "ai"
     },
     "dataList[id=9212].simpleDesc[abilityID=92122].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje [PenetrateResultUp], [Protection] i [CriticalDamageUp]",
+      "pl": "Zyskuje [PenetrateResultUp], [Protection] i [CriticalDamageUp]",
       "kr_sha256": "e4be958b37cb2839b001c999d25b38fe73b010cf58add2873bb2c6e1e3f272e3",
       "en_sha256": "5588ba6b13d7a4a97784b5e20efd543946c8ae521e5dd0e51a89a61db2f235ed",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=9212].simpleDesc[abilityID=9212].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Oddech",
+      "pl": "Zyskuje Oddech",
       "kr_sha256": "e2d3c43ef3655c2edb5777b5306530fe1b33aae8e4d5d85ac8aa5e32401265df",
       "en_sha256": "93ffe35ad62ef7d01d5a24e10bb8026619c3ac513715e97a06701169d2f329ae",
       "origin": "ai"
@@ -259,25 +259,25 @@
       "origin": "ai"
     },
     "dataList[id=9213].simpleDesc[abilityID=92131].simpleDesc": {
-      "pl": "— opis skrócony] Odzyskuje HP i zyskuje [SwirlingBloodPersonality]",
+      "pl": "Odzyskuje HP i zyskuje [SwirlingBloodPersonality]",
       "kr_sha256": "365384d5a761bc78db11909f99159ee20e2af8370a072618db38a4e7e5f11f75",
       "en_sha256": "2b402d003136a50571684e343df51405e90eb54834a123a26825402b9b01b34c",
       "origin": "ai"
     },
     "dataList[id=9213].simpleDesc[abilityID=92132].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Wzrost Mocy Ataku",
+      "pl": "Zyskuje Wzrost Mocy Ataku",
       "kr_sha256": "c540f8e6815e66e7b0d74bdb56d3912d3552fceb28959011607e1e7b7c1e8410",
       "en_sha256": "ac20cfea14d8f5193462b4abfec8ccd793e20ddcb72a4095aefdcb39098cc37d",
       "origin": "ai"
     },
     "dataList[id=9213].simpleDesc[abilityID=92133].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Moc Krwawienia i Liczniki Krwawienia",
+      "pl": "Nakłada Moc Krwawienia i Liczniki Krwawienia",
       "kr_sha256": "01a4f33c0a145e24e75a4d0d3cbc76c803c759bbae94d2c68e0c4723a619a703",
       "en_sha256": "4d38070e6b95b92c9fa3dcb3fc6fdaf6fb61f030bb81e14f3d4ed8d6ec7b54fa",
       "origin": "ai"
     },
     "dataList[id=9213].simpleDesc[abilityID=9213].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Monet podstawowych Umiejętności",
+      "pl": "Zyskuje Moc Monet podstawowych Umiejętności",
       "kr_sha256": "b3b246f7134065d86e1db871c2bd611b11d17151b02a7b588c149fe8e3cd75dd",
       "en_sha256": "2a1e84bf5809d0e140f7716aff2e7830575200f27a89d0942276ff90a0f7b982",
       "origin": "ai"
@@ -295,13 +295,13 @@
       "origin": "ai"
     },
     "dataList[id=9214].simpleDesc[abilityID=92141].simpleDesc": {
-      "pl": "— opis skrócony] Wybuch Wstrząsu dodatkowo podnosi Próg Przełamania",
+      "pl": "Wybuch Wstrząsu dodatkowo podnosi Próg Przełamania",
       "kr_sha256": "8b69dd7c7aefa49a0607ccc4ff4db15212ec6ab755fbdeec8822ecc8b18ecb44",
       "en_sha256": "0149a6aa34c82f62ed3a4c3e2053c2c6e3961b457fb3d09302ed818fa68e6aa2",
       "origin": "ai"
     },
     "dataList[id=9214].simpleDesc[abilityID=9214].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Podpalenie",
+      "pl": "Nakłada Podpalenie",
       "kr_sha256": "91af2e6d7907b56df965aa2f3365f1da6900d16faaf688a76615a065fd93435a",
       "en_sha256": "96da42d883e6b12d67a8c0f4d1fca7d9ed76d711204d66d1b4e7e11efdca64fd",
       "origin": "ai"
@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[id=9215].simpleDesc[abilityID=9215].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Starcia i zadaje więcej obrażeń",
+      "pl": "Zyskuje Moc Starcia i zadaje więcej obrażeń",
       "kr_sha256": "dece10534d1f027bb9d8dda383e12901d998b5ed2a9cb23fdf4c146b7636d88d",
       "en_sha256": "b1e79f460752cb68b355ded80e50a914c72293210c745654e9fd7b7267bdf5dd",
       "origin": "ai"
@@ -337,7 +337,7 @@
       "origin": "ai"
     },
     "dataList[id=9216].simpleDesc[abilityID=9216].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętności zyskują Moc i zadają więcej obrażeń",
+      "pl": "Umiejętności zyskują Moc i zadają więcej obrażeń",
       "kr_sha256": "6ebe455fa10c007be02ee4e5921261724f36cdafe1fb6c68c48bb8b35e13994b",
       "en_sha256": "d313d57be296a61361d9506f74550b55388f12888b2cf11f0470723cbe0af412",
       "origin": "ai"
@@ -355,13 +355,13 @@
       "origin": "ai"
     },
     "dataList[id=9217].simpleDesc[abilityID=92171].simpleDesc": {
-      "pl": "— opis skrócony] Tożsamości Wskaziciela otrzymują obrażenia i zyskują Wzrost Mocy na następną turę",
+      "pl": "Tożsamości Wskaziciela otrzymują obrażenia i zyskują Wzrost Mocy na następną turę",
       "kr_sha256": "f03daf2acb319be9b70d1d58611d27ffa436604ad9a467052ca294c46dab315b",
       "en_sha256": "2aa1ca8dcc6120a8a15564bd46eb8727b924292c8d2221400b9ab53c7f447d80",
       "origin": "ai"
     },
     "dataList[id=9217].simpleDesc[abilityID=9217].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Wzrost Mocy Przygnębienia. Jeżeli Tożsamość jest z Wskaziciela, zamiast tego Wzrost Mocy Ataku",
+      "pl": "Zyskuje Wzrost Mocy Przygnębienia. Jeżeli Tożsamość jest z Wskaziciela, zamiast tego Wzrost Mocy Ataku",
       "kr_sha256": "8baf2583914ef430c2427b4c4a2ed60e729838f7b7abe15a3f5cd0c44104b166",
       "en_sha256": "2e2431693d0640d8660a195e18596caf9c7c8dffcf7145f896f61f9df043eabe",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=9218].simpleDesc[abilityID=9218].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Oddechu i Liczniki Oddechu",
+      "pl": "Zyskuje Moc Oddechu i Liczniki Oddechu",
       "kr_sha256": "0973099bd3183aee09a7969b6b0b9975d10b3f75f67ad40013a4147ae179b606",
       "en_sha256": "40d3196fb352a229ede4f5d81b075de07dcfb5dba04bc5827bd8126acd7c9871",
       "origin": "ai"
@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=9219].simpleDesc[abilityID=9219].simpleDesc": {
-      "pl": "— opis skrócony] Cel staje się podatniejszy na dany typ ataku",
+      "pl": "Cel staje się podatniejszy na dany typ ataku",
       "kr_sha256": "b4ad40dab12d2cdad39b87498a2ba241b5e352fd0cb6d1f5418900084e0ebf30",
       "en_sha256": "904fc328319e1b038dbfcecc092ac0172a4e31aba31e6bc943a1f929a829cce3",
       "origin": "ai"
@@ -433,13 +433,13 @@
       "origin": "ai"
     },
     "dataList[id=9221].simpleDesc[abilityID=92211].simpleDesc": {
-      "pl": "— opis skrócony] Zmniejsza Liczniki Podpalenia",
+      "pl": "Zmniejsza Liczniki Podpalenia",
       "kr_sha256": "0bece3f924ec459f0ce979ca3c8431f4295883cdb4fb6f0f30e3844bce02cc1a",
       "en_sha256": "1e1af086375191f90c54274c5288f9f3b521684738063585a5af7d00280f3618",
       "origin": "ai"
     },
     "dataList[id=9221].simpleDesc[abilityID=9221].simpleDesc": {
-      "pl": "— opis skrócony] Zwiększa Liczniki Krwawienia i Podpalenia",
+      "pl": "Zwiększa Liczniki Krwawienia i Podpalenia",
       "kr_sha256": "b565b7dd2f539b1145e9e4c194f23199df5ee43c396a61042948f31db9b44432",
       "en_sha256": "ec70568856f609acb4527172fb0f71b57e0faaa9917b249499401f45f4959809",
       "origin": "ai"
@@ -475,13 +475,13 @@
       "origin": "ai"
     },
     "dataList[id=9223].simpleDesc[abilityID=92231].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje [PlusCoinValueUp]",
+      "pl": "Zyskuje [PlusCoinValueUp]",
       "kr_sha256": "c38c3e8bffed454747883ef5554ac4c77497ae9ed5abc0f6526778a4370f6b8a",
       "en_sha256": "391cccf0a4945d89ca929233020e5705193b976e9189b9b5ba8947ce4734a667",
       "origin": "ai"
     },
     "dataList[id=9223].simpleDesc[abilityID=9223].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada [ObjectOfExploration]",
+      "pl": "Nakłada [ObjectOfExploration]",
       "kr_sha256": "060bf02917516339827adb0fe25188df7b1cb5860ada70523703795df270b9c8",
       "en_sha256": "c6ae6c26fd01c8046e0a40392d8fdf8da2f3ae4365f8230236a3e245b21b3fe8",
       "origin": "ai"
@@ -499,19 +499,19 @@
       "origin": "ai"
     },
     "dataList[id=9224].simpleDesc[abilityID=92241].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada [ObjectOfExploration]",
+      "pl": "Nakłada [ObjectOfExploration]",
       "kr_sha256": "060bf02917516339827adb0fe25188df7b1cb5860ada70523703795df270b9c8",
       "en_sha256": "c6ae6c26fd01c8046e0a40392d8fdf8da2f3ae4365f8230236a3e245b21b3fe8",
       "origin": "ai"
     },
     "dataList[id=9224].simpleDesc[abilityID=92242].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje [GreatAesthetics]",
+      "pl": "Zyskuje [GreatAesthetics]",
       "kr_sha256": "b8eb901db0dc74e2f06bdbdf5b21294eeb01bfcca925939c9cb738c880bcfe8a",
       "en_sha256": "dda0386e607c6ec3f890035a49036ce0f5b583f10f2c671be257d2a6797e47dd",
       "origin": "ai"
     },
     "dataList[id=9224].simpleDesc[abilityID=9224].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje [Inspire]",
+      "pl": "Zyskuje [Inspire]",
       "kr_sha256": "54306298d3af2d1c32ee4f7fe2b7d97e83fb7980e621336ce0e0c27241b120d6",
       "en_sha256": "8d26921e572c7bb3210982d45ff5162778816cc9e8d907e869b4371ea92f72dc",
       "origin": "ai"
@@ -529,13 +529,13 @@
       "origin": "ai"
     },
     "dataList[id=9225].simpleDesc[abilityID=9225].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętność 3 zadaje więcej obrażeń",
+      "pl": "Umiejętność 3 zadaje więcej obrażeń",
       "kr_sha256": "6206eb33c6c324549932b20cd602953d81096bb1036ec1e2026ffed49981727b",
       "en_sha256": "ce615ddfe5e151a97f55fae5ed8e5b2ee6fabeb9352d9918b3af035c03324411",
       "origin": "ai"
     },
     "dataList[id=9226].desc": {
-      "pl": "Na początku walki sojusznicy z Tarczą zyskują 1 [CriticalDamageUp]\nPrzy trafieniu Umiejętnością sojusznika z Trafieniem Krytycznym, ta Tożsamość zyskuje Tarczę równą (wartość [Breath]/5) na następną turę (maks. 15)\n\n[Efekt wyłącznie dla Domu Pajęczyn: Ucznia Małego Palca Sinclaira]\nNa koniec walki, jeżeli Liczniki [Breath] przekraczają 30, zużywa 10 Liczników [Breath], by odrzucić 1 Umiejętność o najniższej Randze ze wszystkich swoich slotów Umiejętności (1 raz na turę)\nNie stosuje efektu Daru E.G.O „Trunek z Beczki”: na koniec walki, jeżeli Moc [Breath] przekracza 40, zużycia 15 Mocy [Breath], by odrzucić 1 Umiejętność o najniższej Randze ze wszystkich swoich slotów Umiejętności",
+      "pl": "Na początku walki sojusznicy z Tarczą zyskują 1 [CriticalDamageUp]\nPrzy trafieniu Umiejętnością sojusznika z Trafieniem Krytycznym, ta Tożsamość zyskuje Tarczę równą (wartość [Breath]/5) na następną turę (maks. 15)\n\n[Efekt wyłącznie dla Domu Pająków: Ucznia z Małego Palca Sinclaira]\nNa koniec walki, jeżeli Liczniki [Breath] przekraczają 30, zużywa 10 Liczników [Breath], by odrzucić 1 Umiejętność o najniższej Randze ze wszystkich swoich slotów Umiejętności (1 raz na turę)\nNie stosuje efektu Daru E.G.O „Trunek z Beczki”: na koniec walki, jeżeli Moc [Breath] przekracza 40, zużycia 15 Mocy [Breath], by odrzucić 1 Umiejętność o najniższej Randze ze wszystkich swoich slotów Umiejętności",
       "kr_sha256": "1d6117f496625504f76db479b53998b2bf2809c325bc2f626fb8182b3e03a212",
       "en_sha256": "8e37069ffd61a118293557593e7172bf3f6405df97ceb0005dc6b14e569acbab",
       "origin": "ai"
@@ -553,13 +553,13 @@
       "origin": "ai"
     },
     "dataList[id=9226].simpleDesc[abilityID=92262].simpleDesc": {
-      "pl": "— opis skrócony] Efekt wyłącznie dla Domu Pajęczyn: Ucznia Małego Palca Sinclaira",
+      "pl": "Efekt wyłącznie dla Domu Pająków: Ucznia z Małego Palca Sinclaira",
       "kr_sha256": "d4df43404d3298f9ffef0aa65f2622572ae038a52bc512de84a02b1b25ec0152",
       "en_sha256": "41ce485944db05c374eeb612876c755ff19386ed2edef3ff73bda0884827fe76",
       "origin": "ai"
     },
     "dataList[id=9226].simpleDesc[abilityID=9226].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje [CriticalDamageUp]",
+      "pl": "Zyskuje [CriticalDamageUp]",
       "kr_sha256": "a3b3da9ae61c83bada4f61c583b6e95cdaf479b829298e1bf60ac00ec662c31e",
       "en_sha256": "1b57d358af87ef7ff248a6f06cbdc99afe3e0caf9dd10bbd69b723ecc77b6e00",
       "origin": "ai"
@@ -577,7 +577,7 @@
       "origin": "ai"
     },
     "dataList[id=9227].simpleDesc[abilityID=9227].simpleDesc": {
-      "pl": "— opis skrócony] Otrzymuje więcej obrażeń i traci Moc Starcia",
+      "pl": "Otrzymuje więcej obrażeń i traci Moc Starcia",
       "kr_sha256": "aeb10945973ac7ba69e60d1bff91cae9177cc1f12098fcc33caec5d7c5bb447f",
       "en_sha256": "d6e0836d99fb1010c122fe94c2c5b0a4326240071c2f78a6c024ee368808b41f",
       "origin": "ai"
@@ -595,7 +595,7 @@
       "origin": "ai"
     },
     "dataList[id=9228].simpleDesc[abilityID=9228].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje więcej obrażeń",
+      "pl": "Zadaje więcej obrażeń",
       "kr_sha256": "36172b63b260716322c431d7fa608d7138928b5939e1913be88ab8bb271ab4c6",
       "en_sha256": "9c84373452281ddd1e1615423bc0e05af41ca864ab48d5c0a009492e2678f459",
       "origin": "ai"
@@ -613,7 +613,7 @@
       "origin": "ai"
     },
     "dataList[id=9229].simpleDesc[abilityID=9229].simpleDesc": {
-      "pl": "— opis skrócony] Zmniejsza Szybkość",
+      "pl": "Zmniejsza Szybkość",
       "kr_sha256": "d60ea566e172442a2b54376e64224e117eeadad7868f1ae664e97d0839a887f0",
       "en_sha256": "d6443a260376ab47de7f39088c202dadd6bfc1a714c368e0943cf8ac5ad5a1a1",
       "origin": "ai"
@@ -631,7 +631,7 @@
       "origin": "ai"
     },
     "dataList[id=9230].simpleDesc[abilityID=9230].simpleDesc": {
-      "pl": "— opis skrócony] Zwiększa Szybkość i Moc Końcową",
+      "pl": "Zwiększa Szybkość i Moc Końcową",
       "kr_sha256": "96a9fef0b646e5ca742a440f91b8e43f1bf403c10a8142c24dad7380a8e6bb62",
       "en_sha256": "d181105e8bf5af47d069ebff11cd8799b4a84796cbbd47f11c3c5d038d5e0a95",
       "origin": "ai"
@@ -667,7 +667,7 @@
       "origin": "ai"
     },
     "dataList[id=9232].simpleDesc[abilityID=9232].simpleDesc": {
-      "pl": "— opis skrócony] Wychodzi z Przełamania; usuwa ujemny efekt",
+      "pl": "Wychodzi z Przełamania; usuwa ujemny efekt",
       "kr_sha256": "e1b00aec532f2f6b6d7eebfd01203efc83096b8cd1501f94d2200576b7f5bf95",
       "en_sha256": "a4dd51f98727ffb71f5a8997cd76d6d44be5614d705a45e5b23da9e77ad7bb90",
       "origin": "ai"
@@ -679,13 +679,13 @@
       "origin": "ai"
     },
     "dataList[id=9242].name": {
-      "pl": "Pluszak Bongy",
+      "pl": "Pluszak Bongi",
       "kr_sha256": "5dd547e1b1708112c07d9c80d2035338b07d0f774d952e21057c51ae202d0f4c",
       "en_sha256": "1a16ebd09bd0038b21cff23649188beb7ff7560da3e0e73581f4c2dbb4520ebc",
       "origin": "ai"
     },
     "dataList[id=9242].simpleDesc[abilityID=92421].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje [Enhancement]",
+      "pl": "Zyskuje [Enhancement]",
       "kr_sha256": "07385e0993beacc77a76d7cd7d3496c435c8064ad30b890a78bfa62e8c99006e",
       "en_sha256": "71fe97129d4b1e165ef3ac1516c4c980e86061b437cb1a13632402fb0206d6d2",
       "origin": "ai"
@@ -793,25 +793,25 @@
       "origin": "ai"
     },
     "dataList[id=9257].simpleDesc[abilityID=92571].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje +25% obrażeń Niezniszczalnymi Monetami",
+      "pl": "Zadaje +25% obrażeń Niezniszczalnymi Monetami",
       "kr_sha256": "a5ec56002ed5c3e78f0edd8b2180d481beb28d6281c107054f1381464679faee",
       "en_sha256": "90860c3ef8c29bec45705387a6c9a71b0ea1b0d2034ec8844f1067d54851dabc",
       "origin": "ai"
     },
     "dataList[id=9257].simpleDesc[abilityID=92572].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje +50% obrażeń wrogom z Celem Nakazu",
+      "pl": "Zadaje +50% obrażeń wrogom z Celem Nakazu",
       "kr_sha256": "c1ed780a02a93fef912bb0d007291a31d088dd3f6c5f13e178a9c0bff139d8a4",
       "en_sha256": "899942b4b7c2d1ec5e144c0e7219ce5c81dd0ceb2b620b674bebcbf26974a0be",
       "origin": "ai"
     },
     "dataList[id=9257].simpleDesc[abilityID=9257].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Starcia proporcjonalnie do sumy Zatonięcia celu i Oddechu jednostki",
+      "pl": "Zyskuje Moc Starcia proporcjonalnie do sumy Zatonięcia celu i Oddechu jednostki",
       "kr_sha256": "8a07487fb4ef780c322b47ee1ddc4ddc88932ba5bf554e2f04a3ee85de1c05ca",
       "en_sha256": "72150363d6ff467832ebae5efca13b32713e7440ddddb8811307174fee6d1e67",
       "origin": "ai"
     },
     "dataList[id=9257].simpleDesc[abilityID=98270].simpleDesc": {
-      "pl": "— opis skrócony] Sojusznicy znacząco zyskują Moc Monet lub Moc Końcową",
+      "pl": "Sojusznicy znacząco zyskują Moc Monet lub Moc Końcową",
       "kr_sha256": "ac56c5f4bad4035f2b46c4dbe1d7ec029c2df9f2a8a30882f3e26a64ba0eb5fd",
       "en_sha256": "2227eed7abe22fed2145f58cb26f1bf0beee1f87e08742fb566a5b8a630dfc79",
       "origin": "ai"
@@ -841,7 +841,7 @@
       "origin": "ai"
     },
     "dataList[id=9273].desc": {
-      "pl": "Za każdą pokonaną Tożsamość sojusznika Poziom Ataku i Poziom Obrony wszystkich sojuszników rośnie o 1 (maks. 10)\n\nJeżeli Ostrze Domu Pajęczyn Ryōshū jest w składzie decku, po śmierci Tożsamości innej niż Ostrze Domu Pajęczyn Ryōshū nie następuje wskrzeszenie po zakończeniu walki (piętra bossów, ukończenie Ukrytego Węzła)\n\n[Efekt wyłącznie dla Tożsamości na Przydziale #1]\n\nNa początku tury, jeżeli wszyscy sojusznicy poza jednostką są pokonani, zyskuje [RedButterfly]\n\n[Efekt wyłącznie dla Ostrza Domu Pajęczyn Ryōshū]\n\nPrzy pierwszym pojawieniu się na polu spotkania zyskuje 5 [PhantomIncisionTotalID] za każdą pokonaną Tożsamość sojusznika frakcji Domu Pajęczyn\nZa każde 2 pokonane Tożsamości sojusznika frakcji Domu Pajęczyn zyskuje Moc Końcową +1, Moc Monet +1 i +10% zadawanych obrażeń (każdy maks. 3, 30%)\nJeżeli nie ma żywych sojuszników poza Ostrzem Domu Pajęczyn Ryōshū, wszystkie korekty wyborów +12",
+      "pl": "Za każdą pokonaną Tożsamość sojusznika Poziom Ataku i Poziom Obrony wszystkich sojuszników rośnie o 1 (maks. 10)\n\nJeżeli Ostrze Domu Pająków Ryōshū jest w składzie decku, po śmierci Tożsamości innej niż Ostrze Domu Pająków Ryōshū nie następuje wskrzeszenie po zakończeniu walki (piętra bossów, ukończenie Ukrytego Węzła)\n\n[Efekt wyłącznie dla Tożsamości na Przydziale #1]\n\nNa początku tury, jeżeli wszyscy sojusznicy poza jednostką są pokonani, zyskuje [RedButterfly]\n\n[Efekt wyłącznie dla Ostrza Domu Pająków Ryōshū]\n\nPrzy pierwszym pojawieniu się na polu spotkania zyskuje 5 [PhantomIncisionTotalID] za każdą pokonaną Tożsamość sojusznika frakcji Domu Pająków\nZa każde 2 pokonane Tożsamości sojusznika frakcji Domu Pająków zyskuje Moc Końcową +1, Moc Monet +1 i +10% zadawanych obrażeń (każdy maks. 3, 30%)\nJeżeli nie ma żywych sojuszników poza Ostrzem Domu Pająków Ryōshū, wszystkie korekty wyborów +12",
       "kr_sha256": "457e6a63fad17be27be962212dad8a98d2f54bc069c2afc0f358475c14c1f21d",
       "en_sha256": "fdebb964963e0e34a5e412f855fd03cb3700e54b2437efd42e832d6b7326b7b8",
       "origin": "ai"
@@ -853,25 +853,25 @@
       "origin": "ai"
     },
     "dataList[id=9273].simpleDesc[abilityID=92731].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje [RedButterfly]",
+      "pl": "Zyskuje [RedButterfly]",
       "kr_sha256": "af6086949fb66eabf620657ecbff1f5e779134e8c71b74349f6bce8e8c06f8a7",
       "en_sha256": "b062b501584f3662bd75f2a0d2cc7dec20971fb3e6c52473066d723d9beab975",
       "origin": "ai"
     },
     "dataList[id=9273].simpleDesc[abilityID=92732].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje [PhantomIncisionTotalID]",
+      "pl": "Zyskuje [PhantomIncisionTotalID]",
       "kr_sha256": "b0607620acbe4f2e0989e654bb18ea9bcb2f10daf3f044e51152eb8cfd3eb8e9",
       "en_sha256": "bba8cbc565dfef0e0d34e1ed35454a1d1b9637bb81f4c1d60a2693e7e8502bc1",
       "origin": "ai"
     },
     "dataList[id=9273].simpleDesc[abilityID=92733].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Końcową, Moc Monet i zadaje więcej obrażeń",
+      "pl": "Zyskuje Moc Końcową, Moc Monet i zadaje więcej obrażeń",
       "kr_sha256": "24205450634786dcb328a48d10d695f1ee2413eaf89eba831cc9a9df1116d2c7",
       "en_sha256": "02ba695a03a2b4e0cdad8f8c905a7fa60960924740fe504a635b4fa547535102",
       "origin": "ai"
     },
     "dataList[id=9273].simpleDesc[abilityID=9273].simpleDesc": {
-      "pl": "— opis skrócony] Zwiększa Poziom Ataku i Poziom Obrony",
+      "pl": "Zwiększa Poziom Ataku i Poziom Obrony",
       "kr_sha256": "7ceedabef1794a25e5c9e53f5920cc5caa7e912afcfcc05f0c9c9a88a3bc420b",
       "en_sha256": "2c4b1ab8b55a2d89e54ad623defc81f89ccca3f736d02cbfa3fff9f6f607faf7",
       "origin": "ai"
@@ -961,7 +961,7 @@
       "origin": "ai"
     },
     "dataList[id=9282].desc": {
-      "pl": "Na początku tury uruchamia się, gdy są co najmniej 3 Tożsamości <noparse>Biura Świtu</noparse> (wliczając jednostki zapasowe)\nJeżeli to pierwsza tura, nakłada 2 [DawnLight] na wszystkich sojuszników\nNa początku walki Biuro Świtu Fikser Sinclair odzyskuje 10 Poczytalności, a próg Poczytalności wejścia w stan Niestabilne E.G.O::Woskowe Skrzydło przez efekt pasywki „Niestabilna Skorupa Ego” maleje do 25\n\n[Efekt wyłącznie dla Tożsamości <noparse>Biura Świtu</noparse>]\nPrzy trafieniu atakiem podstawową Umiejętnością nakłada na cel 2 [Combustion] i 2 [Vibration] (1 raz na Umiejętność)\nTożsamości <noparse>Biura Świtu</noparse> są traktowane jako Tożsamości nakładające [Combustion] i [Vibration]\n- Dzięki temu efektowi podstawowe Umiejętności są traktowane jako Umiejętności nakładające [Combustion] i [Vibration]\nJeżeli na początku spotkania Tożsamość Biuro Świtu Fikser Faust jest na polu, nakłada 1 [Firstlight]",
+      "pl": "Na początku tury uruchamia się, gdy są co najmniej 3 Tożsamości <noparse>Biura Świtu</noparse> (wliczając jednostki zapasowe)\nJeżeli to pierwsza tura, nakłada 2 [DawnLight] na wszystkich sojuszników\nNa początku walki Fikser Biura Jutrzenka Sinclair odzyskuje 10 Poczytalności, a próg Poczytalności wejścia w stan Niestabilne E.G.O::Woskowe Skrzydło przez efekt pasywki „Niestabilna Skorupa Ego” maleje do 25\n\n[Efekt wyłącznie dla Tożsamości <noparse>Biura Świtu</noparse>]\nPrzy trafieniu atakiem podstawową Umiejętnością nakłada na cel 2 [Combustion] i 2 [Vibration] (1 raz na Umiejętność)\nTożsamości <noparse>Biura Świtu</noparse> są traktowane jako Tożsamości nakładające [Combustion] i [Vibration]\n- Dzięki temu efektowi podstawowe Umiejętności są traktowane jako Umiejętności nakładające [Combustion] i [Vibration]\nJeżeli na początku spotkania Tożsamość Fikser Biura Jutrzenka Faust jest na polu, nakłada 1 [Firstlight]",
       "kr_sha256": "4b0a9e6ae56d77f63c3b1588689b57533675db96bc66fda28d05dc4cd60381fe",
       "en_sha256": "000df2d1d13756f61fceca508e9e8079d7f851f43fbbea8cb8d8a2c1b7a9947a",
       "origin": "ai"
@@ -973,7 +973,7 @@
       "origin": "ai"
     },
     "dataList[id=9283].desc": {
-      "pl": "Na początku tury uruchamia się, gdy są co najmniej 3 Tożsamości Kciuka (liczone na polu)\nTożsamości Kciuka zyskują na początku tury 1 [PlusCoinValueUp] i 2 [AttackDmgUp]\nTożsamości Kciuka zyskują 1 [AttackUp] za każdą Tożsamość Kciuka na polu (maks. 4)\nZadaje +1% obrażeń za każdą wartość [VibrationIgnition] celu (maks. 20%)\n- Jeżeli Umiejętność zużywa [Bullet], dodatkowo +1% (maks. 20%)\n- Jeżeli Tożsamość należy do Kciuka, dodatkowo +1% (maks. 20%)\n\nJeżeli [VibrationExplosion] zostało wywołane efektem Umiejętności jednostki, zyskuje 2 [AttackUp] na następną turę (3 razy na turę)\n\nNa koniec ataku Umiejętnością 3 Dom Pajęczyn: Ojciec Kciuka Rodion nakłada 1 [EvolvingManual] na Dom Pajęczyn: Ucznia Kciuka Heathcliff",
+      "pl": "Na początku tury uruchamia się, gdy są co najmniej 3 Tożsamości Kciuka (liczone na polu)\nTożsamości Kciuka zyskują na początku tury 1 [PlusCoinValueUp] i 2 [AttackDmgUp]\nTożsamości Kciuka zyskują 1 [AttackUp] za każdą Tożsamość Kciuka na polu (maks. 4)\nZadaje +1% obrażeń za każdą wartość [VibrationIgnition] celu (maks. 20%)\n- Jeżeli Umiejętność zużywa [Bullet], dodatkowo +1% (maks. 20%)\n- Jeżeli Tożsamość należy do Kciuka, dodatkowo +1% (maks. 20%)\n\nJeżeli [VibrationExplosion] zostało wywołane efektem Umiejętności jednostki, zyskuje 2 [AttackUp] na następną turę (3 razy na turę)\n\nNa koniec ataku Umiejętnością 3 Dom Pająków: Piastun z Kciuka Rodion nakłada 1 [EvolvingManual] na Dom Pająków: Ucznia z Kciuka Heathcliff",
       "kr_sha256": "fa8d1d47c4374ba3c7f0c4c09ea0baa13cca8a66232ccb6f36a71828cd0a048c",
       "en_sha256": "857bd907507abe60e83283c5424f190dabc933ce52bbb9b9cfee8f86f796dfea",
       "origin": "ai"

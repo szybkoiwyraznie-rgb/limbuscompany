@@ -1848,3 +1848,67 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   wciąż 1:1 po angielsku — ten sam tryb `mapa`. RPGSystem,
   ScenarioModelCodes, Personalities i LobbyBGM 1:1 to w większości nazwy
   własne / tytuły utworów (bez zmian).
+
+## E-092 — `B02`: nazwy i opisy przeciwników oraz umiejętności po polsku (2026-11-30)
+
+- **Problem:** po `B01` zostały 1:1 po angielsku (PL = EN) wpisy AI w
+  `Enemies*` (581 wpisów / 360 par KR+EN: nazwy i opisy przeciwników) oraz
+  `Skills*` (872 wpisy / 348 par: nazwy umiejętności, `abName`, opisy).
+- **Tabela `paczki_ai/B02_przeciwnicy_umiejetnosci.tsv` (706 par KR+EN, 533
+  z PL ≠ EN):** glosariusz Tłumacza (20 par; np. 질투 죄종 → **Peccatula
+  Zazdrości** — l.mn. jak w glosariuszu, także „Peccatula Lenistwa?”…),
+  istniejący PL tego samego KR (109 par, 32 poprawione ręcznie) i nowy
+  przekład AI (577 par). Świadomie 1:1: nazwy francuskie/włoskie/hiszpańskie/
+  sanskryckie, imiona, onomatopeje oraz „Maximized Reversed Arcana Slave -
+  Erasure of Hatred” (wybór samego Tłumacza w `work/tr`). Formy Tłumacza:
+  거미집 엄지/중지/약지/검지/소지 아비 → **Piastun z Kciuka / ze Środkowego
+  Palca / z Serdecznego Palca / ze Wskaziciela / z Małego Palca** (dawniej
+  „Ojciec Zastępczy…”), 가시 올가미 → **Kolczasta Pętla**, 봉이 → **Bongi**
+  (np. „Ogromny Bongi”, „Bongistraż”).
+- **Wynik:** zwrotka `zwrotki/ai/B02_przeciwnicy_umiejetnosci` — 1 199
+  adresów w 9 rodzinach (`Enemies`, `Skills`, `Passives`, `AbEvents`,
+  `AbnormalityGuides`, `ActionEvents`, `BattleSpeechBubbleDlg`, `RPGSystem`,
+  `ScenarioModelCodes`), tryb `tools/korekta_ai.py mapa`, wpis w
+  `REJESTR.json` po `B01`; 0 wpisów Tłumacza zmienionych; parzystość tagów i
+  łamań wiersza zachowana. Po angielsku zostały celowo: `Enemies` 63,
+  `Skills*` 553 (w tym 132 tagi `[SuperCoin]<style…>` bez treści do
+  przekładu), `Passive*` 89.
+
+## E-093 — `K06`: formy Tłumacza z `K03` w pozostałych tekstach AI (2026-11-30)
+
+- **Problem:** `K03` ustawił nazwy R1 Tłumacza tylko w wpisach z identycznym
+  KR (nazwy E.G.O, tytuły Tożsamości). W opisach, misjach, bannerach i
+  warunkach zdobycia zostały stare formy AI (Dom Pajęczyn, Ojciec
+  Środkowego, Walka Projekcyjna, Magiczna Amunicja, Czerwone Oko, Telepole…),
+  a 1 501 wpisów AI zaczynało się przeciekiem etykiety pakietu
+  (`— opis skrócony] ` 1 118, `— tekst] ` 370, `— podsumowanie] `,
+  `— tekst klimatyczny] `, `— tytuł] `, `— nazwa Anomalii] `), którego K04 nie
+  objął.
+- **Narzędzie:** nowy tryb `tools/korekta_ai.py podmiany --podmiany <tsv>` —
+  jawna tabela reguł (zakres KR / wzorzec / zamiana / uwaga): zakres `*`,
+  „KR zawiera” albo `=KR` (dokładnie). Działa tylko na `origin: ai`, adresy
+  `K03` chronione; testy `tests/test_korekta_ai.py` (+3, razem 97).
+- **Tabela `paczki_ai/K06_nazwy_tlumacza_w_tekstach.tsv` (498 reguł):**
+  przecieki etykiet; 370 warunków zdobycia Tożsamości odtworzonych z tytułów
+  `Personalities` (formy Tłumacza): „Zdobądź Tożsamość {tytuł} {imię}”,
+  „Doprowadź Tożsamość {tytuł} {imię} do 3. stopnia Synchronizacji” (동기화 =
+  synchronizacja wg glosariusza; dawniej „Doprowadź Ród Ostrza Zabójca Yi Sang
+  do 3. etapu Uptie”); 25 tytułów Tożsamości z `K03` w innych tekstach;
+  Dom Pająków (거미집) oraz 아비/제자 z palcami w odmianie (Piastuna,
+  Piastunowi, Ucznia z…); nazwy E.G.O i statusy z odmianą i składnią
+  (Kolczastym Lasso → Kolczastą Pętlą, Czerwonego Oka → Czerwonych Oczu,
+  Nie zniszczono Słupa Telegraficznego, „dodany zostanie Bój odbić” — także
+  lustrzane „][ćibdo jóB”), 봉이 → Bongi. Pokuta → Skrucha tylko przy 적안
+  (Tłumacz: 적안・참회 → Czerwone Oczy i Skrucha; „Pokuta Queequega”
+  zostaje). Świadomie pominięte fałszywe trafienia skanu: 시작 (Starcie),
+  탐식, 약점, 응원, 탄산 음료 (≠ 소다 Oranżada).
+- **Wynik:** zwrotka `zwrotki/ai/K06_nazwy_tlumacza_w_tekstach` — 1 937
+  adresów w 35 rodzinach (1 128 samych przecieków, 370 warunków zdobycia,
+  439 nazw), wpis w `REJESTR.json` po `B02`; `rebuild_store.py --check`
+  zgodny bajt w bajt; 0 wpisów Tłumacza zmienionych; 0 przecieków
+  w magazynie; łamania wiersza zachowane. Wszystkie wpisy zostają
+  `origin: ai` — zwrotka Tłumacza je zastąpi.
+- **Wydanie (B02 + K06):** patch v32 (`7 691 908` B, SHA-256
+  `0be85988…82da`; `114 975 / 193 309` liści — bez zmian, bo zmieniły się
+  tylko teksty AI), Czytanki v21 (112 MD, 42 pliki zmienione;
+  SHA-256 `c3a2d632…5faa`).

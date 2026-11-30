@@ -373,13 +373,13 @@
       "origin": "ai"
     },
     "dataList[id=ThornNoose].desc": {
-      "pl": "- Maks. 3 stosów\n- Na koniec tury zyskuje 2 Siły Rozdarcia i 2 Licznika Rozdarcia\n- Na koniec tury przy 1+ stosach Szybkość w następnej turze wynosi 1.\n- Na koniec tury przy 2 stosach otrzymuje 20 obrażeń Obżarstwa.\n- Na koniec tury przy 3 stosach przechodzi w wymuszone Przełamanie w następnej turze; efekt i połączone Kolczaste Lasso znikają.\n- Na początku tury rośnie o 1",
+      "pl": "- Maks. 3 stosów\n- Na koniec tury zyskuje 2 Siły Rozdarcia i 2 Licznika Rozdarcia\n- Na koniec tury przy 1+ stosach Szybkość w następnej turze wynosi 1.\n- Na koniec tury przy 2 stosach otrzymuje 20 obrażeń Obżarstwa.\n- Na koniec tury przy 3 stosach przechodzi w wymuszone Przełamanie w następnej turze; efekt i połączona Kolczasta Pętla znikają.\n- Na początku tury rośnie o 1",
       "kr_sha256": "670a70ccb575e318e699ffd604c9d1fae3f62544bfe84c24483e732b62dea00b",
       "en_sha256": "e75cacb866a6c46e0860a3d3d70b2e0bb6b76d875ae68b51c533ef7c9b2fb0ce",
       "origin": "ai"
     },
     "dataList[id=ThornNoose].name": {
-      "pl": "Kolczaste Lasso",
+      "pl": "Kolczasta Pętla",
       "kr_sha256": "1f53cc71daf481bda8df28118f3ff177942b10f194ed63ad4d6b0c9e9e2b2eee",
       "en_sha256": "09647c90d602b3a5debaa715541b4cae1d1c84013144f9780ad6915dc135e8a4",
       "origin": "ai"

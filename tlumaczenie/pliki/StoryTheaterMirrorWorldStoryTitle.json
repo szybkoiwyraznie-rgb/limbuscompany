@@ -47,7 +47,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10110].content": {
-      "pl": "Lobotomy E.G.O::Uroczysty Lament: historia Yi Sanga",
+      "pl": "Lobotomy E.G.O::Uroczysta Żałoba: historia Yi Sanga",
       "kr_sha256": "910729a7a74ef8ff5eebfc06629c87c1bd6b4e7607c8b4948fd2ebbeb6d2da9c",
       "en_sha256": "e13ea031cd7c67deea956a5aef4fca7e774c5a5101c22d21b0507549d5af1d24",
       "origin": "ai"
@@ -71,19 +71,19 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10114].content": {
-      "pl": "Adept Watahy Heishou - Gałąź Wu: historia Yi Sanga",
+      "pl": "Wataha Heishou - Przodownik Gałęzi Wu: historia Yi Sanga",
       "kr_sha256": "ed43fc2d8d1d9553950d727c424e995352133aac8745b70a723a86be758b5c58",
       "en_sha256": "80a24bcd409d82b7aaa07aca7b94b5b1144dfabfe9b1e736d0916349bec446ad",
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10115].content": {
-      "pl": "Dom Pająków — Ojciec Wskaziciela: historia Yi Sanga",
+      "pl": "Dom Pająków — Piastun ze Wskaziciela: historia Yi Sanga",
       "kr_sha256": "92970eabdf2ffa3be7cf6795b065f1a7b0b2ace93c2a858dc64c590d489b774c",
       "en_sha256": "591ba5613be50448eb7d90b41f41353842766694e621fa28c29585f1d443d7a6",
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10116].content": {
-      "pl": "LCE E.G.O::Rozpruwacz Wymiarów: historia Yi Sanga",
+      "pl": "LCE E.G.O::Rozdzieracz Wymiarów: historia Yi Sanga",
       "kr_sha256": "98390fe2e091e91964ccdbbd5d19994ae7d1d89479d55b70dd3f5ded009c5ad6",
       "en_sha256": "8a398cbf737c928ba31c08e14364caaf43e8370c0f898d0807d6fd60b3e80599",
       "origin": "ai"
@@ -146,7 +146,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10211].content": {
-      "pl": "LCE E.G.O::Gwiazda Żarzącego Kwiatu: historia Faust",
+      "pl": "LCE E.G.O::Gwiazda Płomiennego Kwiatu: historia Faust",
       "kr_sha256": "2ece852ef8b5b8ba0dc6e6358b752e76f91ed16b2a053954523438045a0878d7",
       "en_sha256": "94fb8ad9b3988a47c8b1142fb156558871228d119544c87eaecc0e1915f0a600",
       "origin": "ai"
@@ -170,7 +170,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10215].content": {
-      "pl": "Dom Pająków — Uczennica Serdecznego: historia Faust",
+      "pl": "Dom Pająków — Uczennica z Serdecznego Palca: historia Faust",
       "kr_sha256": "ee9b204534b765cf4f32abdff87245d82d27a18558f9731c9fc65c23e1666d86",
       "en_sha256": "53108823fa381bc0fd54498f303869809935c2b18467b43506f896a6fa90626a",
       "origin": "ai"
@@ -314,7 +314,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10410].content": {
-      "pl": "Lobotomy E.G.O::Czerwone Oczy i Pokuta: historia Ryōshū",
+      "pl": "Lobotomy E.G.O::Czerwone Oczy i Skrucha: historia Ryōshū",
       "kr_sha256": "d84af4fc0273162a536871b0c6f6688d713405145742a97383d3e7a29f639c38",
       "en_sha256": "cc1180c4c05c21bb6fb817d114a341fadf1d12d0c2b5f914c198324019ae157f",
       "origin": "ai"
@@ -326,7 +326,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10412].content": {
-      "pl": "N Corp. E.G.O::Pogarda, Trwoga: historia Ryōshū",
+      "pl": "N Corp. E.G.O::Pogarda, Bojaźń: historia Ryōshū",
       "kr_sha256": "e44d6b110a8914af76d22e50bbb09cd6337ebfeebbf3a3179ba6fb4faa98851d",
       "en_sha256": "36b97c1793866de7f19426c3d1a89cc108a70447b4ed0737145f58008b0eebb2",
       "origin": "ai"
@@ -338,7 +338,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10414].content": {
-      "pl": "Lobotomy E.G.O::Nikła Woń i Samotność: historia Ryōshū",
+      "pl": "Lobotomy E.G.O::Ulotna Woń i Samotność: historia Ryōshū",
       "kr_sha256": "6668bfc0507d54513e7122349ca908316eb418e264108080e3b400c1c10654cd",
       "en_sha256": "b175438aa92cd3df17d00041fdd3b058fa4382aa8cfb182001fc38ee1621f5ac",
       "origin": "ai"
@@ -506,7 +506,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10614].content": {
-      "pl": "Dom Pająków — Ojciec Serdecznego: historia Hong Lu",
+      "pl": "Dom Pająków — Piastun z Serdecznego Palca: historia Hong Lu",
       "kr_sha256": "48f89ebe3c1f9561b4d1ac7741cfc7b9cb846285d60f6aba8e5f236297a6441c",
       "en_sha256": "cc17e4fd2686c4ce4cbd0ff7065960960b6dd50a00fdcdc202ab83025ce9f03b",
       "origin": "ai"
@@ -545,7 +545,7 @@
       "en_sha256": "4eb03e98c4ef5339b5327c2980d116511da8f1b697962153776a49a11bc0d9a9"
     },
     "dataList[id=MirrorWorld_Story_Title_P10705].content": {
-      "pl": "Lobotomy E.G.O::Lisi Deszcz: historia Heathcliffa",
+      "pl": "Lobotomy E.G.O::Ślepy Deszcz: historia Heathcliffa",
       "kr_sha256": "bdf8edc6635f0a4897836d5f0d5c19b806ce6265a3a3ad37938a200a4c94a890",
       "en_sha256": "5411abf274968590d0e20e83eb037cdfee2b42cb6befb4a0bad89b69b67b26a3",
       "origin": "ai"
@@ -611,7 +611,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10716].content": {
-      "pl": "Dom Pająków — Uczeń Kciuka: historia Heathcliffa",
+      "pl": "Dom Pająków — Uczeń z Kciuka: historia Heathcliffa",
       "kr_sha256": "c53c028420fb9873edd51e3263434de0d640a5c23110aeb425d40fde9c264191",
       "en_sha256": "5184a62eb47b4388460826413bc93e46db6b110ea947f1da7e524014ed84a508",
       "origin": "ai"
@@ -692,7 +692,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10814].content": {
-      "pl": "Dom Pająków — Uczennica Środkowego: historia Ishmael",
+      "pl": "Dom Pająków — Uczennica ze Środkowego Palca: historia Ishmael",
       "kr_sha256": "3e1c8003019dea909fc53cdf14820de79cee0e830dc7e73c31d331d987c48df7",
       "en_sha256": "783b2fcd6bc96f889a4c99541ce3071d27aa7aced0a00ec96dcb8463d37280c0",
       "origin": "ai"
@@ -877,7 +877,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11015].content": {
-      "pl": "Dom Pająków — Uczeń Małego Palca: historia Sinclaira",
+      "pl": "Dom Pająków — Uczeń z Małego Palca: historia Sinclaira",
       "kr_sha256": "599282defa874a05bb885b9475380161b1100e9f1ae91c42a28b6f2697cdd640",
       "en_sha256": "15919f3c23f0322b226c08c69e40ebfd91d3f3e0cdde1888203f24b9729154dd",
       "origin": "ai"
@@ -922,7 +922,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11107].content": {
-      "pl": "Lobotomy E.G.O::Magiczny Pocisk: historia Outis",
+      "pl": "Lobotomy E.G.O::Zaczarowana Kula: historia Outis",
       "kr_sha256": "bfc859faceef1965360f95b5986470ca16cf101c40b0d34703f37bd6a3d8551c",
       "en_sha256": "7d81dee4ab3db9db48c46d08625231930c2bd3fed9b6e5df67a50d752f1942cb",
       "origin": "ai"

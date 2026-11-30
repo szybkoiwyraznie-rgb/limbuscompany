@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=837601].desc": {
-      "pl": "jeżeli cel ma [Burst] bezpośrednio przed atakiem, 20% szans na nałożenie 1 Licznika [Burst]\nprzy nakładaniu [ThornNoose] tworzy jednostkę „Barbed Lasso”.",
+      "pl": "jeżeli cel ma [Burst] bezpośrednio przed atakiem, 20% szans na nałożenie 1 Licznika [Burst]\nprzy nakładaniu [ThornNoose] tworzy jednostkę „Kolczasta Pętla”.",
       "kr_sha256": "5b05fd67c8e4b8cc6040ef6f05057082576297edc0465a1e8be7c8adeaacb160",
       "en_sha256": "4b598254a57e2510645dd88c99de73e3eb57ba63db2c061da28f56edf57da9c9",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=837602].desc": {
-      "pl": "zyskuje Szybkość równą liczbie utworzonych na polu jednostek „Barbed Lasso”",
+      "pl": "zyskuje Szybkość równą liczbie utworzonych na polu jednostek „Kolczasta Pętla”",
       "kr_sha256": "54d6b059242d1397bb96e44f880c335ac076898f97d08c22ab4c67723ac5432e",
       "en_sha256": "af9d8f36ca4d2cac2d0228c554e1bde3b6355231f5a3cb3fb2dadc607f9e1624",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=837701].name": {
-      "pl": "Barbed Lasso",
+      "pl": "Kolczasta Pętla",
       "kr_sha256": "708f17f778dfc08436fc3da2808a0fb3568ca28b2085098631ee69261fb52dde",
       "en_sha256": "be69d87c99173470b5c3b44ba7c257a5070c366f6e32cb5520c20dee10030d1e",
       "origin": "ai"

@@ -6,9 +6,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6 · Operacja Ratowania Głowy Rodu
 
-- **Fala 1:** Heishou Pack - Si : Veilstriker ×3 (poz. 60); Heishou Pack - Si : Shadestriker ×2 (poz. 60); Heishou Pack - Si : Veilstriker ×1 (poz. 60) (wsparcie); Heishou Pack - Si : Veilstriker ×1 (poz. 60) (wsparcie); Heishou Pack - Si : Shadestriker ×1 (poz. 60) (wsparcie); Heishou Pack - Si : Shadestriker ×1 (poz. 60) (wsparcie); Heishou Pack - Si : Depthstriker ×1 (poz. 60) (wsparcie); Heishou Pack - Si : Depthstriker ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Wataha Heishou - Si: Zasłonięty Cios ×3 (poz. 60); Wataha Heishou - Si: Cienisty Cios ×2 (poz. 60); Wataha Heishou - Si: Zasłonięty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Zasłonięty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Cienisty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Cienisty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Głęboki Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Głęboki Cios ×1 (poz. 60) (wsparcie)
 
-#### Heishou Pack - Si : Veilstriker
+#### Wataha Heishou - Si: Zasłonięty Cios
 
 *Wystąpienia: ×5 (poz. 60) · też jako wsparcie.*
 
@@ -58,7 +58,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Heishou Pack - Si : Shadestriker
+#### Wataha Heishou - Si: Cienisty Cios
 
 *Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
 
@@ -108,7 +108,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Heishou Pack - Si : Depthstriker
+#### Wataha Heishou - Si: Głęboki Cios
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
@@ -161,9 +161,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 7 · Operacja Ratowania Głowy Rodu 2
 
-- **Fala 1:** Heishou Pack - Si : Veilstriker ×2 (poz. 60); Heishou Pack - Si : Shadestriker ×3 (poz. 60); Heishou Pack - Si : Depthstriker ×1 (poz. 60); Heishou Pack - Si : Veilstriker ×1 (poz. 60) (wsparcie); Heishou Pack - Si : Veilstriker ×1 (poz. 60) (wsparcie); Heishou Pack - Si : Shadestriker ×1 (poz. 60) (wsparcie); Heishou Pack - Si : Shadestriker ×1 (poz. 60) (wsparcie); Heishou Pack - Si : Depthstriker ×1 (poz. 60) (wsparcie); Heishou Pack - Si : Depthstriker ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Wataha Heishou - Si: Zasłonięty Cios ×2 (poz. 60); Wataha Heishou - Si: Cienisty Cios ×3 (poz. 60); Wataha Heishou - Si: Głęboki Cios ×1 (poz. 60); Wataha Heishou - Si: Zasłonięty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Zasłonięty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Cienisty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Cienisty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Głęboki Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Głęboki Cios ×1 (poz. 60) (wsparcie)
 
-#### Heishou Pack - Si : Veilstriker
+#### Wataha Heishou - Si: Zasłonięty Cios
 
 *Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
 
@@ -213,7 +213,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Heishou Pack - Si : Shadestriker
+#### Wataha Heishou - Si: Cienisty Cios
 
 *Wystąpienia: ×5 (poz. 60) · też jako wsparcie.*
 
@@ -263,7 +263,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Heishou Pack - Si : Depthstriker
+#### Wataha Heishou - Si: Głęboki Cios
 
 *Wystąpienia: ×3 (poz. 60) · też jako wsparcie.*
 
@@ -469,7 +469,7 @@ przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Ob
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Drunklaim
+##### Umiejętność: Pijany Chwyt
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -502,9 +502,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 ### Etap 10 · Operacja Ratowania Głowy Rodu 3
 
-- **Fala 1:** Heishou Pack - Si : Veilstriker ×2 (poz. 60); Heishou Pack - Si : Shadestriker ×2 (poz. 60); Heishou Pack - Si : Depthstriker ×2 (poz. 60); Heishou Pack - Si : Veilstriker ×1 (poz. 60) (wsparcie); Heishou Pack - Si : Veilstriker ×1 (poz. 60) (wsparcie); Heishou Pack - Si : Shadestriker ×1 (poz. 60) (wsparcie); Heishou Pack - Si : Shadestriker ×1 (poz. 60) (wsparcie); Heishou Pack - Si : Depthstriker ×1 (poz. 60) (wsparcie); Heishou Pack - Si : Depthstriker ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Wataha Heishou - Si: Zasłonięty Cios ×2 (poz. 60); Wataha Heishou - Si: Cienisty Cios ×2 (poz. 60); Wataha Heishou - Si: Głęboki Cios ×2 (poz. 60); Wataha Heishou - Si: Zasłonięty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Zasłonięty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Cienisty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Cienisty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Głęboki Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Głęboki Cios ×1 (poz. 60) (wsparcie)
 
-#### Heishou Pack - Si : Veilstriker
+#### Wataha Heishou - Si: Zasłonięty Cios
 
 *Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
 
@@ -554,7 +554,7 @@ Szybkość w następnej turze jest ustalona na 10
 - **Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Heishou Pack - Si : Shadestriker
+#### Wataha Heishou - Si: Cienisty Cios
 
 *Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
 
@@ -604,7 +604,7 @@ Szybkość w następnej turze jest ustalona na 10
 - **Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Heishou Pack - Si : Depthstriker
+#### Wataha Heishou - Si: Głęboki Cios
 
 *Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
 
@@ -657,9 +657,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 ### Etap 11 · Gdy Uczeń Przerasta Mistrza
 
-- **Fala 1:** True Night Drifter of the Drunken Palm ×1 (poz. 70); Heishou Pack - Si : Veilstriker ×1 (poz. 60) (wsparcie); Heishou Pack - Si : Veilstriker ×1 (poz. 60) (wsparcie); Heishou Pack - Si : Shadestriker ×1 (poz. 60) (wsparcie); Heishou Pack - Si : Depthstriker ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Prawdziwy Pijanica Nocny Wędrowiec ×1 (poz. 70); Wataha Heishou - Si: Zasłonięty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Zasłonięty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Cienisty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Głęboki Cios ×1 (poz. 60) (wsparcie)
 
-#### True Night Drifter of the Drunken Palm
+#### Prawdziwy Pijanica Nocny Wędrowiec
 
 *Wystąpienia: ×1 (poz. 70).*
 
@@ -709,7 +709,7 @@ Szybkość w następnej turze jest ustalona na 10
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Drunklaim (取)
+##### Umiejętność: Pijany Chwyt (取)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -756,7 +756,7 @@ Szybkość w następnej turze jest ustalona na 10
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Heishou Pack - Si : Veilstriker
+#### Wataha Heishou - Si: Zasłonięty Cios
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
@@ -816,7 +816,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Heishou Pack - Si : Shadestriker
+#### Wataha Heishou - Si: Cienisty Cios
 
 *Wystąpienia: ×1 (poz. 60) · też jako wsparcie.*
 
@@ -876,7 +876,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Heishou Pack - Si : Depthstriker
+#### Wataha Heishou - Si: Głęboki Cios
 
 *Wystąpienia: ×1 (poz. 60) · też jako wsparcie.*
 

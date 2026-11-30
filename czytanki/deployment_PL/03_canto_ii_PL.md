@@ -1678,7 +1678,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          4 |         +2 |      2 |    1 |
 
-##### Umiejętność: Pañata Party~!
+##### Umiejętność: Impreza z Piñatą~!
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |

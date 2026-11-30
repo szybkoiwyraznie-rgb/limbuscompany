@@ -925,7 +925,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10410].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony, jeśli Kontra da ci mniej niż 7 Czerwonych Ok lub Pokuty",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony, jeśli Kontra da ci mniej niż 7 Czerwonych Oczu lub Skruchy",
       "kr_sha256": "c666045040a43b3e24e86f330023ba3c686b37a0ecc9d3719f7199713527d167",
       "en_sha256": "cd31fd24ede7e7b03e248c69e88368b58bbbf3826b365231bcd08a3592130564",
       "origin": "ai"
@@ -955,7 +955,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10415].content": {
-      "pl": "Użyj Umiejętności obrony, gdy można przygotować Cięcie Ostrzem Gwiazdy Tiansha przeciw sojusznikowi Domu Pajęczyn na polu",
+      "pl": "Użyj Umiejętności obrony, gdy można przygotować Cięcie Ostrzem Gwiazdy Tiansha przeciw sojusznikowi Domu Pająków na polu",
       "kr_sha256": "80752365147aafdd9ca4db6448e95c21c3f54f6a71c2b014ae570f89deeeaa28",
       "en_sha256": "b27f8714fb10013a72525cacd854584ccce8ee85514b8241d260e2c2e67a1d16",
       "origin": "ai"
@@ -1261,7 +1261,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_11107].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony, gdy Magicznych Pocisków masz mniej niż 6, a Poczytalność po zapłacie kosztu wynosi -20 lub więcej",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony, gdy Zaczarowanych Kul masz mniej niż 6, a Poczytalność po zapłacie kosztu wynosi -20 lub więcej",
       "kr_sha256": "021e80be4f42b8dee66ad06ec421fbd9c34455f5b070dd432b4d924c69070fb8",
       "en_sha256": "20d034c2e3f2f9c62f700f0389c133f9ad81f15ce5d7c332c8dc2b00033c83e1",
       "origin": "ai"
@@ -4081,19 +4081,19 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_part_focus_6011_pole].content": {
-      "pl": "Atakuj najpierw Telepole",
+      "pl": "Atakuj najpierw Słup Telegraficzny",
       "kr_sha256": "fdc8a5caed5aea6a403d0529bbc3f334e3dc672c4f3d4ebfa966284d401a4a7b",
       "en_sha256": "64a1b002921e48494120af5ccb0b0166a2a96355f2b6edcab1e858574be57e6d",
       "origin": "ai"
     },
     "dataList[id=limtochess_part_focus_6011_pole_broken].content": {
-      "pl": "Zniszczono Telepole",
+      "pl": "Zniszczono Słup Telegraficzny",
       "kr_sha256": "9d31f583d953056c3456c12b47914b1ef79ea2a23332de2bfbf25d1f53a4e5bd",
       "en_sha256": "b7c8d7471fa8d8bfda7887fc34a54028cfad2d34b5da63a1e9fd3731212e312b",
       "origin": "ai"
     },
     "dataList[id=limtochess_part_focus_6011_pole_failed].content": {
-      "pl": "Nie zniszczono Telepole",
+      "pl": "Nie zniszczono Słupa Telegraficznego",
       "kr_sha256": "48963dc7a505e45ddf18e83ab0abb1652e964d729624cc5eaed286b61a776e3f",
       "en_sha256": "44855427b272be8c8a674bc09e7e1caac7bd8b6de02a2e8424dcc4f175479ce3",
       "origin": "ai"
@@ -5575,13 +5575,13 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_ego_gyeongmyeol_gyeongoe].content": {
-      "pl": "Pogarda, Trwoga",
+      "pl": "Pogarda, Bojaźń",
       "kr_sha256": "274e88b86e118ec50985e9aa8ad8bf34358d98aa9aa4407b67e4ce10479ff54f",
       "en_sha256": "4b8f02bee53e41e7f6166316706a1e4880bb4530fd9c003a2c769933b335e253",
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_ego_hongyeomsal].content": {
-      "pl": "Gwiazda Żarzącego Kwiatu",
+      "pl": "Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "2651d604286cf6150e7ccaf544b332b6d1997bf773cac85626ea644717203fa0",
       "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c",
       "origin": "ai"
@@ -5599,13 +5599,13 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_ego_matan].content": {
-      "pl": "Magiczny Pocisk",
+      "pl": "Zaczarowana Kula",
       "kr_sha256": "d492fcd9372842e8bc6756d99e6fad423624be4b4afa59eebde101b25dcd77f0",
       "en_sha256": "b92fae600ceaf3cccaeb5e4e8db25dbed443f2ebf14684e4195cab3b23822ad0",
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_ego_ohyeol_eupru].content": {
-      "pl": "Łzy Splamionej Krwi",
+      "pl": "Łzy Skażonej Krwi",
       "kr_sha256": "2f5c800396e17c6626d584658ed857fea9886c027a5998ee49f113c2cd57e2ae",
       "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e",
       "origin": "ai"
@@ -5617,7 +5617,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_ego_solemn_lament].content": {
-      "pl": "Uroczysty Lament",
+      "pl": "Uroczysta Żałoba",
       "kr_sha256": "3610db6b86f58b004efa2668b16a008ec072e42ad51785908c8b761a27888cf8",
       "en_sha256": "6f22b8f6a5c6b5208fc9b0c575e30e966b61d7d79efe7bae917ae35bb112c0c3",
       "origin": "ai"
@@ -5647,7 +5647,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_la_mancha_land_mircalla].content": {
-      "pl": "La Manchaland + Tęsknota-Mircalla",
+      "pl": "La Manchaland + Pragnienie-Mircalla",
       "kr_sha256": "733a202d721a899ff60b7d7136ae4a947c4af7173e2e295a57331f637e35496f",
       "en_sha256": "f2b074e4527eb7a6da60b5188b5bc5f864bd246e3bffe35bb22c525e3eb0a482",
       "origin": "ai"
@@ -5677,7 +5677,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_middle_finger_spider_house].content": {
-      "pl": "Środkowy i Dom Pajęczyn",
+      "pl": "Środkowy i Dom Pająków",
       "kr_sha256": "6c49dabdcfa6099d117a5105a607a8f9ffc900fdbd14fe3f158f749d4d2026de",
       "en_sha256": "14003af92e4d231d04a8b6dbe2e372d22d6ea345befce7dcb94d53b99540ee15",
       "origin": "ai"
@@ -5719,25 +5719,25 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_spider_house].content": {
-      "pl": "Dom Pajęczyn",
+      "pl": "Dom Pająków",
       "kr_sha256": "06cee8329c6ddae3a8f35acf1fe17a20a8423576a96c984d91a6244cbfc6cda3",
       "en_sha256": "b74e70d906210794ab86a6a0b37cfbcf8ab9b4e64fbb476e5483380f1ccb171e",
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_spider_house_middle].content": {
-      "pl": "Dom Pajęczyn: Środkowy",
+      "pl": "Dom Pająków: Środkowy",
       "kr_sha256": "3e0b15742f2d6d09147e425e29bd8471963464e9658d3267dfdd7404ec2c5f00",
       "en_sha256": "d660ade1df4c5c125a0ca027cae0f184db52245620debe5f6a745648c92bd746",
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_spider_house_ring].content": {
-      "pl": "Dom Pajęczyn: Serdeczny",
+      "pl": "Dom Pająków: Serdeczny",
       "kr_sha256": "dcd1b6cd763e29b9d1b8eab328e9b64f4055d319aff2c252434ee090d3110344",
       "en_sha256": "73e956e8a2440fa973968d31a9594d1ad87afe2c53fd563c2da33f4715866bd9",
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_spider_house_thumb].content": {
-      "pl": "Dom Pajęczyn: Kciuk",
+      "pl": "Dom Pająków: Kciuk",
       "kr_sha256": "9fe1756f0f92d3869f105f67ca2f190955fb1f4b9760f02d5dc4b7096c67415f",
       "en_sha256": "ce87874048379b932b08d67b8f859f1b25380061b243d819c77b70cf094cf01b",
       "origin": "ai"

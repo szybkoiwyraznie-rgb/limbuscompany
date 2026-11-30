@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=8100].name": {
-      "pl": "Skin Prophet",
+      "pl": "Prorok Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=810102].name": {
-      "pl": "Pearl",
+      "pl": "Perła",
       "kr_sha256": "848b5fef2795e793624b40e4c5f9eb8dccb3dcf0d7ecc42bc810e7bd83b190a3",
       "en_sha256": "72bc556112e9538a2433f0a9b87b032eae43c69e367e9dca1b176929dcf20ed5",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=8101].name": {
-      "pl": "Ambling Pearl",
+      "pl": "Krocząca Perła",
       "kr_sha256": "1a86c81bb57c016cc6c123814ddde49be3db56b5d1da8ca1b06df7643a47154d",
       "en_sha256": "0e65a532c2cef06d90e58f284c6154aa456d6771d475e60f2aea5eb7fc67adb7",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=810202].name": {
-      "pl": "Fluorescence",
+      "pl": "Jarzeniówka",
       "kr_sha256": "300da56fdce5d81048fb1cd5646501f4fef17bba06802d57038e72da65710032",
       "en_sha256": "c76e27598822c367c1af2e7bb3a29defa9162d0d7cde155ae056a0cbed86aaac",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=8102].name": {
-      "pl": "Dream-Devouring Siltcurrent",
+      "pl": "Mułowy Prąd Pożerający Sny",
       "kr_sha256": "35d15affa2313737956cb7bcb4281e5bd2839ccc2f2d61d7996ae7ebd858a104",
       "en_sha256": "04356d67cf95999c37bba59122986c26ba4a60c0073e0c05b64c9334d7abb3b7",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=81062].name": {
-      "pl": "Effloresced E.G.O::GasHarpoon",
+      "pl": "Rozkwitłe E.G.O::Harpun Gazowy",
       "kr_sha256": "d4a420ec1e64a8706464d9209a40f3186bc23ab4d4b57abcc9fadeeaa31663e7",
       "en_sha256": "4778e4924bcb57d566316b510071b4b698b5904d06597d3f03a5a16691d60c5a",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=81063].name": {
-      "pl": "Effloresced E.G.O::GasHarpoon",
+      "pl": "Rozkwitłe E.G.O::Harpun Gazowy",
       "kr_sha256": "d4a420ec1e64a8706464d9209a40f3186bc23ab4d4b57abcc9fadeeaa31663e7",
       "en_sha256": "4778e4924bcb57d566316b510071b4b698b5904d06597d3f03a5a16691d60c5a",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=8106].name": {
-      "pl": "Effloresced E.G.O::GasHarpoon",
+      "pl": "Rozkwitłe E.G.O::Harpun Gazowy",
       "kr_sha256": "d4a420ec1e64a8706464d9209a40f3186bc23ab4d4b57abcc9fadeeaa31663e7",
       "en_sha256": "4778e4924bcb57d566316b510071b4b698b5904d06597d3f03a5a16691d60c5a",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=810701].name": {
-      "pl": "Candle",
+      "pl": "Świeca",
       "kr_sha256": "14e215cd12f137bea8577afe6d573f4b288055452859d0924c435f78d1aa1491",
       "en_sha256": "75656ad6e09976f20e0cde80f7f741b28a78ee39a9c55941ac835e99bd01f7a7",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=8107].name": {
-      "pl": "Candle",
+      "pl": "Świeca",
       "kr_sha256": "14e215cd12f137bea8577afe6d573f4b288055452859d0924c435f78d1aa1491",
       "en_sha256": "75656ad6e09976f20e0cde80f7f741b28a78ee39a9c55941ac835e99bd01f7a7",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=810801].name": {
-      "pl": "Flotsam",
+      "pl": "Dryfujące Szczątki",
       "kr_sha256": "005d454addbadf84734be292d867746901024b3171abbd5f80df48202fc79fe2",
       "en_sha256": "8421155469efa2e65ae6b27e74b3ee7abf4b6d4304820d6bb7a1908cf758fb2f",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=8108].name": {
-      "pl": "Flotsam",
+      "pl": "Dryfujące Szczątki",
       "kr_sha256": "005d454addbadf84734be292d867746901024b3171abbd5f80df48202fc79fe2",
       "en_sha256": "8421155469efa2e65ae6b27e74b3ee7abf4b6d4304820d6bb7a1908cf758fb2f",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=8110].name": {
-      "pl": "Blinded Pequod Town Villager",
+      "pl": "Oślepiony Mieszkaniec Miasteczka Pequod",
       "kr_sha256": "097d57895cffafac5a02a8f1dbc9cd7c16b139fc8ba4ed4403b7dc5a9ce9b1ca",
       "en_sha256": "c3f39364b0c5a65e4a331ed227d7c014b1679e2001146c8951d65e9854bb0b39",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=8111].name": {
-      "pl": "Gagged Pequod Town Villager",
+      "pl": "Zakneblowany Mieszkaniec Miasteczka Pequod",
       "kr_sha256": "3c78cd770dabef860d8812034772517befee29e2f9eca214106a8a66772ae653",
       "en_sha256": "acc3fd6ce4b4fcf947c61f9614923f10e7f6650cb3e30933074cd9599ceb978d",
       "origin": "ai"
@@ -391,7 +391,7 @@
       "origin": "ai"
     },
     "dataList[id=90098].name": {
-      "pl": "Blinded Pequod Town Villager",
+      "pl": "Oślepiony Mieszkaniec Miasteczka Pequod",
       "kr_sha256": "097d57895cffafac5a02a8f1dbc9cd7c16b139fc8ba4ed4403b7dc5a9ce9b1ca",
       "en_sha256": "c3f39364b0c5a65e4a331ed227d7c014b1679e2001146c8951d65e9854bb0b39",
       "origin": "ai"
@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=90099].name": {
-      "pl": "Gagged Pequod Town Villager",
+      "pl": "Zakneblowany Mieszkaniec Miasteczka Pequod",
       "kr_sha256": "3c78cd770dabef860d8812034772517befee29e2f9eca214106a8a66772ae653",
       "en_sha256": "acc3fd6ce4b4fcf947c61f9614923f10e7f6650cb3e30933074cd9599ceb978d",
       "origin": "ai"

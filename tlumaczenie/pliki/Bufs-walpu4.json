@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=Emptiness].desc": {
-      "pl": "- Nie może posiadać Czerwonego Oka ani Skruchy\n- Gdy efektem podstawowej Umiejętności zyskuje Czerwone Oko, leczy siebie i sojusznika z najniższym procentem HP o (uzyskane Czerwone Oko)% własnego Maks. HP (2 na turę)\n- Gdy efektem podstawowej Umiejętności zyskuje Skruchę, leczy siebie i sojusznika z najniższą Poczytalnością o (uzyskana Skrucha/2) Poczytalności (2 na turę)\n- Na koniec tury efekt znika",
+      "pl": "- Nie może posiadać Czerwonych Oczu ani Skruchy\n- Gdy efektem podstawowej Umiejętności zyskuje Czerwone Oczy, leczy siebie i sojusznika z najniższym procentem HP o (uzyskane Czerwone Oczy)% własnego Maks. HP (2 na turę)\n- Gdy efektem podstawowej Umiejętności zyskuje Skruchę, leczy siebie i sojusznika z najniższą Poczytalnością o (uzyskana Skrucha/2) Poczytalności (2 na turę)\n- Na koniec tury efekt znika",
       "kr_sha256": "3cbda06c5a2744b2c9a81796fe58601edad222488e58a43c9a3a8eeef1a7d17d",
       "en_sha256": "3529dd002888e200c62f45bcb681c3f2e8844c7de45baace68d8d14812f2ef53",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=RedEyeFirst].desc": {
-      "pl": "- Podstawowe monety Umiejętności ataku nadają +1 więcej Krwawienia\n- Maks. wartość: 20\n- Szczególne ładowanie (stała moc)\n- Zasób zużywany przez określone Umiejętności dla dodatkowych efektów\n- Według wartości wzmocnienie przechodzi przez etapy:\n · Etap 1 (1–7): Czerwone Oko\n · Etap 2 (8–15): Czerwone Oko - Czujność\n · Etap 3 (16–20): Czerwone Oko - Pożeranie\n- Pierwsza linia tego wzmocnienia nadaje dodatkowe Krwawienie równe etapowi wzmocnienia (maks. 3)",
+      "pl": "- Podstawowe monety Umiejętności ataku nadają +1 więcej Krwawienia\n- Maks. wartość: 20\n- Szczególne ładowanie (stała moc)\n- Zasób zużywany przez określone Umiejętności dla dodatkowych efektów\n- Według wartości wzmocnienie przechodzi przez etapy:\n · Etap 1 (1–7): Czerwone Oczy\n · Etap 2 (8–15): Czerwone Oczy - Czujność\n · Etap 3 (16–20): Czerwone Oczy - Pożeranie\n- Pierwsza linia tego wzmocnienia nadaje dodatkowe Krwawienie równe etapowi wzmocnienia (maks. 3)",
       "kr_sha256": "a548ae8f2b07e371afc6e94f7466468d6d1566cdbc58c8cf5a34b0d053708abd",
       "en_sha256": "51da8d4df0593e18d39e0f72796be22314b983573f8df8d960a81f48b09a0232",
       "origin": "ai"
@@ -97,25 +97,25 @@
       "origin": "ai"
     },
     "dataList[id=RedEyeSecond].desc": {
-      "pl": "- Podstawowe monety Umiejętności ataku nadają +2 więcej Krwawienia\n- Maks. wartość: 20\n- Szczególne ładowanie (stała moc)\n- Zasób zużywany przez określone Umiejętności dla dodatkowych efektów\n- Według wartości wzmocnienie przechodzi przez etapy:\n · Etap 1 (1–7): Czerwone Oko\n · Etap 2 (8–15): Czerwone Oko - Czujność\n · Etap 3 (16–20): Czerwone Oko - Pożeranie\n- Pierwsza linia tego wzmocnienia nadaje dodatkowe Krwawienie równe etapowi wzmocnienia (maks. 3)",
+      "pl": "- Podstawowe monety Umiejętności ataku nadają +2 więcej Krwawienia\n- Maks. wartość: 20\n- Szczególne ładowanie (stała moc)\n- Zasób zużywany przez określone Umiejętności dla dodatkowych efektów\n- Według wartości wzmocnienie przechodzi przez etapy:\n · Etap 1 (1–7): Czerwone Oczy\n · Etap 2 (8–15): Czerwone Oczy - Czujność\n · Etap 3 (16–20): Czerwone Oczy - Pożeranie\n- Pierwsza linia tego wzmocnienia nadaje dodatkowe Krwawienie równe etapowi wzmocnienia (maks. 3)",
       "kr_sha256": "aa1bf4d91e87e45d1ab9a2fb976057e2f317f0f0c9c1a07832fe56930f98318b",
       "en_sha256": "e78682ad8c8fea34cafcef2cb82cad83b4a46f35f025a893aaf6f2e3cb1975ce",
       "origin": "ai"
     },
     "dataList[id=RedEyeSecond].name": {
-      "pl": "Czerwone Oko - Czujność",
+      "pl": "Czerwone Oczy - Czujność",
       "kr_sha256": "e3addeed7fe6148521a4dbca63a23cd2cbae199522e73bc033949cea0eca7ea4",
       "en_sha256": "49b13440a5dba569f0c4550a382619cc8279605d6aed3339824d82bde3f6bb08",
       "origin": "ai"
     },
     "dataList[id=RedEyeThird].desc": {
-      "pl": "- Podstawowe monety Umiejętności ataku nadają +3 więcej Krwawienia\n- Maks. wartość: 20\n- Szczególne ładowanie (stała moc)\n- Zasób zużywany przez określone Umiejętności dla dodatkowych efektów\n- Według wartości wzmocnienie przechodzi przez etapy:\n · Etap 1 (1–7): Czerwone Oko\n · Etap 2 (8–15): Czerwone Oko - Czujność\n · Etap 3 (16–20): Czerwone Oko - Pożeranie\n- Pierwsza linia tego wzmocnienia nadaje dodatkowe Krwawienie równe etapowi wzmocnienia (maks. 3)",
+      "pl": "- Podstawowe monety Umiejętności ataku nadają +3 więcej Krwawienia\n- Maks. wartość: 20\n- Szczególne ładowanie (stała moc)\n- Zasób zużywany przez określone Umiejętności dla dodatkowych efektów\n- Według wartości wzmocnienie przechodzi przez etapy:\n · Etap 1 (1–7): Czerwone Oczy\n · Etap 2 (8–15): Czerwone Oczy - Czujność\n · Etap 3 (16–20): Czerwone Oczy - Pożeranie\n- Pierwsza linia tego wzmocnienia nadaje dodatkowe Krwawienie równe etapowi wzmocnienia (maks. 3)",
       "kr_sha256": "9ab3abe178ef6652198b03908c7d0870e640cfebdf6788784301de18b18ad5a4",
       "en_sha256": "25aa5b71becc4ab27ea10b6ed545aa6b31fefba9d94366d917f757c321d837c8",
       "origin": "ai"
     },
     "dataList[id=RedEyeThird].name": {
-      "pl": "Czerwone Oko - Pożeranie",
+      "pl": "Czerwone Oczy - Pożeranie",
       "kr_sha256": "915fc4d50cc9e27d0d8b9fce5914a373df6a715d762080437a47a9a7f7db3ff7",
       "en_sha256": "3904182b84d7de436523a264ad2767bfa31bc44a5271ead45febdc21757527d7",
       "origin": "ai"

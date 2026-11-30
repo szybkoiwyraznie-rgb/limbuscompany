@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 import tempfile
 
-from tools.korekta_ai import apply_rules, fix_artifacts, load_map
+from tools.korekta_ai import apply_rules, apply_substitutions, fix_artifacts, load_map, load_substitutions
 
 
 def fix(pl: str, kr: str, en: str = "") -> str:
@@ -78,6 +78,40 @@ class MapTests(unittest.TestCase):
         mapping = load_map(table)
         self.assertGreater(len(mapping), 1000)
         self.assertEqual(mapping[("살수", "Slayer")], "Salsu")
+
+
+class SubstitutionTests(unittest.TestCase):
+    def rules(self, text: str):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "podmiany.tsv"
+            path.write_text(text, encoding="utf-8")
+            return load_substitutions(path)
+
+    def test_scope_kinds(self) -> None:
+        rules = self.rules(
+            "# komentarz\n"
+            "*\t(?m)^— tekst\\] \t\tprzeciek\n"
+            "아비\t\\bOjciec Kciuka\\b\tPiastun z Kciuka\tK06\n"
+            "=칼 획득 시\t(?s)\\A.*\\Z\tZdobądź Ostrze\tK06\n"
+        )
+        counts: collections.Counter = collections.Counter()
+        self.assertEqual(apply_substitutions("— tekst] Ojciec Kciuka", "엄지 아비", rules, counts), "Piastun z Kciuka")
+        self.assertEqual(apply_substitutions("Ojciec Kciuka", "엄지 제자", rules, counts), "Ojciec Kciuka")
+        self.assertEqual(apply_substitutions("Zdobądź Klingę", "칼 획득 시", rules, counts), "Zdobądź Ostrze")
+        self.assertEqual(apply_substitutions("Zdobądź Klingę", "큰 칼 획득 시", rules, counts), "Zdobądź Klingę")
+        self.assertEqual(counts["podmiany"], 3)
+
+    def test_bad_row_rejected(self) -> None:
+        with self.assertRaises(ValueError):
+            self.rules("*\tsam wzorzec\n")
+
+    def test_k06_table_loads(self) -> None:
+        table = Path(__file__).resolve().parent.parent / "paczki_ai" / "K06_nazwy_tlumacza_w_tekstach.tsv"
+        rules = load_substitutions(table)
+        self.assertGreater(len(rules), 400)
+        counts: collections.Counter = collections.Counter()
+        self.assertEqual(apply_substitutions("Dom Pajęczyn: Ojciec Zastępczy Kciuka", "거미집 엄지 아비", rules, counts),
+                         "Dom Pająków: Piastun z Kciuka")
 
 
 if __name__ == "__main__":

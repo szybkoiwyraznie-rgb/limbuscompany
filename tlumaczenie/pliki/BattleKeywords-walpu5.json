@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=AllSetForShooting].desc": {
-      "pl": "- Liczba slotów Umiejętności +1\n- Liczba Umiejętności 3: +1, w zamian liczba Umiejętności 1: -1\n- Zadaje +10% obrażeń za każdą Amunicję zużytą przez użytą podstawową Umiejętność ataku\n- Podstawowe Umiejętności ataku, które zyskują Amunicję, zadają +10% obrażeń za każdą Magiczną Amunicję (liczy się wariant dający najwyższy wzrost obrażeń)\n- Przy zabiciu wroga Umiejętnością leczy 25 Poczytalności u 2 sojuszników (w tym siebie) z najniższą Poczytalnością; +2 zasobu E.G.O atrybutu zabijającej Umiejętności, +1 zasobu każdego pozostałego atrybutu",
+      "pl": "- Liczba slotów Umiejętności +1\n- Liczba Umiejętności 3: +1, w zamian liczba Umiejętności 1: -1\n- Zadaje +10% obrażeń za każdą Amunicję zużytą przez użytą podstawową Umiejętność ataku\n- Podstawowe Umiejętności ataku, które zyskują Amunicję, zadają +10% obrażeń za każdą Zaczarowaną Kulę (liczy się wariant dający najwyższy wzrost obrażeń)\n- Przy zabiciu wroga Umiejętnością leczy 25 Poczytalności u 2 sojuszników (w tym siebie) z najniższą Poczytalnością; +2 zasobu E.G.O atrybutu zabijającej Umiejętności, +1 zasobu każdego pozostałego atrybutu",
       "kr_sha256": "13221ffbaf7718c53cfc3c09fe82544b2e0d9da3d0c02e599fe13aefb56fb13c",
       "en_sha256": "cc01d2c28f202368404ca888ee86f6e1559566dd9f15a6d6f5ee70343b9be8b7",
       "origin": "ai"

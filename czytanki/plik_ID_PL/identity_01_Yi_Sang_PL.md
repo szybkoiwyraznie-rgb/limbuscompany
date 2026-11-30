@@ -1249,7 +1249,7 @@ Moneta 1: [Przy Trafieniu] Nakłada [Motyl] równe zużytym [Żywe i Martwe Moty
 Moneta 2: Zużywa 1 [Żywe i Martwe Motyle]  
 Moneta 2: [Przy Trafieniu] Nakłada [Motyl] równe zużytym [Żywe i Martwe Motyle]
 
-#### Umiejętność 2 (×2): Uroczysty Lament dla Żywych
+#### Umiejętność 2 (×2): Uroczysta Żałoba dla Żywych
 
 | Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1962,7 +1962,7 @@ Na koniec tury usuwa całe swoje [Naderwane Wspomnienie]; w następnej turze zys
 *od ulepszenia 2; posiadane 6× Pycha*
 
 Jeżeli podczas walki ta jednostka zabiła atakiem sojusznika, zyskuje [Złowieszcza Kula] na następną turę (w tym Korozję E.G.O tej jednostki i ataki na sojuszników)  
-Gdy ta jednostka używa swojego E.G.O „Mroczny Pocisk” i zużywa [Naderwane Wspomnienie]: w następnej turze zyskuje [Naderwane Wspomnienie] równe ilości zużytej do końca ostatniej tury
+Gdy ta jednostka używa swojego E.G.O „Złowieszcza Kula” i zużywa [Naderwane Wspomnienie]: w następnej turze zyskuje [Naderwane Wspomnienie] równe ilości zużytej do końca ostatniej tury
 
 #### Pasywka wsparcia: Wskazanie Celu
 
@@ -2507,7 +2507,7 @@ Jeżeli w tej turze nie wykonano [Nakaz], na koniec tury zyskuje 5 [Karma]
 Na koniec tury przy 3/6/9 [Łaska Nakazu] zyskuje [Odblokowanie - I]/[Odblokowanie - II]/[Odblokowanie - III]  
 Na początku tury przy [Odblokowanie - III] zyskuje [Serce (心) - Przeznaczenie]
 
-#### Pasywka bojowa: Ojciec Wskaziciela
+#### Pasywka bojowa: Piastun ze Wskaziciela
 
 *od ulepszenia 1*
 
@@ -2561,7 +2561,7 @@ Jeżeli w tej turze nie wykonano [Nakaz], na koniec tury zyskuje 5 [Karma]
 Na koniec tury przy 3/6/9 [Łaska Nakazu] zyskuje [Odblokowanie - I]/[Odblokowanie - II]/[Odblokowanie - III]  
 Na początku tury przy [Odblokowanie - III] zyskuje [Serce (心) - Przeznaczenie]
 
-#### Pasywka bojowa: Ojciec Wskaziciela
+#### Pasywka bojowa: Piastun ze Wskaziciela
 
 *od ulepszenia 2*
 
@@ -2625,7 +2625,7 @@ Jeżeli w tej turze nie wykonano [Nakaz], na koniec tury zyskuje 5 [Karma]
 Na koniec tury przy 3/6/9 [Łaska Nakazu] zyskuje [Odblokowanie - I]/[Odblokowanie - II]/[Odblokowanie - III]  
 Na początku tury przy [Odblokowanie - III] zyskuje [Serce (心) - Przeznaczenie]
 
-#### Pasywka bojowa: Ojciec Wskaziciela
+#### Pasywka bojowa: Piastun ze Wskaziciela
 
 *od ulepszenia 3*
 
@@ -2962,7 +2962,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Wstrząs]
 Moneta 1: [Przy Trafieniu] Zyskuje +6 Licznika [Zachowanie]  
 Moneta 2: [Przy Trafieniu] Nakłada 3 [Wstrząs]
 
-#### Umiejętność 2 (×2): Splitting
+#### Umiejętność 2 (×2): Rozszczepianie
 
 | Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -3027,7 +3027,7 @@ Moneta 3: Ta moneta trafia wszystkie cele ataku
 Moneta 3: [Przy Trafieniu] Nakłada +2 Licznika [Wstrząs]  
 Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
 
-#### Umiejętność 4 (×0): Punishing Burnishing Finishing
+#### Umiejętność 4 (×0): Karzące Polerujące Wykończenie
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |

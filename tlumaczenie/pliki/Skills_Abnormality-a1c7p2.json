@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=838905].levelList[level=1].name": {
-      "pl": "Red Arwe",
+      "pl": "Czerwona Strzała",
       "kr_sha256": "9dc4009c05087be1df67cc315a1b647a0acc0b291755876fe19b1be001fbe5bd",
       "en_sha256": "01cefb5aaea2338de0c41b67ba9923e241fe46e6c67207f37c28c8c7067a6dbf",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "origin": "ai"
     },
     "dataList[id=838906].levelList[level=1].name": {
-      "pl": "Blak Arwe",
+      "pl": "Czarna Strzała",
       "kr_sha256": "ba7f46e40880e3cf20a3d719a017c3995c0e06cbdca997d14877c9d4108415d4",
       "en_sha256": "b242369feebb983b8394f3bfb56ecbcf6a145158c2af76ffb396faf45d91aa96",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=838909].levelList[level=1].name": {
-      "pl": "Arwe",
+      "pl": "Strzała",
       "kr_sha256": "d804a5a98c800c56a6e44a1b2a859dfcb9e7daf9e1d7dbcac0c15df83b5f7097",
       "en_sha256": "0532673aee01bc4b7347517980d85bebd08c9bc72ba53a785055bff4ae253bf0",
       "origin": "ai"

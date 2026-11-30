@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoBossraid_P2_D1].content": {
-      "pl": "Walka Projekcyjna][anjyckejorP aklaW to zawartość o wysokim poziomie trudności —\nprzed podjęciem wyzwania odpowiednio rozwiń Tożsamości oraz E.G.O\ndo zalecanych parametrów.",
+      "pl": "Bój odbić][ćibdo jóB to zawartość o wysokim poziomie trudności —\nprzed podjęciem wyzwania odpowiednio rozwiń Tożsamości oraz E.G.O\ndo zalecanych parametrów.",
       "kr_sha256": "d26eb105e5ab09f8f013c3294e1fd4aac6eb61887f33d4e19ba532b5f59f14dd",
       "en_sha256": "7e57b3fa42e70b3c9b6b15c2d015f1351a9bae2d51be12209488ee20a3e07732",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoBossraid_P3_D1].content": {
-      "pl": "W Walce Projekcyjnej][ąnjyckejorP ęklaW w każdym starciu i fazie\nobowiązują specjalne efekty.\n\nUwzględnij je podczas układania drużyn,\naby zyskać przewagę w walce.",
+      "pl": "W Boju odbić][ćibdo ujoB w każdym starciu i fazie\nobowiązują specjalne efekty.\n\nUwzględnij je podczas układania drużyn,\naby zyskać przewagę w walce.",
       "kr_sha256": "7abe0b9d646a9c00d801e0e9c7fe0541258ff33ea63921ed1196f4725470adb0",
       "en_sha256": "97210548283ad93cb1a63b249c41a1596b9873a35421f7d98628c79b490e6312",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoBossraid_P4_D1].content": {
-      "pl": "Tutaj sprawdzisz ogólne zasady przebiegu\nWalki Projekcyjnej][ąnjyckejorP ęklaW.",
+      "pl": "Tutaj sprawdzisz ogólne zasady przebiegu\nBoju odbić][ćibdo ujoB.",
       "kr_sha256": "07cd630d54c9775caf6fce3be2cd871413025394eddda268742927f5bfaa58b9",
       "en_sha256": "8907c0dbbdc192a7c9b12d7f8e160faf963c2bc57ea10f7be90b1f27e8b982f2",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoBossraid_Title].content": {
-      "pl": "Walka Projekcyjna][anjyckejorP aklaW",
+      "pl": "Bój odbić][ćibdo jóB",
       "kr_sha256": "e739809f9ec0fac2597dbd0490154e125228f4fbe45afc3df29e22559cae30ce",
       "en_sha256": "1d3c8672f14db23ab590a28ea34b16d113f84df7070e46577495fd27ba48e89b",
       "origin": "ai"
@@ -1591,7 +1591,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent9125_P9_D1].content": {
-      "pl": "W 2. tygodniu wydarzenia dodana zostanie Walka Projekcyjna][anjyckejorP aklaW,\nodblokowywana po ukończeniu wszystkich etapów wydarzenia.",
+      "pl": "W 2. tygodniu wydarzenia dodany zostanie Bój odbić][ćibdo jóB,\nodblokowywany po ukończeniu wszystkich etapów wydarzenia.",
       "kr_sha256": "b2904fd12029e7314c5ab0b655d7e9b80da26f44586a76852dd59fd7408f4d88",
       "en_sha256": "9f3464abd9c54c3e7bac71664d0062e16b505aa3530a8c3b19b0266f89210980",
       "origin": "ai"
@@ -1603,7 +1603,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent9125_P9_T1].content": {
-      "pl": "Walka Projekcyjna][anjyckejorP aklaW",
+      "pl": "Bój odbić][ćibdo jóB",
       "kr_sha256": "e739809f9ec0fac2597dbd0490154e125228f4fbe45afc3df29e22559cae30ce",
       "en_sha256": "1d3c8672f14db23ab590a28ea34b16d113f84df7070e46577495fd27ba48e89b",
       "origin": "ai"

@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=837506].levelList[level=1].name": {
-      "pl": "Knhhh",
+      "pl": "Kchhh",
       "kr_sha256": "d1f6ca37d2de1b7944c37d7978c2b1d838b98b893ce5684b8033a48e0bb4f8d1",
       "en_sha256": "0c4f0fa444f46d7833291ddeb15d81b77ba9fb5cf7f74500f8bdfc262dedc587",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[id=837605].levelList[level=1].name": {
-      "pl": "Kolczaste Lasso",
+      "pl": "Kolczasta Pętla",
       "kr_sha256": "1f53cc71daf481bda8df28118f3ff177942b10f194ed63ad4d6b0c9e9e2b2eee",
       "en_sha256": "09647c90d602b3a5debaa715541b4cae1d1c84013144f9780ad6915dc135e8a4",
       "origin": "ai"
@@ -517,7 +517,7 @@
       "origin": "ai"
     },
     "dataList[id=837607].levelList[level=1].name": {
-      "pl": "Lasso Chwytające",
+      "pl": "Pętla Chwytająca",
       "kr_sha256": "748dcda452b7c29228f0100e73ebe9dfe627d1028b5e392a5ab3487bf12b4eb3",
       "en_sha256": "9b2ab80187fcc3d2fd398e8edafc25c8c27fb9d9a6875630646cd3d913ff5487",
       "origin": "ai"
@@ -529,7 +529,7 @@
       "origin": "ai"
     },
     "dataList[id=837701].levelList[level=1].desc": {
-      "pl": "[CantChangeTarget]\npriorytet: cele z Barbed Lasso",
+      "pl": "[CantChangeTarget]\npriorytet: cele z Kolczastą Pętlą",
       "kr_sha256": "f8ed6fff91354792c3117e3224c7e1159c5de06ec4ade5b9600adc3b01b9b98b",
       "en_sha256": "7d51434bcd0b28c5496a59a7ec7206857d50620cd883af374ffef565a63f640f",
       "origin": "ai"
@@ -1087,7 +1087,7 @@
       "origin": "ai"
     },
     "dataList[id=838005].levelList[level=1].name": {
-      "pl": "Don Quixote Hardblood Arts 4 - Sundering",
+      "pl": "Sztuka Twardej Krwi Don Quixote nr 4 - Rozpłatanie",
       "kr_sha256": "71bd270ded170cfdccd8d485afc75c04cf86f9bbdc9fc7061c9a94ff40aaaab6",
       "en_sha256": "cf0d541b3506ec7f62f4a73d3e217bdd940ce2edae90bda41f96ea1f08b7ae69",
       "origin": "ai"
@@ -1117,7 +1117,7 @@
       "origin": "ai"
     },
     "dataList[id=838006].levelList[level=1].name": {
-      "pl": "Don Quixote Hardblood Arts 11 - Impaling",
+      "pl": "Sztuka Twardej Krwi Don Quixote nr 11 - Przebicie",
       "kr_sha256": "60e35397f2f6b529b6af0348ee75474dd6a785214f98432bb419fb37d8d39de9",
       "en_sha256": "77f18f800c81c15b4442ff68f90b020a5b2a18b4681eed284a6d64b9d0e5317a",
       "origin": "ai"
@@ -1159,7 +1159,7 @@
       "origin": "ai"
     },
     "dataList[id=838007].levelList[level=1].name": {
-      "pl": "Don Quixote Hardblood Arts 2 - Hardblood",
+      "pl": "Sztuka Twardej Krwi Don Quixote nr 2 - Twarda Krew",
       "kr_sha256": "e099607a318c82bbd5b2c4db3c6d613a05c17f7e35791613fcb6bc1cf829988b",
       "en_sha256": "2d14da69be48adda6bd881a060ac984a0e44ed7493f5fa72fa3b9ea2bee480d6",
       "origin": "ai"
@@ -1327,7 +1327,7 @@
       "origin": "ai"
     },
     "dataList[id=839401].levelList[level=1].name": {
-      "pl": "Keeehhhhnnhhh",
+      "pl": "Kiiihhhhnnhhh",
       "kr_sha256": "4ccc155c98462badedd93d060264f7c4056d88b132eb5e3d02706aade870a19e",
       "en_sha256": "c1bafe192bfd17ffd63287a62e9b6cf40fe014e5c9b00cec42accafdda99a973",
       "origin": "ai"
@@ -1549,7 +1549,7 @@
       "origin": "ai"
     },
     "dataList[id=841003].levelList[level=1].name": {
-      "pl": "Don Quixote Hardblood Arts 2 - Stake",
+      "pl": "Sztuka Twardej Krwi Don Quixote nr 2 - Pal",
       "kr_sha256": "5cf46cd29457d191cd53e3c8854aed752a0c2af7b9e7fff1fa6ecea2bd25fdbe",
       "en_sha256": "30c2b53821dc1d8856f78cb41fdd261c824f607508db894dc93deb127b0753c9",
       "origin": "ai"
@@ -1615,7 +1615,7 @@
       "origin": "ai"
     },
     "dataList[id=841004].levelList[level=1].name": {
-      "pl": "Hardblood Wedge",
+      "pl": "Klin z Twardej Krwi",
       "kr_sha256": "5f7d6c7451890529e0b53f2ba2ef430afcd7106baf347bcfbf9a3b3f6be930a8",
       "en_sha256": "dd2272082aaae1da0ec2923c76c4a837f6468358548b974cb2335ee86498fd98",
       "origin": "ai"
@@ -1723,7 +1723,7 @@
       "origin": "ai"
     },
     "dataList[id=841007].levelList[level=1].name": {
-      "pl": "Don Quixote Hardblood Arts 4 - Sundering",
+      "pl": "Sztuka Twardej Krwi Don Quixote nr 4 - Rozpłatanie",
       "kr_sha256": "71bd270ded170cfdccd8d485afc75c04cf86f9bbdc9fc7061c9a94ff40aaaab6",
       "en_sha256": "cf0d541b3506ec7f62f4a73d3e217bdd940ce2edae90bda41f96ea1f08b7ae69",
       "origin": "ai"
@@ -1741,7 +1741,7 @@
       "origin": "ai"
     },
     "dataList[id=841008].levelList[level=1].name": {
-      "pl": "Don Quixote Hardblood Arts 14: Mantle",
+      "pl": "Sztuka Twardej Krwi Don Quixote nr 14: Płaszcz",
       "kr_sha256": "83b4c327c97bbf13867a5388385d81aabb6f3ee238c38d56c96a445628154f90",
       "en_sha256": "2ea943fb1558476d2b331216064d6f93a35d8567ab8444010c9b87d773bc4aa2",
       "origin": "ai"
@@ -1801,7 +1801,7 @@
       "origin": "ai"
     },
     "dataList[id=841010].levelList[level=1].name": {
-      "pl": "Bloody-Merry-Go-Round",
+      "pl": "Krwawa Karuzela",
       "kr_sha256": "16aff788a5bf2ca94d799ad6810a411adc189131474c4224020d217958c29d62",
       "en_sha256": "ac4a9f54cbba00f51e2e0edcb406274a799f6794ec3e0b9c656d6e990e9b3740",
       "origin": "ai"
@@ -1855,13 +1855,13 @@
       "origin": "ai"
     },
     "dataList[id=841012].levelList[level=1].name": {
-      "pl": "Ascendant Don Quixote Hardblood Arts - The Sphere",
+      "pl": "Wyższa Sztuka Twardej Krwi Don Quixote - Kula",
       "kr_sha256": "1a809549072443a0ecbf682e52cc1055cee0bd55a7879ae5a1dd0ea6e08d459b",
       "en_sha256": "d24a48fee86c19311f7f2de5a38ba2cff7677e7b7fb14a31e4f81a2b5f86dd90",
       "origin": "ai"
     },
     "dataList[id=841013].levelList[level=1].name": {
-      "pl": "Ascendant Don Quixote Hardblood Arts - La Sangre",
+      "pl": "Wyższa Sztuka Twardej Krwi Don Quixote - La Sangre",
       "kr_sha256": "4bc6cded9143d7367793fc45edba31bc48db42f24c1a01f38986f8d546164ff2",
       "en_sha256": "9615ff92d29ca4d9d56d27a71cb12f40a870c155fb5839364fe4faed57b74c73",
       "origin": "ai"

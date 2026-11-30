@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=148803].levelList[level=1].name": {
-      "pl": "Brain Tanning",
+      "pl": "Garbowanie Mózgu",
       "kr_sha256": "235fa44fb6f86721e8acc03395ce95f6264944962a147363a7df2020f9d44b08",
       "en_sha256": "6c6a2d409c2a2137fe3e5e3ae0302ef4d738dfdc5115a9fa889e9dac729ca7ac",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=148805].levelList[level=1].name": {
-      "pl": "Massive Splitting",
+      "pl": "Potężne Rozszczepianie",
       "kr_sha256": "15b81bd6146f2a8a7d56f514c52e5c61596f6e27205379f9240ebf52bf047fa3",
       "en_sha256": "2c25db8674448cf04a3726736581ab5eda1857cc26d9c5269684dedc0b227001",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=148807].levelList[level=1].name": {
-      "pl": "Punishing Burnishing Finishing",
+      "pl": "Karzące Polerujące Wykończenie",
       "kr_sha256": "19faa98c5bf566a864ade49fd3ab417fa3d02cb0662e5217b641522a69420cbb",
       "en_sha256": "a955b35ac75fd46e57ec403c7d443d88a170878136645d9701698239c1a20aba",
       "origin": "ai"
@@ -2215,7 +2215,7 @@
       "origin": "ai"
     },
     "dataList[id=151905].levelList[level=1].name": {
-      "pl": "2-needle Bottom Coverstitch Rainbow Overlock",
+      "pl": "Tęczowy Overlock z Dwuigłowym Ściegiem Pokrywającym",
       "kr_sha256": "72f8f9fda67dc5beb4686c934d50d95f4f8da69f921b7ff293fe4bde6cdb3a41",
       "en_sha256": "ddd71f187b9caa87b4a399da13be6b9a6aa9ba3734049efa1728da424205fa12",
       "origin": "ai"

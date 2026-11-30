@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=9014502].levelList[level=1].name": {
-      "pl": "Hardblood Jag",
+      "pl": "Wzmocnione Pchnięcie z Twardej Krwi",
       "kr_sha256": "a9c83539fa945f1e0cedaefec9601414b9a936fa2eff592ad2083bcfc878f2e9",
       "en_sha256": "1384b5fcbe8bcb170d168c8818db08d1d30f4f7b0676a68852a9279925b0bc48",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=9014602].levelList[level=1].name": {
-      "pl": "Hardblood Slice",
+      "pl": "Wzmocnione Ciachnięcie z Twardej Krwi",
       "kr_sha256": "b37d2b5e1439cd455a8d9d6517bc15e70e3335ffa0fa6d6f4c52e48f518f097d",
       "en_sha256": "c51d94e7f5087b8a38e97234dfe10d25401ea2190ce83cff1c22d64524c62243",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=9014702].levelList[level=1].name": {
-      "pl": "Hardblood Strike",
+      "pl": "Uderzenie z Twardej Krwi",
       "kr_sha256": "49fcfbc572eacfe5578f91ad925866e3c2f341a763df4586413de27c727bd8bb",
       "en_sha256": "b7b59b4ec88aa70b64cfe20e86b1c4d6172653bbe8326e44791dc99f305e44f3",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=9014803].levelList[level=1].name": {
-      "pl": "Hardblood Weapon",
+      "pl": "Broń z Twardej Krwi",
       "kr_sha256": "c6b0f7d08aa59ba06cf676a59d6ab5385448dfde85eb3a6da980b6c1a9480df9",
       "en_sha256": "b4696cce796b6bdb848988282b52f45564b346bae0b362fa1a726200178cdc64",
       "origin": "ai"
@@ -457,7 +457,7 @@
       "origin": "ai"
     },
     "dataList[id=9014903].levelList[level=1].name": {
-      "pl": "Hardblood Weapon",
+      "pl": "Broń z Twardej Krwi",
       "kr_sha256": "c6b0f7d08aa59ba06cf676a59d6ab5385448dfde85eb3a6da980b6c1a9480df9",
       "en_sha256": "b4696cce796b6bdb848988282b52f45564b346bae0b362fa1a726200178cdc64",
       "origin": "ai"
@@ -589,7 +589,7 @@
       "origin": "ai"
     },
     "dataList[id=9015003].levelList[level=1].name": {
-      "pl": "Hardblood Weapon",
+      "pl": "Broń z Twardej Krwi",
       "kr_sha256": "c6b0f7d08aa59ba06cf676a59d6ab5385448dfde85eb3a6da980b6c1a9480df9",
       "en_sha256": "b4696cce796b6bdb848988282b52f45564b346bae0b362fa1a726200178cdc64",
       "origin": "ai"
@@ -685,7 +685,7 @@
       "origin": "ai"
     },
     "dataList[id=9015103].levelList[level=1].name": {
-      "pl": "Hardblood Harpoon",
+      "pl": "Wzmocniony Harpun z Twardej Krwi",
       "kr_sha256": "38e499d0fbd5305dea4b4c3a57d9ed0ce6e9e7a082a71c21b37a73c0eca73107",
       "en_sha256": "15b16096fe51957a08459536af64fe2a73092688d2f096de3ab605cc4dc883d9",
       "origin": "ai"
@@ -769,7 +769,7 @@
       "origin": "ai"
     },
     "dataList[id=9101802].levelList[level=1].name": {
-      "pl": "Hardblood Reflux",
+      "pl": "Cofnięcie Krwi z Twardej Krwi",
       "kr_sha256": "12fd00b4f86ee4b4cb236d5db3a0207cad6d76d1ece86873229659d68c822e88",
       "en_sha256": "0839a677d1c9ddefb4d093afff14f5e69f9f26286a0dccf63f9ae367db2b0a7d",
       "origin": "ai"
@@ -853,7 +853,7 @@
       "origin": "ai"
     },
     "dataList[id=9101805].levelList[level=1].name": {
-      "pl": "Hardblood Transfusion",
+      "pl": "Transfuzja z Twardej Krwi",
       "kr_sha256": "993b91d6d95fe6ebd55bb35f76a534ea9be6cb04c1ee3c383ad117e232144755",
       "en_sha256": "00370886ab158dab12a99a64a14de38226ef2f22640161e3767f56dbf746d1fe",
       "origin": "ai"

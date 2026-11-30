@@ -6,9 +6,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 4 · Nieporozumienie
 
-- **Fala 1:** Ch'unokkun - Incapacitate ×2 (poz. 50); Ch'unokkun - Bind ×3 (poz. 50); Ch'unokkun - Incapacitate ×1 (poz. 50) (wsparcie); Ch'unokkun - Bind ×1 (poz. 50) (wsparcie); Ch'unokkun - Incapacitate ×1 (poz. 50) (wsparcie); Ch'unokkun - Bind ×1 (poz. 50) (wsparcie); Ch'unokkun - Incapacitate ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Ch'unokkun - Obezwładnienie ×2 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50); Ch'unokkun - Obezwładnienie ×1 (poz. 50) (wsparcie); Ch'unokkun - Pętanie ×1 (poz. 50) (wsparcie); Ch'unokkun - Obezwładnienie ×1 (poz. 50) (wsparcie); Ch'unokkun - Pętanie ×1 (poz. 50) (wsparcie); Ch'unokkun - Obezwładnienie ×1 (poz. 50) (wsparcie)
 
-#### Ch'unokkun - Incapacitate
+#### Ch'unokkun - Obezwładnienie
 
 *Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
 
@@ -74,7 +74,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
-#### Ch'unokkun - Bind
+#### Ch'unokkun - Pętanie
 
 *Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
 
@@ -142,9 +142,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 5 · Klisza
 
-- **Fala 1:** Ch'unokkun - Incapacitate ×2 (poz. 50); Ch'unokkun - Bind ×3 (poz. 50); Ch'unokkun - Incapacitate ×1 (poz. 50) (wsparcie); Ch'unokkun - Bind ×1 (poz. 50) (wsparcie); Ch'unokkun - Incapacitate ×1 (poz. 50) (wsparcie); Ch'unokkun - Bind ×1 (poz. 50) (wsparcie); Ch'unokkun - Incapacitate ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Ch'unokkun - Obezwładnienie ×2 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50); Ch'unokkun - Obezwładnienie ×1 (poz. 50) (wsparcie); Ch'unokkun - Pętanie ×1 (poz. 50) (wsparcie); Ch'unokkun - Obezwładnienie ×1 (poz. 50) (wsparcie); Ch'unokkun - Pętanie ×1 (poz. 50) (wsparcie); Ch'unokkun - Obezwładnienie ×1 (poz. 50) (wsparcie)
 
-#### Ch'unokkun - Incapacitate
+#### Ch'unokkun - Obezwładnienie
 
 *Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
 
@@ -210,7 +210,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
-#### Ch'unokkun - Bind
+#### Ch'unokkun - Pętanie
 
 *Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
 
@@ -278,9 +278,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6 · Zdjęcia
 
-- **Fala 1:** Ch'unokkun - Incapacitate ×3 (poz. 50); Ch'unokkun - Bind ×3 (poz. 50)
+- **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
 
-#### Ch'unokkun - Incapacitate
+#### Ch'unokkun - Obezwładnienie
 
 *Wystąpienia: ×3 (poz. 50).*
 
@@ -346,7 +346,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
-#### Ch'unokkun - Bind
+#### Ch'unokkun - Pętanie
 
 *Wystąpienia: ×3 (poz. 50).*
 
@@ -414,9 +414,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 7 · Konserwy
 
-- **Fala 1:** Ch'unokkun - Incapacitate ×3 (poz. 50); Ch'unokkun - Bind ×3 (poz. 50)
+- **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
 
-#### Ch'unokkun - Incapacitate
+#### Ch'unokkun - Obezwładnienie
 
 *Wystąpienia: ×3 (poz. 50).*
 
@@ -482,7 +482,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
-#### Ch'unokkun - Bind
+#### Ch'unokkun - Pętanie
 
 *Wystąpienia: ×3 (poz. 50).*
 
@@ -550,9 +550,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 8 · Tabu
 
-- **Fala 1:** Icy N Corp. Class 2 Staff ×3 (poz. 50); Reticent N Corp. Class 2 Staff ×2 (poz. 50); Reticent N Corp. Class 2 Staff ×1 (poz. 50) (wsparcie); Icy N Corp. Class 2 Staff ×1 (poz. 50) (wsparcie); Reticent N Corp. Class 2 Staff ×1 (poz. 50) (wsparcie); Icy N Corp. Class 2 Staff ×1 (poz. 50) (wsparcie); Reticent N Corp. Class 2 Staff ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Lodowaty Pracownik 2. Klasy N Corp. ×3 (poz. 50); Małomówny Pracownik 2. Klasy N Corp. ×2 (poz. 50); Małomówny Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Lodowaty Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Małomówny Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Lodowaty Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Małomówny Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie)
 
-#### Icy N Corp. Class 2 Staff
+#### Lodowaty Pracownik 2. Klasy N Corp.
 
 *Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
 
@@ -614,7 +614,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
-#### Reticent N Corp. Class 2 Staff
+#### Małomówny Pracownik 2. Klasy N Corp.
 
 *Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
 
@@ -678,9 +678,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 9 · Pościg
 
-- **Fala 1:** Icy N Corp. Class 2 Staff ×3 (poz. 50); Reticent N Corp. Class 2 Staff ×3 (poz. 50); Icy N Corp. Class 2 Staff ×1 (poz. 50) (wsparcie); Reticent N Corp. Class 2 Staff ×1 (poz. 50) (wsparcie); Icy N Corp. Class 2 Staff ×1 (poz. 50) (wsparcie); Reticent N Corp. Class 2 Staff ×1 (poz. 50) (wsparcie); Icy N Corp. Class 2 Staff ×1 (poz. 50) (wsparcie); Reticent N Corp. Class 2 Staff ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Lodowaty Pracownik 2. Klasy N Corp. ×3 (poz. 50); Małomówny Pracownik 2. Klasy N Corp. ×3 (poz. 50); Lodowaty Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Małomówny Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Lodowaty Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Małomówny Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Lodowaty Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Małomówny Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie)
 
-#### Icy N Corp. Class 2 Staff
+#### Lodowaty Pracownik 2. Klasy N Corp.
 
 *Wystąpienia: ×6 (poz. 50) · też jako wsparcie.*
 
@@ -742,7 +742,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
-#### Reticent N Corp. Class 2 Staff
+#### Małomówny Pracownik 2. Klasy N Corp.
 
 *Wystąpienia: ×6 (poz. 50) · też jako wsparcie.*
 
@@ -806,9 +806,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 10 · Pościg 2
 
-- **Fala 1:** Flash Phenomenon - Im Gyeong-eop ×1 (poz. 66); Ch'unokkun - Incapacitate ×2 (poz. 50); Ch'unokkun - Bind ×2 (poz. 50); jednostka 1460 ×1 (poz. 60) (wsparcie); Icy N Corp. Class 2 Staff ×1 (poz. 50) (wsparcie); Reticent N Corp. Class 2 Staff ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zjawisko Rozbłysku — Im Gyeong-eop ×1 (poz. 66); Ch'unokkun - Obezwładnienie ×2 (poz. 50); Ch'unokkun - Pętanie ×2 (poz. 50); jednostka 1460 ×1 (poz. 60) (wsparcie); Lodowaty Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Małomówny Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie)
 
-#### Flash Phenomenon - Im Gyeong-eop
+#### Zjawisko Rozbłysku — Im Gyeong-eop
 
 *Wystąpienia: ×1 (poz. 66).*
 
@@ -940,7 +940,7 @@ przy spełnieniu poniższych warunków używa wzorca zawierającego Umiejętnoś
 jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niższa niż 5, na koniec Ataku nakłada 1 [Krwawienie] i +2 Licznika [Krwawienie] (1 raz na Umiejętność, 2 razy na turę, priorytet: główny cel)
 - **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie] (1 raz na turę)
 
-#### Ch'unokkun - Incapacitate
+#### Ch'unokkun - Obezwładnienie
 
 *Wystąpienia: ×2 (poz. 50).*
 
@@ -1007,7 +1007,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 - **Rozwiewające się wspomnienia** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
 - **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
-#### Ch'unokkun - Bind
+#### Ch'unokkun - Pętanie
 
 *Wystąpienia: ×2 (poz. 50).*
 
@@ -1105,7 +1105,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 - **Od Wspomnienia do Zapisu** — Początek walki: jeżeli pole bitwy wróciło w tej turze z korporacji S do korporacji N, wszystkie Grzeszniki przywracają 15 SP
 
-#### Icy N Corp. Class 2 Staff
+#### Lodowaty Pracownik 2. Klasy N Corp.
 
 *Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
 
@@ -1168,7 +1168,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 - **Rozwiewające się wspomnienia** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
 - **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
-#### Reticent N Corp. Class 2 Staff
+#### Małomówny Pracownik 2. Klasy N Corp.
 
 *Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
 
@@ -1233,9 +1233,9 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ### Etap 11 · Głębia ???
 
-- **Fala 1:** Ch'unokkun - Incapacitate ×3 (poz. 50); Ch'unokkun - Bind ×3 (poz. 50)
+- **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
 
-#### Ch'unokkun - Incapacitate
+#### Ch'unokkun - Obezwładnienie
 
 *Wystąpienia: ×3 (poz. 50).*
 
@@ -1301,7 +1301,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 - **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
-#### Ch'unokkun - Bind
+#### Ch'unokkun - Pętanie
 
 *Wystąpienia: ×3 (poz. 50).*
 

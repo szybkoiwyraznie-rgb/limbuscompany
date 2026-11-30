@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=122301].desc": {
-      "pl": "KoD Part",
+      "pl": "Część Rycerza Rozpaczy",
       "kr_sha256": "93c612596560f5c03ab18baff7fd05ff9a0cfefeab17c2f8244605ff739a2d72",
       "en_sha256": "5e8919d9319e675d61da0cd5d181852f1e8ea45b6ccad27578542f453562400a",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=122401].desc": {
-      "pl": "KoD Sword Part",
+      "pl": "Część Miecza Rycerza Rozpaczy",
       "kr_sha256": "58d1d320ae774efc03b8a10b94adeda81d896311d1de4976447f486ffead1d71",
       "en_sha256": "ab3363e215359201c9ca542be16cef7c566201e9a04d0e047827c7b4c8193f61",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=122501].desc": {
-      "pl": "KoD Sword Part",
+      "pl": "Część Miecza Rycerza Rozpaczy",
       "kr_sha256": "58d1d320ae774efc03b8a10b94adeda81d896311d1de4976447f486ffead1d71",
       "en_sha256": "ab3363e215359201c9ca542be16cef7c566201e9a04d0e047827c7b4c8193f61",
       "origin": "ai"
@@ -67,13 +67,13 @@
       "origin": "ai"
     },
     "dataList[id=1225].name": {
-      "pl": "Heart-breaking Sword",
+      "pl": "Miecz Łamiący Serce",
       "kr_sha256": "fe23bf8ee5a6dcf0d13b3b5ae56fa138b9fe3a809c6e7dc9e8e652c8a4651d22",
       "en_sha256": "2aab312c10f385afffac6ee835a792011aae8ec6945562bff4a6a64599d19987",
       "origin": "ai"
     },
     "dataList[id=122601].desc": {
-      "pl": "KoD Sword Part",
+      "pl": "Część Miecza Rycerza Rozpaczy",
       "kr_sha256": "58d1d320ae774efc03b8a10b94adeda81d896311d1de4976447f486ffead1d71",
       "en_sha256": "ab3363e215359201c9ca542be16cef7c566201e9a04d0e047827c7b4c8193f61",
       "origin": "ai"
@@ -91,13 +91,13 @@
       "origin": "ai"
     },
     "dataList[id=1226].name": {
-      "pl": "Heart-tearing Sword",
+      "pl": "Miecz Rozdzierający Serce",
       "kr_sha256": "090aa36b9d5294ad45dea3b39603762017fe69ad353b217709bab2e1e49aa39a",
       "en_sha256": "12de6c7e2cdb4d9ff1a0139c3afcb669234badd397104d931de93fca1f56749a",
       "origin": "ai"
     },
     "dataList[id=122701].desc": {
-      "pl": "KoD Sword Part",
+      "pl": "Część Miecza Rycerza Rozpaczy",
       "kr_sha256": "58d1d320ae774efc03b8a10b94adeda81d896311d1de4976447f486ffead1d71",
       "en_sha256": "ab3363e215359201c9ca542be16cef7c566201e9a04d0e047827c7b4c8193f61",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=1227].name": {
-      "pl": "Heart-piercing Sword",
+      "pl": "Miecz Przeszywający Serce",
       "kr_sha256": "b7d5f0fcb7c8dd214cdf0d5a527a89d9c641bc4a950ac038623e2dad60cc7973",
       "en_sha256": "ee7c3d39ce64e484db11842f25c2bfe01c80a42d81ad983418aec552c4770dcf",
       "origin": "ai"

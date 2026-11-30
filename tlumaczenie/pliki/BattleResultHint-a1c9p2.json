@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=battleTip_10930_1].content": {
-      "pl": "Gdy Uczennica Wskaziciela Sora nie zrealizuje Nakazu, zyskuje Karma. Sprawdź treść Nakazu i przeszkadzaj w jego wykonaniu.",
+      "pl": "Gdy Uczennica ze Wskaziciela Sora nie zrealizuje Nakazu, zyskuje Karma. Sprawdź treść Nakazu i przeszkadzaj w jego wykonaniu.",
       "kr_sha256": "1f59a1a291fa0c61cc36c82f0f2d35402f4b25aeebc0ef68b9d05680c24439f8",
       "en_sha256": "5c5dff67827f9f1ed00f19c85edfe13ea58f30b2aed8d79aa692b72425f6624a",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=battleTip_10930_3].content": {
-      "pl": "Buff Ryōshū kryje ukryty efekt specjalny. Gdy określony atak Uczennicy Wskazującej okaże się zbyt trudny, odpowiedz Ryōshū.",
+      "pl": "Buff Ryōshū kryje ukryty efekt specjalny. Gdy określony atak Uczennicy ze Wskaziciela okaże się zbyt trudny, odpowiedz Ryōshū.",
       "kr_sha256": "676c7612343db0dfe04212384a5f9d8fcb51812602722ff6099f595e78827035",
       "en_sha256": "c7b6d6b62f86a97bb6c01189cb3c88e553b41aa33f7befd5a9d70b5279d3f5fa",
       "origin": "ai"

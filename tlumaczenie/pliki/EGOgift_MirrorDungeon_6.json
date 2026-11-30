@@ -13,13 +13,13 @@
       "origin": "ai"
     },
     "dataList[id=9795].simpleDesc[abilityID=979501].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Wzrost Mocy i Wzrost Obrażeń",
+      "pl": "Nakłada Wzrost Mocy i Wzrost Obrażeń",
       "kr_sha256": "6dc6098a162a1502c5d2d3b590cd4e8f3744d44a9fcaa4e6ccad016be316b9f4",
       "en_sha256": "14ce5fefe813b30092096f6f0d8cfd5838815951f2899ccf47d63a36aa86e3c8",
       "origin": "ai"
     },
     "dataList[id=9795].simpleDesc[abilityID=9795].simpleDesc": {
-      "pl": "— opis skrócony] Zmniejsza Moc Krwawienia i zwiększa Krwawą Ucztę",
+      "pl": "Zmniejsza Moc Krwawienia i zwiększa Krwawą Ucztę",
       "kr_sha256": "3bf562dc6360b2e98876fb7857a9b18c31ed82d559b3bdb41a8ac2d0b8df0ab1",
       "en_sha256": "5a398a152aa4d0c9ab1a95ca8569925235c10d01c6599a89edcda927014f9cb8",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=9797].simpleDesc[abilityID=9797].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Siłę Ognia i Delikatność",
+      "pl": "Zyskuje Siłę Ognia i Delikatność",
       "kr_sha256": "c753157c5daa7f6662be4b989a83a282a96966229bc6447b6e21f343064622fa",
       "en_sha256": "a4e19d2bd116a145fca329acdae559b1b2350576a0dbe92eb9c6493edff7aa57",
       "origin": "ai"
@@ -79,13 +79,13 @@
       "origin": "ai"
     },
     "dataList[id=9798].simpleDesc[abilityID=979801].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Kolec Obżarstwa (貪食棘)",
+      "pl": "Nakłada Kolec Obżarstwa (貪食棘)",
       "kr_sha256": "ee4b66cc854d990fe50457384d2025f0ec576910223f6e1e45627aafc7511294",
       "en_sha256": "597deb69d887744351dc3ed41162aa740c6bc2225d75a7c7d70bdbb876973f8c",
       "origin": "ai"
     },
     "dataList[id=9798].simpleDesc[abilityID=9798].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Kolec Obżarstwa (貪食棘)",
+      "pl": "Nakłada Kolec Obżarstwa (貪食棘)",
       "kr_sha256": "ee4b66cc854d990fe50457384d2025f0ec576910223f6e1e45627aafc7511294",
       "en_sha256": "597deb69d887744351dc3ed41162aa740c6bc2225d75a7c7d70bdbb876973f8c",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=9800].simpleDesc[abilityID=980001].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Wzrost Poziomu Ataku",
+      "pl": "Zyskuje Wzrost Poziomu Ataku",
       "kr_sha256": "3d0bc661ada0d77b8b47726499b5a19e22b382cf0985a282122a1e6128ac34bb",
       "en_sha256": "31f25d248dbbbf4144f785f6d92f2fc24f81d27b20c25d73476078a2d29cebe9",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=9801].simpleDesc[abilityID=9801].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Wzrost Poziomu Obrony",
+      "pl": "Zyskuje Wzrost Poziomu Obrony",
       "kr_sha256": "1670c1f37a052bddf0046ceddb3c67d9c5411691a7533ef2b6715b8989ec650e",
       "en_sha256": "62b48125890c9da60c3b6c1ce41f5058694e9136ef8e3d8b33bed62b43e29810",
       "origin": "ai"
@@ -151,19 +151,19 @@
       "origin": "ai"
     },
     "dataList[id=9802].simpleDesc[abilityID=980202].simpleDesc": {
-      "pl": "— opis skrócony] Zwiększa Liczniki Ładowania o 1",
+      "pl": "Zwiększa Liczniki Ładowania o 1",
       "kr_sha256": "7c016d3bb2dd4c1127e2758042b8c8ad6ade23abce926d87808435eab815c586",
       "en_sha256": "36ccabf218e18205223d1538d408300f8c8224b1eb4be5d2e579cb3bd2d022c7",
       "origin": "ai"
     },
     "dataList[id=9802].simpleDesc[abilityID=980203].simpleDesc": {
-      "pl": "— opis skrócony] Zwiększa Liczniki Rozdarcia o 1",
+      "pl": "Zwiększa Liczniki Rozdarcia o 1",
       "kr_sha256": "84e37037481f35b5048c3261e2683535923ccc3148fb0a5bc3f8f55756876ad7",
       "en_sha256": "b77d6c89253f03a1c2acd054792b333390937676781dd6e6f32e59c03d6eca08",
       "origin": "ai"
     },
     "dataList[id=9802].simpleDesc[abilityID=9802].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 1 Rozdarcie",
+      "pl": "Nakłada 1 Rozdarcie",
       "kr_sha256": "ddd80f9aa1de1245f14aa527476ca2832dd779fa7116b857b37d1adee5ae9a28",
       "en_sha256": "229039a35bfc0a06f199152772cc4556ad1cec350042afbd866e9e7579944720",
       "origin": "ai"
@@ -181,19 +181,19 @@
       "origin": "ai"
     },
     "dataList[id=9803].simpleDesc[abilityID=980302].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 1 Licznik Oddechu",
+      "pl": "Zyskuje 1 Licznik Oddechu",
       "kr_sha256": "614b0edbee4698473251227578ee561fa4ad6a8e878a8e79e3505ac93703043d",
       "en_sha256": "d5b0ddb6e5a4e4682473fc49e4b266a29a42c455d65ec0cb49141c00340ab361",
       "origin": "ai"
     },
     "dataList[id=9803].simpleDesc[abilityID=980303].simpleDesc": {
-      "pl": "— opis skrócony] Zwiększa Liczniki Rozdarcia o 1",
+      "pl": "Zwiększa Liczniki Rozdarcia o 1",
       "kr_sha256": "84e37037481f35b5048c3261e2683535923ccc3148fb0a5bc3f8f55756876ad7",
       "en_sha256": "b77d6c89253f03a1c2acd054792b333390937676781dd6e6f32e59c03d6eca08",
       "origin": "ai"
     },
     "dataList[id=9803].simpleDesc[abilityID=9803].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 3 Moc Rozdarcia i zwiększa Liczniki Rozdarcia o 1",
+      "pl": "Nakłada 3 Moc Rozdarcia i zwiększa Liczniki Rozdarcia o 1",
       "kr_sha256": "c4ddb5b78727c4a527b8820dffe2b5b36d212427b21ef0fcafa383216051b72e",
       "en_sha256": "ffc2b68be2585bf3bea1f45b718079217805d5d73c1607c1ec941f3dfa08b650",
       "origin": "ai"
@@ -217,13 +217,13 @@
       "origin": "ai"
     },
     "dataList[id=9804].simpleDesc[abilityID=980403].simpleDesc": {
-      "pl": "— opis skrócony] Usuwa 1 losowy ujemny efekt",
+      "pl": "Usuwa 1 losowy ujemny efekt",
       "kr_sha256": "c6750d89b40bdabb4f2a279760ef963ab4ed5f7c046fb7e5c019330bd6230765",
       "en_sha256": "632fb7f4a34e56a892a5f3d7f2b10b95535d7b05c68bb7c06f284141b05bdf77",
       "origin": "ai"
     },
     "dataList[id=9804].simpleDesc[abilityID=9804].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Oddechu i Liczniki Oddechu",
+      "pl": "Zyskuje Moc Oddechu i Liczniki Oddechu",
       "kr_sha256": "0973099bd3183aee09a7969b6b0b9975d10b3f75f67ad40013a4147ae179b606",
       "en_sha256": "40d3196fb352a229ede4f5d81b075de07dcfb5dba04bc5827bd8126acd7c9871",
       "origin": "ai"

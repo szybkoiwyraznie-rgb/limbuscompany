@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_adv_41_2].dlg": {
-      "pl": "To skończy się wkrótce. ... Chyba sztuka skracania była najlepszym, na co mamusia mogła wpaść, skoro nie znała końca tej podróży. Chciała przeciąć wszystko krótko... swoje życie w Domu Pajęczyn, czekanie, które miało mnie czekać... Chyba chciała ucinać to wszystko.",
+      "pl": "To skończy się wkrótce. ... Chyba sztuka skracania była najlepszym, na co mamusia mogła wpaść, skoro nie znała końca tej podróży. Chciała przeciąć wszystko krótko... swoje życie w Domu Pająków, czekanie, które miało mnie czekać... Chyba chciała ucinać to wszystko.",
       "kr_sha256": "978597db7e8c37211c1f4930db26eca32dea5101db20dc954da50572ae1bd9ec",
       "en_sha256": "dc02969eae25c3fac48785c36d95ac794830c5cdfa9963e12e005a947d45fc1b",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_specialcheer_41_1].dlg": {
-      "pl": "... Wiem, że nie opuściliście Domu Pajęczyn po to, by umrzeć w miejscu takim jak to.",
+      "pl": "... Wiem, że nie opuściliście Domu Pająków po to, by umrzeć w miejscu takim jak to.",
       "kr_sha256": "09acce0ea0e4f4a82a30af9c49a26ee06b1129a7eb0ded76c281a4836d8f19ea",
       "en_sha256": "541627fc47afde6fefe72f8d4a9dfe62138494581dbd613368b0779ec5679a75",
       "origin": "ai"

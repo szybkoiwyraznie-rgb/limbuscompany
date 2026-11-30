@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=1272].name": {
-      "pl": "True Night Drifter of the Drunken Palm",
+      "pl": "Prawdziwy Pijanica Nocny Wędrowiec",
       "kr_sha256": "fa2cdd0dcf51ad2ecfe7032b7ef6b5d8c138f5256672d570247cd9be32639497",
       "en_sha256": "41e6710f0b398f45e7dbd1c6cb2e3dd34738e7b1fc493b8dd504c5340ed84fdf",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=90215].name": {
-      "pl": "Heishou Pack - Si : Veilstriker",
+      "pl": "Wataha Heishou - Si: Zasłonięty Cios",
       "kr_sha256": "881bf044f6e457c28f32a5b84703b503198e5a2e9e56d1431d432e41601a46d3",
       "en_sha256": "6d48ff976b83070613c3568794076f034e74b4c4edfa870ed7bfea3229e76765",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=90216].name": {
-      "pl": "Heishou Pack - Si : Shadestriker",
+      "pl": "Wataha Heishou - Si: Cienisty Cios",
       "kr_sha256": "461f9b4c5ebf8f0caac811e27103f1d8342a60fef549ac1e9469a5fb2cdda621",
       "en_sha256": "a39abf94713ad8a81e29de206d4642d77f8a4ee942f9898026f9e5b48f25113c",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=91023].name": {
-      "pl": "Heishou Pack - Si : Depthstriker",
+      "pl": "Wataha Heishou - Si: Głęboki Cios",
       "kr_sha256": "422be10de8e1835e0c259d33a81ae076b426870ed59622a3570e6150ad62fec2",
       "en_sha256": "b726f34a5a3ba8f0dded8433574703c95d729822f984e93b6116c576f7fabed6",
       "origin": "ai"

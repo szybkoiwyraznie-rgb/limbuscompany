@@ -441,7 +441,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 Zatonięcia
 Moneta 2: [Przy Trafieniu] Nakłada +1 Licznika Zatonięcia  
 Moneta 3: [Przy Trafieniu] Nakłada 2 Zatonięcia
 
-#### Umiejętność 3 (×1): Pañata Party
+#### Umiejętność 3 (×1): Impreza z Piñatą
 
 | Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -3129,7 +3129,7 @@ Moneta 3: [Ponowne Użycie - Przy Trafieniu] Wywołuje [Wybuch Wstrząsu] 2 razy
 
 W menu wyposażenia drużyny:  
 - Wybranie Wedge Office Fikser Sinclair automatycznie wybiera Tożsamość Don Quixote jako Wedge Office Fikser Don Quixote  
-- Odwołanie Wedge Office Fikser Don Quixote automatycznie wybiera Tożsamość Sinclair jako najnowszą wybraną Tożsamość, która nie jest Wedge Office Fikser Sinclair (jeżeli Tożsamość Wedge Office Fikser Sinclair była już wybrana przy wejściu do menu wyposażenia, jej odwołanie automatycznie wybierze LCB Grzesznik Sinclair)  
+- Odwołanie Wedge Office Fikser Don Quixote automatycznie wybiera Tożsamość Sinclair jako najnowszą wybraną Tożsamość, która nie jest Wedge Office Fikser Sinclair (jeżeli Tożsamość Wedge Office Fikser Sinclair była już wybrana przy wejściu do menu wyposażenia, jej odwołanie automatycznie wybierze Grzesznik LCB Sinclair)  
   
 Od początku tury do rozpoczęcia walki, jeżeli Szybkość jest niższa niż Szybkość sojusznika Tożsamości Wedge Office Fikser Don Quixote, Szybkość rośnie, aż wartości się zrównają (ten efekt nie uruchamia się, jeżeli którakolwiek z tych dwóch Tożsamości ma -45 Poczytalności albo działa na nią efekt unieruchamiający Szybkość)
 
@@ -3160,7 +3160,7 @@ Gdy sojusznik Tożsamości Dawn Office Fikser Faust używa Umiejętności „Roz
 
 W menu wyposażenia drużyny:  
 - Wybranie Wedge Office Fikser Sinclair automatycznie wybiera Tożsamość Don Quixote jako Wedge Office Fikser Don Quixote  
-- Odwołanie Wedge Office Fikser Don Quixote automatycznie wybiera Tożsamość Sinclair jako najnowszą wybraną Tożsamość, która nie jest Wedge Office Fikser Sinclair (jeżeli Tożsamość Wedge Office Fikser Sinclair była już wybrana przy wejściu do menu wyposażenia, jej odwołanie automatycznie wybierze LCB Grzesznik Sinclair)  
+- Odwołanie Wedge Office Fikser Don Quixote automatycznie wybiera Tożsamość Sinclair jako najnowszą wybraną Tożsamość, która nie jest Wedge Office Fikser Sinclair (jeżeli Tożsamość Wedge Office Fikser Sinclair była już wybrana przy wejściu do menu wyposażenia, jej odwołanie automatycznie wybierze Grzesznik LCB Sinclair)  
   
 Od początku tury do rozpoczęcia walki, jeżeli Szybkość jest niższa niż Szybkość sojusznika Tożsamości Wedge Office Fikser Don Quixote, Szybkość rośnie, aż wartości się zrównają (ten efekt nie uruchamia się, jeżeli którakolwiek z tych dwóch Tożsamości ma -45 Poczytalności albo działa na nią efekt unieruchamiający Szybkość)
 
@@ -3199,7 +3199,7 @@ Przy ponad 20 Mocy [Oddech] podstawowe Umiejętności zadają +(nadwyżka)% wię
 
 W menu wyposażenia drużyny:  
 - Wybranie Wedge Office Fikser Sinclair automatycznie wybiera Tożsamość Don Quixote jako Wedge Office Fikser Don Quixote  
-- Odwołanie Wedge Office Fikser Don Quixote automatycznie wybiera Tożsamość Sinclair jako najnowszą wybraną Tożsamość, która nie jest Wedge Office Fikser Sinclair (jeżeli Tożsamość Wedge Office Fikser Sinclair była już wybrana przy wejściu do menu wyposażenia, jej odwołanie automatycznie wybierze LCB Grzesznik Sinclair)  
+- Odwołanie Wedge Office Fikser Don Quixote automatycznie wybiera Tożsamość Sinclair jako najnowszą wybraną Tożsamość, która nie jest Wedge Office Fikser Sinclair (jeżeli Tożsamość Wedge Office Fikser Sinclair była już wybrana przy wejściu do menu wyposażenia, jej odwołanie automatycznie wybierze Grzesznik LCB Sinclair)  
   
 Od początku tury do rozpoczęcia walki, jeżeli Szybkość jest niższa niż Szybkość sojusznika Tożsamości Wedge Office Fikser Don Quixote, Szybkość rośnie, aż wartości się zrównają (ten efekt nie uruchamia się, jeżeli którakolwiek z tych dwóch Tożsamości ma -45 Poczytalności albo działa na nią efekt unieruchamiający Szybkość)
 

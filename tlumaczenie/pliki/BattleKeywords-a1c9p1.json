@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=DuelEdge].desc": {
-      "pl": "- Maks. wartości: 20\n- W Starciu z „Uczniem Kciuka - Lucio” Umiejętności tego wroga zyskują Siłę i zadają więcej obrażeń\n- Znika na koniec tury, jeżeli w tej turze nie odbyło się Starcie z „Uczniem Kciuka - Lucio\"",
+      "pl": "- Maks. wartości: 20\n- W Starciu z „Uczniem z Kciuka - Lucio” Umiejętności tego wroga zyskują Siłę i zadają więcej obrażeń\n- Znika na koniec tury, jeżeli w tej turze nie odbyło się Starcie z „Uczniem z Kciuka - Lucio\"",
       "kr_sha256": "a72c41e79011d0f2a920f33b579e09a481d8dcf0c8bc71be28cc1741774c985b",
       "en_sha256": "031984bcb63caf610aee349c3cf234ebbb58fb00f502176254d9c8be3b0ba9a4",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=HostageCharon].desc": {
-      "pl": "- W Starciu z „Uczniem Kciuka - Lucio” Moc Starcia -1\n- Zadaje -20% obrażeń „Uczniowi Kciuka - Lucio\"",
+      "pl": "- W Starciu z „Uczniem z Kciuka - Lucio” Moc Starcia -1\n- Zadaje -20% obrażeń „Uczniowi z Kciuka - Lucio\"",
       "kr_sha256": "7a05c43b8f08e49c58f15203b074788e073dcc23567527a869c5171eb8ea5962",
       "en_sha256": "9826590c7fa1c975d4d523cd250a7dec0a3f1e97d618e589dcefe922a792a78e",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=RyoshuSlotPlusA1C9].desc": {
-      "pl": "- Liczba Slotów Umiejętności +1\n- Zadaje +10% obrażeń wrogom z Domu Pajęczyn\n- Po Przełamaniu wychodzi z Przełamania na początku następnej tury i zyskuje 1 Wzrost Mocy Ataku (1 raz na walkę)\n- Wycofanie niemożliwe",
+      "pl": "- Liczba Slotów Umiejętności +1\n- Zadaje +10% obrażeń wrogom z Domu Pająków\n- Po Przełamaniu wychodzi z Przełamania na początku następnej tury i zyskuje 1 Wzrost Mocy Ataku (1 raz na walkę)\n- Wycofanie niemożliwe",
       "kr_sha256": "524de0917a240a9d37636f384564aa2e486537b90c5acaa2d61d98c5d124b051",
       "en_sha256": "e18f28d65948327036ce18678e6e17cea2aa35bfbfae1e19d8a7af21f5018266",
       "origin": "ai"
@@ -337,13 +337,13 @@
       "origin": "ai"
     },
     "dataList[id=RyoshuSlotPlusA1C9].summary": {
-      "pl": "Zadaje więcej obrażeń wrogom z Domu Pajęczyn",
+      "pl": "Zadaje więcej obrażeń wrogom z Domu Pająków",
       "kr_sha256": "d71763e3227de0b4fadb20508cddf0188ebbe2ec1d95b71d835b45fd09fcc769",
       "en_sha256": "2cf53588510ec7327e485ea642b286f94a12c434aa29405ffe96e27f7cd2fc53",
       "origin": "ai"
     },
     "dataList[id=RyoshuStartA1C9].desc": {
-      "pl": "- Zadaje +10% obrażeń wrogom z Domu Pajęczyn\n- Po Przełamaniu wychodzi z Przełamania na początku następnej tury i zyskuje 1 Wzrost Mocy Ataku (1 raz na walkę)",
+      "pl": "- Zadaje +10% obrażeń wrogom z Domu Pająków\n- Po Przełamaniu wychodzi z Przełamania na początku następnej tury i zyskuje 1 Wzrost Mocy Ataku (1 raz na walkę)",
       "kr_sha256": "e4109b2087d2443984de132642f2eb8e4c0805dfcd1bf577e1b78c8934e22423",
       "en_sha256": "bc0bf24744663f407b7c87dadbdf1ae6557b86ce158c5c1dcbe14c92f8cef1c1",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "origin": "ai"
     },
     "dataList[id=TeachersCommand].name": {
-      "pl": "Rozkaz Ojca Kciuka",
+      "pl": "Rozkaz Piastuna z Kciuka",
       "kr_sha256": "9063a31ad2e15cfc48c5591a67ef0234865ad2de589eb1cc804fd5401f673e46",
       "en_sha256": "a708afd7489ff567cb5c7dd31410edf00c1487a82b71ebd9f2e6e8976cb91fd5",
       "origin": "ai"

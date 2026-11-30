@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=19751].simpleDesc[abilityID=19751].simpleDesc": {
-      "pl": "— opis skrócony] Wszyscy sojusznicy zyskują [DefenseUp] i Poziom Ataku",
+      "pl": "Wszyscy sojusznicy zyskują [DefenseUp] i Poziom Ataku",
       "kr_sha256": "7048e60cce71487ac3e6af97948800f23ea95a050ef9bb5b49d6a1661d6ce671",
       "en_sha256": "b90723451356edf735e8dadb8258bd69286bd3d51ad63da33c6181c6c7af97c2",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=19752].simpleDesc[abilityID=19752].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 1 [Zazen] przy każdym trafieniu",
+      "pl": "Zyskuje 1 [Zazen] przy każdym trafieniu",
       "kr_sha256": "781dc41cc1ca75c51805bd77d4a0ad62f9f49d583687e44ffaf658fddee01807",
       "en_sha256": "12ac973966d353cceac281e87b5ad77a751c0d8c8d16f7dc4d1b11be277acf52",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=19753].simpleDesc[abilityID=19753].simpleDesc": {
-      "pl": "— opis skrócony] Wzmacnia atak lub obronę sojuszników w zależności od numeru tury",
+      "pl": "Wzmacnia atak lub obronę sojuszników w zależności od numeru tury",
       "kr_sha256": "16115a317fbcd362cabe8d473584d1958996ee8e13d80287e167cff65651dcb2",
       "en_sha256": "b8ac68d9181b731e3d715d4cbedba263e354ebaf0957774947e7b5d3f0d0a99d",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=19754].simpleDesc[abilityID=19754].simpleDesc": {
-      "pl": "— opis skrócony] Maks. HP wszystkich sojuszników rośnie wraz z bieżącym piętrem",
+      "pl": "Maks. HP wszystkich sojuszników rośnie wraz z bieżącym piętrem",
       "kr_sha256": "7cf9c13a2215a46188d3099a3b63971eed2452cfebb83b6b18c2956a098e18c3",
       "en_sha256": "ef36e5ca9e2cab2c2eba7c5aa151ae398c222fe795492a3ef14e76c98e95526c",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=19755].simpleDesc[abilityID=19755].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje więcej obrażeń zależnie od liczby namierzających Umiejętności wroga oraz obrażenia stałe",
+      "pl": "Zadaje więcej obrażeń zależnie od liczby namierzających Umiejętności wroga oraz obrażenia stałe",
       "kr_sha256": "4775dd08e50999800901441f49258bf7e4e9e291a61679c2b3ae1a0254323ae4",
       "en_sha256": "206943dba092b6e69a7324c97ea0c5ceea8d94d612e0ea536f9bb8d32337ac56",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=19756].simpleDesc[abilityID=19756].simpleDesc": {
-      "pl": "— opis skrócony] Nie umiera, gdy otrzymuje obrażenia śmiertelne, i odzyskuje HP",
+      "pl": "Nie umiera, gdy otrzymuje obrażenia śmiertelne, i odzyskuje HP",
       "kr_sha256": "8c26436d6395d636cbabb7b09c0f77c83757780bdd0c75613b50764aa6fa1ad8",
       "en_sha256": "7d4bb77fa4f3555658b689d6e82a3a0e87f2a09f133908ce978fa1ef6d1ca991",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=19757].simpleDesc[abilityID=19757].simpleDesc": {
-      "pl": "— opis skrócony] Na początku walki, gdy zostanie trafiona, nakłada w następnej turze 1 [Paralysis]",
+      "pl": "Na początku walki, gdy zostanie trafiona, nakłada w następnej turze 1 [Paralysis]",
       "kr_sha256": "06342e261d8a7ea4fb9d75f1699a23a26955617d54b2e15b121c7276090087aa",
       "en_sha256": "046ef643ab707a4293b436a8e5f282232da6c7cbb064c5c78e74c8c34dc72555",
       "origin": "ai"
@@ -139,13 +139,13 @@
       "origin": "ai"
     },
     "dataList[id=2080].simpleDesc[abilityID=20801].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Wzrost Mocy Żądzy i Wzrost Mocy Cięcia",
+      "pl": "Zyskuje Wzrost Mocy Żądzy i Wzrost Mocy Cięcia",
       "kr_sha256": "50b15102d9cac8e42583b95714c9195b28e49228b0826e6f5de021c7c373684e",
       "en_sha256": "58c5457080e30c161f1f58253549e946c65df79aec29717490212715185faec9",
       "origin": "ai"
     },
     "dataList[id=2080].simpleDesc[abilityID=2080].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Wzrost Mocy Żądzy",
+      "pl": "Zyskuje Wzrost Mocy Żądzy",
       "kr_sha256": "75ee334f5f6681fc2996af532b811ece8aa8d8ff46f34b661e89e6a5de08911e",
       "en_sha256": "863ad09b7187d64758a0c20f734f2d285aaa2191b49091fab48d4db4ba7ef11a",
       "origin": "ai"
@@ -163,19 +163,19 @@
       "origin": "ai"
     },
     "dataList[id=2081].simpleDesc[abilityID=20811].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Monet, nakłada więcej Krwawienia i Licznika Krwawienia oraz zadaje więcej obrażeń",
+      "pl": "Zyskuje Moc Monet, nakłada więcej Krwawienia i Licznika Krwawienia oraz zadaje więcej obrażeń",
       "kr_sha256": "779811b95254628bea3a6947c8a2ef387a970609a0e24b2686927a082ce0b599",
       "en_sha256": "1b5a45f79e45b6051e3dd56a1df73628e7c5aa913878ef4951d6dccf9e6288d7",
       "origin": "ai"
     },
     "dataList[id=2081].simpleDesc[abilityID=20812].simpleDesc": {
-      "pl": "— opis skrócony] Unieważnia pierwszy Próg Przełamania; zyskuje Ochronę przy HP poniżej progu; zyskuje Pośpiech po otrzymaniu obrażeń",
+      "pl": "Unieważnia pierwszy Próg Przełamania; zyskuje Ochronę przy HP poniżej progu; zyskuje Pośpiech po otrzymaniu obrażeń",
       "kr_sha256": "77fda6b01b51e2964add099859be08dc7789776e9fe95bb29970d7ab5c56acd4",
       "en_sha256": "4a803b27d9555f0d8f3a79124ef4dfab620338e49cf086a81c3f07f5a432fbfa",
       "origin": "ai"
     },
     "dataList[id=2081].simpleDesc[abilityID=2081].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Wzrost Mocy Żądzy i Wzrost Mocy Cięcia",
+      "pl": "Zyskuje Wzrost Mocy Żądzy i Wzrost Mocy Cięcia",
       "kr_sha256": "50b15102d9cac8e42583b95714c9195b28e49228b0826e6f5de021c7c373684e",
       "en_sha256": "58c5457080e30c161f1f58253549e946c65df79aec29717490212715185faec9",
       "origin": "ai"
@@ -193,19 +193,19 @@
       "origin": "ai"
     },
     "dataList[id=2082].simpleDesc[abilityID=20821].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje dodatkowe obrażenia Pychy równe (Moc [Breath]/2)",
+      "pl": "Zadaje dodatkowe obrażenia Pychy równe (Moc [Breath]/2)",
       "kr_sha256": "1c64435e4b47b0fe53447a974111451d6d4b86fc6e9148f19023f4730b62426c",
       "en_sha256": "5a4806c3e6a0591580b6cf32573242ecebf3b5a9a70f6159b5094e3cce1cd54f",
       "origin": "ai"
     },
     "dataList[id=2082].simpleDesc[abilityID=20822].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Wzrost Obrażeń Cięcia",
+      "pl": "Zyskuje Wzrost Obrażeń Cięcia",
       "kr_sha256": "39462fe8eb5a511d1e7ab11505143af7c62f6151925c0a01a5a29543f143a29c",
       "en_sha256": "08b6af3a18ea0639b472717224477bdd56aed166ffaed69d4508dc67e6cff657",
       "origin": "ai"
     },
     "dataList[id=2082].simpleDesc[abilityID=2082].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Wzrost Mocy Cięcia i zadaje więcej obrażeń",
+      "pl": "Zyskuje Wzrost Mocy Cięcia i zadaje więcej obrażeń",
       "kr_sha256": "d28f195967a9bbd917eb003be0daa7634686ce82a12c1c1728fae40069dfbb8d",
       "en_sha256": "345ae572a044e4b8a1b02a10fd70e9e843b47e8c5a803463708218257123b085",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=29751].simpleDesc[abilityID=29751].simpleDesc": {
-      "pl": "— opis skrócony] Wszyscy sojusznicy zyskują [DefenseUp] i Poziom Ataku",
+      "pl": "Wszyscy sojusznicy zyskują [DefenseUp] i Poziom Ataku",
       "kr_sha256": "7048e60cce71487ac3e6af97948800f23ea95a050ef9bb5b49d6a1661d6ce671",
       "en_sha256": "b90723451356edf735e8dadb8258bd69286bd3d51ad63da33c6181c6c7af97c2",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=29752].simpleDesc[abilityID=29752].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 2 [Zazen] przy każdym trafieniu",
+      "pl": "Zyskuje 2 [Zazen] przy każdym trafieniu",
       "kr_sha256": "13941f03c8aef7fede3df821a2ee02105d4d5fb42cfc1aac160e39ea4cb768a1",
       "en_sha256": "e944cd9b7df2b626f29b43a2467cf515e76197b26c6c35305085f56b08992d80",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=29753].simpleDesc[abilityID=29753].simpleDesc": {
-      "pl": "— opis skrócony] Wzmacnia atak lub obronę sojuszników w zależności od numeru tury",
+      "pl": "Wzmacnia atak lub obronę sojuszników w zależności od numeru tury",
       "kr_sha256": "16115a317fbcd362cabe8d473584d1958996ee8e13d80287e167cff65651dcb2",
       "en_sha256": "b8ac68d9181b731e3d715d4cbedba263e354ebaf0957774947e7b5d3f0d0a99d",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=29754].simpleDesc[abilityID=29754].simpleDesc": {
-      "pl": "— opis skrócony] Maks. HP wszystkich sojuszników rośnie wraz z bieżącym piętrem",
+      "pl": "Maks. HP wszystkich sojuszników rośnie wraz z bieżącym piętrem",
       "kr_sha256": "7cf9c13a2215a46188d3099a3b63971eed2452cfebb83b6b18c2956a098e18c3",
       "en_sha256": "ef36e5ca9e2cab2c2eba7c5aa151ae398c222fe795492a3ef14e76c98e95526c",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=29755].simpleDesc[abilityID=29755].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje więcej obrażeń zależnie od liczby namierzających Umiejętności wroga oraz obrażenia stałe",
+      "pl": "Zadaje więcej obrażeń zależnie od liczby namierzających Umiejętności wroga oraz obrażenia stałe",
       "kr_sha256": "4775dd08e50999800901441f49258bf7e4e9e291a61679c2b3ae1a0254323ae4",
       "en_sha256": "206943dba092b6e69a7324c97ea0c5ceea8d94d612e0ea536f9bb8d32337ac56",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=29756].simpleDesc[abilityID=29756].simpleDesc": {
-      "pl": "— opis skrócony] Nie umiera, gdy otrzymuje obrażenia śmiertelne, i odzyskuje HP",
+      "pl": "Nie umiera, gdy otrzymuje obrażenia śmiertelne, i odzyskuje HP",
       "kr_sha256": "8c26436d6395d636cbabb7b09c0f77c83757780bdd0c75613b50764aa6fa1ad8",
       "en_sha256": "7d4bb77fa4f3555658b689d6e82a3a0e87f2a09f133908ce978fa1ef6d1ca991",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=9751].simpleDesc[abilityID=9751].simpleDesc": {
-      "pl": "— opis skrócony] Wszyscy sojusznicy zyskują [DefenseUp] i Poziom Ataku",
+      "pl": "Wszyscy sojusznicy zyskują [DefenseUp] i Poziom Ataku",
       "kr_sha256": "7048e60cce71487ac3e6af97948800f23ea95a050ef9bb5b49d6a1661d6ce671",
       "en_sha256": "b90723451356edf735e8dadb8258bd69286bd3d51ad63da33c6181c6c7af97c2",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=9752].simpleDesc[abilityID=9752].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 1 [Zazen] przy każdym trafieniu",
+      "pl": "Zyskuje 1 [Zazen] przy każdym trafieniu",
       "kr_sha256": "781dc41cc1ca75c51805bd77d4a0ad62f9f49d583687e44ffaf658fddee01807",
       "en_sha256": "12ac973966d353cceac281e87b5ad77a751c0d8c8d16f7dc4d1b11be277acf52",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=9753].simpleDesc[abilityID=9753].simpleDesc": {
-      "pl": "— opis skrócony] Wzmacnia atak lub obronę sojuszników w zależności od numeru tury",
+      "pl": "Wzmacnia atak lub obronę sojuszników w zależności od numeru tury",
       "kr_sha256": "16115a317fbcd362cabe8d473584d1958996ee8e13d80287e167cff65651dcb2",
       "en_sha256": "b8ac68d9181b731e3d715d4cbedba263e354ebaf0957774947e7b5d3f0d0a99d",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=9754].simpleDesc[abilityID=9754].simpleDesc": {
-      "pl": "— opis skrócony] Maks. HP wszystkich sojuszników rośnie wraz z bieżącym piętrem",
+      "pl": "Maks. HP wszystkich sojuszników rośnie wraz z bieżącym piętrem",
       "kr_sha256": "7cf9c13a2215a46188d3099a3b63971eed2452cfebb83b6b18c2956a098e18c3",
       "en_sha256": "ef36e5ca9e2cab2c2eba7c5aa151ae398c222fe795492a3ef14e76c98e95526c",
       "origin": "ai"
@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=9755].simpleDesc[abilityID=9755].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje więcej obrażeń zależnie od liczby namierzających Umiejętności wroga oraz obrażenia stałe",
+      "pl": "Zadaje więcej obrażeń zależnie od liczby namierzających Umiejętności wroga oraz obrażenia stałe",
       "kr_sha256": "4775dd08e50999800901441f49258bf7e4e9e291a61679c2b3ae1a0254323ae4",
       "en_sha256": "206943dba092b6e69a7324c97ea0c5ceea8d94d612e0ea536f9bb8d32337ac56",
       "origin": "ai"
@@ -421,7 +421,7 @@
       "origin": "ai"
     },
     "dataList[id=9756].simpleDesc[abilityID=9756].simpleDesc": {
-      "pl": "— opis skrócony] Nie umiera, gdy otrzymuje obrażenia śmiertelne, i odzyskuje HP",
+      "pl": "Nie umiera, gdy otrzymuje obrażenia śmiertelne, i odzyskuje HP",
       "kr_sha256": "8c26436d6395d636cbabb7b09c0f77c83757780bdd0c75613b50764aa6fa1ad8",
       "en_sha256": "7d4bb77fa4f3555658b689d6e82a3a0e87f2a09f133908ce978fa1ef6d1ca991",
       "origin": "ai"
@@ -439,7 +439,7 @@
       "origin": "ai"
     },
     "dataList[id=9757].simpleDesc[abilityID=9757].simpleDesc": {
-      "pl": "— opis skrócony] Gdy zostanie trafiona, nakłada w następnej turze 1 [Paralysis]",
+      "pl": "Gdy zostanie trafiona, nakłada w następnej turze 1 [Paralysis]",
       "kr_sha256": "4e528ee999cfab4064b8db677b4db7e7b22263e214115c22f0d6e8875d49f0f0",
       "en_sha256": "45e75dcfb535bd52284f06f337a5f9a58b78b260d1d2b48410e23079fa432183",
       "origin": "ai"
@@ -457,7 +457,7 @@
       "origin": "ai"
     },
     "dataList[id=9758].simpleDesc[abilityID=9758].simpleDesc": {
-      "pl": "— opis skrócony] Po wejściu z rezerwy odzyskuje Poczytalność, zyskuje Wzrost Mocy Starcia i zasoby E.G.O",
+      "pl": "Po wejściu z rezerwy odzyskuje Poczytalność, zyskuje Wzrost Mocy Starcia i zasoby E.G.O",
       "kr_sha256": "ff79f077bdbdcfc9304ac63e343295bc2a2e5601a10b4bdd9e14f230bf63d9f0",
       "en_sha256": "3540eafcf4fda962e96d1433eb919f50fb7723e1fcefdf5832cbe9e9dd96a4b4",
       "origin": "ai"
@@ -475,7 +475,7 @@
       "origin": "ai"
     },
     "dataList[id=9759].simpleDesc[abilityID=9759].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje więcej Licznika [Vibration] z efektów Umiejętności i monet",
+      "pl": "Zyskuje więcej Licznika [Vibration] z efektów Umiejętności i monet",
       "kr_sha256": "37c52ccf73cc5d6dafe2d45c9ccdba5b490d427674bb28d187d975cb1dd86532",
       "en_sha256": "867015e16f9b259253f9262a06e37345f7dd838efab5062d524d043b7528b668",
       "origin": "ai"
@@ -493,13 +493,13 @@
       "origin": "ai"
     },
     "dataList[id=9760].simpleDesc[abilityID=97601].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 1 [AttackDown] lub 1 [DefenseDown]",
+      "pl": "Nakłada 1 [AttackDown] lub 1 [DefenseDown]",
       "kr_sha256": "b92e38a3d0aba26e4a78c6b39c0e2e66c687ba4c8940b47e03676de872025876",
       "en_sha256": "8eabfed6fe61e18b9cef76ea1283d9246039d5c764f7f79d964033dcaaa27096",
       "origin": "ai"
     },
     "dataList[id=9760].simpleDesc[abilityID=9760].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 1 [AttackDown] lub 1 [DefenseDown]",
+      "pl": "Nakłada 1 [AttackDown] lub 1 [DefenseDown]",
       "kr_sha256": "b92e38a3d0aba26e4a78c6b39c0e2e66c687ba4c8940b47e03676de872025876",
       "en_sha256": "8eabfed6fe61e18b9cef76ea1283d9246039d5c764f7f79d964033dcaaa27096",
       "origin": "ai"
@@ -517,19 +517,19 @@
       "origin": "ai"
     },
     "dataList[id=9761].simpleDesc[abilityID=97611].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 1 [AttackDown] lub 1 [DefenseDown]",
+      "pl": "Nakłada 1 [AttackDown] lub 1 [DefenseDown]",
       "kr_sha256": "b92e38a3d0aba26e4a78c6b39c0e2e66c687ba4c8940b47e03676de872025876",
       "en_sha256": "8eabfed6fe61e18b9cef76ea1283d9246039d5c764f7f79d964033dcaaa27096",
       "origin": "ai"
     },
     "dataList[id=9761].simpleDesc[abilityID=97612].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 1 [AttackDown] lub 1 [DefenseDown]",
+      "pl": "Nakłada 1 [AttackDown] lub 1 [DefenseDown]",
       "kr_sha256": "b92e38a3d0aba26e4a78c6b39c0e2e66c687ba4c8940b47e03676de872025876",
       "en_sha256": "8eabfed6fe61e18b9cef76ea1283d9246039d5c764f7f79d964033dcaaa27096",
       "origin": "ai"
     },
     "dataList[id=9761].simpleDesc[abilityID=9761].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje więcej Licznika [Vibration] z efektów Umiejętności i monet",
+      "pl": "Zyskuje więcej Licznika [Vibration] z efektów Umiejętności i monet",
       "kr_sha256": "37c52ccf73cc5d6dafe2d45c9ccdba5b490d427674bb28d187d975cb1dd86532",
       "en_sha256": "867015e16f9b259253f9262a06e37345f7dd838efab5062d524d043b7528b668",
       "origin": "ai"
@@ -547,13 +547,13 @@
       "origin": "ai"
     },
     "dataList[id=9762].simpleDesc[abilityID=97621].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje losowy buff",
+      "pl": "Zyskuje losowy buff",
       "kr_sha256": "beca65819f7415d70f046f0a2d25f12179f4c64d21d9589041b5d65dd46ca274",
       "en_sha256": "625110f8fefc2121277a415f6a894ec27b4c90d3357dea3b1e5f8a8532ec1cad",
       "origin": "ai"
     },
     "dataList[id=9762].simpleDesc[abilityID=9762].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada losowy debuff",
+      "pl": "Nakłada losowy debuff",
       "kr_sha256": "e4d21d03bf160f2d5d22bc0c0cf711bc64a443c5d49fa0d5c7f52fdecc6704d5",
       "en_sha256": "57f2f8c3f4a0c0d2e956e66ae0425b082f3c2c0dcdb0a9262297ccbece301745",
       "origin": "ai"
@@ -571,13 +571,13 @@
       "origin": "ai"
     },
     "dataList[id=9763].simpleDesc[abilityID=97631].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Wrażliwość na losowy Atrybut",
+      "pl": "Nakłada Wrażliwość na losowy Atrybut",
       "kr_sha256": "ec1afeb74004a98302f8d3aacf6e5313c1807138d3485b08b675f22eab2bef12",
       "en_sha256": "147a71d7608e3dd8459351ea3c3780e5ba94b66a24f97f782a71dd068515f13e",
       "origin": "ai"
     },
     "dataList[id=9763].simpleDesc[abilityID=9763].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje losowy Wzrost Obrażeń Atrybutu",
+      "pl": "Zyskuje losowy Wzrost Obrażeń Atrybutu",
       "kr_sha256": "004117107e92c7c05452afc98071a341537467e76d055a02cadc1f6f34bb7e13",
       "en_sha256": "fcd3d16172dd6ed1edac70120354c96231e61f4a4e9546442159bca7d1826568",
       "origin": "ai"
@@ -595,19 +595,19 @@
       "origin": "ai"
     },
     "dataList[id=9764].simpleDesc[abilityID=97641].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje losowy buff",
+      "pl": "Zyskuje losowy buff",
       "kr_sha256": "beca65819f7415d70f046f0a2d25f12179f4c64d21d9589041b5d65dd46ca274",
       "en_sha256": "625110f8fefc2121277a415f6a894ec27b4c90d3357dea3b1e5f8a8532ec1cad",
       "origin": "ai"
     },
     "dataList[id=9764].simpleDesc[abilityID=97642].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje losowy Wzrost Obrażeń Atrybutu",
+      "pl": "Zyskuje losowy Wzrost Obrażeń Atrybutu",
       "kr_sha256": "004117107e92c7c05452afc98071a341537467e76d055a02cadc1f6f34bb7e13",
       "en_sha256": "fcd3d16172dd6ed1edac70120354c96231e61f4a4e9546442159bca7d1826568",
       "origin": "ai"
     },
     "dataList[id=9764].simpleDesc[abilityID=9764].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada losowy debuff",
+      "pl": "Nakłada losowy debuff",
       "kr_sha256": "e4d21d03bf160f2d5d22bc0c0cf711bc64a443c5d49fa0d5c7f52fdecc6704d5",
       "en_sha256": "57f2f8c3f4a0c0d2e956e66ae0425b082f3c2c0dcdb0a9262297ccbece301745",
       "origin": "ai"
@@ -625,13 +625,13 @@
       "origin": "ai"
     },
     "dataList[id=9765].simpleDesc[abilityID=97651].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada losowy buff",
+      "pl": "Nakłada losowy buff",
       "kr_sha256": "be4cc80039bcff562322283ade1c6b70b6cf0c3eb5c987bd2a2d7b4eb3c51e42",
       "en_sha256": "937ea385d3b1db1d5fb915f17bdfc2078f2a30830ac2a3a308155e80f19daf8e",
       "origin": "ai"
     },
     "dataList[id=9765].simpleDesc[abilityID=97652].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada [Breath] i [Protection]",
+      "pl": "Nakłada [Breath] i [Protection]",
       "kr_sha256": "ddb8764ded0a5d1f1e15488523cc1559f0f2cbeece667471e77cec335f1b986f",
       "en_sha256": "2ee59d14e6f7ded242f2f0a5397b6e964753a4460834252591c69c59082ad45e",
       "origin": "ai"
@@ -643,19 +643,19 @@
       "origin": "ai"
     },
     "dataList[id=9765].simpleDesc[abilityID=97654].simpleDesc": {
-      "pl": "— opis skrócony] Odzyskuje całą Poczytalność",
+      "pl": "Odzyskuje całą Poczytalność",
       "kr_sha256": "627afe643c004f3864b355cf43480f32b94c4f57b8ceb6df7646c22347ae2bc5",
       "en_sha256": "e580a2264e1509c7296c2b10c5aa011faef9be1736624f69e8d2ea78c01174e6",
       "origin": "ai"
     },
     "dataList[id=9765].simpleDesc[abilityID=97655].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje [Paralysis]",
+      "pl": "Zyskuje [Paralysis]",
       "kr_sha256": "059d859a15a3fa3228b5f3430b1ac57f30bd29d5182ab2f9fd8c336f124aaf69",
       "en_sha256": "fc0564154459c66a91da8c4afbbc8c644e87d0994d5e3ebed9e5bd6958f5bada",
       "origin": "ai"
     },
     "dataList[id=9765].simpleDesc[abilityID=9765].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Oddechu",
+      "pl": "Zyskuje Moc Oddechu",
       "kr_sha256": "31ac9ae2d668efc7cd1aafb96302da21e815061dff68e291829744b9415d7598",
       "en_sha256": "b95a4d609174f1e0ad405ab8f1523034adcfec65fff5f7f108088bda25813e7b",
       "origin": "ai"
@@ -673,7 +673,7 @@
       "origin": "ai"
     },
     "dataList[id=9766].simpleDesc[abilityID=9766].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada [RequestedTarget]",
+      "pl": "Nakłada [RequestedTarget]",
       "kr_sha256": "dac16160dd487a8d5d8b9b583f9c2fd09ef9e79f77628a3d57b88d3f66223f36",
       "en_sha256": "a265f7342b604dcc4ea13d1466569151c57828a8109a609059c19cb14fa7ce83",
       "origin": "ai"
@@ -691,19 +691,19 @@
       "origin": "ai"
     },
     "dataList[id=9767].simpleDesc[abilityID=97671].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje [Breath]",
+      "pl": "Zyskuje [Breath]",
       "kr_sha256": "5a39e2bb447ba2701207f6703599fba43d6f8f571d57b01019abb3144d10869e",
       "en_sha256": "b389190f196255d0058668073dd92686a96ed5b2c5ffcfa5fe5da726b431e7f2",
       "origin": "ai"
     },
     "dataList[id=9767].simpleDesc[abilityID=97672].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętności Kłucia zadają więcej obrażeń",
+      "pl": "Umiejętności Kłucia zadają więcej obrażeń",
       "kr_sha256": "0f920f5e74112e1c5df65de71733b8836617671d75ea3d81040c15c5cc072411",
       "en_sha256": "e4d236653987a07d0964dd40b853326b86b81b8e0f38cb43297e116f4aaee50c",
       "origin": "ai"
     },
     "dataList[id=9767].simpleDesc[abilityID=9767].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje [Enhancement] i [Vulnerable]",
+      "pl": "Zyskuje [Enhancement] i [Vulnerable]",
       "kr_sha256": "2a3e9a9658479a6f1824ef8f98e05fc7b88c98bcbc06b677d383956e35302b0b",
       "en_sha256": "7a2f5ac482fb6ab108324de23dd9df600bdb5d0eb708871b7e15bafc1a1c129d",
       "origin": "ai"
@@ -733,13 +733,13 @@
       "origin": "ai"
     },
     "dataList[id=9769].simpleDesc[abilityID=97691].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje [Enhancement] i [Endurance]",
+      "pl": "Zyskuje [Enhancement] i [Endurance]",
       "kr_sha256": "bc985ef98dbc7acce43452f720bebb2e7bd5fb0c472ca30e43e7b2f1ed751d94",
       "en_sha256": "e776f17f6fe383d73d2234c902425a047d54bf4cc5482c6a774eeb6d6c5eefb4",
       "origin": "ai"
     },
     "dataList[id=9769].simpleDesc[abilityID=9769].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje [Enhancement] i [AttackDmgUp]",
+      "pl": "Zyskuje [Enhancement] i [AttackDmgUp]",
       "kr_sha256": "697443edc1baf6e91941987c016c2c903942131d7a8b65cd18a00ddf8160ba59",
       "en_sha256": "18901c30d882ff239e4c2d5f061d6e8fdf2a543f4b7bd565c1959ff4426555eb",
       "origin": "ai"
@@ -757,13 +757,13 @@
       "origin": "ai"
     },
     "dataList[id=9770].simpleDesc[abilityID=97701].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje więcej obrażeń pierwszą trafiającą monetą",
+      "pl": "Zadaje więcej obrażeń pierwszą trafiającą monetą",
       "kr_sha256": "fc7457591615c0e4ac139c48946764108a9aa98c45997c1fe39e732dcdddd9a3",
       "en_sha256": "34d083e31943093c0c0754be34ba6348e617c46c0cb2224b0e4acdc7d22d1979",
       "origin": "ai"
     },
     "dataList[id=9770].simpleDesc[abilityID=9770].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje [DefenseUp] i [Endurance]",
+      "pl": "Zyskuje [DefenseUp] i [Endurance]",
       "kr_sha256": "a3af48416108ad264a0ee45920d90adfd82bc6ede39c505f2ad447486cd41d32",
       "en_sha256": "fc24b9f16cacb045441a9dd42157622ef33c8a0998036190618cee9528e617db",
       "origin": "ai"
@@ -781,19 +781,19 @@
       "origin": "ai"
     },
     "dataList[id=9771].simpleDesc[abilityID=97711].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętność 3 zadaje więcej obrażeń",
+      "pl": "Umiejętność 3 zadaje więcej obrażeń",
       "kr_sha256": "12f771ef1782b8057a30893320b0db6d4cb348066779ceb7971bd6ebe16d8657",
       "en_sha256": "ce615ddfe5e151a97f55fae5ed8e5b2ee6fabeb9352d9918b3af035c03324411",
       "origin": "ai"
     },
     "dataList[id=9771].simpleDesc[abilityID=97712].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc i Licznik [Breath]",
+      "pl": "Zyskuje Moc i Licznik [Breath]",
       "kr_sha256": "67ed2880c64462c7f246e3fdd2d62699d5743590abcef6a8c57b3e1daf12a1df",
       "en_sha256": "7f7e079da31e783056643265e0433bc6ad7579a5baae7d8f72363b30ecbab14c",
       "origin": "ai"
     },
     "dataList[id=9771].simpleDesc[abilityID=9771].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje [Enhancement]",
+      "pl": "Zyskuje [Enhancement]",
       "kr_sha256": "07385e0993beacc77a76d7cd7d3496c435c8064ad30b890a78bfa62e8c99006e",
       "en_sha256": "71fe97129d4b1e165ef3ac1516c4c980e86061b437cb1a13632402fb0206d6d2",
       "origin": "ai"
@@ -811,7 +811,7 @@
       "origin": "ai"
     },
     "dataList[id=9772].simpleDesc[abilityID=97721].simpleDesc": {
-      "pl": "— opis skrócony] Zwiększa Licznik [Conbustion]",
+      "pl": "Zwiększa Licznik [Conbustion]",
       "kr_sha256": "bcd77887b64816e7abb9c1a3f63d404fe36a7d218c85795394b05e56de76c566",
       "en_sha256": "56c611076086dc7883569a5d0442030e36627457c6a672db5334892c7de02eb0",
       "origin": "ai"
@@ -823,7 +823,7 @@
       "origin": "ai"
     },
     "dataList[id=9772].simpleDesc[abilityID=9772].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada [Conbustion]",
+      "pl": "Nakłada [Conbustion]",
       "kr_sha256": "afdbb996542b09496b8e90e9dc68bb6a8c6045cfec37ab10b48a98e8b0d397d9",
       "en_sha256": "7a4cf40042352edf8adab649bf636a248115c7fd401ad7f3a6804992efe89ee4",
       "origin": "ai"
@@ -841,7 +841,7 @@
       "origin": "ai"
     },
     "dataList[id=9773].simpleDesc[abilityID=97731].simpleDesc": {
-      "pl": "— opis skrócony] Zwiększa Licznik [Burst]",
+      "pl": "Zwiększa Licznik [Burst]",
       "kr_sha256": "58df8c889a2e0d856188514eced99680fd0bc774aa4757142109f4de4a6ff8b3",
       "en_sha256": "a8aa06843d8d91b2c0c3e2fe8351ef617aa9a32901f64d3824184da8065ba892",
       "origin": "ai"
@@ -853,7 +853,7 @@
       "origin": "ai"
     },
     "dataList[id=9773].simpleDesc[abilityID=9773].simpleDesc": {
-      "pl": "— opis skrócony] Zwiększa Licznik [Burst]",
+      "pl": "Zwiększa Licznik [Burst]",
       "kr_sha256": "58df8c889a2e0d856188514eced99680fd0bc774aa4757142109f4de4a6ff8b3",
       "en_sha256": "a8aa06843d8d91b2c0c3e2fe8351ef617aa9a32901f64d3824184da8065ba892",
       "origin": "ai"
@@ -871,13 +871,13 @@
       "origin": "ai"
     },
     "dataList[id=9774].simpleDesc[abilityID=97741].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje [AttackUp]",
+      "pl": "Zyskuje [AttackUp]",
       "kr_sha256": "50f7002497c52e9a32973115982fe05d7390456c25ffaee63de7164faadd242d",
       "en_sha256": "e5f09d6b92e123e9e729b26d07ce7abedf8460a08d65f52afbbf5561566c0f29",
       "origin": "ai"
     },
     "dataList[id=9774].simpleDesc[abilityID=9774].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada [DefenseDown]",
+      "pl": "Nakłada [DefenseDown]",
       "kr_sha256": "d06586b3fea0e84177003c05a02a6c9472e4608fb9b40e9726855be79bfff2da",
       "en_sha256": "2012782724eeed6302801eee2a6e085d5bef34730d0d8520e7494a05099c75c3",
       "origin": "ai"
@@ -895,13 +895,13 @@
       "origin": "ai"
     },
     "dataList[id=9775].simpleDesc[abilityID=97751].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Starcia i zadaje więcej obrażeń",
+      "pl": "Zyskuje Moc Starcia i zadaje więcej obrażeń",
       "kr_sha256": "dece10534d1f027bb9d8dda383e12901d998b5ed2a9cb23fdf4c146b7636d88d",
       "en_sha256": "b1e79f460752cb68b355ded80e50a914c72293210c745654e9fd7b7267bdf5dd",
       "origin": "ai"
     },
     "dataList[id=9775].simpleDesc[abilityID=9775].simpleDesc": {
-      "pl": "— opis skrócony] Zwiększa Licznik [Burst]",
+      "pl": "Zwiększa Licznik [Burst]",
       "kr_sha256": "58df8c889a2e0d856188514eced99680fd0bc774aa4757142109f4de4a6ff8b3",
       "en_sha256": "a8aa06843d8d91b2c0c3e2fe8351ef617aa9a32901f64d3824184da8065ba892",
       "origin": "ai"
@@ -919,13 +919,13 @@
       "origin": "ai"
     },
     "dataList[id=9776].simpleDesc[abilityID=97761].simpleDesc": {
-      "pl": "— opis skrócony] Wywołuje [Combustion]",
+      "pl": "Wywołuje [Combustion]",
       "kr_sha256": "d3656ad41909ff258038cd47776cb6739b47dda66c1702390aab886cd5831a1f",
       "en_sha256": "6b6a2be5a2afc0a1527e059957b227e3afb9025c6883f73f018d684963c52b13",
       "origin": "ai"
     },
     "dataList[id=9776].simpleDesc[abilityID=9776].simpleDesc": {
-      "pl": "— opis skrócony] Zwiększa Licznik [Combustion]",
+      "pl": "Zwiększa Licznik [Combustion]",
       "kr_sha256": "0a9b1839fe4bb99b368a420ff098556d7ad55bef7d764b48c0649a3c572320b5",
       "en_sha256": "56c611076086dc7883569a5d0442030e36627457c6a672db5334892c7de02eb0",
       "origin": "ai"
@@ -943,13 +943,13 @@
       "origin": "ai"
     },
     "dataList[id=9777].simpleDesc[abilityID=97771].simpleDesc": {
-      "pl": "— opis skrócony] Zwiększa Licznik [Burst]",
+      "pl": "Zwiększa Licznik [Burst]",
       "kr_sha256": "58df8c889a2e0d856188514eced99680fd0bc774aa4757142109f4de4a6ff8b3",
       "en_sha256": "a8aa06843d8d91b2c0c3e2fe8351ef617aa9a32901f64d3824184da8065ba892",
       "origin": "ai"
     },
     "dataList[id=9777].simpleDesc[abilityID=9777].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada [AttackDown]",
+      "pl": "Nakłada [AttackDown]",
       "kr_sha256": "a2a73bb9c4fa2dabd9779f960c1f2124b215c4917764243cfc8608ce5511c4aa",
       "en_sha256": "ffcb8b88a9c47d86173adcfcb6f0f0cad51e3d1cbf1692153262ea5c41386629",
       "origin": "ai"
@@ -967,13 +967,13 @@
       "origin": "ai"
     },
     "dataList[id=9778].simpleDesc[abilityID=97781].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Wzrost Poziomu Ataku",
+      "pl": "Zyskuje Wzrost Poziomu Ataku",
       "kr_sha256": "3d0bc661ada0d77b8b47726499b5a19e22b382cf0985a282122a1e6128ac34bb",
       "en_sha256": "31f25d248dbbbf4144f785f6d92f2fc24f81d27b20c25d73476078a2d29cebe9",
       "origin": "ai"
     },
     "dataList[id=9778].simpleDesc[abilityID=9778].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Poziom Ataku i zadaje więcej obrażeń",
+      "pl": "Zyskuje Poziom Ataku i zadaje więcej obrażeń",
       "kr_sha256": "3519c89eb1f3833e408aa3a098666446337022c3f65a09ef8674cc454dc03d75",
       "en_sha256": "6215c593770592dda9e2fed91143b06ec60f15a76b7ef914098dd66709c6c9eb",
       "origin": "ai"
@@ -997,7 +997,7 @@
       "origin": "ai"
     },
     "dataList[id=9779].simpleDesc[abilityID=9779].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Wzrost Poziomu Ataku",
+      "pl": "Zyskuje Wzrost Poziomu Ataku",
       "kr_sha256": "3d0bc661ada0d77b8b47726499b5a19e22b382cf0985a282122a1e6128ac34bb",
       "en_sha256": "31f25d248dbbbf4144f785f6d92f2fc24f81d27b20c25d73476078a2d29cebe9",
       "origin": "ai"
@@ -1015,19 +1015,19 @@
       "origin": "ai"
     },
     "dataList[id=9780].simpleDesc[abilityID=97801].simpleDesc": {
-      "pl": "— opis skrócony] Losowo dzieli Wzrost Poziomu Ataku między sojuszników",
+      "pl": "Losowo dzieli Wzrost Poziomu Ataku między sojuszników",
       "kr_sha256": "00761f7a4074757b476960ae39e91e19195d65175d77546025e75c8ca2e21870",
       "en_sha256": "47c0b6d4cca0996918b279c867836819b8627cc2623dca878035569092bcb290",
       "origin": "ai"
     },
     "dataList[id=9780].simpleDesc[abilityID=97802].simpleDesc": {
-      "pl": "— opis skrócony] Losowo dzieli Wzrost Poziomu Ataku między sojuszników",
+      "pl": "Losowo dzieli Wzrost Poziomu Ataku między sojuszników",
       "kr_sha256": "00761f7a4074757b476960ae39e91e19195d65175d77546025e75c8ca2e21870",
       "en_sha256": "47c0b6d4cca0996918b279c867836819b8627cc2623dca878035569092bcb290",
       "origin": "ai"
     },
     "dataList[id=9780].simpleDesc[abilityID=9780].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Poziom Ataku i zadaje więcej obrażeń",
+      "pl": "Zyskuje Poziom Ataku i zadaje więcej obrażeń",
       "kr_sha256": "3519c89eb1f3833e408aa3a098666446337022c3f65a09ef8674cc454dc03d75",
       "en_sha256": "6215c593770592dda9e2fed91143b06ec60f15a76b7ef914098dd66709c6c9eb",
       "origin": "ai"
@@ -1045,13 +1045,13 @@
       "origin": "ai"
     },
     "dataList[id=9781].simpleDesc[abilityID=97811].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Monet i zadaje więcej obrażeń",
+      "pl": "Zyskuje Moc Monet i zadaje więcej obrażeń",
       "kr_sha256": "077c19acb3ac339f509ceff6f52521ec238eb6ab088196aa38140f6726cedf26",
       "en_sha256": "07152fbc95e53955b7dc8076787fe7d943c669610430e8df971a4593d531e7b2",
       "origin": "ai"
     },
     "dataList[id=9781].simpleDesc[abilityID=9781].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Ochronę i odzyskuje Poczytalność",
+      "pl": "Zyskuje Ochronę i odzyskuje Poczytalność",
       "kr_sha256": "afc1a26ed5d0115e30e82b7b4798ca3854bf4ac70cb508776b6d9c89bcd8b45a",
       "en_sha256": "873fd2a0711e1ca82b11e71b509b0882848ccd718b1b72ceceb3fcdf9ce73288",
       "origin": "ai"
@@ -1069,13 +1069,13 @@
       "origin": "ai"
     },
     "dataList[id=9782].simpleDesc[abilityID=97821].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Wzrost Mocy Żądzy i Wzrost Mocy Cięcia",
+      "pl": "Zyskuje Wzrost Mocy Żądzy i Wzrost Mocy Cięcia",
       "kr_sha256": "50b15102d9cac8e42583b95714c9195b28e49228b0826e6f5de021c7c373684e",
       "en_sha256": "58c5457080e30c161f1f58253549e946c65df79aec29717490212715185faec9",
       "origin": "ai"
     },
     "dataList[id=9782].simpleDesc[abilityID=9782].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Wzrost Mocy Żądzy",
+      "pl": "Zyskuje Wzrost Mocy Żądzy",
       "kr_sha256": "75ee334f5f6681fc2996af532b811ece8aa8d8ff46f34b661e89e6a5de08911e",
       "en_sha256": "863ad09b7187d64758a0c20f734f2d285aaa2191b49091fab48d4db4ba7ef11a",
       "origin": "ai"
@@ -1093,19 +1093,19 @@
       "origin": "ai"
     },
     "dataList[id=9783].simpleDesc[abilityID=97831].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Monet, nakłada więcej Krwawienia i Licznika Krwawienia oraz zadaje więcej obrażeń",
+      "pl": "Zyskuje Moc Monet, nakłada więcej Krwawienia i Licznika Krwawienia oraz zadaje więcej obrażeń",
       "kr_sha256": "779811b95254628bea3a6947c8a2ef387a970609a0e24b2686927a082ce0b599",
       "en_sha256": "1b5a45f79e45b6051e3dd56a1df73628e7c5aa913878ef4951d6dccf9e6288d7",
       "origin": "ai"
     },
     "dataList[id=9783].simpleDesc[abilityID=97832].simpleDesc": {
-      "pl": "— opis skrócony] Unieważnia pierwszy Próg Przełamania; zyskuje Ochronę przy HP poniżej progu; zyskuje Pośpiech po otrzymaniu obrażeń",
+      "pl": "Unieważnia pierwszy Próg Przełamania; zyskuje Ochronę przy HP poniżej progu; zyskuje Pośpiech po otrzymaniu obrażeń",
       "kr_sha256": "77fda6b01b51e2964add099859be08dc7789776e9fe95bb29970d7ab5c56acd4",
       "en_sha256": "4a803b27d9555f0d8f3a79124ef4dfab620338e49cf086a81c3f07f5a432fbfa",
       "origin": "ai"
     },
     "dataList[id=9783].simpleDesc[abilityID=9783].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Wzrost Mocy Żądzy i Wzrost Mocy Cięcia",
+      "pl": "Zyskuje Wzrost Mocy Żądzy i Wzrost Mocy Cięcia",
       "kr_sha256": "50b15102d9cac8e42583b95714c9195b28e49228b0826e6f5de021c7c373684e",
       "en_sha256": "58c5457080e30c161f1f58253549e946c65df79aec29717490212715185faec9",
       "origin": "ai"
@@ -1123,19 +1123,19 @@
       "origin": "ai"
     },
     "dataList[id=9784].simpleDesc[abilityID=97841].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje dodatkowe obrażenia Pychy równe (Moc [Breath]/2)",
+      "pl": "Zadaje dodatkowe obrażenia Pychy równe (Moc [Breath]/2)",
       "kr_sha256": "1c64435e4b47b0fe53447a974111451d6d4b86fc6e9148f19023f4730b62426c",
       "en_sha256": "5a4806c3e6a0591580b6cf32573242ecebf3b5a9a70f6159b5094e3cce1cd54f",
       "origin": "ai"
     },
     "dataList[id=9784].simpleDesc[abilityID=97842].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Wzrost Obrażeń Cięcia",
+      "pl": "Zyskuje Wzrost Obrażeń Cięcia",
       "kr_sha256": "39462fe8eb5a511d1e7ab11505143af7c62f6151925c0a01a5a29543f143a29c",
       "en_sha256": "08b6af3a18ea0639b472717224477bdd56aed166ffaed69d4508dc67e6cff657",
       "origin": "ai"
     },
     "dataList[id=9784].simpleDesc[abilityID=9784].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Wzrost Mocy Cięcia i zadaje więcej obrażeń",
+      "pl": "Zyskuje Wzrost Mocy Cięcia i zadaje więcej obrażeń",
       "kr_sha256": "d28f195967a9bbd917eb003be0daa7634686ce82a12c1c1728fae40069dfbb8d",
       "en_sha256": "345ae572a044e4b8a1b02a10fd70e9e843b47e8c5a803463708218257123b085",
       "origin": "ai"
@@ -1153,13 +1153,13 @@
       "origin": "ai"
     },
     "dataList[id=9785].simpleDesc[abilityID=97851].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Wzrost Obrażeń Cięcia, Wzrost Poziomu Ataku i Wzrost Poziomu Obrony",
+      "pl": "Zyskuje Wzrost Obrażeń Cięcia, Wzrost Poziomu Ataku i Wzrost Poziomu Obrony",
       "kr_sha256": "e6b3c2fe7eeece293a0f8349a7dae78394fb058de83d10d44068036fe64a4276",
       "en_sha256": "43378f7fe1802f696ba1de444caae61b5aef42a1170730e5fc76e5cd8df30a44",
       "origin": "ai"
     },
     "dataList[id=9785].simpleDesc[abilityID=97852].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Wzrost Obrażeń",
+      "pl": "Zyskuje Wzrost Obrażeń",
       "kr_sha256": "44d430fd5e9ccc23602a5a79699c1c4e1425bf07181567c05a32bd26dd2d7c80",
       "en_sha256": "bed17143fb007779794c8b9fda035194814db65616d52724503b05ff5e13012c",
       "origin": "ai"
@@ -1183,7 +1183,7 @@
       "origin": "ai"
     },
     "dataList[id=9786].simpleDesc[abilityID=9786].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Starcia. Tożsamości Środkowego zyskują dodatkowo Moc Monet i zadają więcej obrażeń",
+      "pl": "Zyskuje Moc Starcia. Tożsamości Środkowego zyskują dodatkowo Moc Monet i zadają więcej obrażeń",
       "kr_sha256": "0afa8d14953fa7746b02014a1b5eae6744d469defa508076de52fa40538ba5dc",
       "en_sha256": "38bb3b65e69fe34eac5a1087244a7bac64f897a8b36f223923d7559a5f7ce535",
       "origin": "ai"
@@ -1201,13 +1201,13 @@
       "origin": "ai"
     },
     "dataList[id=9787].simpleDesc[abilityID=97871].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Moc Rozdarcia i Licznik Rozdarcia",
+      "pl": "Nakłada Moc Rozdarcia i Licznik Rozdarcia",
       "kr_sha256": "1e1d04c6b28ca30e856936b3f90aee242b31f2a9d3d2c7bab373a5b1fbb7a02a",
       "en_sha256": "e03684a89ef1f5113c8cadd458d1f72f08be522e757f985ebc7f6df259540f5d",
       "origin": "ai"
     },
     "dataList[id=9787].simpleDesc[abilityID=9787].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Rozdarcie",
+      "pl": "Nakłada Rozdarcie",
       "kr_sha256": "f34ebb54c86a2ab5927d632ad4dd129fa5414f4366cf3c7e13e28abff7436c13",
       "en_sha256": "25c51c16ce8c1ad8e368c45d55649bf5bead30e5b47e5963d3e4ce00eba2831b",
       "origin": "ai"
@@ -1225,7 +1225,7 @@
       "origin": "ai"
     },
     "dataList[id=9788].simpleDesc[abilityID=9788].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Rozdarcie lub Licznik Rozdarcia",
+      "pl": "Nakłada Rozdarcie lub Licznik Rozdarcia",
       "kr_sha256": "608976bba60718c48e62a3fe401ce83931335154a3ddaaec559aeba7743fc961",
       "en_sha256": "0935a960e0b5173d02741dfbfa74568e14d4cc7a24ff3ffd1523d5c51166b2e8",
       "origin": "ai"
@@ -1243,7 +1243,7 @@
       "origin": "ai"
     },
     "dataList[id=9789].simpleDesc[abilityID=9789].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje więcej obrażeń Uderzenia. Tożsamości Środkowego zyskują dodatkowo Wzrost Poziomu Ataku",
+      "pl": "Zadaje więcej obrażeń Uderzenia. Tożsamości Środkowego zyskują dodatkowo Wzrost Poziomu Ataku",
       "kr_sha256": "908fea7920eeaf8e30b4dfdd433b044a2465154edf0dd2289970860075dc894d",
       "en_sha256": "8ee07a1688b067717a5690d92821522832c887b6ff483731a1c9498a431b919d",
       "origin": "ai"
@@ -1261,7 +1261,7 @@
       "origin": "ai"
     },
     "dataList[id=9790].simpleDesc[abilityID=97901].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje dodatkowe obrażenia, gdy zadaje obrażenia Talizmanem Sfory Heishou - Mao",
+      "pl": "Zadaje dodatkowe obrażenia, gdy zadaje obrażenia Talizmanem Sfory Heishou - Mao",
       "kr_sha256": "65af3342b28f733ae47be5b069c2c4bf831cf9496956f3ae5eb57e2e688ea0c7",
       "en_sha256": "b3437c5f14790bcb5273fc7848a53e3a74dd3ba8e79ee954ace4c2633fd09c6e",
       "origin": "ai"
@@ -1291,13 +1291,13 @@
       "origin": "ai"
     },
     "dataList[id=9791].simpleDesc[abilityID=97912].simpleDesc": {
-      "pl": "— opis skrócony] Otrzymuje mniej obrażeń",
+      "pl": "Otrzymuje mniej obrażeń",
       "kr_sha256": "30933acd108b85328713f3ee64ff5b30f13878fe0d81383b00d7b0a5cec0fd34",
       "en_sha256": "c12f70b6ebdf5ef14943cd3c2d44cd05c1b2dd91edbb1f742c38edb105e9187c",
       "origin": "ai"
     },
     "dataList[id=9791].simpleDesc[abilityID=9791].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Pośpiech",
+      "pl": "Zyskuje Pośpiech",
       "kr_sha256": "9519eae5d4f921e6c677171ffb7e1baaff912704aae1e344f8053fd0b60ad8a9",
       "en_sha256": "8216425cbeb959021c94e54f1f749979f0fa48d231d7f7f2561e263b1d8530bf",
       "origin": "ai"
@@ -1315,19 +1315,19 @@
       "origin": "ai"
     },
     "dataList[id=9792].simpleDesc[abilityID=97921].simpleDesc": {
-      "pl": "— opis skrócony] Wzrost Mocy Umiejętności Obuchowych",
+      "pl": "Wzrost Mocy Umiejętności Obuchowych",
       "kr_sha256": "80a67e938174c0ed876864b0cd8455f82dde59831aab89420f1fb19cc8167561",
       "en_sha256": "98623c623ef6b7cd2697432d4ce8df3571b2bbec3e73d56972a3647a7748e88c",
       "origin": "ai"
     },
     "dataList[id=9792].simpleDesc[abilityID=97922].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje minimalną i Maks. Szybkość",
+      "pl": "Zyskuje minimalną i Maks. Szybkość",
       "kr_sha256": "e3762230051fb653c76788c784dc9d93fc48842237ad6833619114d1947d4074",
       "en_sha256": "42ba6723afaaf7351c4bc8e70f4a6a16ee29e498b0b7ca1e083a10c41940d323",
       "origin": "ai"
     },
     "dataList[id=9792].simpleDesc[abilityID=9792].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje więcej obrażeń Uderzenia. Tożsamości Środkowego zyskują dodatkowo Poziom Ataku",
+      "pl": "Zadaje więcej obrażeń Uderzenia. Tożsamości Środkowego zyskują dodatkowo Poziom Ataku",
       "kr_sha256": "c19b7f25d615c7a6dc8ab24aa36c135ffab9ace800434136baca61383e7aa8a3",
       "en_sha256": "8ee07a1688b067717a5690d92821522832c887b6ff483731a1c9498a431b919d",
       "origin": "ai"
@@ -1345,7 +1345,7 @@
       "origin": "ai"
     },
     "dataList[id=9793].simpleDesc[abilityID=97931].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Rozdarcie",
+      "pl": "Nakłada Rozdarcie",
       "kr_sha256": "f34ebb54c86a2ab5927d632ad4dd129fa5414f4366cf3c7e13e28abff7436c13",
       "en_sha256": "25c51c16ce8c1ad8e368c45d55649bf5bead30e5b47e5963d3e4ce00eba2831b",
       "origin": "ai"
@@ -1357,13 +1357,13 @@
       "origin": "ai"
     },
     "dataList[id=9793].simpleDesc[abilityID=97933].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje dodatkowe obrażenia, gdy zadaje obrażenia Talizmanem Sfory Heishou - Mao",
+      "pl": "Zadaje dodatkowe obrażenia, gdy zadaje obrażenia Talizmanem Sfory Heishou - Mao",
       "kr_sha256": "65af3342b28f733ae47be5b069c2c4bf831cf9496956f3ae5eb57e2e688ea0c7",
       "en_sha256": "b3437c5f14790bcb5273fc7848a53e3a74dd3ba8e79ee954ace4c2633fd09c6e",
       "origin": "ai"
     },
     "dataList[id=9793].simpleDesc[abilityID=9793].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Rozdarcie",
+      "pl": "Nakłada Rozdarcie",
       "kr_sha256": "f34ebb54c86a2ab5927d632ad4dd129fa5414f4366cf3c7e13e28abff7436c13",
       "en_sha256": "25c51c16ce8c1ad8e368c45d55649bf5bead30e5b47e5963d3e4ce00eba2831b",
       "origin": "ai"

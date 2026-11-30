@@ -1009,7 +1009,7 @@
       "origin": "ai"
     },
     "dataList[id=148107].levelList[level=1].name": {
-      "pl": "WHUMP! THUMP! KRA-KOOM!",
+      "pl": "ŁUP! TRZASK! KRA-BUM!",
       "kr_sha256": "62137a5fa7293a7fbbd8a42714c9501259f5c9c70752ff9dccd3515ad44b6d0b",
       "en_sha256": "5f0d25ae31796646d01272c736f407de8cbf31aa72e0ffdef47f8944822c8b8d",
       "origin": "ai"
@@ -1087,7 +1087,7 @@
       "origin": "ai"
     },
     "dataList[id=148109].levelList[level=1].name": {
-      "pl": "WHUMP! THUMP! KRA-KOOM! BOOM-CRACK!",
+      "pl": "ŁUP! TRZASK! KRA-BUM! BUM-TRACH!",
       "kr_sha256": "9c442b3f2f99d5d559caab350ea0bc411418b9e708e0a1fc5d83566a992cb7d9",
       "en_sha256": "96f8cc2cf033f9316553822bbd853043659cb90b1bd3023c801195359d166603",
       "origin": "ai"
@@ -1495,7 +1495,7 @@
       "origin": "ai"
     },
     "dataList[id=148401].levelList[level=1].name": {
-      "pl": "Hrgh...",
+      "pl": "Hrgh…",
       "kr_sha256": "35e8daec32fb1eb3dff4806b121378424b5cf0dc2b78d642bef271d29903fcd5",
       "en_sha256": "e965df05925658427a65aacfd0cc2c2c6db40118fd29991ad42ef2db024c5cde",
       "origin": "ai"
@@ -1537,7 +1537,7 @@
       "origin": "ai"
     },
     "dataList[id=148402].levelList[level=1].name": {
-      "pl": "Nngh...",
+      "pl": "Nngh…",
       "kr_sha256": "060f5b657e98e4b2af489a11c94b5fae767e13d406040bf2ebd93588c21c660e",
       "en_sha256": "a4262a81e3cd36e1af6d1fa130b1878e43a41002a4528f343ad55387dc2d7af6",
       "origin": "ai"
@@ -1579,7 +1579,7 @@
       "origin": "ai"
     },
     "dataList[id=148403].levelList[level=1].name": {
-      "pl": "Pw... ffeh...",
+      "pl": "Pff… fhe…",
       "kr_sha256": "7fd8ebc3c965c97e8145bce57178ecdc4e48c6c5dac6d5da6eeda2b4aa5362fc",
       "en_sha256": "bbc3aaa450a7fd8c5239e5b174435c76ccd71048daa7ed03b73f80fe9ac77f0e",
       "origin": "ai"
@@ -2161,7 +2161,7 @@
       "origin": "ai"
     },
     "dataList[id=149403].levelList[level=1].name": {
-      "pl": "Triple Stitching",
+      "pl": "Potrójny Ścieg",
       "kr_sha256": "cd04b33865b55ab9aaf849261702a1e6f1192915bd2567c2602b35b3e933fcbc",
       "en_sha256": "da97ef132d326504e89e5714a0d70859048d023b911336ae2e8348dc14638a63",
       "origin": "ai"
@@ -2539,7 +2539,7 @@
       "origin": "ai"
     },
     "dataList[id=149701].levelList[level=1].flavor": {
-      "pl": "... Hold my hand",
+      "pl": "…Weź mnie za rękę",
       "kr_sha256": "10a228a176bb7cbc90cb8d54f426148979d10c00d8884a80a06b0a627974da76",
       "en_sha256": "3c2f6c92ac859be28bcea85fe982a9ab18fe32c6f9b9b56331f034d935056bfc",
       "origin": "ai"

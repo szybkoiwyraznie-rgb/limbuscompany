@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[key=NAR_SISYP_FALL_3].texts[#0].speaker": {
-      "pl": "The Chaplain",
+      "pl": "Ksiądz",
       "kr_sha256": "2ec5f43408d90211d6d371691a1a12f0a13b7380e398f9fb49f36abed28ac1bc",
       "en_sha256": "69b6002ecbfce75194784e89fa02bed7f375e2c647b1987378fe9552811b86eb",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[key=NAR_SISYP_FALL_3].texts[#1].speaker": {
-      "pl": "The Chaplain",
+      "pl": "Ksiądz",
       "kr_sha256": "2ec5f43408d90211d6d371691a1a12f0a13b7380e398f9fb49f36abed28ac1bc",
       "en_sha256": "69b6002ecbfce75194784e89fa02bed7f375e2c647b1987378fe9552811b86eb",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[key=NAR_SISYP_FALL_3].texts[#2].speaker": {
-      "pl": "The Chaplain",
+      "pl": "Ksiądz",
       "kr_sha256": "2ec5f43408d90211d6d371691a1a12f0a13b7380e398f9fb49f36abed28ac1bc",
       "en_sha256": "69b6002ecbfce75194784e89fa02bed7f375e2c647b1987378fe9552811b86eb",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[key=NAR_SISYP_FINALE].texts[#2].speaker": {
-      "pl": "The Chaplain",
+      "pl": "Ksiądz",
       "kr_sha256": "2ec5f43408d90211d6d371691a1a12f0a13b7380e398f9fb49f36abed28ac1bc",
       "en_sha256": "69b6002ecbfce75194784e89fa02bed7f375e2c647b1987378fe9552811b86eb",
       "origin": "ai"
@@ -469,7 +469,7 @@
       "origin": "ai"
     },
     "dataList[key=NAR_SISYP_LATE_1].texts[#2].speaker": {
-      "pl": "The Chaplain",
+      "pl": "Ksiądz",
       "kr_sha256": "2ec5f43408d90211d6d371691a1a12f0a13b7380e398f9fb49f36abed28ac1bc",
       "en_sha256": "69b6002ecbfce75194784e89fa02bed7f375e2c647b1987378fe9552811b86eb",
       "origin": "ai"
@@ -733,7 +733,7 @@
       "origin": "ai"
     },
     "dataList[key=NAR_SISYP_MID_6].texts[#0].speaker": {
-      "pl": "The Chaplain",
+      "pl": "Ksiądz",
       "kr_sha256": "2ec5f43408d90211d6d371691a1a12f0a13b7380e398f9fb49f36abed28ac1bc",
       "en_sha256": "69b6002ecbfce75194784e89fa02bed7f375e2c647b1987378fe9552811b86eb",
       "origin": "ai"
@@ -745,7 +745,7 @@
       "origin": "ai"
     },
     "dataList[key=NAR_SISYP_MID_6].texts[#1].speaker": {
-      "pl": "The Chaplain",
+      "pl": "Ksiądz",
       "kr_sha256": "2ec5f43408d90211d6d371691a1a12f0a13b7380e398f9fb49f36abed28ac1bc",
       "en_sha256": "69b6002ecbfce75194784e89fa02bed7f375e2c647b1987378fe9552811b86eb",
       "origin": "ai"

@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=40004101].levelList[level=1].name": {
-      "pl": "Crimson Nail",
+      "pl": "Czerwony Gwóźdź",
       "kr_sha256": "afe29c4617356ef7d6c6e6c43f1251cbc9d2f748aef2358650eb765af201c45f",
       "en_sha256": "e3c38ff58e7171069703fe693624a3eb19600ac328b493c8d2d4d44f56378493",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=40004101].levelList[level=2].name": {
-      "pl": "Crimson Nail",
+      "pl": "Czerwony Gwóźdź",
       "kr_sha256": "afe29c4617356ef7d6c6e6c43f1251cbc9d2f748aef2358650eb765af201c45f",
       "en_sha256": "e3c38ff58e7171069703fe693624a3eb19600ac328b493c8d2d4d44f56378493",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=40004101].levelList[level=3].name": {
-      "pl": "Crimson Nail",
+      "pl": "Czerwony Gwóźdź",
       "kr_sha256": "afe29c4617356ef7d6c6e6c43f1251cbc9d2f748aef2358650eb765af201c45f",
       "en_sha256": "e3c38ff58e7171069703fe693624a3eb19600ac328b493c8d2d4d44f56378493",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=40004102].levelList[level=1].name": {
-      "pl": "Go Away",
+      "pl": "Odejdź",
       "kr_sha256": "5954fc01329ab1a0f29119815c94d29b1e3e90f89bf4c0ad6e06eacd5eb1bd8f",
       "en_sha256": "6069f6dc7e274333abfcc739ba60ef18ba1c6f6db14fa35359d18f8fc4f6351b",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=40004102].levelList[level=2].name": {
-      "pl": "Go Away",
+      "pl": "Odejdź",
       "kr_sha256": "5954fc01329ab1a0f29119815c94d29b1e3e90f89bf4c0ad6e06eacd5eb1bd8f",
       "en_sha256": "6069f6dc7e274333abfcc739ba60ef18ba1c6f6db14fa35359d18f8fc4f6351b",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=40004102].levelList[level=3].name": {
-      "pl": "Go Away",
+      "pl": "Odejdź",
       "kr_sha256": "5954fc01329ab1a0f29119815c94d29b1e3e90f89bf4c0ad6e06eacd5eb1bd8f",
       "en_sha256": "6069f6dc7e274333abfcc739ba60ef18ba1c6f6db14fa35359d18f8fc4f6351b",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=40004103].levelList[level=1].name": {
-      "pl": "Perk Up",
+      "pl": "Głowa do Góry",
       "kr_sha256": "9968c56518135d46b9e3c625da44a8b45063ada2d6a7f10e7f5e2f85738880b5",
       "en_sha256": "9a839bd5c948786b5b626037a8d2e0977c86ba70857fe8a4ac3b7a70898117f9",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=40004103].levelList[level=2].name": {
-      "pl": "Perk Up",
+      "pl": "Głowa do Góry",
       "kr_sha256": "9968c56518135d46b9e3c625da44a8b45063ada2d6a7f10e7f5e2f85738880b5",
       "en_sha256": "9a839bd5c948786b5b626037a8d2e0977c86ba70857fe8a4ac3b7a70898117f9",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=40004103].levelList[level=3].name": {
-      "pl": "Perk Up",
+      "pl": "Głowa do Góry",
       "kr_sha256": "9968c56518135d46b9e3c625da44a8b45063ada2d6a7f10e7f5e2f85738880b5",
       "en_sha256": "9a839bd5c948786b5b626037a8d2e0977c86ba70857fe8a4ac3b7a70898117f9",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=40004103].levelList[level=4].name": {
-      "pl": "Perk Up",
+      "pl": "Głowa do Góry",
       "kr_sha256": "9968c56518135d46b9e3c625da44a8b45063ada2d6a7f10e7f5e2f85738880b5",
       "en_sha256": "9a839bd5c948786b5b626037a8d2e0977c86ba70857fe8a4ac3b7a70898117f9",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=40004104].levelList[level=1].name": {
-      "pl": "Don't Get Hurty",
+      "pl": "Nie Rób Sobie Kuku",
       "kr_sha256": "e39c3917384a2aa167c3834f81f5ec4024b6a34383826a7780555dcce7fc80d6",
       "en_sha256": "cacf37a67c4e351889e46e3128b33f495f3a72bd1ef7d01351633276d2487582",
       "origin": "ai"
@@ -391,7 +391,7 @@
       "origin": "ai"
     },
     "dataList[id=40004104].levelList[level=2].name": {
-      "pl": "Don't Get Hurty",
+      "pl": "Nie Rób Sobie Kuku",
       "kr_sha256": "e39c3917384a2aa167c3834f81f5ec4024b6a34383826a7780555dcce7fc80d6",
       "en_sha256": "cacf37a67c4e351889e46e3128b33f495f3a72bd1ef7d01351633276d2487582",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=40004104].levelList[level=3].name": {
-      "pl": "Don't Get Hurty",
+      "pl": "Nie Rób Sobie Kuku",
       "kr_sha256": "e39c3917384a2aa167c3834f81f5ec4024b6a34383826a7780555dcce7fc80d6",
       "en_sha256": "cacf37a67c4e351889e46e3128b33f495f3a72bd1ef7d01351633276d2487582",
       "origin": "ai"
@@ -439,7 +439,7 @@
       "origin": "ai"
     },
     "dataList[id=40004105].levelList[level=1].name": {
-      "pl": "Grab My Hand",
+      "pl": "Złap Mnie za Rękę",
       "kr_sha256": "689e52abdbca21c3e3b470e37711ba56714f62eee8e3763ed382ff1623d8d376",
       "en_sha256": "e917fbeaa503975cc17cf199a30fb4437baf817a416a99b6f92d847c21c5b3b4",
       "origin": "ai"
@@ -469,7 +469,7 @@
       "origin": "ai"
     },
     "dataList[id=40004105].levelList[level=2].name": {
-      "pl": "Grab My Hand",
+      "pl": "Złap Mnie za Rękę",
       "kr_sha256": "689e52abdbca21c3e3b470e37711ba56714f62eee8e3763ed382ff1623d8d376",
       "en_sha256": "e917fbeaa503975cc17cf199a30fb4437baf817a416a99b6f92d847c21c5b3b4",
       "origin": "ai"
@@ -517,7 +517,7 @@
       "origin": "ai"
     },
     "dataList[id=40004106].levelList[level=1].name": {
-      "pl": "Baptism of Crimson Nails",
+      "pl": "Chrzest Szkarłatnych Gwoździ",
       "kr_sha256": "ceb21494b27f9a1dc6e1c9a9a8d4c03ceabfca4afad1cb60f2a52a5e449718b5",
       "en_sha256": "6479cb7e7cf6638f1fe9960d81d38d326213412096277130796fd6202efa4d7c",
       "origin": "ai"
@@ -565,7 +565,7 @@
       "origin": "ai"
     },
     "dataList[id=40004106].levelList[level=2].name": {
-      "pl": "Baptism of Crimson Nails",
+      "pl": "Chrzest Szkarłatnych Gwoździ",
       "kr_sha256": "ceb21494b27f9a1dc6e1c9a9a8d4c03ceabfca4afad1cb60f2a52a5e449718b5",
       "en_sha256": "6479cb7e7cf6638f1fe9960d81d38d326213412096277130796fd6202efa4d7c",
       "origin": "ai"
@@ -631,7 +631,7 @@
       "origin": "ai"
     },
     "dataList[id=40004106].levelList[level=3].name": {
-      "pl": "Baptism of Crimson Nails",
+      "pl": "Chrzest Szkarłatnych Gwoździ",
       "kr_sha256": "ceb21494b27f9a1dc6e1c9a9a8d4c03ceabfca4afad1cb60f2a52a5e449718b5",
       "en_sha256": "6479cb7e7cf6638f1fe9960d81d38d326213412096277130796fd6202efa4d7c",
       "origin": "ai"
@@ -655,7 +655,7 @@
       "origin": "ai"
     },
     "dataList[id=40004107].levelList[level=1].name": {
-      "pl": "I'll End It for You...",
+      "pl": "Skończę to za Ciebie…",
       "kr_sha256": "1dae86f96d1ba7e5460ce63591ddf1d686192b38246d21611f3a0be75f8e818a",
       "en_sha256": "48bdebb8bec08320c9eaed9eff5624ca41e6a63501b140be314756a53d80c8ff",
       "origin": "ai"

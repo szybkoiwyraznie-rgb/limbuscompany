@@ -6,9 +6,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 10-2 · Sala Sądowa
 
-- **Fala 1:** Thirsty Kaki ×2 (poz. 10); Hungry Kaki ×2 (poz. 10)
+- **Fala 1:** Spragniony Kaki ×2 (poz. 10); Głodny Kaki ×2 (poz. 10)
 
-#### Thirsty Kaki
+#### Spragniony Kaki
 
 *Wystąpienia: ×2 (poz. 10).*
 
@@ -58,7 +58,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 - **Uff, moja butelka jest cała** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
 - **Muszę napełnić butelkę** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
 
-#### Hungry Kaki
+#### Głodny Kaki
 
 *Wystąpienia: ×2 (poz. 10).*
 
@@ -112,9 +112,9 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 ### Etap 10-3 · Plan
 
-- **Fala 1:** Le Noir Sales Associate Gustave ×1 (poz. 10)
+- **Fala 1:** Pracownik Le Noir Gustave ×1 (poz. 10)
 
-#### Le Noir Sales Associate Gustave
+#### Pracownik Le Noir Gustave
 
 *Wystąpienia: ×1 (poz. 10).*
 
@@ -130,7 +130,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
 
-*Opis:* 1F Boss
+*Opis:* Boss 1. piętra
 
 **Części (anatomia):**
 
@@ -197,9 +197,9 @@ zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
 
 ### Etap 10-4 · Dom Towarowy Sisyphe
 
-- **Fala 1:** Thirsty Kaki ×3 (poz. 35); Hungry Kaki ×2 (poz. 35)
+- **Fala 1:** Spragniony Kaki ×3 (poz. 35); Głodny Kaki ×2 (poz. 35)
 
-#### Thirsty Kaki
+#### Spragniony Kaki
 
 *Wystąpienia: ×3 (poz. 35).*
 
@@ -252,7 +252,7 @@ Zyskaj 1 [Wrażliwość]
 - **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
-#### Hungry Kaki
+#### Głodny Kaki
 
 *Wystąpienia: ×2 (poz. 35).*
 
@@ -307,9 +307,9 @@ Zyskaj 1 [Wrażliwość]
 
 ### Etap 10-5
 
-- **Fala 1:** Leather Wallet ×4 (poz. 35)
+- **Fala 1:** Skórzany Portfel ×4 (poz. 35)
 
-#### Leather Wallet
+#### Skórzany Portfel
 
 *Wystąpienia: ×4 (poz. 35).*
 
@@ -441,7 +441,7 @@ Zyskaj 1 [Wrażliwość]
 
 ### Etap 10-8
 
-- **Fala 1:** Sous-chef ×1 (poz. 35); Leather Wallet ×4 (poz. 35); Leather Wallet ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Sous-chef ×1 (poz. 35); Skórzany Portfel ×4 (poz. 35); Skórzany Portfel ×1 (poz. 35) (wsparcie)
 
 #### Sous-chef
 
@@ -535,7 +535,7 @@ Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Aah! I'm on lunc
 Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Umiejętności Gniewu
 - **Pyszności, pyszniutkie, słyszysz?** — Początek tury: przywraca 3 SP za każde 1 [Smakołyki zjedzone, siła nabyta, jasne?] tej jednostki
 
-#### Leather Wallet
+#### Skórzany Portfel
 
 *Wystąpienia: ×5 (poz. 35) · też jako wsparcie.*
 
@@ -586,9 +586,9 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 ### Etap 10-9
 
-- **Fala 1:** Le Noir Sales Associate [Sunshone] ×3 (poz. 18)
+- **Fala 1:** Pracownik Le Noir [Napromieniony] ×3 (poz. 18)
 
-#### Le Noir Sales Associate [Sunshone]
+#### Pracownik Le Noir [Napromieniony]
 
 *Wystąpienia: ×3 (poz. 18).*
 
@@ -641,9 +641,9 @@ Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 
 ### Etap 10-10
 
-- **Fala 1:** 3F Floor Manager ×1 (poz. 40)
+- **Fala 1:** Kierownik 3. Piętra ×1 (poz. 40)
 
-#### 3F Floor Manager
+#### Kierownik 3. Piętra
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -704,7 +704,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: WHUMP! THUMP! KRA-KOOM!
+##### Umiejętność: ŁUP! TRZASK! KRA-BUM!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -716,7 +716,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: WHUMP! THUMP! KRA-KOOM! BOOM-CRACK!
+##### Umiejętność: ŁUP! TRZASK! KRA-BUM! BUM-TRACH!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -737,9 +737,9 @@ przy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpion
 
 ### Etap 10-11
 
-- **Fala 1:** The Crimson God [Inchoate Life] ×1 (poz. 50); Ripped Flesh of the Crimson God ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Karmazynowy Bóg [Zarodek Życia] ×1 (poz. 50); Wyrwane Ciało Karmazynowego Boga ×1 (poz. 50) (wsparcie)
 
-#### The Crimson God [Inchoate Life]
+#### Karmazynowy Bóg [Zarodek Życia]
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -760,7 +760,7 @@ W Starciu z celem mającym co najmniej 3 [Chrzest [Czerwień]]: Moc Starcia +3
 
 **Części (anatomia):**
 
-##### Lifecord
+##### Nić Życia
 
 | Parametr          | Wartość                                                                                                                                                                         |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -770,7 +770,7 @@ W Starciu z celem mającym co najmniej 3 [Chrzest [Czerwień]]: Moc Starcia +3
 | Progi przełamania | 20% / 0%                                                                                                                                                                        |
 | Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,75 (Odporna); Żądza ×1,2; Lenistwo ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* The Crimson God Part
+*Opis:* Część Karmazynowego Boga
 
 ##### Korpus
 
@@ -784,19 +784,19 @@ W Starciu z celem mającym co najmniej 3 [Chrzest [Czerwień]]: Moc Starcia +3
 
 *Opis:* Część
 
-##### Umiejętność: Hrgh...
+##### Umiejętność: Hrgh…
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Nngh...
+##### Umiejętność: Nngh…
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Pw... ffeh...
+##### Umiejętność: Pff… fhe…
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -890,7 +890,7 @@ następnie nie traci Stosów [Paroksyzm], dopóki Część Lifecord nie zostanie
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Ripped Flesh of the Crimson God
+#### Wyrwane Ciało Karmazynowego Boga
 
 *Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
 
@@ -930,9 +930,9 @@ jednostka zostaje pokonana, gdy [Instynkt Życia] wygaśnie
 
 ### Etap 10-12
 
-- **Fala 1:** Le Rouge Sales Associate [Sunshone] ×3 (poz. 15)
+- **Fala 1:** Pracownik Le Rouge [Napromieniony] ×3 (poz. 15)
 
-#### Le Rouge Sales Associate [Sunshone]
+#### Pracownik Le Rouge [Napromieniony]
 
 *Wystąpienia: ×3 (poz. 15).*
 
@@ -962,7 +962,7 @@ jednostka zostaje pokonana, gdy [Instynkt Życia] wygaśnie
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Triple Stitching
+##### Umiejętność: Potrójny Ścieg
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -994,9 +994,9 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 ### Etap 10-13
 
-- **Fala 1:** Four-legs ×1 (poz. 23)
+- **Fala 1:** Czteronogi ×1 (poz. 23)
 
-#### Four-legs
+#### Czteronogi
 
 *Wystąpienia: ×1 (poz. 23).*
 
@@ -1058,9 +1058,9 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 ### Etap 10-14
 
-- **Fala 1:** One-leg ×1 (poz. 25)
+- **Fala 1:** Jednonogi ×1 (poz. 25)
 
-#### One-leg
+#### Jednonogi
 
 *Wystąpienia: ×1 (poz. 25).*
 
@@ -1124,9 +1124,9 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 ### Etap 10-15
 
-- **Fala 1:** Warp Needlekin ×1 (poz. 38); Weft Needlekin ×1 (poz. 38); Warp Needlekin ×1 (poz. 38)
+- **Fala 1:** Igiełka Osnowy ×1 (poz. 38); Igiełka Wątku ×1 (poz. 38); Igiełka Osnowy ×1 (poz. 38)
 
-#### Warp Needlekin
+#### Igiełka Osnowy
 
 *Wystąpienia: ×2 (poz. 38).*
 
@@ -1175,7 +1175,7 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 - **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
-#### Weft Needlekin
+#### Igiełka Wątku
 
 *Wystąpienia: ×1 (poz. 38).*
 
@@ -1226,9 +1226,9 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 ### Etap 10-16
 
-- **Fala 1:** King of Needleworks ×1 (poz. 43); Warp Needlekin ×1 (poz. 35) (wsparcie); Weft Needlekin ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Król Szycia ×1 (poz. 43); Igiełka Osnowy ×1 (poz. 35) (wsparcie); Igiełka Wątku ×1 (poz. 35) (wsparcie)
 
-#### King of Needleworks
+#### Król Szycia
 
 *Wystąpienia: ×1 (poz. 43).*
 
@@ -1328,7 +1328,7 @@ w turze, w której słychać „Cry of the Cocoon”, ta jednostka jest odporna 
 
 jeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w następnej turze 2 [Wrażliwość]
 
-#### Warp Needlekin
+#### Igiełka Osnowy
 
 *Wystąpienia: ×1 (poz. 35) · też jako wsparcie.*
 
@@ -1387,7 +1387,7 @@ jeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w nast
 - **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
 - **Małe i Ostre Gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
 
-#### Weft Needlekin
+#### Igiełka Wątku
 
 *Wystąpienia: ×1 (poz. 35) · też jako wsparcie.*
 
@@ -1448,9 +1448,9 @@ jeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w nast
 
 ### Etap 10-17
 
-- **Fala 1:** Le Noir Sales Associate Gustave ×1 (poz. 13)
+- **Fala 1:** Pracownik Le Noir Gustave ×1 (poz. 13)
 
-#### Le Noir Sales Associate Gustave
+#### Pracownik Le Noir Gustave
 
 *Wystąpienia: ×1 (poz. 13).*
 
@@ -1466,7 +1466,7 @@ jeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w nast
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
 
-*Opis:* 1F Boss
+*Opis:* Boss 1. piętra
 
 **Części (anatomia):**
 
@@ -1533,9 +1533,9 @@ zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
 
 ### Etap 10-18
 
-- **Fala 1:** Thirsty Kaki ×3 (poz. 35); Hungry Kaki ×2 (poz. 35)
+- **Fala 1:** Spragniony Kaki ×3 (poz. 35); Głodny Kaki ×2 (poz. 35)
 
-#### Thirsty Kaki
+#### Spragniony Kaki
 
 *Wystąpienia: ×3 (poz. 35).*
 
@@ -1588,7 +1588,7 @@ Zyskaj 1 [Wrażliwość]
 - **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
-#### Hungry Kaki
+#### Głodny Kaki
 
 *Wystąpienia: ×2 (poz. 35).*
 
@@ -1643,9 +1643,9 @@ Zyskaj 1 [Wrażliwość]
 
 ### Etap 10-19
 
-- **Fala 1:** Leather Wallet ×3 (poz. 35); Thirsty Kaki ×1 (poz. 35); Hungry Kaki ×1 (poz. 35)
+- **Fala 1:** Skórzany Portfel ×3 (poz. 35); Spragniony Kaki ×1 (poz. 35); Głodny Kaki ×1 (poz. 35)
 
-#### Leather Wallet
+#### Skórzany Portfel
 
 *Wystąpienia: ×3 (poz. 35).*
 
@@ -1699,7 +1699,7 @@ Zyskaj 1 [Wrażliwość]
 - **Smakowity Składnik Kulinarny.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
 - **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
 
-#### Thirsty Kaki
+#### Spragniony Kaki
 
 *Wystąpienia: ×1 (poz. 35).*
 
@@ -1764,7 +1764,7 @@ Zyskaj 1 [Wrażliwość]
 - **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
-#### Hungry Kaki
+#### Głodny Kaki
 
 *Wystąpienia: ×1 (poz. 35).*
 
@@ -1831,9 +1831,9 @@ Zyskaj 1 [Wrażliwość]
 
 ### Etap 10-20
 
-- **Fala 1:** Le Noir Sales Associate [Sunshone] ×3 (poz. 35)
+- **Fala 1:** Pracownik Le Noir [Napromieniony] ×3 (poz. 35)
 
-#### Le Noir Sales Associate [Sunshone]
+#### Pracownik Le Noir [Napromieniony]
 
 *Wystąpienia: ×3 (poz. 35).*
 
@@ -1882,9 +1882,9 @@ przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika 
 
 ### Etap 10-21
 
-- **Fala 1:** Le Rouge Sales Associate Mimosa ×3 (poz. 35)
+- **Fala 1:** Pracownik Le Rouge Mimosa ×3 (poz. 35)
 
-#### Le Rouge Sales Associate Mimosa
+#### Pracownik Le Rouge Mimosa
 
 *Wystąpienia: ×3 (poz. 35).*
 
@@ -1902,7 +1902,7 @@ przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika 
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
 
-*Opis:* 1F NPC
+*Opis:* NPC 1. piętra
 
 ##### Umiejętność: Szywanie (×2)
 
@@ -1916,7 +1916,7 @@ przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika 
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Triple Stitching
+##### Umiejętność: Potrójny Ścieg
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1945,9 +1945,9 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 ### Etap 10-22
 
-- **Fala 1:** Thirsty Kaki ×2 (poz. 35); Hungry Kaki ×3 (poz. 35)
+- **Fala 1:** Spragniony Kaki ×2 (poz. 35); Głodny Kaki ×3 (poz. 35)
 
-#### Thirsty Kaki
+#### Spragniony Kaki
 
 *Wystąpienia: ×2 (poz. 35).*
 
@@ -2000,7 +2000,7 @@ Zyskaj 1 [Wrażliwość]
 - **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
-#### Hungry Kaki
+#### Głodny Kaki
 
 *Wystąpienia: ×3 (poz. 35).*
 
@@ -2055,9 +2055,9 @@ Zyskaj 1 [Wrażliwość]
 
 ### Etap 10-23
 
-- **Fala 1:** Thirsty Kaki ×2 (poz. 35); Hungry Kaki ×3 (poz. 35)
+- **Fala 1:** Spragniony Kaki ×2 (poz. 35); Głodny Kaki ×3 (poz. 35)
 
-#### Thirsty Kaki
+#### Spragniony Kaki
 
 *Wystąpienia: ×2 (poz. 35).*
 
@@ -2110,7 +2110,7 @@ Zyskaj 1 [Wrażliwość]
 - **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
-#### Hungry Kaki
+#### Głodny Kaki
 
 *Wystąpienia: ×3 (poz. 35).*
 
@@ -2165,7 +2165,7 @@ Zyskaj 1 [Wrażliwość]
 
 ### Etap 10-24
 
-- **Fala 1:** Sous-chef ×1 (poz. 35); Leather Wallet ×4 (poz. 35); Leather Wallet ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Sous-chef ×1 (poz. 35); Skórzany Portfel ×4 (poz. 35); Skórzany Portfel ×1 (poz. 35) (wsparcie)
 
 #### Sous-chef
 
@@ -2259,7 +2259,7 @@ Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Aah! I'm on lunc
 Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Umiejętności Gniewu
 - **Pyszności, pyszniutkie, słyszysz?** — Początek tury: przywraca 3 SP za każde 1 [Smakołyki zjedzone, siła nabyta, jasne?] tej jednostki
 
-#### Leather Wallet
+#### Skórzany Portfel
 
 *Wystąpienia: ×5 (poz. 35) · też jako wsparcie.*
 
@@ -2310,9 +2310,9 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 ### Etap 10-43
 
-- **Fala 1:** One-leg ×1 (poz. 25)
+- **Fala 1:** Jednonogi ×1 (poz. 25)
 
-#### One-leg
+#### Jednonogi
 
 *Wystąpienia: ×1 (poz. 25).*
 
@@ -2374,9 +2374,9 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 ### Etap 1100401
 
-- **Fala 1:** Le Noir Sales Associate Gustave ×1 (poz. 10)
+- **Fala 1:** Pracownik Le Noir Gustave ×1 (poz. 10)
 
-#### Le Noir Sales Associate Gustave
+#### Pracownik Le Noir Gustave
 
 *Wystąpienia: ×1 (poz. 10).*
 
@@ -2392,7 +2392,7 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
 
-*Opis:* 1F Boss
+*Opis:* Boss 1. piętra
 
 **Części (anatomia):**
 
@@ -2813,7 +2813,7 @@ zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Triple Stitching
+##### Umiejętność: Potrójny Ścieg
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2884,7 +2884,7 @@ zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
 - **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
 - **Małe i Ostre Gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
 
-#### Le Rouge Sales Associate [Sunshone]
+#### Pracownik Le Rouge [Napromieniony]
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2914,7 +2914,7 @@ zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Triple Stitching (×2)
+##### Umiejętność: Potrójny Ścieg (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2944,7 +2944,7 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
-#### Le Noir Sales Associate [Sunshone]
+#### Pracownik Le Noir [Napromieniony]
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2995,7 +2995,7 @@ przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika 
 
 Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 
-#### Thirsty Kaki
+#### Spragniony Kaki
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3048,7 +3048,7 @@ Zyskaj 1 [Wrażliwość]
 - **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 
-#### Hungry Kaki
+#### Głodny Kaki
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3105,9 +3105,9 @@ Zyskaj 1 [Wrażliwość]
 
 ### Etap 10-26
 
-- **Fala 1:** Flannel ×1 (poz. 46); Maison du Noir ×4 (poz. 45)
+- **Fala 1:** Flanela ×1 (poz. 46); Maison du Noir ×4 (poz. 45)
 
-#### Flannel
+#### Flanela
 
 *Wystąpienia: ×1 (poz. 46).*
 
@@ -3239,9 +3239,9 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 ### Etap 10-27
 
-- **Fala 1:** Annette the Alterationist ×1 (poz. 48)
+- **Fala 1:** Krawcowa Annette ×1 (poz. 48)
 
-#### Annette the Alterationist
+#### Krawcowa Annette
 
 *Wystąpienia: ×1 (poz. 48).*
 
@@ -3313,7 +3313,7 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 ### Etap 10-28
 
-- **Fala 1:** ??? ×1 (poz. 55); One Who Emerged from the Earth ×2 (poz. 50); One Who Emerged from the Earth ×1 (poz. 50) (wsparcie)
+- **Fala 1:** ??? ×1 (poz. 55); Ten, Który Wyłonił się z Ziemi ×2 (poz. 50); Ten, Który Wyłonił się z Ziemi ×1 (poz. 50) (wsparcie)
 
 #### ???
 
@@ -3412,7 +3412,7 @@ Początek tury: **jeżeli istnieje cel w Panice lub w Korozji, używa „... It 
 jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 One Who Emerged from the Earth
 - efekt nie uruchamia się, jeżeli na polu są 4 One Who Emerged from the Earth
 
-#### One Who Emerged from the Earth
+#### Ten, Który Wyłonił się z Ziemi
 
 *Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
 
@@ -3613,9 +3613,9 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 One Who E
 
 ### Etap 10-30
 
-- **Fala 1:** The Overseer ×1 (poz. 65); Wygarbowany Więzień ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Nadzorca ×1 (poz. 65); Wygarbowany Więzień ×1 (poz. 60) (wsparcie)
 
-#### The Overseer
+#### Nadzorca
 
 *Wystąpienia: ×1 (poz. 65).*
 
@@ -3659,7 +3659,7 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 One Who E
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          5 |         +5 |      3 |    1 |
 
-##### Umiejętność: Brain Tanning
+##### Umiejętność: Garbowanie Mózgu
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
@@ -3671,7 +3671,7 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 One Who E
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +2 |      1 |    1 |
 
-##### Umiejętność: Massive Splitting
+##### Umiejętność: Potężne Rozszczepianie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -3683,7 +3683,7 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 One Who E
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          6 |         +4 |      3 |    7 |
 
-##### Umiejętność: Punishing Burnishing Finishing
+##### Umiejętność: Karzące Polerujące Wykończenie
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -3755,9 +3755,9 @@ przy naruszeniu reguły nakłada 1 [Naruszenie Zasad Garbarni]
 
 ### Etap 10-31
 
-- **Fala 1:** Le Noir's Brand Manager ×1 (poz. 70); Le Noir Sales Associate ×3 (poz. 68) (wsparcie); Maison du Noir ×2 (poz. 68) (wsparcie)
+- **Fala 1:** Dyrektor Marki Le Noir ×1 (poz. 70); Pracownik Le Noir ×3 (poz. 68) (wsparcie); Maison du Noir ×2 (poz. 68) (wsparcie)
 
-#### Le Noir's Brand Manager
+#### Dyrektor Marki Le Noir
 
 *Wystąpienia: ×1 (poz. 70).*
 
@@ -3851,7 +3851,7 @@ przy naruszeniu reguły nakłada 1 [Naruszenie Zasad Garbarni]
 
 - **Walka Trwa** — rozpoczyna tę walkę z 80% HP i 45 SP
 
-#### Le Noir Sales Associate
+#### Pracownik Le Noir
 
 *Wystąpienia: ×3 (poz. 68) · też jako wsparcie.*
 
@@ -3977,9 +3977,9 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 ### Etap 10-32
 
-- **Fala 1:** King of Needleworks ×1 (poz. 64); Warp Needlekin ×1 (poz. 59) (wsparcie); Weft Needlekin ×1 (poz. 59) (wsparcie)
+- **Fala 1:** Król Szycia ×1 (poz. 64); Igiełka Osnowy ×1 (poz. 59) (wsparcie); Igiełka Wątku ×1 (poz. 59) (wsparcie)
 
-#### King of Needleworks
+#### Król Szycia
 
 *Wystąpienia: ×1 (poz. 64).*
 
@@ -4080,7 +4080,7 @@ nie może zostać unieruchomiona
 
 Na początku etapu: zyskuje [Parzące Promienie Słońca [Król Szycia]]
 
-#### Warp Needlekin
+#### Igiełka Osnowy
 
 *Wystąpienia: ×1 (poz. 59) · też jako wsparcie.*
 
@@ -4139,7 +4139,7 @@ Na początku etapu: zyskuje [Parzące Promienie Słońca [Król Szycia]]
 - **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
 - **Małe i Ostre Gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
 
-#### Weft Needlekin
+#### Igiełka Wątku
 
 *Wystąpienia: ×1 (poz. 59) · też jako wsparcie.*
 
@@ -4200,7 +4200,7 @@ Na początku etapu: zyskuje [Parzące Promienie Słońca [Król Szycia]]
 
 ### Etap 10-33
 
-- **Fala 1:** Sous-chef ×1 (poz. 64); Leather Wallet ×4 (poz. 57); Leather Wallet ×1 (poz. 57) (wsparcie)
+- **Fala 1:** Sous-chef ×1 (poz. 64); Skórzany Portfel ×4 (poz. 57); Skórzany Portfel ×1 (poz. 57) (wsparcie)
 
 #### Sous-chef
 
@@ -4296,7 +4296,7 @@ Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Aah! I'm on lunc
 Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Umiejętności Gniewu
 - **Pyszności, pyszniutkie, słyszysz?** — Początek tury: przywraca 3 SP za każde 1 [Smakołyki zjedzone, siła nabyta, jasne?] tej jednostki
 
-#### Leather Wallet
+#### Skórzany Portfel
 
 *Wystąpienia: ×5 (poz. 57) · też jako wsparcie.*
 
@@ -4348,9 +4348,9 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 ### Etap 10-34
 
-- **Fala 1:** 3F Floor Manager ×1 (poz. 64)
+- **Fala 1:** Kierownik 3. Piętra ×1 (poz. 64)
 
-#### 3F Floor Manager
+#### Kierownik 3. Piętra
 
 *Wystąpienia: ×1 (poz. 64).*
 
@@ -4411,7 +4411,7 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: WHUMP! THUMP! KRA-KOOM!
+##### Umiejętność: ŁUP! TRZASK! KRA-BUM!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -4423,7 +4423,7 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: WHUMP! THUMP! KRA-KOOM! BOOM-CRACK!
+##### Umiejętność: ŁUP! TRZASK! KRA-BUM! BUM-TRACH!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -4447,9 +4447,9 @@ przy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpion
 
 ### Etap 10-38
 
-- **Fala 1:** Blackthread of the Elden Sea ×1 (poz. 65)
+- **Fala 1:** Czarna Nić Dawnego Morza ×1 (poz. 65)
 
-#### Blackthread of the Elden Sea
+#### Czarna Nić Dawnego Morza
 
 *Wystąpienia: ×1 (poz. 65).*
 
@@ -4589,9 +4589,9 @@ Koniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0
 
 ### Etap 10-40
 
-- **Fala 1:** Putty ×1 (poz. 64)
+- **Fala 1:** Kit ×1 (poz. 64)
 
-#### Putty
+#### Kit
 
 *Wystąpienia: ×1 (poz. 64).*
 
@@ -4645,7 +4645,7 @@ Koniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          5 |         +2 |      2 |    1 |
 
-##### Umiejętność: 2-needle Bottom Coverstitch Rainbow Overlock
+##### Umiejętność: Tęczowy Overlock z Dwuigłowym Ściegiem Pokrywającym
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -4653,9 +4653,9 @@ Koniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0
 
 ### Etap 10-42
 
-- **Fala 1:** One-leg ×1 (poz. 50)
+- **Fala 1:** Jednonogi ×1 (poz. 50)
 
-#### One-leg
+#### Jednonogi
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -4725,9 +4725,9 @@ rozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy
 
 ### Etap 10-44
 
-- **Fala 1:** Thirsty Kaki ×2 (poz. 40); Hungry Kaki ×2 (poz. 40)
+- **Fala 1:** Spragniony Kaki ×2 (poz. 40); Głodny Kaki ×2 (poz. 40)
 
-#### Thirsty Kaki
+#### Spragniony Kaki
 
 *Wystąpienia: ×2 (poz. 40).*
 
@@ -4778,7 +4778,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 - **Muszę napełnić butelkę** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
 - **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
-#### Hungry Kaki
+#### Głodny Kaki
 
 *Wystąpienia: ×2 (poz. 40).*
 
@@ -4833,9 +4833,9 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 ### Etap 10-46
 
-- **Fala 1:** Le Noir Sales Associate Gustave ×1 (poz. 43); Le Noir Sales Associate ×4 (poz. 43)
+- **Fala 1:** Pracownik Le Noir Gustave ×1 (poz. 43); Pracownik Le Noir ×4 (poz. 43)
 
-#### Le Noir Sales Associate Gustave
+#### Pracownik Le Noir Gustave
 
 *Wystąpienia: ×1 (poz. 43).*
 
@@ -4851,7 +4851,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
 
-*Opis:* 1F Boss
+*Opis:* Boss 1. piętra
 
 **Części (anatomia):**
 
@@ -4917,7 +4917,7 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
 - **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
-#### Le Noir Sales Associate
+#### Pracownik Le Noir
 
 *Wystąpienia: ×4 (poz. 43).*
 
@@ -4974,9 +4974,9 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ### Etap 10-47
 
-- **Fala 1:** Le Rouge Sales Associate Mimosa ×1 (poz. 43)
+- **Fala 1:** Pracownik Le Rouge Mimosa ×1 (poz. 43)
 
-#### Le Rouge Sales Associate Mimosa
+#### Pracownik Le Rouge Mimosa
 
 *Wystąpienia: ×1 (poz. 43).*
 
@@ -4992,7 +4992,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
 
-*Opis:* 1F NPC
+*Opis:* NPC 1. piętra
 
 **Części (anatomia):**
 
@@ -5020,7 +5020,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Triple Stitching
+##### Umiejętność: Potrójny Ścieg
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -5038,9 +5038,9 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ### Etap 10-48
 
-- **Fala 1:** Le Rouge Sales Associate [Sunshone] ×3 (poz. 45)
+- **Fala 1:** Pracownik Le Rouge [Napromieniony] ×3 (poz. 45)
 
-#### Le Rouge Sales Associate [Sunshone]
+#### Pracownik Le Rouge [Napromieniony]
 
 *Wystąpienia: ×3 (poz. 45).*
 
@@ -5070,7 +5070,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Triple Stitching
+##### Umiejętność: Potrójny Ścieg
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -5103,7 +5103,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 ### Etap 10-49
 
-- **Fala 1:** Maison du Noir ×3 (poz. 62); Le Noir Sales Associate ×3 (poz. 60)
+- **Fala 1:** Maison du Noir ×3 (poz. 62); Pracownik Le Noir ×3 (poz. 60)
 
 #### Maison du Noir
 
@@ -5167,7 +5167,7 @@ gdy staje się Przełamana, traci wszystkie [Le Noir: Tkanina Czesankowa]
 Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [Le Noir: Tkanina Czesankowa]
 - **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
-#### Le Noir Sales Associate
+#### Pracownik Le Noir
 
 *Wystąpienia: ×3 (poz. 60).*
 
@@ -5229,9 +5229,9 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ### Etap 10-51
 
-- **Fala 1:** Four-legs ×1 (poz. 48)
+- **Fala 1:** Czteronogi ×1 (poz. 48)
 
-#### Four-legs
+#### Czteronogi
 
 *Wystąpienia: ×1 (poz. 48).*
 
@@ -5298,9 +5298,9 @@ rozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy
 
 ### Etap 10-52
 
-- **Fala 1:** Leather Wallet ×4 (poz. 57)
+- **Fala 1:** Skórzany Portfel ×4 (poz. 57)
 
-#### Leather Wallet
+#### Skórzany Portfel
 
 *Wystąpienia: ×4 (poz. 57).*
 
@@ -5357,9 +5357,9 @@ rozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy
 
 ### Etap 10-53
 
-- **Fala 1:** Leather Wallet ×3 (poz. 57); Thirsty Kaki ×1 (poz. 57); Hungry Kaki ×1 (poz. 57)
+- **Fala 1:** Skórzany Portfel ×3 (poz. 57); Spragniony Kaki ×1 (poz. 57); Głodny Kaki ×1 (poz. 57)
 
-#### Leather Wallet
+#### Skórzany Portfel
 
 *Wystąpienia: ×3 (poz. 57).*
 
@@ -5414,7 +5414,7 @@ rozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy
 - **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
 - **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
-#### Thirsty Kaki
+#### Spragniony Kaki
 
 *Wystąpienia: ×1 (poz. 57).*
 
@@ -5480,7 +5480,7 @@ Zyskaj 1 [Wrażliwość]
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 - **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
-#### Hungry Kaki
+#### Głodny Kaki
 
 *Wystąpienia: ×1 (poz. 57).*
 
@@ -5548,7 +5548,7 @@ Zyskaj 1 [Wrażliwość]
 
 ### Etap 10-54
 
-- **Fala 1:** Sous-chef ×1 (poz. 64); Leather Wallet ×4 (poz. 57); Leather Wallet ×1 (poz. 57) (wsparcie)
+- **Fala 1:** Sous-chef ×1 (poz. 64); Skórzany Portfel ×4 (poz. 57); Skórzany Portfel ×1 (poz. 57) (wsparcie)
 
 #### Sous-chef
 
@@ -5642,7 +5642,7 @@ Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Aah! I'm on lunc
 Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Umiejętności Gniewu
 - **Pyszności, pyszniutkie, słyszysz?** — Początek tury: przywraca 3 SP za każde 1 [Smakołyki zjedzone, siła nabyta, jasne?] tej jednostki
 
-#### Leather Wallet
+#### Skórzany Portfel
 
 *Wystąpienia: ×5 (poz. 57) · też jako wsparcie.*
 
@@ -5694,7 +5694,7 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 ### Etap 10-55
 
-- **Fala 1:** Sous-chef ×1 (poz. 64); Leather Wallet ×4 (poz. 57); Leather Wallet ×1 (poz. 57) (wsparcie)
+- **Fala 1:** Sous-chef ×1 (poz. 64); Skórzany Portfel ×4 (poz. 57); Skórzany Portfel ×1 (poz. 57) (wsparcie)
 
 #### Sous-chef
 
@@ -5788,7 +5788,7 @@ Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Aah! I'm on lunc
 Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Umiejętności Gniewu
 - **Pyszności, pyszniutkie, słyszysz?** — Początek tury: przywraca 3 SP za każde 1 [Smakołyki zjedzone, siła nabyta, jasne?] tej jednostki
 
-#### Leather Wallet
+#### Skórzany Portfel
 
 *Wystąpienia: ×5 (poz. 57) · też jako wsparcie.*
 
@@ -5840,9 +5840,9 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 ### Etap 10-56
 
-- **Fala 1:** Le Noir Sales Associate [Sunshone] ×3 (poz. 60)
+- **Fala 1:** Pracownik Le Noir [Napromieniony] ×3 (poz. 60)
 
-#### Le Noir Sales Associate [Sunshone]
+#### Pracownik Le Noir [Napromieniony]
 
 *Wystąpienia: ×3 (poz. 60).*
 
@@ -5892,9 +5892,9 @@ przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika 
 
 ### Etap 10-57
 
-- **Fala 1:** Le Rouge Sales Associate Mimosa ×3 (poz. 60)
+- **Fala 1:** Pracownik Le Rouge Mimosa ×3 (poz. 60)
 
-#### Le Rouge Sales Associate Mimosa
+#### Pracownik Le Rouge Mimosa
 
 *Wystąpienia: ×3 (poz. 60).*
 
@@ -5912,7 +5912,7 @@ przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika 
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
 
-*Opis:* 1F NPC
+*Opis:* NPC 1. piętra
 
 ##### Umiejętność: Szywanie (×2)
 
@@ -5926,7 +5926,7 @@ przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika 
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Triple Stitching
+##### Umiejętność: Potrójny Ścieg
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -5956,9 +5956,9 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 ### Etap 10-58
 
-- **Fala 1:** Warp Needlekin ×1 (poz. 59); Weft Needlekin ×1 (poz. 59); Warp Needlekin ×1 (poz. 59)
+- **Fala 1:** Igiełka Osnowy ×1 (poz. 59); Igiełka Wątku ×1 (poz. 59); Igiełka Osnowy ×1 (poz. 59)
 
-#### Warp Needlekin
+#### Igiełka Osnowy
 
 *Wystąpienia: ×2 (poz. 59).*
 
@@ -6008,7 +6008,7 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 - **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
-#### Weft Needlekin
+#### Igiełka Wątku
 
 *Wystąpienia: ×1 (poz. 59).*
 
@@ -6126,9 +6126,9 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 ### Etap 10-92
 
-- **Fala 1:** Le Noir Sales Associate [Sunshone] ×3 (poz. 45)
+- **Fala 1:** Pracownik Le Noir [Napromieniony] ×3 (poz. 45)
 
-#### Le Noir Sales Associate [Sunshone]
+#### Pracownik Le Noir [Napromieniony]
 
 *Wystąpienia: ×3 (poz. 45).*
 
@@ -6184,9 +6184,9 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ### Etap 110999
 
-- **Fala 1:** Thirsty Kaki ×2 (poz. 10); Hungry Kaki ×2 (poz. 10); Thirsty Kaki ×2 (poz. 10) (wsparcie); Hungry Kaki ×2 (poz. 10) (wsparcie)
+- **Fala 1:** Spragniony Kaki ×2 (poz. 10); Głodny Kaki ×2 (poz. 10); Spragniony Kaki ×2 (poz. 10) (wsparcie); Głodny Kaki ×2 (poz. 10) (wsparcie)
 
-#### Thirsty Kaki
+#### Spragniony Kaki
 
 *Wystąpienia: ×4 (poz. 10) · też jako wsparcie.*
 
@@ -6236,7 +6236,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 - **Uff, moja butelka jest cała** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
 - **Muszę napełnić butelkę** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
 
-#### Hungry Kaki
+#### Głodny Kaki
 
 *Wystąpienia: ×4 (poz. 10) · też jako wsparcie.*
 
@@ -6546,9 +6546,9 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 ### Etap 10-7 · Dym
 
-- **Fala 1:** Le Rouge Sales Associate Mimosa ×1 (poz. 10)
+- **Fala 1:** Pracownik Le Rouge Mimosa ×1 (poz. 10)
 
-#### Le Rouge Sales Associate Mimosa
+#### Pracownik Le Rouge Mimosa
 
 *Wystąpienia: ×1 (poz. 10).*
 
@@ -6564,7 +6564,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
 
-*Opis:* 1F NPC
+*Opis:* NPC 1. piętra
 
 **Części (anatomia):**
 
@@ -6592,7 +6592,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Triple Stitching
+##### Umiejętność: Potrójny Ścieg
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -6606,9 +6606,9 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 ### Etap 10-36
 
-- **Fala 1:** The Warden ×1 (poz. 90); Candle of Retribution ×1 (poz. 1) (wsparcie)
+- **Fala 1:** Strażnik ×1 (poz. 90); Świeca Kary ×1 (poz. 1) (wsparcie)
 
-#### The Warden
+#### Strażnik
 
 *Wystąpienia: ×1 (poz. 90).*
 
@@ -6671,7 +6671,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Candle of Retribution
+#### Świeca Kary
 
 *Wystąpienia: ×1 (poz. 1) · też jako wsparcie.*
 
@@ -6699,9 +6699,9 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 ### Etap 10-39
 
-- **Fala 1:** Jeanne Sartre, the Sartorial Tailor ×1 (poz. 90); Grand Magasin Sisyphe Blueprint ×3 (poz. 65) (wsparcie); Sisyphe System Blueprint - Le Rouge ×1 (poz. 65) (wsparcie); Sisyphe System Blueprint - Le Noir ×1 (poz. 65) (wsparcie)
+- **Fala 1:** Jeanne Sartre, Krawcowa Krawiectwa ×1 (poz. 90); Plan Grand Magasin Sisyphe ×3 (poz. 65) (wsparcie); Plan Systemu Sisyphe - Le Rouge ×1 (poz. 65) (wsparcie); Plan Systemu Sisyphe - Le Noir ×1 (poz. 65) (wsparcie)
 
-#### Jeanne Sartre, the Sartorial Tailor
+#### Jeanne Sartre, Krawcowa Krawiectwa
 
 *Wystąpienia: ×1 (poz. 90).*
 
@@ -6761,7 +6761,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Grand Magasin Sisyphe Blueprint
+#### Plan Grand Magasin Sisyphe
 
 *Wystąpienia: ×3 (poz. 65) · też jako wsparcie.*
 
@@ -6792,7 +6792,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Sisyphe System Blueprint - Le Rouge
+#### Plan Systemu Sisyphe - Le Rouge
 
 *Wystąpienia: ×1 (poz. 65) · też jako wsparcie.*
 
@@ -6841,7 +6841,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Sisyphe System Blueprint - Le Noir
+#### Plan Systemu Sisyphe - Le Noir
 
 *Wystąpienia: ×1 (poz. 65) · też jako wsparcie.*
 
@@ -6892,9 +6892,9 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 ### Etap 10-41
 
-- **Fala 1:** The Crimson God [Adulthood] ×1 (poz. 90); Ripped Flesh of the Crimson God ×3 (poz. 65); Ripped Flesh of the Crimson God ×1 (poz. 65) (wsparcie); Le Rouge Senior Staff ×1 (poz. 65) (wsparcie)
+- **Fala 1:** Karmazynowy Bóg [Dorosłość] ×1 (poz. 90); Wyrwane Ciało Karmazynowego Boga ×3 (poz. 65); Wyrwane Ciało Karmazynowego Boga ×1 (poz. 65) (wsparcie); Starszy Personel Le Rouge ×1 (poz. 65) (wsparcie)
 
-#### The Crimson God [Adulthood]
+#### Karmazynowy Bóg [Dorosłość]
 
 *Wystąpienia: ×1 (poz. 90).*
 
@@ -7028,7 +7028,7 @@ jeżeli **wszyscy Le Rouge Senior Staff zostali pokonani**, stosuje następując
 - zyskuje 2 [Wrażliwość]
 - przy użyciu Umiejętności, jeżeli cel **ma [Doświadczenie z Pwie], Moc Monety -1**
 
-#### Ripped Flesh of the Crimson God
+#### Wyrwane Ciało Karmazynowego Boga
 
 *Wystąpienia: ×4 (poz. 65) · też jako wsparcie.*
 
@@ -7068,7 +7068,7 @@ jeżeli **wszyscy Le Rouge Senior Staff zostali pokonani**, stosuje następując
 - jeżeli zyskane Liczniki [Pulsacja] osiągnęły 10+, zużywa wszystkie Liczniki [Pulsacja]; następnie zyskuje 1 [Niepowstrzymana Furia [Le Désir]] w następnej turze za każde 5 zużytych Stosów
 - **Ciało Przywarte do Ziemi** — Grzesznicy nie mogą wskazać tej jednostki jako celu
 
-#### Le Rouge Senior Staff
+#### Starszy Personel Le Rouge
 
 *Wystąpienia: ×1 (poz. 65) · też jako wsparcie.*
 
@@ -7141,7 +7141,7 @@ jeżeli **wszyscy Le Rouge Senior Staff zostali pokonani**, stosuje następując
 
 ## Pula Canto X · część 3 (`a1c10p3`) — jednostki bez przypisanego etapu
 
-#### The Warden
+#### Strażnik
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -7235,7 +7235,7 @@ jeżeli **wszyscy Le Rouge Senior Staff zostali pokonani**, stosuje następując
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### The Chaplain
+#### Ksiądz
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -7319,7 +7319,7 @@ jeżeli **wszyscy Le Rouge Senior Staff zostali pokonani**, stosuje następując
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Le Rouge Sales Associate Mimosa
+#### Pracownik Le Rouge Mimosa
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -7330,7 +7330,7 @@ jeżeli **wszyscy Le Rouge Senior Staff zostali pokonani**, stosuje następując
 | Sloty akcji | start: 7 · maks. 7     |
 | Odporności  | wszystkie ×1 (Zwykła)  |
 
-*Opis:* 1F NPC
+*Opis:* NPC 1. piętra
 
 **Części (anatomia):**
 
@@ -7375,7 +7375,7 @@ jeżeli **wszyscy Le Rouge Senior Staff zostali pokonani**, stosuje następując
 
 *Brak danych o umiejętnościach.*
 
-#### The Crimson God [Inchoate Life]
+#### Karmazynowy Bóg [Zarodek Życia]
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -7542,7 +7542,7 @@ pokonanie jednostki Blueprint uruchamia następujące efekty:
 - wszystkie pozostałe jednostki Blueprint zyskują 1 [Délaissement]
 - od następnej tury 1 jednostka Blueprint wyposaża Umiejętność Jeanne „Rights: Gaze” zamiast „Rights: Ban”
 
-#### Jeanne Sartre, the Sartorial Tailor
+#### Jeanne Sartre, Krawcowa Krawiectwa
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -7585,7 +7585,7 @@ pokonanie jednostki Blueprint uruchamia następujące efekty:
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Jeanne Sartre, the Sartorial Tailor
+#### Jeanne Sartre, Krawcowa Krawiectwa
 
 *Wystąpienia: ×0 (poz. —).*
 

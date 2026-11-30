@@ -2893,7 +2893,7 @@ Przy posiadaniu [Oko Prekognicji] uruchamia poniższe efekty:
 Poniższe warunki powodują zyskanie [Serce (心) - Hańba] w następnej turze:  
 - Jeżeli stos [Oko Prekognicji] spadnie do 0  
 - Jeżeli zostanie Przełamana  
-- Jeżeli Dom Pajęczyn: Uczeń Kciuka Heathcliff ginie (jeżeli ta Tożsamość już nie żyje, gdy ta jednostka Wchodzi z rezerwy, zyskuje [Serce (心) - Hańba] na początku tury)  
+- Jeżeli Dom Pająków: Uczeń z Kciuka Heathcliff ginie (jeżeli ta Tożsamość już nie żyje, gdy ta jednostka Wchodzi z rezerwy, zyskuje [Serce (心) - Hańba] na początku tury)  
   
 Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu zostaje Przełamana, dochodzi z Przełamania (z wyłączeniem wymuszonego Przełamania)
 
@@ -2913,7 +2913,7 @@ Na początku tury, jeżeli ma Umiejętność „Utylizacja” na panelu, nakład
 
 *od ulepszenia 1*
 
-Jeżeli ginie na początku spotkania albo podczas walki, Ostrze Domu Pajęczyn Ryōshū zyskuje poniższe efekty:  
+Jeżeli ginie na początku spotkania albo podczas walki, Ostrze Domu Pająków Ryōshū zyskuje poniższe efekty:  
 - Zyskuje 1 [Splot]  
 - Moc Monet Umiejętności obrony +1, podstawowe Umiejętności ataku zadają +10% obrażeń celom posiadającym Tarczę
 
@@ -2936,7 +2936,7 @@ Przy posiadaniu [Oko Prekognicji] uruchamia poniższe efekty:
 Poniższe warunki powodują zyskanie [Serce (心) - Hańba] w następnej turze:  
 - Jeżeli stos [Oko Prekognicji] spadnie do 0  
 - Jeżeli zostanie Przełamana  
-- Jeżeli Dom Pajęczyn: Uczeń Kciuka Heathcliff ginie (jeżeli ta Tożsamość już nie żyje, gdy ta jednostka Wchodzi z rezerwy, zyskuje [Serce (心) - Hańba] na początku tury)  
+- Jeżeli Dom Pająków: Uczeń z Kciuka Heathcliff ginie (jeżeli ta Tożsamość już nie żyje, gdy ta jednostka Wchodzi z rezerwy, zyskuje [Serce (心) - Hańba] na początku tury)  
   
 Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu zostaje Przełamana, dochodzi z Przełamania (z wyłączeniem wymuszonego Przełamania)
 
@@ -2956,7 +2956,7 @@ Na początku tury, jeżeli ma Umiejętność „Utylizacja” na panelu, nakład
 
 *od ulepszenia 2*
 
-Jeżeli ginie na początku spotkania albo podczas walki, Ostrze Domu Pajęczyn Ryōshū zyskuje poniższe efekty:  
+Jeżeli ginie na początku spotkania albo podczas walki, Ostrze Domu Pająków Ryōshū zyskuje poniższe efekty:  
 - Zyskuje 1 [Splot]  
 - Moc Monet Umiejętności obrony +1, podstawowe Umiejętności ataku zadają +10% obrażeń celom posiadającym Tarczę
 
@@ -2992,7 +2992,7 @@ Na koniec tury, w której [Oko Prekognicji] zamieniło się w [Oko Prekognicji -
 Poniższe warunki powodują zyskanie [Serce (心) - Hańba] w następnej turze:  
 - Jeżeli stos [Oko Prekognicji] spadnie do 0  
 - Jeżeli zostanie Przełamana  
-- Jeżeli Dom Pajęczyn: Uczeń Kciuka Heathcliff ginie (jeżeli ta Tożsamość już nie żyje, gdy ta jednostka Wchodzi z rezerwy, zyskuje [Serce (心) - Hańba] na początku tury)  
+- Jeżeli Dom Pająków: Uczeń z Kciuka Heathcliff ginie (jeżeli ta Tożsamość już nie żyje, gdy ta jednostka Wchodzi z rezerwy, zyskuje [Serce (心) - Hańba] na początku tury)  
   
 Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu zostaje Przełamana obrażeniami, dochodzi z Przełamania (z wyłączeniem wymuszonego Przełamania)
 
@@ -3012,7 +3012,7 @@ Na początku tury, jeżeli ma Umiejętność „Utylizacja” na panelu, nakład
 
 *od ulepszenia 3*
 
-Jeżeli ginie na początku spotkania albo podczas walki, Ostrze Domu Pajęczyn Ryōshū zyskuje poniższe efekty:  
+Jeżeli ginie na początku spotkania albo podczas walki, Ostrze Domu Pająków Ryōshū zyskuje poniższe efekty:  
 - Zyskuje 1 [Splot]  
 - Moc Monet Umiejętności obrony +1, podstawowe Umiejętności ataku zadają +10% obrażeń celom posiadającym Tarczę
 

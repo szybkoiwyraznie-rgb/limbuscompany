@@ -1,0 +1,710 @@
+# B02 — nazwy i opisy przeciwników (Enemies*) i umiejętności (Skills*), które fala 4 zostawiła po angielsku (E-092).
+# Kolumny: KR, EN, PL, źródło (glossary = glosariusz Tłumacza; krmap = istniejący PL dla tego KR; B02 = nowy przekład AI; „+popr” = poprawiony).
+# PL = EN → celowo 1:1 (nazwy obce z oryginału: francuskie terminy szermiercze i lacanowskie, włoskie, hiszpańskie, sanskryckie, japońskie; kody; imiona).
+# Znaki łamania wiersza zapisane jako \n. Stosuje: tools/korekta_ai.py mapa --mapa paczki_ai/B02_przeciwnicy_umiejetnosci.tsv
+르누아르 점원 구스타프	Le Noir Sales Associate Gustave	Pracownik Le Noir Gustave	krmap
+리나모비블	L'Inamovible	L'Inamovible	krmap
+가죽 지갑	Leather Wallet	Skórzany Portfel	krmap
+3층 플로어 매니저	3F Floor Manager	Kierownik 3. Piętra	krmap
+포레그	Four-legs	Czteronogi	krmap
+원레그	One-leg	Jednonogi	krmap+popr
+붉은 신[미생]	The Crimson God [Inchoate Life]	Karmazynowy Bóg [Zarodek Życia]	krmap
+르루주 점원 미모사	Le Rouge Sales Associate Mimosa	Pracownik Le Rouge Mimosa	krmap
+바느질의 왕	King of Needleworks	Król Szycia	krmap
+목마른 르카키	Thirsty Kaki	Spragniony Kaki	krmap+popr
+배고픈 르카키	Hungry Kaki	Głodny Kaki	krmap+popr
+르누아르 점원[햇살]	Le Noir Sales Associate [Sunshone]	Pracownik Le Noir [Napromieniony]	krmap
+르루주 점원[햇살]	Le Rouge Sales Associate [Sunshone]	Pracownik Le Rouge [Napromieniony]	krmap
+통제자	The Overseer	Nadzorca	krmap
+수선사 아네트	Annette the Alterationist	Krawcowa Annette	krmap
+르누아르 브랜드 매니저	Le Noir's Brand Manager	Dyrektor Marki Le Noir	krmap
+르누아르 점원	Le Noir Sales Associate	Pracownik Le Noir	krmap
+간수	The Warden	Strażnik	krmap
+신부	The Chaplain	Ksiądz	krmap+popr
+살갗 예언자	Skin Prophet	Prorok Skóry	krmap
+진주	Pearl	Perła	krmap
+걷는 진주	Ambling Pearl	Krocząca Perła	krmap
+꿈먹는 탁류	Dream-Devouring Siltcurrent	Mułowy Prąd Pożerający Sny	krmap
+모든 캐서린	Every Catherine	Wszystkie Catherine	krmap
+베르길리우스	Vergilius	Vergilius	glossary
+무시무시한 곰	Big, Scary Bear	Straszliwy Niedźwiedź	krmap
+돌시네아	Dulcinea	Dulcynea	krmap
+장미 사냥꾼	Rose Hunter	Łowca Róż	krmap
+가시 올가미	Barbed Lasso	Kolczasta Pętla	krmap+popr
+신부	The Priest	Ksiądz	krmap+popr
+아파하는 테디	Hurting Teddy Bear	Cierpiący Miś	krmap
+돈키호테	Don Quixote	Don Quixote	glossary
+이발사	The Barber	Golibroda	krmap+popr
+초록 노움	Leafy Gnome	Zielony Gnom	krmap+popr
+빨간 노움	Cherry Gnome	Czerwony Gnom	krmap+popr
+검은 노움	Shadowy Gnome	Czarny Gnom	krmap+popr
+뒤틀린 호엔하임	Distorted Hohenheim	Zniekształcony Hohenheim	krmap
+질투 죄종	Peccatulum Invidiae	Peccatula Zazdrości	glossary+popr
+엄지 아비	The Thumb Nursefather	Piastun z Kciuka	krmap+popr
+소지 아비	The Pinky Nursefather	Piastun z Małego Palca	krmap
+중지 아비	The Middle Nursefather	Piastun ze Środkowego Palca	krmap+popr
+중지 제자	The Middle Apprentice	Uczeń ze Środkowego Palca	krmap+popr
+약지 아비	The Ring Nursefather	Piastun z Serdecznego Palca	krmap+popr
+신체관극	Corpus Theater	Teatr Ciała	krmap
+검지 아비	The Index Nursefather	Piastun ze Wskaziciela	krmap+popr
+싱클레어	Sinclair	Sinclair	glossary
+섬광 현상 - 임경업	Flash Phenomenon - Im Gyeong-eop	Zjawisko Rozbłysku — Im Gyeong-eop	krmap
+증기 운반 기계	Steam Transport Machine	Maszyna Transportowa na Parę	krmap
+길 잃은 승객	Wayward Passenger	Zbłąkany Pasażer	krmap
+홍염나방	Ardor Blossom Moth	Ćma Szkarłatnego Płomienia	krmap
+경멸의 나선	Spiral of Contempt	Spirala Pogardy	krmap
+장미 표지판	Sign of Roses	Znak Róż	krmap
+카세티	Cassetti	Cassetti	krmap+popr
+시간 살인마	The Time Ripper	Rozpruwacz Czasu	krmap
+사랑을 주소서	Grant Us Love	Obdarz Nas Miłością	krmap
+크로머	Kromer	Kromer	glossary
+부위	Part	Część	krmap
+꽃	Flower	Kwiat	krmap+popr
+정지	Stop	Bezruch	krmap+popr
+붉은 못	Crimson Nail	Czerwony Gwóźdź	krmap
+방호	Defend	Obrona	krmap+popr
+견제	Obstruction	Uważne Powstrzymywanie	krmap
+착화	Ignition	Zapłon	krmap
+E.G.O 홍염살 전개	E.G.O - A.B.S Activation	Rozwinięcie E.G.O Gwiazda Płomiennego Kwiatu	krmap+popr
+불에 끌리는 마음으로	Drawn by Flame	Pociągnięta Płomieniem	krmap
+홍염살 최대 감응 【열화침식】	A.B.S Max Attunement 【Degraded Corrosion】	Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Zdegradowana Korozja】	krmap+popr
+등불과 같은 눈	Eyes Bright Like Lamps	Oczy Jasne jak Lampy	krmap
+영거리 주시	Intense Stare: Zero-Range	Intensywne Spojrzenie: Zerowy Dystans	krmap+popr
+등불에 현혹된 것에는 구원을	Salvation for those Enchanted by the Lamp	Zbawienie dla Zaklętych Lampą	krmap
+숨 고르기	Steady the Breath	Wyrównanie Oddechu	krmap
+멋있는 걸 막내가 다 하게 둘 순 없지!	No Way I'm Letting Our Junior Steal all the Spotlight!	Nie Pozwolę, Żeby Nasz Najmłodszy Zgarnął Całą Chwałę!	krmap+popr
+달구어 꿰뚫기	Heated Puncture	Rozżarzony Cios	krmap
+작열절삭	Scorching Incision	Płonące Nacięcie	krmap
+흐름을 따라	Following the Flow	Za Prądem	krmap
+길을 열도록 하지	I Shall Open the Path	Otworzę Drogę	krmap
+닥치도록	Silence	Milczenie	krmap
+내려베기	Downward Swing	Cięcie w Dół	krmap
+연속 베기	Halberd Combo	Kombinacja Halabardy	krmap+popr
+진진종참	True Decapitation Deathblow	Prawdziwa Dekapitacja	krmap
+베기	Sever	Cięcie	krmap+popr
+칠하기	Paint	Malowanie	krmap
+흩뿌리기	Splatter	Pryskanie	krmap
+그려내기	Brushstroke	Pociągnięcie Pędzla	krmap
+세법	Rending Arts	Sztuka Rozdzierania	krmap
+자법	Acupuncture	Akupunktura	krmap
+청린화	Lucent Rippling Flame	Błękitny Falujący Płomień	krmap
+상전 청린화	Even the Balance - Lucent Rippling Flame	Rozliczenie - Błękitny Falujący Płomień	krmap
+골단	To Claim Their Bones	Łamanie Kości	krmap
+앞길을 밝힐게요	I'll Light the Path Forward	Oświetlę drogę naprzód	krmap
+형세 읽기	Observing the Stones on the Board	Czytanie Kamieni na Płycie	krmap
+발검	Draw of the Sword	Dobycie Ostrza	krmap
+살주	Overthrow	Obalenie	krmap
+몸 좀 풀어볼까?	Time for Some Warm-up!	Rozgrzewka!	krmap
+욜라 패기	Totally Badass Ass-kicking	Totalnie Odjazdowe Skopanie Tyłków	krmap+popr
+십자난무!	Crossing Dervish!	Wirujący Krzyż!	krmap
+바이올렛 브레이크 슬램!	Violet~ Breaking Slam!	Fioletowy~ Rozbijający Slam!	krmap
+가만 안둬	I'll Get You Back for This...!	Odpłacę Wam za To…!	krmap+popr
+사랑으로!	With Love!	Z Miłością!	krmap+popr
+정의의 이름으로!	In the Name of Justice!	W Imię Sprawiedliwości!	krmap+popr
+영창 - 아르카나 슬레이브	Chanting - Arcana Slave	Inkantacja - Arcana Slave	krmap
+적격	Crimson Strike	Szkarłatny Cios	krmap
+적봉	Crimson Phoenix	Szkarłatny Feniks	krmap
+적춘	Crimson Spring	Szkarłatna Wiosna	krmap
+수회	Adept Evasion	Mistrzowskie Uniki	krmap
+이상	Yi Sang	Yi Sang	glossary
+파우스트	Faust	Faust	glossary
+라 샹그레 데 산쵸	La Sangre de Sancho	La Sangre de Sancho	glossary
+뫼르소	Meursault	Meursault	glossary
+카포테	Capote	Capote	glossary
+홍루	Hong Lu	Hong Lu	glossary
+히스클리프	Heathcliff	Heathcliff	glossary
+공즉시색	Ya Śūnyatā Tad Rūpam	Ya Śūnyatā Tad Rūpam	glossary
+이스마엘	Ishmael	Ishmael	glossary
+로쟈	Rodion	Rodion	glossary
+바질리스프크	Basilisoup	Bazylizupa	krmap
+오티스	Outis	Outis	glossary
+토 파토스 마토스	To Páthos Máthos	To Páthos Máthos	glossary
+그레고르	Gregor	Gregor	glossary
+흉탄의 사수	Der Fluchschütze	Strzelec Przeklętej Kuli	krmap
+홀리데이	Holiday	Holiday	glossary
+사탕 줘.	Gimme Candy.	Daj Cukierek.	krmap
+없어. 사탕.	No Candy.	Nie ma. Cukierka.	krmap
+너희들…	You...	Wy…	krmap+popr
+…꼬미가, 화났어.	... Kkomi's angry.	... Kkomi jest zła.	krmap
+부릉부릉	Vroom-Vroom	Brum-brum	glossary+popr
+때렸어. 꼬미를	You hit Kkomi.	Pobito Kkomi.	krmap
+스플리팅	Splitting	Rozszczepianie	krmap
+발경	Fa Jin	Skupione Uderzenie	krmap+popr
+훗.	Heh.	Hmf.	krmap+popr
+1층 NPC	1F NPC	NPC 1. piętra	B02
+1층 보스	1F Boss	Boss 1. piętra	B02
+붉은 신 부위	The Crimson God Part	Część Karmazynowego Boga	B02
+보스	Boss	Boss	B02
+중지 아비 부위	The Middle Nursefather Part	Część Piastuna ze Środkowego Palca	B02
+중지 제자 부위	The Middle Apprentice Part	Część Ucznia ze Środkowego Palca	B02
+꼬미	Kkomi	Kkomi	B02
+기믹용	Gimmick	Do mechaniki	B02
+야수파 도슨트	Fauvist Docent	Przewodnik Fowizmu	B02
+절기 부위	KoD Part	Część Rycerza Rozpaczy	B02
+절기 칼 부위	KoD Sword Part	Część Miecza Rycerza Rozpaczy	B02
+어스름 시련	Ordeal of Dusk	Próba Zmierzchu	B02
+여명 시련 - 무리 이동 준비 1	Dawn Ordeal - Swarm Movement Prep 1	Próba Świtu - Przygotowanie Roju do Ruchu 1	B02
+여명 시련 - 무리 이동 준비 2	Dawn Ordeal - Swarm Movement Prep 2	Próba Świtu - Przygotowanie Roju do Ruchu 2	B02
+여명 시련 - 무리 이동 준비 3	Dawn Ordeal - Swarm Movement Prep 3	Próba Świtu - Przygotowanie Roju do Ruchu 3	B02
+1장 G사 직원(ver.봉이)	Chapter 1 G Corp. Staff (ver. Bongy)	Rozdział 1: Pracownik G Corp. (wersja Bongi)	B02
+2장 경비원 (ver.봉이)	Chapter 2 Security Guard (ver. Bongy)	Rozdział 2: Ochroniarz (wersja Bongi)	B02
+3장 K사 직원(ver.봉이)	Chapter 3 K Corp. Staff (ver. Bongy)	Rozdział 3: Pracownik K Corp. (wersja Bongi)	B02
+거대 봉이	Huge Bongy	Ogromny Bongi	B02
+날실 바늘이	Warp Needlekin	Igiełka Osnowy	B02
+붉은 신의 뜯긴 살점	Ripped Flesh of the Crimson God	Wyrwane Ciało Karmazynowego Boga	B02
+생명줄	Lifecord	Nić Życia	B02
+씨실 바늘이	Weft Needlekin	Igiełka Wątku	B02
+르누아르 메종	Maison du Noir	Maison du Noir	B02
+옛 바다의 검은 실	Blackthread of the Elden Sea	Czarna Nić Dawnego Morza	B02
+퍼티	Putty	Kit	B02
+플라넬	Flannel	Flanela	B02
+흙에서 태어난 자	One Who Emerged from the Earth	Ten, Który Wyłonił się z Ziemi	B02
+르루주 고위 스태프	Le Rouge Senior Staff	Starszy Personel Le Rouge	B02
+물랑루주 - 잔느 마리 사르트르	Moulin Rouge - Jeanne-Marie Sartre	Moulin Rouge - Jeanne-Marie Sartre	B02
+붉은 신[완숙]	The Crimson God [Adulthood]	Karmazynowy Bóg [Dorosłość]	B02
+시지프 백화점 설계도	Grand Magasin Sisyphe Blueprint	Plan Grand Magasin Sisyphe	B02
+시지프 시스템 설계도 - 르누아르	Sisyphe System Blueprint - Le Noir	Plan Systemu Sisyphe - Le Noir	B02
+시지프 시스템 설계도 - 르루주	Sisyphe System Blueprint - Le Rouge	Plan Systemu Sisyphe - Le Rouge	B02
+잔느 마리 사르트르	Jeanne-Marie Sartre	Jeanne-Marie Sartre	B02
+재단사 잔느 사르트르	Jeanne Sartre, the Sartorial Tailor	Jeanne Sartre, Krawcowa Krawiectwa	B02
+형벌 촛대	Candle of Retribution	Świeca Kary	B02
+kqe-1j-23	kqe-1j-23	kqe-1j-23	B02
+구멍 손바닥 고래 병정 인어	Whale of the Porous Hand Soldier Mermaid	Syrena Żołnierz Wieloryb Porowatej Dłoni	B02
+구멍 손바닥 고래 인어	Whale of the Porous Hand Mermaid	Syrena Wieloryb Porowatej Dłoni	B02
+쌍갈고리 해적단 날렵한 조직원	Agile Twinhooks Pirate	Zwinny Pirat Dwóch Haków	B02
+쌍갈고리 해적단 든든한 조직원	Tough Twinhooks Pirate	Krzepki Pirat Dwóch Haków	B02
+쌍갈고리 해적단 반다나 조직원	Bandana-wearing Twinhooks Pirate	Pirat Dwóch Haków w Bandanie	B02
+쌍갈고리 해적단 부선장 스미	Twinhook Pirates First Mate Smee	Pierwszy Oficer Piratów Dwóch Haków Smee	B02
+쌍갈고리 해적단 콧수염 조직원	Moustachioed Twinhooks Pirate	Wąsaty Pirat Dwóch Haków	B02
+든든한 중지 작은 아우	Sturdy Little Brother of the Middle	Krzepki Młodszy Brat Środkowego Palca	B02
+리카르도	Ricardo	Ricardo	B02
+엄격한 중지 작은 아우	Stern Little Brother of the Middle	Surowy Młodszy Brat Środkowego Palca	B02
+창백하고도 푸른 인어	Pallid and Blue Mermaid	Blada i Błękitna Syrena	B02
+창백한 얽힌 인어	Pallid Entwined Mermaid	Blada Spleciona Syrena	B02
+창백한 푸른 인어	Pallid Blue Mermaid	Blada Błękitna Syrena	B02
+창백한 흰색 인어	Pallid White Mermaid	Blada Biała Syrena	B02
+창백해진 것-갈고리	Pallidified Thing-Hook	Pobladły Stwór - Hak	B02
+창백해진 것-곤봉	Pallidified Thing-Club	Pobladły Stwór - Pałka	B02
+창백해진 것-방패	Pallidified Thing-Shield	Pobladły Stwór - Tarcza	B02
+창백해진 것-해적	Pallidified Thing-Pirate	Pobladły Stwór - Pirat	B02
+천가닥 줄기 고래 인어	Whale of the Thousand Strands Mermaid	Syrena Wieloryb Tysiąca Pasm	B02
+개화 E.G.O::가스하푼	Effloresced E.G.O::GasHarpoon	Rozkwitłe E.G.O::Harpun Gazowy	B02
+눈이 먼 피쿼드타운 주민	Blinded Pequod Town Villager	Oślepiony Mieszkaniec Miasteczka Pequod	B02
+스타벅	Starbuck	Starbuck	B02
+에이해브	Ahab	Ahab	B02
+입이 막힌 피쿼드타운 주민	Gagged Pequod Town Villager	Zakneblowany Mieszkaniec Miasteczka Pequod	B02
+촛불	Candle	Świeca	B02
+퀴케그	Queequeg	Queequeg	B02
+표류물	Flotsam	Dryfujące Szczątki	B02
+형광등	Fluorescence	Jarzeniówka	B02
+겁먹은 T사 갱단원	Scared T Corp. Gangster	Przestraszony Gangster T Corp.	B02
+교묘한 에드가 가문 버틀러	Shifty Edgar Family Butler	Przebiegły Kamerdyner Rodu Edgarów	B02
+날렵한 에드가 가문 버틀러	Swift Edgar Family Butler	Zwinny Kamerdyner Rodu Edgarów	B02
+노련한 에드가 가문 버틀러	Veteran Edgar Family Butler	Doświadczony Kamerdyner Rodu Edgarów	B02
+느릿한 데드레빗츠 단원	Slow Dead Rabbits Henchman	Powolny Zbir Dead Rabbits	B02
+단련한 워더링하이츠 버틀러	Trained Wuthering Heights Butler	Wyszkolony Kamerdyner Wichrowych Wzgórz	B02
+매서운 데드레빗츠 단원	Fierce Dead Rabbits Henchman	Zaciekły Zbir Dead Rabbits	B02
+묵직한 데드레빗츠 단원	Hefty Dead Rabbits Henchman	Ciężki Zbir Dead Rabbits	B02
+숙달된 에드가 가문 버틀러	Trained Edgar Family Butler	Wprawny Kamerdyner Rodu Edgarów	B02
+예리한 데드레빗츠 단원	Sharp Dead Rabbits Henchman	Bystry Zbir Dead Rabbits	B02
+재빠른 에드가 가문 버틀러	Fast Edgar Family Butler	Szybki Kamerdyner Rodu Edgarów	B02
+조세핀	Josephine	Josephine	B02
+촉박한 T사 갱단원	Urgent T Corp. Gangster	Spieszący się Gangster T Corp.	B02
+험악한 워더링하이츠 버틀러	Hostile Wuthering Heights Butler	Wrogi Kamerdyner Wichrowych Wzgórz	B02
+광적인 약지 연구원?	Mad Researcher of the Ring?	Szalony Badacz Serdecznego Palca?	B02
+기묘한 데드레빗츠 단원	Bizarre Dead Rabbits Henchman	Dziwaczny Zbir Dead Rabbits	B02
+나태 죄종?	Peccatulum Pigritiae?	Peccatula Lenistwa?	B02
+데드레빗츠 보스	Dead Rabbits Boss	Szef Dead Rabbits	B02
+뒤덮인 데드레빗츠 단원	Veiled Dead Rabbits Henchman	Zasłonięty Zbir Dead Rabbits	B02
+빼앗겨 울부짖는 힌들리	Hindley, The Reaved Lamenter	Hindley, Ograbiony Lamentujący	B02
+심취한 약지 연구원?	Enamored Researcher of the Ring?	Zauroczony Badacz Serdecznego Palca?	B02
+완고한 외우피 해결사	Stubborn Öufi Fixer	Uparty Fikser Stowarzyszenia Öufi	B02
+외우피 해결사 부장	Öufi Assoc. Director	Dyrektor Stowarzyszenia Öufi	B02
+점묘파 약지 연구원?	Pointillist Researcher of the Ring?	Puentylistyczny Badacz Serdecznego Palca?	B02
+철저한 외우피 해결사	Precise Öufi Fixer	Skrupulatny Fikser Stowarzyszenia Öufi	B02
+탐식 죄종?	Peccatulum Gulae?	Peccatula Obżarstwa?	B02
+히스클리프?	Heathcliff?	Heathcliff?	B02
+힌들리	Hindley	Hindley	B02
+넬리	Nelly	Nelly	B02
+마왕 히스클리프	Erlking Heathcliff	Król Olch Heathcliff	B02
+마음이 찢겨진 히스클리프	Heathcliff, The Heartbroken	Heathcliff o Złamanym Sercu	B02
+모든 캐서린 오른손	Right Hand of Every Catherine	Prawa Ręka Wszystkich Catherine	B02
+모든 캐서린 왼손	Left Hand of Every Catherine	Lewa Ręka Wszystkich Catherine	B02
+분노 죄종??	Peccatulum Irae??	Peccatula Gniewu??	B02
+사슬	The Chain	Łańcuch	B02
+오른손	Right Hand	Prawa Ręka	B02
+와일드헌트 린튼	Linton of the Wild Hunt	Linton z Dzikiego Gonu	B02
+와일드헌트 빼앗겨 울부짖는 힌들리	The Reaved Lamenter of the Wild Hunt	Ograbiony Lamentujący z Dzikiego Gonu	B02
+와일드헌트 조세핀	Josephine of the Wild Hunt	Josephine z Dzikiego Gonu	B02
+와일드헌트 힌들리	Hindley of the Wild Hunt	Hindley z Dzikiego Gonu	B02
+왼손	Left Hand	Lewa Ręka	B02
+꾸며진 피주머니	Embellished Bloodbag	Przystrojony Worek Krwi	B02
+나쁜 도적	No-good Bandit	Nicponiowaty Bandyta	B02
+도전적인 송곳니 사냥 사무소 해결사	Combative Fanghunt Office Fixer	Wojowniczy Fikser Biura Łowców Kłów	B02
+미쳐버린 멋장이 혈귀	Insane Fashionista Bloodfiend	Obłąkany Krwiożerca Modniś	B02
+서부 섕크 3과 까미유	Cinq West Section 3 Camille	Camille z Zachodniej Sekcji 3 Stowarzyszenia Cinq	B02
+실성한 멋장이 혈귀	Mad Fashionista Bloodfiend	Szalony Krwiożerca Modniś	B02
+자존심 강한 송곳니 사냥 사무소 해결사	Prideful Fanghunt Office Fixer	Dumny Fikser Biura Łowców Kłów	B02
+차려입은 피주머니	Well-dressed Bloodbag	Elegancki Worek Krwi	B02
+괴로운 행렬의 피주머니	Bloodbag of the Painful Parade	Worek Krwi z Bolesnej Parady	B02
+기도하는 유령 역할 혈귀	"Ghost" Bloodfiend of Prayers	Krwiożerca „Duch” Modlitw	B02
+뒤따르는 행렬의 피주머니	Bloodbag of the Rear Parade	Worek Krwi z Tylnej Parady	B02
+섬뜩한 피주머니	Sinister Bloodbag	Złowrogi Worek Krwi	B02
+으스스한 피주머니	Eerie Bloodbag	Upiorny Worek Krwi	B02
+전락한 피주머니	Disgraced Bloodbag	Zhańbiony Worek Krwi	B02
+절망하는 피주머니	Despairing Bloodbag	Zrozpaczony Worek Krwi	B02
+즐거운 행렬의 혈귀	Bloodfiend of the Joyful Parade	Krwiożerca z Radosnej Parady	B02
+행복한 행렬의 혈귀	Bloodfiend of the Happy Parade	Krwiożerca ze Szczęśliwej Parady	B02
+회개 못한 유령 역할 혈귀	"Ghost" Bloodfiend of Failed Penitence	Krwiożerca „Duch” Nieudanej Pokuty	B02
+경혈 조각	Hardblood Fragment	Odłamek Twardej Krwi	B02
+곤돌라	Gondola	Gondola	B02
+굳어진 꿈	Coagulated Dream	Skrzepnięty Sen	B02
+꿈 조각	Dreamshard	Okruch Snu	B02
+꿈꾸는 모험의 기억	Memories of the Dreaming Adventure	Wspomnienia Śnionej Przygody	B02
+꿰뚫은 창	Impaling Spear	Przebijająca Włócznia	B02
+대관람차	The Wheel of La Manchaland	Diabelski Młyn La Manchalandu	B02
+만개한 혈귀	Bloomed Bloodfiend	Rozkwitły Krwiożerca	B02
+만발한 혈귀	Blossomed Bloodfiend	Rozwinięty Krwiożerca	B02
+모험의 기억	Memories of the Adventure	Wspomnienia Przygody	B02
+산초	Sancho	Sancho	B02
+색욕 죄종?	Peccatulum Luxuriae?	Peccatula Rozpusty?	B02
+오만 죄종?	Peccatulum Superbiae?	Peccatula Pychy?	B02
+움튼 서부 섕크 해결사	Budding Cinq West Fixer	Pączkujący Fikser Zachodniego Cinq	B02
+움튼 서부 츠바이 해결사	Budding Zwei West Fixer	Pączkujący Fikser Zachodniego Zwei	B02
+움튼 츠바이 해결사	Budding Zwei Fixer	Pączkujący Fikser Zwei	B02
+움튼 피주머니	Budding Bloodbag	Pączkujący Worek Krwi	B02
+피어난 혈귀	Budding Bloodfiend	Pączkujący Krwiożerca	B02
+가시돋친 목인장	Spiked Wooden Dummy	Kolczasty Drewniany Manekin	B02
+거대한 박도 습격자	Large Podao Assailant	Wielki Napastnik z Podao	B02
+기습해오는 날렵한 괴한	Swift Ambushing Stranger	Zwinny Nieznajomy z Zasadzki	B02
+날렵한 박도 습격자	Swift Podao Assailant	Zwinny Napastnik z Podao	B02
+먹고 먹힌 고독 항아리 괴물	Monster from the Gorged and Devoured Jar of Loneliness	Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem	B02
+못박힌 항아리 괴물	Nailed Jar Monster	Przybity Potwór z Dzbana	B02
+부적 달린 항아리 괴물	Talisman Jar Monster	Potwór z Dzbana z Talizmanem	B02
+붕대묶인 목인장	Bandaged Wooden Dummy	Obandażowany Drewniany Manekin	B02
+얽매인 항아리 괴물	Entangled Jar Monster	Spętany Potwór z Dzbana	B02
+은밀한 박도 습격자	Furtive Podao Assailant	Skryty Napastnik z Podao	B02
+쫓아오는 날렵한 괴한	Swift Pursuing Stranger	Zwinny Ścigający Nieznajomy	B02
+가치우	Jia Qiu	Jia Qiu	B02
+귀기 어린 주살승	Evil-possessed Deathrite Monk	Opętany Mnich Obrzędu Śmierci	B02
+날렵한 사씨 가문 사병	Swift Shi Family Mercenary	Zwinny Najemnik Rodu Shi	B02
+내리박힌 실패작	Impaled Failure	Wbita Porażka	B02
+능숙한 사씨 가문 사병	Veteran Shi Family Mercenary	Doświadczony Najemnik Rodu Shi	B02
+묵직한 사씨 가문 사병	Heavy Shi Family Mercenary	Ciężki Najemnik Rodu Shi	B02
+사사정	Shi Sijing	Shi Sijing	B02
+사이화	Shi Yihua	Shi Yihua	B02
+사특한 주살승	Wicked Deathrite Monk	Niegodziwy Mnich Obrzędu Śmierci	B02
+사화?	Shi Hua... something?	Shi Hua… coś tam?	B02
+사화정	Shi Huazhen	Shi Huazhen	B02
+설반	Xue Pan	Xue Pan	B02
+얽힌 실패작	Entangled Failure	Spleciona Porażka	B02
+왕청산	Wang Qingshan	Wang Qingshan	B02
+자로	Zilu	Zilu	B02
+피어난 실패작	Blooming Failure	Rozkwitająca Porażka	B02
+N사 E.G.O::경멸,경외 가환	N Corp. E.G.O::Contempt, Awe Jia Huan	E.G.O N Corp.::Pogarda, Bojaźń Jia Huan	B02
+N사 E.G.O::흉탄 구보	N Corp. E.G.O::Fell Bullet Gubo	E.G.O N Corp.::Złowieszcza Kula Gubo	B02
+가마	Palanquin	Lektyka	B02
+가모	Jia Mu	Jia Mu	B02
+각 잡힌 엄지 솔다토	Rigid Soldato of the Thumb	Sztywny Soldato Kciuka	B02
+날렵한 N사 E.G.O::끈적임	Nimble N Corp. E.G.O::Sticking	Zwinny E.G.O N Corp.::Lepkość	B02
+뇌 어르신	Brain Elder	Starszy Pioruna	B02
+뇌횡	Lei Heng	Lei Heng	B02
+땅 어르신	Earthly Elder	Starszy Ziemi	B02
+보옥	Baoyu, the Precious Jade	Baoyu, Drogocenny Nefryt	B02
+엄격한 엄지 솔다토	Stern Soldato of the Thumb	Surowy Soldato Kciuka	B02
+옥	Jade	Nefryt	B02
+재빠른 N사 E.G.O::끈적임	Swift N Corp. E.G.O::Sticking	Szybki E.G.O N Corp.::Lepkość	B02
+하늘 어르신	Heavenly Elder	Starszy Niebios	B02
+혼각온량흑수[混覺轀輬黑獸]	Muddled Heishou of the Corpse Palanquin [混覺轀輬黑獸]	Zmącony Heishou Lektyki Zwłok [混覺轀輬黑獸]	B02
+도도루	Dodoru	Dodoru	B02
+산타타	Santata	Santata	B02
+선물 주머니	Gift Sack	Worek z Prezentami	B02
+실장 노움	Manager Gnome	Gnom Kierownik	B02
+검열된 로보토미 2등급 직원	Censored Lobotomy Corp. L3 Agent	Ocenzurowany Agent 3. Poziomu Lobotomy Corp.	B02
+검열된 로보토미 3등급 직원	Censored Lobotomy Corp. L3 Agent	Ocenzurowany Agent 3. Poziomu Lobotomy Corp.	B02
+나태 죄종??	Peccatulum Pigritiae??	Peccatula Lenistwa??	B02
+우울 죄종??	Peccatulum Morositatis??	Peccatula Przygnębienia??	B02
+질투 죄종?	Peccatulum Invidiae?	Peccatula Zazdrości?	B02
+소지 제자 - 렌	The Pinky Apprentice - Ren	Uczeń z Małego Palca - Ren	B02
+약지 신체파 자동인형- 분홍욕망 침식	The Ring Corporist Automanikin - Roseate Desire Corrosion	Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania	B02
+약지 신체파 자동인형- 연구원	The Ring Corporist Automanikin - Researcher	Automanekin Korporyzmu Serdecznego Palca - Badacz	B02
+약지 신체파 자동인형- 전투원	The Ring Corporist Automanikin - Combatant	Automanekin Korporyzmu Serdecznego Palca - Bojownik	B02
+약지 제자 - 알비나	The Ring Apprentice - Albina	Uczennica z Serdecznego Palca - Albina	B02
+엄지 제자 - 루치오	The Thumb Apprentice - Lucio	Uczeń z Kciuka - Lucio	B02
+검지 제자 - 소라	The Index Apprentice - Sora	Uczeń ze Wskaziciela - Sora	B02
+소지 아비 - 시오미 요루	The Pinky Nursefather - Shiomi Yoru	Piastun z Małego Palca - Shiomi Yoru	B02
+검지 아비 - 뤼엔	The Index Nursefather - Rien	Piastun ze Wskaziciela - Rien	B02
+바퀴 황제	The Roach Emperor	Karaluchowy Cesarz	B02
+소지 아비 - ???	The Pinky Nursefather - ???	Piastun z Małego Palca - ???	B02
+약지 아비 - 칼리스토	The Ring Nursefather - Callisto	Piastun z Serdecznego Palca - Callisto	B02
+엄지 아비 - 발렌치나	The Thumb Nursefather - Valencina	Piastun z Kciuka - Valencina	B02
+중지 아비 - 마티아스	The Middle Nursefather - Matthias	Piastun ze Środkowego Palca - Matthias	B02
+중지 제자 - 키라	The Middle Apprentice - Kira	Uczeń ze Środkowego Palca - Kira	B02
+웨이	Wei	Wei	B02
+진 - 취수야객	True Night Drifter of the Drunken Palm	Prawdziwy Pijanica Nocny Wędrowiec	B02
+흑수 - 사 : 은격	Heishou Pack - Si : Veilstriker	Wataha Heishou - Si: Zasłonięty Cios	B02
+흑수 - 사 : 음격	Heishou Pack - Si : Shadestriker	Wataha Heishou - Si: Cienisty Cios	B02
+흑수 - 사 : 잠격	Heishou Pack - Si : Depthstriker	Wataha Heishou - Si: Głęboki Cios	B02
+심상 속 임경업	Imagined Im Gyeong-eop	Wyobrażony Im Gyeong-eop	B02
+원망하는 검계 살수	Hateful Blade Lineage Salsu	Pełen Nienawiści Salsu Rodu Ostrza	B02
+조용한 N사 2등급 직원	Reticent N Corp. Class 2 Staff	Małomówny Pracownik 2. Klasy N Corp.	B02
+차가운 N사 2등급 직원	Icy N Corp. Class 2 Staff	Lodowaty Pracownik 2. Klasy N Corp.	B02
+추노꾼 - 제압	Ch'unokkun - Incapacitate	Ch'unokkun - Obezwładnienie	B02
+추노꾼 - 포박	Ch'unokkun - Bind	Ch'unokkun - Pętanie	B02
+한 서린 검계 살수	Resentful Blade Lineage Salsu	Urażony Salsu Rodu Ostrza	B02
+꼬미와 베르길리우스?	Kkomi and Vergilius?	Kkomi i Vergilius?	B02
+나태를 머금은 장미	Sloth-drenched Rose	Róża Nasiąknięta Lenistwem	B02
+분노를 머금은 장미	Wrath-drenched Rose	Róża Nasiąknięta Gniewem	B02
+색욕을 머금은 장미	Lust-drenched Rose	Róża Nasiąknięta Rozpustą	B02
+오만을 머금은 장미	Pride-drenched Rose	Róża Nasiąknięta Pychą	B02
+우울을 머금은 장미	Gloom-drenched Rose	Róża Nasiąknięta Przygnębieniem	B02
+질투를 머금은 장미	Envy-drenched Rose	Róża Nasiąknięta Zazdrością	B02
+탐식을 머금은 장미	Gluttony-drenched Rose	Róża Nasiąknięta Obżarstwem	B02
+사샤	Sasha	Sasha	B02
+파비우스	Fabius	Fabius	B02
+날카로운 표정의 괴한	Sharp-looking Stranger	Nieznajomy o Ostrym Spojrzeniu	B02
+도시의 청소부 A	The City's Sweeper A	Sprzątacz Miasta A	B02
+도시의 청소부 B	The City's Sweeper B	Sprzątacz Miasta B	B02
+도시의 청소부 C	The City's Sweeper C	Sprzątacz Miasta C	B02
+도시의 청소부 D	The City's Sweeper D	Sprzątacz Miasta D	B02
+비열한 삼도끼 사무소 해결사	Deceitful Tri-axe Office Fixer	Podstępny Fikser Biura Trzech Toporów	B02
+어정쩡한 삼도끼 사무소 해결사	Awkward Tri-axe Office Fixer	Niezgrabny Fikser Biura Trzech Toporów	B02
+억척스러운 표정의 괴한	Tough-looking Stranger	Twardo Wyglądający Nieznajomy	B02
+작은 아우 베르너	Little Brother Werner	Młodszy Brat Werner	B02
+흑수 - 묘 : 암격	Heishou Pack - Mao: Umbrastriker	Wataha Heishou - Mao: Mroczny Cios	B02
+흑수 - 묘 : 쾌격	Heishou Pack - Mao: Featherstriker	Wataha Heishou - Mao: Lekki Cios	B02
+20구 유로지비 대장	District 20 Yurodiviye Captain	Kapitan Jurodiwych z Dystryktu 20	B02
+T사 2등급 징수직	T Corp. Class 2 Collection Staff	Poborca 2. Klasy T Corp.	B02
+T사 3등급 징수직 - 사살	T Corp. Class 3 Collector - Neutralize	Poborca 3. Klasy T Corp. - Neutralizacja	B02
+T사 3등급 징수직 - 제압	T Corp. Class 3 Collector - Suppress	Poborca 3. Klasy T Corp. - Tłumienie	B02
+과격한 유로지비 활동단원	Aggressive Yurodivy	Agresywny Jurodiwy	B02
+뇌	Brain	Mózg	B02
+재빠른 유로지비 활동단원	Quick-witted Yurodivy	Bystry Jurodiwy	B02
+펼쳐진 시간 살인마들	Unfolded Time Rippers	Rozłożone Rozpruwacze Czasu	B02
+루포	Rufo	Rufo	B02
+본능적인 약지 야수파 스튜던트	Instinctive Fauvist Student of the Ring	Instynktowny Student Fowizmu Serdecznego Palca	B02
+야성적인 약지 야수파 스튜던트	Feral Fauvist Student of the Ring	Dziki Student Fowizmu Serdecznego Palca	B02
+즉흥적인 약지 야수파 스튜던트	Spontaneous Fauvist Student of the Ring	Spontaniczny Student Fowizmu Serdecznego Palca	B02
+지령을 따르는 검지 수행자	Prescript-conforming Proselyte of the Index	Prozelita Wskaziciela Posłuszny Nakazom	B02
+지령을 좇는 검지 수행자	Prescript-chasing Proselyte of the Index	Prozelita Wskaziciela Goniący za Nakazami	B02
+충동적인 약지 야수파 스튜던트	Impulsive Fauvist Student of the Ring	Impulsywny Student Fowizmu Serdecznego Palca	B02
+살바도르	Salvador	Salvador	B02
+오스카	Oscar	Oscar	B02
+유나	Yuna	Yuna	B02
+파멜라	Pamela	Pamela	B02
+파멜리	Pameli	Pameli	B02
+필립	Philip	Philip	B02
+녹빛 여명 - 의문 - α	Dawn of Green - Doubt - α	Zielony Świt - Wątpliwość - α	B02
+녹빛 여명 - 의문 - β	Dawn of Green - Doubt - β	Zielony Świt - Wątpliwość - β	B02
+녹빛 여명 - 의문 - γ	Dawn of Green - Doubt - γ	Zielony Świt - Wątpliwość - γ	B02
+녹빛 여명 - 의문 - δ	Dawn of Green - Doubt - δ	Zielony Świt - Wątpliwość - δ	B02
+기민한 톱니 신도	Nimble Gear Worshipper	Zwinny Wyznawca Trybów	B02
+위협적인 톱니 신도	Threatening Gear Worshipper	Groźny Wyznawca Trybów	B02
+저돌적인 톱니 광신도	Aggressive Gear Fanatic	Agresywny Fanatyk Trybów	B02
+마음을 꿰뚫는 검	Heart-piercing Sword	Miecz Przeszywający Serce	B02
+마음을 부수는 검	Heart-breaking Sword	Miecz Łamiący Serce	B02
+마음을 찢는 검	Heart-tearing Sword	Miecz Rozdzierający Serce	B02
+뀽뀽이[오렌지맛]	BongBong [Orange]	BongBong [Pomarańczowy]	B02
+큥큥이[오렌지맛 착즙기]	BunBun [Juicy Squeezer - Orange]	BunBun [Wyciskarka Soku - Pomarańczowa]	B02
+거짓 봉이	False Bongy	Fałszywy Bongi	B02
+봉이 경호단	Bongyguard	Bongistraż	B02
+봉이 벌레	Bongybug	Bongirobal	B02
+봉이 요원	Bongy Security	Ochrona Bongi	B02
+뽕이황쩨	Da Boingy Empworoar	Wielki Bongiczny Cesarz	B02
+결연한 흑운회 조직원	Determined Kurokumo Henchman	Zdeterminowany Członek Klanu Kurokumo	B02
+긴장한 흑운회 조직원	Tense Kurokumo Henchman	Spięty Członek Klanu Kurokumo	B02
+나른한 흑운회 조직원	Tired Kurokumo Henchwoman	Zmęczona Członkini Klanu Kurokumo	B02
+능숙한 흑운회 조직원	Adept Kurokumo Henchwoman	Wprawna Członkini Klanu Kurokumo	B02
+분노 죄종?	Peccatulum Irae?	Peccatula Gniewu?	B02
+우울 죄종?	Peccatulum Morositatis?	Peccatula Przygnębienia?	B02
+바바 야가	Baba Yaga	Baba Jaga	B02
+발전기	Generator	Generator	B02
+K사 3등급 직원	K Corp. Class 3 Staff	Pracownik 3. Klasy K Corp.	B02
+K사 3등급 직원 - 강화	K Corp. Class 3 Empowered Staff	Wzmocniony Pracownik 3. Klasy K Corp.	B02
+kqe-1j-23	Kqe-1j-23	Kqe-1j-23	B02
+살	Flesh	Ciało	B02
+오른쪽 칼날	Right Blade	Prawe Ostrze	B02
+왼쪽 칼날	Left Blade	Lewe Ostrze	B02
+요정	Fairy	Wróżka	B02
+증기총	Steam Blaster	Miotacz Pary	B02
+차원	Dimension	Wymiar	B02
+표지판	Signpost	Drogowskaz	B02
+매화첨	Flower-burying Wedge	Klin Grzebiący Kwiaty	B02
+매화침	Flower-burying Pin	Szpila Grzebiąca Kwiaty	B02
+역린	Inverted Scale	Odwrócona Łuska	B02
+홍옥[紅玉]	Hongyu, the Crimson Jade	Hongyu, Karmazynowy Nefryt	B02
+격정의 춤	Danza de Pasión	Danza de Pasión	B02
+데팡시브	Défensive	Défensive	B02
+르미즈	Remise	Remise	B02
+물리네	Moulinet	Moulinet	B02
+살뤼!	Salut!	Salut!	B02
+원, 투	Un, Deux	Un, Deux	B02
+파냐타 파티	Pañata Party	Impreza z Piñatą	B02
+플레쉬	Flèche	Flèche	B02
+[CantDuel]\n[CantChangeTarget]\n[SupportAlly]	[CantDuel]\n[CantChangeTarget]\n[SupportAlly]	[CantDuel]\n[CantChangeTarget]\n[SupportAlly]	B02
+…손 잡아줘	... Hold my hand	…Weź mnie za rękę	B02
+‘마네킹들은 지저귀고…’	"Mannequins are singing..."	„Manekiny śpiewają…”	B02
+내던진다.	And cast it to the world.	I rzucić to w świat.	B02
+뫼르, 기믹은 잘 수행해야지.	Meur, you need to execute the gimmick right.	Meur, mechanikę trzeba wykonać porządnie.	B02
+배출하고.	Excrete.	Wydalić.	B02
+뱉어내고.	Vomit.	Zwymiotować.	B02
+이것은 백화점 설계도가 아니다.	This is not a department store blueprint.	To nie jest plan domu towarowego.	B02
+쾌도난마 [快刀亂麻]	Tanglecleaver [快刀亂麻]	Tnący Splątanie [快刀亂麻]	B02
+뿌…페…	Pw... ffeh...	Pff… fhe…	B02
+쾅! 쾅! 콰앙! 콰아아앙!!!	WHUMP! THUMP! KRA-KOOM! BOOM-CRACK!	ŁUP! TRZASK! KRA-BUM! BUM-TRACH!	B02
+쾅! 쾅! 콰와앙!	WHUMP! THUMP! KRA-KOOM!	ŁUP! TRZASK! KRA-BUM!	B02
+트리플 스티칭	Triple Stitching	Potrójny Ścieg	B02
+흐윽…	Nngh...	Nngh…	B02
+흑…	Hrgh...	Hrgh…	B02
+매시브 스플리팅	Massive Splitting	Potężne Rozszczepianie	B02
+브레인 태닝	Brain Tanning	Garbowanie Mózgu	B02
+삼봉 레인보우 오버로크	2-needle Bottom Coverstitch Rainbow Overlock	Tęczowy Overlock z Dwuigłowym Ściegiem Pokrywającym	B02
+쉬르필 아 라 셴	Surfile à la Chaîne	Surfile à la Chaîne	B02
+쿠페 당 르 비에	Coupez dans le Biais	Coupez dans le Biais	B02
+퍼니싱 버니싱 피니싱	Punishing Burnishing Finishing	Karzące Polerujące Wykończenie	B02
+Shift + Delete	Shift + Delete	Shift + Delete	B02
+데가제(Dégagé)	Dégagé	Dégagé	B02
+라 드망드(la demande)	La Demande	La Demande	B02
+라 메타포르 파테르넬(la métaphore paternelle)	La Métaphore Paternelle	La Métaphore Paternelle	B02
+라 주이상스(la jouissance)	La Jouissance	La Jouissance	B02
+라 카스트라시옹(la castration)	La Castration	La Castration	B02
+라 퓔시옹(la pulsion)	La Pulsion	La Pulsion	B02
+르 농뒤페르(le Nom-du-Père)	Le Nom-du-Père	Le Nom-du-Père	B02
+르 망카에트르(le manque-à-être)	Le Manque-à-être	Le Manque-à-être	B02
+르 트레튀네르(le trait unaire)	Le Trait Unaire	Le Trait Unaire	B02
+르 푸앵 드 카피통(le point de capiton)	Le Point de Capiton	Le Point de Capiton	B02
+주 마브젝트(je m'abjecte)	Je m'abjecte	Je m'abjecte	B02
+주 멕스퓔스(je m'expulse)	Je m'expulse	Je m'expulse	B02
+주 므 크라슈(je me crache)	Je me crache	Je me crache	B02
+꾸드르와	Coup Droit	Coup Droit	B02
+살뤼	Salut	Salut	B02
+알레	Allez	Allez	B02
+팡트	Fente	Fente	B02
+검은살	Blak Arwe	Czarna Strzała	B02
+붉은살	Red Arwe	Czerwona Strzała	B02
+살	Arwe	Strzała	B02
+경혈식 쐐기	Hardblood Wedge	Klin z Twardej Krwi	B02
+돈키호테류 경혈 14식 망토	Don Quixote Hardblood Arts 14: Mantle	Sztuka Twardej Krwi Don Quixote nr 14: Płaszcz	B02
+돈키호테류 경혈 2식 - 경혈	Don Quixote Hardblood Arts 2 - Hardblood	Sztuka Twardej Krwi Don Quixote nr 2 - Twarda Krew	B02
+돈키호테류 경혈 2식 - 말뚝	Don Quixote Hardblood Arts 2 - Stake	Sztuka Twardej Krwi Don Quixote nr 2 - Pal	B02
+돈키호테류 경혈 4식 - 도려내기	Don Quixote Hardblood Arts 4 - Sundering	Sztuka Twardej Krwi Don Quixote nr 4 - Rozpłatanie	B02
+돈키호테류 경혈 오의 - 구	Ascendant Don Quixote Hardblood Arts - The Sphere	Wyższa Sztuka Twardej Krwi Don Quixote - Kula	B02
+돈키호테류 경혈 오의 - 라 샹그레	Ascendant Don Quixote Hardblood Arts - La Sangre	Wyższa Sztuka Twardej Krwi Don Quixote - La Sangre	B02
+돈키호테류 경혈11식 - 후벼파기	Don Quixote Hardblood Arts 11 - Impaling	Sztuka Twardej Krwi Don Quixote nr 11 - Przebicie	B02
+라 어벤투라 아 테르미나도	La Aventura Ha Terminado	La Aventura Ha Terminado	B02
+블러디 메리 고 라운드	Bloody-Merry-Go-Round	Krwawa Karuzela	B02
+키기기긱	Knhhh	Kchhh	B02
+키기기이긱	Keeehhhhnnhhh	Kiiihhhhnnhhh	B02
+키긱	Knnh	Knnh	B02
+키이	Kihh	Kihh	B02
+키이 이익	Knnhgh nhhnnh	Knnhgh nhhnnh	B02
+키이이익	Hnnnhhhhhh	Hnnnhhhhhh	B02
+키이익	Knngghh	Knngghh	B02
+키익	Ksssh	Ksssh	B02
+흑수 묘 연계 - 난격	Heishou - Mao Linkstrike - Bladestorm	Heishou - Połączony Cios Mao - Burza Ostrzy	B02
+선인이시여...!	O Xianren...!	O, Xianrenie…!	B02
+전흑선환 - 사[巳]	Completed Heixian Bolus - Si [巳]	Ukończona Pigułka Heixian - Si [巳]	B02
+전흑선환 - 유[酉]	Completed Heixian Bolus - You [酉]	Ukończona Pigułka Heixian - You [酉]	B02
+전흑선환 - 유[酉] - 수비	Completed Heixian Bolus - You [酉] - Defense	Ukończona Pigułka Heixian - You [酉] - Obrona	B02
+전흑선환 - 인[寅]	Completed Heixian Bolus - Yin [寅]	Ukończona Pigułka Heixian - Yin [寅]	B02
+전흑선환 - 혼[混]	Completed Heixian Bolus - Hun [混]	Ukończona Pigułka Heixian - Hun [混]	B02
+전흑선환- 미[未]	Completed Heixian Bolus - Wei [未]	Ukończona Pigułka Heixian - Wei [未]	B02
+라 어벤투라 아 테르미나도...	La Aventura Ha Terminado...	La Aventura Ha Terminado...	B02
+세치오나투라 디 체르보	Sezionatura di Cervo	Sezionatura di Cervo	B02
+카치아토레	Il Cacciatore	Il Cacciatore	B02
+콜피 소타니	Colpi Sottani	Colpi Sottani	B02
+팔레르모 스파다	La Spada di Palermo	La Spada di Palermo	B02
+절명[絶命]	Deathedge [絶命]	Ostrze Śmierci [絶命]	B02
+Furioso [Crescendo]	Furioso [Crescendo]	Furioso [Crescendo]	B02
+Furioso [Lacrimosa-Crescendo]	Furioso [Lacrimosa-Crescendo]	Furioso [Lacrimosa-Crescendo]	B02
+Furioso-Replica	Furioso-Replica	Furioso-Replica	B02
+세치오나투라 디 엘레판테	Sezionatura di Elefante	Sezionatura di Elefante	B02
+세치오나투라 디 코닐리오	Sezionatura di Coniglio	Sezionatura di Coniglio	B02
+코포 디 푼토	Colpo di Punta	Colpo di Punta	B02
+콜피 디 탈리오	Colpi di Taglio	Colpi di Taglio	B02
+취(取)	Drunklaim (取)	Pijany Chwyt (取)	B02
+경혈식 혈액 역류	Hardblood Reflux	Cofnięcie Krwi z Twardej Krwi	B02
+경혈식 혈액 이전	Hardblood Transfusion	Transfuzja z Twardej Krwi	B02
+야수파 - 원초적 전개	Le Fauvisme - Déchaînement Primal	Le Fauvisme - Déchaînement Primal	B02
+꼬!	Cluck!	Ko!	B02
+꾸꼬!	Cluckcoo!	Kokoo!	B02
+꾸꾹!	Khhcluck!	Kchko!	B02
+끄!	Kgh!	Kgh!	B02
+끄그극	Keghgh	Kghgh	B02
+끄극	Khgh	Khgh	B02
+끄긱	Screecoo!	Kwiko!	B02
+끅	Khk	Khk	B02
+뽀꼭!	Bawkcoo!	Kokoko!	B02
+뽕꼬뽀꽁!	Bawkkawkcluckcoo!	Kokokokoko!	B02
+뿌꼭꼬!	Bawkkawkcoo!	Kokokoo!	B02
+꼬고고곡	Bawkbawbawbawk	Kokokokok	B02
+꼬고곡	Babawbawk	Kokokok	B02
+꼬고꼭	Bawkbabawk	Kokokook	B02
+꼬오곡	Baaawkbawk	Koookok	B02
+끄그그그극	Khghghghgk	Khghghghgk	B02
+끄그극!	Keghgh!	Kghgh!	B02
+끄그극...	Keghgh…	Kghgh…	B02
+끄극!	Krgh!	Krgh!	B02
+끄극...	Krgh…	Krgh…	B02
+끄꾸우곡	Khgaawahk	Khgaaok	B02
+끄끄끅!	Khghgh!	Khghgh!	B02
+끄끄옥!	Kawkbaawk!	Kokooo!	B02
+끅!	Khk!	Khk!	B02
+꼬옥곡	Cluckkegh	Kokghh	B02
+꾸엉	Croohoo	Kuuhuu	B02
+끄그극…	Keghgh...	Kghgh…	B02
+마하수리	Mahāsrī	Mahāsrī	B02
+만트라	Mantra	Mantra	B02
+모제 사바하	Bodhi Svāhā	Bodhi Svāhā	B02
+반야바라밀	Prajñāpāramitā	Prajñāpāramitā	B02
+참선	Dhyāna	Dhyāna	B02
+파냐타 파티~!	Pañata Party~!	Impreza z Piñatą~!	B02
+엑셀렌떼!	¡Excelente!	¡Excelente!	B02
+겁화	Kalpāgni	Kalpāgni	B02
+무상	Anitya	Anitya	B02
+<color=#fde55d>“반드시 맞추고, 반드시 뚫겠습니다.”</color>	<color=#fde55d>"This throw will strike and pierce through without fail."</color>	<color=#fde55d>„Ten rzut trafi i przebije bez pudła.”</color>	B02
+<color=#fde55d>“저항할 생각조차 마시죠”</color>	<color=#fde55d>"Do not even think about resisting."</color>	<color=#fde55d>„Nawet nie myśl o oporze.”</color>	B02
+‘걱정 마세요. 저도 요령껏 살아남을 구멍 정도는 만들어뒀으니까.’	'Don't worry. I've thought of a way that might get me out of this alive.'	‘Spokojnie. Wymyśliłem sposób, który może pozwoli mi wyjść z tego żywym.’	B02
+특별 수제작, 골든 리트리버 전용 도끼.	Special Handmade Golden Retriever-Exclusive Axe.	Specjalny Ręcznie Robiony Topór Wyłącznie dla Golden Retrievera.	B02
+적참	Crimson Cleave	Szkarłatne Rozpłatanie	B02
+취수낭랑	Plastered Sleep, Unrestrained Ripples	Pijany Sen, Nieokiełznane Fale	B02
+내 손 잡아	Grab My Hand	Złap Mnie za Rękę	B02
+내가 끝내줄게…	I'll End It for You...	Skończę to za Ciebie…	B02
+라 노제(la nausée)	La Nausée	La Nausée	B02
+르 트루 루주(le Trou rouge)	Le Trou Rouge	Le Trou Rouge	B02
+붉은못 세례	Baptism of Crimson Nails	Chrzest Szkarłatnych Gwoździ	B02
+아프지마	Don't Get Hurty	Nie Rób Sobie Kuku	B02
+저리가	Go Away	Odejdź	B02
+힘내	Perk Up	Głowa do Góry	B02
+가척아원	Aiding Strike	Wspierający Cios	B02
+복검중충	Dualblade Substitution Thrust	Pchnięcie Zastępcze Podwójnym Ostrzem	B02
+빈틈찌르기	Weakness Thrust	Pchnięcie w Słaby Punkt	B02
+되받아치죠.	Counterattack.	Kontratak.	B02
+원호하겠습니다.	Defensive Assist.	Wsparcie Obronne.	B02
+이연삭	Double Chaincleave	Podwójne Łańcuchowe Cięcie	B02
+작살 심기 - 거기입니까.	Harpoon Impalement - There It Is.	Wbicie Harpuna - Tam Jest.	B02
+작살 투척	Harpoon Throw	Rzut Harpunem	B02
+작살 회수	Harpoon Recall	Przyciągnięcie Harpuna	B02
+‘나를 지우며, 너를 지운다.’	'Erasing Me, Erasing You.'	‘Wymazując Siebie, Wymazuję Ciebie.’	B02
+‘붉은 숨을 깊게 들이마신다.’	'Inhale Deep the Red Breath.'	‘Wciągnij Głęboko Czerwony Oddech.’	B02
+공간참 - 섬봉광검[空間斬 - 閃蜂光劍]	Rend Space - Apic Flashburst Blade [空間斬 - 閃蜂光劍]	Rozcięcie Przestrzeni - Pszczele Ostrze Rozbłysku [空間斬 - 閃蜂光劍]	B02
+궁그닐	Gungnir	Gungnir	B02
+나미르 공방 - 중량 다섯배!	Namir Workshop - Five Times the Weight!	Warsztat Namir - Pięciokrotny Ciężar!	B02
+내출혈	Internal Bleeding	Krwotok Wewnętrzny	B02
+네스터 공방 - 하나! 둘! 확산!	Nester Workshop - One! Two! Diffuse!	Warsztat Nester - Raz! Dwa! Rozproszenie!	B02
+막고 지켜낼게요	I'll Block Them and Keep You Safe!	Zablokuję Ich i Cię Ochronię!	B02
+망혈참	Blinding Bloodcleaver	Oślepiający Tasak Krwi	B02
+보라색 숨: 성마른. 지끈거림. 조여오는 것 - 억압	Purple Breath: Impatience. Aching. Tightening - Oppress	Fioletowy Oddech: Niecierpliwość. Ból. Ucisk - Przytłoczenie	B02
+붉은 숨: 박동. 피. 경화. 분노. 충동 - 내달리는 몸	Red Breath: Pulse. Blood. Hardening. Anger. Urge - Push the Body's Limit	Czerwony Oddech: Puls. Krew. Twardnienie. Gniew. Popęd - Do Granic Ciała	B02
+붉은 숨: 육체. 피. 가속. 경화 - 신체 강화	Red Breath: Body. Blood. Acceleration. Hardening - Strengthen the Body	Czerwony Oddech: Ciało. Krew. Przyspieszenie. Twardnienie - Wzmocnienie Ciała	B02
+붉은 숨: 절삭	Red Breath: Incision	Czerwony Oddech: Nacięcie	B02
+붉은 숨: 피. 근육. 수축 - 보호	Red Breath: Blood. Muscle. Contraction - Protect	Czerwony Oddech: Krew. Mięśnie. Skurcz - Ochrona	B02
+속사	Rapid Fire	Szybki Ogień	B02
+스크류 아틀리에 - 스크류! 드릴!	Screw Atelier - Screw! Drill!	Atelier Screw - Śruba! Wiertło!	B02
+알라스 공방 - 가속 펀치!	Allas Workshop - Acceleration Punch!	Warsztat Allas - Przyspieszony Cios!	B02
+연기 거두기	Abate the Smoke	Rozwianie Dymu	B02
+유리아 공방 - 총공 모드, 마크 17!	YuRia Atelier - All-out Attack Mode, Mk. 17!	Atelier YuRia - Tryb Ataku Totalnego, Mk. 17!	B02
+죽은 혈귀를 위한 장례	Funeral for a Dead Bloodfiend	Pogrzeb Martwego Krwiożercy	B02
+참호전 특화 교전창술	Trench-specialized Spear Combat	Walka Włócznią Wyspecjalizowana w Wojnie Okopowej	B02
+천살 [天殺]	Slay the Heavens - Tiansha [天殺]	Zabicie Niebios - Tiansha [天殺]	B02
+피에 잠겨 익사하도록	Drown in Blood	Utoń we Krwi	B02
+하얀 숨: 안개. 새벽. 숨겨짐 - 정신 보호	White Breath: Fog. Dawn. Concealment - Safeguard the Mind	Biały Oddech: Mgła. Świt. Ukrycie - Ochrona Umysłu	B02
+홍염살의 감응도를 올릴게요	I'm Going to Raise A.B.S's Attunement Level.	Podniosę Dostrojenie Gwiazdy Płomiennego Kwiatu.	B02
+황봉침[黄蜂針]	Yellow Apic Stinger [黄蜂針]	Żółte Pszczele Żądło [黄蜂針]	B02
+원호해줄게! 뒤로 빠져있어!	I'll Cover You! Get Behind Me!	Osłonię Cię! Schowaj się za Mną!	B02
+배 가르기!	Disemboweling!	Patroszenie!	B02
+그 기술을 사용하는 수 밖에!	Looks Like I'll Have to Use This Power!	Wygląda na to, że Muszę Użyć Tej Mocy!	B02
+아르카나 비트	Arcana Beats	Arcana Beats	B02
+아르카나 슬레이브	ARCANA SLAVE	ARCANA SLAVE	B02
+수회유환	Adept Evasion - Redirected Counter	Mistrzowskie Uniki - Przekierowana Kontra	B02
+적격 2형 - 파(破)	Crimson Strike Second Form - Rupture (破)	Szkarłatny Cios, Druga Forma - Rozerwanie (破)	B02
+적격 3형 - 강(强)	Crimson Strike Third Form - Might (强)	Szkarłatny Cios, Trzecia Forma - Moc (强)	B02
+적격 4형 - 속(束)	Crimson Strike Fourth Form - Binding (束)	Szkarłatny Cios, Czwarta Forma - Spętanie (束)	B02
+적격 5형 - 진(進)	Crimson Strike Fifth Form - March (進)	Szkarłatny Cios, Piąta Forma - Marsz (進)	B02
+적봉 제2형 - 파(破)	Crimson Phoenix Second Form - Rupture (破)	Szkarłatny Feniks, Druga Forma - Rozerwanie (破)	B02
+적봉 제3형 - 염(炎)	Crimson Phoenix Third Form - Blaze (炎)	Szkarłatny Feniks, Trzecia Forma - Płomień (炎)	B02
+적봉 제4형 - 기(氣)	Crimson Phoenix Fourth Form - Qi (氣)	Szkarłatny Feniks, Czwarta Forma - Qi (氣)	B02
+적봉 제5형 - 익(翼)	Crimson Phoenix Fifth Form - Wings (翼)	Szkarłatny Feniks, Piąta Forma - Skrzydła (翼)	B02
+적춘 제2형 - 열(熱)	Crimson Spring Second Form - Passion (熱)	Szkarłatna Wiosna, Druga Forma - Żar (熱)	B02
+적춘 제3형 - 참(斬)	Crimson Spring Third Form - Decapitation (斬)	Szkarłatna Wiosna, Trzecia Forma - Ścięcie (斬)	B02
+적춘 제4형 - 순(巡)	Crimson Spring Fourth Form - Flow (巡)	Szkarłatna Wiosna, Czwarta Forma - Przepływ (巡)	B02
+적춘 제5형 - 花(화)	Crimson Spring Fifth Form - 花 (Blossom)	Szkarłatna Wiosna, Piąta Forma - 花 (Rozkwit)	B02
+바바야가	Baba Yaga	Baba Jaga	B02
+<style="highlight">[SuperCoin]</style>	<style="highlight">[SuperCoin]</style>	<style="highlight">[SuperCoin]</style>	B02
+AEDD	AEDD	AEDD	B02
+켈시	Kal'tsit	Kal'tsit	B02
+웰치어스	Wellcheers	Wellcheers	B02
+그슨대	Geseundae	Geseundae	B02
+링	Ling	Ling	B02
+응룡	Yinglong	Yinglong	B02
+Kqe-1j-23	Kqe-1j-23	Kqe-1j-23	B02
+산돌프	Sandolph	Sandolph	B02
+스카디	Skadi	Skadi	B02
+마탄의 사수	Der Freischütz	Der Freischütz	B02
+무에나	Młynar	Młynar	B02
+[SuperCoin]<style="highlight"></style>	[SuperCoin]<style="highlight"></style>	[SuperCoin]<style="highlight"></style>	B02
+맥시마이즈드 리버스드 아르카나 슬레이브 -  이레이징 오브 헤이트리드	Maximized Reversed Arcana Slave - Erasure of Hatred	Zmaksymalizowany Odwrócony Arcana Slave - Wymazanie Nienawiści	B02
+이건 내 거야!	This one's mine!	To moje!	B02
+꾸...와	Cou...oit	Cou…oit	B02
+마르...	Marc...	Marc…	B02
+"으르렁.."	"Grrr..."	„Grrr…”	B02
+"크르렁.."	"Krrr..."	„Krrr…”	B02
+경혈식 가르기	Hardblood Chop	Rąbnięcie z Twardej Krwi	B02
+경혈식 강화 가르기	Hardblood Powerchop	Wzmocnione Rąbnięcie z Twardej Krwi	B02
+경혈식 강화 베어내기	Hardblood Powercleave	Wzmocnione Cięcie z Twardej Krwi	B02
+경혈식 베어내기	Hardblood Cleave	Cięcie z Twardej Krwi	B02
+경혈식 찌르기	Hardblood Stab	Dźgnięcie z Twardej Krwi	B02
+경혈식 강화 타격	Hardblood Strike	Uderzenie z Twardej Krwi	B02
+경혈식 강화 펼치기	Hardblood Power Unfurling	Wzmocnione Rozpostarcie z Twardej Krwi	B02
+경혈식 깎아내기	Hardblood Carve	Struganie z Twardej Krwi	B02
+경혈식 내려베기	Hardblood Downward Cut	Cięcie w Dół z Twardej Krwi	B02
+경혈식 내려치기	Hardblood Slam	Grzmotnięcie z Twardej Krwi	B02
+경혈식 마구 찌르기	Hardblood Wild Jag	Dzikie Dźganie z Twardej Krwi	B02
+경혈식 후려치기	Hardblood Thrash	Smagnięcie z Twardej Krwi	B02
+경혈식 휘두르기	Hardblood Lash	Wymach z Twardej Krwi	B02
+취	Drunklaim	Pijany Chwyt	B02
+헤움헤움~	Hoom Hoom~	Hum hum~	B02
+경혈식 강화 베기	Hardblood Slice	Wzmocnione Ciachnięcie z Twardej Krwi	B02
+경혈식 강화 작살	Hardblood Harpoon	Wzmocniony Harpun z Twardej Krwi	B02
+경혈식 강화 찌르기	Hardblood Jag	Wzmocnione Pchnięcie z Twardej Krwi	B02
+경혈식 무기 강화	Hardblood Weapon	Broń z Twardej Krwi	B02
+발도 자세	Battō Shisei	Battō Shisei	B02
+아메기리	Amegiri	Amegiri	B02
+쿠로쿠모기리	Kurokumogiri	Kurokumogiri	B02
+쿠모기리	Kumogiri	Kumogiri	B02
+고고곡	Gwoghkwogh	Gwokhkwokh	B02
+고곡	Bwoghkh	Bwokhkh	B02
+꼬고곡!	Babawbawk!	Kokokok!	B02
+꼬곡	Khgwok	Khgwok	B02
+꼬오옥!	Cluuuck!	Kooooo!	B02
+꼭	Coo	Ko	B02
+꼭꼭!	Cluckcluck!	Koko!	B02
+꾸오옥	Kwaagh	Kwaagh	B02
+꾸옥	Kwogh	Kwogh	B02
+꾸아악!	Gwaaah!	Gwaaah!	B02
+꾸악	Gwah	Gwah	B02
+꾸오!	GUOH!	GUOH!	B02
+오베르튜레	Ouvertüre	Ouvertüre	B02
+레퀴엠	Requiem	Requiem	B02
+으드득…	Gnnnngh...	Gnnnngh…	B02
+사쿠라센[桜閃]	Sakura-sen [桜閃]	Sakura-sen [桜閃]	B02
+츠루기리[鶴斬り]	Tsuru-giri [鶴斬り]	Tsuru-giri [鶴斬り]	B02
+코오쟌[光斬]	Kōzan [光斬]	Kōzan [光斬]	B02
+르투슈(Retouche)	Retouche	Retouche	B02
+꽁트르 아따끄	Contre Attaque	Contre Attaque	B02
+라 가르드(la garde)	La Garde	La Garde	B02
+라 보라시테(la voracité)	La Voracité	La Voracité	B02
+라 퓌트(la fuite)	La Fuite	La Fuite	B02
+라페티(l'appétit)	L'Appétit	L'Appétit	B02
+르 바템 루주(le baptême rouge)	Le Baptême rouge	Le Baptême rouge	B02
+르 트레튀네르(le trait unaire)	Le Trait unaire	Le Trait unaire	B02
+앙가즈망	Engagement	Engagement	B02
+주 부제드(je vous aide)	Je vous aide	Je vous aide	B02
+르트레트	Retraite	Retraite	B02
+마르쉬	Marche	Marche	B02
+발레스트라 팡트	Balestra Fente	Balestra Fente	B02
+퍼니시옹	Punition	Punition	B02
+메르체	Mercé	Mercé	B02
+스틸레토 도피오	Stiletto Doppio	Stiletto Doppio	B02
+미장쁠라쓰.	Mizanplas.	Mizanplas.	B02
+엉님! 엉님!	Bwo! Bwo!	Bwacie! Bwacie!	B02

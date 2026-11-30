@@ -337,7 +337,7 @@
       "origin": "ai"
     },
     "dataList[key=D3181].texts[#0].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik 3. Piętra",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[key=D3181].texts[#1].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik 3. Piętra",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[key=D3182].texts[#0].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik 3. Piętra",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1279,7 +1279,7 @@
       "origin": "ai"
     },
     "dataList[key=D32051].texts[#0].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -1291,7 +1291,7 @@
       "origin": "ai"
     },
     "dataList[key=D32051].texts[#10].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -1399,7 +1399,7 @@
       "origin": "ai"
     },
     "dataList[key=D32051].texts[#1].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -1435,7 +1435,7 @@
       "origin": "ai"
     },
     "dataList[key=D32051].texts[#22].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -1447,7 +1447,7 @@
       "origin": "ai"
     },
     "dataList[key=D32051].texts[#23].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -1471,7 +1471,7 @@
       "origin": "ai"
     },
     "dataList[key=D32051].texts[#2].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -1507,7 +1507,7 @@
       "origin": "ai"
     },
     "dataList[key=D32051].texts[#5].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2239,7 +2239,7 @@
       "origin": "ai"
     },
     "dataList[key=D3205].texts[#0].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2263,7 +2263,7 @@
       "origin": "ai"
     },
     "dataList[key=D3205].texts[#2].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2287,7 +2287,7 @@
       "origin": "ai"
     },
     "dataList[key=D3206].texts[#0].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2299,7 +2299,7 @@
       "origin": "ai"
     },
     "dataList[key=D3206].texts[#10].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2311,7 +2311,7 @@
       "origin": "ai"
     },
     "dataList[key=D3206].texts[#11].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2323,7 +2323,7 @@
       "origin": "ai"
     },
     "dataList[key=D3206].texts[#1].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2347,7 +2347,7 @@
       "origin": "ai"
     },
     "dataList[key=D3206].texts[#3].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2359,7 +2359,7 @@
       "origin": "ai"
     },
     "dataList[key=D3206].texts[#4].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2383,7 +2383,7 @@
       "origin": "ai"
     },
     "dataList[key=D3206].texts[#6].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2395,7 +2395,7 @@
       "origin": "ai"
     },
     "dataList[key=D3206].texts[#7].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2407,7 +2407,7 @@
       "origin": "ai"
     },
     "dataList[key=D3206].texts[#8].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2479,7 +2479,7 @@
       "origin": "ai"
     },
     "dataList[key=D3212].texts[#0].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2497,7 +2497,7 @@
       "origin": "ai"
     },
     "dataList[key=D3212].texts[#1].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2521,7 +2521,7 @@
       "origin": "ai"
     },
     "dataList[key=D3212].texts[#3].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2533,7 +2533,7 @@
       "origin": "ai"
     },
     "dataList[key=D3212].texts[#4].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2545,7 +2545,7 @@
       "origin": "ai"
     },
     "dataList[key=D3212].texts[#5].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2659,7 +2659,7 @@
       "origin": "ai"
     },
     "dataList[key=D3217].texts[#0].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2671,7 +2671,7 @@
       "origin": "ai"
     },
     "dataList[key=D3217].texts[#1].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2689,7 +2689,7 @@
       "origin": "ai"
     },
     "dataList[key=D3218].texts[#10].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2773,7 +2773,7 @@
       "origin": "ai"
     },
     "dataList[key=D3218].texts[#2].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2809,7 +2809,7 @@
       "origin": "ai"
     },
     "dataList[key=D3218].texts[#5].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2821,7 +2821,7 @@
       "origin": "ai"
     },
     "dataList[key=D3218].texts[#6].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2845,7 +2845,7 @@
       "origin": "ai"
     },
     "dataList[key=D3218].texts[#8].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2857,7 +2857,7 @@
       "origin": "ai"
     },
     "dataList[key=D3218].texts[#9].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2869,7 +2869,7 @@
       "origin": "ai"
     },
     "dataList[key=D3220].texts[#0].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik 3. Piętra",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -2881,7 +2881,7 @@
       "origin": "ai"
     },
     "dataList[key=D3220].texts[#1].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik 3. Piętra",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -4783,7 +4783,7 @@
       "origin": "ai"
     },
     "dataList[key=D3922].texts[#0].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik 3. Piętra",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -4795,7 +4795,7 @@
       "origin": "ai"
     },
     "dataList[key=D3922].texts[#1].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik 3. Piętra",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -5053,7 +5053,7 @@
       "origin": "ai"
     },
     "dataList[key=D41420].texts[#0].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"

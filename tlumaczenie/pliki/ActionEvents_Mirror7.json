@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=971089].desc": {
-      "pl": "„Eunbong's Bar & Fryers!”\n„Wybierz 555-0102-0386-2664! To 555-0102-Zero-EUN-BONG!”\n\nRuszyliśmy za dziwaczną, wciągającą melodią reklamową i znaleźliśmy się przed jakby znajomą maszyną.\n\n„Hej, to maszyna z chwytakiem. A w środku... Hę, to są...”\n<... Czemu tu są maskotki Bongy?>\n„Czy ten człowiek nie mówił, że ta, którą nam dał, jest bezcennym, jedynym w swoim rodzaju skarbem? Że nie ma nic podobnego?”\n„... Takie przyrzeczenia mają bardzo małą wagę w Dungeonie Zwierciadlanym.”\n„Mm. Może to jeszcze niezidentyfikowana osobliwość tego doświadczenia.”\n„Stójcie, patrzcie na tamtą maskotkę—przez szwy przeświciło mi się złoto! W tych rzeczach na pewno są pieniądze!\n\nW maszynie z chwytakiem widać maskotki Bongy o różnych wzorach.\nKtórą celować?",
+      "pl": "„Eunbong's Bar & Fryers!”\n„Wybierz 555-0102-0386-2664! To 555-0102-Zero-EUN-BONG!”\n\nRuszyliśmy za dziwaczną, wciągającą melodią reklamową i znaleźliśmy się przed jakby znajomą maszyną.\n\n„Hej, to maszyna z chwytakiem. A w środku... Hę, to są...”\n<... Czemu tu są maskotki Bongi?>\n„Czy ten człowiek nie mówił, że ta, którą nam dał, jest bezcennym, jedynym w swoim rodzaju skarbem? Że nie ma nic podobnego?”\n„... Takie przyrzeczenia mają bardzo małą wagę w Dungeonie Zwierciadlanym.”\n„Mm. Może to jeszcze niezidentyfikowana osobliwość tego doświadczenia.”\n„Stójcie, patrzcie na tamtą maskotkę—przez szwy przeświciło mi się złoto! W tych rzeczach na pewno są pieniądze!\n\nW maszynie z chwytakiem widać maskotki Bongi o różnych wzorach.\nKtórą celować?",
       "kr_sha256": "e5a51b4b9fd4f6754c90f553258dace80383e51086263bd6224c422c306de9f9",
       "en_sha256": "154d7c1f28551102d84addf0112e666e641dd2a4902efecec57936ee16326b64",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=971089].options[#0].message": {
-      "pl": "Pobieramy małą maskotkę Bongy.",
+      "pl": "Pobieramy małą maskotkę Bongi.",
       "kr_sha256": "f46095ec9ecc1b80b178bc8da9a674473d325d3caaba1c0bebacd44a626576c1",
       "en_sha256": "10d1c76776fecb3667ffc6ff3e1b8c1463b2d5dd52c182c008c222a376823999",
       "origin": "ai"
@@ -325,13 +325,13 @@
       "origin": "ai"
     },
     "dataList[id=971089].options[#0].result[#0]": {
-      "pl": "Mała maskotka Bongy powinna być łatwym łupem.\n\nOstrożnie prowadzę chwytak nad maskotkami i chwytam małą maskotkę z najwyższą pieczołowitością... i jakoś zdołała dotrzeć do zsypu, nie spadając po drodze. Głęboki, metaliczny <i>bęc</i> rozbrzmiewa z wyjścia.\n\n„Brzmi ciężko. Ciekawe, czy coś drogocennego jest w środku?”\n„No jasne! Nie widziałeś złotego odblasku? Daj to, Dante!”\n„Co ty wyprawiasz—”\n„Wetnę jej brzuch!”\n„Mały Pan Bongy!!!!!!”\n\nJeden z Grzeszników rozcina brzuch maskotki Bongy, i monety zaczynają się wysypywać.\nDopóki liczyliśmy monety, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
+      "pl": "Mała maskotka Bongi powinna być łatwym łupem.\n\nOstrożnie prowadzę chwytak nad maskotkami i chwytam małą maskotkę z najwyższą pieczołowitością... i jakoś zdołała dotrzeć do zsypu, nie spadając po drodze. Głęboki, metaliczny <i>bęc</i> rozbrzmiewa z wyjścia.\n\n„Brzmi ciężko. Ciekawe, czy coś drogocennego jest w środku?”\n„No jasne! Nie widziałeś złotego odblasku? Daj to, Dante!”\n„Co ty wyprawiasz—”\n„Wetnę jej brzuch!”\n„Mały Pan Bongi!!!!!!”\n\nJeden z Grzeszników rozcina brzuch maskotki Bongi, i monety zaczynają się wysypywać.\nDopóki liczyliśmy monety, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
       "kr_sha256": "254c9ce8aba23a85904365f441cd634b65978233207ea613afb6c68b8897cd96",
       "en_sha256": "bab539bf9e0319eb69e1c11fae3977f58f9e79b485448d808cd839a2f308f180",
       "origin": "ai"
     },
     "dataList[id=971089].options[#1].message": {
-      "pl": "Pobieramy średniej wielkości maskotkę Bongy.",
+      "pl": "Pobieramy średniej wielkości maskotkę Bongi.",
       "kr_sha256": "6193fb918022571f15276c2df0ce63007aaea5286970cb093d3ca17049a0de06",
       "en_sha256": "15c053d0bdfb4f3525edcffa38035ad5b7288c21729de4525f2508dc7ee25e1f",
       "origin": "ai"
@@ -343,19 +343,19 @@
       "origin": "ai"
     },
     "dataList[id=971089].options[#1].result[#0]": {
-      "pl": "Dostrzegamy średniej wielkości maskotkę Bongy w dobrym miejscu do wybrania i postanawiamy spróbować szczęścia.\n\nOstrożnie prowadzę chwytak nad maskotkami i chwytam średnią maskotkę z najwyższą pieczołowitością... i jakoś zdołała dotrzeć do zsypu, nie spadając po drodze. Głęboki, metaliczny <i>bęc</i> rozbrzmiewa z wyjścia. <i>Podwójnie.</i>\n\n„Oho... Obok wybranej Bongy tkwi Bongy mniejszych gabarytów; rzeczywiście, przysłowie „dwie pieczenie na jednym ogniu” byłoby tu najstosowniejsze. Nie dość, że oba ptaki dały nam strawę, jeszcze i bogactwo.”\n<Coś tam brzęczy. Może monety?>\n„Myślisz? Daj to, Dante!”\n„Co ty wyprawiasz—”\n„Wetnę ich brzuchy!”\n„Mały Pan Bongy! I Najmniejszy Pan Bongy!!!!!”\n\nJeden z Grzeszników rozcina brzuchy obu maskotek Bongy, i monety zaczynają się wysypywać.\nDopóki liczyliśmy monety, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
+      "pl": "Dostrzegamy średniej wielkości maskotkę Bongi w dobrym miejscu do wybrania i postanawiamy spróbować szczęścia.\n\nOstrożnie prowadzę chwytak nad maskotkami i chwytam średnią maskotkę z najwyższą pieczołowitością... i jakoś zdołała dotrzeć do zsypu, nie spadając po drodze. Głęboki, metaliczny <i>bęc</i> rozbrzmiewa z wyjścia. <i>Podwójnie.</i>\n\n„Oho... Obok wybranej Bongi tkwi Bongi mniejszych gabarytów; rzeczywiście, przysłowie „dwie pieczenie na jednym ogniu” byłoby tu najstosowniejsze. Nie dość, że oba ptaki dały nam strawę, jeszcze i bogactwo.”\n<Coś tam brzęczy. Może monety?>\n„Myślisz? Daj to, Dante!”\n„Co ty wyprawiasz—”\n„Wetnę ich brzuchy!”\n„Mały Pan Bongi! I Najmniejszy Pan Bongi!!!!!”\n\nJeden z Grzeszników rozcina brzuchy obu maskotek Bongi, i monety zaczynają się wysypywać.\nDopóki liczyliśmy monety, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
       "kr_sha256": "85777b6b0a0003f54ad976b4370edac6fff102faed87d218e5568111f17aa199",
       "en_sha256": "e30e639d951514bda0ef60ae1d42126bcb13a33ab6d183d4d25caae225af84b9",
       "origin": "ai"
     },
     "dataList[id=971089].options[#1].result[#1]": {
-      "pl": "Ostrożnie prowadzę chwytak nad maskotkami i chwytam średnią maskotkę z najwyższą pieczołowitością... lecz jakoś zaklinowała się w zsypie.\nNa szczęście mała maskotka tuż obok wypadła ze zsypu z głuchym stuknięciem.\n\n„Naderwana... Chyba zaklinowała się, zanim wypadła ze zsypu.”\n„Hm? Ej, daj to, Dante!\n„Co ty wyprawiasz—”\n„Maskotka jest nabita monetami. Szczęście!”\n\nJeden z Grzeszników rozcina brzuch maskotki Bongy, i monety zaczynają się wysypywać.\nDopóki liczyliśmy monety, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
+      "pl": "Ostrożnie prowadzę chwytak nad maskotkami i chwytam średnią maskotkę z najwyższą pieczołowitością... lecz jakoś zaklinowała się w zsypie.\nNa szczęście mała maskotka tuż obok wypadła ze zsypu z głuchym stuknięciem.\n\n„Naderwana... Chyba zaklinowała się, zanim wypadła ze zsypu.”\n„Hm? Ej, daj to, Dante!\n„Co ty wyprawiasz—”\n„Maskotka jest nabita monetami. Szczęście!”\n\nJeden z Grzeszników rozcina brzuch maskotki Bongi, i monety zaczynają się wysypywać.\nDopóki liczyliśmy monety, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
       "kr_sha256": "36890c2396c7cf32e36b162cfb5ce35e9341674cae7063ed880e52585200c13b",
       "en_sha256": "9a7d6f4e43d0d89869c66b2d1128fd61353034e2d598c5b8cdedcbf08def0b95",
       "origin": "ai"
     },
     "dataList[id=971089].options[#2].message": {
-      "pl": "Pobieramy ogromną maskotkę Bongy.",
+      "pl": "Pobieramy ogromną maskotkę Bongi.",
       "kr_sha256": "e86f011914ccd530c209e9dcaf16221a7d8e09ab2ee4223484a8ca3a2f14f183",
       "en_sha256": "6f2484bbfe42515bfaffe6b2fa04358016cb7f190a610e77f2909b6dbc945245",
       "origin": "ai"
@@ -367,13 +367,13 @@
       "origin": "ai"
     },
     "dataList[id=971089].options[#2].result[#0]": {
-      "pl": "Czy ten chuderlawy chwytak zdoła w ogóle unieść tę potężną maskotkę Bongy?\n\nNie miałem pewności, lecz ostrożnie prowadziłem chwytak i mimo wszystko spróbowałem pociągnąć.\n\nGłęboki metaliczny łomot rozbrzmiewa z zsypu nagród, gdy lalka wpadła do środka.\n\n„F-fie! Szwy Małego Pana Bongy całkowicie pękły!\n„Nie zdołał znieść wstrząsu upadku.”\n„Stójcie, popatrzcie! Coś wylewa się ze szwów~ Hej, to pieniądze!”\n\nZgarnęliśmy monety natłoczone wewnątrz lalki.\nDopóki zajmowaliśmy się monetami, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
+      "pl": "Czy ten chuderlawy chwytak zdoła w ogóle unieść tę potężną maskotkę Bongi?\n\nNie miałem pewności, lecz ostrożnie prowadziłem chwytak i mimo wszystko spróbowałem pociągnąć.\n\nGłęboki metaliczny łomot rozbrzmiewa z zsypu nagród, gdy lalka wpadła do środka.\n\n„F-fie! Szwy Małego Pana Bongi całkowicie pękły!\n„Nie zdołał znieść wstrząsu upadku.”\n„Stójcie, popatrzcie! Coś wylewa się ze szwów~ Hej, to pieniądze!”\n\nZgarnęliśmy monety natłoczone wewnątrz lalki.\nDopóki zajmowaliśmy się monetami, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
       "kr_sha256": "2d523133d38be3babc06e4a2b1a555aaa7cbbcb65c4d38fb9b6332c80e5d2e4d",
       "en_sha256": "280f92fec6073ac8b6254ee61dba1f96d778d73eb37a8d6e82d7611be19c7df4",
       "origin": "ai"
     },
     "dataList[id=971089].options[#2].result[#1]": {
-      "pl": "Czy ten chuderlawy chwytak zdoła w ogóle unieść tę potężną maskotkę Bongy?\n\nNie miałem pewności, lecz ostrożnie prowadziłem chwytak i mimo wszystko spróbowałem pociągnąć.\n\nZe zsypu nagród dobiega brzęczący dźwięk, gdy lalka wpadła do środka.\n\n„Nie schodzi... Chyba jest zaklinowana.”\n„Szwy musiały pójść na stronę—monety się sypią.”\n<Podnieśmy je chociaż.>\n\nDopóki liczyliśmy monety, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
+      "pl": "Czy ten chuderlawy chwytak zdoła w ogóle unieść tę potężną maskotkę Bongi?\n\nNie miałem pewności, lecz ostrożnie prowadziłem chwytak i mimo wszystko spróbowałem pociągnąć.\n\nZe zsypu nagród dobiega brzęczący dźwięk, gdy lalka wpadła do środka.\n\n„Nie schodzi... Chyba jest zaklinowana.”\n„Szwy musiały pójść na stronę—monety się sypią.”\n<Podnieśmy je chociaż.>\n\nDopóki liczyliśmy monety, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
       "kr_sha256": "a81b2fec97394872b9b685e287656f26be0ebd06f9da819af4744694774f59a5",
       "en_sha256": "51a95fc984713d9c2ca30687792c837185a5d23a81ce2e7a579df519d85a2592",
       "origin": "ai"

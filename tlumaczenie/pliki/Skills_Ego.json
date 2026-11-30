@@ -4861,7 +4861,7 @@
       "origin": "ai"
     },
     "dataList[id=2090311].levelList[level=1].abName": {
-      "pl": "Baba Yaga",
+      "pl": "Baba Jaga",
       "kr_sha256": "159e71bd4932c35c33a241dfbd50b57cb7b75b084792d832e2922cff4532142a",
       "en_sha256": "14ce2da599525593f604240bb4edbff7dd265b4d57be8cb810c1347495bc9684",
       "origin": "ai"
@@ -4891,7 +4891,7 @@
       "origin": "ai"
     },
     "dataList[id=2090311].levelList[level=3].abName": {
-      "pl": "Baba Yaga",
+      "pl": "Baba Jaga",
       "kr_sha256": "159e71bd4932c35c33a241dfbd50b57cb7b75b084792d832e2922cff4532142a",
       "en_sha256": "14ce2da599525593f604240bb4edbff7dd265b4d57be8cb810c1347495bc9684",
       "origin": "ai"
@@ -4921,7 +4921,7 @@
       "origin": "ai"
     },
     "dataList[id=2090311].levelList[level=4].abName": {
-      "pl": "Baba Yaga",
+      "pl": "Baba Jaga",
       "kr_sha256": "159e71bd4932c35c33a241dfbd50b57cb7b75b084792d832e2922cff4532142a",
       "en_sha256": "14ce2da599525593f604240bb4edbff7dd265b4d57be8cb810c1347495bc9684",
       "origin": "ai"
@@ -4951,7 +4951,7 @@
       "origin": "ai"
     },
     "dataList[id=2090321].levelList[level=1].abName": {
-      "pl": "Baba Yaga",
+      "pl": "Baba Jaga",
       "kr_sha256": "159e71bd4932c35c33a241dfbd50b57cb7b75b084792d832e2922cff4532142a",
       "en_sha256": "14ce2da599525593f604240bb4edbff7dd265b4d57be8cb810c1347495bc9684",
       "origin": "ai"
@@ -4981,7 +4981,7 @@
       "origin": "ai"
     },
     "dataList[id=2090321].levelList[level=3].abName": {
-      "pl": "Baba Yaga",
+      "pl": "Baba Jaga",
       "kr_sha256": "159e71bd4932c35c33a241dfbd50b57cb7b75b084792d832e2922cff4532142a",
       "en_sha256": "14ce2da599525593f604240bb4edbff7dd265b4d57be8cb810c1347495bc9684",
       "origin": "ai"
@@ -5011,7 +5011,7 @@
       "origin": "ai"
     },
     "dataList[id=2090321].levelList[level=4].abName": {
-      "pl": "Baba Yaga",
+      "pl": "Baba Jaga",
       "kr_sha256": "159e71bd4932c35c33a241dfbd50b57cb7b75b084792d832e2922cff4532142a",
       "en_sha256": "14ce2da599525593f604240bb4edbff7dd265b4d57be8cb810c1347495bc9684",
       "origin": "ai"
@@ -5293,7 +5293,7 @@
       "origin": "ai"
     },
     "dataList[id=2100311].levelList[level=1].abName": {
-      "pl": "Basilisoup",
+      "pl": "Bazylizupa",
       "kr_sha256": "9511b500aa616aef5dcbd833d32cbd32d97555e339aea734df9a8fd5b935b0ee",
       "en_sha256": "1fb3d75b62a841280fd16dfcb6d982f1914e9cb05a36a7023ecb3b8d1cef0a2a",
       "origin": "ai"
@@ -5323,7 +5323,7 @@
       "origin": "ai"
     },
     "dataList[id=2100311].levelList[level=3].abName": {
-      "pl": "Basilisoup",
+      "pl": "Bazylizupa",
       "kr_sha256": "9511b500aa616aef5dcbd833d32cbd32d97555e339aea734df9a8fd5b935b0ee",
       "en_sha256": "1fb3d75b62a841280fd16dfcb6d982f1914e9cb05a36a7023ecb3b8d1cef0a2a",
       "origin": "ai"
@@ -5353,7 +5353,7 @@
       "origin": "ai"
     },
     "dataList[id=2100311].levelList[level=4].abName": {
-      "pl": "Basilisoup",
+      "pl": "Bazylizupa",
       "kr_sha256": "9511b500aa616aef5dcbd833d32cbd32d97555e339aea734df9a8fd5b935b0ee",
       "en_sha256": "1fb3d75b62a841280fd16dfcb6d982f1914e9cb05a36a7023ecb3b8d1cef0a2a",
       "origin": "ai"
@@ -5383,7 +5383,7 @@
       "origin": "ai"
     },
     "dataList[id=2100311].levelList[level=5].abName": {
-      "pl": "Basilisoup",
+      "pl": "Bazylizupa",
       "kr_sha256": "9511b500aa616aef5dcbd833d32cbd32d97555e339aea734df9a8fd5b935b0ee",
       "en_sha256": "1fb3d75b62a841280fd16dfcb6d982f1914e9cb05a36a7023ecb3b8d1cef0a2a",
       "origin": "ai"
@@ -5431,7 +5431,7 @@
       "origin": "ai"
     },
     "dataList[id=2100321].levelList[level=1].abName": {
-      "pl": "Basilisoup",
+      "pl": "Bazylizupa",
       "kr_sha256": "9511b500aa616aef5dcbd833d32cbd32d97555e339aea734df9a8fd5b935b0ee",
       "en_sha256": "1fb3d75b62a841280fd16dfcb6d982f1914e9cb05a36a7023ecb3b8d1cef0a2a",
       "origin": "ai"
@@ -5455,7 +5455,7 @@
       "origin": "ai"
     },
     "dataList[id=2100321].levelList[level=3].abName": {
-      "pl": "Basilisoup",
+      "pl": "Bazylizupa",
       "kr_sha256": "9511b500aa616aef5dcbd833d32cbd32d97555e339aea734df9a8fd5b935b0ee",
       "en_sha256": "1fb3d75b62a841280fd16dfcb6d982f1914e9cb05a36a7023ecb3b8d1cef0a2a",
       "origin": "ai"
@@ -5479,7 +5479,7 @@
       "origin": "ai"
     },
     "dataList[id=2100321].levelList[level=4].abName": {
-      "pl": "Basilisoup",
+      "pl": "Bazylizupa",
       "kr_sha256": "9511b500aa616aef5dcbd833d32cbd32d97555e339aea734df9a8fd5b935b0ee",
       "en_sha256": "1fb3d75b62a841280fd16dfcb6d982f1914e9cb05a36a7023ecb3b8d1cef0a2a",
       "origin": "ai"
@@ -5503,7 +5503,7 @@
       "origin": "ai"
     },
     "dataList[id=2100321].levelList[level=5].abName": {
-      "pl": "Basilisoup",
+      "pl": "Bazylizupa",
       "kr_sha256": "9511b500aa616aef5dcbd833d32cbd32d97555e339aea734df9a8fd5b935b0ee",
       "en_sha256": "1fb3d75b62a841280fd16dfcb6d982f1914e9cb05a36a7023ecb3b8d1cef0a2a",
       "origin": "ai"

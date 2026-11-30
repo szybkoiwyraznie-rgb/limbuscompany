@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=8632].name": {
-      "pl": "Załamany Śpiwór Dni Przeszłych",
+      "pl": "Załamany Śpiwór Minionych Dni",
       "kr_sha256": "8eebd20ada8e7f130a0869479c65b67babdd4aa81f45b711a4445bb32798183a",
       "en_sha256": "8a050ebb0ef9e9a11c3293718080cb4c0858144b0f36d998cd7fc287b76111ca",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=8637].name": {
-      "pl": "Załamane Kolczaste Lasso",
+      "pl": "Załamana Kolczasta Pętla",
       "kr_sha256": "ae5c93dab0653066158692ba829b0d5b42b75f7a6d9bac603a074f800a21bf15",
       "en_sha256": "47580f32c18b1e670306ec35323421687a00a7569f5f4351cc5edfbd8caf5109",
       "origin": "ai"

@@ -6,9 +6,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-2 · Nie ma CZASU
 
-- **Fala 1:** Urgent T Corp. Gangster ×2 (poz. 25); Scared T Corp. Gangster ×3 (poz. 25); Urgent T Corp. Gangster ×1 (poz. 25) (wsparcie); Scared T Corp. Gangster ×1 (poz. 25) (wsparcie); Urgent T Corp. Gangster ×1 (poz. 25) (wsparcie); Scared T Corp. Gangster ×1 (poz. 25) (wsparcie); Urgent T Corp. Gangster ×1 (poz. 25) (wsparcie); Scared T Corp. Gangster ×1 (poz. 25) (wsparcie)
+- **Fala 1:** Spieszący się Gangster T Corp. ×2 (poz. 25); Przestraszony Gangster T Corp. ×3 (poz. 25); Spieszący się Gangster T Corp. ×1 (poz. 25) (wsparcie); Przestraszony Gangster T Corp. ×1 (poz. 25) (wsparcie); Spieszący się Gangster T Corp. ×1 (poz. 25) (wsparcie); Przestraszony Gangster T Corp. ×1 (poz. 25) (wsparcie); Spieszący się Gangster T Corp. ×1 (poz. 25) (wsparcie); Przestraszony Gangster T Corp. ×1 (poz. 25) (wsparcie)
 
-#### Urgent T Corp. Gangster
+#### Spieszący się Gangster T Corp.
 
 *Wystąpienia: ×5 (poz. 25) · też jako wsparcie.*
 
@@ -50,7 +50,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          5 |         +5 |      1 |    1 |
 
-#### Scared T Corp. Gangster
+#### Przestraszony Gangster T Corp.
 
 *Wystąpienia: ×6 (poz. 25) · też jako wsparcie.*
 
@@ -94,9 +94,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-3 · Nie ma CZASU 2
 
-- **Fala 1:** Urgent T Corp. Gangster ×2 (poz. 25); Scared T Corp. Gangster ×3 (poz. 25); Urgent T Corp. Gangster ×1 (poz. 25) (wsparcie); Scared T Corp. Gangster ×1 (poz. 25) (wsparcie); Urgent T Corp. Gangster ×1 (poz. 25) (wsparcie); Scared T Corp. Gangster ×1 (poz. 25) (wsparcie); Urgent T Corp. Gangster ×1 (poz. 25) (wsparcie); Scared T Corp. Gangster ×1 (poz. 25) (wsparcie)
+- **Fala 1:** Spieszący się Gangster T Corp. ×2 (poz. 25); Przestraszony Gangster T Corp. ×3 (poz. 25); Spieszący się Gangster T Corp. ×1 (poz. 25) (wsparcie); Przestraszony Gangster T Corp. ×1 (poz. 25) (wsparcie); Spieszący się Gangster T Corp. ×1 (poz. 25) (wsparcie); Przestraszony Gangster T Corp. ×1 (poz. 25) (wsparcie); Spieszący się Gangster T Corp. ×1 (poz. 25) (wsparcie); Przestraszony Gangster T Corp. ×1 (poz. 25) (wsparcie)
 
-#### Urgent T Corp. Gangster
+#### Spieszący się Gangster T Corp.
 
 *Wystąpienia: ×5 (poz. 25) · też jako wsparcie.*
 
@@ -138,7 +138,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          5 |         +5 |      1 |    1 |
 
-#### Scared T Corp. Gangster
+#### Przestraszony Gangster T Corp.
 
 *Wystąpienia: ×6 (poz. 25) · też jako wsparcie.*
 
@@ -182,9 +182,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-9 · Gorące Powitanie
 
-- **Fala 1:** Hefty Dead Rabbits Henchman ×2 (poz. 37); Slow Dead Rabbits Henchman ×2 (poz. 37); Hefty Dead Rabbits Henchman ×1 (poz. 37) (wsparcie); Slow Dead Rabbits Henchman ×1 (poz. 37) (wsparcie); Hefty Dead Rabbits Henchman ×1 (poz. 37) (wsparcie); Slow Dead Rabbits Henchman ×1 (poz. 37) (wsparcie); Hefty Dead Rabbits Henchman ×1 (poz. 37) (wsparcie)
+- **Fala 1:** Ciężki Zbir Dead Rabbits ×2 (poz. 37); Powolny Zbir Dead Rabbits ×2 (poz. 37); Ciężki Zbir Dead Rabbits ×1 (poz. 37) (wsparcie); Powolny Zbir Dead Rabbits ×1 (poz. 37) (wsparcie); Ciężki Zbir Dead Rabbits ×1 (poz. 37) (wsparcie); Powolny Zbir Dead Rabbits ×1 (poz. 37) (wsparcie); Ciężki Zbir Dead Rabbits ×1 (poz. 37) (wsparcie)
 
-#### Hefty Dead Rabbits Henchman
+#### Ciężki Zbir Dead Rabbits
 
 *Wystąpienia: ×5 (poz. 37) · też jako wsparcie.*
 
@@ -230,7 +230,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 
-#### Slow Dead Rabbits Henchman
+#### Powolny Zbir Dead Rabbits
 
 *Wystąpienia: ×4 (poz. 37) · też jako wsparcie.*
 
@@ -278,9 +278,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-14 · Korytarz
 
-- **Fala 1:** Hostile Wuthering Heights Butler ×2 (poz. 40); Trained Wuthering Heights Butler ×3 (poz. 40); Hostile Wuthering Heights Butler ×1 (poz. 40) (wsparcie); Trained Wuthering Heights Butler ×1 (poz. 40) (wsparcie); Hostile Wuthering Heights Butler ×1 (poz. 40) (wsparcie); Trained Wuthering Heights Butler ×1 (poz. 40) (wsparcie); Trained Wuthering Heights Butler ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Wrogi Kamerdyner Wichrowych Wzgórz ×2 (poz. 40); Wyszkolony Kamerdyner Wichrowych Wzgórz ×3 (poz. 40); Wrogi Kamerdyner Wichrowych Wzgórz ×1 (poz. 40) (wsparcie); Wyszkolony Kamerdyner Wichrowych Wzgórz ×1 (poz. 40) (wsparcie); Wrogi Kamerdyner Wichrowych Wzgórz ×1 (poz. 40) (wsparcie); Wyszkolony Kamerdyner Wichrowych Wzgórz ×1 (poz. 40) (wsparcie); Wyszkolony Kamerdyner Wichrowych Wzgórz ×1 (poz. 40) (wsparcie)
 
-#### Hostile Wuthering Heights Butler
+#### Wrogi Kamerdyner Wichrowych Wzgórz
 
 *Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
 
@@ -328,7 +328,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Przepraszam… Pani!** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
 
-#### Trained Wuthering Heights Butler
+#### Wyszkolony Kamerdyner Wichrowych Wzgórz
 
 *Wystąpienia: ×6 (poz. 40) · też jako wsparcie.*
 
@@ -378,9 +378,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-15 · Korytarz 2
 
-- **Fala 1:** Hostile Wuthering Heights Butler ×2 (poz. 42); Trained Wuthering Heights Butler ×3 (poz. 42); Hostile Wuthering Heights Butler ×1 (poz. 42) (wsparcie); Hostile Wuthering Heights Butler ×1 (poz. 42) (wsparcie); Trained Wuthering Heights Butler ×1 (poz. 42) (wsparcie); Trained Wuthering Heights Butler ×1 (poz. 42) (wsparcie); Trained Wuthering Heights Butler ×1 (poz. 42) (wsparcie); Trained Wuthering Heights Butler ×1 (poz. 42) (wsparcie); Hostile Wuthering Heights Butler ×1 (poz. 42) (wsparcie); Trained Wuthering Heights Butler ×1 (poz. 42) (wsparcie); Hostile Wuthering Heights Butler ×1 (poz. 42) (wsparcie); Trained Wuthering Heights Butler ×1 (poz. 42) (wsparcie); Josephine ×1 (poz. 42) (wsparcie)
+- **Fala 1:** Wrogi Kamerdyner Wichrowych Wzgórz ×2 (poz. 42); Wyszkolony Kamerdyner Wichrowych Wzgórz ×3 (poz. 42); Wrogi Kamerdyner Wichrowych Wzgórz ×1 (poz. 42) (wsparcie); Wrogi Kamerdyner Wichrowych Wzgórz ×1 (poz. 42) (wsparcie); Wyszkolony Kamerdyner Wichrowych Wzgórz ×1 (poz. 42) (wsparcie); Wyszkolony Kamerdyner Wichrowych Wzgórz ×1 (poz. 42) (wsparcie); Wyszkolony Kamerdyner Wichrowych Wzgórz ×1 (poz. 42) (wsparcie); Wyszkolony Kamerdyner Wichrowych Wzgórz ×1 (poz. 42) (wsparcie); Wrogi Kamerdyner Wichrowych Wzgórz ×1 (poz. 42) (wsparcie); Wyszkolony Kamerdyner Wichrowych Wzgórz ×1 (poz. 42) (wsparcie); Wrogi Kamerdyner Wichrowych Wzgórz ×1 (poz. 42) (wsparcie); Wyszkolony Kamerdyner Wichrowych Wzgórz ×1 (poz. 42) (wsparcie); Josephine ×1 (poz. 42) (wsparcie)
 
-#### Hostile Wuthering Heights Butler
+#### Wrogi Kamerdyner Wichrowych Wzgórz
 
 *Wystąpienia: ×6 (poz. 42) · też jako wsparcie.*
 
@@ -428,7 +428,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Przepraszam… Pani!** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
 
-#### Trained Wuthering Heights Butler
+#### Wyszkolony Kamerdyner Wichrowych Wzgórz
 
 *Wystąpienia: ×9 (poz. 42) · też jako wsparcie.*
 
@@ -535,9 +535,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-16 · Korytarz 3
 
-- **Fala 1:** Fierce Dead Rabbits Henchman ×2 (poz. 39); Sharp Dead Rabbits Henchman ×2 (poz. 39); Fierce Dead Rabbits Henchman ×1 (poz. 39) (wsparcie); Sharp Dead Rabbits Henchman ×1 (poz. 39) (wsparcie); Fierce Dead Rabbits Henchman ×1 (poz. 39) (wsparcie); Sharp Dead Rabbits Henchman ×1 (poz. 39) (wsparcie); Fierce Dead Rabbits Henchman ×1 (poz. 39) (wsparcie)
+- **Fala 1:** Zaciekły Zbir Dead Rabbits ×2 (poz. 39); Bystry Zbir Dead Rabbits ×2 (poz. 39); Zaciekły Zbir Dead Rabbits ×1 (poz. 39) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 39) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 39) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 39) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 39) (wsparcie)
 
-#### Fierce Dead Rabbits Henchman
+#### Zaciekły Zbir Dead Rabbits
 
 *Wystąpienia: ×5 (poz. 39) · też jako wsparcie.*
 
@@ -585,7 +585,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Sharp Dead Rabbits Henchman
+#### Bystry Zbir Dead Rabbits
 
 *Wystąpienia: ×4 (poz. 39) · też jako wsparcie.*
 
@@ -635,9 +635,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-17 · Martwe Króliki
 
-- **Fala 1:** Fierce Dead Rabbits Henchman ×3 (poz. 40); Sharp Dead Rabbits Henchman ×2 (poz. 40); Fierce Dead Rabbits Henchman ×1 (poz. 40) (wsparcie); Sharp Dead Rabbits Henchman ×1 (poz. 40) (wsparcie); Fierce Dead Rabbits Henchman ×1 (poz. 40) (wsparcie); Sharp Dead Rabbits Henchman ×1 (poz. 40) (wsparcie); Fierce Dead Rabbits Henchman ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zaciekły Zbir Dead Rabbits ×3 (poz. 40); Bystry Zbir Dead Rabbits ×2 (poz. 40); Zaciekły Zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 40) (wsparcie)
 
-#### Fierce Dead Rabbits Henchman
+#### Zaciekły Zbir Dead Rabbits
 
 *Wystąpienia: ×6 (poz. 40) · też jako wsparcie.*
 
@@ -685,7 +685,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Sharp Dead Rabbits Henchman
+#### Bystry Zbir Dead Rabbits
 
 *Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
 
@@ -735,9 +735,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-18 · Martwe Króliki 2
 
-- **Fala 1:** Fierce Dead Rabbits Henchman ×2 (poz. 41); Sharp Dead Rabbits Henchman ×3 (poz. 41); Fierce Dead Rabbits Henchman ×1 (poz. 41) (wsparcie); Sharp Dead Rabbits Henchman ×1 (poz. 41) (wsparcie); Fierce Dead Rabbits Henchman ×1 (poz. 41) (wsparcie); Sharp Dead Rabbits Henchman ×1 (poz. 41) (wsparcie); Fierce Dead Rabbits Henchman ×1 (poz. 41) (wsparcie); Sharp Dead Rabbits Henchman ×1 (poz. 41) (wsparcie)
+- **Fala 1:** Zaciekły Zbir Dead Rabbits ×2 (poz. 41); Bystry Zbir Dead Rabbits ×3 (poz. 41); Zaciekły Zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 41) (wsparcie)
 
-#### Fierce Dead Rabbits Henchman
+#### Zaciekły Zbir Dead Rabbits
 
 *Wystąpienia: ×5 (poz. 41) · też jako wsparcie.*
 
@@ -785,7 +785,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Sharp Dead Rabbits Henchman
+#### Bystry Zbir Dead Rabbits
 
 *Wystąpienia: ×6 (poz. 41) · też jako wsparcie.*
 
@@ -835,9 +835,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-19 · Pamiętnik
 
-- **Fala 1:** Swift Edgar Family Butler ×3 (poz. 42); Fast Edgar Family Butler ×1 (poz. 42); Veteran Edgar Family Butler ×1 (poz. 42); Shifty Edgar Family Butler ×1 (poz. 42) (wsparcie); Trained Edgar Family Butler ×1 (poz. 42) (wsparcie); Shifty Edgar Family Butler ×1 (poz. 42) (wsparcie); Trained Edgar Family Butler ×1 (poz. 42) (wsparcie); Trained Edgar Family Butler ×1 (poz. 42) (wsparcie); Veteran Edgar Family Butler ×1 (poz. 42) (wsparcie)
+- **Fala 1:** Zwinny Kamerdyner Rodu Edgarów ×3 (poz. 42); Szybki Kamerdyner Rodu Edgarów ×1 (poz. 42); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 42); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 42) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 42) (wsparcie); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 42) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 42) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 42) (wsparcie); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 42) (wsparcie)
 
-#### Swift Edgar Family Butler
+#### Zwinny Kamerdyner Rodu Edgarów
 
 *Wystąpienia: ×3 (poz. 42).*
 
@@ -884,7 +884,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Sprzątanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Fast Edgar Family Butler
+#### Szybki Kamerdyner Rodu Edgarów
 
 *Wystąpienia: ×1 (poz. 42).*
 
@@ -931,7 +931,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Sprzątanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Veteran Edgar Family Butler
+#### Doświadczony Kamerdyner Rodu Edgarów
 
 *Wystąpienia: ×1 (poz. 42).*
 
@@ -985,7 +985,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Porządkowanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, zadaje +30% obrażeń
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Shifty Edgar Family Butler
+#### Przebiegły Kamerdyner Rodu Edgarów
 
 *Wystąpienia: ×2 (poz. 42) · też jako wsparcie.*
 
@@ -1032,7 +1032,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Trained Edgar Family Butler
+#### Wprawny Kamerdyner Rodu Edgarów
 
 *Wystąpienia: ×3 (poz. 42) · też jako wsparcie.*
 
@@ -1079,7 +1079,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Veteran Edgar Family Butler
+#### Doświadczony Kamerdyner Rodu Edgarów
 
 *Wystąpienia: ×1 (poz. 42) · też jako wsparcie.*
 
@@ -1135,9 +1135,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-20 · Pamiętnik 2
 
-- **Fala 1:** Fierce Dead Rabbits Henchman ×2 (poz. 41); Sharp Dead Rabbits Henchman ×3 (poz. 41); Fierce Dead Rabbits Henchman ×1 (poz. 41) (wsparcie); Sharp Dead Rabbits Henchman ×1 (poz. 41) (wsparcie); Fierce Dead Rabbits Henchman ×1 (poz. 41) (wsparcie); Sharp Dead Rabbits Henchman ×1 (poz. 41) (wsparcie); Fierce Dead Rabbits Henchman ×1 (poz. 41) (wsparcie); Sharp Dead Rabbits Henchman ×1 (poz. 41) (wsparcie)
+- **Fala 1:** Zaciekły Zbir Dead Rabbits ×2 (poz. 41); Bystry Zbir Dead Rabbits ×3 (poz. 41); Zaciekły Zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 41) (wsparcie)
 
-#### Fierce Dead Rabbits Henchman
+#### Zaciekły Zbir Dead Rabbits
 
 *Wystąpienia: ×5 (poz. 41) · też jako wsparcie.*
 
@@ -1185,7 +1185,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Sharp Dead Rabbits Henchman
+#### Bystry Zbir Dead Rabbits
 
 *Wystąpienia: ×6 (poz. 41) · też jako wsparcie.*
 
@@ -1235,9 +1235,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-21 · Kominek
 
-- **Fala 1:** Swift Edgar Family Butler ×2 (poz. 43); Fast Edgar Family Butler ×2 (poz. 43); Shifty Edgar Family Butler ×1 (poz. 43); Shifty Edgar Family Butler ×1 (poz. 43) (wsparcie); Shifty Edgar Family Butler ×1 (poz. 43) (wsparcie); Trained Edgar Family Butler ×1 (poz. 43) (wsparcie); Trained Edgar Family Butler ×1 (poz. 43) (wsparcie); Trained Edgar Family Butler ×1 (poz. 43) (wsparcie); Veteran Edgar Family Butler ×1 (poz. 43) (wsparcie); Swift Edgar Family Butler ×1 (poz. 43) (wsparcie); Fast Edgar Family Butler ×1 (poz. 43) (wsparcie); Shifty Edgar Family Butler ×1 (poz. 43) (wsparcie); Trained Edgar Family Butler ×1 (poz. 43) (wsparcie); Veteran Edgar Family Butler ×1 (poz. 43) (wsparcie); Veteran Edgar Family Butler ×1 (poz. 43) (wsparcie)
+- **Fala 1:** Zwinny Kamerdyner Rodu Edgarów ×2 (poz. 43); Szybki Kamerdyner Rodu Edgarów ×2 (poz. 43); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 43); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Zwinny Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Szybki Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie)
 
-#### Swift Edgar Family Butler
+#### Zwinny Kamerdyner Rodu Edgarów
 
 *Wystąpienia: ×3 (poz. 43) · też jako wsparcie.*
 
@@ -1284,7 +1284,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Sprzątanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Fast Edgar Family Butler
+#### Szybki Kamerdyner Rodu Edgarów
 
 *Wystąpienia: ×3 (poz. 43) · też jako wsparcie.*
 
@@ -1331,7 +1331,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Sprzątanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Shifty Edgar Family Butler
+#### Przebiegły Kamerdyner Rodu Edgarów
 
 *Wystąpienia: ×4 (poz. 43) · też jako wsparcie.*
 
@@ -1378,7 +1378,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Trained Edgar Family Butler
+#### Wprawny Kamerdyner Rodu Edgarów
 
 *Wystąpienia: ×4 (poz. 43) · też jako wsparcie.*
 
@@ -1425,7 +1425,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Veteran Edgar Family Butler
+#### Doświadczony Kamerdyner Rodu Edgarów
 
 *Wystąpienia: ×2 (poz. 43) · też jako wsparcie.*
 
@@ -1479,7 +1479,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Porządkowanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, zadaje +30% obrażeń
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Veteran Edgar Family Butler
+#### Doświadczony Kamerdyner Rodu Edgarów
 
 *Wystąpienia: ×1 (poz. 43) · też jako wsparcie.*
 
@@ -1537,7 +1537,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-22 · Bezgłębna Piwnica
 
-- **Fala 1:** Peccatulum Przygnębienia ×2 (poz. 39); Peccatulum Gniewu ×1 (poz. 39); Peccatulum Żądzy ×1 (poz. 39); Peccatulum Morositatis? ×1 (poz. 39) (wsparcie); Peccatulum Gniewu ×1 (poz. 39) (wsparcie); Peccatulum Żądzy ×1 (poz. 39) (wsparcie); Peccatulum Żądzy ×1 (poz. 39) (wsparcie)
+- **Fala 1:** Peccatulum Przygnębienia ×2 (poz. 39); Peccatulum Gniewu ×1 (poz. 39); Peccatulum Żądzy ×1 (poz. 39); Peccatula Przygnębienia? ×1 (poz. 39) (wsparcie); Peccatulum Gniewu ×1 (poz. 39) (wsparcie); Peccatulum Żądzy ×1 (poz. 39) (wsparcie); Peccatulum Żądzy ×1 (poz. 39) (wsparcie)
 
 #### Peccatulum Przygnębienia
 
@@ -1656,7 +1656,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
 
-#### Peccatulum Morositatis?
+#### Peccatula Przygnębienia?
 
 *Wystąpienia: ×1 (poz. 39) · też jako wsparcie.*
 
@@ -1709,7 +1709,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-23 · Bezgłębna Piwnica 2
 
-- **Fala 1:** Peccatulum Obżarstwa ×2 (poz. 39); Peccatulum Żądzy ×2 (poz. 39); Peccatulum Pychy ×1 (poz. 39); Peccatulum Gulae? ×1 (poz. 39) (wsparcie); Peccatulum Żądzy ×1 (poz. 39) (wsparcie); Peccatulum Gniewu ×1 (poz. 39) (wsparcie); Peccatulum Żądzy ×1 (poz. 39) (wsparcie); Peccatulum Gniewu ×1 (poz. 39) (wsparcie)
+- **Fala 1:** Peccatulum Obżarstwa ×2 (poz. 39); Peccatulum Żądzy ×2 (poz. 39); Peccatulum Pychy ×1 (poz. 39); Peccatula Obżarstwa? ×1 (poz. 39) (wsparcie); Peccatulum Żądzy ×1 (poz. 39) (wsparcie); Peccatulum Gniewu ×1 (poz. 39) (wsparcie); Peccatulum Żądzy ×1 (poz. 39) (wsparcie); Peccatulum Gniewu ×1 (poz. 39) (wsparcie)
 
 #### Peccatulum Obżarstwa
 
@@ -1828,7 +1828,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
 
-#### Peccatulum Gulae?
+#### Peccatula Obżarstwa?
 
 *Wystąpienia: ×1 (poz. 39) · też jako wsparcie.*
 
@@ -1918,9 +1918,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-24 · Szklane Kapsuły
 
-- **Fala 1:** Peccatulum Irae? ×1 (poz. 39); Peccatulum Lenistwa ×2 (poz. 39); Peccatulum Przygnębienia ×3 (poz. 39); Peccatulum Irae? ×1 (poz. 39) (wsparcie); Peccatulum Pigritiae? ×1 (poz. 39) (wsparcie); Peccatulum Gniewu ×1 (poz. 39) (wsparcie); Peccatulum Gniewu ×1 (poz. 39) (wsparcie); Peccatulum Przygnębienia ×1 (poz. 39) (wsparcie)
+- **Fala 1:** Peccatula Gniewu? ×1 (poz. 39); Peccatulum Lenistwa ×2 (poz. 39); Peccatulum Przygnębienia ×3 (poz. 39); Peccatula Gniewu? ×1 (poz. 39) (wsparcie); Peccatula Lenistwa? ×1 (poz. 39) (wsparcie); Peccatulum Gniewu ×1 (poz. 39) (wsparcie); Peccatulum Gniewu ×1 (poz. 39) (wsparcie); Peccatulum Przygnębienia ×1 (poz. 39) (wsparcie)
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×2 (poz. 39) · też jako wsparcie.*
 
@@ -2049,7 +2049,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +6 |      1 |    1 |
 
-#### Peccatulum Pigritiae?
+#### Peccatula Lenistwa?
 
 *Wystąpienia: ×1 (poz. 39) · też jako wsparcie.*
 
@@ -2139,9 +2139,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-25 · Imitacje
 
-- **Fala 1:** Enamored Researcher of the Ring? ×3 (poz. 40); Mad Researcher of the Ring? ×1 (poz. 40); Enamored Researcher of the Ring? ×1 (poz. 40) (wsparcie); Mad Researcher of the Ring? ×1 (poz. 40) (wsparcie); Enamored Researcher of the Ring? ×1 (poz. 40) (wsparcie); Mad Researcher of the Ring? ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zauroczony Badacz Serdecznego Palca? ×3 (poz. 40); Szalony Badacz Serdecznego Palca? ×1 (poz. 40); Zauroczony Badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Szalony Badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Zauroczony Badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Szalony Badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie)
 
-#### Enamored Researcher of the Ring?
+#### Zauroczony Badacz Serdecznego Palca?
 
 *Wystąpienia: ×5 (poz. 40) · też jako wsparcie.*
 
@@ -2188,7 +2188,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Naturalny Styl** — podczas Starcia, Moc Starcia +1
 - **Krwawy Puentylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
 
-#### Mad Researcher of the Ring?
+#### Szalony Badacz Serdecznego Palca?
 
 *Wystąpienia: ×3 (poz. 40) · też jako wsparcie.*
 
@@ -2237,9 +2237,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-26 · Imitacje 2
 
-- **Fala 1:** Peccatulum Pigritiae? ×1 (poz. 40); Peccatulum Gulae? ×1 (poz. 40); Peccatulum Irae? ×1 (poz. 40); Peccatulum Morositatis? ×1 (poz. 40)
+- **Fala 1:** Peccatula Lenistwa? ×1 (poz. 40); Peccatula Obżarstwa? ×1 (poz. 40); Peccatula Gniewu? ×1 (poz. 40); Peccatula Przygnębienia? ×1 (poz. 40)
 
-#### Peccatulum Pigritiae?
+#### Peccatula Lenistwa?
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -2288,7 +2288,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
 
-#### Peccatulum Gulae?
+#### Peccatula Obżarstwa?
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -2337,7 +2337,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -2388,7 +2388,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-#### Peccatulum Morositatis?
+#### Peccatula Przygnębienia?
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -2441,9 +2441,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-27 · Imitacje 3
 
-- **Fala 1:** Enamored Researcher of the Ring? ×3 (poz. 40); Mad Researcher of the Ring? ×2 (poz. 40); Enamored Researcher of the Ring? ×1 (poz. 40) (wsparcie); Mad Researcher of the Ring? ×1 (poz. 40) (wsparcie); Enamored Researcher of the Ring? ×1 (poz. 40) (wsparcie); Mad Researcher of the Ring? ×1 (poz. 40) (wsparcie); Mad Researcher of the Ring? ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zauroczony Badacz Serdecznego Palca? ×3 (poz. 40); Szalony Badacz Serdecznego Palca? ×2 (poz. 40); Zauroczony Badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Szalony Badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Zauroczony Badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Szalony Badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Szalony Badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie)
 
-#### Enamored Researcher of the Ring?
+#### Zauroczony Badacz Serdecznego Palca?
 
 *Wystąpienia: ×5 (poz. 40) · też jako wsparcie.*
 
@@ -2490,7 +2490,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Naturalny Styl** — podczas Starcia, Moc Starcia +1
 - **Krwawy Puentylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
 
-#### Mad Researcher of the Ring?
+#### Szalony Badacz Serdecznego Palca?
 
 *Wystąpienia: ×5 (poz. 40) · też jako wsparcie.*
 
@@ -2539,9 +2539,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-28 · Stęskniona Twarz
 
-- **Fala 1:** Enamored Researcher of the Ring? ×3 (poz. 42); Mad Researcher of the Ring? ×2 (poz. 42); Enamored Researcher of the Ring? ×1 (poz. 42) (wsparcie); Mad Researcher of the Ring? ×1 (poz. 42) (wsparcie); Enamored Researcher of the Ring? ×1 (poz. 42) (wsparcie); Mad Researcher of the Ring? ×1 (poz. 42) (wsparcie); Mad Researcher of the Ring? ×1 (poz. 42) (wsparcie)
+- **Fala 1:** Zauroczony Badacz Serdecznego Palca? ×3 (poz. 42); Szalony Badacz Serdecznego Palca? ×2 (poz. 42); Zauroczony Badacz Serdecznego Palca? ×1 (poz. 42) (wsparcie); Szalony Badacz Serdecznego Palca? ×1 (poz. 42) (wsparcie); Zauroczony Badacz Serdecznego Palca? ×1 (poz. 42) (wsparcie); Szalony Badacz Serdecznego Palca? ×1 (poz. 42) (wsparcie); Szalony Badacz Serdecznego Palca? ×1 (poz. 42) (wsparcie)
 
-#### Enamored Researcher of the Ring?
+#### Zauroczony Badacz Serdecznego Palca?
 
 *Wystąpienia: ×5 (poz. 42) · też jako wsparcie.*
 
@@ -2588,7 +2588,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Naturalny Styl** — podczas Starcia, Moc Starcia +1
 - **Krwawy Puentylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
 
-#### Mad Researcher of the Ring?
+#### Szalony Badacz Serdecznego Palca?
 
 *Wystąpienia: ×5 (poz. 42) · też jako wsparcie.*
 
@@ -2637,9 +2637,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-29 · Imitacje 4
 
-- **Fala 1:** Pointillist Researcher of the Ring? ×1 (poz. 43); Enamored Researcher of the Ring? ×1 (poz. 43); Mad Researcher of the Ring? ×1 (poz. 43)
+- **Fala 1:** Puentylistyczny Badacz Serdecznego Palca? ×1 (poz. 43); Zauroczony Badacz Serdecznego Palca? ×1 (poz. 43); Szalony Badacz Serdecznego Palca? ×1 (poz. 43)
 
-#### Pointillist Researcher of the Ring?
+#### Puentylistyczny Badacz Serdecznego Palca?
 
 *Wystąpienia: ×1 (poz. 43).*
 
@@ -2706,7 +2706,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Posiłki** — gdy sojusznik zostaje pokonany, zyskuje 1 Slot w następnej turze (maks. 2)
 - **Jeden Punkt Sztuki** — wygrana w Starciu: wszyscy sojusznicy (łącznie z tą jednostką) przywracają po 3 SP
 
-#### Enamored Researcher of the Ring?
+#### Zauroczony Badacz Serdecznego Palca?
 
 *Wystąpienia: ×1 (poz. 43).*
 
@@ -2765,7 +2765,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Naturalny Styl** — podczas Starcia, Moc Starcia +1
 - **Krwawy Puentylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
 
-#### Mad Researcher of the Ring?
+#### Szalony Badacz Serdecznego Palca?
 
 *Wystąpienia: ×1 (poz. 43).*
 
@@ -2826,9 +2826,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-30 · Źle Zapięty Guzik
 
-- **Fala 1:** Fierce Dead Rabbits Henchman ×3 (poz. 40); Sharp Dead Rabbits Henchman ×1 (poz. 40); Fierce Dead Rabbits Henchman ×1 (poz. 40) (wsparcie); Fierce Dead Rabbits Henchman ×1 (poz. 40) (wsparcie); Fierce Dead Rabbits Henchman ×1 (poz. 40) (wsparcie); Sharp Dead Rabbits Henchman ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zaciekły Zbir Dead Rabbits ×3 (poz. 40); Bystry Zbir Dead Rabbits ×1 (poz. 40); Zaciekły Zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 40) (wsparcie)
 
-#### Fierce Dead Rabbits Henchman
+#### Zaciekły Zbir Dead Rabbits
 
 *Wystąpienia: ×6 (poz. 40) · też jako wsparcie.*
 
@@ -2876,7 +2876,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Sharp Dead Rabbits Henchman
+#### Bystry Zbir Dead Rabbits
 
 *Wystąpienia: ×2 (poz. 40) · też jako wsparcie.*
 
@@ -2926,9 +2926,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-31 · Czarna Trawa
 
-- **Fala 1:** Fierce Dead Rabbits Henchman ×2 (poz. 42); Sharp Dead Rabbits Henchman ×3 (poz. 42); Fierce Dead Rabbits Henchman ×1 (poz. 42) (wsparcie); Sharp Dead Rabbits Henchman ×1 (poz. 42) (wsparcie); Fierce Dead Rabbits Henchman ×1 (poz. 42) (wsparcie); Sharp Dead Rabbits Henchman ×1 (poz. 42) (wsparcie); Hindley ×1 (poz. 42) (wsparcie)
+- **Fala 1:** Zaciekły Zbir Dead Rabbits ×2 (poz. 42); Bystry Zbir Dead Rabbits ×3 (poz. 42); Zaciekły Zbir Dead Rabbits ×1 (poz. 42) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 42) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 42) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 42) (wsparcie); Hindley ×1 (poz. 42) (wsparcie)
 
-#### Fierce Dead Rabbits Henchman
+#### Zaciekły Zbir Dead Rabbits
 
 *Wystąpienia: ×4 (poz. 42) · też jako wsparcie.*
 
@@ -2976,7 +2976,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Sharp Dead Rabbits Henchman
+#### Bystry Zbir Dead Rabbits
 
 *Wystąpienia: ×5 (poz. 42) · też jako wsparcie.*
 
@@ -3082,9 +3082,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6-32 · Skrzypce
 
-- **Fala 1:** Hindley, The Reaved Lamenter ×1 (poz. 43)
+- **Fala 1:** Hindley, Ograbiony Lamentujący ×1 (poz. 43)
 
-#### Hindley, The Reaved Lamenter
+#### Hindley, Ograbiony Lamentujący
 
 *Wystąpienia: ×1 (poz. 43).*
 
@@ -3180,9 +3180,9 @@ przybiera nowy wzorzec
 
 ### Etap 6-33 · Matt
 
-- **Fala 1:** Dead Rabbits Boss ×1 (poz. 44); Bizarre Dead Rabbits Henchman ×2 (poz. 44); Veiled Dead Rabbits Henchman ×1 (poz. 44)
+- **Fala 1:** Szef Dead Rabbits ×1 (poz. 44); Dziwaczny Zbir Dead Rabbits ×2 (poz. 44); Zasłonięty Zbir Dead Rabbits ×1 (poz. 44)
 
-#### Dead Rabbits Boss
+#### Szef Dead Rabbits
 
 *Wystąpienia: ×1 (poz. 44).*
 
@@ -3259,7 +3259,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Nie Można się Wycofać** — na czas tej walki funkcje odwrotu Identyfikacji Heathcliffa nie działają.
 
-#### Bizarre Dead Rabbits Henchman
+#### Dziwaczny Zbir Dead Rabbits
 
 *Wystąpienia: ×2 (poz. 44).*
 
@@ -3319,7 +3319,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Veiled Dead Rabbits Henchman
+#### Zasłonięty Zbir Dead Rabbits
 
 *Wystąpienia: ×1 (poz. 44).*
 
@@ -3479,7 +3479,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 ## Pula Canto VI · część 2 (`a1c6p2`) — jednostki bez przypisanego etapu
 
-#### Stubborn Öufi Fixer
+#### Uparty Fikser Stowarzyszenia Öufi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3526,7 +3526,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 - **Pobłażliwe Wypełnianie Zasad** — podczas Starcia, Moc Starcia -1
 - **Krwawy Punkt** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
 
-#### Precise Öufi Fixer
+#### Skrupulatny Fikser Stowarzyszenia Öufi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3573,7 +3573,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 - **Pobłażliwe Wypełnianie Zasad** — podczas Starcia, Moc Starcia -1
 - **Krwawy Punkt** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
 
-#### Öufi Assoc. Director
+#### Dyrektor Stowarzyszenia Öufi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3621,7 +3621,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 - **Krwawy Punkt** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
 - **Posiłki** — gdy sojusznik zostaje pokonany, zyskuje 1 Slot w następnej turze (maks. 2)
 
-#### Pointillist Researcher of the Ring?
+#### Puentylistyczny Badacz Serdecznego Palca?
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3676,7 +3676,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 - **Posiłki** — gdy sojusznik zostaje pokonany, zyskuje 1 Slot w następnej turze (maks. 2)
 - **Jeden Punkt Sztuki** — wygrana w Starciu: wszyscy sojusznicy (łącznie z tą jednostką) przywracają po 3 SP
 
-#### Bizarre Dead Rabbits Henchman
+#### Dziwaczny Zbir Dead Rabbits
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3722,7 +3722,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 - **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 
-#### Veiled Dead Rabbits Henchman
+#### Zasłonięty Zbir Dead Rabbits
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3772,9 +3772,9 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 ### Etap 6-35 · Tykanie Zegara
 
-- **Fala 1:** Heathcliff, The Heartbroken ×1 (poz. 45)
+- **Fala 1:** Heathcliff o Złamanym Sercu ×1 (poz. 45)
 
-#### Heathcliff, The Heartbroken
+#### Heathcliff o Złamanym Sercu
 
 *Wystąpienia: ×1 (poz. 45).*
 
@@ -3800,7 +3800,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 *Opis:* Część
 
-##### The Chain
+##### Łańcuch
 
 | Parametr   | Wartość                                                                                                                |
 | ---------- | ---------------------------------------------------------------------------------------------------------------------- |
@@ -3861,9 +3861,9 @@ od następnej tury priorytet: Identyfikacje z [Cel Gniewu].
 
 ### Etap 6-37 · Piorunochron
 
-- **Fala 1:** Shifty Edgar Family Butler ×2 (poz. 44); Trained Edgar Family Butler ×1 (poz. 44); Veteran Edgar Family Butler ×1 (poz. 44); Fast Edgar Family Butler ×1 (poz. 44) (wsparcie); Shifty Edgar Family Butler ×1 (poz. 44) (wsparcie); Trained Edgar Family Butler ×1 (poz. 44) (wsparcie); Veteran Edgar Family Butler ×1 (poz. 44) (wsparcie); Veteran Edgar Family Butler ×1 (poz. 44) (wsparcie)
+- **Fala 1:** Przebiegły Kamerdyner Rodu Edgarów ×2 (poz. 44); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 44); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 44); Szybki Kamerdyner Rodu Edgarów ×1 (poz. 44) (wsparcie); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 44) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 44) (wsparcie); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 44) (wsparcie); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 44) (wsparcie)
 
-#### Shifty Edgar Family Butler
+#### Przebiegły Kamerdyner Rodu Edgarów
 
 *Wystąpienia: ×3 (poz. 44) · też jako wsparcie.*
 
@@ -3910,7 +3910,7 @@ od następnej tury priorytet: Identyfikacje z [Cel Gniewu].
 - **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Trained Edgar Family Butler
+#### Wprawny Kamerdyner Rodu Edgarów
 
 *Wystąpienia: ×2 (poz. 44) · też jako wsparcie.*
 
@@ -3957,7 +3957,7 @@ od następnej tury priorytet: Identyfikacje z [Cel Gniewu].
 - **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Veteran Edgar Family Butler
+#### Doświadczony Kamerdyner Rodu Edgarów
 
 *Wystąpienia: ×2 (poz. 44) · też jako wsparcie.*
 
@@ -4011,7 +4011,7 @@ od następnej tury priorytet: Identyfikacje z [Cel Gniewu].
 - **Porządkowanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, zadaje +30% obrażeń
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Fast Edgar Family Butler
+#### Szybki Kamerdyner Rodu Edgarów
 
 *Wystąpienia: ×1 (poz. 44) · też jako wsparcie.*
 
@@ -4058,7 +4058,7 @@ od następnej tury priorytet: Identyfikacje z [Cel Gniewu].
 - **Sprzątanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Veteran Edgar Family Butler
+#### Doświadczony Kamerdyner Rodu Edgarów
 
 *Wystąpienia: ×1 (poz. 44) · też jako wsparcie.*
 
@@ -4114,9 +4114,9 @@ od następnej tury priorytet: Identyfikacje z [Cel Gniewu].
 
 ### Etap 6-38 · Dziki Gon
 
-- **Fala 1:** Fierce Dead Rabbits Henchman ×2 (poz. 44); Sharp Dead Rabbits Henchman ×1 (poz. 44); Hindley of the Wild Hunt ×1 (poz. 44); Fierce Dead Rabbits Henchman ×1 (poz. 44) (wsparcie); Sharp Dead Rabbits Henchman ×1 (poz. 44) (wsparcie); Fierce Dead Rabbits Henchman ×1 (poz. 44) (wsparcie); Sharp Dead Rabbits Henchman ×1 (poz. 44) (wsparcie); Josephine of the Wild Hunt ×1 (poz. 44) (wsparcie)
+- **Fala 1:** Zaciekły Zbir Dead Rabbits ×2 (poz. 44); Bystry Zbir Dead Rabbits ×1 (poz. 44); Hindley z Dzikiego Gonu ×1 (poz. 44); Zaciekły Zbir Dead Rabbits ×1 (poz. 44) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 44) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 44) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 44) (wsparcie); Josephine z Dzikiego Gonu ×1 (poz. 44) (wsparcie)
 
-#### Fierce Dead Rabbits Henchman
+#### Zaciekły Zbir Dead Rabbits
 
 *Wystąpienia: ×4 (poz. 44) · też jako wsparcie.*
 
@@ -4164,7 +4164,7 @@ od następnej tury priorytet: Identyfikacje z [Cel Gniewu].
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Sharp Dead Rabbits Henchman
+#### Bystry Zbir Dead Rabbits
 
 *Wystąpienia: ×3 (poz. 44) · też jako wsparcie.*
 
@@ -4212,7 +4212,7 @@ od następnej tury priorytet: Identyfikacje z [Cel Gniewu].
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Hindley of the Wild Hunt
+#### Hindley z Dzikiego Gonu
 
 *Wystąpienia: ×1 (poz. 44).*
 
@@ -4270,7 +4270,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 - **Zagr…** — podczas Starcia: Moc Starcia -1 i otrzymuje 10 obrażeń HP (te obrażenia nie doprowadzą HP do 0)
 - **Prz… …nik** — po przegranej w Starciu zyskuje 3 Wzrost Poziomu Ataku. (1 raz na turę)
 
-#### Josephine of the Wild Hunt
+#### Josephine z Dzikiego Gonu
 
 *Wystąpienia: ×1 (poz. 44) · też jako wsparcie.*
 
@@ -4333,10 +4333,10 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 ### Etap 6-39 · Dziki Gon 2
 
-- **Fala 1:** Peccatulum Pigritiae? ×2 (poz. 44); Peccatulum Gulae? ×2 (poz. 44); Veiled Dead Rabbits Henchman ×1 (poz. 44)
-- **Fala 2:** Peccatulum Pigritiae? ×2 (poz. 44); Bizarre Dead Rabbits Henchman ×2 (poz. 44); Veiled Dead Rabbits Henchman ×2 (poz. 44)
+- **Fala 1:** Peccatula Lenistwa? ×2 (poz. 44); Peccatula Obżarstwa? ×2 (poz. 44); Zasłonięty Zbir Dead Rabbits ×1 (poz. 44)
+- **Fala 2:** Peccatula Lenistwa? ×2 (poz. 44); Dziwaczny Zbir Dead Rabbits ×2 (poz. 44); Zasłonięty Zbir Dead Rabbits ×2 (poz. 44)
 
-#### Peccatulum Pigritiae?
+#### Peccatula Lenistwa?
 
 *Wystąpienia: ×4 (poz. 44).*
 
@@ -4385,7 +4385,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
 
-#### Peccatulum Gulae?
+#### Peccatula Obżarstwa?
 
 *Wystąpienia: ×2 (poz. 44).*
 
@@ -4434,7 +4434,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
 
-#### Veiled Dead Rabbits Henchman
+#### Zasłonięty Zbir Dead Rabbits
 
 *Wystąpienia: ×3 (poz. 44).*
 
@@ -4494,7 +4494,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Bizarre Dead Rabbits Henchman
+#### Dziwaczny Zbir Dead Rabbits
 
 *Wystąpienia: ×2 (poz. 44).*
 
@@ -4556,10 +4556,10 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 ### Etap 6-40 · Dziki Gon 3
 
-- **Fala 1:** Peccatulum Pigritiae? ×2 (poz. 44); Peccatulum Gulae? ×3 (poz. 44)
-- **Fala 2:** Peccatulum Pigritiae? ×3 (poz. 44); Peccatulum Gulae? ×3 (poz. 44)
+- **Fala 1:** Peccatula Lenistwa? ×2 (poz. 44); Peccatula Obżarstwa? ×3 (poz. 44)
+- **Fala 2:** Peccatula Lenistwa? ×3 (poz. 44); Peccatula Obżarstwa? ×3 (poz. 44)
 
-#### Peccatulum Pigritiae?
+#### Peccatula Lenistwa?
 
 *Wystąpienia: ×5 (poz. 44).*
 
@@ -4608,7 +4608,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
 
-#### Peccatulum Gulae?
+#### Peccatula Obżarstwa?
 
 *Wystąpienia: ×6 (poz. 44).*
 
@@ -4659,11 +4659,11 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 ### Etap 6-41 · Droga bez Przejścia
 
-- **Fala 1:** Peccatulum Pigritiae? ×2 (poz. 44); Peccatulum Gulae? ×1 (poz. 44); Linton of the Wild Hunt ×1 (poz. 44)
-- **Fala 2:** Peccatulum Irae?? ×1 (poz. 44)
-- **Fala 3:** Josephine of the Wild Hunt ×1 (poz. 48); Hindley of the Wild Hunt ×1 (poz. 48); Linton of the Wild Hunt ×1 (poz. 48); The Reaved Lamenter of the Wild Hunt ×1 (poz. 48); Peccatulum Irae?? ×1 (poz. 50) (wsparcie); Peccatulum Gulae? ×1 (poz. 45) (wsparcie); Peccatulum Irae? ×1 (poz. 45) (wsparcie); The Reaved Lamenter of the Wild Hunt ×1 (poz. 48) (wsparcie); Josephine of the Wild Hunt ×1 (poz. 48) (wsparcie); Hindley of the Wild Hunt ×1 (poz. 48) (wsparcie); Linton of the Wild Hunt ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Peccatula Lenistwa? ×2 (poz. 44); Peccatula Obżarstwa? ×1 (poz. 44); Linton z Dzikiego Gonu ×1 (poz. 44)
+- **Fala 2:** Peccatula Gniewu?? ×1 (poz. 44)
+- **Fala 3:** Josephine z Dzikiego Gonu ×1 (poz. 48); Hindley z Dzikiego Gonu ×1 (poz. 48); Linton z Dzikiego Gonu ×1 (poz. 48); Ograbiony Lamentujący z Dzikiego Gonu ×1 (poz. 48); Peccatula Gniewu?? ×1 (poz. 50) (wsparcie); Peccatula Obżarstwa? ×1 (poz. 45) (wsparcie); Peccatula Gniewu? ×1 (poz. 45) (wsparcie); Ograbiony Lamentujący z Dzikiego Gonu ×1 (poz. 48) (wsparcie); Josephine z Dzikiego Gonu ×1 (poz. 48) (wsparcie); Hindley z Dzikiego Gonu ×1 (poz. 48) (wsparcie); Linton z Dzikiego Gonu ×1 (poz. 48) (wsparcie)
 
-#### Peccatulum Pigritiae?
+#### Peccatula Lenistwa?
 
 *Wystąpienia: ×2 (poz. 44).*
 
@@ -4712,7 +4712,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
 
-#### Peccatulum Gulae?
+#### Peccatula Obżarstwa?
 
 *Wystąpienia: ×2 (poz. 44, 45) · też jako wsparcie.*
 
@@ -4761,7 +4761,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
 
-#### Linton of the Wild Hunt
+#### Linton z Dzikiego Gonu
 
 *Wystąpienia: ×3 (poz. 44, 48) · też jako wsparcie.*
 
@@ -4795,7 +4795,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Opis:* Część
 
-##### Umiejętność: Marc...
+##### Umiejętność: Marc…
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -4813,7 +4813,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cou...oit
+##### Umiejętność: Cou…oit
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -4830,7 +4830,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Koszmar** — w tej turze, jeżeli sojusznik (łącznie z tą jednostką) przegrywa Starcie lub otrzymuje obrażenia od ataku wroga, zyskuje 1 [Wzrost Poziomu Ataku] i przywraca 1 SP (do 12 razy)
 
-#### Peccatulum Irae??
+#### Peccatula Gniewu??
 
 *Wystąpienia: ×1 (poz. 44).*
 
@@ -4879,7 +4879,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          6 |         +4 |      1 |    1 |
 
-#### Josephine of the Wild Hunt
+#### Josephine z Dzikiego Gonu
 
 *Wystąpienia: ×2 (poz. 48) · też jako wsparcie.*
 
@@ -4949,7 +4949,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 - **Yo...** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
 - **Koszmar** — w tej turze, jeżeli sojusznik (łącznie z tą jednostką) przegrywa Starcie lub otrzymuje obrażenia od ataku wroga, zyskuje 1 [Wzrost Poziomu Ataku] i przywraca 1 SP (do 12 razy)
 
-#### Hindley of the Wild Hunt
+#### Hindley z Dzikiego Gonu
 
 *Wystąpienia: ×2 (poz. 48) · też jako wsparcie.*
 
@@ -5018,7 +5018,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Koszmar** — w tej turze, jeżeli sojusznik (łącznie z tą jednostką) przegrywa Starcie lub otrzymuje obrażenia od ataku wroga, zyskuje 1 [Wzrost Poziomu Ataku] i przywraca 1 SP (do 12 razy)
 
-#### The Reaved Lamenter of the Wild Hunt
+#### Ograbiony Lamentujący z Dzikiego Gonu
 
 *Wystąpienia: ×2 (poz. 48) · też jako wsparcie.*
 
@@ -5105,7 +5105,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Koszmar** — w tej turze, jeżeli sojusznik (łącznie z tą jednostką) przegrywa Starcie lub otrzymuje obrażenia od ataku wroga, zyskuje 1 [Wzrost Poziomu Ataku] i przywraca 1 SP (do 12 razy)
 
-#### Peccatulum Irae??
+#### Peccatula Gniewu??
 
 *Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
 
@@ -5154,7 +5154,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          8 |         +4 |      1 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -5207,10 +5207,10 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 ### Etap 6-42 · Na Dach
 
-- **Fala 1:** Peccatulum Pigritiae? ×1 (poz. 44); Peccatulum Gulae? ×1 (poz. 44); Bizarre Dead Rabbits Henchman ×2 (poz. 44)
-- **Fala 2:** Peccatulum Pigritiae? ×1 (poz. 44); Peccatulum Gulae? ×1 (poz. 44); Peccatulum Irae? ×1 (poz. 44); Bizarre Dead Rabbits Henchman ×2 (poz. 44)
+- **Fala 1:** Peccatula Lenistwa? ×1 (poz. 44); Peccatula Obżarstwa? ×1 (poz. 44); Dziwaczny Zbir Dead Rabbits ×2 (poz. 44)
+- **Fala 2:** Peccatula Lenistwa? ×1 (poz. 44); Peccatula Obżarstwa? ×1 (poz. 44); Peccatula Gniewu? ×1 (poz. 44); Dziwaczny Zbir Dead Rabbits ×2 (poz. 44)
 
-#### Peccatulum Pigritiae?
+#### Peccatula Lenistwa?
 
 *Wystąpienia: ×2 (poz. 44).*
 
@@ -5259,7 +5259,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
 
-#### Peccatulum Gulae?
+#### Peccatula Obżarstwa?
 
 *Wystąpienia: ×2 (poz. 44).*
 
@@ -5308,7 +5308,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
 
-#### Bizarre Dead Rabbits Henchman
+#### Dziwaczny Zbir Dead Rabbits
 
 *Wystąpienia: ×4 (poz. 44).*
 
@@ -5368,7 +5368,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×1 (poz. 44).*
 
@@ -5421,9 +5421,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 ### Etap 6-44 · Król Olch
 
-- **Fala 1:** Erlking Heathcliff ×1 (poz. 45); Sharp Dead Rabbits Henchman ×3 (poz. 45); Josephine of the Wild Hunt ×1 (poz. 45) (wsparcie); Sharp Dead Rabbits Henchman ×2 (poz. 45) (wsparcie); Linton of the Wild Hunt ×1 (poz. 45) (wsparcie); Josephine of the Wild Hunt ×1 (poz. 45) (wsparcie); Hindley of the Wild Hunt ×1 (poz. 45) (wsparcie); Hindley of the Wild Hunt ×2 (poz. 45) (wsparcie); The Reaved Lamenter of the Wild Hunt ×1 (poz. 45) (wsparcie); Sharp Dead Rabbits Henchman ×4 (poz. 45) (wsparcie)
+- **Fala 1:** Król Olch Heathcliff ×1 (poz. 45); Bystry Zbir Dead Rabbits ×3 (poz. 45); Josephine z Dzikiego Gonu ×1 (poz. 45) (wsparcie); Bystry Zbir Dead Rabbits ×2 (poz. 45) (wsparcie); Linton z Dzikiego Gonu ×1 (poz. 45) (wsparcie); Josephine z Dzikiego Gonu ×1 (poz. 45) (wsparcie); Hindley z Dzikiego Gonu ×1 (poz. 45) (wsparcie); Hindley z Dzikiego Gonu ×2 (poz. 45) (wsparcie); Ograbiony Lamentujący z Dzikiego Gonu ×1 (poz. 45) (wsparcie); Bystry Zbir Dead Rabbits ×4 (poz. 45) (wsparcie)
 
-#### Erlking Heathcliff
+#### Król Olch Heathcliff
 
 *Wystąpienia: ×1 (poz. 45).*
 
@@ -5523,7 +5523,7 @@ Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do sie
 Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury zyskuje 2 [Wzrost Mocy Ataku]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Sharp Dead Rabbits Henchman
+#### Bystry Zbir Dead Rabbits
 
 *Wystąpienia: ×9 (poz. 45) · też jako wsparcie.*
 
@@ -5571,7 +5571,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Josephine of the Wild Hunt
+#### Josephine z Dzikiego Gonu
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -5627,7 +5627,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Yo...** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
 
-#### Linton of the Wild Hunt
+#### Linton z Dzikiego Gonu
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -5666,7 +5666,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cou...oit
+##### Umiejętność: Cou…oit
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -5676,7 +5676,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Josephine of the Wild Hunt
+#### Josephine z Dzikiego Gonu
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -5726,7 +5726,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Yo...** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
 
-#### Hindley of the Wild Hunt
+#### Hindley z Dzikiego Gonu
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -5781,7 +5781,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Hindley of the Wild Hunt
+#### Hindley z Dzikiego Gonu
 
 *Wystąpienia: ×2 (poz. 45) · też jako wsparcie.*
 
@@ -5836,7 +5836,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### The Reaved Lamenter of the Wild Hunt
+#### Ograbiony Lamentujący z Dzikiego Gonu
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -6000,9 +6000,9 @@ przy trafieniu w wroga w Przełamaniu zadaje +20% obrażeń
 
 ### Etap 6-48 · Każdy ze Światów
 
-- **Fala 1:** Erlking Heathcliff ×1 (poz. 45); Erlking Heathcliff ×1 (poz. 45) (wsparcie); Every Catherine ×1 (poz. 45) (wsparcie); Left Hand of Every Catherine ×1 (poz. 45) (wsparcie); Right Hand of Every Catherine ×1 (poz. 45) (wsparcie); Left Hand of Every Catherine ×1 (poz. 45) (wsparcie); Right Hand of Every Catherine ×1 (poz. 45) (wsparcie); Linton of the Wild Hunt ×1 (poz. 45) (wsparcie); Josephine of the Wild Hunt ×1 (poz. 45) (wsparcie); Hindley of the Wild Hunt ×1 (poz. 45) (wsparcie); The Reaved Lamenter of the Wild Hunt ×1 (poz. 45) (wsparcie)
+- **Fala 1:** Król Olch Heathcliff ×1 (poz. 45); Król Olch Heathcliff ×1 (poz. 45) (wsparcie); Wszystkie Catherine ×1 (poz. 45) (wsparcie); Lewa Ręka Wszystkich Catherine ×1 (poz. 45) (wsparcie); Prawa Ręka Wszystkich Catherine ×1 (poz. 45) (wsparcie); Lewa Ręka Wszystkich Catherine ×1 (poz. 45) (wsparcie); Prawa Ręka Wszystkich Catherine ×1 (poz. 45) (wsparcie); Linton z Dzikiego Gonu ×1 (poz. 45) (wsparcie); Josephine z Dzikiego Gonu ×1 (poz. 45) (wsparcie); Hindley z Dzikiego Gonu ×1 (poz. 45) (wsparcie); Ograbiony Lamentujący z Dzikiego Gonu ×1 (poz. 45) (wsparcie)
 
-#### Erlking Heathcliff
+#### Król Olch Heathcliff
 
 *Wystąpienia: ×2 (poz. 45) · też jako wsparcie.*
 
@@ -6077,7 +6077,7 @@ Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do sie
 Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury zyskuje 2 [Wzrost Mocy Ataku]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Every Catherine
+#### Wszystkie Catherine
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -6134,7 +6134,7 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Left Hand of Every Catherine
+#### Lewa Ręka Wszystkich Catherine
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -6147,7 +6147,7 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 **Części (anatomia):**
 
-##### Left Hand
+##### Lewa Ręka
 
 | Parametr          | Wartość                                                                                                                                                                      |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -6194,7 +6194,7 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 - **Głęboka Żałoba** — podczas gdy HP wynosi 1, jednostka jest w Przełamaniu; HP nie spada poniżej 1.
 - **Dłoń Odcinająca Niedolę** — jeżeli na koniec tury następnej po turze, w której ta Ręka spadła do 1 HP, druga Ręka ma 2+ HP, jednostka przywraca HP równe 50% aktualnego HP drugiej Ręki. (zaokrąglone w dół)
 
-#### Right Hand of Every Catherine
+#### Prawa Ręka Wszystkich Catherine
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -6207,7 +6207,7 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 **Części (anatomia):**
 
-##### Right Hand
+##### Prawa Ręka
 
 | Parametr          | Wartość                                                                                                                                                                      |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -6254,7 +6254,7 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 - **Głęboka Żałoba** — podczas gdy HP wynosi 1, jednostka jest w Przełamaniu; HP nie spada poniżej 1.
 - **Dłoń Odcinająca Niedolę** — jeżeli na koniec tury następnej po turze, w której ta Ręka spadła do 1 HP, druga Ręka ma 2+ HP, jednostka przywraca HP równe 50% aktualnego HP drugiej Ręki. (zaokrąglone w dół)
 
-#### Left Hand of Every Catherine
+#### Lewa Ręka Wszystkich Catherine
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -6267,7 +6267,7 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 **Części (anatomia):**
 
-##### Left Hand
+##### Lewa Ręka
 
 | Parametr          | Wartość                                                                                                                                                                      |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -6319,7 +6319,7 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 - **Głęboka Żałoba** — podczas gdy HP wynosi 1, jednostka jest w Przełamaniu; HP nie spada poniżej 1.
 
-#### Right Hand of Every Catherine
+#### Prawa Ręka Wszystkich Catherine
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -6332,7 +6332,7 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 **Części (anatomia):**
 
-##### Right Hand
+##### Prawa Ręka
 
 | Parametr          | Wartość                                                                                                                         |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------- |
@@ -6384,7 +6384,7 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 - **Głęboka Żałoba** — podczas gdy HP wynosi 1, jednostka jest w Przełamaniu; HP nie spada poniżej 1.
 
-#### Linton of the Wild Hunt
+#### Linton z Dzikiego Gonu
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -6417,7 +6417,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Opis:* Część
 
-##### Umiejętność: Marc...
+##### Umiejętność: Marc…
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -6429,7 +6429,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Cou...oit
+##### Umiejętność: Cou…oit
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -6445,7 +6445,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Josephine of the Wild Hunt
+#### Josephine z Dzikiego Gonu
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -6507,7 +6507,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Yo...** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
 
-#### Hindley of the Wild Hunt
+#### Hindley z Dzikiego Gonu
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -6568,7 +6568,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### The Reaved Lamenter of the Wild Hunt
+#### Ograbiony Lamentujący z Dzikiego Gonu
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -6632,7 +6632,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 ## Pula Canto VI · część 3 (`a1c6p3`) — jednostki bez przypisanego etapu
 
-#### Erlking Heathcliff
+#### Król Olch Heathcliff
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6713,7 +6713,7 @@ Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do sie
 Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury zyskuje 2 [Wzrost Mocy Ataku]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Erlking Heathcliff
+#### Król Olch Heathcliff
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6806,7 +6806,7 @@ Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do sie
 Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury zyskuje 2 [Wzrost Mocy Ataku]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Every Catherine
+#### Wszystkie Catherine
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6871,7 +6871,7 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Linton of the Wild Hunt
+#### Linton z Dzikiego Gonu
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6892,7 +6892,7 @@ Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
 Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
 Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
-##### Umiejętność: Marc...
+##### Umiejętność: Marc…
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -6910,7 +6910,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cou...oit
+##### Umiejętność: Cou…oit
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -6931,7 +6931,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 - **Zagr…** — podczas Starcia: Moc Starcia -1 i otrzymuje 10 obrażeń HP (te obrażenia nie doprowadzą HP do 0)
 - **Prz… …nik** — po przegranej w Starciu zyskuje 3 Wzrost Poziomu Ataku. (1 raz na turę)
 
-#### Urgent T Corp. Gangster
+#### Spieszący się Gangster T Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6973,7 +6973,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          5 |         +5 |      1 |    1 |
 
-#### Scared T Corp. Gangster
+#### Przestraszony Gangster T Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -7015,7 +7015,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          5 |         +5 |      1 |    1 |
 
-#### Hefty Dead Rabbits Henchman
+#### Ciężki Zbir Dead Rabbits
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -7061,7 +7061,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 - **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 
-#### Slow Dead Rabbits Henchman
+#### Powolny Zbir Dead Rabbits
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -7107,7 +7107,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 - **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
 
-#### Fierce Dead Rabbits Henchman
+#### Zaciekły Zbir Dead Rabbits
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -7155,7 +7155,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Sharp Dead Rabbits Henchman
+#### Bystry Zbir Dead Rabbits
 
 *Wystąpienia: ×0 (poz. —).*
 

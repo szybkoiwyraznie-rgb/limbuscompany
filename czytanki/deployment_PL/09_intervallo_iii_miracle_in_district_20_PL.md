@@ -6,12 +6,12 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 3 · Nieoczekiwana Wyprawa
 
-- **Fala 1:** Leafy Gnome ×1 (poz. 40); Cherry Gnome ×1 (poz. 40)
-- **Fala 2:** Leafy Gnome ×1 (poz. 40); Leafy Gnome ×1 (poz. 40); Cherry Gnome ×1 (poz. 40)
-- **Fala 3:** Leafy Gnome ×1 (poz. 40); Leafy Gnome ×1 (poz. 40); Cherry Gnome ×1 (poz. 40); Shadowy Gnome ×1 (poz. 40)
-- **Fala 4:** Leafy Gnome ×1 (poz. 40); Cherry Gnome ×1 (poz. 40); Shadowy Gnome ×1 (poz. 40); Dodoru ×1 (poz. 40)
+- **Fala 1:** Zielony Gnom ×1 (poz. 40); Czerwony Gnom ×1 (poz. 40)
+- **Fala 2:** Zielony Gnom ×1 (poz. 40); Zielony Gnom ×1 (poz. 40); Czerwony Gnom ×1 (poz. 40)
+- **Fala 3:** Zielony Gnom ×1 (poz. 40); Zielony Gnom ×1 (poz. 40); Czerwony Gnom ×1 (poz. 40); Czarny Gnom ×1 (poz. 40)
+- **Fala 4:** Zielony Gnom ×1 (poz. 40); Czerwony Gnom ×1 (poz. 40); Czarny Gnom ×1 (poz. 40); Dodoru ×1 (poz. 40)
 
-#### Leafy Gnome
+#### Zielony Gnom
 
 *Wystąpienia: ×6 (poz. 40).*
 
@@ -54,7 +54,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
 *Wystąpienia: ×4 (poz. 40).*
 
@@ -97,7 +97,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Shadowy Gnome
+#### Czarny Gnom
 
 *Wystąpienia: ×2 (poz. 40).*
 
@@ -129,7 +129,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hoom Hoom~
+##### Umiejętność: Hum hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -191,9 +191,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 4 · Prezenty Potworów
 
-- **Fala 1:** Leafy Gnome ×3 (poz. 40); Cherry Gnome ×2 (poz. 40); Leafy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie); Leafy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Gnom ×3 (poz. 40); Czerwony Gnom ×2 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie)
 
-#### Leafy Gnome
+#### Zielony Gnom
 
 *Wystąpienia: ×5 (poz. 40) · też jako wsparcie.*
 
@@ -236,7 +236,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
 *Wystąpienia: ×5 (poz. 40) · też jako wsparcie.*
 
@@ -281,9 +281,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 5 · Wzruszające Spotkanie
 
-- **Fala 1:** Cherry Gnome ×3 (poz. 40); Shadowy Gnome ×2 (poz. 40); Cherry Gnome ×1 (poz. 40) (wsparcie); Shadowy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie); Shadowy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Czerwony Gnom ×3 (poz. 40); Czarny Gnom ×2 (poz. 40); Czerwony Gnom ×1 (poz. 40) (wsparcie); Czarny Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Czarny Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie)
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
 *Wystąpienia: ×6 (poz. 40) · też jako wsparcie.*
 
@@ -326,7 +326,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Shadowy Gnome
+#### Czarny Gnom
 
 *Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
 
@@ -358,7 +358,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hoom Hoom~
+##### Umiejętność: Hum hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -371,9 +371,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6 · W Poszukiwaniu Dwójki
 
-- **Fala 1:** Leafy Gnome ×3 (poz. 40); Shadowy Gnome ×2 (poz. 40); Cherry Gnome ×1 (poz. 40) (wsparcie); Shadowy Gnome ×1 (poz. 40) (wsparcie); Shadowy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Gnom ×3 (poz. 40); Czarny Gnom ×2 (poz. 40); Czerwony Gnom ×1 (poz. 40) (wsparcie); Czarny Gnom ×1 (poz. 40) (wsparcie); Czarny Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie)
 
-#### Leafy Gnome
+#### Zielony Gnom
 
 *Wystąpienia: ×3 (poz. 40).*
 
@@ -416,7 +416,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Shadowy Gnome
+#### Czarny Gnom
 
 *Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
 
@@ -448,7 +448,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hoom Hoom~
+##### Umiejętność: Hum hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -459,7 +459,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
 *Wystąpienia: ×3 (poz. 40) · też jako wsparcie.*
 
@@ -504,9 +504,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 7 · W Poszukiwaniu Dwójki
 
-- **Fala 1:** Cherry Gnome ×3 (poz. 40); Shadowy Gnome ×2 (poz. 40); Leafy Gnome ×1 (poz. 40) (wsparcie); Leafy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie); Shadowy Gnome ×1 (poz. 40) (wsparcie); Manager Gnome ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Czerwony Gnom ×3 (poz. 40); Czarny Gnom ×2 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Czarny Gnom ×1 (poz. 40) (wsparcie); Gnom Kierownik ×1 (poz. 40) (wsparcie)
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
 *Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
 
@@ -549,7 +549,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Shadowy Gnome
+#### Czarny Gnom
 
 *Wystąpienia: ×3 (poz. 40) · też jako wsparcie.*
 
@@ -581,7 +581,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hoom Hoom~
+##### Umiejętność: Hum hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -592,7 +592,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Leafy Gnome
+#### Zielony Gnom
 
 *Wystąpienia: ×2 (poz. 40) · też jako wsparcie.*
 
@@ -635,7 +635,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Manager Gnome
+#### Gnom Kierownik
 
 *Wystąpienia: ×1 (poz. 40) · też jako wsparcie.*
 
@@ -686,9 +686,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 8 · Komu Pakują Prezenty
 
-- **Fala 1:** Leafy Gnome ×2 (poz. 40); Cherry Gnome ×2 (poz. 40); Shadowy Gnome ×1 (poz. 40); Leafy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie); Leafy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie); Manager Gnome ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Gnom ×2 (poz. 40); Czerwony Gnom ×2 (poz. 40); Czarny Gnom ×1 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Gnom Kierownik ×1 (poz. 40) (wsparcie)
 
-#### Leafy Gnome
+#### Zielony Gnom
 
 *Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
 
@@ -731,7 +731,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
 *Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
 
@@ -774,7 +774,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Shadowy Gnome
+#### Czarny Gnom
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -806,7 +806,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hoom Hoom~
+##### Umiejętność: Hum hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -817,7 +817,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Manager Gnome
+#### Gnom Kierownik
 
 *Wystąpienia: ×1 (poz. 40) · też jako wsparcie.*
 
@@ -868,9 +868,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 9 · Komu Pakują Prezenty
 
-- **Fala 1:** Leafy Gnome ×2 (poz. 40); Cherry Gnome ×1 (poz. 40); Shadowy Gnome ×1 (poz. 40); Manager Gnome ×1 (poz. 40); Leafy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie); Leafy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie); Manager Gnome ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Gnom ×2 (poz. 40); Czerwony Gnom ×1 (poz. 40); Czarny Gnom ×1 (poz. 40); Gnom Kierownik ×1 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Gnom Kierownik ×1 (poz. 40) (wsparcie)
 
-#### Leafy Gnome
+#### Zielony Gnom
 
 *Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
 
@@ -913,7 +913,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
 *Wystąpienia: ×3 (poz. 40) · też jako wsparcie.*
 
@@ -956,7 +956,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Shadowy Gnome
+#### Czarny Gnom
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -988,7 +988,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hoom Hoom~
+##### Umiejętność: Hum hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -999,7 +999,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Manager Gnome
+#### Gnom Kierownik
 
 *Wystąpienia: ×2 (poz. 40) · też jako wsparcie.*
 
@@ -1050,9 +1050,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 10 · Prezent Wykuty z Nienawiści
 
-- **Fala 1:** Leafy Gnome ×2 (poz. 40); Cherry Gnome ×1 (poz. 40); Shadowy Gnome ×1 (poz. 40); Manager Gnome ×1 (poz. 40); Leafy Gnome ×1 (poz. 40) (wsparcie); Leafy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie); Manager Gnome ×1 (poz. 40) (wsparcie); Manager Gnome ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Gnom ×2 (poz. 40); Czerwony Gnom ×1 (poz. 40); Czarny Gnom ×1 (poz. 40); Gnom Kierownik ×1 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Gnom Kierownik ×1 (poz. 40) (wsparcie); Gnom Kierownik ×1 (poz. 40) (wsparcie)
 
-#### Leafy Gnome
+#### Zielony Gnom
 
 *Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
 
@@ -1095,7 +1095,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
 *Wystąpienia: ×2 (poz. 40) · też jako wsparcie.*
 
@@ -1138,7 +1138,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Shadowy Gnome
+#### Czarny Gnom
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -1170,7 +1170,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hoom Hoom~
+##### Umiejętność: Hum hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1181,7 +1181,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Manager Gnome
+#### Gnom Kierownik
 
 *Wystąpienia: ×3 (poz. 40) · też jako wsparcie.*
 
@@ -1232,11 +1232,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 11 · Olbrzym Rozwożący Prezenty
 
-- **Fala 1:** Leafy Gnome ×1 (poz. 40); Cherry Gnome ×1 (poz. 40); Shadowy Gnome ×1 (poz. 40)
-- **Fala 2:** Leafy Gnome ×1 (poz. 40); Cherry Gnome ×1 (poz. 40); Manager Gnome ×2 (poz. 40)
+- **Fala 1:** Zielony Gnom ×1 (poz. 40); Czerwony Gnom ×1 (poz. 40); Czarny Gnom ×1 (poz. 40)
+- **Fala 2:** Zielony Gnom ×1 (poz. 40); Czerwony Gnom ×1 (poz. 40); Gnom Kierownik ×2 (poz. 40)
 - **Fala 3:** Santata ×1 (poz. 40)
 
-#### Leafy Gnome
+#### Zielony Gnom
 
 *Wystąpienia: ×2 (poz. 40).*
 
@@ -1286,7 +1286,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          3 |         +3 |      2 |    1 |
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
 *Wystąpienia: ×2 (poz. 40).*
 
@@ -1336,7 +1336,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
 
-#### Shadowy Gnome
+#### Czarny Gnom
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -1380,13 +1380,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hoom Hoom~
+##### Umiejętność: Hum hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
 
-#### Manager Gnome
+#### Gnom Kierownik
 
 *Wystąpienia: ×2 (poz. 40).*
 
@@ -1474,7 +1474,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Opis:* Część
 
-##### Gift Sack
+##### Worek z Prezentami
 
 | Parametr          | Wartość                                                                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1526,11 +1526,11 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ### Etap 13 · Santata
 
-- **Fala 1:** Leafy Gnome ×1 (poz. 40); Cherry Gnome ×1 (poz. 40); Shadowy Gnome ×1 (poz. 40)
-- **Fala 2:** Leafy Gnome ×1 (poz. 40); Cherry Gnome ×1 (poz. 40); Manager Gnome ×2 (poz. 40)
+- **Fala 1:** Zielony Gnom ×1 (poz. 40); Czerwony Gnom ×1 (poz. 40); Czarny Gnom ×1 (poz. 40)
+- **Fala 2:** Zielony Gnom ×1 (poz. 40); Czerwony Gnom ×1 (poz. 40); Gnom Kierownik ×2 (poz. 40)
 - **Fala 3:** Santata ×1 (poz. 40)
 
-#### Leafy Gnome
+#### Zielony Gnom
 
 *Wystąpienia: ×2 (poz. 40).*
 
@@ -1580,7 +1580,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          3 |         +3 |      2 |    1 |
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
 *Wystąpienia: ×2 (poz. 40).*
 
@@ -1630,7 +1630,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
 
-#### Shadowy Gnome
+#### Czarny Gnom
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -1674,13 +1674,13 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hoom Hoom~
+##### Umiejętność: Hum hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
 
-#### Manager Gnome
+#### Gnom Kierownik
 
 *Wystąpienia: ×2 (poz. 40).*
 
@@ -1768,7 +1768,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 *Opis:* Część
 
-##### Gift Sack
+##### Worek z Prezentami
 
 | Parametr          | Wartość                                                                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |

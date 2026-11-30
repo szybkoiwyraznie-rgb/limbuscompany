@@ -6,10 +6,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 5-4 · Porywacze
 
-- **Fala 1:** Moustachioed Twinhooks Pirate ×3 (poz. 32); Bandana-wearing Twinhooks Pirate ×2 (poz. 32)
-- **Fala 2:** Moustachioed Twinhooks Pirate ×3 (poz. 32); Bandana-wearing Twinhooks Pirate ×2 (poz. 32)
+- **Fala 1:** Wąsaty Pirat Dwóch Haków ×3 (poz. 32); Pirat Dwóch Haków w Bandanie ×2 (poz. 32)
+- **Fala 2:** Wąsaty Pirat Dwóch Haków ×3 (poz. 32); Pirat Dwóch Haków w Bandanie ×2 (poz. 32)
 
-#### Moustachioed Twinhooks Pirate
+#### Wąsaty Pirat Dwóch Haków
 
 *Wystąpienia: ×6 (poz. 32).*
 
@@ -59,7 +59,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Bandana-wearing Twinhooks Pirate
+#### Pirat Dwóch Haków w Bandanie
 
 *Wystąpienia: ×4 (poz. 32).*
 
@@ -111,10 +111,10 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 ### Etap 5-5 · Niesubordynacja
 
-- **Fala 1:** Moustachioed Twinhooks Pirate ×2 (poz. 33); Bandana-wearing Twinhooks Pirate ×3 (poz. 33)
-- **Fala 2:** Moustachioed Twinhooks Pirate ×2 (poz. 33); Bandana-wearing Twinhooks Pirate ×3 (poz. 33)
+- **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 33); Pirat Dwóch Haków w Bandanie ×3 (poz. 33)
+- **Fala 2:** Wąsaty Pirat Dwóch Haków ×2 (poz. 33); Pirat Dwóch Haków w Bandanie ×3 (poz. 33)
 
-#### Moustachioed Twinhooks Pirate
+#### Wąsaty Pirat Dwóch Haków
 
 *Wystąpienia: ×4 (poz. 33).*
 
@@ -164,7 +164,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Bandana-wearing Twinhooks Pirate
+#### Pirat Dwóch Haków w Bandanie
 
 *Wystąpienia: ×6 (poz. 33).*
 
@@ -216,9 +216,9 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 ### Etap 5-6 · Klub
 
-- **Fala 1:** Moustachioed Twinhooks Pirate ×2 (poz. 34); Bandana-wearing Twinhooks Pirate ×3 (poz. 34); Moustachioed Twinhooks Pirate ×1 (poz. 34) (wsparcie); Bandana-wearing Twinhooks Pirate ×1 (poz. 34) (wsparcie); Agile Twinhooks Pirate ×1 (poz. 34) (wsparcie); Moustachioed Twinhooks Pirate ×1 (poz. 34) (wsparcie); Bandana-wearing Twinhooks Pirate ×1 (poz. 34) (wsparcie); Agile Twinhooks Pirate ×1 (poz. 34) (wsparcie)
+- **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 34); Pirat Dwóch Haków w Bandanie ×3 (poz. 34); Wąsaty Pirat Dwóch Haków ×1 (poz. 34) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 34) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 34) (wsparcie); Wąsaty Pirat Dwóch Haków ×1 (poz. 34) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 34) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 34) (wsparcie)
 
-#### Moustachioed Twinhooks Pirate
+#### Wąsaty Pirat Dwóch Haków
 
 *Wystąpienia: ×4 (poz. 34) · też jako wsparcie.*
 
@@ -268,7 +268,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Bandana-wearing Twinhooks Pirate
+#### Pirat Dwóch Haków w Bandanie
 
 *Wystąpienia: ×5 (poz. 34) · też jako wsparcie.*
 
@@ -318,7 +318,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Agile Twinhooks Pirate
+#### Zwinny Pirat Dwóch Haków
 
 *Wystąpienia: ×2 (poz. 34) · też jako wsparcie.*
 
@@ -377,10 +377,10 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 ### Etap 5-7 · Klub 2
 
-- **Fala 1:** Moustachioed Twinhooks Pirate ×2 (poz. 35); Bandana-wearing Twinhooks Pirate ×3 (poz. 35)
-- **Fala 2:** Moustachioed Twinhooks Pirate ×1 (poz. 35); Bandana-wearing Twinhooks Pirate ×3 (poz. 35); Tough Twinhooks Pirate ×2 (poz. 35)
+- **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 35); Pirat Dwóch Haków w Bandanie ×3 (poz. 35)
+- **Fala 2:** Wąsaty Pirat Dwóch Haków ×1 (poz. 35); Pirat Dwóch Haków w Bandanie ×3 (poz. 35); Krzepki Pirat Dwóch Haków ×2 (poz. 35)
 
-#### Moustachioed Twinhooks Pirate
+#### Wąsaty Pirat Dwóch Haków
 
 *Wystąpienia: ×3 (poz. 35).*
 
@@ -430,7 +430,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Bandana-wearing Twinhooks Pirate
+#### Pirat Dwóch Haków w Bandanie
 
 *Wystąpienia: ×6 (poz. 35).*
 
@@ -480,7 +480,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Tough Twinhooks Pirate
+#### Krzepki Pirat Dwóch Haków
 
 *Wystąpienia: ×2 (poz. 35).*
 
@@ -540,10 +540,10 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 ### Etap 5-8 · Klub 3
 
-- **Fala 1:** Moustachioed Twinhooks Pirate ×2 (poz. 36); Bandana-wearing Twinhooks Pirate ×2 (poz. 36); Agile Twinhooks Pirate ×1 (poz. 36)
-- **Fala 2:** Moustachioed Twinhooks Pirate ×2 (poz. 36); Bandana-wearing Twinhooks Pirate ×2 (poz. 36); Agile Twinhooks Pirate ×1 (poz. 36); Tough Twinhooks Pirate ×1 (poz. 36)
+- **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 36); Pirat Dwóch Haków w Bandanie ×2 (poz. 36); Zwinny Pirat Dwóch Haków ×1 (poz. 36)
+- **Fala 2:** Wąsaty Pirat Dwóch Haków ×2 (poz. 36); Pirat Dwóch Haków w Bandanie ×2 (poz. 36); Zwinny Pirat Dwóch Haków ×1 (poz. 36); Krzepki Pirat Dwóch Haków ×1 (poz. 36)
 
-#### Moustachioed Twinhooks Pirate
+#### Wąsaty Pirat Dwóch Haków
 
 *Wystąpienia: ×4 (poz. 36).*
 
@@ -593,7 +593,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Bandana-wearing Twinhooks Pirate
+#### Pirat Dwóch Haków w Bandanie
 
 *Wystąpienia: ×4 (poz. 36).*
 
@@ -643,7 +643,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Agile Twinhooks Pirate
+#### Zwinny Pirat Dwóch Haków
 
 *Wystąpienia: ×2 (poz. 36).*
 
@@ -700,7 +700,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 - **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
-#### Tough Twinhooks Pirate
+#### Krzepki Pirat Dwóch Haków
 
 *Wystąpienia: ×1 (poz. 36).*
 
@@ -760,10 +760,10 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 ### Etap 5-9 · Pierwsza Oficer
 
-- **Fala 1:** Moustachioed Twinhooks Pirate ×2 (poz. 36); Bandana-wearing Twinhooks Pirate ×1 (poz. 36); Agile Twinhooks Pirate ×1 (poz. 36); Tough Twinhooks Pirate ×1 (poz. 36)
-- **Fala 2:** Moustachioed Twinhooks Pirate ×1 (poz. 36); Bandana-wearing Twinhooks Pirate ×3 (poz. 36); Tough Twinhooks Pirate ×2 (poz. 36)
+- **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 36); Pirat Dwóch Haków w Bandanie ×1 (poz. 36); Zwinny Pirat Dwóch Haków ×1 (poz. 36); Krzepki Pirat Dwóch Haków ×1 (poz. 36)
+- **Fala 2:** Wąsaty Pirat Dwóch Haków ×1 (poz. 36); Pirat Dwóch Haków w Bandanie ×3 (poz. 36); Krzepki Pirat Dwóch Haków ×2 (poz. 36)
 
-#### Moustachioed Twinhooks Pirate
+#### Wąsaty Pirat Dwóch Haków
 
 *Wystąpienia: ×3 (poz. 36).*
 
@@ -813,7 +813,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Bandana-wearing Twinhooks Pirate
+#### Pirat Dwóch Haków w Bandanie
 
 *Wystąpienia: ×4 (poz. 36).*
 
@@ -863,7 +863,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Agile Twinhooks Pirate
+#### Zwinny Pirat Dwóch Haków
 
 *Wystąpienia: ×1 (poz. 36).*
 
@@ -920,7 +920,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 - **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
-#### Tough Twinhooks Pirate
+#### Krzepki Pirat Dwóch Haków
 
 *Wystąpienia: ×3 (poz. 36).*
 
@@ -980,9 +980,9 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 ### Etap 5-10 · Pierwsza Oficer 2
 
-- **Fala 1:** Moustachioed Twinhooks Pirate ×2 (poz. 37); Bandana-wearing Twinhooks Pirate ×2 (poz. 37); Moustachioed Twinhooks Pirate ×1 (poz. 37) (wsparcie); Bandana-wearing Twinhooks Pirate ×1 (poz. 37) (wsparcie); Agile Twinhooks Pirate ×1 (poz. 37) (wsparcie); Agile Twinhooks Pirate ×1 (poz. 37) (wsparcie); Tough Twinhooks Pirate ×1 (poz. 37) (wsparcie); Agile Twinhooks Pirate ×1 (poz. 37) (wsparcie); Tough Twinhooks Pirate ×1 (poz. 37) (wsparcie); Tough Twinhooks Pirate ×1 (poz. 37) (wsparcie); Tough Twinhooks Pirate ×1 (poz. 37) (wsparcie); Twinhook Pirates First Mate Smee ×1 (poz. 37) (wsparcie)
+- **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 37); Pirat Dwóch Haków w Bandanie ×2 (poz. 37); Wąsaty Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 37) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Pierwszy Oficer Piratów Dwóch Haków Smee ×1 (poz. 37) (wsparcie)
 
-#### Moustachioed Twinhooks Pirate
+#### Wąsaty Pirat Dwóch Haków
 
 *Wystąpienia: ×3 (poz. 37) · też jako wsparcie.*
 
@@ -1032,7 +1032,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Bandana-wearing Twinhooks Pirate
+#### Pirat Dwóch Haków w Bandanie
 
 *Wystąpienia: ×3 (poz. 37) · też jako wsparcie.*
 
@@ -1082,7 +1082,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Agile Twinhooks Pirate
+#### Zwinny Pirat Dwóch Haków
 
 *Wystąpienia: ×3 (poz. 37) · też jako wsparcie.*
 
@@ -1139,7 +1139,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 - **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
-#### Tough Twinhooks Pirate
+#### Krzepki Pirat Dwóch Haków
 
 *Wystąpienia: ×4 (poz. 37) · też jako wsparcie.*
 
@@ -1197,7 +1197,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Na Linię Frontu!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
 - **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
-#### Twinhook Pirates First Mate Smee
+#### Pierwszy Oficer Piratów Dwóch Haków Smee
 
 *Wystąpienia: ×1 (poz. 37) · też jako wsparcie.*
 
@@ -1268,9 +1268,9 @@ pozostali sojusznicy przywracają 10 SP
 
 ### Etap 5-11 · Kontenery
 
-- **Fala 1:** Moustachioed Twinhooks Pirate ×2 (poz. 36); Bandana-wearing Twinhooks Pirate ×3 (poz. 36); Moustachioed Twinhooks Pirate ×1 (poz. 36) (wsparcie); Bandana-wearing Twinhooks Pirate ×1 (poz. 36) (wsparcie); Bandana-wearing Twinhooks Pirate ×1 (poz. 36) (wsparcie); Bandana-wearing Twinhooks Pirate ×1 (poz. 36) (wsparcie); Agile Twinhooks Pirate ×1 (poz. 36) (wsparcie)
+- **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 36); Pirat Dwóch Haków w Bandanie ×3 (poz. 36); Wąsaty Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 36) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 36) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 36) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 36) (wsparcie)
 
-#### Moustachioed Twinhooks Pirate
+#### Wąsaty Pirat Dwóch Haków
 
 *Wystąpienia: ×3 (poz. 36) · też jako wsparcie.*
 
@@ -1320,7 +1320,7 @@ pozostali sojusznicy przywracają 10 SP
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Bandana-wearing Twinhooks Pirate
+#### Pirat Dwóch Haków w Bandanie
 
 *Wystąpienia: ×6 (poz. 36) · też jako wsparcie.*
 
@@ -1370,7 +1370,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Agile Twinhooks Pirate
+#### Zwinny Pirat Dwóch Haków
 
 *Wystąpienia: ×1 (poz. 36) · też jako wsparcie.*
 
@@ -1429,9 +1429,9 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 ### Etap 5-12 · Kontenery 2
 
-- **Fala 1:** Moustachioed Twinhooks Pirate ×2 (poz. 36); Bandana-wearing Twinhooks Pirate ×2 (poz. 36); Agile Twinhooks Pirate ×1 (poz. 36); Moustachioed Twinhooks Pirate ×1 (poz. 36) (wsparcie); Tough Twinhooks Pirate ×1 (poz. 36) (wsparcie); Moustachioed Twinhooks Pirate ×1 (poz. 36) (wsparcie); Tough Twinhooks Pirate ×1 (poz. 36) (wsparcie); Tough Twinhooks Pirate ×1 (poz. 36) (wsparcie); Tough Twinhooks Pirate ×1 (poz. 36) (wsparcie)
+- **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 36); Pirat Dwóch Haków w Bandanie ×2 (poz. 36); Zwinny Pirat Dwóch Haków ×1 (poz. 36); Wąsaty Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Wąsaty Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 36) (wsparcie)
 
-#### Moustachioed Twinhooks Pirate
+#### Wąsaty Pirat Dwóch Haków
 
 *Wystąpienia: ×4 (poz. 36) · też jako wsparcie.*
 
@@ -1481,7 +1481,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Bandana-wearing Twinhooks Pirate
+#### Pirat Dwóch Haków w Bandanie
 
 *Wystąpienia: ×2 (poz. 36).*
 
@@ -1531,7 +1531,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Agile Twinhooks Pirate
+#### Zwinny Pirat Dwóch Haków
 
 *Wystąpienia: ×1 (poz. 36).*
 
@@ -1588,7 +1588,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 - **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
-#### Tough Twinhooks Pirate
+#### Krzepki Pirat Dwóch Haków
 
 *Wystąpienia: ×4 (poz. 36) · też jako wsparcie.*
 
@@ -1648,9 +1648,9 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 ### Etap 5-16 · Piraci
 
-- **Fala 1:** Moustachioed Twinhooks Pirate ×2 (poz. 36); Bandana-wearing Twinhooks Pirate ×4 (poz. 36); Moustachioed Twinhooks Pirate ×1 (poz. 36) (wsparcie); Moustachioed Twinhooks Pirate ×1 (poz. 36) (wsparcie); Moustachioed Twinhooks Pirate ×1 (poz. 36) (wsparcie); Moustachioed Twinhooks Pirate ×1 (poz. 36) (wsparcie); Agile Twinhooks Pirate ×1 (poz. 36) (wsparcie); Tough Twinhooks Pirate ×1 (poz. 36) (wsparcie)
+- **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 36); Pirat Dwóch Haków w Bandanie ×4 (poz. 36); Wąsaty Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Wąsaty Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Wąsaty Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Wąsaty Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 36) (wsparcie)
 
-#### Moustachioed Twinhooks Pirate
+#### Wąsaty Pirat Dwóch Haków
 
 *Wystąpienia: ×6 (poz. 36) · też jako wsparcie.*
 
@@ -1700,7 +1700,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Bandana-wearing Twinhooks Pirate
+#### Pirat Dwóch Haków w Bandanie
 
 *Wystąpienia: ×4 (poz. 36).*
 
@@ -1750,7 +1750,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Agile Twinhooks Pirate
+#### Zwinny Pirat Dwóch Haków
 
 *Wystąpienia: ×1 (poz. 36) · też jako wsparcie.*
 
@@ -1807,7 +1807,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 - **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
-#### Tough Twinhooks Pirate
+#### Krzepki Pirat Dwóch Haków
 
 *Wystąpienia: ×1 (poz. 36) · też jako wsparcie.*
 
@@ -1867,9 +1867,9 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 ### Etap 5-17 · Piraci 2
 
-- **Fala 1:** Moustachioed Twinhooks Pirate ×2 (poz. 36); Bandana-wearing Twinhooks Pirate ×3 (poz. 36); Tough Twinhooks Pirate ×1 (poz. 36); Moustachioed Twinhooks Pirate ×1 (poz. 36) (wsparcie); Bandana-wearing Twinhooks Pirate ×1 (poz. 36) (wsparcie); Moustachioed Twinhooks Pirate ×1 (poz. 36) (wsparcie); Bandana-wearing Twinhooks Pirate ×1 (poz. 36) (wsparcie); Agile Twinhooks Pirate ×1 (poz. 36) (wsparcie); Tough Twinhooks Pirate ×1 (poz. 36) (wsparcie)
+- **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 36); Pirat Dwóch Haków w Bandanie ×3 (poz. 36); Krzepki Pirat Dwóch Haków ×1 (poz. 36); Wąsaty Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 36) (wsparcie); Wąsaty Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 36) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 36) (wsparcie)
 
-#### Moustachioed Twinhooks Pirate
+#### Wąsaty Pirat Dwóch Haków
 
 *Wystąpienia: ×4 (poz. 36) · też jako wsparcie.*
 
@@ -1919,7 +1919,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Bandana-wearing Twinhooks Pirate
+#### Pirat Dwóch Haków w Bandanie
 
 *Wystąpienia: ×5 (poz. 36) · też jako wsparcie.*
 
@@ -1969,7 +1969,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Tough Twinhooks Pirate
+#### Krzepki Pirat Dwóch Haków
 
 *Wystąpienia: ×2 (poz. 36) · też jako wsparcie.*
 
@@ -2027,7 +2027,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Na Linię Frontu!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
 - **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
-#### Agile Twinhooks Pirate
+#### Zwinny Pirat Dwóch Haków
 
 *Wystąpienia: ×1 (poz. 36) · też jako wsparcie.*
 
@@ -2086,10 +2086,10 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 ### Etap 5-18 · Fale
 
-- **Fala 1:** Whale of the Porous Hand Mermaid ×5 (poz. 37)
-- **Fala 2:** Whale of the Porous Hand Mermaid ×5 (poz. 37); Whale of the Porous Hand Soldier Mermaid ×1 (poz. 37)
+- **Fala 1:** Syrena Wieloryb Porowatej Dłoni ×5 (poz. 37)
+- **Fala 2:** Syrena Wieloryb Porowatej Dłoni ×5 (poz. 37); Syrena Żołnierz Wieloryb Porowatej Dłoni ×1 (poz. 37)
 
-#### Whale of the Porous Hand Mermaid
+#### Syrena Wieloryb Porowatej Dłoni
 
 *Wystąpienia: ×10 (poz. 37).*
 
@@ -2135,7 +2135,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Połączony Ból** — po śmierci zadaje połączonym Syrenom 10 obrażeń i nakłada im 2 Wzrost Obrażeń w następnej turze.
 powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
 
-#### Whale of the Porous Hand Soldier Mermaid
+#### Syrena Żołnierz Wieloryb Porowatej Dłoni
 
 *Wystąpienia: ×1 (poz. 37).*
 
@@ -2189,12 +2189,12 @@ powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
 
 ### Etap 5-19 · Fale 2
 
-- **Fala 1:** Whale of the Porous Hand Mermaid ×5 (poz. 38)
-- **Fala 2:** Whale of the Porous Hand Mermaid ×4 (poz. 38); Whale of the Porous Hand Soldier Mermaid ×1 (poz. 38)
-- **Fala 3:** Whale of the Porous Hand Mermaid ×3 (poz. 38); Whale of the Porous Hand Soldier Mermaid ×2 (poz. 38)
-- **Fala 4:** Whale of the Porous Hand Mermaid ×3 (poz. 38); Whale of the Porous Hand Soldier Mermaid ×3 (poz. 38)
+- **Fala 1:** Syrena Wieloryb Porowatej Dłoni ×5 (poz. 38)
+- **Fala 2:** Syrena Wieloryb Porowatej Dłoni ×4 (poz. 38); Syrena Żołnierz Wieloryb Porowatej Dłoni ×1 (poz. 38)
+- **Fala 3:** Syrena Wieloryb Porowatej Dłoni ×3 (poz. 38); Syrena Żołnierz Wieloryb Porowatej Dłoni ×2 (poz. 38)
+- **Fala 4:** Syrena Wieloryb Porowatej Dłoni ×3 (poz. 38); Syrena Żołnierz Wieloryb Porowatej Dłoni ×3 (poz. 38)
 
-#### Whale of the Porous Hand Mermaid
+#### Syrena Wieloryb Porowatej Dłoni
 
 *Wystąpienia: ×15 (poz. 38).*
 
@@ -2240,7 +2240,7 @@ powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
 - **Połączony Ból** — po śmierci zadaje połączonym Syrenom 10 obrażeń i nakłada im 2 Wzrost Obrażeń w następnej turze.
 powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
 
-#### Whale of the Porous Hand Soldier Mermaid
+#### Syrena Żołnierz Wieloryb Porowatej Dłoni
 
 *Wystąpienia: ×6 (poz. 38).*
 
@@ -3507,10 +3507,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Etap 5-22 · Przyjęcie na Wycieczkowcu 3
 
-- **Fala 1:** Whale of the Thousand Strands Mermaid ×5 (poz. 35)
-- **Fala 2:** Whale of the Thousand Strands Mermaid ×5 (poz. 35)
+- **Fala 1:** Syrena Wieloryb Tysiąca Pasm ×5 (poz. 35)
+- **Fala 2:** Syrena Wieloryb Tysiąca Pasm ×5 (poz. 35)
 
-#### Whale of the Thousand Strands Mermaid
+#### Syrena Wieloryb Tysiąca Pasm
 
 *Wystąpienia: ×10 (poz. 35).*
 
@@ -3556,10 +3556,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Etap 5-23 · Przyjęcie na Wycieczkowcu 4
 
-- **Fala 1:** Whale of the Thousand Strands Mermaid ×5 (poz. 35)
-- **Fala 2:** Whale of the Thousand Strands Mermaid ×5 (poz. 35)
+- **Fala 1:** Syrena Wieloryb Tysiąca Pasm ×5 (poz. 35)
+- **Fala 2:** Syrena Wieloryb Tysiąca Pasm ×5 (poz. 35)
 
-#### Whale of the Thousand Strands Mermaid
+#### Syrena Wieloryb Tysiąca Pasm
 
 *Wystąpienia: ×10 (poz. 35).*
 
@@ -3605,9 +3605,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Etap 5-25 · Wielorybnik
 
-- **Fala 1:** Pallidified Thing-Pirate ×3 (poz. 36); Pallidified Thing-Hook ×2 (poz. 36); Pallidified Thing-Pirate ×1 (poz. 36) (wsparcie); Pallidified Thing-Hook ×1 (poz. 36) (wsparcie); Pallid White Mermaid ×1 (poz. 36) (wsparcie); Pallidified Thing-Hook ×1 (poz. 36) (wsparcie); Pallid White Mermaid ×1 (poz. 36) (wsparcie); Pallid White Mermaid ×1 (poz. 36) (wsparcie)
+- **Fala 1:** Pobladły Stwór - Pirat ×3 (poz. 36); Pobladły Stwór - Hak ×2 (poz. 36); Pobladły Stwór - Pirat ×1 (poz. 36) (wsparcie); Pobladły Stwór - Hak ×1 (poz. 36) (wsparcie); Blada Biała Syrena ×1 (poz. 36) (wsparcie); Pobladły Stwór - Hak ×1 (poz. 36) (wsparcie); Blada Biała Syrena ×1 (poz. 36) (wsparcie); Blada Biała Syrena ×1 (poz. 36) (wsparcie)
 
-#### Pallidified Thing-Pirate
+#### Pobladły Stwór - Pirat
 
 *Wystąpienia: ×4 (poz. 36) · też jako wsparcie.*
 
@@ -3657,7 +3657,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
 - **Organiczny Oddech** — jeżeli to ta jednostka zadała cios kończący, nakłada 5 Oddechu wszystkim Zbielałym sojusznikom. Nakłada 1 Licznika Oddechu
 
-#### Pallidified Thing-Hook
+#### Pobladły Stwór - Hak
 
 *Wystąpienia: ×4 (poz. 36) · też jako wsparcie.*
 
@@ -3707,7 +3707,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
 - **Organiczne Twardnienie** — jeżeli to ta jednostka zadała cios kończący, nakłada 1 Ochrony i 2 Wzrost Poziomu Obrony wszystkim sojusznikom.
 
-#### Pallid White Mermaid
+#### Blada Biała Syrena
 
 *Wystąpienia: ×3 (poz. 36) · też jako wsparcie.*
 
@@ -3749,9 +3749,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Etap 5-26 · Jezioro i Motyl
 
-- **Fala 1:** Pallidified Thing-Shield ×3 (poz. 36); Pallid White Mermaid ×2 (poz. 36); Pallidified Thing-Shield ×1 (poz. 36) (wsparcie); Pallidified Thing-Club ×1 (poz. 36) (wsparcie); Pallid White Mermaid ×1 (poz. 36) (wsparcie); Pallidified Thing-Shield ×1 (poz. 36) (wsparcie); Pallidified Thing-Club ×1 (poz. 36) (wsparcie); Pallid White Mermaid ×1 (poz. 36) (wsparcie)
+- **Fala 1:** Pobladły Stwór - Tarcza ×3 (poz. 36); Blada Biała Syrena ×2 (poz. 36); Pobladły Stwór - Tarcza ×1 (poz. 36) (wsparcie); Pobladły Stwór - Pałka ×1 (poz. 36) (wsparcie); Blada Biała Syrena ×1 (poz. 36) (wsparcie); Pobladły Stwór - Tarcza ×1 (poz. 36) (wsparcie); Pobladły Stwór - Pałka ×1 (poz. 36) (wsparcie); Blada Biała Syrena ×1 (poz. 36) (wsparcie)
 
-#### Pallidified Thing-Shield
+#### Pobladły Stwór - Tarcza
 
 *Wystąpienia: ×5 (poz. 36) · też jako wsparcie.*
 
@@ -3802,7 +3802,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Gromadzący się Materiał Organiczny** — Poziom Obrony +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
 - **Rozpadający się Materiał Nieorganiczny** — jeżeli ginie sojusznik, zyskuje 1 Kruchości w następnej turze
 
-#### Pallid White Mermaid
+#### Blada Biała Syrena
 
 *Wystąpienia: ×4 (poz. 36) · też jako wsparcie.*
 
@@ -3842,7 +3842,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
 - **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
 
-#### Pallidified Thing-Club
+#### Pobladły Stwór - Pałka
 
 *Wystąpienia: ×2 (poz. 36) · też jako wsparcie.*
 
@@ -3889,9 +3889,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Etap 5-27 · Jezioro i Motyl 2
 
-- **Fala 1:** Pallid White Mermaid ×3 (poz. 37); Pallid Entwined Mermaid ×2 (poz. 37); Pallid White Mermaid ×1 (poz. 37) (wsparcie); Pallid Entwined Mermaid ×1 (poz. 37) (wsparcie); Pallid White Mermaid ×1 (poz. 37) (wsparcie); Pallid Entwined Mermaid ×1 (poz. 37) (wsparcie); Pallid White Mermaid ×1 (poz. 37) (wsparcie)
+- **Fala 1:** Blada Biała Syrena ×3 (poz. 37); Blada Spleciona Syrena ×2 (poz. 37); Blada Biała Syrena ×1 (poz. 37) (wsparcie); Blada Spleciona Syrena ×1 (poz. 37) (wsparcie); Blada Biała Syrena ×1 (poz. 37) (wsparcie); Blada Spleciona Syrena ×1 (poz. 37) (wsparcie); Blada Biała Syrena ×1 (poz. 37) (wsparcie)
 
-#### Pallid White Mermaid
+#### Blada Biała Syrena
 
 *Wystąpienia: ×6 (poz. 37) · też jako wsparcie.*
 
@@ -3931,7 +3931,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
 - **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
 
-#### Pallid Entwined Mermaid
+#### Blada Spleciona Syrena
 
 *Wystąpienia: ×4 (poz. 37) · też jako wsparcie.*
 
@@ -3973,9 +3973,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Etap 5-29 · Jezioro i Motyl 3
 
-- **Fala 1:** Pallidified Thing-Shield ×2 (poz. 37); Pallidified Thing-Pirate ×2 (poz. 37); Pallidified Thing-Club ×1 (poz. 37) (wsparcie); Pallidified Thing-Hook ×1 (poz. 37) (wsparcie); Pallidified Thing-Club ×1 (poz. 37) (wsparcie); Pallidified Thing-Hook ×1 (poz. 37) (wsparcie); Pallidified Thing-Hook ×1 (poz. 37) (wsparcie); Pallidified Thing-Shield ×1 (poz. 37) (wsparcie); Pallidified Thing-Club ×1 (poz. 37) (wsparcie); Pallidified Thing-Pirate ×1 (poz. 37) (wsparcie); Pallid White Mermaid ×1 (poz. 37) (wsparcie); Pallid White Mermaid ×1 (poz. 37) (wsparcie); Pallid Entwined Mermaid ×1 (poz. 37) (wsparcie); Pallidified Thing-Hook ×1 (poz. 37) (wsparcie); Pallid White Mermaid ×1 (poz. 37) (wsparcie); Pallid Entwined Mermaid ×1 (poz. 37) (wsparcie); Pallidified Thing-Hook ×1 (poz. 37) (wsparcie); Pallid White Mermaid ×1 (poz. 37) (wsparcie); Pallid Entwined Mermaid ×1 (poz. 37) (wsparcie)
+- **Fala 1:** Pobladły Stwór - Tarcza ×2 (poz. 37); Pobladły Stwór - Pirat ×2 (poz. 37); Pobladły Stwór - Pałka ×1 (poz. 37) (wsparcie); Pobladły Stwór - Hak ×1 (poz. 37) (wsparcie); Pobladły Stwór - Pałka ×1 (poz. 37) (wsparcie); Pobladły Stwór - Hak ×1 (poz. 37) (wsparcie); Pobladły Stwór - Hak ×1 (poz. 37) (wsparcie); Pobladły Stwór - Tarcza ×1 (poz. 37) (wsparcie); Pobladły Stwór - Pałka ×1 (poz. 37) (wsparcie); Pobladły Stwór - Pirat ×1 (poz. 37) (wsparcie); Blada Biała Syrena ×1 (poz. 37) (wsparcie); Blada Biała Syrena ×1 (poz. 37) (wsparcie); Blada Spleciona Syrena ×1 (poz. 37) (wsparcie); Pobladły Stwór - Hak ×1 (poz. 37) (wsparcie); Blada Biała Syrena ×1 (poz. 37) (wsparcie); Blada Spleciona Syrena ×1 (poz. 37) (wsparcie); Pobladły Stwór - Hak ×1 (poz. 37) (wsparcie); Blada Biała Syrena ×1 (poz. 37) (wsparcie); Blada Spleciona Syrena ×1 (poz. 37) (wsparcie)
 
-#### Pallidified Thing-Shield
+#### Pobladły Stwór - Tarcza
 
 *Wystąpienia: ×3 (poz. 37) · też jako wsparcie.*
 
@@ -4026,7 +4026,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Gromadzący się Materiał Organiczny** — Poziom Obrony +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
 - **Rozpadający się Materiał Nieorganiczny** — jeżeli ginie sojusznik, zyskuje 1 Kruchości w następnej turze
 
-#### Pallidified Thing-Pirate
+#### Pobladły Stwór - Pirat
 
 *Wystąpienia: ×3 (poz. 37) · też jako wsparcie.*
 
@@ -4076,7 +4076,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
 - **Organiczny Oddech** — jeżeli to ta jednostka zadała cios kończący, nakłada 5 Oddechu wszystkim Zbielałym sojusznikom. Nakłada 1 Licznika Oddechu
 
-#### Pallidified Thing-Club
+#### Pobladły Stwór - Pałka
 
 *Wystąpienia: ×3 (poz. 37) · też jako wsparcie.*
 
@@ -4121,7 +4121,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Spleciony Materiał Organiczny** — Poziom Ataku +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
 - **Rozrzucony Materiał Nieorganiczny** — jeżeli ginie sojusznik, zyskuje 1 Spadek Mocy Ataku w następnej turze
 
-#### Pallidified Thing-Hook
+#### Pobladły Stwór - Hak
 
 *Wystąpienia: ×5 (poz. 37) · też jako wsparcie.*
 
@@ -4171,7 +4171,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
 - **Organiczne Twardnienie** — jeżeli to ta jednostka zadała cios kończący, nakłada 1 Ochrony i 2 Wzrost Poziomu Obrony wszystkim sojusznikom.
 
-#### Pallid White Mermaid
+#### Blada Biała Syrena
 
 *Wystąpienia: ×4 (poz. 37) · też jako wsparcie.*
 
@@ -4211,7 +4211,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
 - **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
 
-#### Pallid Entwined Mermaid
+#### Blada Spleciona Syrena
 
 *Wystąpienia: ×3 (poz. 37) · też jako wsparcie.*
 
@@ -4253,9 +4253,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ### Etap 5-30 · Harpuny
 
-- **Fala 1:** Moustachioed Twinhooks Pirate ×2 (poz. 38); Bandana-wearing Twinhooks Pirate ×1 (poz. 38); Agile Twinhooks Pirate ×1 (poz. 38); Tough Twinhooks Pirate ×1 (poz. 38); Moustachioed Twinhooks Pirate ×1 (poz. 38) (wsparcie); Bandana-wearing Twinhooks Pirate ×1 (poz. 38) (wsparcie); Agile Twinhooks Pirate ×1 (poz. 38) (wsparcie); Tough Twinhooks Pirate ×1 (poz. 38) (wsparcie); Bandana-wearing Twinhooks Pirate ×1 (poz. 38) (wsparcie); Agile Twinhooks Pirate ×1 (poz. 38) (wsparcie); Moustachioed Twinhooks Pirate ×1 (poz. 38) (wsparcie); Bandana-wearing Twinhooks Pirate ×1 (poz. 38) (wsparcie); Agile Twinhooks Pirate ×1 (poz. 38) (wsparcie); Tough Twinhooks Pirate ×1 (poz. 38) (wsparcie); Agile Twinhooks Pirate ×1 (poz. 38) (wsparcie); Tough Twinhooks Pirate ×1 (poz. 38) (wsparcie)
+- **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 38); Pirat Dwóch Haków w Bandanie ×1 (poz. 38); Zwinny Pirat Dwóch Haków ×1 (poz. 38); Krzepki Pirat Dwóch Haków ×1 (poz. 38); Wąsaty Pirat Dwóch Haków ×1 (poz. 38) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 38) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 38) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 38) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 38) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 38) (wsparcie); Wąsaty Pirat Dwóch Haków ×1 (poz. 38) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 38) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 38) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 38) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 38) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 38) (wsparcie)
 
-#### Moustachioed Twinhooks Pirate
+#### Wąsaty Pirat Dwóch Haków
 
 *Wystąpienia: ×4 (poz. 38) · też jako wsparcie.*
 
@@ -4305,7 +4305,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Bandana-wearing Twinhooks Pirate
+#### Pirat Dwóch Haków w Bandanie
 
 *Wystąpienia: ×4 (poz. 38) · też jako wsparcie.*
 
@@ -4355,7 +4355,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 
-#### Agile Twinhooks Pirate
+#### Zwinny Pirat Dwóch Haków
 
 *Wystąpienia: ×5 (poz. 38) · też jako wsparcie.*
 
@@ -4412,7 +4412,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
 - **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
 
-#### Tough Twinhooks Pirate
+#### Krzepki Pirat Dwóch Haków
 
 *Wystąpienia: ×4 (poz. 38) · też jako wsparcie.*
 
@@ -4472,11 +4472,11 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 ### Etap 5-32 · Starszy Brat
 
-- **Fala 1:** Sturdy Little Brother of the Middle ×2 (poz. 40); Stern Little Brother of the Middle ×3 (poz. 40)
-- **Fala 2:** Sturdy Little Brother of the Middle ×3 (poz. 40); Stern Little Brother of the Middle ×2 (poz. 40)
-- **Fala 3:** Ricardo ×1 (poz. 60); Sturdy Little Brother of the Middle ×1 (poz. 40); Stern Little Brother of the Middle ×1 (poz. 40); Sturdy Little Brother of the Middle ×1 (poz. 40) (wsparcie); Stern Little Brother of the Middle ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Krzepki Młodszy Brat Środkowego Palca ×2 (poz. 40); Surowy Młodszy Brat Środkowego Palca ×3 (poz. 40)
+- **Fala 2:** Krzepki Młodszy Brat Środkowego Palca ×3 (poz. 40); Surowy Młodszy Brat Środkowego Palca ×2 (poz. 40)
+- **Fala 3:** Ricardo ×1 (poz. 60); Krzepki Młodszy Brat Środkowego Palca ×1 (poz. 40); Surowy Młodszy Brat Środkowego Palca ×1 (poz. 40); Krzepki Młodszy Brat Środkowego Palca ×1 (poz. 40) (wsparcie); Surowy Młodszy Brat Środkowego Palca ×1 (poz. 40) (wsparcie)
 
-#### Sturdy Little Brother of the Middle
+#### Krzepki Młodszy Brat Środkowego Palca
 
 *Wystąpienia: ×7 (poz. 40) · też jako wsparcie.*
 
@@ -4543,7 +4543,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
-#### Stern Little Brother of the Middle
+#### Surowy Młodszy Brat Środkowego Palca
 
 *Wystąpienia: ×7 (poz. 40) · też jako wsparcie.*
 
@@ -4709,9 +4709,9 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 ### Etap 5-35 · Rafy
 
-- **Fala 1:** Pallid Blue Mermaid ×4 (poz. 37); Pallid Blue Mermaid ×1 (poz. 37) (wsparcie); Pallid Blue Mermaid ×1 (poz. 37) (wsparcie); Pallid Blue Mermaid ×1 (poz. 37) (wsparcie); Pallid Blue Mermaid ×1 (poz. 37) (wsparcie); Pallid and Blue Mermaid ×1 (poz. 37) (wsparcie)
+- **Fala 1:** Blada Błękitna Syrena ×4 (poz. 37); Blada Błękitna Syrena ×1 (poz. 37) (wsparcie); Blada Błękitna Syrena ×1 (poz. 37) (wsparcie); Blada Błękitna Syrena ×1 (poz. 37) (wsparcie); Blada Błękitna Syrena ×1 (poz. 37) (wsparcie); Blada i Błękitna Syrena ×1 (poz. 37) (wsparcie)
 
-#### Pallid Blue Mermaid
+#### Blada Błękitna Syrena
 
 *Wystąpienia: ×8 (poz. 37) · też jako wsparcie.*
 
@@ -4751,7 +4751,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
 - **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
 
-#### Pallid and Blue Mermaid
+#### Blada i Błękitna Syrena
 
 *Wystąpienia: ×1 (poz. 37) · też jako wsparcie.*
 
@@ -4793,9 +4793,9 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 ### Etap 5-37 · Blady Wieloryb
 
-- **Fala 1:** Pallid Blue Mermaid ×4 (poz. 39); Pallid and Blue Mermaid ×1 (poz. 39); Pallid Blue Mermaid ×1 (poz. 39) (wsparcie); Pallid and Blue Mermaid ×1 (poz. 39) (wsparcie); Pallid Blue Mermaid ×1 (poz. 39) (wsparcie); Pallid and Blue Mermaid ×1 (poz. 39) (wsparcie); Pallid Blue Mermaid ×1 (poz. 39) (wsparcie)
+- **Fala 1:** Blada Błękitna Syrena ×4 (poz. 39); Blada i Błękitna Syrena ×1 (poz. 39); Blada Błękitna Syrena ×1 (poz. 39) (wsparcie); Blada i Błękitna Syrena ×1 (poz. 39) (wsparcie); Blada Błękitna Syrena ×1 (poz. 39) (wsparcie); Blada i Błękitna Syrena ×1 (poz. 39) (wsparcie); Blada Błękitna Syrena ×1 (poz. 39) (wsparcie)
 
-#### Pallid Blue Mermaid
+#### Blada Błękitna Syrena
 
 *Wystąpienia: ×7 (poz. 39) · też jako wsparcie.*
 
@@ -4835,7 +4835,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
 - **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
 
-#### Pallid and Blue Mermaid
+#### Blada i Błękitna Syrena
 
 *Wystąpienia: ×3 (poz. 39) · też jako wsparcie.*
 
@@ -4877,7 +4877,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 ## Pula Canto V · część 2 (`a1c5p2`) — jednostki bez przypisanego etapu
 
-#### Sturdy Little Brother of the Middle
+#### Krzepki Młodszy Brat Środkowego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4939,7 +4939,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
-#### Stern Little Brother of the Middle
+#### Surowy Młodszy Brat Środkowego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5001,7 +5001,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
-#### Pallidified Thing-Club
+#### Pobladły Stwór - Pałka
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5046,7 +5046,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Spleciony Materiał Organiczny** — Poziom Ataku +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
 - **Rozrzucony Materiał Nieorganiczny** — jeżeli ginie sojusznik, zyskuje 1 Spadek Mocy Ataku w następnej turze
 
-#### Pallidified Thing-Shield
+#### Pobladły Stwór - Tarcza
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5097,7 +5097,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Gromadzący się Materiał Organiczny** — Poziom Obrony +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
 - **Rozpadający się Materiał Nieorganiczny** — jeżeli ginie sojusznik, zyskuje 1 Kruchości w następnej turze
 
-#### Pallidified Thing-Hook
+#### Pobladły Stwór - Hak
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5147,7 +5147,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
 - **Organiczny Oddech** — jeżeli to ta jednostka zadała cios kończący, nakłada 5 Oddechu wszystkim Zbielałym sojusznikom. Nakłada 1 Licznika Oddechu
 
-#### Pallidified Thing-Pirate
+#### Pobladły Stwór - Pirat
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5197,7 +5197,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
 - **Organiczne Twardnienie** — jeżeli to ta jednostka zadała cios kończący, nakłada 1 Ochrony i 2 Wzrost Poziomu Obrony wszystkim sojusznikom.
 
-#### Pallid White Mermaid
+#### Blada Biała Syrena
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5237,7 +5237,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
 - **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
 
-#### Pallid Blue Mermaid
+#### Blada Błękitna Syrena
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5277,7 +5277,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
 - **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
 
-#### Pallid Entwined Mermaid
+#### Blada Spleciona Syrena
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5497,7 +5497,7 @@ Koniec tury: jeżeli jest w Panice, dochodzi do siebie i SP wraca do 0.
 - **Bezduszna Decyzja** — Początek Fazy 2: przywraca HP do maksimum; Queequeg i Starbuck nie uruchamiają już pasywki Captain's Orders. Ponadto Queequeg nie przechodzi w Przełamanie, nawet gdy wartość jej Bariery Wsparcia osiągnie 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Effloresced E.G.O::GasHarpoon
+#### Rozkwitłe E.G.O::Harpun Gazowy
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5572,7 +5572,7 @@ Koniec tury: jeżeli [Ego Starbucka] wynosi 0, przechodzi w Przełamanie w nast�
 - **Przebijający Harpun** — w tej fazie, przy trafieniu krytycznym, nakłada o 1 więcej negatywnych Efektów efektami Umiejętności.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Effloresced E.G.O::GasHarpoon
+#### Rozkwitłe E.G.O::Harpun Gazowy
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5674,7 +5674,7 @@ zadaje o 1% więcej obrażeń za każde 0.75% utraconego HP
 
 *Brak danych o umiejętnościach.*
 
-#### Blinded Pequod Town Villager
+#### Oślepiony Mieszkaniec Miasteczka Pequod
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5732,7 +5732,7 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 - **Wstrzyknięta Nienawiść i Wrogość** — Koniec tury: przy 50% HP lub mniej zyskuje 1 Wzrost Mocy Ataku w następnej turze. (1 raz na walkę)
 - **Napierające Pobladnienie** — Koniec tury: przy SP poniżej 0, 50% szans na zmianę wzorca Umiejętności.
 
-#### Gagged Pequod Town Villager
+#### Zakneblowany Mieszkaniec Miasteczka Pequod
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5796,7 +5796,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ### Spotkanie 6
 
-- **Fala 1:** ??? ×1 (poz. 39); Blinded Pequod Town Villager ×1 (poz. 39) (wsparcie); Gagged Pequod Town Villager ×1 (poz. 39) (wsparcie)
+- **Fala 1:** ??? ×1 (poz. 39); Oślepiony Mieszkaniec Miasteczka Pequod ×1 (poz. 39) (wsparcie); Zakneblowany Mieszkaniec Miasteczka Pequod ×1 (poz. 39) (wsparcie)
 
 #### ???
 
@@ -5885,7 +5885,7 @@ do rozpoczęcia Fazy 2 jej HP nie spada poniżej 1.
 Początek Fazy 2: przywraca HP do 50% Maks. HP i przywołuje 4 sojuszników; na początku każdej tury nakłada [Piętno Zdobyczy] na 1 wroga z najniższym procentem aktualnego HP.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Blinded Pequod Town Villager
+#### Oślepiony Mieszkaniec Miasteczka Pequod
 
 *Wystąpienia: ×1 (poz. 39) · też jako wsparcie.*
 
@@ -5955,7 +5955,7 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 - **Wstrzyknięta Nienawiść i Wrogość** — Koniec tury: przy 50% HP lub mniej zyskuje 1 Wzrost Mocy Ataku w następnej turze. (1 raz na walkę)
 - **Napierające Pobladnienie** — Koniec tury: przy SP poniżej 0, 50% szans na zmianę wzorca Umiejętności.
 
-#### Gagged Pequod Town Villager
+#### Zakneblowany Mieszkaniec Miasteczka Pequod
 
 *Wystąpienia: ×1 (poz. 39) · też jako wsparcie.*
 
@@ -6027,9 +6027,9 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 
 ### Spotkanie 9
 
-- **Fala 1:** Ambling Pearl ×1 (poz. 39); Zielony Śluz ×1 (poz. 39) (wsparcie)
+- **Fala 1:** Krocząca Perła ×1 (poz. 39); Zielony Śluz ×1 (poz. 39) (wsparcie)
 
-#### Ambling Pearl
+#### Krocząca Perła
 
 *Wystąpienia: ×1 (poz. 39).*
 
@@ -6055,7 +6055,7 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 
 *Opis:* Część
 
-##### Pearl
+##### Perła
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -6272,9 +6272,9 @@ gdy dochodzi do siebie z Przełamania, zyskuje 10 Green Slime.
 
 ### Spotkanie 12
 
-- **Fala 1:** Skin Prophet ×1 (poz. 39); Candle ×4 (poz. 39)
+- **Fala 1:** Prorok Skóry ×1 (poz. 39); Świeca ×4 (poz. 39)
 
-#### Skin Prophet
+#### Prorok Skóry
 
 *Wystąpienia: ×1 (poz. 39).*
 
@@ -6346,7 +6346,7 @@ gdy dochodzi do siebie z Przełamania, zyskuje 10 Green Slime.
 
 - **Odparta Ciemność** — co 4 tury od zgaszenia światła, jeżeli są zgaszone Candle, zapala je sama. HP wszystkich Candle spada do 1.
 
-#### Candle
+#### Świeca
 
 *Wystąpienia: ×4 (poz. 39).*
 
@@ -6360,7 +6360,7 @@ gdy dochodzi do siebie z Przełamania, zyskuje 10 Green Slime.
 
 **Części (anatomia):**
 
-##### Candle
+##### Świeca
 
 | Parametr   | Wartość                                                                                                                                                     |
 | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -6513,9 +6513,9 @@ gdy Tarcza się wyczerpie, Candle gasną w następnej turze.
 
 ### Spotkanie 14
 
-- **Fala 1:** Dream-Devouring Siltcurrent ×1 (poz. 40); Flotsam ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Mułowy Prąd Pożerający Sny ×1 (poz. 40); Dryfujące Szczątki ×1 (poz. 40) (wsparcie)
 
-#### Dream-Devouring Siltcurrent
+#### Mułowy Prąd Pożerający Sny
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -6541,7 +6541,7 @@ gdy Tarcza się wyczerpie, Candle gasną w następnej turze.
 
 *Opis:* Część
 
-##### Fluorescence
+##### Jarzeniówka
 
 | Parametr          | Wartość                                                                                                                                                                                      |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -6609,7 +6609,7 @@ część Fluorescence odrasta po 2 turach.
 zwiększa Licznik Oddechu o 3. od 2. tury, jeżeli część Fluorescence jest zniszczona, zyskuje w tej turze 2 Paraliżu i 2 Spadek Obrażeń.
 - **Mętny Nurt** — od 2. tury nakłada 1 Wiązania i 1 Paraliżu Tożsamościom bez [Odłamek Świetlówki]; Tożsamości bez [Odłamek Świetlówki] tracą 3 SP.
 
-#### Flotsam
+#### Dryfujące Szczątki
 
 *Wystąpienia: ×1 (poz. 40) · też jako wsparcie.*
 
@@ -6623,7 +6623,7 @@ zwiększa Licznik Oddechu o 3. od 2. tury, jeżeli część Fluorescence jest zn
 
 **Części (anatomia):**
 
-##### Flotsam
+##### Dryfujące Szczątki
 
 | Parametr   | Wartość                                                                                                                                               |
 | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -6923,9 +6923,9 @@ Początek tury: przy SP równym -45, na koniec tury dochodzi do siebie z Paniki 
 
 ### Spotkanie 16
 
-- **Fala 1:** Effloresced E.G.O::GasHarpoon ×1 (poz. 40)
+- **Fala 1:** Rozkwitłe E.G.O::Harpun Gazowy ×1 (poz. 40)
 
-#### Effloresced E.G.O::GasHarpoon
+#### Rozkwitłe E.G.O::Harpun Gazowy
 
 *Wystąpienia: ×1 (poz. 40).*
 

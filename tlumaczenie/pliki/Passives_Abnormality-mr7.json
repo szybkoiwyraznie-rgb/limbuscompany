@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=137901].desc": {
-      "pl": "otrzymuje o 50% mniej końcowych obrażeń, jeżeli „Uczeń Kciuka - Lucio” jest na polu walki",
+      "pl": "otrzymuje o 50% mniej końcowych obrażeń, jeżeli „Uczeń z Kciuka - Lucio” jest na polu walki",
       "kr_sha256": "b41b62057f3d690488a6e398968b6cc3165367036b1b81bc1cf2f8e03f048efe",
       "en_sha256": "7892d6e14d1ef9da2e567a4a6f405ae84205bde519d69631eb1d698c5354669d",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=137906].desc": {
-      "pl": "gdy „Uczeń Kciuka - Lucio” zostanie pokonany, uruchamia się passivka „Time to Hunt”",
+      "pl": "gdy „Uczeń z Kciuka - Lucio” zostanie pokonany, uruchamia się passivka „Time to Hunt”",
       "kr_sha256": "7f774de36d258a250d99c96ed3843f400b6b2f29fe0babd75c23363b417c23ba",
       "en_sha256": "ce12c62be7f84cd74837453d6908238df8f419bffc78de931eac21f43212c655",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=137909].desc": {
-      "pl": "gdy jednostka zostanie trafiona albo gdy „Uczeń Kciuka - Lucio” zostanie pokonany, zyskuje [ObsessionAndGreed] w następnej turze",
+      "pl": "gdy jednostka zostanie trafiona albo gdy „Uczeń z Kciuka - Lucio” zostanie pokonany, zyskuje [ObsessionAndGreed] w następnej turze",
       "kr_sha256": "c294808c0ab08db3931dbe5695abfe1e7485a4269100c63d3d877e3cc2c502f3",
       "en_sha256": "83bde8d4b4fb00373c2fe1bf96ccb99f6c379b848f42e56ddc3f58e3139eac92",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=138001].name": {
-      "pl": "Rien, Ojciec Zastępczy Wskaziciela",
+      "pl": "Rien, Piastun ze Wskaziciela",
       "kr_sha256": "b644d0cbb6f8f8ee404b34815d478e9c0a25e94293b79409bb2deb238696d9ca",
       "en_sha256": "155c82aff6e074ab38ce23b4150f77ced3e6ca9ad7d3f6833e9bce8bb6361498",
       "origin": "ai"
@@ -463,7 +463,7 @@
       "origin": "ai"
     },
     "dataList[id=138801].desc": {
-      "pl": "rozpoczyna walkę ze stanem [HeatingWireOffSpider]\n\nna początku tury, jeżeli jednostka ma 3+ [GotACompliment], zyskuje [HeatingWireOnSpider] i dodatkowo nakłada [Combustion] Umiejętnościami nakładającymi [Laceration]\n- na koniec tury, jeżeli jednostka ma mniej niż 3 [GotACompliment], zmienia [HeatingWireOnSpider] w [HeatingWireOffSpider]\n\njeżeli „Ojciec Środkowego - Matthias” ma [MiddleFatherSwordFour], jednostka nie przechodzi w stan [HeatingWireOffSpider]",
+      "pl": "rozpoczyna walkę ze stanem [HeatingWireOffSpider]\n\nna początku tury, jeżeli jednostka ma 3+ [GotACompliment], zyskuje [HeatingWireOnSpider] i dodatkowo nakłada [Combustion] Umiejętnościami nakładającymi [Laceration]\n- na koniec tury, jeżeli jednostka ma mniej niż 3 [GotACompliment], zmienia [HeatingWireOnSpider] w [HeatingWireOffSpider]\n\njeżeli „Piastun ze Środkowego Palca - Matthias” ma [MiddleFatherSwordFour], jednostka nie przechodzi w stan [HeatingWireOffSpider]",
       "kr_sha256": "db72430a0086eecb900ff5ae0d77c0a80b4cf54b8d0d16a88de275141e8c6405",
       "en_sha256": "b34efebd98c6e1aa22d9ec769b5c16f0f66bcec958e7b05895fa72a70fe9c8ce",
       "origin": "ai"
@@ -535,7 +535,7 @@
       "origin": "ai"
     },
     "dataList[id=141706].desc": {
-      "pl": "gdy Ojciec Serdecznego wchodzi na etap, jeżeli SP jednostki poniżej 20, przywraca SP do 20",
+      "pl": "gdy Piastun z Serdecznego Palca wchodzi na etap, jeżeli SP jednostki poniżej 20, przywraca SP do 20",
       "kr_sha256": "9d87a0ad1513e37e7c6cfdf5e76d5ea29cd7ea5cb882e48f47ab67bb70ab97ad",
       "en_sha256": "64879bc846c1340601077ea87a72e17e376de3713a5324ddc26b36daa9f3732c",
       "origin": "ai"
@@ -547,7 +547,7 @@
       "origin": "ai"
     },
     "dataList[id=141801].desc": {
-      "pl": "- na początku tury, zyskuje 3 [SupportProtect]\n- jeżeli Ojciec Kciuka wygra Starcie i użyje Ataku na cel, następuje po nim „Colpi Sottani” jako Atak Jednostronny przeciwko temu samemu celowi (2 razy na turę)",
+      "pl": "- na początku tury, zyskuje 3 [SupportProtect]\n- jeżeli Piastun z Kciuka wygra Starcie i użyje Ataku na cel, następuje po nim „Colpi Sottani” jako Atak Jednostronny przeciwko temu samemu celowi (2 razy na turę)",
       "kr_sha256": "471c9f8d64e3458ace606507a78a1218eb7e5c47a7a1a58ce776d94fac1cf36f",
       "en_sha256": "0f6318673fd2959dbfd3bb73c8bfbf85ea9a6e7b96fa54391a0cd0f9578fac3f",
       "origin": "ai"

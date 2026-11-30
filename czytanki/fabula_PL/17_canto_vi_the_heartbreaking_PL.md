@@ -2942,7 +2942,7 @@ Even I didn't know that I had access to such power. I just began to feel the pos
 **Heathcliff:** You needn't go this far for my sake. The company won't give two shites about any of this. The other Sinners won't, either. So why are you... why are you trying so hard?
 **Heathcliff:** I don't deserve any of it. I ain't worth—
 **Dante:** Because...
-**Erlking Heathcliff** (*A Distant World*): …….
+**Król Olch Heathcliff** (*A Distant World*): …….
 **Ishmael:** Heathcliff, focus! He's getting away!
 **Heathcliff:** Bollocks...
 **Heathcliff:** Let's crack on for now.
@@ -2975,9 +2975,9 @@ Even I didn't know that I had access to such power. I just began to feel the pos
 *— W trakcie walki —*
 
 **Heathcliff:** Give Catherine... back.
-**Erlking Heathcliff** (*A Distant World*): ... She is forever lost. Her consciousness is broken, scattered to a thousand places.
+**Król Olch Heathcliff** (*A Distant World*): ... She is forever lost. Her consciousness is broken, scattered to a thousand places.
 **Heathcliff:** Shut up! You'll have to do much worse to make me give up!
-**Erlking Heathcliff:** Gah...!
+**Król Olch Heathcliff:** Gah...!
 Heathcliff the Erlking falls to his knees.
 We were less than ten paces from the rooftop; we had to stop him from going up the stairs no matter what.
 **Meursault:** He is bound. I cannot hold him with these chains for much longer; neutralize the target as soon as possible.
@@ -3011,11 +3011,11 @@ We were less than ten paces from the rooftop; we had to stop him from going up t
 But we were too late.
 **Nelly:** Now ascend to the rooftops... Heathcliff.
 **Heathcliff:** ... Nelly? Why are you talking to him...?
-**Erlking Heathcliff** (*A Distant World*): Do you still not understand?
-**Erlking Heathcliff:** It was Nelly who invited me to this manor!
-**Erlking Heathcliff:** She summoned me here, gave me information I needed to utterly destroy that fool Hindley.
-**Erlking Heathcliff:** Oh, and it was Nelly who introduced me to that girl, Isabella.
-**Erlking Heathcliff:** Do not ask me why, for the answer is quite plain. Because we were both tired of enduring!
+**Król Olch Heathcliff** (*A Distant World*): Do you still not understand?
+**Król Olch Heathcliff:** It was Nelly who invited me to this manor!
+**Król Olch Heathcliff:** She summoned me here, gave me information I needed to utterly destroy that fool Hindley.
+**Król Olch Heathcliff:** Oh, and it was Nelly who introduced me to that girl, Isabella.
+**Król Olch Heathcliff:** Do not ask me why, for the answer is quite plain. Because we were both tired of enduring!
 Erlking Heathcliff, now freed by Nelly's hand...
 **Dante:** NO!
 Disappeared to the rooftop of the manor.
@@ -3223,53 +3223,53 @@ Erlking Heathcliff awaits us on the rooftop. Just as Faust expected, the powerfu
 This must be because of the Golden Bough and the 'pure' form of humanity.
 Heathcliff watches us stumbling up the stairs through our exhaustion. He lowers Catherine's coffin to the rooftop floor.
 **Erlking Heathcliff** (*A Distant World*): What a sorry ending to this tale, is it not?
-**Erlking Heathcliff:** You have no idea of the lengths I've gone to destroy both Hindley and Linton. How much I have pushed myself to the brink again and again.
-**Erlking Heathcliff:** This is my own heaven. It is finally within my reach.
+**Król Olch Heathcliff** (*A Distant World*): You have no idea of the lengths I've gone to destroy both Hindley and Linton. How much I have pushed myself to the brink again and again.
+**Król Olch Heathcliff:** This is my own heaven. It is finally within my reach.
 **Heathcliff:** ... Heaven? This shite is your idea of a heaven?
 **Heathcliff:** Look again. You're in hell. Right in the middle of it.
-**Erlking Heathcliff:** When I heard the news of Catherine's passing, I... began to see her face in all things.
-**Erlking Heathcliff:** Even my very own face brought back her memories. Everything in the world became an unending reminder of who Catherine once was.
-**Erlking Heathcliff:** A reminder of the fact that she once existed, only to be forever lost because of me...
-**Erlking Heathcliff:** So... to breathe, to let my heart beat... I had to think of nothing but that singular wish.
-**Erlking Heathcliff:** That burning, unchanging desire. My wish.
+**Król Olch Heathcliff:** When I heard the news of Catherine's passing, I... began to see her face in all things.
+**Król Olch Heathcliff:** Even my very own face brought back her memories. Everything in the world became an unending reminder of who Catherine once was.
+**Król Olch Heathcliff:** A reminder of the fact that she once existed, only to be forever lost because of me...
+**Król Olch Heathcliff:** So... to breathe, to let my heart beat... I had to think of nothing but that singular wish.
+**Król Olch Heathcliff:** That burning, unchanging desire. My wish.
 **Heathcliff:** …….
 **Heathcliff:** To kill every Heathcliff in every world.
-**Erlking Heathcliff:** Yes. That singular wish is the ultimate proof of my love.
-**Erlking Heathcliff:** Through my campaign, I have seen so many versions of Heathcliff. Some grew wrathful. Some begged for mercy, for their lives...
-**Erlking Heathcliff:** But in the end... they all admitted that they all had to perish for the good of Catherine, and willingly forfeited their lives.
-**Erlking Heathcliff:** I found no pleasure in my work.
-**Erlking Heathcliff:** How could I, when I made it my mission to slay those poor, wretched souls? When all of them died so alone, unloved by all that is living, by the world?
-**Erlking Heathcliff:** Did you know that no one ever weeps for Heathcliff's death? So, the task falls to me to bury them. To shed my tears for them. Yet, only silence shall attend my own demise.
+**Król Olch Heathcliff:** Yes. That singular wish is the ultimate proof of my love.
+**Król Olch Heathcliff:** Through my campaign, I have seen so many versions of Heathcliff. Some grew wrathful. Some begged for mercy, for their lives...
+**Król Olch Heathcliff:** But in the end... they all admitted that they all had to perish for the good of Catherine, and willingly forfeited their lives.
+**Król Olch Heathcliff:** I found no pleasure in my work.
+**Król Olch Heathcliff:** How could I, when I made it my mission to slay those poor, wretched souls? When all of them died so alone, unloved by all that is living, by the world?
+**Król Olch Heathcliff:** Did you know that no one ever weeps for Heathcliff's death? So, the task falls to me to bury them. To shed my tears for them. Yet, only silence shall attend my own demise.
 **Heathcliff:** No. Your method's all wrong.
 **Heathcliff:** Of course, I would have given anything to make Catherine happy. Anything. But...
 **Heathcliff:** ... even you, who saw the possibilities of every world... missed something.
-**Erlking Heathcliff:** What do you mean?
+**Król Olch Heathcliff:** What do you mean?
 **Heathcliff:** You said that in every world... Catherine and Heathcliff were destined to be miserable, didn't you?
 **Heathcliff:** But we could have been happy. We just missed that smallest key to happiness.
-**Erlking Heathcliff:** No. No such world exists.
-**Erlking Heathcliff:** Because of me— No, us! Because of our existence, Catherine will...!
+**Król Olch Heathcliff:** No. No such world exists.
+**Król Olch Heathcliff:** Because of me— No, us! Because of our existence, Catherine will...!
 **Heathcliff:** Haaah... Bloody hell. I'm telling you that it's got nothing to do with our existence. The problem was that I wanted to believe that it was.
 **Heathcliff:** All I had to do...
 **Heathcliff:** All I had to do was to get over my embarrassment. That little fear. I just had to scrounge up the smallest morsel of courage to open the door... and talk to her.
-**Erlking Heathcliff:** …….
-**Erlking Heathcliff:** ... But how will you prove your theory when we have nothing left to prove it with?
-**Erlking Heathcliff:** When my Catherine is long gone?!
+**Król Olch Heathcliff:** …….
+**Król Olch Heathcliff:** ... But how will you prove your theory when we have nothing left to prove it with?
+**Król Olch Heathcliff:** When my Catherine is long gone?!
 **Heathcliff:** Right.
 **Heathcliff:** I can't change the past, like you said. I can't prove it to you, either. Maybe none of this matters in the end, and Catherine might never wake up again no matter what I do. But...
 **Heathcliff:** ... I'm here anyway. On this rooftop.
 **Heathcliff:** Do... you understand what that means?
-**Erlking Heathcliff:** …….
+**Król Olch Heathcliff:** …….
 **Heathcliff:** You, me... we're both wretches. I understand that...
 **Heathcliff:** But... I refuse to break like you did. Leaping from world to world, seeking to kill everyone that you deemed to be the cause of that misery...
 **Heathcliff:** ... No matter how broken my heart has become.
-**Erlking Heathcliff:** Your speech rings hollow, Heathcliff, for the outcome is already decided. I will end your life and leap over to the next world to do the same.
+**Król Olch Heathcliff:** Your speech rings hollow, Heathcliff, for the outcome is already decided. I will end your life and leap over to the next world to do the same.
 **Heathcliff:** Then what the hell are you waiting for?
 Heathcliff pulled the Golden Bough from the roof of the manor, where it was installed as a lightning rod.
-**Erlking Heathcliff:** Haah... your struggle is meaningless. You cannot destroy the Golden Bough.
+**Król Olch Heathcliff:** Haah... your struggle is meaningless. You cannot destroy the Golden Bough.
 **Heathcliff:** I can't destroy it, no... but I can stop it from working.
-**Erlking Heathcliff:** You mean to kill me? You?
+**Król Olch Heathcliff:** You mean to kill me? You?
 **Heathcliff:** No. I will stab myself, just as you wished.
-**Erlking Heathcliff:** ... You're... what?
+**Król Olch Heathcliff:** ... You're... what?
 **Heathcliff:** I see.
 **Heathcliff:** I don't exactly understand why, but this Golden Bough bein' imbued with lightning is a necessary part of your plan, innit?
 **Heathcliff:** What if I just... drained its powers? That'd cock up your grand scheme, won't it?
@@ -3449,7 +3449,7 @@ The space surrounding Catherine, who is screaming and wailing... begins to bend 
 **Every Catherine:** Does it not matter to you, what happens to every Heathcliff in every world? Are you truly so selfish that you feel detached from its consequences?
 **Every Catherine:** I am Heathcliff. My greatest miseries in this world have been Heathcliff's miseries, and I have watched and felt each from the beginning: my great thought in living is himself!
 **Every Catherine:** If all else remained, and he were annihilated... no Catherine should seem a part of that world any longer!
-**Erlking Heathcliff** (*A Distant World*): Cathy! You are here, somewhere...! Where are you?!
+**Król Olch Heathcliff** (*A Distant World*): Cathy! You are here, somewhere...! Where are you?!
 **Dante:** The Identity... something's gone wrong with the summoning.
 **Faust:** It is likely that Miss Catherine's will is intervening in the summoning.
 **Ishmael:** She's... refusing the summoning?
@@ -3560,11 +3560,11 @@ They struggle for the one last unseen embrace.
 
 #### Wuthering Heights Rooftop
 
-**Erlking Heathcliff** (*A Distant World*): Where are you, Cathy?! I wish to have you in my embrace again.
-**Erlking Heathcliff:** I have felt your presence all along. I knew for certain that you have been haunting me.
-**Erlking Heathcliff:** You lie not beneath the cold earth; you are beside me, are you not?
+**Król Olch Heathcliff** (*A Distant World*): Where are you, Cathy?! I wish to have you in my embrace again.
+**Król Olch Heathcliff:** I have felt your presence all along. I knew for certain that you have been haunting me.
+**Król Olch Heathcliff:** You lie not beneath the cold earth; you are beside me, are you not?
 **Every Catherine** (*A Certain Every World*): Heathcliff! Why do you refuse to embrace me?
-**Erlking Heathcliff:** I have not broken your heart—you have broken it; and in breaking it, you have broken mine...!
+**Król Olch Heathcliff:** I have not broken your heart—you have broken it; and in breaking it, you have broken mine...!
 **Every Catherine:** Do come to me, Heathcliff! Whisk me away and embrace me in your heart—the gust here is too cold; my body is turning into ice. Only by your warmth shall the frost thaw!
 Millions of worlds made real by Catherine and Heathcliff begin speeding by before us.
 Every possibility of Heathcliff and Catherine.
@@ -3580,8 +3580,8 @@ Their hearts connected. Despite everything.
 
 #### Wuthering Heights Rooftop
 
-**Erlking Heathcliff:** They were...
-**Erlking Heathcliff:** I see... I let my conviction... blind myself to the other possibilities...
+**Król Olch Heathcliff:** They were...
+**Król Olch Heathcliff:** I see... I let my conviction... blind myself to the other possibilities...
 Erlking Heathcliff's last words are hollow and bittersweet. Its echoes scatter into nothingness.
 Catherine begins to disappear from every world.
 As though she was never there.

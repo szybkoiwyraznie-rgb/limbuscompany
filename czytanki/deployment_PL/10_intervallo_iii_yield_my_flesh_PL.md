@@ -6,9 +6,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 2 · Starcie
 
-- **Fala 1:** Determined Kurokumo Henchman ×2 (poz. 40); Tense Kurokumo Henchman ×3 (poz. 40); Determined Kurokumo Henchman ×1 (poz. 40) (wsparcie); Determined Kurokumo Henchman ×1 (poz. 40) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 40) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 40) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 40) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 40); Spięty Członek Klanu Kurokumo ×3 (poz. 40); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
-#### Determined Kurokumo Henchman
+#### Zdeterminowany Członek Klanu Kurokumo
 
 *Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
 
@@ -54,7 +54,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tense Kurokumo Henchman
+#### Spięty Członek Klanu Kurokumo
 
 *Wystąpienia: ×7 (poz. 40) · też jako wsparcie.*
 
@@ -102,9 +102,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 3 · Ród Władający Ostrzem
 
-- **Fala 1:** Tense Kurokumo Henchman ×3 (poz. 40); Adept Kurokumo Henchwoman ×2 (poz. 40); Tense Kurokumo Henchman ×1 (poz. 40) (wsparcie); Adept Kurokumo Henchwoman ×1 (poz. 40) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 40) (wsparcie); Adept Kurokumo Henchwoman ×1 (poz. 40) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 40) (wsparcie); Adept Kurokumo Henchwoman ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Spięty Członek Klanu Kurokumo ×3 (poz. 40); Wprawna Członkini Klanu Kurokumo ×2 (poz. 40); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
-#### Tense Kurokumo Henchman
+#### Spięty Członek Klanu Kurokumo
 
 *Wystąpienia: ×6 (poz. 40) · też jako wsparcie.*
 
@@ -150,7 +150,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Adept Kurokumo Henchwoman
+#### Wprawna Członkini Klanu Kurokumo
 
 *Wystąpienia: ×5 (poz. 40) · też jako wsparcie.*
 
@@ -198,9 +198,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 4 · Nieproszony Gość
 
-- **Fala 1:** Tense Kurokumo Henchman ×3 (poz. 40); Tired Kurokumo Henchwoman ×2 (poz. 40); Tense Kurokumo Henchman ×1 (poz. 40) (wsparcie); Tired Kurokumo Henchwoman ×1 (poz. 40) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 40) (wsparcie); Tired Kurokumo Henchwoman ×1 (poz. 40) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 40) (wsparcie); Tired Kurokumo Henchwoman ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Spięty Członek Klanu Kurokumo ×3 (poz. 40); Zmęczona Członkini Klanu Kurokumo ×2 (poz. 40); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
-#### Tense Kurokumo Henchman
+#### Spięty Członek Klanu Kurokumo
 
 *Wystąpienia: ×6 (poz. 40) · też jako wsparcie.*
 
@@ -246,7 +246,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tired Kurokumo Henchwoman
+#### Zmęczona Członkini Klanu Kurokumo
 
 *Wystąpienia: ×5 (poz. 40) · też jako wsparcie.*
 
@@ -294,9 +294,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 5 · W Stronę Budynku Yong-jin
 
-- **Fala 1:** Tense Kurokumo Henchman ×3 (poz. 40); Adept Kurokumo Henchwoman ×2 (poz. 40); Determined Kurokumo Henchman ×1 (poz. 40) (wsparcie); Determined Kurokumo Henchman ×1 (poz. 40) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 40) (wsparcie); Adept Kurokumo Henchwoman ×1 (poz. 40) (wsparcie); Adept Kurokumo Henchwoman ×1 (poz. 40) (wsparcie); Tired Kurokumo Henchwoman ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Spięty Członek Klanu Kurokumo ×3 (poz. 40); Wprawna Członkini Klanu Kurokumo ×2 (poz. 40); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
-#### Tense Kurokumo Henchman
+#### Spięty Członek Klanu Kurokumo
 
 *Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
 
@@ -342,7 +342,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Adept Kurokumo Henchwoman
+#### Wprawna Członkini Klanu Kurokumo
 
 *Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
 
@@ -388,7 +388,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Determined Kurokumo Henchman
+#### Zdeterminowany Członek Klanu Kurokumo
 
 *Wystąpienia: ×2 (poz. 40) · też jako wsparcie.*
 
@@ -434,7 +434,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tired Kurokumo Henchwoman
+#### Zmęczona Członkini Klanu Kurokumo
 
 *Wystąpienia: ×1 (poz. 40) · też jako wsparcie.*
 
@@ -482,9 +482,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6 · W Stronę Budynku Yong-jin 2
 
-- **Fala 1:** Determined Kurokumo Henchman ×2 (poz. 40); Tense Kurokumo Henchman ×2 (poz. 40); Adept Kurokumo Henchwoman ×1 (poz. 40); Determined Kurokumo Henchman ×1 (poz. 40) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 40) (wsparcie); Determined Kurokumo Henchman ×1 (poz. 40) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 40) (wsparcie); Adept Kurokumo Henchwoman ×1 (poz. 40) (wsparcie); Tired Kurokumo Henchwoman ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 40); Spięty Członek Klanu Kurokumo ×2 (poz. 40); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
-#### Determined Kurokumo Henchman
+#### Zdeterminowany Członek Klanu Kurokumo
 
 *Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
 
@@ -530,7 +530,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tense Kurokumo Henchman
+#### Spięty Członek Klanu Kurokumo
 
 *Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
 
@@ -576,7 +576,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Adept Kurokumo Henchwoman
+#### Wprawna Członkini Klanu Kurokumo
 
 *Wystąpienia: ×2 (poz. 40) · też jako wsparcie.*
 
@@ -622,7 +622,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tired Kurokumo Henchwoman
+#### Zmęczona Członkini Klanu Kurokumo
 
 *Wystąpienia: ×1 (poz. 40) · też jako wsparcie.*
 
@@ -670,9 +670,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 7 · Kim w Słomkowym Kapeluszu i Towarzysze
 
-- **Fala 1:** Determined Kurokumo Henchman ×2 (poz. 40); Tense Kurokumo Henchman ×1 (poz. 40); Adept Kurokumo Henchwoman ×1 (poz. 40); Tired Kurokumo Henchwoman ×1 (poz. 40); Determined Kurokumo Henchman ×1 (poz. 40) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 40) (wsparcie); Determined Kurokumo Henchman ×1 (poz. 40) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 40) (wsparcie); Adept Kurokumo Henchwoman ×1 (poz. 40) (wsparcie); Tired Kurokumo Henchwoman ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 40); Spięty Członek Klanu Kurokumo ×1 (poz. 40); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
-#### Determined Kurokumo Henchman
+#### Zdeterminowany Członek Klanu Kurokumo
 
 *Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
 
@@ -718,7 +718,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tense Kurokumo Henchman
+#### Spięty Członek Klanu Kurokumo
 
 *Wystąpienia: ×3 (poz. 40) · też jako wsparcie.*
 
@@ -764,7 +764,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Adept Kurokumo Henchwoman
+#### Wprawna Członkini Klanu Kurokumo
 
 *Wystąpienia: ×2 (poz. 40) · też jako wsparcie.*
 
@@ -810,7 +810,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tired Kurokumo Henchwoman
+#### Zmęczona Członkini Klanu Kurokumo
 
 *Wystąpienia: ×2 (poz. 40) · też jako wsparcie.*
 
@@ -858,9 +858,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 8 · Kim w Słomkowym Kapeluszu i Towarzysze 2
 
-- **Fala 1:** Determined Kurokumo Henchman ×2 (poz. 40); Tense Kurokumo Henchman ×1 (poz. 40); Adept Kurokumo Henchwoman ×1 (poz. 40); Tired Kurokumo Henchwoman ×1 (poz. 40); Determined Kurokumo Henchman ×1 (poz. 40) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 40) (wsparcie); Tired Kurokumo Henchwoman ×1 (poz. 40) (wsparcie); Determined Kurokumo Henchman ×1 (poz. 40) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 40) (wsparcie); Tired Kurokumo Henchwoman ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 40); Spięty Członek Klanu Kurokumo ×1 (poz. 40); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
-#### Determined Kurokumo Henchman
+#### Zdeterminowany Członek Klanu Kurokumo
 
 *Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
 
@@ -906,7 +906,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tense Kurokumo Henchman
+#### Spięty Członek Klanu Kurokumo
 
 *Wystąpienia: ×3 (poz. 40) · też jako wsparcie.*
 
@@ -952,7 +952,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Adept Kurokumo Henchwoman
+#### Wprawna Członkini Klanu Kurokumo
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -998,7 +998,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tired Kurokumo Henchwoman
+#### Zmęczona Członkini Klanu Kurokumo
 
 *Wystąpienia: ×3 (poz. 40) · też jako wsparcie.*
 
@@ -1047,7 +1047,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 ### Etap 9 · Źródło Grzechu
 
 - **Fala 1:** Peccatulum Gniewu ×2 (poz. 40); Peccatulum Przygnębienia ×2 (poz. 40)
-- **Fala 2:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatulum Irae? ×2 (poz. 40); Peccatulum Morositatis? ×2 (poz. 40)
+- **Fala 2:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Gniewu? ×2 (poz. 40); Peccatula Przygnębienia? ×2 (poz. 40)
 
 #### Peccatulum Gniewu
 
@@ -1127,7 +1127,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×2 (poz. 40).*
 
@@ -1178,7 +1178,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-#### Peccatulum Morositatis?
+#### Peccatula Przygnębienia?
 
 *Wystąpienia: ×2 (poz. 40).*
 
@@ -1231,9 +1231,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 10 · Czarna Chmura
 
-- **Fala 1:** Determined Kurokumo Henchman ×2 (poz. 40); Tense Kurokumo Henchman ×1 (poz. 40); Adept Kurokumo Henchwoman ×1 (poz. 40); Tired Kurokumo Henchwoman ×1 (poz. 40); Determined Kurokumo Henchman ×1 (poz. 40) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 40) (wsparcie); Adept Kurokumo Henchwoman ×1 (poz. 40) (wsparcie); Tired Kurokumo Henchwoman ×1 (poz. 40) (wsparcie); Jun, Kapitan Klanu Kurokumo ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 40); Spięty Członek Klanu Kurokumo ×1 (poz. 40); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Jun, Kapitan Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
-#### Determined Kurokumo Henchman
+#### Zdeterminowany Członek Klanu Kurokumo
 
 *Wystąpienia: ×3 (poz. 40) · też jako wsparcie.*
 
@@ -1279,7 +1279,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tense Kurokumo Henchman
+#### Spięty Członek Klanu Kurokumo
 
 *Wystąpienia: ×2 (poz. 40) · też jako wsparcie.*
 
@@ -1325,7 +1325,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Adept Kurokumo Henchwoman
+#### Wprawna Członkini Klanu Kurokumo
 
 *Wystąpienia: ×2 (poz. 40) · też jako wsparcie.*
 
@@ -1371,7 +1371,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tired Kurokumo Henchwoman
+#### Zmęczona Członkini Klanu Kurokumo
 
 *Wystąpienia: ×2 (poz. 40) · też jako wsparcie.*
 

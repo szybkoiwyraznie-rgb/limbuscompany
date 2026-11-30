@@ -73,13 +73,13 @@
       "origin": "ai"
     },
     "dataList[id=6SV-019-003].dlg": {
-      "pl": "With Love!",
+      "pl": "Z Miłością!",
       "kr_sha256": "82744ceff18186d629f3cc6dbb951dbf1c89120a29fdbe035280dd21b7c43c88",
       "en_sha256": "37a2a855198299fee8b64125d255387a7421ac88cb24b29b3b2baf83861e809c",
       "origin": "ai"
     },
     "dataList[id=6SV-019-004].dlg": {
-      "pl": "In the Name of Justice!",
+      "pl": "W Imię Sprawiedliwości!",
       "kr_sha256": "2a94f19f9db25aa8fd3a962b908516a32892c1176a7c4d33371d93c447281488",
       "en_sha256": "71d520cbaf5015d02c6be1981a56b3361857e5ba3c52a0c736185443c69ae195",
       "origin": "ai"
@@ -583,7 +583,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_eE_10415_2].dlg": {
-      "pl": "Kim... jesteś? W Domu Pajęczyn nie było nikogo takiego jak ty.",
+      "pl": "Kim... jesteś? W Domu Pająków nie było nikogo takiego jak ty.",
       "kr_sha256": "5f558499932cdcc7ab1c75a22e7a8ebf97437f39f885919496606b8f1a0e4500",
       "en_sha256": "2be4274272734e5bdb0cacc442f7d1cd61f84fa41e0c00c063565c7463cddbdd",
       "origin": "ai"

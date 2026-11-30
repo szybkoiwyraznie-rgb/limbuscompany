@@ -1647,7 +1647,7 @@ Moneta 3: [Przy Trafieniu] Nakłada +2 Licznika [Wstrząs]
 Moneta 3: [Przy Trafieniu] Zwiększa Licznik [Podpalenie] celu o 2  
 Moneta 3: [Przy Trafieniu] Jeżeli cel ma 3+ Licznika [Wstrząs], wywołuje [Wybuch Wstrząsu]. Zmniejsza Licznik [Wstrząs] celu o 1
 
-#### Umiejętność 3 (×1): Tanglecleaver [快刀亂麻]
+#### Umiejętność 3 (×1): Tnący Splątanie [快刀亂麻]
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2504,7 +2504,7 @@ Jeżeli ma [Le Fauvisme - Masque de Chien], Moc Bazowa +2
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Zatonięcie]
 
-#### Pasywka bojowa: Ringu Fauwista Student
+#### Pasywka bojowa: Student fowizmu Serdecznego Palca
 
 *od ulepszenia 1*
 
@@ -2513,9 +2513,9 @@ Przy trafieniu podstawową Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
   
 Na koniec tury jeżeli nakładanie 10+ [Rwana Barwa [Rouge]] w tym spotkaniu, zyskuje [Le Fauvisme - Masque de Chien]  
   
-Na początku monety Umiejętności „Krytyka” Ringu Fauwista Docentki Rodion, Ringu Fauwista Student Meursault zyskuje [Kompensacja Wad]
+Na początku monety Umiejętności „Krytyka” Tożsamości Docent fowizmu Serdecznego Palca Rodion Tożsamość Student fowizmu Serdecznego Palca Meursault zyskuje [Kompensacja Wad]
 
-#### Pasywka bojowa: Ringu Fauwista Student
+#### Pasywka bojowa: Student fowizmu Serdecznego Palca
 
 *od ulepszenia 2*
 
@@ -2524,7 +2524,7 @@ Przy trafieniu podstawową Umiejętnością nakłada 1 [Rwana Barwa [Rouge]]
   
 Na koniec tury jeżeli nakładanie 10+ [Rwana Barwa [Rouge]] w tym spotkaniu, zyskuje [Le Fauvisme - Masque de Chien]  
   
-Na początku monety Umiejętności „Krytyka” Ringu Fauwista Docentki Rodion, Ringu Fauwista Student Meursault zyskuje [Kompensacja Wad]
+Na początku monety Umiejętności „Krytyka” Tożsamości Docent fowizmu Serdecznego Palca Rodion Tożsamość Student fowizmu Serdecznego Palca Meursault zyskuje [Kompensacja Wad]
 
 #### Pasywka bojowa: Rosnąca Inspiracja
 

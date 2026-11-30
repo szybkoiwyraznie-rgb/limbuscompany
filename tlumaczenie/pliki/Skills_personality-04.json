@@ -3811,7 +3811,7 @@
       "origin": "ai"
     },
     "dataList[id=1041504].levelList[level=1].desc": {
-      "pl": "[StartBattle] Namierza 1 sojuszniczą Tożsamość Domu Pajęczyn przydzieloną najpóźniej (2 razy na turę)\n- Przy 1+ [SojiRyoshuEntangle] namierza 1 dodatkowego sojusznika\n- Na koniec wszystkich Umiejętności wyposażonych przez cel w tej turze, albo gdy cel jest Przełamany albo nie ma więcej Umiejętności do użycia, używa „Zabicie Niebios - Tiansha” na celu jako ataku nieopartego (1 raz na Tożsamość)\n- Namierza Wyroczni Mały Palec Ucznia Sinclaira Domu Pajęczyn jako ostatniego\n[StartBattle] Zwiększa własny Licznik [Breath] o 3 (1 raz na turę)",
+      "pl": "[StartBattle] Namierza 1 sojuszniczą Tożsamość Domu Pająków przydzieloną najpóźniej (2 razy na turę)\n- Przy 1+ [SojiRyoshuEntangle] namierza 1 dodatkowego sojusznika\n- Na koniec wszystkich Umiejętności wyposażonych przez cel w tej turze, albo gdy cel jest Przełamany albo nie ma więcej Umiejętności do użycia, używa „Zabicie Niebios - Tiansha” na celu jako ataku nieopartego (1 raz na Tożsamość)\n- Namierza Wyroczni Mały Palec Ucznia Sinclaira Domu Pająków jako ostatniego\n[StartBattle] Zwiększa własny Licznik [Breath] o 3 (1 raz na turę)",
       "kr_sha256": "86de592459258e08ffcc0be7cb3bcfe49db08e0ccfebf500c1ab89fea362a3db",
       "en_sha256": "87d95f8a5941751b4c80bee3747640f1c6cdbc86317dfa7c28d03398c54c0127",
       "origin": "ai"
@@ -3829,7 +3829,7 @@
       "origin": "ai"
     },
     "dataList[id=1041504].levelList[level=4].desc": {
-      "pl": "[StartBattle] Namierza 1 sojuszniczą Tożsamość Domu Pajęczyn przydzieloną najpóźniej (2 razy na turę)\n- Przy 1+ [SojiRyoshuEntangle] namierza 1 dodatkowego sojusznika\n- Na koniec wszystkich Umiejętności wyposażonych przez cel w tej turze, albo gdy cel jest Przełamany albo nie ma więcej Umiejętności do użycia, używa „Zabicie Niebios - Tiansha” na celu jako ataku nieopartego (1 raz na Tożsamość)\n- Namierza Wyroczni Mały Palec Ucznia Sinclaira Domu Pajęczyn jako ostatniego\n[StartBattle] Zwiększa własny Licznik [Breath] o 3 (1 raz na turę)\n<style=\"highlight\">[OnSucceedEvade] Zyskuje 1 [Breath] (3 razy na turę)</style>",
+      "pl": "[StartBattle] Namierza 1 sojuszniczą Tożsamość Domu Pająków przydzieloną najpóźniej (2 razy na turę)\n- Przy 1+ [SojiRyoshuEntangle] namierza 1 dodatkowego sojusznika\n- Na koniec wszystkich Umiejętności wyposażonych przez cel w tej turze, albo gdy cel jest Przełamany albo nie ma więcej Umiejętności do użycia, używa „Zabicie Niebios - Tiansha” na celu jako ataku nieopartego (1 raz na Tożsamość)\n- Namierza Wyroczni Mały Palec Ucznia Sinclaira Domu Pająków jako ostatniego\n[StartBattle] Zwiększa własny Licznik [Breath] o 3 (1 raz na turę)\n<style=\"highlight\">[OnSucceedEvade] Zyskuje 1 [Breath] (3 razy na turę)</style>",
       "kr_sha256": "1d135f53a771d50694bdfa7f9515b0afe31daf92f03056f900c65f5c95599846",
       "en_sha256": "ab8ca358a0e62dffc36c98eec62e7c7660f3b39b02b5b35a914497b62d0f4d39",
       "origin": "ai"
@@ -3853,7 +3853,7 @@
       "origin": "ai"
     },
     "dataList[id=1041505].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Jeżeli celem jest sojusznicza Tożsamość Domu Pajęczyn, zadaje 120% HP jako obrażenia stałe",
+      "pl": "[OnSucceedAttack] Jeżeli celem jest sojusznicza Tożsamość Domu Pająków, zadaje 120% HP jako obrażenia stałe",
       "kr_sha256": "79d92843ab5cca3893926f66b8d74712f484b663b12675aa97542ebe06a5dfbd",
       "en_sha256": "4d47d020df5d1ea68d6dda8032dcf3e8fdff4d1c476efcb7ce2b436133d03fd2",
       "origin": "ai"

@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=CutbondRyoshu].flavor": {
-      "pl": "„Dlatego muszę oszczędzać ostrze. A gdy będę gotowa, wrócę do Domu Pajęczyn.”",
+      "pl": "„Dlatego muszę oszczędzać ostrze. A gdy będę gotowa, wrócę do Domu Pająków.”",
       "kr_sha256": "e49fa0dc3a40178c83d7546fd707298892d56cfe9c7a526de6397c0c2613d2bb",
       "en_sha256": "5256acd9ef292062bbc48164d1cbffee98c6716326d5e6076b37d1d4543500ba",
       "origin": "ai"
@@ -1117,7 +1117,7 @@
       "origin": "ai"
     },
     "dataList[id=ObservationTheRings].desc": {
-      "pl": "- Podstawowy Poziom Ataku -20\n- Podstawowy Poziom Obrony -20\n- Funkcje wycofania Grzeszników i jednostek wsparcia nie działają\n- Jeżeli Uczeń Serdecznego jest gotów do walki, na początku tury zyskuje 7 Ochrony",
+      "pl": "- Podstawowy Poziom Ataku -20\n- Podstawowy Poziom Obrony -20\n- Funkcje wycofania Grzeszników i jednostek wsparcia nie działają\n- Jeżeli Uczeń z Serdecznego Palca jest gotów do walki, na początku tury zyskuje 7 Ochrony",
       "kr_sha256": "a47604acc4bbfda9374a996c1b2e1a707c2618e5a96b152ea50c2e0fce48106d",
       "en_sha256": "8acbdf181ec8877e034ec4a1c5dea4d931b74ee5483fc46ce376eddfc61ed2f3",
       "origin": "ai"
@@ -1249,7 +1249,7 @@
       "origin": "ai"
     },
     "dataList[id=ReinforcedTattooSpider].name": {
-      "pl": "Środkowy - Tatuaż Zemsty [<s>Wielki Brat</s>]",
+      "pl": "Środkowy - Tatuaż urazy [<s>Wielki Brat</s>]",
       "kr_sha256": "cf454dfb7359c96848a45f8c72e3148bff554739564c37e854bcdae6bc7a681b",
       "en_sha256": "9f8f64d91565a1a70f99c99524b2b94d89de89da8221d9e24a22cb153444c4af",
       "origin": "ai"
@@ -1603,7 +1603,7 @@
       "origin": "ai"
     },
     "dataList[id=RyoshuParrySojiThree].desc": {
-      "pl": "- Zadaje i otrzymuje +20% obrażeń od i wobec Ojca Małego Palca; po wygranym Starciu zadaje Ojcu Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe (w tym sojuszników)",
+      "pl": "- Zadaje i otrzymuje +20% obrażeń od i wobec Piastuna z Małego Palca; po wygranym Starciu zadaje Piastunowi z Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe (w tym sojuszników)",
       "kr_sha256": "c583b067e7251a39eba200f3851b77ef0579f4aacb7038005d6035defe0d9a96",
       "en_sha256": "2a6eff7c68e5672b34a28f9a6e463990052efc9765c3da4294db1fae11c5d067",
       "origin": "ai"
@@ -1621,7 +1621,7 @@
       "origin": "ai"
     },
     "dataList[id=RyoshuParrySojiTwo].desc": {
-      "pl": "- Zadaje i otrzymuje +20% obrażeń od i wobec Ojca Małego Palca; po wygranym Starciu zadaje Ojcu Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku\n- Wycofanie niemożliwe",
+      "pl": "- Zadaje i otrzymuje +20% obrażeń od i wobec Piastuna z Małego Palca; po wygranym Starciu zadaje Piastunowi z Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku\n- Wycofanie niemożliwe",
       "kr_sha256": "61b8e104a154620d551d8482bb60c4f41da5b611f8b6eeff2455d1231c1c53f6",
       "en_sha256": "4aec49553bb537bf65ff03504a0ea5dde97e6fa3ab631bcab96f14aa44a0bf5a",
       "origin": "ai"
@@ -1639,7 +1639,7 @@
       "origin": "ai"
     },
     "dataList[id=RyoshuParrySojiWe].desc": {
-      "pl": "- Liczba Slotów Umiejętności +3\nZadaje +50% obrażeń Ojcu Małego Palca\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe",
+      "pl": "- Liczba Slotów Umiejętności +3\nZadaje +50% obrażeń Piastunowi z Małego Palca\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe",
       "kr_sha256": "b665e8bcc3615343213730b87e6973473b448868c3096310d75af46b515e0318",
       "en_sha256": "dad04a539bd189c6323c2e48e578e33f0450a160bb6f9f18ae978540d43c9d47",
       "origin": "ai"
@@ -1843,7 +1843,7 @@
       "origin": "ai"
     },
     "dataList[id=TeachersPrey].desc": {
-      "pl": "Szybkość zostaje zablokowana na 1; wszystkie Umiejętności ataku „Ojca Kciuka - Valenciny” celują w tę jednostkę",
+      "pl": "Szybkość zostaje zablokowana na 1; wszystkie Umiejętności ataku „Piastuna z Kciuka - Valenciny” celują w tę jednostkę",
       "kr_sha256": "53da7933d9b30beafbb07f3f034577858d89b0336b87e9b88150208377ffe110",
       "en_sha256": "b4d1324bcaf0c3b8f6f47e424fa27a938aeb67c40c108045a9f1c88b3fde115e",
       "origin": "ai"
@@ -1927,7 +1927,7 @@
       "origin": "ai"
     },
     "dataList[id=VengeanceBookSpider].desc": {
-      "pl": "Gdy Ojciec Środkowego - Matthias albo Uczeń Środkowego - Kira trafi Umiejętnością cel z tym efektem, odzyskuje 7 Poczytalności (1 raz na Umiejętność)",
+      "pl": "Gdy Piastun ze Środkowego Palca - Matthias albo Uczeń ze Środkowego Palca - Kira trafi Umiejętnością cel z tym efektem, odzyskuje 7 Poczytalności (1 raz na Umiejętność)",
       "kr_sha256": "7be330a43d5f0a5ca0f1ec8a602c2d8740d87ca44c02c2c19725a64960572dde",
       "en_sha256": "8065c2fa30b6f177fed7195a0b3afea010520e8873787234d2686a49267558c7",
       "origin": "ai"

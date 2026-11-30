@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=19817].simpleDesc[abilityID=19817].simpleDesc": {
-      "pl": "— opis skrócony] Obniża Moc Końcową celu; przy trafieniu nakłada Spadek Poziomu Obrony",
+      "pl": "Obniża Moc Końcową celu; przy trafieniu nakłada Spadek Poziomu Obrony",
       "kr_sha256": "89f9caa587be239325185ad99d1e05951923faa1d4da7d8a41364d1c58f902eb",
       "en_sha256": "cdd9abee338b45f3a898eeacaf7dfbea795787e7c21a70343e3c23913efc1496",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=19818].simpleDesc[abilityID=19818].simpleDesc": {
-      "pl": "— opis skrócony] Podnosi najniższą Odporność na Typy Ataku",
+      "pl": "Podnosi najniższą Odporność na Typy Ataku",
       "kr_sha256": "88a7043c653f8509c5c2898d03e841058271d93230959a0203f3df5f7455d9f0",
       "en_sha256": "dba172caedc3d4606e5ca8989578236ac944198f96ba9b0fc52a4f4cfd9c56e4",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=29817].simpleDesc[abilityID=29817].simpleDesc": {
-      "pl": "— opis skrócony] Obniża Moc Końcową celu; przy trafieniu nakłada Spadek Poziomu Obrony",
+      "pl": "Obniża Moc Końcową celu; przy trafieniu nakłada Spadek Poziomu Obrony",
       "kr_sha256": "89f9caa587be239325185ad99d1e05951923faa1d4da7d8a41364d1c58f902eb",
       "en_sha256": "cdd9abee338b45f3a898eeacaf7dfbea795787e7c21a70343e3c23913efc1496",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=29818].simpleDesc[abilityID=29818].simpleDesc": {
-      "pl": "— opis skrócony] Podnosi najniższą Odporność na Typy Ataku",
+      "pl": "Podnosi najniższą Odporność na Typy Ataku",
       "kr_sha256": "88a7043c653f8509c5c2898d03e841058271d93230959a0203f3df5f7455d9f0",
       "en_sha256": "dba172caedc3d4606e5ca8989578236ac944198f96ba9b0fc52a4f4cfd9c56e4",
       "origin": "ai"
@@ -85,13 +85,13 @@
       "origin": "ai"
     },
     "dataList[id=9205].simpleDesc[abilityID=92051].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Wzrost Mocy Ataku",
+      "pl": "Zyskuje Wzrost Mocy Ataku",
       "kr_sha256": "c540f8e6815e66e7b0d74bdb56d3912d3552fceb28959011607e1e7b7c1e8410",
       "en_sha256": "ac20cfea14d8f5193462b4abfec8ccd793e20ddcb72a4095aefdcb39098cc37d",
       "origin": "ai"
     },
     "dataList[id=9205].simpleDesc[abilityID=9205].simpleDesc": {
-      "pl": "— opis skrócony] Wytwarza Krwawą Ucztę",
+      "pl": "Wytwarza Krwawą Ucztę",
       "kr_sha256": "ab32d3099823bd5e29d254cd162501f89445b9025c12e1e82d85983c928c9c62",
       "en_sha256": "3583088a86e9572d8a1faa31e695e36ba0cfb3aba3ec87b57271127e1eb957d7",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=9206].simpleDesc[abilityID=92061].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Starcia lub zadaje więcej obrażeń",
+      "pl": "Zyskuje Moc Starcia lub zadaje więcej obrażeń",
       "kr_sha256": "bb832ec6ae9aacec9ae4ecb7e924e1320235ede0acf66f8e1af21caae1050ab7",
       "en_sha256": "01a527f2c9b55b6e31b2a9c98eb0ffd1069f58848a5a007225a7dbb653859196",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=9817].simpleDesc[abilityID=9817].simpleDesc": {
-      "pl": "— opis skrócony] Obniża Moc Końcową celu; przy trafieniu nakłada Spadek Poziomu Obrony",
+      "pl": "Obniża Moc Końcową celu; przy trafieniu nakłada Spadek Poziomu Obrony",
       "kr_sha256": "89f9caa587be239325185ad99d1e05951923faa1d4da7d8a41364d1c58f902eb",
       "en_sha256": "cdd9abee338b45f3a898eeacaf7dfbea795787e7c21a70343e3c23913efc1496",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=9818].simpleDesc[abilityID=9818].simpleDesc": {
-      "pl": "— opis skrócony] Podnosi najniższą Odporność na Typy Ataku",
+      "pl": "Podnosi najniższą Odporność na Typy Ataku",
       "kr_sha256": "88a7043c653f8509c5c2898d03e841058271d93230959a0203f3df5f7455d9f0",
       "en_sha256": "dba172caedc3d4606e5ca8989578236ac944198f96ba9b0fc52a4f4cfd9c56e4",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=9840].simpleDesc[abilityID=9840].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Awaryjną Baterię Bariery",
+      "pl": "Zyskuje Awaryjną Baterię Bariery",
       "kr_sha256": "1d3ea8e7d9938caf191d39cf046d6d2eeef1676c853581d91b488221a0eed219",
       "en_sha256": "2529499fc42c9e0f3866172966d2e3f91c0331c2a0507d2124816cc99ec85511",
       "origin": "ai"
@@ -187,55 +187,55 @@
       "origin": "ai"
     },
     "dataList[id=9841].simpleDesc[abilityID=98411].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętności zużywające Ładowanie zadają więcej obrażeń",
+      "pl": "Umiejętności zużywające Ładowanie zadają więcej obrażeń",
       "kr_sha256": "fc4b6007297c14f62d01518c35206b52cdd8ba2b9b6a7587c6a184ade3e821e0",
       "en_sha256": "10ffbc28964b1c5db31e1678ca234807db37749c83ae8271444504abab480f43",
       "origin": "ai"
     },
     "dataList[id=9841].simpleDesc[abilityID=98412].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętność 1 zyskuje Moc Starcia i zadaje więcej obrażeń; zyskuje Licznik Ładowania i Bariery Ładunku",
+      "pl": "Umiejętność 1 zyskuje Moc Starcia i zadaje więcej obrażeń; zyskuje Licznik Ładowania i Bariery Ładunku",
       "kr_sha256": "b54d2d24f2086de5e27004bbea0655c79c937fae5905fedb703eb8bd5bfc465d",
       "en_sha256": "d172d5aec814139586a71158ed253133465fdac53b23e46eb3ccbb9a5674fed4",
       "origin": "ai"
     },
     "dataList[id=9841].simpleDesc[abilityID=98413].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Spadek Leczenia HP",
+      "pl": "Nakłada Spadek Leczenia HP",
       "kr_sha256": "5d8f9a60f5cbbba5727b51b090489959852eea90b65bed1ea9689df33e66ac2b",
       "en_sha256": "d01be9cad2fca2e67cbe25d1d907bf7bd509437378cf3a835eb8b6824c02c175",
       "origin": "ai"
     },
     "dataList[id=9841].simpleDesc[abilityID=98414].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Bariery Ładunku",
+      "pl": "Zyskuje Bariery Ładunku",
       "kr_sha256": "350bc46c7a8e707c57165f117e33e86a097c4cbb41c0e54bb9b97a0de5f04ba3",
       "en_sha256": "11fa60aaf1da7b36dd73e8ffaf7ced1d284765a76eec2521a5c56908742f5300",
       "origin": "ai"
     },
     "dataList[id=9841].simpleDesc[abilityID=98415].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętność 2 zyskuje Moc Starcia i zadaje więcej obrażeń",
+      "pl": "Umiejętność 2 zyskuje Moc Starcia i zadaje więcej obrażeń",
       "kr_sha256": "2527c55b58e5578ce9c4f06707cdedf25848d68a9f22dcf0db61265bd4593df1",
       "en_sha256": "01a51a86622c1a8ff384693b527386ce8608206bf0fd4eccce51725c27879b12",
       "origin": "ai"
     },
     "dataList[id=9841].simpleDesc[abilityID=98416].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętność 3 zadaje więcej obrażeń",
+      "pl": "Umiejętność 3 zadaje więcej obrażeń",
       "kr_sha256": "e9d2cd40d1a44f3000d95d2bdb7a1e4b98d252c2f1ac1e6f8e5dda3d77ece8c7",
       "en_sha256": "ce615ddfe5e151a97f55fae5ed8e5b2ee6fabeb9352d9918b3af035c03324411",
       "origin": "ai"
     },
     "dataList[id=9841].simpleDesc[abilityID=98417].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Wzmocnienie Monet Plus",
+      "pl": "Nakłada Wzmocnienie Monet Plus",
       "kr_sha256": "c76aca50a4cea852f8049245a900d8c1c8c1b1add2db4cb7f620dfe4b7d63305",
       "en_sha256": "858b79ef963125bf6d11598dbd2bf466078424efbcbcf5b1f930794771f5bb63",
       "origin": "ai"
     },
     "dataList[id=9841].simpleDesc[abilityID=98418].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Obciążenie",
+      "pl": "Zyskuje Obciążenie",
       "kr_sha256": "0af137f688cbcdf9d01ef712f53bd9781695be80177e7cf165b7238199fc2c1d",
       "en_sha256": "9b4528aefc748d6f968d5916f39081831c46683698f8d9596c1994ba9d5f9493",
       "origin": "ai"
     },
     "dataList[id=9841].simpleDesc[abilityID=9841].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Awaryjną Baterię Bariery",
+      "pl": "Zyskuje Awaryjną Baterię Bariery",
       "kr_sha256": "1d3ea8e7d9938caf191d39cf046d6d2eeef1676c853581d91b488221a0eed219",
       "en_sha256": "2529499fc42c9e0f3866172966d2e3f91c0331c2a0507d2124816cc99ec85511",
       "origin": "ai"
@@ -253,19 +253,19 @@
       "origin": "ai"
     },
     "dataList[id=9842].simpleDesc[abilityID=98421].simpleDesc": {
-      "pl": "— opis skrócony] Otrzymuje mniej obrażeń Krwawienia",
+      "pl": "Otrzymuje mniej obrażeń Krwawienia",
       "kr_sha256": "2a832b5e0a4b59ca367823dc5e348a3100c52e5de2da56021f5103f4166d649a",
       "en_sha256": "73be435e7a827d9c192c4d8169ac8af3aabe0a9b8a820c7e14e2a83632a005e3",
       "origin": "ai"
     },
     "dataList[id=9842].simpleDesc[abilityID=98422].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje więcej obrażeń Krwawienia",
+      "pl": "Zadaje więcej obrażeń Krwawienia",
       "kr_sha256": "bd99d45aaaad200093a3d90d65fed31871e8f89a1f03a667609acbc522acebe7",
       "en_sha256": "30e4610744a2700e8f3774a8f0d679aaf1d6734f56d6cc245ca72a7d0f1858ff",
       "origin": "ai"
     },
     "dataList[id=9842].simpleDesc[abilityID=9842].simpleDesc": {
-      "pl": "— opis skrócony] Wytwarza Krwawą Ucztę i nakłada Krwawienie oraz Licznik Krwawienia",
+      "pl": "Wytwarza Krwawą Ucztę i nakłada Krwawienie oraz Licznik Krwawienia",
       "kr_sha256": "626924443e338696f0e34da704cd8f9305caaae0d6704c5e6d3fa340bc779f7c",
       "en_sha256": "147e3839c99d717cca74ada30687e9a0d9311f36d69470b59d2546a2cef84c12",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=9843].simpleDesc[abilityID=9843].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Odlew Twardej Krwi",
+      "pl": "Zyskuje Odlew Twardej Krwi",
       "kr_sha256": "6fa04cd846e8a92cc19e561944f6a7612e07f694a2190bf5a21b7e20b80011fb",
       "en_sha256": "0dd7b19bd8a590fa96e5bac6b9d2f3ce91574c0261cf69455053a547cdc209d3",
       "origin": "ai"

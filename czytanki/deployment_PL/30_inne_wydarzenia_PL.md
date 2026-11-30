@@ -6,9 +6,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 2
 
-- **Fala 1:** Determined Kurokumo Henchman ×2 (poz. 50); Tense Kurokumo Henchman ×3 (poz. 50); Determined Kurokumo Henchman ×1 (poz. 50) (wsparcie); Determined Kurokumo Henchman ×1 (poz. 50) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 50) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 50) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 50) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×3 (poz. 50); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-#### Determined Kurokumo Henchman
+#### Zdeterminowany Członek Klanu Kurokumo
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
@@ -54,7 +54,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tense Kurokumo Henchman
+#### Spięty Członek Klanu Kurokumo
 
 *Wystąpienia: ×7 (poz. 50) · też jako wsparcie.*
 
@@ -102,9 +102,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 3
 
-- **Fala 1:** Tense Kurokumo Henchman ×3 (poz. 50); Adept Kurokumo Henchwoman ×2 (poz. 50); Tense Kurokumo Henchman ×1 (poz. 50) (wsparcie); Adept Kurokumo Henchwoman ×1 (poz. 50) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 50) (wsparcie); Adept Kurokumo Henchwoman ×1 (poz. 50) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 50) (wsparcie); Adept Kurokumo Henchwoman ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Spięty Członek Klanu Kurokumo ×3 (poz. 50); Wprawna Członkini Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-#### Tense Kurokumo Henchman
+#### Spięty Członek Klanu Kurokumo
 
 *Wystąpienia: ×6 (poz. 50) · też jako wsparcie.*
 
@@ -150,7 +150,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Adept Kurokumo Henchwoman
+#### Wprawna Członkini Klanu Kurokumo
 
 *Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
 
@@ -198,9 +198,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 4
 
-- **Fala 1:** Tense Kurokumo Henchman ×3 (poz. 50); Tired Kurokumo Henchwoman ×2 (poz. 50); Tense Kurokumo Henchman ×1 (poz. 50) (wsparcie); Tired Kurokumo Henchwoman ×1 (poz. 50) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 50) (wsparcie); Tired Kurokumo Henchwoman ×1 (poz. 50) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 50) (wsparcie); Tired Kurokumo Henchwoman ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Spięty Członek Klanu Kurokumo ×3 (poz. 50); Zmęczona Członkini Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-#### Tense Kurokumo Henchman
+#### Spięty Członek Klanu Kurokumo
 
 *Wystąpienia: ×6 (poz. 50) · też jako wsparcie.*
 
@@ -246,7 +246,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tired Kurokumo Henchwoman
+#### Zmęczona Członkini Klanu Kurokumo
 
 *Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
 
@@ -294,9 +294,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 5
 
-- **Fala 1:** Tense Kurokumo Henchman ×3 (poz. 50); Adept Kurokumo Henchwoman ×2 (poz. 50); Determined Kurokumo Henchman ×1 (poz. 50) (wsparcie); Determined Kurokumo Henchman ×1 (poz. 50) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 50) (wsparcie); Adept Kurokumo Henchwoman ×1 (poz. 50) (wsparcie); Adept Kurokumo Henchwoman ×1 (poz. 50) (wsparcie); Tired Kurokumo Henchwoman ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Spięty Członek Klanu Kurokumo ×3 (poz. 50); Wprawna Członkini Klanu Kurokumo ×2 (poz. 50); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-#### Tense Kurokumo Henchman
+#### Spięty Członek Klanu Kurokumo
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
@@ -342,7 +342,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Adept Kurokumo Henchwoman
+#### Wprawna Członkini Klanu Kurokumo
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
@@ -388,7 +388,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Determined Kurokumo Henchman
+#### Zdeterminowany Członek Klanu Kurokumo
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
@@ -434,7 +434,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tired Kurokumo Henchwoman
+#### Zmęczona Członkini Klanu Kurokumo
 
 *Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
 
@@ -482,9 +482,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6
 
-- **Fala 1:** Determined Kurokumo Henchman ×2 (poz. 50); Tense Kurokumo Henchman ×2 (poz. 50); Adept Kurokumo Henchwoman ×1 (poz. 50); Determined Kurokumo Henchman ×1 (poz. 50) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 50) (wsparcie); Determined Kurokumo Henchman ×1 (poz. 50) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 50) (wsparcie); Adept Kurokumo Henchwoman ×1 (poz. 50) (wsparcie); Tired Kurokumo Henchwoman ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×2 (poz. 50); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-#### Determined Kurokumo Henchman
+#### Zdeterminowany Członek Klanu Kurokumo
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
@@ -530,7 +530,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tense Kurokumo Henchman
+#### Spięty Członek Klanu Kurokumo
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
@@ -576,7 +576,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Adept Kurokumo Henchwoman
+#### Wprawna Członkini Klanu Kurokumo
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
@@ -622,7 +622,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tired Kurokumo Henchwoman
+#### Zmęczona Członkini Klanu Kurokumo
 
 *Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
 
@@ -670,9 +670,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 7
 
-- **Fala 1:** Determined Kurokumo Henchman ×2 (poz. 50); Tense Kurokumo Henchman ×1 (poz. 50); Adept Kurokumo Henchwoman ×1 (poz. 50); Tired Kurokumo Henchwoman ×1 (poz. 50); Determined Kurokumo Henchman ×1 (poz. 50) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 50) (wsparcie); Determined Kurokumo Henchman ×1 (poz. 50) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 50) (wsparcie); Adept Kurokumo Henchwoman ×1 (poz. 50) (wsparcie); Tired Kurokumo Henchwoman ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×1 (poz. 50); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-#### Determined Kurokumo Henchman
+#### Zdeterminowany Członek Klanu Kurokumo
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
@@ -718,7 +718,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tense Kurokumo Henchman
+#### Spięty Członek Klanu Kurokumo
 
 *Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
 
@@ -764,7 +764,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Adept Kurokumo Henchwoman
+#### Wprawna Członkini Klanu Kurokumo
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
@@ -810,7 +810,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tired Kurokumo Henchwoman
+#### Zmęczona Członkini Klanu Kurokumo
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
@@ -858,9 +858,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 8
 
-- **Fala 1:** Determined Kurokumo Henchman ×2 (poz. 50); Tense Kurokumo Henchman ×1 (poz. 50); Adept Kurokumo Henchwoman ×1 (poz. 50); Tired Kurokumo Henchwoman ×1 (poz. 50); Determined Kurokumo Henchman ×1 (poz. 50) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 50) (wsparcie); Tired Kurokumo Henchwoman ×1 (poz. 50) (wsparcie); Determined Kurokumo Henchman ×1 (poz. 50) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 50) (wsparcie); Tired Kurokumo Henchwoman ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×1 (poz. 50); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-#### Determined Kurokumo Henchman
+#### Zdeterminowany Członek Klanu Kurokumo
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
@@ -906,7 +906,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tense Kurokumo Henchman
+#### Spięty Członek Klanu Kurokumo
 
 *Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
 
@@ -952,7 +952,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Adept Kurokumo Henchwoman
+#### Wprawna Członkini Klanu Kurokumo
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -998,7 +998,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tired Kurokumo Henchwoman
+#### Zmęczona Członkini Klanu Kurokumo
 
 *Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
 
@@ -1047,7 +1047,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 ### Etap 9
 
 - **Fala 1:** Peccatulum Gniewu ×2 (poz. 50); Peccatulum Przygnębienia ×2 (poz. 50)
-- **Fala 2:** Peccatulum Gniewu ×1 (poz. 50); Peccatulum Przygnębienia ×1 (poz. 50); Peccatulum Irae? ×2 (poz. 50); Peccatulum Morositatis? ×2 (poz. 50)
+- **Fala 2:** Peccatulum Gniewu ×1 (poz. 50); Peccatulum Przygnębienia ×1 (poz. 50); Peccatula Gniewu? ×2 (poz. 50); Peccatula Przygnębienia? ×2 (poz. 50)
 
 #### Peccatulum Gniewu
 
@@ -1127,7 +1127,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×2 (poz. 50).*
 
@@ -1178,7 +1178,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-#### Peccatulum Morositatis?
+#### Peccatula Przygnębienia?
 
 *Wystąpienia: ×2 (poz. 50).*
 
@@ -1231,9 +1231,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 10
 
-- **Fala 1:** Determined Kurokumo Henchman ×2 (poz. 50); Tense Kurokumo Henchman ×1 (poz. 50); Adept Kurokumo Henchwoman ×1 (poz. 50); Tired Kurokumo Henchwoman ×1 (poz. 50); Determined Kurokumo Henchman ×1 (poz. 50) (wsparcie); Tense Kurokumo Henchman ×1 (poz. 50) (wsparcie); Adept Kurokumo Henchwoman ×1 (poz. 50) (wsparcie); Tired Kurokumo Henchwoman ×1 (poz. 50) (wsparcie); Jun, Kapitan Klanu Kurokumo ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×1 (poz. 50); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Jun, Kapitan Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-#### Determined Kurokumo Henchman
+#### Zdeterminowany Członek Klanu Kurokumo
 
 *Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
 
@@ -1279,7 +1279,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tense Kurokumo Henchman
+#### Spięty Członek Klanu Kurokumo
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
@@ -1325,7 +1325,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Adept Kurokumo Henchwoman
+#### Wprawna Członkini Klanu Kurokumo
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
@@ -1371,7 +1371,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tired Kurokumo Henchwoman
+#### Zmęczona Członkini Klanu Kurokumo
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
@@ -1714,7 +1714,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ## Pula Część `a1c971` — jednostki bez przypisanego etapu
 
-#### Distorted Hohenheim
+#### Zniekształcony Hohenheim
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1781,7 +1781,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1812,7 +1812,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1843,7 +1843,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1874,7 +1874,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1905,7 +1905,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1936,7 +1936,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1967,7 +1967,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1998,7 +1998,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2029,7 +2029,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2060,7 +2060,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2091,7 +2091,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2122,7 +2122,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2153,7 +2153,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2184,7 +2184,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2215,7 +2215,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2246,7 +2246,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Brak danych o umiejętnościach.*
 
-#### Peccatulum Invidiae
+#### Peccatula Zazdrości
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2277,7 +2277,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 *Brak danych o umiejętnościach.*
 
-#### Censored Lobotomy Corp. L3 Agent
+#### Ocenzurowany Agent 3. Poziomu Lobotomy Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2323,7 +2323,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Censored Lobotomy Corp. L3 Agent
+#### Ocenzurowany Agent 3. Poziomu Lobotomy Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2369,7 +2369,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Censored Lobotomy Corp. L3 Agent
+#### Ocenzurowany Agent 3. Poziomu Lobotomy Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2415,7 +2415,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Censored Lobotomy Corp. L3 Agent
+#### Ocenzurowany Agent 3. Poziomu Lobotomy Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2825,7 +2825,7 @@ przy zmianie wzorca przywołuje G Corp. Head Manager i Downcast Veteran; następ
 
 ## Pula Część `a1c972` — jednostki bez przypisanego etapu
 
-#### Little Brother Werner
+#### Młodszy Brat Werner
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3355,7 +3355,7 @@ przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Ob
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Drunklaim
+##### Umiejętność: Pijany Chwyt
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3450,9 +3450,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 ### Etap 5-50
 
-- **Fala 1:** Dawn of Green - Doubt - β ×2 (poz. 40); Dawn of Green - Doubt - α ×2 (poz. 40); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - δ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - δ ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Świt - Wątpliwość - β ×2 (poz. 40); Zielony Świt - Wątpliwość - α ×2 (poz. 40); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie)
 
-#### Dawn of Green - Doubt - β
+#### Zielony Świt - Wątpliwość - β
 
 *Wystąpienia: ×11 (poz. 40) · też jako wsparcie.*
 
@@ -3506,7 +3506,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Dawn of Green - Doubt - α
+#### Zielony Świt - Wątpliwość - α
 
 *Wystąpienia: ×13 (poz. 40) · też jako wsparcie.*
 
@@ -3560,7 +3560,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Dawn of Green - Doubt - γ
+#### Zielony Świt - Wątpliwość - γ
 
 *Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
 
@@ -3614,7 +3614,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Dawn of Green - Doubt - δ
+#### Zielony Świt - Wątpliwość - δ
 
 *Wystąpienia: ×2 (poz. 40) · też jako wsparcie.*
 
@@ -3670,9 +3670,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 ### Etap 5-51
 
-- **Fala 1:** Dawn of Green - Doubt - β ×2 (poz. 40); Dawn of Green - Doubt - α ×2 (poz. 40); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - δ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - δ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - δ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - δ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - δ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Świt - Wątpliwość - β ×2 (poz. 40); Zielony Świt - Wątpliwość - α ×2 (poz. 40); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie)
 
-#### Dawn of Green - Doubt - β
+#### Zielony Świt - Wątpliwość - β
 
 *Wystąpienia: ×33 (poz. 40) · też jako wsparcie.*
 
@@ -3726,7 +3726,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Dawn of Green - Doubt - α
+#### Zielony Świt - Wątpliwość - α
 
 *Wystąpienia: ×31 (poz. 40) · też jako wsparcie.*
 
@@ -3780,7 +3780,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Dawn of Green - Doubt - γ
+#### Zielony Świt - Wątpliwość - γ
 
 *Wystąpienia: ×8 (poz. 40) · też jako wsparcie.*
 
@@ -3834,7 +3834,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Dawn of Green - Doubt - δ
+#### Zielony Świt - Wątpliwość - δ
 
 *Wystąpienia: ×5 (poz. 40) · też jako wsparcie.*
 
@@ -3890,9 +3890,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 ### Etap 5-52
 
-- **Fala 1:** Dawn of Green - Doubt - β ×2 (poz. 20); Dawn of Green - Doubt - α ×2 (poz. 20); Dawn of Green - Doubt - β ×1 (poz. 25) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 25) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 25) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 25) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 25) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 30) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 30) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 30) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 30) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 30) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 30) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 33) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 33) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 33) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 33) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 33) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 33) (wsparcie); Dawn of Green - Doubt - δ ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - δ ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Świt - Wątpliwość - β ×2 (poz. 20); Zielony Świt - Wątpliwość - α ×2 (poz. 20); Zielony Świt - Wątpliwość - β ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie)
 
-#### Dawn of Green - Doubt - β
+#### Zielony Świt - Wątpliwość - β
 
 *Wystąpienia: ×11 (poz. 20, 25, 30, 33, 35) · też jako wsparcie.*
 
@@ -3934,7 +3934,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Dawn of Green - Doubt - α
+#### Zielony Świt - Wątpliwość - α
 
 *Wystąpienia: ×12 (poz. 20, 25, 30, 33, 35) · też jako wsparcie.*
 
@@ -3976,7 +3976,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Dawn of Green - Doubt - γ
+#### Zielony Świt - Wątpliwość - γ
 
 *Wystąpienia: ×5 (poz. 30, 33, 35) · też jako wsparcie.*
 
@@ -4018,7 +4018,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Dawn of Green - Doubt - δ
+#### Zielony Świt - Wątpliwość - δ
 
 *Wystąpienia: ×2 (poz. 35, 40) · też jako wsparcie.*
 
@@ -4062,9 +4062,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 ### Etap 5-53
 
-- **Fala 1:** Dawn of Green - Doubt - β ×2 (poz. 20); Dawn of Green - Doubt - α ×2 (poz. 20); Dawn of Green - Doubt - β ×1 (poz. 25) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 25) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 25) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 25) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 25) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 27) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 27) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 27) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 27) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 27) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 27) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 30) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 30) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 30) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 30) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 30) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 30) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 30) (wsparcie); Dawn of Green - Doubt - δ ×1 (poz. 33) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 33) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 33) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 33) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 33) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 33) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 33) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 33) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - δ ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 37) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 37) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 37) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 37) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 37) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 37) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 37) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 37) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 37) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 37) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - δ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - δ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 40) (wsparcie); Dawn of Green - Doubt - δ ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Świt - Wątpliwość - β ×2 (poz. 20); Zielony Świt - Wątpliwość - α ×2 (poz. 20); Zielony Świt - Wątpliwość - β ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie)
 
-#### Dawn of Green - Doubt - β
+#### Zielony Świt - Wątpliwość - β
 
 *Wystąpienia: ×32 (poz. 20, 25, 27, 30, 33, 35, 37, 40) · też jako wsparcie.*
 
@@ -4106,7 +4106,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Dawn of Green - Doubt - α
+#### Zielony Świt - Wątpliwość - α
 
 *Wystąpienia: ×31 (poz. 20, 25, 27, 30, 33, 35, 37, 40) · też jako wsparcie.*
 
@@ -4148,7 +4148,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Dawn of Green - Doubt - γ
+#### Zielony Świt - Wątpliwość - γ
 
 *Wystąpienia: ×9 (poz. 27, 30, 33, 35, 37, 40) · też jako wsparcie.*
 
@@ -4190,7 +4190,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Dawn of Green - Doubt - δ
+#### Zielony Świt - Wątpliwość - δ
 
 *Wystąpienia: ×5 (poz. 33, 35, 40) · też jako wsparcie.*
 
@@ -4234,9 +4234,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 ### Etap 5-54
 
-- **Fala 1:** Dawn of Green - Doubt - β ×2 (poz. 20); Dawn of Green - Doubt - α ×2 (poz. 20); Dawn of Green - Doubt - β ×1 (poz. 25) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 25) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 25) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 25) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 25) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 30) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 30) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 30) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 30) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 30) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 30) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 33) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 33) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 33) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 33) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 33) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 33) (wsparcie); Dawn of Green - Doubt - δ ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - β ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - γ ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - α ×1 (poz. 35) (wsparcie); Dawn of Green - Doubt - δ ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Świt - Wątpliwość - β ×2 (poz. 20); Zielony Świt - Wątpliwość - α ×2 (poz. 20); Zielony Świt - Wątpliwość - β ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie)
 
-#### Dawn of Green - Doubt - β
+#### Zielony Świt - Wątpliwość - β
 
 *Wystąpienia: ×11 (poz. 20, 25, 30, 33, 35) · też jako wsparcie.*
 
@@ -4278,7 +4278,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Dawn of Green - Doubt - α
+#### Zielony Świt - Wątpliwość - α
 
 *Wystąpienia: ×12 (poz. 20, 25, 30, 33, 35) · też jako wsparcie.*
 
@@ -4320,7 +4320,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Dawn of Green - Doubt - γ
+#### Zielony Świt - Wątpliwość - γ
 
 *Wystąpienia: ×5 (poz. 30, 33, 35) · też jako wsparcie.*
 
@@ -4362,7 +4362,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Dawn of Green - Doubt - δ
+#### Zielony Świt - Wątpliwość - δ
 
 *Wystąpienia: ×2 (poz. 35, 40) · też jako wsparcie.*
 
@@ -4408,7 +4408,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 ## Pula Część `exme` — jednostki bez przypisanego etapu
 
-#### Imagined Im Gyeong-eop
+#### Wyobrażony Im Gyeong-eop
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4554,7 +4554,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 - **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie] (1 raz na turę)
 - **Poświęcić Ciało** — zadaje i otrzymuje +20% obrażeń przy trafieniu krytycznym w starciu z Kimem w Bambusowym Kapeluszu
 
-#### Ch'unokkun - Incapacitate
+#### Ch'unokkun - Obezwładnienie
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4616,7 +4616,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: kontra |          5 |         +7 |      1 |    1 |
 
-#### Ch'unokkun - Bind
+#### Ch'unokkun - Pętanie
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4678,7 +4678,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: kontra |          5 |         +7 |      1 |    1 |
 
-#### Imagined Im Gyeong-eop
+#### Wyobrażony Im Gyeong-eop
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4823,7 +4823,7 @@ przy HP równym 55% lub mniej używa potężnej Umiejętności niezależnie od L
 jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niższa niż 5, na koniec Ataku nakłada 1 [Krwawienie] i +2 Licznika [Krwawienie] (1 raz na Umiejętność, 2 razy na turę, priorytet: główny cel)
 - **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie] (1 raz na turę)
 
-#### Icy N Corp. Class 2 Staff
+#### Lodowaty Pracownik 2. Klasy N Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4881,7 +4881,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: kontra |          5 |         +7 |      1 |    1 |
 
-#### Reticent N Corp. Class 2 Staff
+#### Małomówny Pracownik 2. Klasy N Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4939,7 +4939,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: kontra |          5 |         +7 |      1 |    1 |
 
-#### Hateful Blade Lineage Salsu
+#### Pełen Nienawiści Salsu Rodu Ostrza
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4996,7 +4996,7 @@ Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obr
 na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuje 1 [Wzrost Obrażeń Cięcia] i nakłada +2 Licznika [Krwawienie]
 - **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie]
 
-#### Resentful Blade Lineage Salsu
+#### Urażony Salsu Rodu Ostrza
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5053,7 +5053,7 @@ Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obr
 na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuje 1 [Wzrost Obrażeń Cięcia] i nakłada +2 Licznika [Krwawienie]
 - **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie]
 
-#### Hateful Blade Lineage Salsu
+#### Pełen Nienawiści Salsu Rodu Ostrza
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5110,7 +5110,7 @@ Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obr
 na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuje 1 [Wzrost Obrażeń Cięcia] i nakłada +2 Licznika [Krwawienie]
 - **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie]
 
-#### Resentful Blade Lineage Salsu
+#### Urażony Salsu Rodu Ostrza
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5467,7 +5467,7 @@ gdy jednostka znajduje się na [Piętno Głębin]...
 | Sloty akcji | start: 1/1/1/1 · maks. 1                    |
 | Odporności  | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Gimmick
+*Opis:* Do mechaniki
 
 ##### Umiejętności
 
@@ -5486,7 +5486,7 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 
 ## Pula Część `tkt` — jednostki bez przypisanego etapu
 
-#### T Corp. Class 2 Collection Staff
+#### Poborca 2. Klasy T Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5543,7 +5543,7 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 - **Gotowość do Pożyczenia Czasu** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony Czas Korporacji T], zyskuje +5 Licznika Wstrząsu
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### T Corp. Class 3 Collector - Neutralize
+#### Poborca 3. Klasy T Corp. - Neutralizacja
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5606,7 +5606,7 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 - **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### T Corp. Class 3 Collector - Suppress
+#### Poborca 3. Klasy T Corp. - Tłumienie
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5669,7 +5669,7 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 - **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### T Corp. Class 3 Collector - Suppress
+#### Poborca 3. Klasy T Corp. - Tłumienie
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5720,7 +5720,7 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 - **Wypożyczony Czas** — na początku walki: zyskuje +4 Licznika [Pożyczony Czas Korporacji T]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### District 20 Yurodiviye Captain
+#### Kapitan Jurodiwych z Dystryktu 20
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5791,7 +5791,7 @@ gdy [Piętno Głębin] pojawi się na polu walki, jednostka staje się aktywna i
 
 ## Pula Część `twth` — jednostki bez przypisanego etapu
 
-#### Impulsive Fauvist Student of the Ring
+#### Impulsywny Student Fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5858,7 +5858,7 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 - **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
 - **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
-#### Instinctive Fauvist Student of the Ring
+#### Instynktowny Student Fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5925,7 +5925,7 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 - **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
 - **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
-#### Feral Fauvist Student of the Ring
+#### Dziki Student Fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -5993,7 +5993,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 - **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
 - **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 
-#### Spontaneous Fauvist Student of the Ring
+#### Spontaniczny Student Fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6079,7 +6079,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 **Efekt Paniki:** - Zadawane obrażenia +5% za każdy rodzaj efektu negatywnego na atakowanym celu (maks. 30%)
 - Zyskaj 2 [Wrażliwość]
 
-*Opis:* Fauvist Docent
+*Opis:* Przewodnik Fowizmu
 
 **Części (anatomia):**
 
@@ -6125,7 +6125,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      5 |    8 |
 
-#### Impulsive Fauvist Student of the Ring
+#### Impulsywny Student Fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6192,7 +6192,7 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 - **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
 - **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
-#### Instinctive Fauvist Student of the Ring
+#### Instynktowny Student Fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6259,7 +6259,7 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 - **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
 - **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
-#### Feral Fauvist Student of the Ring
+#### Dziki Student Fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6327,7 +6327,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 - **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
 - **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 
-#### Spontaneous Fauvist Student of the Ring
+#### Spontaniczny Student Fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6413,7 +6413,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 **Efekt Paniki:** - Zadawane obrażenia +5% za każdy rodzaj efektu negatywnego na atakowanym celu (maks. 30%)
 - Zyskaj 2 [Wrażliwość]
 
-*Opis:* Fauvist Docent
+*Opis:* Przewodnik Fowizmu
 
 **Części (anatomia):**
 
@@ -6471,7 +6471,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 **Efekt Paniki:** - Zadawane obrażenia +5% za każdy rodzaj efektu negatywnego na atakowanym celu (maks. 30%)
 - Zyskaj 2 [Wrażliwość]
 
-*Opis:* Fauvist Docent
+*Opis:* Przewodnik Fowizmu
 
 **Części (anatomia):**
 
@@ -6517,7 +6517,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      5 |    8 |
 
-#### Impulsive Fauvist Student of the Ring
+#### Impulsywny Student Fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6585,7 +6585,7 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 - **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 - **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
-#### Instinctive Fauvist Student of the Ring
+#### Instynktowny Student Fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6653,7 +6653,7 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 - **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 - **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
-#### Feral Fauvist Student of the Ring
+#### Dziki Student Fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6722,7 +6722,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 - **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 - **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
-#### Spontaneous Fauvist Student of the Ring
+#### Spontaniczny Student Fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6791,7 +6791,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 - **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 - **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
-#### Prescript-chasing Proselyte of the Index
+#### Prozelita Wskaziciela Goniący za Nakazami
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6861,7 +6861,7 @@ na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
 - za każde 3 [Łaska Nakazu], liczba aktywacji tego efektu na turę rośnie o 1 (maks. 2)
 
-#### Prescript-conforming Proselyte of the Index
+#### Prozelita Wskaziciela Posłuszny Nakazom
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6931,7 +6931,7 @@ na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
 - za każde 3 [Łaska Nakazu], liczba aktywacji tego efektu na turę rośnie o 1 (maks. 2)
 
-#### Prescript-chasing Proselyte of the Index
+#### Prozelita Wskaziciela Goniący za Nakazami
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -7045,7 +7045,7 @@ na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
 - za każde 3 [Łaska Nakazu], liczba aktywacji tego efektu na turę rośnie o 1 (maks. 2)
 
-#### Impulsive Fauvist Student of the Ring
+#### Impulsywny Student Fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -7100,7 +7100,7 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 - **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
 - **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
-#### Instinctive Fauvist Student of the Ring
+#### Instynktowny Student Fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -7155,7 +7155,7 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 - **Rosnąca Inspiracja** — gdy ta jednostka lub sojusznik zostanie trafiony, zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (1 raz na Umiejętność, maks. 3 na turę)
 - **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 
-#### Feral Fauvist Student of the Ring
+#### Dziki Student Fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -7211,7 +7211,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 - **Żwawa Ekspresja** — jeżeli Szybkość tej jednostki jest większa od Szybkości celu, Moc Starcia +1
 - **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 
-#### Spontaneous Fauvist Student of the Ring
+#### Spontaniczny Student Fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -7368,7 +7368,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ### Etap 29
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatulum Irae? ×2 (poz. 40); Peccatulum Morositatis? ×1 (poz. 40)
+- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Gniewu? ×2 (poz. 40); Peccatula Przygnębienia? ×1 (poz. 40)
 
 #### Peccatulum Gniewu
 
@@ -7448,7 +7448,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×2 (poz. 40).*
 
@@ -7499,7 +7499,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-#### Peccatulum Morositatis?
+#### Peccatula Przygnębienia?
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -7552,7 +7552,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ### Etap 30
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatulum Irae? ×1 (poz. 40); Peccatulum Morositatis? ×2 (poz. 40)
+- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Gniewu? ×1 (poz. 40); Peccatula Przygnębienia? ×2 (poz. 40)
 
 #### Peccatulum Gniewu
 
@@ -7632,7 +7632,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -7683,7 +7683,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-#### Peccatulum Morositatis?
+#### Peccatula Przygnębienia?
 
 *Wystąpienia: ×2 (poz. 40).*
 
@@ -7736,7 +7736,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ### Etap 31
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Irae? ×2 (poz. 40); Peccatulum Morositatis? ×2 (poz. 40)
+- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatula Gniewu? ×2 (poz. 40); Peccatula Przygnębienia? ×2 (poz. 40)
 
 #### Peccatulum Gniewu
 
@@ -7777,7 +7777,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×2 (poz. 40).*
 
@@ -7828,7 +7828,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-#### Peccatulum Morositatis?
+#### Peccatula Przygnębienia?
 
 *Wystąpienia: ×2 (poz. 40).*
 
@@ -7881,7 +7881,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ### Etap 32
 
-- **Fala 1:** Peccatulum Przygnębienia ×1 (poz. 40); Peccatulum Irae? ×2 (poz. 40); Peccatulum Morositatis? ×2 (poz. 40)
+- **Fala 1:** Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Gniewu? ×2 (poz. 40); Peccatula Przygnębienia? ×2 (poz. 40)
 
 #### Peccatulum Przygnębienia
 
@@ -7922,7 +7922,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×2 (poz. 40).*
 
@@ -7973,7 +7973,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-#### Peccatulum Morositatis?
+#### Peccatula Przygnębienia?
 
 *Wystąpienia: ×2 (poz. 40).*
 
@@ -8026,7 +8026,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ### Etap 33
 
-- **Fala 1:** Peccatulum Gniewu ×2 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatulum Irae? ×1 (poz. 40); Peccatulum Morositatis? ×1 (poz. 40)
+- **Fala 1:** Peccatulum Gniewu ×2 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Gniewu? ×1 (poz. 40); Peccatula Przygnębienia? ×1 (poz. 40)
 
 #### Peccatulum Gniewu
 
@@ -8106,7 +8106,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -8157,7 +8157,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-#### Peccatulum Morositatis?
+#### Peccatula Przygnębienia?
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -8210,7 +8210,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ### Etap 34
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×2 (poz. 40); Peccatulum Irae? ×1 (poz. 40); Peccatulum Morositatis? ×1 (poz. 40)
+- **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×2 (poz. 40); Peccatula Gniewu? ×1 (poz. 40); Peccatula Przygnębienia? ×1 (poz. 40)
 
 #### Peccatulum Gniewu
 
@@ -8290,7 +8290,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -8341,7 +8341,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-#### Peccatulum Morositatis?
+#### Peccatula Przygnębienia?
 
 *Wystąpienia: ×1 (poz. 40).*
 
@@ -8394,7 +8394,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ### Etap 35
 
-- **Fala 1:** Peccatulum Gniewu ×2 (poz. 40); Peccatulum Irae? ×3 (poz. 40)
+- **Fala 1:** Peccatulum Gniewu ×2 (poz. 40); Peccatula Gniewu? ×3 (poz. 40)
 
 #### Peccatulum Gniewu
 
@@ -8435,7 +8435,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×3 (poz. 40).*
 
@@ -8488,7 +8488,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ### Etap 36
 
-- **Fala 1:** Peccatulum Gniewu ×2 (poz. 40); Peccatulum Morositatis? ×3 (poz. 40)
+- **Fala 1:** Peccatulum Gniewu ×2 (poz. 40); Peccatula Przygnębienia? ×3 (poz. 40)
 
 #### Peccatulum Gniewu
 
@@ -8529,7 +8529,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatulum Morositatis?
+#### Peccatula Przygnębienia?
 
 *Wystąpienia: ×3 (poz. 40).*
 
@@ -8582,7 +8582,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ### Etap 37
 
-- **Fala 1:** Peccatulum Przygnębienia ×2 (poz. 40); Peccatulum Irae? ×3 (poz. 40)
+- **Fala 1:** Peccatulum Przygnębienia ×2 (poz. 40); Peccatula Gniewu? ×3 (poz. 40)
 
 #### Peccatulum Przygnębienia
 
@@ -8623,7 +8623,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×3 (poz. 40).*
 
@@ -8678,7 +8678,7 @@ przy 20% HP lub mniej zyskuje 20 [Narastający Żal] co turę, począwszy od nas
 
 ## Pula Część `a1c971-re` — jednostki bez przypisanego etapu
 
-#### Distorted Hohenheim
+#### Zniekształcony Hohenheim
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -8796,7 +8796,7 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 
 ## Pula Część `bossraid-exme` — jednostki bez przypisanego etapu
 
-#### Flash Phenomenon - Im Gyeong-eop
+#### Zjawisko Rozbłysku — Im Gyeong-eop
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -8895,7 +8895,7 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Imagined Im Gyeong-eop
+#### Wyobrażony Im Gyeong-eop
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -9035,7 +9035,7 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Icy N Corp. Class 2 Staff
+#### Lodowaty Pracownik 2. Klasy N Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -9097,7 +9097,7 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 
 - **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
-#### Reticent N Corp. Class 2 Staff
+#### Małomówny Pracownik 2. Klasy N Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -9159,7 +9159,7 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 
 - **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
-#### Ch'unokkun - Incapacitate
+#### Ch'unokkun - Obezwładnienie
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -9225,7 +9225,7 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 
 - **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
-#### Ch'unokkun - Bind
+#### Ch'unokkun - Pętanie
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -9359,7 +9359,7 @@ Początek Tury: zyskaj 1 [Wzmocnienie Monet Plus], 2 [Wzrost Obrażeń] i 2 [Wra
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Tanglecleaver [快刀亂麻]
+##### Umiejętność: Tnący Splątanie [快刀亂麻]
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -9379,7 +9379,7 @@ Początek Tury: zyskaj 1 [Wzmocnienie Monet Plus], 2 [Wzrost Obrażeń] i 2 [Wra
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Stern Soldato of the Thumb
+#### Surowy Soldato Kciuka
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -9667,7 +9667,7 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluje się do maks. 30, a Licznik do maks. 10
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze. (maks. 2)
 
-#### Little Brother Werner
+#### Młodszy Brat Werner
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -9731,7 +9731,7 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Sturdy Little Brother of the Middle
+#### Krzepki Młodszy Brat Środkowego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -9787,7 +9787,7 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 - **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
-#### Stern Little Brother of the Middle
+#### Surowy Młodszy Brat Środkowego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -9860,7 +9860,7 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 **Efekt Paniki:** - Zadawane obrażenia +5% za każdy rodzaj efektu negatywnego na atakowanym celu (maks. 30%)
 - Zyskaj 2 [Wrażliwość]
 
-*Opis:* Fauvist Docent
+*Opis:* Przewodnik Fowizmu
 
 **Części (anatomia):**
 
@@ -9918,7 +9918,7 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 **Efekt Paniki:** - Zadawane obrażenia +5% za każdy rodzaj efektu negatywnego na atakowanym celu (maks. 30%)
 - Zyskaj 2 [Wrażliwość]
 
-*Opis:* Fauvist Docent
+*Opis:* Przewodnik Fowizmu
 
 **Części (anatomia):**
 
@@ -9964,7 +9964,7 @@ Moc [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] akumuluj
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Obuch |          4 |         +4 |      5 |    8 |
 
-#### Impulsive Fauvist Student of the Ring
+#### Impulsywny Student Fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -10032,7 +10032,7 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 - **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 - **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
-#### Instinctive Fauvist Student of the Ring
+#### Instynktowny Student Fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -10100,7 +10100,7 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 - **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Rouge]] na 2 losowych wrogów
 - **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
-#### Feral Fauvist Student of the Ring
+#### Dziki Student Fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -10169,7 +10169,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 - **Ostatnie Pociągnięcie Pędzla** — gdy ta jednostka ginie, nakłada 3 [Rwana Barwa [Bleu]] na 2 losowych wrogów
 - **Pozostałość Sztuki** — przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu
 
-#### Spontaneous Fauvist Student of the Ring
+#### Spontaniczny Student Fowizmu Serdecznego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -10382,7 +10382,7 @@ na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimn
 - **Wytchnienie** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
 na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
 
-#### Heart-breaking Sword
+#### Miecz Łamiący Serce
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -10446,7 +10446,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 - **Wytchnienie** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
 na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
 
-#### Heart-tearing Sword
+#### Miecz Rozdzierający Serce
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -10510,7 +10510,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 - **Wytchnienie** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
 na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
 
-#### Heart-piercing Sword
+#### Miecz Przeszywający Serce
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -10578,7 +10578,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 ## Pula Część `walpu8` — jednostki bez przypisanego etapu
 
-#### BongBong [Orange]
+#### BongBong [Pomarańczowy]
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -10589,7 +10589,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
-*Opis:* Dawn Ordeal - Swarm Movement Prep 1
+*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 1
 
 **Części (anatomia):**
 
@@ -10639,7 +10639,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BongBong [Orange]
+#### BongBong [Pomarańczowy]
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -10650,7 +10650,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
-*Opis:* Dawn Ordeal - Swarm Movement Prep 2
+*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 2
 
 **Części (anatomia):**
 
@@ -10700,7 +10700,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BongBong [Orange]
+#### BongBong [Pomarańczowy]
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -10711,7 +10711,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
-*Opis:* Dawn Ordeal - Swarm Movement Prep 3
+*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 3
 
 **Części (anatomia):**
 
@@ -10761,7 +10761,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BunBun [Juicy Squeezer - Orange]
+#### BunBun [Wyciskarka Soku - Pomarańczowa]
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -10772,7 +10772,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Sloty akcji | start: 2 · maks. 2     |
 | Odporności  | wszystkie ×1 (Zwykła)  |
 
-*Opis:* Ordeal of Dusk
+*Opis:* Próba Zmierzchu
 
 **Części (anatomia):**
 
@@ -10831,9 +10831,9 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 ### Etap 60003
 
-- **Fala 1:** The City's Sweeper A ×2 (poz. 65); The City's Sweeper B ×2 (poz. 65); The City's Sweeper C ×1 (poz. 65); The City's Sweeper D ×1 (poz. 65); The City's Sweeper A ×1 (poz. 65) (wsparcie); The City's Sweeper B ×1 (poz. 65) (wsparcie); The City's Sweeper C ×1 (poz. 65) (wsparcie); The City's Sweeper D ×1 (poz. 65) (wsparcie)
+- **Fala 1:** Sprzątacz Miasta A ×2 (poz. 65); Sprzątacz Miasta B ×2 (poz. 65); Sprzątacz Miasta C ×1 (poz. 65); Sprzątacz Miasta D ×1 (poz. 65); Sprzątacz Miasta A ×1 (poz. 65) (wsparcie); Sprzątacz Miasta B ×1 (poz. 65) (wsparcie); Sprzątacz Miasta C ×1 (poz. 65) (wsparcie); Sprzątacz Miasta D ×1 (poz. 65) (wsparcie)
 
-#### The City's Sweeper A
+#### Sprzątacz Miasta A
 
 *Wystąpienia: ×3 (poz. 65) · też jako wsparcie.*
 
@@ -10879,7 +10879,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### The City's Sweeper B
+#### Sprzątacz Miasta B
 
 *Wystąpienia: ×3 (poz. 65) · też jako wsparcie.*
 
@@ -10931,7 +10931,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### The City's Sweeper C
+#### Sprzątacz Miasta C
 
 *Wystąpienia: ×2 (poz. 65) · też jako wsparcie.*
 
@@ -10983,7 +10983,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### The City's Sweeper D
+#### Sprzątacz Miasta D
 
 *Wystąpienia: ×2 (poz. 65) · też jako wsparcie.*
 
@@ -11031,7 +11031,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 ### Etap 60004
 
-- **Fala 1:** Pies Stróżujący Zaułków ×1 (poz. 65); Four-legs ×4 (poz. 65)
+- **Fala 1:** Pies Stróżujący Zaułków ×1 (poz. 65); Czteronogi ×4 (poz. 65)
 
 #### Pies Stróżujący Zaułków
 
@@ -11057,7 +11057,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 | Progi przełamania | 20%                                                                                                                                                                                     |
 | Odporności        | Kłucie ×0,5; Obuch ×2; Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×1,25; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Słup Telegraficzny
 
@@ -11069,7 +11069,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 | Progi przełamania | 20%                                                                                                                                                                                     |
 | Odporności        | Kłucie ×0,5; Obuch ×2; Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×1,25; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Człowiek
 
@@ -11081,7 +11081,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 | Progi przełamania | 45%                                                                                                                                                                                     |
 | Odporności        | Kłucie ×0,5; Obuch ×2; Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×1,25; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Głowa
 
@@ -11092,7 +11092,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 | Szybkość   | 2–5                                                                                                                                                                                     |
 | Odporności | Kłucie ×0,5; Obuch ×2; Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×1,25; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Umiejętność: Clawing
 
@@ -11144,17 +11144,17 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 **Pasywki:**
 
-- **Błysk** — Część „Telepole” zyskuje 10 [Wysokonapięciowe Wyładowanie] w określone tury
-jeżeli [Wysokonapięciowe Wyładowanie] spadnie do 0 przez swoje efekty, Część „Telepole” zostaje zniszczona
+- **Błysk** — Część „Słup Telegraficzny” zyskuje 10 [Wysokonapięciowe Wyładowanie] w określone tury
+jeżeli [Wysokonapięciowe Wyładowanie] spadnie do 0 przez swoje efekty, Część „Słup Telegraficzny” zostaje zniszczona
 jeżeli [Wysokonapięciowe Wyładowanie] utrzyma się do końca tury, jednostka używa potężnej Umiejętności w następnej turze
 - **Piorunochron** — przy 5+ [Piorun], począwszy od następnej tury, wszystkie Części przy trafieniu nakładają 3 [Porażenie] na atakującego (działa, dopóki [Piorun] nie spadnie do 0)
 gdy zostanie trafiona atakiem atrybutu Lenistwa, nakładana liczba [Porażenie] zostaje zmniejszona o połowę (zaokrąglona w górę)
-- **Błyskawica** — dopóki Telepole nie zostanie zniszczony, zyskuje 1 [Piorun] po ataku
-za każdym razem, gdy Telepole zostanie trafiony atakiem, traci 1 [Piorun]
-- **Rozpadające się Odłamki** — gdy Telepole zostaje Przełamany lub zniszczony, [Piorun] spada do 0;
+- **Błyskawica** — dopóki Słup Telegraficzny nie zostanie zniszczony, zyskuje 1 [Piorun] po ataku
+za każdym razem, gdy Słup Telegraficzny zostanie trafiony atakiem, traci 1 [Piorun]
+- **Rozpadające się Odłamki** — gdy Słup Telegraficzny zostaje Przełamany lub zniszczony, [Piorun] spada do 0;
 wszystkie Umiejętności ataku Alleyway Watchdog zostają w tej turze anulowane
 
-#### Four-legs
+#### Czteronogi
 
 *Wystąpienia: ×4 (poz. 65).*
 
@@ -11216,9 +11216,9 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 ### Etap 60007
 
-- **Fala 1:** Well-dressed Bloodbag ×4 (poz. 58); Embellished Bloodbag ×4 (poz. 58); Well-dressed Bloodbag ×2 (poz. 58) (wsparcie); Embellished Bloodbag ×2 (poz. 58) (wsparcie)
+- **Fala 1:** Elegancki Worek Krwi ×4 (poz. 58); Przystrojony Worek Krwi ×4 (poz. 58); Elegancki Worek Krwi ×2 (poz. 58) (wsparcie); Przystrojony Worek Krwi ×2 (poz. 58) (wsparcie)
 
-#### Well-dressed Bloodbag
+#### Elegancki Worek Krwi
 
 *Wystąpienia: ×6 (poz. 58) · też jako wsparcie.*
 
@@ -11238,19 +11238,19 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Stab
+##### Umiejętność: Dźgnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Cleave
+##### Umiejętność: Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powercleave
+##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -11273,7 +11273,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Embellished Bloodbag
+#### Przystrojony Worek Krwi
 
 *Wystąpienia: ×6 (poz. 58) · też jako wsparcie.*
 
@@ -11293,19 +11293,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Wedge
+##### Umiejętność: Klin z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Chop
+##### Umiejętność: Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powerchop
+##### Umiejętność: Wzmocnione Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -11330,9 +11330,9 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 ### Etap 60008
 
-- **Fala 1:** Bloodbag of the Painful Parade ×4 (poz. 58); Bloodbag of the Rear Parade ×4 (poz. 58); Bloodbag of the Painful Parade ×2 (poz. 58) (wsparcie); Bloodbag of the Rear Parade ×2 (poz. 58) (wsparcie)
+- **Fala 1:** Worek Krwi z Bolesnej Parady ×4 (poz. 58); Worek Krwi z Tylnej Parady ×4 (poz. 58); Worek Krwi z Bolesnej Parady ×2 (poz. 58) (wsparcie); Worek Krwi z Tylnej Parady ×2 (poz. 58) (wsparcie)
 
-#### Bloodbag of the Painful Parade
+#### Worek Krwi z Bolesnej Parady
 
 *Wystąpienia: ×6 (poz. 58) · też jako wsparcie.*
 
@@ -11352,13 +11352,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Downward Cut
+##### Umiejętność: Cięcie w Dół z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hardblood Carve
+##### Umiejętność: Struganie z Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -11386,7 +11386,7 @@ Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wra�
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Bloodbag of the Rear Parade
+#### Worek Krwi z Tylnej Parady
 
 *Wystąpienia: ×6 (poz. 58) · też jako wsparcie.*
 
@@ -11406,13 +11406,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Lash
+##### Umiejętność: Wymach z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hardblood Wild Jag
+##### Umiejętność: Dzikie Dźganie z Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -11442,9 +11442,9 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 ### Etap 60009
 
-- **Fala 1:** Eerie Bloodbag ×4 (poz. 58); Sinister Bloodbag ×4 (poz. 58); Eerie Bloodbag ×2 (poz. 58) (wsparcie); Sinister Bloodbag ×2 (poz. 58) (wsparcie)
+- **Fala 1:** Upiorny Worek Krwi ×4 (poz. 58); Złowrogi Worek Krwi ×4 (poz. 58); Upiorny Worek Krwi ×2 (poz. 58) (wsparcie); Złowrogi Worek Krwi ×2 (poz. 58) (wsparcie)
 
-#### Eerie Bloodbag
+#### Upiorny Worek Krwi
 
 *Wystąpienia: ×6 (poz. 58) · też jako wsparcie.*
 
@@ -11464,13 +11464,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Thrash
+##### Umiejętność: Smagnięcie z Twardej Krwi
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Lash
+##### Umiejętność: Wymach z Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -11492,7 +11492,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Sinister Bloodbag
+#### Złowrogi Worek Krwi
 
 *Wystąpienia: ×6 (poz. 58) · też jako wsparcie.*
 
@@ -11512,13 +11512,13 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Thrash
+##### Umiejętność: Smagnięcie z Twardej Krwi
 
 | Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Lash
+##### Umiejętność: Wymach z Twardej Krwi
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -11542,9 +11542,9 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 ### Etap 60010
 
-- **Fala 1:** Le Rouge Sales Associate [Sunshone] ×2 (poz. 63)
+- **Fala 1:** Pracownik Le Rouge [Napromieniony] ×2 (poz. 63)
 
-#### Le Rouge Sales Associate [Sunshone]
+#### Pracownik Le Rouge [Napromieniony]
 
 *Wystąpienia: ×2 (poz. 63).*
 
@@ -11574,7 +11574,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Triple Stitching
+##### Umiejętność: Potrójny Ścieg
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -11606,9 +11606,9 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 ### Etap 60011
 
-- **Fala 1:** Le Rouge Sales Associate [Sunshone] ×2 (poz. 63); Le Noir Sales Associate [Sunshone] ×2 (poz. 63)
+- **Fala 1:** Pracownik Le Rouge [Napromieniony] ×2 (poz. 63); Pracownik Le Noir [Napromieniony] ×2 (poz. 63)
 
-#### Le Rouge Sales Associate [Sunshone]
+#### Pracownik Le Rouge [Napromieniony]
 
 *Wystąpienia: ×2 (poz. 63).*
 
@@ -11638,7 +11638,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Triple Stitching
+##### Umiejętność: Potrójny Ścieg
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -11668,7 +11668,7 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
-#### Le Noir Sales Associate [Sunshone]
+#### Pracownik Le Noir [Napromieniony]
 
 *Wystąpienia: ×2 (poz. 63).*
 
@@ -11721,9 +11721,9 @@ Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 
 ### Etap 60012
 
-- **Fala 1:** Well-dressed Bloodbag ×2 (poz. 50); Embellished Bloodbag ×2 (poz. 50)
+- **Fala 1:** Elegancki Worek Krwi ×2 (poz. 50); Przystrojony Worek Krwi ×2 (poz. 50)
 
-#### Well-dressed Bloodbag
+#### Elegancki Worek Krwi
 
 *Wystąpienia: ×2 (poz. 50).*
 
@@ -11743,19 +11743,19 @@ Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Stab
+##### Umiejętność: Dźgnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Cleave
+##### Umiejętność: Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powercleave
+##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -11778,7 +11778,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Embellished Bloodbag
+#### Przystrojony Worek Krwi
 
 *Wystąpienia: ×2 (poz. 50).*
 
@@ -11798,19 +11798,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Wedge
+##### Umiejętność: Klin z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Chop
+##### Umiejętność: Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powerchop
+##### Umiejętność: Wzmocnione Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -11835,9 +11835,9 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 ### Etap 60013
 
-- **Fala 1:** Well-dressed Bloodbag ×3 (poz. 100); Embellished Bloodbag ×3 (poz. 100)
+- **Fala 1:** Elegancki Worek Krwi ×3 (poz. 100); Przystrojony Worek Krwi ×3 (poz. 100)
 
-#### Well-dressed Bloodbag
+#### Elegancki Worek Krwi
 
 *Wystąpienia: ×3 (poz. 100).*
 
@@ -11857,19 +11857,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Stab
+##### Umiejętność: Dźgnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Cleave
+##### Umiejętność: Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powercleave
+##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -11892,7 +11892,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Embellished Bloodbag
+#### Przystrojony Worek Krwi
 
 *Wystąpienia: ×3 (poz. 100).*
 
@@ -11912,19 +11912,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Wedge
+##### Umiejętność: Klin z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Chop
+##### Umiejętność: Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powerchop
+##### Umiejętność: Wzmocnione Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -11949,9 +11949,9 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 ### Etap 60014
 
-- **Fala 1:** Well-dressed Bloodbag ×4 (poz. 58); Embellished Bloodbag ×4 (poz. 58)
+- **Fala 1:** Elegancki Worek Krwi ×4 (poz. 58); Przystrojony Worek Krwi ×4 (poz. 58)
 
-#### Well-dressed Bloodbag
+#### Elegancki Worek Krwi
 
 *Wystąpienia: ×4 (poz. 58).*
 
@@ -11971,19 +11971,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Stab
+##### Umiejętność: Dźgnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Cleave
+##### Umiejętność: Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powercleave
+##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -12006,7 +12006,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
 
-#### Embellished Bloodbag
+#### Przystrojony Worek Krwi
 
 *Wystąpienia: ×4 (poz. 58).*
 
@@ -12026,19 +12026,19 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 *Opis:* jednostka
 
-##### Umiejętność: Hardblood Wedge
+##### Umiejętność: Klin z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Hardblood Chop
+##### Umiejętność: Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Hardblood Powerchop
+##### Umiejętność: Wzmocnione Rąbnięcie z Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -12063,9 +12063,9 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 ### Etap 60015
 
-- **Fala 1:** Thirsty Kaki ×2 (poz. 58); Hungry Kaki ×2 (poz. 58); Talisman Jar Monster ×2 (poz. 58); Nailed Jar Monster ×2 (poz. 58); Thirsty Kaki ×1 (poz. 58) (wsparcie); Hungry Kaki ×1 (poz. 58) (wsparcie); Talisman Jar Monster ×1 (poz. 58) (wsparcie); Nailed Jar Monster ×1 (poz. 58) (wsparcie)
+- **Fala 1:** Spragniony Kaki ×2 (poz. 58); Głodny Kaki ×2 (poz. 58); Potwór z Dzbana z Talizmanem ×2 (poz. 58); Przybity Potwór z Dzbana ×2 (poz. 58); Spragniony Kaki ×1 (poz. 58) (wsparcie); Głodny Kaki ×1 (poz. 58) (wsparcie); Potwór z Dzbana z Talizmanem ×1 (poz. 58) (wsparcie); Przybity Potwór z Dzbana ×1 (poz. 58) (wsparcie)
 
-#### Thirsty Kaki
+#### Spragniony Kaki
 
 *Wystąpienia: ×3 (poz. 58) · też jako wsparcie.*
 
@@ -12115,7 +12115,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 - **Uff, moja butelka jest cała** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
 - **Muszę napełnić butelkę** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
 
-#### Hungry Kaki
+#### Głodny Kaki
 
 *Wystąpienia: ×3 (poz. 58) · też jako wsparcie.*
 
@@ -12167,7 +12167,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 - **Uff, moja butelka jest cała** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
 - **Muszę napełnić butelkę** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
 
-#### Talisman Jar Monster
+#### Potwór z Dzbana z Talizmanem
 
 *Wystąpienia: ×3 (poz. 58) · też jako wsparcie.*
 
@@ -12212,7 +12212,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 - **Klątwa Nawiedzająca Dzban** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
-#### Nailed Jar Monster
+#### Przybity Potwór z Dzbana
 
 *Wystąpienia: ×3 (poz. 58) · też jako wsparcie.*
 
@@ -12260,9 +12260,9 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarc
 
 ### Etap 60016
 
-- **Fala 1:** Le Rouge Sales Associate [Sunshone] ×1 (poz. 63)
+- **Fala 1:** Pracownik Le Rouge [Napromieniony] ×1 (poz. 63)
 
-#### Le Rouge Sales Associate [Sunshone]
+#### Pracownik Le Rouge [Napromieniony]
 
 *Wystąpienia: ×1 (poz. 63).*
 
@@ -12292,7 +12292,7 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarc
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Triple Stitching
+##### Umiejętność: Potrójny Ścieg
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -12324,7 +12324,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 ### Etap 60018
 
-- **Fala 1:** L'Inamovible ×1 (poz. 63); Le Rouge Sales Associate Mimosa ×3 (poz. 63); Le Rouge Sales Associate Mimosa ×2 (poz. 63) (wsparcie)
+- **Fala 1:** L'Inamovible ×1 (poz. 63); Pracownik Le Rouge Mimosa ×3 (poz. 63); Pracownik Le Rouge Mimosa ×2 (poz. 63) (wsparcie)
 
 #### L'Inamovible
 
@@ -12398,7 +12398,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: kontra |         11 |         −4 |      1 |    1 |
 
-#### Le Rouge Sales Associate Mimosa
+#### Pracownik Le Rouge Mimosa
 
 *Wystąpienia: ×5 (poz. 63) · też jako wsparcie.*
 
@@ -12414,7 +12414,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
 
-*Opis:* 1F NPC
+*Opis:* NPC 1. piętra
 
 **Części (anatomia):**
 
@@ -12456,7 +12456,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 ### Etap 60019
 
-- **Fala 1:** Mine, Patriarcha Trzeciej Rodziny Klanu Kurokumo ×1 (poz. 63); Jun, Kapitan Klanu Kurokumo ×1 (poz. 63); Tired Kurokumo Henchwoman ×1 (poz. 63); Adept Kurokumo Henchwoman ×1 (poz. 63); Tense Kurokumo Henchman ×1 (poz. 63); Determined Kurokumo Henchman ×1 (poz. 63); Adept Kurokumo Henchwoman ×1 (poz. 63) (wsparcie); Tired Kurokumo Henchwoman ×1 (poz. 63) (wsparcie)
+- **Fala 1:** Mine, Patriarcha Trzeciej Rodziny Klanu Kurokumo ×1 (poz. 63); Jun, Kapitan Klanu Kurokumo ×1 (poz. 63); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 63); Wprawna Członkini Klanu Kurokumo ×1 (poz. 63); Spięty Członek Klanu Kurokumo ×1 (poz. 63); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 63); Wprawna Członkini Klanu Kurokumo ×1 (poz. 63) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 63) (wsparcie)
 
 #### Mine, Patriarcha Trzeciej Rodziny Klanu Kurokumo
 
@@ -12609,7 +12609,7 @@ po zmianie wzoru zyskuje następujące efekty:
 - Maks. HP +75%, usunięcie jednego Progu Przełamania (30%)
 - **otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)**
 
-#### Tired Kurokumo Henchwoman
+#### Zmęczona Członkini Klanu Kurokumo
 
 *Wystąpienia: ×2 (poz. 63) · też jako wsparcie.*
 
@@ -12655,7 +12655,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Adept Kurokumo Henchwoman
+#### Wprawna Członkini Klanu Kurokumo
 
 *Wystąpienia: ×2 (poz. 63) · też jako wsparcie.*
 
@@ -12701,7 +12701,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Tense Kurokumo Henchman
+#### Spięty Członek Klanu Kurokumo
 
 *Wystąpienia: ×1 (poz. 63).*
 
@@ -12747,7 +12747,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Determined Kurokumo Henchman
+#### Zdeterminowany Członek Klanu Kurokumo
 
 *Wystąpienia: ×1 (poz. 63).*
 
@@ -12797,12 +12797,12 @@ po zmianie wzoru zyskuje następujące efekty:
 
 ### Etap 3
 
-- **Fala 1:** Leafy Gnome ×1 (poz. 50); Cherry Gnome ×1 (poz. 50)
-- **Fala 2:** Leafy Gnome ×1 (poz. 50); Leafy Gnome ×1 (poz. 50); Cherry Gnome ×1 (poz. 50)
-- **Fala 3:** Leafy Gnome ×1 (poz. 50); Leafy Gnome ×1 (poz. 50); Cherry Gnome ×1 (poz. 50); Shadowy Gnome ×1 (poz. 50)
-- **Fala 4:** Leafy Gnome ×1 (poz. 50); Cherry Gnome ×1 (poz. 50); Shadowy Gnome ×1 (poz. 50); Dodoru ×1 (poz. 50)
+- **Fala 1:** Zielony Gnom ×1 (poz. 50); Czerwony Gnom ×1 (poz. 50)
+- **Fala 2:** Zielony Gnom ×1 (poz. 50); Zielony Gnom ×1 (poz. 50); Czerwony Gnom ×1 (poz. 50)
+- **Fala 3:** Zielony Gnom ×1 (poz. 50); Zielony Gnom ×1 (poz. 50); Czerwony Gnom ×1 (poz. 50); Czarny Gnom ×1 (poz. 50)
+- **Fala 4:** Zielony Gnom ×1 (poz. 50); Czerwony Gnom ×1 (poz. 50); Czarny Gnom ×1 (poz. 50); Dodoru ×1 (poz. 50)
 
-#### Leafy Gnome
+#### Zielony Gnom
 
 *Wystąpienia: ×6 (poz. 50).*
 
@@ -12845,7 +12845,7 @@ po zmianie wzoru zyskuje następujące efekty:
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
 *Wystąpienia: ×4 (poz. 50).*
 
@@ -12888,7 +12888,7 @@ po zmianie wzoru zyskuje następujące efekty:
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Shadowy Gnome
+#### Czarny Gnom
 
 *Wystąpienia: ×2 (poz. 50).*
 
@@ -12920,7 +12920,7 @@ po zmianie wzoru zyskuje następujące efekty:
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hoom Hoom~
+##### Umiejętność: Hum hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -12982,9 +12982,9 @@ po zmianie wzoru zyskuje następujące efekty:
 
 ### Etap 4
 
-- **Fala 1:** Leafy Gnome ×3 (poz. 50); Cherry Gnome ×2 (poz. 50); Leafy Gnome ×1 (poz. 50) (wsparcie); Cherry Gnome ×1 (poz. 50) (wsparcie); Leafy Gnome ×1 (poz. 50) (wsparcie); Cherry Gnome ×1 (poz. 50) (wsparcie); Cherry Gnome ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zielony Gnom ×3 (poz. 50); Czerwony Gnom ×2 (poz. 50); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie)
 
-#### Leafy Gnome
+#### Zielony Gnom
 
 *Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
 
@@ -13027,7 +13027,7 @@ po zmianie wzoru zyskuje następujące efekty:
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
 *Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
 
@@ -13072,9 +13072,9 @@ po zmianie wzoru zyskuje następujące efekty:
 
 ### Etap 5
 
-- **Fala 1:** Cherry Gnome ×3 (poz. 50); Shadowy Gnome ×2 (poz. 50); Cherry Gnome ×1 (poz. 50) (wsparcie); Shadowy Gnome ×1 (poz. 50) (wsparcie); Cherry Gnome ×1 (poz. 50) (wsparcie); Shadowy Gnome ×1 (poz. 50) (wsparcie); Cherry Gnome ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Czerwony Gnom ×3 (poz. 50); Czarny Gnom ×2 (poz. 50); Czerwony Gnom ×1 (poz. 50) (wsparcie); Czarny Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Czarny Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie)
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
 *Wystąpienia: ×6 (poz. 50) · też jako wsparcie.*
 
@@ -13117,7 +13117,7 @@ po zmianie wzoru zyskuje następujące efekty:
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Shadowy Gnome
+#### Czarny Gnom
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
@@ -13149,7 +13149,7 @@ po zmianie wzoru zyskuje następujące efekty:
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hoom Hoom~
+##### Umiejętność: Hum hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -13162,9 +13162,9 @@ po zmianie wzoru zyskuje następujące efekty:
 
 ### Etap 6
 
-- **Fala 1:** Leafy Gnome ×3 (poz. 50); Shadowy Gnome ×2 (poz. 50); Cherry Gnome ×1 (poz. 50) (wsparcie); Shadowy Gnome ×1 (poz. 50) (wsparcie); Shadowy Gnome ×1 (poz. 50) (wsparcie); Cherry Gnome ×1 (poz. 50) (wsparcie); Cherry Gnome ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zielony Gnom ×3 (poz. 50); Czarny Gnom ×2 (poz. 50); Czerwony Gnom ×1 (poz. 50) (wsparcie); Czarny Gnom ×1 (poz. 50) (wsparcie); Czarny Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie)
 
-#### Leafy Gnome
+#### Zielony Gnom
 
 *Wystąpienia: ×3 (poz. 50).*
 
@@ -13207,7 +13207,7 @@ po zmianie wzoru zyskuje następujące efekty:
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Shadowy Gnome
+#### Czarny Gnom
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
@@ -13239,7 +13239,7 @@ po zmianie wzoru zyskuje następujące efekty:
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hoom Hoom~
+##### Umiejętność: Hum hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -13250,7 +13250,7 @@ po zmianie wzoru zyskuje następujące efekty:
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
 *Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
 
@@ -13295,9 +13295,9 @@ po zmianie wzoru zyskuje następujące efekty:
 
 ### Etap 7
 
-- **Fala 1:** Cherry Gnome ×3 (poz. 50); Shadowy Gnome ×2 (poz. 50); Leafy Gnome ×1 (poz. 50) (wsparcie); Leafy Gnome ×1 (poz. 50) (wsparcie); Cherry Gnome ×1 (poz. 50) (wsparcie); Shadowy Gnome ×1 (poz. 50) (wsparcie); Manager Gnome ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Czerwony Gnom ×3 (poz. 50); Czarny Gnom ×2 (poz. 50); Zielony Gnom ×1 (poz. 50) (wsparcie); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Czarny Gnom ×1 (poz. 50) (wsparcie); Gnom Kierownik ×1 (poz. 50) (wsparcie)
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
@@ -13340,7 +13340,7 @@ po zmianie wzoru zyskuje następujące efekty:
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Shadowy Gnome
+#### Czarny Gnom
 
 *Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
 
@@ -13372,7 +13372,7 @@ po zmianie wzoru zyskuje następujące efekty:
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hoom Hoom~
+##### Umiejętność: Hum hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -13383,7 +13383,7 @@ po zmianie wzoru zyskuje następujące efekty:
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Leafy Gnome
+#### Zielony Gnom
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
@@ -13426,7 +13426,7 @@ po zmianie wzoru zyskuje następujące efekty:
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Manager Gnome
+#### Gnom Kierownik
 
 *Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
 
@@ -13477,9 +13477,9 @@ po zmianie wzoru zyskuje następujące efekty:
 
 ### Etap 8
 
-- **Fala 1:** Leafy Gnome ×2 (poz. 50); Cherry Gnome ×2 (poz. 50); Shadowy Gnome ×1 (poz. 50); Leafy Gnome ×1 (poz. 50) (wsparcie); Cherry Gnome ×1 (poz. 50) (wsparcie); Leafy Gnome ×1 (poz. 50) (wsparcie); Cherry Gnome ×1 (poz. 50) (wsparcie); Manager Gnome ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zielony Gnom ×2 (poz. 50); Czerwony Gnom ×2 (poz. 50); Czarny Gnom ×1 (poz. 50); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Gnom Kierownik ×1 (poz. 50) (wsparcie)
 
-#### Leafy Gnome
+#### Zielony Gnom
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
@@ -13522,7 +13522,7 @@ po zmianie wzoru zyskuje następujące efekty:
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
@@ -13565,7 +13565,7 @@ po zmianie wzoru zyskuje następujące efekty:
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Shadowy Gnome
+#### Czarny Gnom
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -13597,7 +13597,7 @@ po zmianie wzoru zyskuje następujące efekty:
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hoom Hoom~
+##### Umiejętność: Hum hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -13608,7 +13608,7 @@ po zmianie wzoru zyskuje następujące efekty:
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Manager Gnome
+#### Gnom Kierownik
 
 *Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
 
@@ -13659,9 +13659,9 @@ po zmianie wzoru zyskuje następujące efekty:
 
 ### Etap 9
 
-- **Fala 1:** Leafy Gnome ×2 (poz. 50); Cherry Gnome ×1 (poz. 50); Shadowy Gnome ×1 (poz. 50); Manager Gnome ×1 (poz. 50); Leafy Gnome ×1 (poz. 50) (wsparcie); Cherry Gnome ×1 (poz. 50) (wsparcie); Leafy Gnome ×1 (poz. 50) (wsparcie); Cherry Gnome ×1 (poz. 50) (wsparcie); Manager Gnome ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zielony Gnom ×2 (poz. 50); Czerwony Gnom ×1 (poz. 50); Czarny Gnom ×1 (poz. 50); Gnom Kierownik ×1 (poz. 50); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Gnom Kierownik ×1 (poz. 50) (wsparcie)
 
-#### Leafy Gnome
+#### Zielony Gnom
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
@@ -13704,7 +13704,7 @@ po zmianie wzoru zyskuje następujące efekty:
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
 *Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
 
@@ -13747,7 +13747,7 @@ po zmianie wzoru zyskuje następujące efekty:
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Shadowy Gnome
+#### Czarny Gnom
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -13779,7 +13779,7 @@ po zmianie wzoru zyskuje następujące efekty:
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hoom Hoom~
+##### Umiejętność: Hum hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -13790,7 +13790,7 @@ po zmianie wzoru zyskuje następujące efekty:
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Manager Gnome
+#### Gnom Kierownik
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
@@ -13841,9 +13841,9 @@ po zmianie wzoru zyskuje następujące efekty:
 
 ### Etap 10
 
-- **Fala 1:** Leafy Gnome ×2 (poz. 50); Cherry Gnome ×1 (poz. 50); Shadowy Gnome ×1 (poz. 50); Manager Gnome ×1 (poz. 50); Leafy Gnome ×1 (poz. 50) (wsparcie); Leafy Gnome ×1 (poz. 50) (wsparcie); Cherry Gnome ×1 (poz. 50) (wsparcie); Manager Gnome ×1 (poz. 50) (wsparcie); Manager Gnome ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zielony Gnom ×2 (poz. 50); Czerwony Gnom ×1 (poz. 50); Czarny Gnom ×1 (poz. 50); Gnom Kierownik ×1 (poz. 50); Zielony Gnom ×1 (poz. 50) (wsparcie); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Gnom Kierownik ×1 (poz. 50) (wsparcie); Gnom Kierownik ×1 (poz. 50) (wsparcie)
 
-#### Leafy Gnome
+#### Zielony Gnom
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
@@ -13886,7 +13886,7 @@ po zmianie wzoru zyskuje następujące efekty:
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
@@ -13929,7 +13929,7 @@ po zmianie wzoru zyskuje następujące efekty:
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Shadowy Gnome
+#### Czarny Gnom
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -13961,7 +13961,7 @@ po zmianie wzoru zyskuje następujące efekty:
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hoom Hoom~
+##### Umiejętność: Hum hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -13972,7 +13972,7 @@ po zmianie wzoru zyskuje następujące efekty:
 - **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Manager Gnome
+#### Gnom Kierownik
 
 *Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
 
@@ -14023,11 +14023,11 @@ po zmianie wzoru zyskuje następujące efekty:
 
 ### Etap 11
 
-- **Fala 1:** Leafy Gnome ×1 (poz. 50); Cherry Gnome ×1 (poz. 50); Shadowy Gnome ×1 (poz. 50)
-- **Fala 2:** Leafy Gnome ×1 (poz. 50); Cherry Gnome ×1 (poz. 50); Manager Gnome ×2 (poz. 50)
+- **Fala 1:** Zielony Gnom ×1 (poz. 50); Czerwony Gnom ×1 (poz. 50); Czarny Gnom ×1 (poz. 50)
+- **Fala 2:** Zielony Gnom ×1 (poz. 50); Czerwony Gnom ×1 (poz. 50); Gnom Kierownik ×2 (poz. 50)
 - **Fala 3:** Santata ×1 (poz. 50)
 
-#### Leafy Gnome
+#### Zielony Gnom
 
 *Wystąpienia: ×2 (poz. 50).*
 
@@ -14077,7 +14077,7 @@ po zmianie wzoru zyskuje następujące efekty:
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          3 |         +3 |      2 |    1 |
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
 *Wystąpienia: ×2 (poz. 50).*
 
@@ -14127,7 +14127,7 @@ po zmianie wzoru zyskuje następujące efekty:
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
 
-#### Shadowy Gnome
+#### Czarny Gnom
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -14171,13 +14171,13 @@ po zmianie wzoru zyskuje następujące efekty:
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hoom Hoom~
+##### Umiejętność: Hum hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
 
-#### Manager Gnome
+#### Gnom Kierownik
 
 *Wystąpienia: ×2 (poz. 50).*
 
@@ -14265,7 +14265,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 *Opis:* Część
 
-##### Gift Sack
+##### Worek z Prezentami
 
 | Parametr          | Wartość                                                                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -14317,11 +14317,11 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ### Etap 13
 
-- **Fala 1:** Leafy Gnome ×1 (poz. 50); Cherry Gnome ×1 (poz. 50); Shadowy Gnome ×1 (poz. 50)
-- **Fala 2:** Leafy Gnome ×1 (poz. 50); Cherry Gnome ×1 (poz. 50); Manager Gnome ×2 (poz. 50)
+- **Fala 1:** Zielony Gnom ×1 (poz. 50); Czerwony Gnom ×1 (poz. 50); Czarny Gnom ×1 (poz. 50)
+- **Fala 2:** Zielony Gnom ×1 (poz. 50); Czerwony Gnom ×1 (poz. 50); Gnom Kierownik ×2 (poz. 50)
 - **Fala 3:** Santata ×1 (poz. 50)
 
-#### Leafy Gnome
+#### Zielony Gnom
 
 *Wystąpienia: ×2 (poz. 50).*
 
@@ -14371,7 +14371,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          3 |         +3 |      2 |    1 |
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
 *Wystąpienia: ×2 (poz. 50).*
 
@@ -14421,7 +14421,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
 
-#### Shadowy Gnome
+#### Czarny Gnom
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -14465,13 +14465,13 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hoom Hoom~
+##### Umiejętność: Hum hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
 
-#### Manager Gnome
+#### Gnom Kierownik
 
 *Wystąpienia: ×2 (poz. 50).*
 
@@ -14559,7 +14559,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 *Opis:* Część
 
-##### Gift Sack
+##### Worek z Prezentami
 
 | Parametr          | Wartość                                                                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -14613,9 +14613,9 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ### Etap 2 · Pojedynek
 
-- **Fala 1:** Deceitful Tri-axe Office Fixer ×1 (poz. 45); Deceitful Tri-axe Office Fixer ×1 (poz. 45); Awkward Tri-axe Office Fixer ×1 (poz. 45); Awkward Tri-axe Office Fixer ×1 (poz. 45); Awkward Tri-axe Office Fixer ×1 (poz. 45)
+- **Fala 1:** Podstępny Fikser Biura Trzech Toporów ×1 (poz. 45); Podstępny Fikser Biura Trzech Toporów ×1 (poz. 45); Niezgrabny Fikser Biura Trzech Toporów ×1 (poz. 45); Niezgrabny Fikser Biura Trzech Toporów ×1 (poz. 45); Niezgrabny Fikser Biura Trzech Toporów ×1 (poz. 45)
 
-#### Deceitful Tri-axe Office Fixer
+#### Podstępny Fikser Biura Trzech Toporów
 
 *Wystąpienia: ×2 (poz. 45).*
 
@@ -14660,7 +14660,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Awkward Tri-axe Office Fixer
+#### Niezgrabny Fikser Biura Trzech Toporów
 
 *Wystąpienia: ×3 (poz. 45).*
 
@@ -14707,9 +14707,9 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ### Etap 4 · Zasadzka
 
-- **Fala 1:** Tough-looking Stranger ×1 (poz. 43); Tough-looking Stranger ×1 (poz. 43); Tough-looking Stranger ×1 (poz. 43); Sharp-looking Stranger ×1 (poz. 43); Sharp-looking Stranger ×1 (poz. 43); Tough-looking Stranger ×1 (poz. 43) (wsparcie); Tough-looking Stranger ×1 (poz. 43) (wsparcie); Tough-looking Stranger ×1 (poz. 43) (wsparcie); Sharp-looking Stranger ×1 (poz. 43) (wsparcie); Sharp-looking Stranger ×1 (poz. 43) (wsparcie)
+- **Fala 1:** Twardo Wyglądający Nieznajomy ×1 (poz. 43); Twardo Wyglądający Nieznajomy ×1 (poz. 43); Twardo Wyglądający Nieznajomy ×1 (poz. 43); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43); Twardo Wyglądający Nieznajomy ×1 (poz. 43) (wsparcie); Twardo Wyglądający Nieznajomy ×1 (poz. 43) (wsparcie); Twardo Wyglądający Nieznajomy ×1 (poz. 43) (wsparcie); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43) (wsparcie); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43) (wsparcie)
 
-#### Tough-looking Stranger
+#### Twardo Wyglądający Nieznajomy
 
 *Wystąpienia: ×6 (poz. 43) · też jako wsparcie.*
 
@@ -14752,7 +14752,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: kontra |          5 |         +3 |      1 |    1 |
 
-#### Sharp-looking Stranger
+#### Nieznajomy o Ostrym Spojrzeniu
 
 *Wystąpienia: ×4 (poz. 43) · też jako wsparcie.*
 
@@ -14797,9 +14797,9 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ### Etap 5 · Kezhan
 
-- **Fala 1:** Sharp-looking Stranger ×1 (poz. 43); Sharp-looking Stranger ×1 (poz. 43); Sharp-looking Stranger ×1 (poz. 43); Tough-looking Stranger ×1 (poz. 43); Tough-looking Stranger ×1 (poz. 43); Sharp-looking Stranger ×1 (poz. 43) (wsparcie); Sharp-looking Stranger ×1 (poz. 43) (wsparcie); Sharp-looking Stranger ×1 (poz. 43) (wsparcie); Tough-looking Stranger ×1 (poz. 43) (wsparcie); Tough-looking Stranger ×1 (poz. 43) (wsparcie)
+- **Fala 1:** Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43); Twardo Wyglądający Nieznajomy ×1 (poz. 43); Twardo Wyglądający Nieznajomy ×1 (poz. 43); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43) (wsparcie); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43) (wsparcie); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43) (wsparcie); Twardo Wyglądający Nieznajomy ×1 (poz. 43) (wsparcie); Twardo Wyglądający Nieznajomy ×1 (poz. 43) (wsparcie)
 
-#### Sharp-looking Stranger
+#### Nieznajomy o Ostrym Spojrzeniu
 
 *Wystąpienia: ×6 (poz. 43) · też jako wsparcie.*
 
@@ -14842,7 +14842,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: kontra |          5 |         +3 |      1 |    1 |
 
-#### Tough-looking Stranger
+#### Twardo Wyglądający Nieznajomy
 
 *Wystąpienia: ×4 (poz. 43) · też jako wsparcie.*
 
@@ -14887,9 +14887,9 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ### Etap 8 · Wataha Heishou
 
-- **Fala 1:** Heishou Pack - Mao: Featherstriker ×3 (poz. 60); Heishou Pack - Mao: Umbrastriker ×2 (poz. 60)
+- **Fala 1:** Wataha Heishou - Mao: Lekki Cios ×3 (poz. 60); Wataha Heishou - Mao: Mroczny Cios ×2 (poz. 60)
 
-#### Heishou Pack - Mao: Featherstriker
+#### Wataha Heishou - Mao: Lekki Cios
 
 *Wystąpienia: ×3 (poz. 60).*
 
@@ -14934,7 +14934,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Heishou Pack - Mao: Umbrastriker
+#### Wataha Heishou - Mao: Mroczny Cios
 
 *Wystąpienia: ×2 (poz. 60).*
 
@@ -14981,9 +14981,9 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ### Etap 9 · Shi Yihua
 
-- **Fala 1:** Heishou Pack - Mao: Featherstriker ×2 (poz. 60); Heishou Pack - Mao: Umbrastriker ×3 (poz. 60)
+- **Fala 1:** Wataha Heishou - Mao: Lekki Cios ×2 (poz. 60); Wataha Heishou - Mao: Mroczny Cios ×3 (poz. 60)
 
-#### Heishou Pack - Mao: Featherstriker
+#### Wataha Heishou - Mao: Lekki Cios
 
 *Wystąpienia: ×2 (poz. 60).*
 
@@ -15028,7 +15028,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Heishou Pack - Mao: Umbrastriker
+#### Wataha Heishou - Mao: Mroczny Cios
 
 *Wystąpienia: ×3 (poz. 60).*
 
@@ -15076,8 +15076,8 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 ### Etap 10 · Niespodziewany Wróg
 
 - **Fala 1:** Zilu ×1 (poz. 75)
-- **Fala 2:** Stern Little Brother of the Middle ×1 (poz. 40); Stern Little Brother of the Middle ×1 (poz. 40); Sturdy Little Brother of the Middle ×1 (poz. 40); Sturdy Little Brother of the Middle ×1 (poz. 40)
-- **Fala 3:** Ricardo ×1 (poz. 60); Little Brother Werner ×1 (poz. 50); Stern Little Brother of the Middle ×1 (poz. 40); Stern Little Brother of the Middle ×1 (poz. 40) (wsparcie); Sturdy Little Brother of the Middle ×1 (poz. 40) (wsparcie)
+- **Fala 2:** Surowy Młodszy Brat Środkowego Palca ×1 (poz. 40); Surowy Młodszy Brat Środkowego Palca ×1 (poz. 40); Krzepki Młodszy Brat Środkowego Palca ×1 (poz. 40); Krzepki Młodszy Brat Środkowego Palca ×1 (poz. 40)
+- **Fala 3:** Ricardo ×1 (poz. 60); Młodszy Brat Werner ×1 (poz. 50); Surowy Młodszy Brat Środkowego Palca ×1 (poz. 40); Surowy Młodszy Brat Środkowego Palca ×1 (poz. 40) (wsparcie); Krzepki Młodszy Brat Środkowego Palca ×1 (poz. 40) (wsparcie)
 
 #### Zilu
 
@@ -15146,7 +15146,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 - **Powierzona Misja** — Początek walki: zyskuje [Rozgnieciona Krwiożerczość]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Stern Little Brother of the Middle
+#### Surowy Młodszy Brat Środkowego Palca
 
 *Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
 
@@ -15214,7 +15214,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 - **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
-#### Sturdy Little Brother of the Middle
+#### Krzepki Młodszy Brat Środkowego Palca
 
 *Wystąpienia: ×3 (poz. 40) · też jako wsparcie.*
 
@@ -15381,7 +15381,7 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 - **Ranny w Walce** — rozpoczyna walkę z HP mniejszym o 40% Maks. HP (włącznie z Częściami)
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Little Brother Werner
+#### Młodszy Brat Werner
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -15446,11 +15446,11 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 ### Etap 11 · Noc w Zaułkach
 
-- **Fala 1:** The City's Sweeper A ×2 (poz. 50); The City's Sweeper B ×2 (poz. 50); The City's Sweeper C ×1 (poz. 50); The City's Sweeper D ×2 (poz. 50); The City's Sweeper A ×1 (poz. 50) (wsparcie); The City's Sweeper B ×1 (poz. 50) (wsparcie); The City's Sweeper C ×1 (poz. 50) (wsparcie); The City's Sweeper D ×1 (poz. 50) (wsparcie); The City's Sweeper A ×1 (poz. 50) (wsparcie); The City's Sweeper C ×1 (poz. 50) (wsparcie); The City's Sweeper D ×1 (poz. 50) (wsparcie)
-- **Fala 2:** The City's Sweeper A ×2 (poz. 50); The City's Sweeper B ×2 (poz. 50); The City's Sweeper C ×2 (poz. 50); The City's Sweeper D ×1 (poz. 50); The City's Sweeper B ×1 (poz. 50) (wsparcie); The City's Sweeper C ×1 (poz. 50) (wsparcie); The City's Sweeper D ×1 (poz. 50) (wsparcie); The City's Sweeper A ×1 (poz. 50) (wsparcie); The City's Sweeper B ×1 (poz. 50) (wsparcie); The City's Sweeper C ×1 (poz. 50) (wsparcie); The City's Sweeper D ×1 (poz. 50) (wsparcie)
-- **Fala 3:** The City's Sweeper A ×2 (poz. 50); The City's Sweeper B ×1 (poz. 50); The City's Sweeper C ×2 (poz. 50); The City's Sweeper D ×1 (poz. 50); The City's Sweeper A ×1 (poz. 50) (wsparcie); The City's Sweeper B ×1 (poz. 50) (wsparcie); The City's Sweeper C ×1 (poz. 50) (wsparcie); The City's Sweeper D ×1 (poz. 50) (wsparcie); The City's Sweeper B ×1 (poz. 50) (wsparcie); The City's Sweeper D ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Sprzątacz Miasta A ×2 (poz. 50); Sprzątacz Miasta B ×2 (poz. 50); Sprzątacz Miasta C ×1 (poz. 50); Sprzątacz Miasta D ×2 (poz. 50); Sprzątacz Miasta A ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B ×1 (poz. 50) (wsparcie); Sprzątacz Miasta C ×1 (poz. 50) (wsparcie); Sprzątacz Miasta D ×1 (poz. 50) (wsparcie); Sprzątacz Miasta A ×1 (poz. 50) (wsparcie); Sprzątacz Miasta C ×1 (poz. 50) (wsparcie); Sprzątacz Miasta D ×1 (poz. 50) (wsparcie)
+- **Fala 2:** Sprzątacz Miasta A ×2 (poz. 50); Sprzątacz Miasta B ×2 (poz. 50); Sprzątacz Miasta C ×2 (poz. 50); Sprzątacz Miasta D ×1 (poz. 50); Sprzątacz Miasta B ×1 (poz. 50) (wsparcie); Sprzątacz Miasta C ×1 (poz. 50) (wsparcie); Sprzątacz Miasta D ×1 (poz. 50) (wsparcie); Sprzątacz Miasta A ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B ×1 (poz. 50) (wsparcie); Sprzątacz Miasta C ×1 (poz. 50) (wsparcie); Sprzątacz Miasta D ×1 (poz. 50) (wsparcie)
+- **Fala 3:** Sprzątacz Miasta A ×2 (poz. 50); Sprzątacz Miasta B ×1 (poz. 50); Sprzątacz Miasta C ×2 (poz. 50); Sprzątacz Miasta D ×1 (poz. 50); Sprzątacz Miasta A ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B ×1 (poz. 50) (wsparcie); Sprzątacz Miasta C ×1 (poz. 50) (wsparcie); Sprzątacz Miasta D ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B ×1 (poz. 50) (wsparcie); Sprzątacz Miasta D ×1 (poz. 50) (wsparcie)
 
-#### The City's Sweeper A
+#### Sprzątacz Miasta A
 
 *Wystąpienia: ×10 (poz. 50) · też jako wsparcie.*
 
@@ -15496,7 +15496,7 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### The City's Sweeper B
+#### Sprzątacz Miasta B
 
 *Wystąpienia: ×10 (poz. 50) · też jako wsparcie.*
 
@@ -15548,7 +15548,7 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### The City's Sweeper C
+#### Sprzątacz Miasta C
 
 *Wystąpienia: ×10 (poz. 50) · też jako wsparcie.*
 
@@ -15600,7 +15600,7 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### The City's Sweeper D
+#### Sprzątacz Miasta D
 
 *Wystąpienia: ×10 (poz. 50) · też jako wsparcie.*
 
@@ -15650,9 +15650,9 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 ### Etap 20250401
 
-- **Fala 1:** Kkomi and Vergilius? ×1 (poz. 50)
+- **Fala 1:** Kkomi i Vergilius? ×1 (poz. 50)
 
-#### Kkomi and Vergilius?
+#### Kkomi i Vergilius?
 
 *Wystąpienia: ×1 (poz. 50).*
 

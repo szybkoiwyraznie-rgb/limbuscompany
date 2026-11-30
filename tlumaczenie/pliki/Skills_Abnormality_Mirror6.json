@@ -655,7 +655,7 @@
       "origin": "ai"
     },
     "dataList[id=124003].levelList[level=1].name": {
-      "pl": "Don Quixote Hardblood Arts 2 - Stake",
+      "pl": "Sztuka Twardej Krwi Don Quixote nr 2 - Pal",
       "kr_sha256": "5cf46cd29457d191cd53e3c8854aed752a0c2af7b9e7fff1fa6ecea2bd25fdbe",
       "en_sha256": "30c2b53821dc1d8856f78cb41fdd261c824f607508db894dc93deb127b0753c9",
       "origin": "ai"
@@ -715,7 +715,7 @@
       "origin": "ai"
     },
     "dataList[id=124004].levelList[level=1].name": {
-      "pl": "Hardblood Wedge",
+      "pl": "Klin z Twardej Krwi",
       "kr_sha256": "5f7d6c7451890529e0b53f2ba2ef430afcd7106baf347bcfbf9a3b3f6be930a8",
       "en_sha256": "dd2272082aaae1da0ec2923c76c4a837f6468358548b974cb2335ee86498fd98",
       "origin": "ai"
@@ -823,7 +823,7 @@
       "origin": "ai"
     },
     "dataList[id=124007].levelList[level=1].name": {
-      "pl": "Don Quixote Hardblood Arts 4 - Sundering",
+      "pl": "Sztuka Twardej Krwi Don Quixote nr 4 - Rozpłatanie",
       "kr_sha256": "71bd270ded170cfdccd8d485afc75c04cf86f9bbdc9fc7061c9a94ff40aaaab6",
       "en_sha256": "cf0d541b3506ec7f62f4a73d3e217bdd940ce2edae90bda41f96ea1f08b7ae69",
       "origin": "ai"
@@ -841,7 +841,7 @@
       "origin": "ai"
     },
     "dataList[id=124008].levelList[level=1].name": {
-      "pl": "Don Quixote Hardblood Arts 14: Mantle",
+      "pl": "Sztuka Twardej Krwi Don Quixote nr 14: Płaszcz",
       "kr_sha256": "83b4c327c97bbf13867a5388385d81aabb6f3ee238c38d56c96a445628154f90",
       "en_sha256": "2ea943fb1558476d2b331216064d6f93a35d8567ab8444010c9b87d773bc4aa2",
       "origin": "ai"
@@ -901,7 +901,7 @@
       "origin": "ai"
     },
     "dataList[id=124010].levelList[level=1].name": {
-      "pl": "Bloody-Merry-Go-Round",
+      "pl": "Krwawa Karuzela",
       "kr_sha256": "16aff788a5bf2ca94d799ad6810a411adc189131474c4224020d217958c29d62",
       "en_sha256": "ac4a9f54cbba00f51e2e0edcb406274a799f6794ec3e0b9c656d6e990e9b3740",
       "origin": "ai"
@@ -955,7 +955,7 @@
       "origin": "ai"
     },
     "dataList[id=124012].levelList[level=1].name": {
-      "pl": "Ascendant Don Quixote Hardblood Arts - The Sphere",
+      "pl": "Wyższa Sztuka Twardej Krwi Don Quixote - Kula",
       "kr_sha256": "1a809549072443a0ecbf682e52cc1055cee0bd55a7879ae5a1dd0ea6e08d459b",
       "en_sha256": "d24a48fee86c19311f7f2de5a38ba2cff7677e7b7fb14a31e4f81a2b5f86dd90",
       "origin": "ai"
@@ -1099,7 +1099,7 @@
       "origin": "ai"
     },
     "dataList[id=124106].levelList[level=1].name": {
-      "pl": "Tanglecleaver [快刀亂麻]",
+      "pl": "Tnący Splątanie [快刀亂麻]",
       "kr_sha256": "97aec544f191ea3f9a75bc6b312ce81b668d03cbbe305920aba6cdfb41418218",
       "en_sha256": "08c8321429f59020ababe542b67c56347e6486fda3a7c98ab44048a43cc54741",
       "origin": "ai"

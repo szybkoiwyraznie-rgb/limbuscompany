@@ -6,9 +6,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 5-70
 
-- **Fala 1:** BongBong [Orange] ×2 (poz. 45); BongBong [Orange] ×2 (poz. 45); BongBong [Orange] ×1 (poz. 60) (wsparcie); BongBong [Orange] ×1 (poz. 60) (wsparcie); BongBong [Orange] ×1 (poz. 60) (wsparcie); BunBun [Juicy Squeezer - Orange] ×1 (poz. 60) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BunBun [Juicy Squeezer - Orange] ×1 (poz. 60) (wsparcie)
+- **Fala 1:** BongBong [Pomarańczowy] ×2 (poz. 45); BongBong [Pomarańczowy] ×2 (poz. 45); BongBong [Pomarańczowy] ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 60) (wsparcie); BunBun [Wyciskarka Soku - Pomarańczowa] ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BunBun [Wyciskarka Soku - Pomarańczowa] ×1 (poz. 60) (wsparcie)
 
-#### BongBong [Orange]
+#### BongBong [Pomarańczowy]
 
 *Wystąpienia: ×8 (poz. 45, 60) · też jako wsparcie.*
 
@@ -19,7 +19,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
-*Opis:* Dawn Ordeal - Swarm Movement Prep 1
+*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 1
 
 **Części (anatomia):**
 
@@ -69,7 +69,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BongBong [Orange]
+#### BongBong [Pomarańczowy]
 
 *Wystąpienia: ×9 (poz. 45, 60) · też jako wsparcie.*
 
@@ -80,7 +80,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
-*Opis:* Dawn Ordeal - Swarm Movement Prep 2
+*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 2
 
 **Części (anatomia):**
 
@@ -130,7 +130,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BongBong [Orange]
+#### BongBong [Pomarańczowy]
 
 *Wystąpienia: ×6 (poz. 45, 60) · też jako wsparcie.*
 
@@ -141,7 +141,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
-*Opis:* Dawn Ordeal - Swarm Movement Prep 3
+*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 3
 
 **Części (anatomia):**
 
@@ -191,7 +191,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BunBun [Juicy Squeezer - Orange]
+#### BunBun [Wyciskarka Soku - Pomarańczowa]
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
@@ -202,7 +202,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Sloty akcji | start: 2 · maks. 2     |
 | Odporności  | wszystkie ×1 (Zwykła)  |
 
-*Opis:* Ordeal of Dusk
+*Opis:* Próba Zmierzchu
 
 **Części (anatomia):**
 
@@ -259,9 +259,9 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 ### Etap 5-71
 
-- **Fala 1:** BongBong [Orange] ×2 (poz. 45); BongBong [Orange] ×1 (poz. 45); BongBong [Orange] ×1 (poz. 45); BunBun [Juicy Squeezer - Orange] ×1 (poz. 60); BongBong [Orange] ×1 (poz. 60) (wsparcie); BongBong [Orange] ×1 (poz. 60) (wsparcie); BongBong [Orange] ×1 (poz. 60) (wsparcie); BunBun [Juicy Squeezer - Orange] ×1 (poz. 60) (wsparcie); BongBong [Orange] ×1 (poz. 48) (wsparcie); BongBong [Orange] ×1 (poz. 48) (wsparcie); BongBong [Orange] ×1 (poz. 48) (wsparcie); BongBong [Orange] ×1 (poz. 48) (wsparcie); BongBong [Orange] ×1 (poz. 51) (wsparcie); BongBong [Orange] ×1 (poz. 51) (wsparcie); BongBong [Orange] ×1 (poz. 51) (wsparcie); BongBong [Orange] ×1 (poz. 54) (wsparcie); BongBong [Orange] ×1 (poz. 54) (wsparcie); BongBong [Orange] ×1 (poz. 54) (wsparcie); BongBong [Orange] ×1 (poz. 57) (wsparcie); BongBong [Orange] ×1 (poz. 57) (wsparcie); BongBong [Orange] ×1 (poz. 57) (wsparcie); BongBong [Orange] ×1 (poz. 60) (wsparcie); BongBong [Orange] ×1 (poz. 60) (wsparcie); BongBong [Orange] ×1 (poz. 60) (wsparcie)
+- **Fala 1:** BongBong [Pomarańczowy] ×2 (poz. 45); BongBong [Pomarańczowy] ×1 (poz. 45); BongBong [Pomarańczowy] ×1 (poz. 45); BunBun [Wyciskarka Soku - Pomarańczowa] ×1 (poz. 60); BongBong [Pomarańczowy] ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 60) (wsparcie); BunBun [Wyciskarka Soku - Pomarańczowa] ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 48) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 48) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 48) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 48) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 51) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 51) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 51) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 54) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 54) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 54) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 57) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 57) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 57) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 60) (wsparcie)
 
-#### BongBong [Orange]
+#### BongBong [Pomarańczowy]
 
 *Wystąpienia: ×8 (poz. 45, 48, 54, 60) · też jako wsparcie.*
 
@@ -272,7 +272,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
-*Opis:* Dawn Ordeal - Swarm Movement Prep 1
+*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 1
 
 **Części (anatomia):**
 
@@ -322,7 +322,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BongBong [Orange]
+#### BongBong [Pomarańczowy]
 
 *Wystąpienia: ×9 (poz. 45, 48, 51, 54, 57, 60) · też jako wsparcie.*
 
@@ -333,7 +333,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
-*Opis:* Dawn Ordeal - Swarm Movement Prep 2
+*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 2
 
 **Części (anatomia):**
 
@@ -383,7 +383,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BongBong [Orange]
+#### BongBong [Pomarańczowy]
 
 *Wystąpienia: ×6 (poz. 45, 51, 57, 60) · też jako wsparcie.*
 
@@ -394,7 +394,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
-*Opis:* Dawn Ordeal - Swarm Movement Prep 3
+*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 3
 
 **Części (anatomia):**
 
@@ -444,7 +444,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BunBun [Juicy Squeezer - Orange]
+#### BunBun [Wyciskarka Soku - Pomarańczowa]
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
@@ -455,7 +455,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Sloty akcji | start: 2 · maks. 2    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
-*Opis:* Ordeal of Dusk
+*Opis:* Próba Zmierzchu
 
 **Części (anatomia):**
 
@@ -512,9 +512,9 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 ### Etap 5-72
 
-- **Fala 1:** BongBong [Orange] ×2 (poz. 45); BongBong [Orange] ×2 (poz. 45); BongBong [Orange] ×1 (poz. 60) (wsparcie); BongBong [Orange] ×1 (poz. 60) (wsparcie); BongBong [Orange] ×1 (poz. 60) (wsparcie); BunBun [Juicy Squeezer - Orange] ×1 (poz. 60) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BongBong [Orange] ×1 (poz. 45) (wsparcie); BunBun [Juicy Squeezer - Orange] ×1 (poz. 60) (wsparcie)
+- **Fala 1:** BongBong [Pomarańczowy] ×2 (poz. 45); BongBong [Pomarańczowy] ×2 (poz. 45); BongBong [Pomarańczowy] ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 60) (wsparcie); BunBun [Wyciskarka Soku - Pomarańczowa] ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 45) (wsparcie); BunBun [Wyciskarka Soku - Pomarańczowa] ×1 (poz. 60) (wsparcie)
 
-#### BongBong [Orange]
+#### BongBong [Pomarańczowy]
 
 *Wystąpienia: ×8 (poz. 45, 60) · też jako wsparcie.*
 
@@ -525,7 +525,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
-*Opis:* Dawn Ordeal - Swarm Movement Prep 1
+*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 1
 
 **Części (anatomia):**
 
@@ -575,7 +575,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BongBong [Orange]
+#### BongBong [Pomarańczowy]
 
 *Wystąpienia: ×9 (poz. 45, 60) · też jako wsparcie.*
 
@@ -586,7 +586,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
-*Opis:* Dawn Ordeal - Swarm Movement Prep 2
+*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 2
 
 **Części (anatomia):**
 
@@ -636,7 +636,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BongBong [Orange]
+#### BongBong [Pomarańczowy]
 
 *Wystąpienia: ×6 (poz. 45, 60) · też jako wsparcie.*
 
@@ -647,7 +647,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
-*Opis:* Dawn Ordeal - Swarm Movement Prep 3
+*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 3
 
 **Części (anatomia):**
 
@@ -697,7 +697,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BunBun [Juicy Squeezer - Orange]
+#### BunBun [Wyciskarka Soku - Pomarańczowa]
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
@@ -708,7 +708,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Sloty akcji | start: 2 · maks. 2     |
 | Odporności  | wszystkie ×1 (Zwykła)  |
 
-*Opis:* Ordeal of Dusk
+*Opis:* Próba Zmierzchu
 
 **Części (anatomia):**
 
@@ -765,9 +765,9 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 ### Etap 5-73
 
-- **Fala 1:** BongBong [Orange] ×2 (poz. 45); BongBong [Orange] ×1 (poz. 45); BongBong [Orange] ×1 (poz. 45); BunBun [Juicy Squeezer - Orange] ×1 (poz. 60); BongBong [Orange] ×1 (poz. 60) (wsparcie); BongBong [Orange] ×1 (poz. 60) (wsparcie); BongBong [Orange] ×1 (poz. 60) (wsparcie); BunBun [Juicy Squeezer - Orange] ×1 (poz. 60) (wsparcie); BongBong [Orange] ×1 (poz. 48) (wsparcie); BongBong [Orange] ×1 (poz. 48) (wsparcie); BongBong [Orange] ×1 (poz. 48) (wsparcie); BongBong [Orange] ×1 (poz. 48) (wsparcie); BongBong [Orange] ×1 (poz. 51) (wsparcie); BongBong [Orange] ×1 (poz. 51) (wsparcie); BongBong [Orange] ×1 (poz. 51) (wsparcie); BongBong [Orange] ×1 (poz. 54) (wsparcie); BongBong [Orange] ×1 (poz. 54) (wsparcie); BongBong [Orange] ×1 (poz. 54) (wsparcie); BongBong [Orange] ×1 (poz. 57) (wsparcie); BongBong [Orange] ×1 (poz. 57) (wsparcie); BongBong [Orange] ×1 (poz. 57) (wsparcie); BongBong [Orange] ×1 (poz. 60) (wsparcie); BongBong [Orange] ×1 (poz. 60) (wsparcie); BongBong [Orange] ×1 (poz. 60) (wsparcie)
+- **Fala 1:** BongBong [Pomarańczowy] ×2 (poz. 45); BongBong [Pomarańczowy] ×1 (poz. 45); BongBong [Pomarańczowy] ×1 (poz. 45); BunBun [Wyciskarka Soku - Pomarańczowa] ×1 (poz. 60); BongBong [Pomarańczowy] ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 60) (wsparcie); BunBun [Wyciskarka Soku - Pomarańczowa] ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 48) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 48) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 48) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 48) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 51) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 51) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 51) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 54) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 54) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 54) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 57) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 57) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 57) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 60) (wsparcie); BongBong [Pomarańczowy] ×1 (poz. 60) (wsparcie)
 
-#### BongBong [Orange]
+#### BongBong [Pomarańczowy]
 
 *Wystąpienia: ×8 (poz. 45, 48, 54, 60) · też jako wsparcie.*
 
@@ -778,7 +778,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
-*Opis:* Dawn Ordeal - Swarm Movement Prep 1
+*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 1
 
 **Części (anatomia):**
 
@@ -828,7 +828,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BongBong [Orange]
+#### BongBong [Pomarańczowy]
 
 *Wystąpienia: ×9 (poz. 45, 48, 51, 54, 57, 60) · też jako wsparcie.*
 
@@ -839,7 +839,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
-*Opis:* Dawn Ordeal - Swarm Movement Prep 2
+*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 2
 
 **Części (anatomia):**
 
@@ -889,7 +889,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BongBong [Orange]
+#### BongBong [Pomarańczowy]
 
 *Wystąpienia: ×6 (poz. 45, 51, 57, 60) · też jako wsparcie.*
 
@@ -900,7 +900,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
-*Opis:* Dawn Ordeal - Swarm Movement Prep 3
+*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 3
 
 **Części (anatomia):**
 
@@ -950,7 +950,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 - **Skrojone pod Podniebienie** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
 - **Sekret Smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
 
-#### BunBun [Juicy Squeezer - Orange]
+#### BunBun [Wyciskarka Soku - Pomarańczowa]
 
 *Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
 
@@ -961,7 +961,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 | Sloty akcji | start: 2 · maks. 2    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
-*Opis:* Ordeal of Dusk
+*Opis:* Próba Zmierzchu
 
 **Części (anatomia):**
 

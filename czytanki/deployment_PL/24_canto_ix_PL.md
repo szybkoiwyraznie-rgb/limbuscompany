@@ -6,9 +6,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 9-2 · Pajęcza Nić
 
-- **Fala 1:** The Ring Corporist Automanikin - Combatant ×1 (poz. 55); The Ring Corporist Automanikin - Combatant ×1 (poz. 55); The Ring Corporist Automanikin - Combatant ×1 (poz. 55); The Ring Corporist Automanikin - Combatant ×1 (poz. 55); The Ring Corporist Automanikin - Combatant ×1 (poz. 55); The Ring Corporist Automanikin - Combatant ×1 (poz. 55) (wsparcie); The Ring Corporist Automanikin - Combatant ×1 (poz. 55) (wsparcie); The Ring Corporist Automanikin - Combatant ×1 (poz. 55) (wsparcie); The Ring Corporist Automanikin - Combatant ×1 (poz. 55) (wsparcie); The Ring Corporist Automanikin - Combatant ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 55); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 55); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 55); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 55); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 55); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 55) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 55) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 55) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 55) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 55) (wsparcie)
 
-#### The Ring Corporist Automanikin - Combatant
+#### Automanekin Korporyzmu Serdecznego Palca - Bojownik
 
 *Wystąpienia: ×10 (poz. 55) · też jako wsparcie.*
 
@@ -41,13 +41,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 ### Etap 9-3 · Podręcznik
 
-- **Fala 1:** The Thumb Apprentice - Lucio ×1 (poz. 65); The Ring Corporist Automanikin - Combatant ×2 (poz. 55); The Ring Corporist Automanikin - Combatant ×1 (poz. 55); The Ring Corporist Automanikin - Combatant ×1 (poz. 55) (wsparcie); The Ring Corporist Automanikin - Combatant ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Uczeń z Kciuka - Lucio ×1 (poz. 65); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×2 (poz. 55); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 55); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 55) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 55) (wsparcie)
 
-#### The Thumb Apprentice - Lucio
+#### Uczeń z Kciuka - Lucio
 
 *Wystąpienia: ×1 (poz. 65).*
 
@@ -109,7 +109,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: kontra |          4 |         +4 |      2 |    1 |
 
-#### The Ring Corporist Automanikin - Combatant
+#### Automanekin Korporyzmu Serdecznego Palca - Bojownik
 
 *Wystąpienia: ×5 (poz. 55) · też jako wsparcie.*
 
@@ -154,11 +154,11 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 ### Etap 9-5 · Abikyōkan
 
-- **Fala 1:** Peccatulum Lenistwa ×1 (poz. 55); Peccatulum Gniewu ×1 (poz. 55); Peccatulum Morositatis? ×1 (poz. 55); Peccatulum Gulae? ×1 (poz. 55); Peccatulum Superbiae? ×1 (poz. 55); Peccatulum Obżarstwa ×1 (poz. 55) (wsparcie); Peccatulum Lenistwa ×1 (poz. 55) (wsparcie); Peccatulum Pychy ×1 (poz. 55) (wsparcie); Peccatulum Pigritiae? ×1 (poz. 55) (wsparcie); Peccatulum Irae? ×1 (poz. 55) (wsparcie); Peccatulum Luxuriae? ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Peccatulum Lenistwa ×1 (poz. 55); Peccatulum Gniewu ×1 (poz. 55); Peccatula Przygnębienia? ×1 (poz. 55); Peccatula Obżarstwa? ×1 (poz. 55); Peccatula Pychy? ×1 (poz. 55); Peccatulum Obżarstwa ×1 (poz. 55) (wsparcie); Peccatulum Lenistwa ×1 (poz. 55) (wsparcie); Peccatulum Pychy ×1 (poz. 55) (wsparcie); Peccatula Lenistwa? ×1 (poz. 55) (wsparcie); Peccatula Gniewu? ×1 (poz. 55) (wsparcie); Peccatula Rozpusty? ×1 (poz. 55) (wsparcie)
 
 #### Peccatulum Lenistwa
 
@@ -238,7 +238,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatulum Morositatis?
+#### Peccatula Przygnębienia?
 
 *Wystąpienia: ×1 (poz. 55).*
 
@@ -289,7 +289,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
 
-#### Peccatulum Gulae?
+#### Peccatula Obżarstwa?
 
 *Wystąpienia: ×1 (poz. 55).*
 
@@ -338,7 +338,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
 
-#### Peccatulum Superbiae?
+#### Peccatula Pychy?
 
 *Wystąpienia: ×1 (poz. 55).*
 
@@ -467,7 +467,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
 
-#### Peccatulum Pigritiae?
+#### Peccatula Lenistwa?
 
 *Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
 
@@ -516,7 +516,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
 
@@ -567,7 +567,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-#### Peccatulum Luxuriae?
+#### Peccatula Rozpusty?
 
 *Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
 
@@ -620,7 +620,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 ### Etap 9-6 · Abikyōkan 2
 
-- **Fala 1:** Peccatulum Lenistwa ×1 (poz. 55); Peccatulum Pychy ×1 (poz. 55); Peccatulum Morositatis? ×1 (poz. 55); Peccatulum Luxuriae? ×1 (poz. 55); Peccatulum Gulae? ×1 (poz. 55); Peccatulum Irae? ×1 (poz. 55); Peccatulum Gniewu ×1 (poz. 55) (wsparcie); Peccatulum Żądzy ×1 (poz. 55) (wsparcie); Peccatulum Gulae? ×1 (poz. 55) (wsparcie); Peccatulum Superbiae? ×1 (poz. 55) (wsparcie); Peccatulum Pigritiae? ×1 (poz. 55) (wsparcie); Peccatulum Morositatis? ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Peccatulum Lenistwa ×1 (poz. 55); Peccatulum Pychy ×1 (poz. 55); Peccatula Przygnębienia? ×1 (poz. 55); Peccatula Rozpusty? ×1 (poz. 55); Peccatula Obżarstwa? ×1 (poz. 55); Peccatula Gniewu? ×1 (poz. 55); Peccatulum Gniewu ×1 (poz. 55) (wsparcie); Peccatulum Żądzy ×1 (poz. 55) (wsparcie); Peccatula Obżarstwa? ×1 (poz. 55) (wsparcie); Peccatula Pychy? ×1 (poz. 55) (wsparcie); Peccatula Lenistwa? ×1 (poz. 55) (wsparcie); Peccatula Przygnębienia? ×1 (poz. 55) (wsparcie)
 
 #### Peccatulum Lenistwa
 
@@ -700,7 +700,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
 
-#### Peccatulum Morositatis?
+#### Peccatula Przygnębienia?
 
 *Wystąpienia: ×2 (poz. 55) · też jako wsparcie.*
 
@@ -751,7 +751,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
 
-#### Peccatulum Luxuriae?
+#### Peccatula Rozpusty?
 
 *Wystąpienia: ×1 (poz. 55).*
 
@@ -802,7 +802,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: blok |         10 |        +10 |      1 |    1 |
 
-#### Peccatulum Gulae?
+#### Peccatula Obżarstwa?
 
 *Wystąpienia: ×2 (poz. 55) · też jako wsparcie.*
 
@@ -851,7 +851,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×1 (poz. 55).*
 
@@ -980,7 +980,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
 
-#### Peccatulum Superbiae?
+#### Peccatula Pychy?
 
 *Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
 
@@ -1031,7 +1031,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: kontra |          6 |         +7 |      1 |    1 |
 
-#### Peccatulum Pigritiae?
+#### Peccatula Lenistwa?
 
 *Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
 
@@ -1098,7 +1098,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 **Części (anatomia):**
 
-##### Fairy
+##### Wróżka
 
 | Parametr          | Wartość                                                                                                                                                             |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1108,7 +1108,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | Progi przełamania | 50% / 0%                                                                                                                                                            |
 | Odporności        | Cięcie ×2; Kłucie ×0,5; Żądza ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×0,5 (Nieskut.); Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Tułów
 
@@ -1120,7 +1120,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | Progi przełamania | 70% / 40% / 0%                                                                                                                                                      |
 | Odporności        | Cięcie ×2; Kłucie ×0,5; Żądza ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×0,5 (Nieskut.); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Umiejętność: Zahaczona Przynęta
 
@@ -1168,9 +1168,9 @@ przy ponownym ukryciu Korpusu usuwa wszystkie posiadane bonusy i debuffy
 
 ### Etap 9-9 · Błądzenie
 
-- **Fala 1:** Wayward Passenger ×1 (poz. 57); Krwawiący Wymiar ×1 (poz. 57) (wsparcie); Wymiar Wrzącej Trucizny ×1 (poz. 57) (wsparcie); Nieustannie Wstrząsany Wymiar ×1 (poz. 57) (wsparcie); Wymiar Emitujący Prąd ×1 (poz. 57) (wsparcie)
+- **Fala 1:** Zbłąkany Pasażer ×1 (poz. 57); Krwawiący Wymiar ×1 (poz. 57) (wsparcie); Wymiar Wrzącej Trucizny ×1 (poz. 57) (wsparcie); Nieustannie Wstrząsany Wymiar ×1 (poz. 57) (wsparcie); Wymiar Emitujący Prąd ×1 (poz. 57) (wsparcie)
 
-#### Wayward Passenger
+#### Zbłąkany Pasażer
 
 *Wystąpienia: ×1 (poz. 57).*
 
@@ -1185,7 +1185,7 @@ przy ponownym ukryciu Korpusu usuwa wszystkie posiadane bonusy i debuffy
 
 **Części (anatomia):**
 
-##### Left Blade
+##### Lewe Ostrze
 
 | Parametr          | Wartość                                                                                                                                              |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1195,9 +1195,9 @@ przy ponownym ukryciu Korpusu usuwa wszystkie posiadane bonusy i debuffy
 | Progi przełamania | 45% / 0%                                                                                                                                             |
 | Odporności        | Kłucie ×0,75; Żądza ×1,5 (Słaba); Obżar. ×2 (Zabójcza); Pycha ×0,75 (Odporna); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Part
+*Opis:* Część
 
-##### Right Blade
+##### Prawe Ostrze
 
 | Parametr          | Wartość                                                                                                                                              |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1207,7 +1207,7 @@ przy ponownym ukryciu Korpusu usuwa wszystkie posiadane bonusy i debuffy
 | Progi przełamania | 45% / 0%                                                                                                                                             |
 | Odporności        | Kłucie ×0,75; Żądza ×1,5 (Słaba); Obżar. ×2 (Zabójcza); Pycha ×0,75 (Odporna); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Umiejętność: Cięcie Wymiaru
 
@@ -1278,7 +1278,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Części (anatomia):**
 
-##### Dimension
+##### Wymiar
 
 | Parametr   | Wartość                                                         |
 | ---------- | --------------------------------------------------------------- |
@@ -1287,7 +1287,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 | Szybkość   | 1–1                                                             |
 | Odporności | Gniew ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Umiejętność: Zauważona Okazja
 
@@ -1326,7 +1326,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Części (anatomia):**
 
-##### Dimension
+##### Wymiar
 
 | Parametr   | Wartość                                                          |
 | ---------- | ---------------------------------------------------------------- |
@@ -1335,7 +1335,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 | Szybkość   | 1–1                                                              |
 | Odporności | Obżar. ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Umiejętność: Zauważona Okazja
 
@@ -1374,7 +1374,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Części (anatomia):**
 
-##### Dimension
+##### Wymiar
 
 | Parametr   | Wartość                                                            |
 | ---------- | ------------------------------------------------------------------ |
@@ -1383,7 +1383,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 | Szybkość   | 1–1                                                                |
 | Odporności | Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Umiejętność: Zauważona Okazja
 
@@ -1422,7 +1422,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Części (anatomia):**
 
-##### Dimension
+##### Wymiar
 
 | Parametr   | Wartość                                                                 |
 | ---------- | ----------------------------------------------------------------------- |
@@ -1431,7 +1431,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 | Szybkość   | 1–1                                                                     |
 | Odporności | Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Umiejętność: Zauważona Okazja
 
@@ -1607,9 +1607,9 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 ### Etap 9-14 · Różowe Pożądanie
 
-- **Fala 1:** The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 56); The Ring Corporist Automanikin - Researcher ×1 (poz. 56); The Ring Corporist Automanikin - Researcher ×1 (poz. 56); The Ring Corporist Automanikin - Combatant ×1 (poz. 56); The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 56) (wsparcie); The Ring Corporist Automanikin - Combatant ×1 (poz. 56) (wsparcie); The Ring Corporist Automanikin - Researcher ×1 (poz. 56) (wsparcie); The Ring Corporist Automanikin - Combatant ×1 (poz. 56) (wsparcie)
+- **Fala 1:** Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 56); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 56); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 56); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 56); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 56) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 56) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 56) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 56) (wsparcie)
 
-#### The Ring Corporist Automanikin - Roseate Desire Corrosion
+#### Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania
 
 *Wystąpienia: ×2 (poz. 56) · też jako wsparcie.*
 
@@ -1642,12 +1642,12 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 - **Węzeł Przywiązany do Kości** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
 następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy Ataku]
 - **Różowe Wstążki** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
 
-#### The Ring Corporist Automanikin - Researcher
+#### Automanekin Korporyzmu Serdecznego Palca - Badacz
 
 *Wystąpienia: ×3 (poz. 56) · też jako wsparcie.*
 
@@ -1680,9 +1680,9 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
-#### The Ring Corporist Automanikin - Combatant
+#### Automanekin Korporyzmu Serdecznego Palca - Bojownik
 
 *Wystąpienia: ×3 (poz. 56) · też jako wsparcie.*
 
@@ -1715,13 +1715,13 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 ### Etap 9-15 · Szkarłatna Sztuka
 
-- **Fala 1:** The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 56); The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 56); The Ring Corporist Automanikin - Researcher ×1 (poz. 56); The Ring Corporist Automanikin - Combatant ×1 (poz. 56); The Ring Corporist Automanikin - Researcher ×1 (poz. 56) (wsparcie); The Ring Corporist Automanikin - Researcher ×1 (poz. 56) (wsparcie); The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 56) (wsparcie); The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 56) (wsparcie); The Ring Corporist Automanikin - Combatant ×1 (poz. 56) (wsparcie)
+- **Fala 1:** Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 56); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 56); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 56); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 56); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 56) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 56) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 56) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 56) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 56) (wsparcie)
 
-#### The Ring Corporist Automanikin - Roseate Desire Corrosion
+#### Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania
 
 *Wystąpienia: ×4 (poz. 56) · też jako wsparcie.*
 
@@ -1754,12 +1754,12 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 - **Węzeł Przywiązany do Kości** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
 następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy Ataku]
 - **Różowe Wstążki** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
 
-#### The Ring Corporist Automanikin - Researcher
+#### Automanekin Korporyzmu Serdecznego Palca - Badacz
 
 *Wystąpienia: ×3 (poz. 56) · też jako wsparcie.*
 
@@ -1792,9 +1792,9 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
-#### The Ring Corporist Automanikin - Combatant
+#### Automanekin Korporyzmu Serdecznego Palca - Bojownik
 
 *Wystąpienia: ×2 (poz. 56) · też jako wsparcie.*
 
@@ -1827,13 +1827,13 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 ### Etap 9-17 · Ojcowie-Piastuni
 
-- **Fala 1:** The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 57); The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 57); The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 57); The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 57); The Ring Corporist Automanikin - Researcher ×1 (poz. 57) (wsparcie); The Ring Corporist Automanikin - Combatant ×1 (poz. 57) (wsparcie); The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 57) (wsparcie); The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 57) (wsparcie); The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 57) (wsparcie)
+- **Fala 1:** Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 57) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 57) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57) (wsparcie)
 
-#### The Ring Corporist Automanikin - Roseate Desire Corrosion
+#### Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania
 
 *Wystąpienia: ×7 (poz. 57) · też jako wsparcie.*
 
@@ -1866,12 +1866,12 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 - **Węzeł Przywiązany do Kości** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
 następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy Ataku]
 - **Różowe Wstążki** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
 
-#### The Ring Corporist Automanikin - Researcher
+#### Automanekin Korporyzmu Serdecznego Palca - Badacz
 
 *Wystąpienia: ×1 (poz. 57) · też jako wsparcie.*
 
@@ -1904,9 +1904,9 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
-#### The Ring Corporist Automanikin - Combatant
+#### Automanekin Korporyzmu Serdecznego Palca - Bojownik
 
 *Wystąpienia: ×1 (poz. 57) · też jako wsparcie.*
 
@@ -1939,13 +1939,13 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 ### Etap 9-18 · Papierosy i Ojciec-Piastun
 
-- **Fala 1:** The Pinky Apprentice - Ren ×1 (poz. 65); The Ring Apprentice - Albina ×1 (poz. 65) (wsparcie)
+- **Fala 1:** Uczeń z Małego Palca - Ren ×1 (poz. 65); Uczennica z Serdecznego Palca - Albina ×1 (poz. 65) (wsparcie)
 
-#### The Pinky Apprentice - Ren
+#### Uczeń z Małego Palca - Ren
 
 *Wystąpienia: ×1 (poz. 65).*
 
@@ -2041,7 +2041,7 @@ otrzymuje o 20% mniej obrażeń od celów innych niż Ryōshū
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### The Ring Apprentice - Albina
+#### Uczennica z Serdecznego Palca - Albina
 
 *Wystąpienia: ×1 (poz. 65) · też jako wsparcie.*
 
@@ -2127,7 +2127,7 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 ## Pula Canto IX · część 1 (`a1c9p1`) — jednostki bez przypisanego etapu
 
-#### The Ring Corporist Automanikin - Researcher
+#### Automanekin Korporyzmu Serdecznego Palca - Badacz
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2172,9 +2172,9 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
-#### The Ring Corporist Automanikin - Roseate Desire Corrosion
+#### Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2219,12 +2219,12 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 - **Węzeł Przywiązany do Kości** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
 następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy Ataku]
 - **Różowe Wstążki** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
 
-#### The Ring Corporist Automanikin - Researcher
+#### Automanekin Korporyzmu Serdecznego Palca - Badacz
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2257,9 +2257,9 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
-#### The Ring Corporist Automanikin - Combatant
+#### Automanekin Korporyzmu Serdecznego Palca - Bojownik
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2292,9 +2292,9 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
-#### The Ring Corporist Automanikin - Roseate Desire Corrosion
+#### Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2327,12 +2327,12 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 - **Węzeł Przywiązany do Kości** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
 następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy Ataku]
 - **Różowe Wstążki** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
 
-#### Stern Soldato of the Thumb
+#### Surowy Soldato Kciuka
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2379,7 +2379,7 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następnej turze nakłada 2 [Wstrząs] przy trafieniu Umiejętnością po wygranej w Starciu (2 razy na turę)
 - **Regola Infranta** — jeżeli został pokonany co najmniej 1 sojusznik, zyskuje 1 [Wzrost Mocy Starcia] od następnej tury
 
-#### Rigid Soldato of the Thumb
+#### Sztywny Soldato Kciuka
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2426,7 +2426,7 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następnej turze nakłada 2 [Wstrząs] przy trafieniu Umiejętnością po wygranej w Starciu (2 razy na turę)
 - **Regola Infranta** — jeżeli został pokonany co najmniej 1 sojusznik, zyskuje 1 [Wzrost Mocy Starcia] od następnej tury
 
-#### Sturdy Little Brother of the Middle
+#### Krzepki Młodszy Brat Środkowego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2488,7 +2488,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 - **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
-#### Stern Little Brother of the Middle
+#### Surowy Młodszy Brat Środkowego Palca
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2554,7 +2554,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 
 ### Etap 9-20 · Dzieci 2
 
-- **Fala 1:** Peccatulum Lenistwa ×1 (poz. 56); Peccatulum Gniewu ×1 (poz. 56); Peccatulum Żądzy ×1 (poz. 56); Peccatulum Morositatis? ×1 (poz. 56); Peccatulum Obżarstwa ×1 (poz. 56) (wsparcie); Peccatulum Pychy ×1 (poz. 56) (wsparcie); Peccatulum Przygnębienia ×1 (poz. 56) (wsparcie); Peccatulum Irae? ×1 (poz. 56) (wsparcie)
+- **Fala 1:** Peccatulum Lenistwa ×1 (poz. 56); Peccatulum Gniewu ×1 (poz. 56); Peccatulum Żądzy ×1 (poz. 56); Peccatula Przygnębienia? ×1 (poz. 56); Peccatulum Obżarstwa ×1 (poz. 56) (wsparcie); Peccatulum Pychy ×1 (poz. 56) (wsparcie); Peccatulum Przygnębienia ×1 (poz. 56) (wsparcie); Peccatula Gniewu? ×1 (poz. 56) (wsparcie)
 
 #### Peccatulum Lenistwa
 
@@ -2673,7 +2673,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
 
-#### Peccatulum Morositatis?
+#### Peccatula Przygnębienia?
 
 *Wystąpienia: ×1 (poz. 56).*
 
@@ -2841,7 +2841,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×1 (poz. 56) · też jako wsparcie.*
 
@@ -2894,7 +2894,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 
 ### Etap 9-22 · Nowi Pracownicy 2
 
-- **Fala 1:** Peccatulum Żądzy ×1 (poz. 56); Peccatulum Pychy ×1 (poz. 56); Peccatulum Pigritiae? ×1 (poz. 56); Peccatulum Gulae? ×1 (poz. 56); Peccatulum Gniewu ×1 (poz. 56) (wsparcie); Peccatulum Lenistwa ×1 (poz. 56) (wsparcie); Peccatulum Superbiae? ×1 (poz. 56) (wsparcie); Peccatulum Luxuriae? ×1 (poz. 56) (wsparcie)
+- **Fala 1:** Peccatulum Żądzy ×1 (poz. 56); Peccatulum Pychy ×1 (poz. 56); Peccatula Lenistwa? ×1 (poz. 56); Peccatula Obżarstwa? ×1 (poz. 56); Peccatulum Gniewu ×1 (poz. 56) (wsparcie); Peccatulum Lenistwa ×1 (poz. 56) (wsparcie); Peccatula Pychy? ×1 (poz. 56) (wsparcie); Peccatula Rozpusty? ×1 (poz. 56) (wsparcie)
 
 #### Peccatulum Żądzy
 
@@ -2974,7 +2974,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
 
-#### Peccatulum Pigritiae?
+#### Peccatula Lenistwa?
 
 *Wystąpienia: ×1 (poz. 56).*
 
@@ -3023,7 +3023,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
 
-#### Peccatulum Gulae?
+#### Peccatula Obżarstwa?
 
 *Wystąpienia: ×1 (poz. 56).*
 
@@ -3150,7 +3150,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +1 |      1 |    1 |
 
-#### Peccatulum Superbiae?
+#### Peccatula Pychy?
 
 *Wystąpienia: ×1 (poz. 56) · też jako wsparcie.*
 
@@ -3201,7 +3201,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: kontra |          6 |         +7 |      1 |    1 |
 
-#### Peccatulum Luxuriae?
+#### Peccatula Rozpusty?
 
 *Wystąpienia: ×1 (poz. 56) · też jako wsparcie.*
 
@@ -3362,9 +3362,9 @@ zyskuje 10 [Samoładowanie], gdy ten efekt się uruchomi
 
 ### Etap 9-26 · Wstrząsowa Stonoga 2
 
-- **Fala 1:** The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 57); The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 57); The Ring Corporist Automanikin - Researcher ×1 (poz. 57); The Ring Corporist Automanikin - Combatant ×1 (poz. 57); The Ring Corporist Automanikin - Researcher ×1 (poz. 57) (wsparcie); The Ring Corporist Automanikin - Combatant ×1 (poz. 57) (wsparcie); The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 57) (wsparcie); The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 57) (wsparcie)
+- **Fala 1:** Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 57) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 57) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57) (wsparcie)
 
-#### The Ring Corporist Automanikin - Roseate Desire Corrosion
+#### Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania
 
 *Wystąpienia: ×4 (poz. 57) · też jako wsparcie.*
 
@@ -3397,12 +3397,12 @@ zyskuje 10 [Samoładowanie], gdy ten efekt się uruchomi
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 - **Węzeł Przywiązany do Kości** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
 następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy Ataku]
 - **Różowe Wstążki** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
 
-#### The Ring Corporist Automanikin - Researcher
+#### Automanekin Korporyzmu Serdecznego Palca - Badacz
 
 *Wystąpienia: ×2 (poz. 57) · też jako wsparcie.*
 
@@ -3435,9 +3435,9 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
-#### The Ring Corporist Automanikin - Combatant
+#### Automanekin Korporyzmu Serdecznego Palca - Bojownik
 
 *Wystąpienia: ×2 (poz. 57) · też jako wsparcie.*
 
@@ -3470,13 +3470,13 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 ### Etap 9-28 · Kontrakt 2
 
-- **Fala 1:** Ardor Blossom Moth ×1 (poz. 57)
+- **Fala 1:** Ćma Szkarłatnego Płomienia ×1 (poz. 57)
 
-#### Ardor Blossom Moth
+#### Ćma Szkarłatnego Płomienia
 
 *Wystąpienia: ×1 (poz. 57).*
 
@@ -3575,9 +3575,9 @@ na koniec tury przywraca Korpusowi HP równe (Licznik [Podpalenie] jednostki x 5
 
 ### Etap 9-29 · Kontrakt 3
 
-- **Fala 1:** The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 57); The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 57); The Ring Corporist Automanikin - Researcher ×1 (poz. 57); The Ring Corporist Automanikin - Combatant ×1 (poz. 57); The Ring Corporist Automanikin - Researcher ×1 (poz. 57) (wsparcie); The Ring Corporist Automanikin - Combatant ×1 (poz. 57) (wsparcie); The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 57) (wsparcie); The Ring Corporist Automanikin - Roseate Desire Corrosion ×1 (poz. 57) (wsparcie)
+- **Fala 1:** Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 57) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 57) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57) (wsparcie)
 
-#### The Ring Corporist Automanikin - Roseate Desire Corrosion
+#### Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania
 
 *Wystąpienia: ×4 (poz. 57) · też jako wsparcie.*
 
@@ -3610,12 +3610,12 @@ na koniec tury przywraca Korpusowi HP równe (Licznik [Podpalenie] jednostki x 5
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 - **Węzeł Przywiązany do Kości** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
 następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy Ataku]
 - **Różowe Wstążki** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
 
-#### The Ring Corporist Automanikin - Researcher
+#### Automanekin Korporyzmu Serdecznego Palca - Badacz
 
 *Wystąpienia: ×2 (poz. 57) · też jako wsparcie.*
 
@@ -3648,9 +3648,9 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
-#### The Ring Corporist Automanikin - Combatant
+#### Automanekin Korporyzmu Serdecznego Palca - Bojownik
 
 *Wystąpienia: ×2 (poz. 57) · też jako wsparcie.*
 
@@ -3683,13 +3683,13 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
 ### Etap 9-30 · Wola Nakazu
 
-- **Fala 1:** The Index Apprentice - Sora ×1 (poz. 65)
+- **Fala 1:** Uczeń ze Wskaziciela - Sora ×1 (poz. 65)
 
-#### The Index Apprentice - Sora
+#### Uczeń ze Wskaziciela - Sora
 
 *Wystąpienia: ×1 (poz. 65).*
 
@@ -3818,9 +3818,9 @@ przy HP równym 20% lub mniej, [Ekstremalny Nacisk] osiąga maksimum
 
 ### Etap 9-33 · Jedna Wyraźna Nić
 
-- **Fala 1:** The Pinky Nursefather - Shiomi Yoru ×1 (poz. 77)
+- **Fala 1:** Piastun z Małego Palca - Shiomi Yoru ×1 (poz. 77)
 
-#### The Pinky Nursefather - Shiomi Yoru
+#### Piastun z Małego Palca - Shiomi Yoru
 
 *Wystąpienia: ×1 (poz. 77).*
 
@@ -3892,7 +3892,7 @@ przy HP równym 20% lub mniej, [Ekstremalny Nacisk] osiąga maksimum
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          2 |         +1 |      1 |    1 |
 
-##### Umiejętność: Deathedge [絶命]
+##### Umiejętność: Ostrze Śmierci [絶命]
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3922,7 +3922,7 @@ na koniec tury co 4 tury w tej walce zyskuje 2 [Wrażliwość] i 2 [Wzrost Obra�
 
 ## Pula Canto IX · część 2 (`a1c9p2`) — jednostki bez przypisanego etapu
 
-#### Rose Hunter
+#### Łowca Róż
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3974,7 +3974,7 @@ na koniec tury co 4 tury w tej walce zyskuje 2 [Wrażliwość] i 2 [Wzrost Obra�
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          4 |         +3 |      4 |    3 |
 
-##### Umiejętność: Kolczaste Lasso
+##### Umiejętność: Kolczasta Pętla
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3986,7 +3986,7 @@ na koniec tury co 4 tury w tej walce zyskuje 2 [Wrażliwość] i 2 [Wzrost Obra�
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +10 |      1 |    1 |
 
-##### Umiejętność: Lasso Chwytające
+##### Umiejętność: Pętla Chwytająca
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3994,13 +3994,13 @@ na koniec tury co 4 tury w tej walce zyskuje 2 [Wrażliwość] i 2 [Wzrost Obra�
 
 **Pasywki:**
 
-- **Rumak z Cierni** — zyskuje Szybkość równą liczbie utworzonych na polu jednostek „Barbed Lasso”
+- **Rumak z Cierni** — zyskuje Szybkość równą liczbie utworzonych na polu jednostek „Kolczasta Pętla”
 - **Splecione Ciernie** — przy 40% HP lub mniej przybiera nowy wzorzec
 co turę nakłada [Rozdarcie] każdemu wrogowi w wysokości jego Szybkości
-nakłada 2 [Kolczaste Lasso]
+nakłada 2 [Kolczasta Pętla]
 z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Poziomu Obrony] (maks. 12)
 
-#### Barbed Lasso
+#### Kolczasta Pętla
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4035,7 +4035,7 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 **Pasywki:**
 
-- **Barbed Lasso** — przy śmierci [Kolczaste Lasso] wroga związanego z tą jednostką znika
+- **Kolczasta Pętla** — przy śmierci [Kolczasta Pętla] wroga związanego z tą jednostką znika
 
 #### Wróżkowa Latarnia
 
@@ -4051,7 +4051,7 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 **Części (anatomia):**
 
-##### Fairy
+##### Wróżka
 
 | Parametr          | Wartość                                                                                                                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -4062,7 +4062,7 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 | Odporności        | Gniew ×0,5 (Nieskut.); Żądza ×2 (Zabójcza); Lenistwo ×0,5 (Nieskut.); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 |
 |                   |   (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                                       |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Tułów
 
@@ -4075,7 +4075,7 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 | Odporności        | Gniew ×0,5 (Nieskut.); Żądza ×2 (Zabójcza); Lenistwo ×0,5 (Nieskut.); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 |
 |                   |   (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                                       |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Umiejętność: Zahaczona Przynęta
 
@@ -4216,7 +4216,7 @@ wszystkie Buffy i Debuffy wygasają, gdy Korpus ponownie się ukryje
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Kłucie |          8 |         +3 |      3 |    1 |
 
-#### Wayward Passenger
+#### Zbłąkany Pasażer
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4231,7 +4231,7 @@ wszystkie Buffy i Debuffy wygasają, gdy Korpus ponownie się ukryje
 
 **Części (anatomia):**
 
-##### Left Blade
+##### Lewe Ostrze
 
 | Parametr          | Wartość                                                                                                                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -4242,9 +4242,9 @@ wszystkie Buffy i Debuffy wygasają, gdy Korpus ponownie się ukryje
 | Odporności        | Gniew ×0,75 (Odporna); Żądza ×0,75 (Odporna); Lenistwo ×0,5 (Nieskut.); Obżar. ×2 (Zabójcza); Przygnębienie ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 |
 |                   |   (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                                       |
 
-*Opis:* Part
+*Opis:* Część
 
-##### Right Blade
+##### Prawe Ostrze
 
 | Parametr          | Wartość                                                                                                                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -4255,7 +4255,7 @@ wszystkie Buffy i Debuffy wygasają, gdy Korpus ponownie się ukryje
 | Odporności        | Gniew ×0,75 (Odporna); Żądza ×0,75 (Odporna); Lenistwo ×0,5 (Nieskut.); Obżar. ×2 (Zabójcza); Przygnębienie ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 |
 |                   |   (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                                       |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Umiejętność: Cięcie Wymiaru
 
@@ -4326,7 +4326,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Części (anatomia):**
 
-##### Dimension
+##### Wymiar
 
 | Parametr   | Wartość                                                                                                                                                                                              |
 | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -4336,7 +4336,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 | Odporności | Gniew ×0,75 (Odporna); Żądza ×0,75 (Odporna); Lenistwo ×0,5 (Nieskut.); Obżar. ×2 (Zabójcza); Przygnębienie ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); |
 |            |   Trwoga ×2 (Zabójcza)                                                                                                                                                                               |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Umiejętność: Zauważona Okazja
 
@@ -4375,7 +4375,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Części (anatomia):**
 
-##### Dimension
+##### Wymiar
 
 | Parametr   | Wartość                                                                                                                                                                                              |
 | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -4385,7 +4385,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 | Odporności | Gniew ×0,75 (Odporna); Żądza ×0,75 (Odporna); Lenistwo ×0,5 (Nieskut.); Obżar. ×2 (Zabójcza); Przygnębienie ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); |
 |            |   Trwoga ×2 (Zabójcza)                                                                                                                                                                               |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Umiejętność: Zauważona Okazja
 
@@ -4424,7 +4424,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Części (anatomia):**
 
-##### Dimension
+##### Wymiar
 
 | Parametr   | Wartość                                                                                                                                                                                              |
 | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -4434,7 +4434,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 | Odporności | Gniew ×0,75 (Odporna); Żądza ×0,75 (Odporna); Lenistwo ×0,5 (Nieskut.); Obżar. ×2 (Zabójcza); Przygnębienie ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); |
 |            |   Trwoga ×2 (Zabójcza)                                                                                                                                                                               |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Umiejętność: Zauważona Okazja
 
@@ -4473,7 +4473,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 **Części (anatomia):**
 
-##### Dimension
+##### Wymiar
 
 | Parametr   | Wartość                                                                                                                                                                                              |
 | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -4483,7 +4483,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 | Odporności | Gniew ×0,75 (Odporna); Żądza ×0,75 (Odporna); Lenistwo ×0,5 (Nieskut.); Obżar. ×2 (Zabójcza); Przygnębienie ×0,5 (Nieskut.); Pycha ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); |
 |            |   Trwoga ×2 (Zabójcza)                                                                                                                                                                               |
 
-*Opis:* Part
+*Opis:* Część
 
 ##### Umiejętność: Zauważona Okazja
 
@@ -4507,7 +4507,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 - **Wymiar Emitujący Prąd** — jeżeli przeszła przez Electrifying Dimension, zyskuje Moc Monety +1
 
-#### Ardor Blossom Moth
+#### Ćma Szkarłatnego Płomienia
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4753,7 +4753,7 @@ przy 4 [Zuchwałość...!] używa potężnej Umiejętności nakładającej silne
 jeżeli ta jednostka nie ma Korzeni, nie zyskuje i nie zużywa [Zuchwałość...!]
 gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
-#### Hurting Teddy Bear
+#### Cierpiący Miś
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -4827,9 +4827,9 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 ### Etap 9-37 · Serdeczny
 
-- **Fala 1:** The Ring Corporist Automanikin - Researcher ×1 (poz. 57); The Ring Corporist Automanikin - Combatant ×1 (poz. 57); The Ring Apprentice - Albina ×1 (poz. 65); Corpus Theater ×1 (poz. 40) (wsparcie); The Ring Apprentice - Albina ×1 (poz. 65) (wsparcie); The Ring Nursefather - Callisto ×1 (poz. 83) (wsparcie)
+- **Fala 1:** Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 57); Uczennica z Serdecznego Palca - Albina ×1 (poz. 65); Teatr Ciała ×1 (poz. 40) (wsparcie); Uczennica z Serdecznego Palca - Albina ×1 (poz. 65) (wsparcie); Piastun z Serdecznego Palca - Callisto ×1 (poz. 83) (wsparcie)
 
-#### The Ring Corporist Automanikin - Researcher
+#### Automanekin Korporyzmu Serdecznego Palca - Badacz
 
 *Wystąpienia: ×1 (poz. 57).*
 
@@ -4874,9 +4874,9 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
-#### The Ring Corporist Automanikin - Combatant
+#### Automanekin Korporyzmu Serdecznego Palca - Bojownik
 
 *Wystąpienia: ×1 (poz. 57).*
 
@@ -4921,9 +4921,9 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 **Pasywki:**
 
-- **Dzieło Ojca Zastępczego Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
-#### The Ring Apprentice - Albina
+#### Uczennica z Serdecznego Palca - Albina
 
 *Wystąpienia: ×1 (poz. 65).*
 
@@ -5007,7 +5007,7 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Corpus Theater
+#### Teatr Ciała
 
 *Wystąpienia: ×1 (poz. 40) · też jako wsparcie.*
 
@@ -5050,7 +5050,7 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 - przechodzi w stan „unieruchomienia”
 - bonusy, HP i SP tej jednostki nie mogą się zmieniać
 
-#### The Ring Apprentice - Albina
+#### Uczennica z Serdecznego Palca - Albina
 
 *Wystąpienia: ×1 (poz. 65) · też jako wsparcie.*
 
@@ -5140,7 +5140,7 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### The Ring Nursefather - Callisto
+#### Piastun z Serdecznego Palca - Callisto
 
 *Wystąpienia: ×1 (poz. 83) · też jako wsparcie.*
 
@@ -5156,7 +5156,7 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku]
 
-*Opis:* The Ring Nursefather
+*Opis:* Piastun z Serdecznego Palca
 
 **Części (anatomia):**
 
@@ -5251,9 +5251,9 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 
 ### Etap 9-38 · Środkowy
 
-- **Fala 1:** The Middle Nursefather - Matthias ×1 (poz. 85); The Middle Apprentice - Kira ×1 (poz. 65)
+- **Fala 1:** Piastun ze Środkowego Palca - Matthias ×1 (poz. 85); Uczeń ze Środkowego Palca - Kira ×1 (poz. 65)
 
-#### The Middle Nursefather - Matthias
+#### Piastun ze Środkowego Palca - Matthias
 
 *Wystąpienia: ×1 (poz. 85).*
 
@@ -5269,7 +5269,7 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku] i 4 [Spadek Poziomu Obrony]; zyskaj 1 [Wzrost Obrażeń] za każde 30 obrażeń PŻ otrzymanych w poprzedniej turze (maks. 5)
 **Efekt Paniki:** Początek Tury: zyskaj 3 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]; zyskaj 1 [Wzrost Obrażeń] za każde 25 obrażeń PŻ otrzymanych w poprzedniej turze (maks. 5)
 
-*Opis:* The Middle Nursefather
+*Opis:* Piastun ze Środkowego Palca
 
 **Części (anatomia):**
 
@@ -5283,7 +5283,7 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 | Progi przełamania | 35%                                                                  |
 | Odporności        | Kłucie ×1,2; Obuch ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* The Middle Nursefather Part
+*Opis:* Część Piastuna ze Środkowego Palca
 
 ##### Umiejętność: Deptanie
 
@@ -5371,14 +5371,14 @@ przy Maks. Liczniku [Środkowy - Uraza] używa potężnego ataku
 na koniec tury przy HP niższym niż 80% / 60% / 40% zyskuje [Środkowy - Uraza] do Maksimum
 - **Księga zemsty** — Początek walki: nakłada [Księga zemsty] wszystkim Grzesznikom i jednostkom LCD
 
-jeżeli w tej turze trafiono więcej niż 3 Umiejętnościami, zyskuje 1 [Środkowy - Tatuaż Zemsty [Wielki Brat]] w następnej turze za każdą nadwyżkową Umiejętność, która trafiła
+jeżeli w tej turze trafiono więcej niż 3 Umiejętnościami, zyskuje 1 [Środkowy - Tatuaż urazy [Wielki Brat]] w następnej turze za każdą nadwyżkową Umiejętność, która trafiła
 - **Tatuaż urazy [Wielki Brat]** — otrzymuje o 30% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs] i [Rozdarcie] (zaokrąglając w dół)
 otrzymuje o 50% mniej wzrostu Próg Przełamania (zaokrąglając w dół)
 - **???** — ???
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### The Middle Apprentice - Kira
+#### Uczeń ze Środkowego Palca - Kira
 
 *Wystąpienia: ×1 (poz. 65).*
 
@@ -5394,7 +5394,7 @@ otrzymuje o 50% mniej wzrostu Próg Przełamania (zaokrąglając w dół)
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Spadek Poziomu Obrony]; zyskaj 1 [Wzrost Obrażeń] za każde 30 obrażeń PŻ otrzymanych w poprzedniej turze (maks. 5)
 **Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 3 [Spadek Poziomu Obrony]; zyskaj 1 [Wzrost Obrażeń] za każde 25 obrażeń PŻ otrzymanych w poprzedniej turze (maks. 5)
 
-*Opis:* The Middle Apprentice
+*Opis:* Uczeń ze Środkowego Palca
 
 **Części (anatomia):**
 
@@ -5408,7 +5408,7 @@ otrzymuje o 50% mniej wzrostu Próg Przełamania (zaokrąglając w dół)
 | Progi przełamania | 50% / 30%                                                 |
 | Odporności        | Kłucie ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* The Middle Apprentice Part
+*Opis:* Część Ucznia ze Środkowego Palca
 
 ##### Umiejętność: Rozgrzewka!
 
@@ -5469,9 +5469,9 @@ na koniec tury, przy mniej niż 3 [Dostałam Pochwałę!], [Ostrza Termiczne - O
 
 ### Etap 9-41 · Araya
 
-- **Fala 1:** The Pinky Nursefather - Shiomi Yoru ×1 (poz. 77)
+- **Fala 1:** Piastun z Małego Palca - Shiomi Yoru ×1 (poz. 77)
 
-#### The Pinky Nursefather - Shiomi Yoru
+#### Piastun z Małego Palca - Shiomi Yoru
 
 *Wystąpienia: ×1 (poz. 77).*
 
@@ -5487,7 +5487,7 @@ na koniec tury, przy mniej niż 3 [Dostałam Pochwałę!], [Ostrza Termiczne - O
 **Efekt Niskiego Morale:** Zadawane obrażenia przeciw Ryōshū oraz otrzymywane od niej obrażenia +10%
 **Efekt Paniki:** Zadawane obrażenia przeciw Ryōshū oraz otrzymywane od niej obrażenia +20%
 
-*Opis:* The Pinky Nursefather
+*Opis:* Piastun z Małego Palca
 
 **Części (anatomia):**
 
@@ -5539,7 +5539,7 @@ na koniec tury, przy mniej niż 3 [Dostałam Pochwałę!], [Ostrza Termiczne - O
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          2 |         +1 |      1 |    1 |
 
-##### Umiejętność: Deathedge [絶命]
+##### Umiejętność: Ostrze Śmierci [絶命]
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -5586,9 +5586,9 @@ na koniec tury co 4 tury w tej walce zyskuje 2 [Wrażliwość] i 2 [Wzrost Obra�
 
 ### Etap 9-42 · Bilet
 
-- **Fala 1:** The Thumb Apprentice - Lucio ×1 (poz. 65); The Thumb Nursefather - Valencina ×1 (poz. 77) (wsparcie)
+- **Fala 1:** Uczeń z Kciuka - Lucio ×1 (poz. 65); Piastun z Kciuka - Valencina ×1 (poz. 77) (wsparcie)
 
-#### The Thumb Apprentice - Lucio
+#### Uczeń z Kciuka - Lucio
 
 *Wystąpienia: ×1 (poz. 65).*
 
@@ -5644,7 +5644,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          6 |         +4 |      4 |    3 |
 
-#### The Thumb Nursefather - Valencina
+#### Piastun z Kciuka - Valencina
 
 *Wystąpienia: ×1 (poz. 77) · też jako wsparcie.*
 
@@ -5662,7 +5662,7 @@ Nie może zyskać Mang przy użyciu umiejętności
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Obrażeń Cięcia], 2 [Wzrost Mocy Starcia] i 2 [Wrażliwość]
 Nie może zyskać Mang przy użyciu umiejętności
 
-*Opis:* The Thumb Nursefather
+*Opis:* Piastun z Kciuka
 
 **Części (anatomia):**
 
@@ -5722,9 +5722,9 @@ Nie może zyskać Mang przy użyciu umiejętności
 
 ### Etap 9-43 · Wyklucie
 
-- **Fala 1:** The Ring Apprentice - Albina ×1 (poz. 65); The Ring Nursefather - Callisto ×1 (poz. 83); Corpus Theater ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Uczennica z Serdecznego Palca - Albina ×1 (poz. 65); Piastun z Serdecznego Palca - Callisto ×1 (poz. 83); Teatr Ciała ×1 (poz. 40) (wsparcie)
 
-#### The Ring Apprentice - Albina
+#### Uczennica z Serdecznego Palca - Albina
 
 *Wystąpienia: ×1 (poz. 65).*
 
@@ -5808,7 +5808,7 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### The Ring Nursefather - Callisto
+#### Piastun z Serdecznego Palca - Callisto
 
 *Wystąpienia: ×1 (poz. 83).*
 
@@ -5824,7 +5824,7 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku]
 
-*Opis:* The Ring Nursefather
+*Opis:* Piastun z Serdecznego Palca
 
 **Części (anatomia):**
 
@@ -5902,7 +5902,7 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Corpus Theater
+#### Teatr Ciała
 
 *Wystąpienia: ×1 (poz. 40) · też jako wsparcie.*
 
@@ -5947,9 +5947,9 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 
 ### Etap 9-44 · Rodzina
 
-- **Fala 1:** The Middle Nursefather - Matthias ×1 (poz. 85); The Middle Apprentice - Kira ×1 (poz. 65)
+- **Fala 1:** Piastun ze Środkowego Palca - Matthias ×1 (poz. 85); Uczeń ze Środkowego Palca - Kira ×1 (poz. 65)
 
-#### The Middle Nursefather - Matthias
+#### Piastun ze Środkowego Palca - Matthias
 
 *Wystąpienia: ×1 (poz. 85).*
 
@@ -5965,7 +5965,7 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku] i 4 [Spadek Poziomu Obrony]; zyskaj 1 [Wzrost Obrażeń] za każde 30 obrażeń PŻ otrzymanych w poprzedniej turze (maks. 5)
 **Efekt Paniki:** Początek Tury: zyskaj 3 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]; zyskaj 1 [Wzrost Obrażeń] za każde 25 obrażeń PŻ otrzymanych w poprzedniej turze (maks. 5)
 
-*Opis:* The Middle Nursefather
+*Opis:* Piastun ze Środkowego Palca
 
 **Części (anatomia):**
 
@@ -6070,7 +6070,7 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 otrzymuje o 50% mniej wzrostu Próg Przełamania (zaokrąglając w dół)
 - **Księga zemsty** — Początek walki: nakłada [Księga zemsty] wszystkim Grzesznikom i jednostkom LCD
 
-jeżeli w tej turze trafiono więcej niż 3 Umiejętnościami, zyskuje 1 [Środkowy - Tatuaż Zemsty [Wielki Brat]] w następnej turze za każdą nadwyżkową Umiejętność, która trafiła
+jeżeli w tej turze trafiono więcej niż 3 Umiejętnościami, zyskuje 1 [Środkowy - Tatuaż urazy [Wielki Brat]] w następnej turze za każdą nadwyżkową Umiejętność, która trafiła
 - **Edukacja Mojej Córki** — po wygranej w Starciu zyskuje 1 [Dobrze się Przyjrzyj, Córeczko!]
 
 przy trafieniu Umiejętnością zyskuje 1 [Dobrze się Przyjrzyj, Córeczko!] (1 raz na Umiejętność; ten efekt nie uruchamia się dla Rozbitych Monet)
@@ -6087,7 +6087,7 @@ wskazuje jednostkę posiadającą [Głęboki Oddech - Czerwień]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### The Middle Apprentice - Kira
+#### Uczeń ze Środkowego Palca - Kira
 
 *Wystąpienia: ×1 (poz. 65).*
 
@@ -6103,7 +6103,7 @@ wskazuje jednostkę posiadającą [Głęboki Oddech - Czerwień]
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Spadek Poziomu Obrony]; zyskaj 1 [Wzrost Obrażeń] za każde 30 obrażeń PŻ otrzymanych w poprzedniej turze (maks. 5)
 **Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 3 [Spadek Poziomu Obrony]; zyskaj 1 [Wzrost Obrażeń] za każde 25 obrażeń PŻ otrzymanych w poprzedniej turze (maks. 5)
 
-*Opis:* The Middle Apprentice
+*Opis:* Uczeń ze Środkowego Palca
 
 **Części (anatomia):**
 
@@ -6181,9 +6181,9 @@ na koniec tury przy HP niższym niż 80% / 60% / 40% zyskuje [Środkowy - Uraza]
 
 ### Etap 9-45 · Któregoś Dnia Znienacka
 
-- **Fala 1:** The Roach Emperor ×1 (poz. 90)
+- **Fala 1:** Karaluchowy Cesarz ×1 (poz. 90)
 
-#### The Roach Emperor
+#### Karaluchowy Cesarz
 
 *Wystąpienia: ×1 (poz. 90).*
 
@@ -6302,9 +6302,9 @@ następnie obowiązują następujące efekty:
 
 ### Etap 9-48 · Splot Czasu
 
-- **Fala 1:** The Pinky Nursefather - ??? ×1 (poz. 77)
+- **Fala 1:** Piastun z Małego Palca - ??? ×1 (poz. 77)
 
-#### The Pinky Nursefather - ???
+#### Piastun z Małego Palca - ???
 
 *Wystąpienia: ×1 (poz. 77).*
 
@@ -6320,7 +6320,7 @@ następnie obowiązują następujące efekty:
 **Efekt Niskiego Morale:** Zadawane obrażenia przeciw Ryōshū oraz otrzymywane od niej obrażenia +10%
 **Efekt Paniki:** Zadawane obrażenia przeciw Ryōshū oraz otrzymywane od niej obrażenia +20%
 
-*Opis:* The Pinky Nursefather
+*Opis:* Piastun z Małego Palca
 
 **Części (anatomia):**
 
@@ -6365,7 +6365,7 @@ następnie obowiązują następujące efekty:
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          4 |         +3 |      1 |    1 |
 
-##### Umiejętność: Deathedge [絶命]
+##### Umiejętność: Ostrze Śmierci [絶命]
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -6444,9 +6444,9 @@ na koniec walki: **jeżeli wszystkie Umiejętności „Destinated Opponent” u�
 
 ### Etap 9-49 · Nie-ja
 
-- **Fala 1:** The Index Apprentice - Sora ×1 (poz. 65); The Pinky Apprentice - Ren ×1 (poz. 65)
+- **Fala 1:** Uczeń ze Wskaziciela - Sora ×1 (poz. 65); Uczeń z Małego Palca - Ren ×1 (poz. 65)
 
-#### The Index Apprentice - Sora
+#### Uczeń ze Wskaziciela - Sora
 
 *Wystąpienia: ×1 (poz. 65).*
 
@@ -6553,7 +6553,7 @@ Min. i Maks. Szybkość +10 w turze użycia potężnego ataku
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### The Pinky Apprentice - Ren
+#### Uczeń z Małego Palca - Ren
 
 *Wystąpienia: ×1 (poz. 65).*
 
@@ -6646,9 +6646,9 @@ otrzymuje o 20% mniej obrażeń od celów innych niż Ryōshū
 
 ### Etap 9-50 · Pajęcza Nić
 
-- **Fala 1:** The Index Nursefather - Rien ×1 (poz. 85)
+- **Fala 1:** Piastun ze Wskaziciela - Rien ×1 (poz. 85)
 
-#### The Index Nursefather - Rien
+#### Piastun ze Wskaziciela - Rien
 
 *Wystąpienia: ×1 (poz. 85).*
 
@@ -6666,7 +6666,7 @@ otrzymuje o 20% mniej obrażeń od celów innych niż Ryōshū
 **Efekt Paniki:** - Początek Tury: zyskaj 5 [Podpalenie], +3 Licznika [Podpalenie], 5 [Krwawienie] i +3 Licznika [Krwawienie]
 - Otrzymywane obrażenia od Grzeszniczki Ryōshū +20%
 
-*Opis:* The Index Nursefather
+*Opis:* Piastun ze Wskaziciela
 
 **Części (anatomia):**
 
@@ -6758,7 +6758,7 @@ zadaje +2.5% obrażeń [Cel Nakazu - Wskaziciel] za każdy [Łaska Nakazu] (maks
 **na koniec tury: jeżeli w tej turze nie wykonano [Nakaz], zyskuje 8 [Karma], a Grzesznik, który miał [Cel Nakazu - Wskaziciel], zyskuje 1 [Wzrost Mocy Starcia] w następnej turze**
 - jeżeli jednostka nie ma [Odblokowanie], na koniec tury zyskuje 1 [Łaska Nakazu]
 - przy 9 [Łaska Nakazu] nie zyskuje [Karma]
-- **Rien, Ojciec Zastępczy Wskaziciela** — **otrzymuje o 50% mniej obrażeń od Ataków Jednostronnych**
+- **Rien, Piastun ze Wskaziciela** — **otrzymuje o 50% mniej obrażeń od Ataków Jednostronnych**
 otrzymuje o 50% mniej obrażeń od [Wstrząs], [Rozdarcie] i [Zatonięcie]
 gdy przywraca SP dzięki [Odblokowanie], jeżeli SP jednostki jest niższe niż 0, przywraca SP do 0
 
@@ -6803,7 +6803,7 @@ zyskuje 10 [Karma] na następnym Początku tury za każdy zyskany Licznik
 
 ## Pula Canto IX · część 3 (`a1c9p3`) — jednostki bez przypisanego etapu
 
-#### The Index Nursefather - Rien
+#### Piastun ze Wskaziciela - Rien
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -6821,7 +6821,7 @@ zyskuje 10 [Karma] na następnym Początku tury za każdy zyskany Licznik
 **Efekt Paniki:** - Początek Tury: zyskaj 5 [Podpalenie], +3 Licznika [Podpalenie], 5 [Krwawienie] i +3 Licznika [Krwawienie]
 - Otrzymywane obrażenia od Grzeszniczki Ryōshū +20%
 
-*Opis:* The Index Nursefather
+*Opis:* Piastun ze Wskaziciela
 
 **Części (anatomia):**
 
@@ -6966,7 +6966,7 @@ uruchamia następujący efekt od tury, w której zmieniła się faza
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Prescript-chasing Proselyte of the Index
+#### Prozelita Wskaziciela Goniący za Nakazami
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -7024,7 +7024,7 @@ na koniec tury, jeżeli w tej turze nie wykonano [Nakaz], zyskuje 10 [Karma]
 przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1 [Zatonięcie] (1 raz na turę)
 - za każde 3 [Łaska Nakazu], liczba aktywacji tego efektu na turę rośnie o 1 (maks. 2)
 
-#### Prescript-conforming Proselyte of the Index
+#### Prozelita Wskaziciela Posłuszny Nakazom
 
 *Wystąpienia: ×0 (poz. —).*
 

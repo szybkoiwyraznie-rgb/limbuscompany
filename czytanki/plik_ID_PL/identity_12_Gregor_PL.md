@@ -1875,7 +1875,7 @@ Moneta 1: [Moneta Niezniszczalna]
 
 *od ulepszenia 2*
 
-Umiejętność „Mercé” Szydła Nocy Capitano Gregor może być użyta maks. 2 razy na turę, z wyjątkiem ponownego użycia zewnętrznymi efektami
+Umiejętność „Mercé” Tożsamości Capitano Nocnych Szydeł Gregor może być użyta maks. 2 razy na turę, z wyjątkiem ponownego użycia zewnętrznymi efektami
 
 #### Pasywka bojowa: Egzekutor Czystki Famiglie
 
@@ -1891,7 +1891,7 @@ Na koniec ataku podstawową Umiejętnością sojusznika, jeżeli wróg (Rdzeń) 
 
 *od ulepszenia 4*
 
-Umiejętność „Mercé” Szydła Nocy Capitano Gregor może być użyta maks. 2 razy na turę, z wyjątkiem ponownego użycia zewnętrznymi efektami
+Umiejętność „Mercé” Tożsamości Capitano Nocnych Szydeł Gregor może być użyta maks. 2 razy na turę, z wyjątkiem ponownego użycia zewnętrznymi efektami
 
 #### Pasywka bojowa: Egzekutor Czystki Famiglie
 

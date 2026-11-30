@@ -13,13 +13,13 @@
       "origin": "ai"
     },
     "dataList[id=2047].simpleDesc[abilityID=204701].simpleDesc": {
-      "pl": "— opis skrócony] Etap Synchronizacji Tożsamości Don Quixote i etap Interpretacji Anomalii E.G.O rosną do 4. etapu",
+      "pl": "Etap Synchronizacji Tożsamości Don Quixote i etap Interpretacji Anomalii E.G.O rosną do 4. etapu",
       "kr_sha256": "fc133c88c0322a70a7cdf0b9802f7365ef9d97e1f19f9c88b2bfa5d7f10085a5",
       "en_sha256": "f8c9fe2a4e51033e4b86b2578b607a1ac0795654544b6950077d40558f1352ed",
       "origin": "ai"
     },
     "dataList[id=2047].simpleDesc[abilityID=2047].simpleDesc": {
-      "pl": "— opis skrócony] Poziom Don Quixote rośnie do 50",
+      "pl": "Poziom Don Quixote rośnie do 50",
       "kr_sha256": "7be792d7ec35c32bff6b3511b86a9d52624cbbd4ac0d2c49f564df6ed8649780",
       "en_sha256": "b0aabaf3d7da8a1fce827c7bdb93677797b30aa1500fe4099aea5e1e09bfbc5a",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=2048].simpleDesc[abilityID=2048].simpleDesc": {
-      "pl": "— opis skrócony] Przy trafieniu celu z sumą [Laceration], Szczególnego Krwawienia i [Burst] co najmniej 10, zyskuje 1 Moc [Breath] i Liczniki [Breath] +1",
+      "pl": "Przy trafieniu celu z sumą [Laceration], Szczególnego Krwawienia i [Burst] co najmniej 10, zyskuje 1 Moc [Breath] i Liczniki [Breath] +1",
       "kr_sha256": "b05c48b355ca96a3e8a26fed6e144abb96a42acfd06cf394447f653a26ede499",
       "en_sha256": "890a9f01d81e13a8fd1aafd621826017356f95601e21804fee23f8fd7bad78a1",
       "origin": "ai"
@@ -73,13 +73,13 @@
       "origin": "ai"
     },
     "dataList[id=2050].simpleDesc[abilityID=205001].simpleDesc": {
-      "pl": "— opis skrócony] Na koniec ataku, jeżeli ginie wróg z sumą [Laceration], Szczególnego Krwawienia i [Burst] co najmniej 10, pokonująca go Postać zyskuje 2 [AttackUp] na następną turę.",
+      "pl": "Na koniec ataku, jeżeli ginie wróg z sumą [Laceration], Szczególnego Krwawienia i [Burst] co najmniej 10, pokonująca go Postać zyskuje 2 [AttackUp] na następną turę.",
       "kr_sha256": "0fc33e94dd66d577b33f1ee9e41743d348e27d95c73233e61873b3090f9895a3",
       "en_sha256": "ff6246b9916c722a24c53e5646fabeb943d65b0ab4c2e88db73ac6b960539f6d",
       "origin": "ai"
     },
     "dataList[id=2050].simpleDesc[abilityID=2050].simpleDesc": {
-      "pl": "— opis skrócony] Przy zabiciu wroga, 1 sojusznik o najniższej obecnej Poczytalności odzyskuje 8 Poczytalności.",
+      "pl": "Przy zabiciu wroga, 1 sojusznik o najniższej obecnej Poczytalności odzyskuje 8 Poczytalności.",
       "kr_sha256": "bf711fdf561e3faa6553299d5b13df1d5ab0ce7778c2aa214dd505f9d55fe1c0",
       "en_sha256": "1aa2c8e315269c7e75dd7f99fed1b51d2e2a4ea954800a8f58977d223ec0ba93",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=2051].simpleDesc[abilityID=2051].simpleDesc": {
-      "pl": "— opis skrócony] Gdy 1 sojusznik o najwyższym aktualnym HP% użyje Umiejętności ataku, zyskuje 10 [Laceration], 3 [AttackUp] i 3 [DefenseUp].",
+      "pl": "Gdy 1 sojusznik o najwyższym aktualnym HP% użyje Umiejętności ataku, zyskuje 10 [Laceration], 3 [AttackUp] i 3 [DefenseUp].",
       "kr_sha256": "6685d95b4d7dd6061a1b9c73638459c6a1940915e956f6fc206d83d75fc3ff93",
       "en_sha256": "cfeefa0130d31d98b5651849a84efab470227aab3482da34457e0a5e4de2088d",
       "origin": "ai"
@@ -133,13 +133,13 @@
       "origin": "ai"
     },
     "dataList[id=2053].simpleDesc[abilityID=205301].simpleDesc": {
-      "pl": "— opis skrócony] Na koniec ataku, jeżeli wróg ginie, zyskuje 1 losowy Zasób E.G.O",
+      "pl": "Na koniec ataku, jeżeli wróg ginie, zyskuje 1 losowy Zasób E.G.O",
       "kr_sha256": "4db1ffa0dd72df5134e1baaa4336b140336d3aa1247b90ca31ac935e9a1cbcc3",
       "en_sha256": "04baccc3e464d16d2174ace5e16233b9d73e8a14947d623389d63f53675fc757",
       "origin": "ai"
     },
     "dataList[id=2053].simpleDesc[abilityID=2053].simpleDesc": {
-      "pl": "— opis skrócony] Gdy ginie sojusznik, zyskuje po 1 Zasobie E.G.O Grzechu Umiejętności 1, 2 i 3 tego sojusznika oraz 1 losowy Zasób E.G.O",
+      "pl": "Gdy ginie sojusznik, zyskuje po 1 Zasobie E.G.O Grzechu Umiejętności 1, 2 i 3 tego sojusznika oraz 1 losowy Zasób E.G.O",
       "kr_sha256": "5ab9a7f8166831a2f1fda62809c467da5837b6c0d4a2fbc533af1f93f9b50c97",
       "en_sha256": "4f52513f0c0d103da877fc1824908d1eecf73c45fa46e3c0992986c6a9a05526",
       "origin": "ai"
@@ -157,13 +157,13 @@
       "origin": "ai"
     },
     "dataList[id=2054].simpleDesc[abilityID=205401].simpleDesc": {
-      "pl": "— opis skrócony] Jeżeli Tożsamość jest Krwiożercą, traci 10 Poczytalności; zyskuje 2 [Enhancement] na 3 tury, a przy nakładaniu Mocy i Liczników [Laceration] efektem Umiejętności lub Monety nakłada o 1 więcej",
+      "pl": "Jeżeli Tożsamość jest Krwiożercą, traci 10 Poczytalności; zyskuje 2 [Enhancement] na 3 tury, a przy nakładaniu Mocy i Liczników [Laceration] efektem Umiejętności lub Monety nakłada o 1 więcej",
       "kr_sha256": "a0646afc3a30bbc9bcd8b0d5037d4af0cf8d36c3671115b15d923624347b777f",
       "en_sha256": "28ad33e08479f7d8313b1108858849f9c60311a4b31a3b95864151557317b429",
       "origin": "ai"
     },
     "dataList[id=2054].simpleDesc[abilityID=2054].simpleDesc": {
-      "pl": "— opis skrócony] Na początku 1. tury spotkania Poczytalność Tożsamości na polu maleje o 5, a ta Tożsamość zyskuje 1 [Enhancement] na 3 tury.",
+      "pl": "Na początku 1. tury spotkania Poczytalność Tożsamości na polu maleje o 5, a ta Tożsamość zyskuje 1 [Enhancement] na 3 tury.",
       "kr_sha256": "e5ce394dc528e3195945d6e7dc9cf519c52105dd997e32e34dec80542295eeb3",
       "en_sha256": "9ef36697f8e6cf38633e30571edaf5fcad9abb019cb2d120895604b54230b26f",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=2055].simpleDesc[abilityID=2055].simpleDesc": {
-      "pl": "— opis skrócony] Przy wygranej Starciu Umiejętnością Grzechu Pychy odzyskuje 5 Poczytalności, a przy trafieniu po wygranej Starciu zwiększa Liczniki [Laceration] i Liczniki [Burst] celu o 1",
+      "pl": "Przy wygranej Starciu Umiejętnością Grzechu Pychy odzyskuje 5 Poczytalności, a przy trafieniu po wygranej Starciu zwiększa Liczniki [Laceration] i Liczniki [Burst] celu o 1",
       "kr_sha256": "ba97b7436cd698e2666cd5758cf150c9df2f8c5195616e80c3dfa1b40e5a5ee7",
       "en_sha256": "cfce631207e8e38992a370864e26432a708bb5916e88ea7158bb7f3707a9ce61",
       "origin": "ai"
@@ -199,13 +199,13 @@
       "origin": "ai"
     },
     "dataList[id=2056].simpleDesc[abilityID=205601].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętności zużywające [BloodDinner] zyskują Moc Monet +1",
+      "pl": "Umiejętności zużywające [BloodDinner] zyskują Moc Monet +1",
       "kr_sha256": "a71e5d9247e5daaa18534053e52c7c6dabcfb9454f6ae2e368c24c1baf4d9939",
       "en_sha256": "4fa5885fe5b43bbe86c6c2d0c94d496567870c448c4fec6dda861916552ffa2e",
       "origin": "ai"
     },
     "dataList[id=2056].simpleDesc[abilityID=2056].simpleDesc": {
-      "pl": "— opis skrócony] Odzyskuje HP przy trafieniu atakiem celu z nałożonym [Laceration] lub Szczególnym Krwawieniem.",
+      "pl": "Odzyskuje HP przy trafieniu atakiem celu z nałożonym [Laceration] lub Szczególnym Krwawieniem.",
       "kr_sha256": "6c46047f83e75f953a644722715ad453b416a43a206cecb9beac9eea3ff8769c",
       "en_sha256": "8c9275916d9991702e204d55bf51c46b5f077669dc7a40864132ecbf4d26fa2c",
       "origin": "ai"
@@ -223,13 +223,13 @@
       "origin": "ai"
     },
     "dataList[id=2057].simpleDesc[abilityID=205701].simpleDesc": {
-      "pl": "— opis skrócony] Gdy ginie sojusznik, sojusznicy odzyskują 15 Poczytalności i zyskują 1 [Enhancement] na następną turę",
+      "pl": "Gdy ginie sojusznik, sojusznicy odzyskują 15 Poczytalności i zyskują 1 [Enhancement] na następną turę",
       "kr_sha256": "f7f9df2fb77de3f5a364a696f459c97d54dc28aefe457aadfbc9a91932224ca2",
       "en_sha256": "8d49261747e13aff7a8f8610c500f5ff1406b145e9d719cfd7c857051bc73ca6",
       "origin": "ai"
     },
     "dataList[id=2057].simpleDesc[abilityID=2057].simpleDesc": {
-      "pl": "— opis skrócony] Wszystkie Umiejętności Don Quixote zyskują Moc Końcową +2",
+      "pl": "Wszystkie Umiejętności Don Quixote zyskują Moc Końcową +2",
       "kr_sha256": "1716a269b692bb2613d57c5261de5f8827e6de2bb3b6fbe64434cc55c50c97de",
       "en_sha256": "bb8d42d03e3982ebfa13e73a1a8acdfbdcee11dde6017a8c167157b99c5dfd0b",
       "origin": "ai"
@@ -247,13 +247,13 @@
       "origin": "ai"
     },
     "dataList[id=2058].simpleDesc[abilityID=205801].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 3 Moc [Laceration]",
+      "pl": "Nakłada 3 Moc [Laceration]",
       "kr_sha256": "0fba7a810fa6b717a058bf555653401f6d587f63a7f8932425f67843ffe4dd80",
       "en_sha256": "1defea292a5b7528991ac6226c0f4be3f12d478fba7aa9cbc4fd4901b213f52b",
       "origin": "ai"
     },
     "dataList[id=2058].simpleDesc[abilityID=2058].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 1 Moc [Laceration]. Nakłada 2 [DefenseDown] do końca następnej tury",
+      "pl": "Nakłada 1 Moc [Laceration]. Nakłada 2 [DefenseDown] do końca następnej tury",
       "kr_sha256": "8a1ac34e65775174e560fb906a2bb5a8eddfb5dcc5733108004194e14db2ab5f",
       "en_sha256": "2e16c1fd320b40dafd3de53803db7983222ed81e5aea5c4622422d608d782da3",
       "origin": "ai"
@@ -265,19 +265,19 @@
       "origin": "ai"
     },
     "dataList[id=2059].name": {
-      "pl": "Kolczaste Lasso",
+      "pl": "Kolczasta Pętla",
       "kr_sha256": "1f53cc71daf481bda8df28118f3ff177942b10f194ed63ad4d6b0c9e9e2b2eee",
       "en_sha256": "09647c90d602b3a5debaa715541b4cae1d1c84013144f9780ad6915dc135e8a4",
       "origin": "ai"
     },
     "dataList[id=2059].simpleDesc[abilityID=205901].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 3 Moc [Burst] i +3 Liczniki [Burst]",
+      "pl": "Nakłada 3 Moc [Burst] i +3 Liczniki [Burst]",
       "kr_sha256": "a52716016d87fe1beba533d48d1f9a760335c87cd7a293b14a7fce9ef8a22dfc",
       "en_sha256": "4b258b93a692d28d9d289e9da6126ca476a4924ef67fb351f30d4466d9557412",
       "origin": "ai"
     },
     "dataList[id=2059].simpleDesc[abilityID=2059].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Moc [Burst] równą Szybkości",
+      "pl": "Nakłada Moc [Burst] równą Szybkości",
       "kr_sha256": "5f3965ee8b39353cbcc08c3d16b53186c83a13181b5d285eefc69b8d4420ea6c",
       "en_sha256": "0e13137220e1d1fee292785779c100813991f9ff3ca6bfce3f506cd70e295c96",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=2060].simpleDesc[abilityID=2060].simpleDesc": {
-      "pl": "— opis skrócony] Zadaje obrażenia stałe równe 20% Maks. HP",
+      "pl": "Zadaje obrażenia stałe równe 20% Maks. HP",
       "kr_sha256": "0c0ebb4a537d8820251f3b8ba5ef9f171055ad8066c797840aaaba0967531c3b",
       "en_sha256": "a99af3f0ddd35ae5502bfb29e2b25040851ce31b335c94e166cd9033a5c64446",
       "origin": "ai"

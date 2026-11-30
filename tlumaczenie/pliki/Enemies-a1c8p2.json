@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=1167].name": {
-      "pl": "Shi Hua... something?",
+      "pl": "Shi Hua… coś tam?",
       "kr_sha256": "87934399f1de1b9c2cd8cbb860a3c84f65883bc1bf795661a84c0f2adcf3d9a5",
       "en_sha256": "547d59dd04f6dc20e4cde35841155d86a699c208f83b9d986061cdd518d69467",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=90205].name": {
-      "pl": "Impaled Failure",
+      "pl": "Wbita Porażka",
       "kr_sha256": "5aebf816b7c36d8bbb51220052a13aad4d2865357833d1f0a425169d9fdc1489",
       "en_sha256": "a94c24c32fe520b8f9fff603b3b7826697d0f58b35104b63eab64e05ea963340",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=90206].name": {
-      "pl": "Blooming Failure",
+      "pl": "Rozkwitająca Porażka",
       "kr_sha256": "c4e2a017c0f65e2c5c678920d45cb4fb54f181ff71f8fa44801b2b84040c86f4",
       "en_sha256": "f031056d1be339c57a0613e8ffc7ab07c6038c4a9eac4fda2b7dae531e1bbf8c",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=90207].name": {
-      "pl": "Entangled Failure",
+      "pl": "Spleciona Porażka",
       "kr_sha256": "5e71b423cd73b564034a870c9b70ae72a718c7bc11e6d38c7655ce3b76fe2ee7",
       "en_sha256": "d44ffe7a9264c4ab949a35ca6e32911eb22d913eb9874b270c3380bb4eae2bb2",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=90208].name": {
-      "pl": "Wicked Deathrite Monk",
+      "pl": "Niegodziwy Mnich Obrzędu Śmierci",
       "kr_sha256": "e889af517805aff8dea43dc0b2d653eb1a9a4480f4a63e89cea0e48b106ee0de",
       "en_sha256": "faa0b30d869b35c52cb17e0ab2d05963ffa392dc0ebd002b2ef882639d48e073",
       "origin": "ai"
@@ -115,25 +115,25 @@
       "origin": "ai"
     },
     "dataList[id=90209].name": {
-      "pl": "Evil-possessed Deathrite Monk",
+      "pl": "Opętany Mnich Obrzędu Śmierci",
       "kr_sha256": "c7e4a26ae6bc76d5d8c13e28891b3c3a8236a8e6e1d24cc91a098666a7262881",
       "en_sha256": "7e1f7c4d7ddf751ab6302499c1078d0d17b2250fe7acb49cfab829951eb2994d",
       "origin": "ai"
     },
     "dataList[id=90210].name": {
-      "pl": "Swift Shi Family Mercenary",
+      "pl": "Zwinny Najemnik Rodu Shi",
       "kr_sha256": "192d75f19206ed77baed479121a0aee8dc52305f9e46080588ccf4a81da75429",
       "en_sha256": "0b6bb26d81928cecb0dbc929af732a63729d8c83b3b378987f912fcd1be50f10",
       "origin": "ai"
     },
     "dataList[id=90211].name": {
-      "pl": "Veteran Shi Family Mercenary",
+      "pl": "Doświadczony Najemnik Rodu Shi",
       "kr_sha256": "1200a1fe2717abef2aff79496e243f59823e81c49d059fa246ee0aa750315e2d",
       "en_sha256": "efc47d2fb926b525a8dd12e77c28b738cacdd6ebbd963dcdb96f361a0b2a6687",
       "origin": "ai"
     },
     "dataList[id=90212].name": {
-      "pl": "Heavy Shi Family Mercenary",
+      "pl": "Ciężki Najemnik Rodu Shi",
       "kr_sha256": "24b5c171e4124e251edca3934c3395e60458df24b418574d30b32def9878fdd7",
       "en_sha256": "6d448a57586b99ed1dbcb44123a32b7bad70e2bf76629e5425c596242b89aa41",
       "origin": "ai"

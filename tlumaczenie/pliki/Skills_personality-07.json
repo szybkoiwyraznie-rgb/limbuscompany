@@ -2983,7 +2983,7 @@
       "origin": "ai"
     },
     "dataList[id=1071503].levelList[level=4].desc": {
-      "pl": "Moc Końcowa +1 za każde 4 (suma [Combustion] i [Laceration] głównego celu) (maks. 3)\nMoc Końcowa +1 za każde 2 Rezonansu Zazdrości (maks. 3)\n[StartBattle] Umiejętność ta zyskuje Wzrost Poziomu Ataku równy najwyższemu Rezonansowi (maks. 6)\n<style=\"highlight\">[WhenUse] Jeżeli główny cel ma [RetaliationBook], Moc Końcowa +2</style>\n[WhenUse] Przy 6+ Pełnym Rezonansie Zazdrości Waga ataku +1\n<style=\"highlight\">[WhenUse] Przy 20+ [VengeanceBookHeathcliff] Waga ataku +1</style>\n[WhenUse] Zadaje +<style=\"highlight\">60</style>% obrażeń za każdego nadmiarowego celu ataku poza Wagą ataku tej Umiejętności (w walkach skupionych sądzi się w Partach)\n<style=\"highlight\">[EnemyKill] Za każdego wroga zabitego tą Umiejętnością zyskuje 2 Tatuaże Zemsty (maks. 6 na turę)</style>",
+      "pl": "Moc Końcowa +1 za każde 4 (suma [Combustion] i [Laceration] głównego celu) (maks. 3)\nMoc Końcowa +1 za każde 2 Rezonansu Zazdrości (maks. 3)\n[StartBattle] Umiejętność ta zyskuje Wzrost Poziomu Ataku równy najwyższemu Rezonansowi (maks. 6)\n<style=\"highlight\">[WhenUse] Jeżeli główny cel ma [RetaliationBook], Moc Końcowa +2</style>\n[WhenUse] Przy 6+ Pełnym Rezonansie Zazdrości Waga ataku +1\n<style=\"highlight\">[WhenUse] Przy 20+ [VengeanceBookHeathcliff] Waga ataku +1</style>\n[WhenUse] Zadaje +<style=\"highlight\">60</style>% obrażeń za każdego nadmiarowego celu ataku poza Wagą ataku tej Umiejętności (w walkach skupionych sądzi się w Partach)\n<style=\"highlight\">[EnemyKill] Za każdego wroga zabitego tą Umiejętnością zyskuje 2 Tatuaże urazy (maks. 6 na turę)</style>",
       "kr_sha256": "10c5b1a22c3f4987d8bb2d6a5209da4ed98856b9839e72546cdccdf4da2b1a7e",
       "en_sha256": "62b4c1a29943c0880b03ad0af62c647d05dd8cc26cb6ae4914c09ee1e0c0364d",
       "origin": "ai"
@@ -4009,7 +4009,7 @@
       "origin": "ai"
     },
     "dataList[id=1071704].levelList[level=1].name": {
-      "pl": "Gnnnngh...",
+      "pl": "Gnnnngh…",
       "kr_sha256": "24d57a0ce58295ee93805ed220aaa9a2f9dfe4141ab69d9df653e5d32993350d",
       "en_sha256": "da29990db88ee141a50320d211eebaab63439d022b369230d89aa0929ab24461",
       "origin": "ai"
@@ -4027,7 +4027,7 @@
       "origin": "ai"
     },
     "dataList[id=1071704].levelList[level=4].name": {
-      "pl": "Gnnnngh...",
+      "pl": "Gnnnngh…",
       "kr_sha256": "24d57a0ce58295ee93805ed220aaa9a2f9dfe4141ab69d9df653e5d32993350d",
       "en_sha256": "da29990db88ee141a50320d211eebaab63439d022b369230d89aa0929ab24461",
       "origin": "ai"

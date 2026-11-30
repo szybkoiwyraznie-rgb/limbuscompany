@@ -2045,7 +2045,7 @@ Gdy otrzymuje rozkaz ataku nieopartego od pasywki „Heishou Lord” Władcy Hon
 
 *od ulepszenia 2; posiadane 3× Pycha*
 
-Jeżeli sojusznik ginie od ataku wroga lub jego HP po ataku spada poniżej 25%, na koniec tego ataku Wędrowne Ostrze Hongyuan Ryōshū używa „Cios Wsparcia” jako ataku nieopartego na tym wrogu (1 raz na spotkanie)  
+Jeżeli sojusznik ginie od ataku wroga lub jego HP po ataku spada poniżej 25%, na koniec tego ataku Wędrowny szermierz z Hongyuan Ryōshū używa „Cios Wsparcia” jako ataku nieopartego na tym wrogu (1 raz na spotkanie)  
 - Władca Hongyuan Hong Lu może dodatkowo uruchomić ten efekt 1 raz ponad limit  
   
 Gdy „Hej, Odstąp” uruchamia się dzięki pasywce „I. L. T. L. T.”, ta Umiejętność zadaje +30% obrażeń przy trafieniu krytycznym i odzyskuje 2–4 Poczytalności 1 innemu Sojusznikowi z najniższą Poczytalnością (1 raz na turę; wyłączając sojuszników z Poczytalnością -40 lub niższą)
@@ -2451,7 +2451,7 @@ Podczas używania tej Umiejętności dezaktywuje warunki spadku Poczytalności s
 [Przy Zabiciu Celu] Odzyskuje 20 Poczytalności  
 [Przy Zabiciu Celu] Zyskuje [Splecione Życie [羅生]] równy obrażeniom zadanym tą Umiejętnością  
 Moneta 1: [Przy Trafieniu] Nakłada 20 [Ślad Ostrza [Powidło]]  
-Moneta 1: [Przy Trafieniu] Jeżeli celem jest sojusznicza Tożsamość Domu Pajęczyn, zadaje 120% HP jako obrażenia stałe
+Moneta 1: [Przy Trafieniu] Jeżeli celem jest sojusznicza Tożsamość Domu Pająków, zadaje 120% HP jako obrażenia stałe
 
 #### Umiejętność 5 (×0): Nieuchronna Egzekucja [必然殺]
 
@@ -2514,16 +2514,16 @@ Moneta 2: [Przy Trafieniu] Uruchamia [Podpalenie] celu. Cel traci 1 Licznika [Po
 |          1 | Neutral | obrona: unik |          4 |        +10 |      1 |           +2 |    1 |
 |          4 | Pycha   | obrona: unik |          4 |        +10 |      1 |           +2 |    1 |
 
-*Od ulepszenia 1:* [Początek Walki] Namierza 1 sojuszniczą Tożsamość Domu Pajęczyn przydzieloną najpóźniej (2 razy na turę)  
+*Od ulepszenia 1:* [Początek Walki] Namierza 1 sojuszniczą Tożsamość Domu Pająków przydzieloną najpóźniej (2 razy na turę)  
 - Przy 1+ [Zerwanie Więzi [絕緣]] namierza 1 dodatkowego sojusznika  
 - Na koniec wszystkich Umiejętności wyposażonych przez cel w tej turze, albo gdy cel jest Przełamany albo nie ma więcej Umiejętności do użycia, używa „Zabicie Niebios - Tiansha” na celu jako ataku nieopartego (1 raz na Tożsamość)  
-- Namierza Wyroczni Mały Palec Ucznia Sinclaira Domu Pajęczyn jako ostatniego  
+- Namierza Wyroczni Mały Palec Ucznia Sinclaira Domu Pająków jako ostatniego  
 [Początek Walki] Zwiększa własny Licznik [Oddech] o 3 (1 raz na turę)
 
-*Od ulepszenia 4:* [Początek Walki] Namierza 1 sojuszniczą Tożsamość Domu Pajęczyn przydzieloną najpóźniej (2 razy na turę)  
+*Od ulepszenia 4:* [Początek Walki] Namierza 1 sojuszniczą Tożsamość Domu Pająków przydzieloną najpóźniej (2 razy na turę)  
 - Przy 1+ [Zerwanie Więzi [絕緣]] namierza 1 dodatkowego sojusznika  
 - Na koniec wszystkich Umiejętności wyposażonych przez cel w tej turze, albo gdy cel jest Przełamany albo nie ma więcej Umiejętności do użycia, używa „Zabicie Niebios - Tiansha” na celu jako ataku nieopartego (1 raz na Tożsamość)  
-- Namierza Wyroczni Mały Palec Ucznia Sinclaira Domu Pajęczyn jako ostatniego  
+- Namierza Wyroczni Mały Palec Ucznia Sinclaira Domu Pająków jako ostatniego  
 [Początek Walki] Zwiększa własny Licznik [Oddech] o 3 (1 raz na turę)  
 [Udany Unik] Zyskuje 1 [Oddech] (3 razy na turę)
 
@@ -2533,23 +2533,23 @@ Moneta 2: [Przy Trafieniu] Uruchamia [Podpalenie] celu. Cel traci 1 Licznika [Po
 
 Przy pierwszym pojawieniu się na polu zyskuje 0 [Splot] i 0 [Zerwanie Więzi [絕緣]]  
   
-Przy pierwszym pojawieniu się na polu, za każde 3 Tożsamości Domu Pajęczyn w składzie (łącznie z tą jednostką), podnosi minimalny i maksymalny stos [Splot] o 1 (maks. 3)  
+Przy pierwszym pojawieniu się na polu, za każde 3 Tożsamości Domu Pająków w składzie (łącznie z tą jednostką), podnosi minimalny i maksymalny stos [Splot] o 1 (maks. 3)  
   
-Jeżeli jakakolwiek sojusznicza Tożsamość Domu Pajęczyn jest na polu, przenosi otrzymane obrażenia HP na sojuszniczą Tożsamość Domu Pajęczyn z najniższym obecnym procentem HP  
+Jeżeli jakakolwiek sojusznicza Tożsamość Domu Pająków jest na polu, przenosi otrzymane obrażenia HP na sojuszniczą Tożsamość Domu Pająków z najniższym obecnym procentem HP  
   
 Gdy ta jednostka otrzymuje obrażenia redukujące HP do 0, jej HP nie spada poniżej 1 w tej turze (1 raz na spotkanie)  
   
-Gdy sojusznicza Tożsamość Domu Pajęczyn ginie, stosuje poniższe efekty:  
+Gdy sojusznicza Tożsamość Domu Pająków ginie, stosuje poniższe efekty:  
 - Zyskuje 1 [Splot]  
-- Na czas tego spotkania zyskuje dodatkowe efekty zależnie od tego, która Tożsamość Domu Pajęczyn została pokonana  
- · Wyroczni Abi Yi Sang Domu Pajęczyn: przy użyciu podstawowej Umiejętności ataku ostatnia moneta zmienia się w [Moneta Niezniszczalna]. Zadaje +10% obrażeń monetami [Moneta Niezniszczalna] podstawowych Umiejętności ataku  
+- Na czas tego spotkania zyskuje dodatkowe efekty zależnie od tego, która Tożsamość Domu Pająków została pokonana  
+ · Wyroczni Abi Yi Sang Domu Pająków: przy użyciu podstawowej Umiejętności ataku ostatnia moneta zmienia się w [Moneta Niezniszczalna]. Zadaje +10% obrażeń monetami [Moneta Niezniszczalna] podstawowych Umiejętności ataku  
  · Pełnomocnik Wskaziciela - Rozkwita E.G.O::Pełnomocnictwo Don Quixote: przy użyciu podstawowej Umiejętności ataku zyskuje 2 [Oddech]. Przy trafieniu krytycznym podstawowymi Umiejętnościami ataku nakłada 1 [Zatonięcie]  
- · Środkowego Uczeń Ishmael Domu Pajęczyn: Poziom obrony +2. Nakłada o 1 więcej Mocy [Podpalenie] podstawowymi Umiejętnościami  
- · Ringu Abi Hong Lu Domu Pajęczyn: zyskuje [Melodia Drgającego Ciała]  
- · Ringu Uczeń Faust Domu Pajęczyn: na początku każdej tury zyskuje Tarczę równą 10% HP  
- · Wyroczni Mały Palec Uczeń Sinclair Domu Pajęczyn: na początku każdej tury zyskuje +1 Licznika [Oddech] i 1 [Wzrost Obrażeń Krytycznych]  
+ · Środkowego Uczeń Ishmael Domu Pająków: Poziom obrony +2. Nakłada o 1 więcej Mocy [Podpalenie] podstawowymi Umiejętnościami  
+ · Ringu Abi Hong Lu Domu Pająków: zyskuje [Melodia Drgającego Ciała]  
+ · Ringu Uczeń Faust Domu Pająków: na początku każdej tury zyskuje Tarczę równą 10% HP  
+ · Wyroczni Mały Palec Uczeń Sinclair Domu Pająków: na początku każdej tury zyskuje +1 Licznika [Oddech] i 1 [Wzrost Obrażeń Krytycznych]  
   
-Gdy nie ma już Tożsamości do Wejścia z rezerwy lub Powrotu, Ostrze Domu Pajęczyn Ryōshū zyskuje +1 slot Umiejętności za każde 3 pokonane sojusznicze Tożsamości Domu Pajęczyn (maks. 3 razy)  
+Gdy nie ma już Tożsamości do Wejścia z rezerwy lub Powrotu, Ostrze Domu Pająków Ryōshū zyskuje +1 slot Umiejętności za każde 3 pokonane sojusznicze Tożsamości Domu Pająków (maks. 3 razy)  
 - Ten efekt nie może zwiększyć slotów Umiejętności ponad maksymalny limit slotów tego spotkania  
 - Dla niektórych treści ten efekt może się uruchomić, ignorując ograniczenie zwiększania slotów Umiejętności tych treści  
   
@@ -2562,7 +2562,7 @@ Po spełnieniu warunków zmienia muzykę walki na czas tego spotkania (wyłącza
 *od ulepszenia 1*
 
 Na początku tury nakłada [Powidło] na 1 losowego wroga (w walce skupionej: na trzon)  
-- Za każde 3 pokonane sojusznicze Tożsamości Domu Pajęczyn nakłada dodatkowo [Powidło] na 1 losowego wroga (maks. 3)  
+- Za każde 3 pokonane sojusznicze Tożsamości Domu Pająków nakłada dodatkowo [Powidło] na 1 losowego wroga (maks. 3)  
 - Na początku walki jeżeli wrogowie z [Powidło] są głównym celem podstawowych Umiejętności ataku tej jednostki, przed użyciem tej Umiejętności używa „Nieuchronnej Egzekucji” jako ataku nieopartego (1 raz na turę)  
 - Przy użyciu podstawowej Umiejętności ataku na celu z [Powidło],  
  · wszystkie monety tej Umiejętności zmieniają się w [Moneta Niezniszczalna] i zyskuje Moc Końcową +1  
@@ -2574,23 +2574,23 @@ Na początku tury nakłada [Powidło] na 1 losowego wroga (w walce skupionej: na
 
 Przy pierwszym pojawieniu się na polu zyskuje 0 [Splot] i 0 [Zerwanie Więzi [絕緣]]  
   
-Przy pierwszym pojawieniu się na polu, za każde 3 Tożsamości Domu Pajęczyn w składzie (łącznie z tą jednostką), podnosi minimalny i maksymalny stos [Splot] o 1 (maks. 3)  
+Przy pierwszym pojawieniu się na polu, za każde 3 Tożsamości Domu Pająków w składzie (łącznie z tą jednostką), podnosi minimalny i maksymalny stos [Splot] o 1 (maks. 3)  
   
-Jeżeli jakakolwiek sojusznicza Tożsamość Domu Pajęczyn jest na polu, przenosi otrzymane obrażenia HP na sojuszniczą Tożsamość Domu Pajęczyn z najniższym obecnym procentem HP  
+Jeżeli jakakolwiek sojusznicza Tożsamość Domu Pająków jest na polu, przenosi otrzymane obrażenia HP na sojuszniczą Tożsamość Domu Pająków z najniższym obecnym procentem HP  
   
 Gdy ta jednostka otrzymuje obrażenia redukujące HP do 0, jej HP nie spada poniżej 1 w tej turze (1 raz na spotkanie)  
   
-Gdy sojusznicza Tożsamość Domu Pajęczyn ginie, stosuje poniższe efekty:  
+Gdy sojusznicza Tożsamość Domu Pająków ginie, stosuje poniższe efekty:  
 - Zyskuje 1 [Splot]  
-- Na czas tego spotkania zyskuje dodatkowe efekty zależnie od tego, która Tożsamość Domu Pajęczyn została pokonana  
- · Wyroczni Abi Yi Sang Domu Pajęczyn: przy użyciu podstawowej Umiejętności ataku ostatnia moneta zmienia się w [Moneta Niezniszczalna]. Zadaje +10% obrażeń monetami [Moneta Niezniszczalna] podstawowych Umiejętności ataku  
+- Na czas tego spotkania zyskuje dodatkowe efekty zależnie od tego, która Tożsamość Domu Pająków została pokonana  
+ · Wyroczni Abi Yi Sang Domu Pająków: przy użyciu podstawowej Umiejętności ataku ostatnia moneta zmienia się w [Moneta Niezniszczalna]. Zadaje +10% obrażeń monetami [Moneta Niezniszczalna] podstawowych Umiejętności ataku  
  · Pełnomocnik Wskaziciela - Rozkwita E.G.O::Pełnomocnictwo Don Quixote: przy użyciu podstawowej Umiejętności ataku zyskuje 2 [Oddech]. Przy trafieniu krytycznym podstawowymi Umiejętnościami ataku nakłada 1 [Zatonięcie]  
- · Środkowego Uczeń Ishmael Domu Pajęczyn: Poziom obrony +2. Nakłada o 1 więcej Mocy [Podpalenie] podstawowymi Umiejętnościami  
- · Ringu Abi Hong Lu Domu Pajęczyn: zyskuje [Melodia Drgającego Ciała]  
- · Ringu Uczeń Faust Domu Pajęczyn: na początku każdej tury zyskuje Tarczę równą 10% HP  
- · Wyroczni Mały Palec Uczeń Sinclair Domu Pajęczyn: na początku każdej tury zyskuje +1 Licznika [Oddech] i 1 [Wzrost Obrażeń Krytycznych]  
+ · Środkowego Uczeń Ishmael Domu Pająków: Poziom obrony +2. Nakłada o 1 więcej Mocy [Podpalenie] podstawowymi Umiejętnościami  
+ · Ringu Abi Hong Lu Domu Pająków: zyskuje [Melodia Drgającego Ciała]  
+ · Ringu Uczeń Faust Domu Pająków: na początku każdej tury zyskuje Tarczę równą 10% HP  
+ · Wyroczni Mały Palec Uczeń Sinclair Domu Pająków: na początku każdej tury zyskuje +1 Licznika [Oddech] i 1 [Wzrost Obrażeń Krytycznych]  
   
-Gdy nie ma już Tożsamości do Wejścia z rezerwy lub Powrotu, Ostrze Domu Pajęczyn Ryōshū zyskuje +1 slot Umiejętności za każde 3 pokonane sojusznicze Tożsamości Domu Pajęczyn (maks. 3 razy)  
+Gdy nie ma już Tożsamości do Wejścia z rezerwy lub Powrotu, Ostrze Domu Pająków Ryōshū zyskuje +1 slot Umiejętności za każde 3 pokonane sojusznicze Tożsamości Domu Pająków (maks. 3 razy)  
 - Ten efekt nie może zwiększyć slotów Umiejętności ponad maksymalny limit slotów tego spotkania  
 - Dla niektórych treści ten efekt może się uruchomić, ignorując ograniczenie zwiększania slotów Umiejętności tych treści  
   
@@ -2603,7 +2603,7 @@ Po spełnieniu warunków zmienia muzykę walki na czas tego spotkania (wyłącza
 *od ulepszenia 2*
 
 Na początku tury nakłada [Powidło] na 1 losowego wroga (w walce skupionej: na trzon)  
-- Za każde 3 pokonane sojusznicze Tożsamości Domu Pajęczyn nakłada dodatkowo [Powidło] na 1 losowego wroga (maks. 3)  
+- Za każde 3 pokonane sojusznicze Tożsamości Domu Pająków nakłada dodatkowo [Powidło] na 1 losowego wroga (maks. 3)  
 - Na początku walki jeżeli wrogowie z [Powidło] są głównym celem podstawowych Umiejętności ataku tej jednostki, przed użyciem tej Umiejętności używa „Nieuchronnej Egzekucji” jako ataku nieopartego (1 raz na turę)  
 - Przy użyciu podstawowej Umiejętności ataku na celu z [Powidło],  
  · wszystkie monety tej Umiejętności zmieniają się w [Moneta Niezniszczalna] i zyskuje Moc Końcową +1  
@@ -2624,23 +2624,23 @@ Pasywka „Trzy Tysiące Wielkiego Świata” E.G.O Ryōshū może zostać uruch
 
 Przy pierwszym pojawieniu się na polu zyskuje 0 [Splot] i 0 [Zerwanie Więzi [絕緣]]  
   
-Przy pierwszym pojawieniu się na polu, za każde 3 Tożsamości Domu Pajęczyn w składzie (łącznie z tą jednostką), podnosi minimalny i maksymalny stos [Splot] o 1 (maks. 3)  
+Przy pierwszym pojawieniu się na polu, za każde 3 Tożsamości Domu Pająków w składzie (łącznie z tą jednostką), podnosi minimalny i maksymalny stos [Splot] o 1 (maks. 3)  
   
-Jeżeli jakakolwiek sojusznicza Tożsamość Domu Pajęczyn jest na polu, przenosi otrzymane obrażenia HP na sojuszniczą Tożsamość Domu Pajęczyn z najniższym obecnym procentem HP  
+Jeżeli jakakolwiek sojusznicza Tożsamość Domu Pająków jest na polu, przenosi otrzymane obrażenia HP na sojuszniczą Tożsamość Domu Pająków z najniższym obecnym procentem HP  
   
 Gdy ta jednostka otrzymuje obrażenia redukujące HP do 0, jej HP nie spada poniżej 1 w tej turze (1 raz na spotkanie)  
   
-Gdy sojusznicza Tożsamość Domu Pajęczyn ginie, stosuje poniższe efekty:  
+Gdy sojusznicza Tożsamość Domu Pająków ginie, stosuje poniższe efekty:  
 - Zyskuje 1 [Splot]  
-- Na czas tego spotkania zyskuje dodatkowe efekty zależnie od tego, która Tożsamość Domu Pajęczyn została pokonana  
- · Wyroczni Abi Yi Sang Domu Pajęczyn: przy użyciu podstawowej Umiejętności ataku ostatnia moneta zmienia się w [Moneta Niezniszczalna]. Zadaje +10% obrażeń monetami [Moneta Niezniszczalna] podstawowych Umiejętności ataku  
+- Na czas tego spotkania zyskuje dodatkowe efekty zależnie od tego, która Tożsamość Domu Pająków została pokonana  
+ · Wyroczni Abi Yi Sang Domu Pająków: przy użyciu podstawowej Umiejętności ataku ostatnia moneta zmienia się w [Moneta Niezniszczalna]. Zadaje +10% obrażeń monetami [Moneta Niezniszczalna] podstawowych Umiejętności ataku  
  · Pełnomocnik Wskaziciela - Rozkwita E.G.O::Pełnomocnictwo Don Quixote: przy użyciu podstawowej Umiejętności ataku zyskuje 2 [Oddech]. Przy trafieniu krytycznym podstawowymi Umiejętnościami ataku nakłada 1 [Zatonięcie]  
- · Środkowego Uczeń Ishmael Domu Pajęczyn: Poziom obrony +2. Nakłada o 1 więcej Mocy [Podpalenie] podstawowymi Umiejętnościami  
- · Ringu Abi Hong Lu Domu Pajęczyn: zyskuje [Melodia Drgającego Ciała]  
- · Ringu Uczeń Faust Domu Pajęczyn: na początku każdej tury zyskuje Tarczę równą 10% HP  
- · Wyroczni Mały Palec Uczeń Sinclair Domu Pajęczyn: na początku każdej tury zyskuje +1 Licznika [Oddech] i 1 [Wzrost Obrażeń Krytycznych]  
+ · Środkowego Uczeń Ishmael Domu Pająków: Poziom obrony +2. Nakłada o 1 więcej Mocy [Podpalenie] podstawowymi Umiejętnościami  
+ · Ringu Abi Hong Lu Domu Pająków: zyskuje [Melodia Drgającego Ciała]  
+ · Ringu Uczeń Faust Domu Pająków: na początku każdej tury zyskuje Tarczę równą 10% HP  
+ · Wyroczni Mały Palec Uczeń Sinclair Domu Pająków: na początku każdej tury zyskuje +1 Licznika [Oddech] i 1 [Wzrost Obrażeń Krytycznych]  
   
-Gdy nie ma już Tożsamości do Wejścia z rezerwy lub Powrotu, Ostrze Domu Pajęczyn Ryōshū zyskuje +1 slot Umiejętności za każde 3 pokonane sojusznicze Tożsamości Domu Pajęczyn (maks. 3 razy)  
+Gdy nie ma już Tożsamości do Wejścia z rezerwy lub Powrotu, Ostrze Domu Pająków Ryōshū zyskuje +1 slot Umiejętności za każde 3 pokonane sojusznicze Tożsamości Domu Pająków (maks. 3 razy)  
 - Ten efekt nie może zwiększyć slotów Umiejętności ponad maksymalny limit slotów tego spotkania  
 - Dla niektórych treści ten efekt może się uruchomić, ignorując ograniczenie zwiększania slotów Umiejętności tych treści  
   
@@ -2653,7 +2653,7 @@ Po spełnieniu warunków zmienia muzykę walki na czas tego spotkania (wyłącza
 *od ulepszenia 3*
 
 Na początku tury nakłada [Powidło] na 1 losowego wroga (w walce skupionej: na trzon)  
-- Za każde 3 pokonane sojusznicze Tożsamości Domu Pajęczyn nakłada dodatkowo [Powidło] na 1 losowego wroga (maks. 3)  
+- Za każde 3 pokonane sojusznicze Tożsamości Domu Pająków nakłada dodatkowo [Powidło] na 1 losowego wroga (maks. 3)  
 - Na początku walki jeżeli wrogowie z [Powidło] są głównym celem podstawowych Umiejętności ataku tej jednostki, przed użyciem tej Umiejętności używa „Nieuchronnej Egzekucji” jako ataku nieopartego (1 raz na turę)  
 - Przy użyciu podstawowej Umiejętności ataku na celu z [Powidło],  
  · wszystkie monety tej Umiejętności zmieniają się w [Moneta Niezniszczalna] i zyskuje Moc Końcową +1  

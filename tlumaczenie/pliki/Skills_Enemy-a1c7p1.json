@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=9015201].levelList[level=1].name": {
-      "pl": "Hardblood Stab",
+      "pl": "Dźgnięcie z Twardej Krwi",
       "kr_sha256": "2133f7eaccb20d78bcbff90201ae6fbfeb366e3722d0ebbf1496f19f323b811f",
       "en_sha256": "2d1ef151d7a7a751578b2d021fde2f0f63ccc16aa3b532b032f2b3fb5bba967a",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=9015202].levelList[level=1].name": {
-      "pl": "Hardblood Cleave",
+      "pl": "Cięcie z Twardej Krwi",
       "kr_sha256": "c460dc2072de188e02ebcfe4607f1cd526363ae8789083a5cc6d11c556ba4afa",
       "en_sha256": "6ac9914a2c841e64fa7401597affc495c94131fbdff964124a68dc642490ade7",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=9015203].levelList[level=1].name": {
-      "pl": "Hardblood Powercleave",
+      "pl": "Wzmocnione Cięcie z Twardej Krwi",
       "kr_sha256": "185872c2c8a8c84de18429fc396752984fbf489dfc8740755bf9fcdd8d92141a",
       "en_sha256": "a6f6835423dbc75c0c067bef4c9d7327c55ecc78b787a251c18540ad224f6074",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=9015301].levelList[level=1].name": {
-      "pl": "Hardblood Wedge",
+      "pl": "Klin z Twardej Krwi",
       "kr_sha256": "5f7d6c7451890529e0b53f2ba2ef430afcd7106baf347bcfbf9a3b3f6be930a8",
       "en_sha256": "dd2272082aaae1da0ec2923c76c4a837f6468358548b974cb2335ee86498fd98",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=9015302].levelList[level=1].name": {
-      "pl": "Hardblood Chop",
+      "pl": "Rąbnięcie z Twardej Krwi",
       "kr_sha256": "69b6bddec3acf776ec9e23d5308369dd78b4a9e142fb5dda0d02c5662ee293ba",
       "en_sha256": "3e16998c63b4f9f5a48633a8d5e88124ff61fc49c535cde583690370f79b5a76",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=9015303].levelList[level=1].name": {
-      "pl": "Hardblood Powerchop",
+      "pl": "Wzmocnione Rąbnięcie z Twardej Krwi",
       "kr_sha256": "9302c91694142dec63d730eca0c4410bc407795b47e8e194cb16344d76a1d2a1",
       "en_sha256": "f59e7d0d93910dec0b082be60e628fed06c660608b1787e56df6fd253e484d0d",
       "origin": "ai"
@@ -703,7 +703,7 @@
       "origin": "ai"
     },
     "dataList[id=9016101].levelList[level=1].name": {
-      "pl": "\"Grrr...\"",
+      "pl": "„Grrr…”",
       "kr_sha256": "74d4e311ec6e7e4514bd5922a3d35cb55eddf02a7a3a46970c37b605b974b3f4",
       "en_sha256": "d84f249171455e9852808034abd94c26e229bbb73e9dd72a9f790e643613b823",
       "origin": "ai"
@@ -727,7 +727,7 @@
       "origin": "ai"
     },
     "dataList[id=9016102].levelList[level=1].name": {
-      "pl": "\"Krrr...\"",
+      "pl": "„Krrr…”",
       "kr_sha256": "b1feddc5b81341098b1599ad35ba3a3c00e855e4768aac21a068c1f0ffe9c069",
       "en_sha256": "1cc1aab92e4856937351e83918cac4fa6165d2dca696f8a4bb71f8e43079123e",
       "origin": "ai"

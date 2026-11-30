@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=Heishou10212].desc": {
-      "pl": "Wataha Heishou - Gałąź Mao, Adept Faust: otrzymuje -5% obrażeń od Umiejętności",
+      "pl": "Wataha Heishou - Przodownik Gałęzi Mao Faust: otrzymuje -5% obrażeń od Umiejętności",
       "kr_sha256": "c2ada5a00c1f5523da54fec0927af2cdabc0b4d153388ce0283ee622b27a18b4",
       "en_sha256": "09befcdf4116a3ad16e623611221f36dfce751db5f23d07bf7f63bb6293c656c",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=Heishou10714].desc": {
-      "pl": "Wataha Heishou - Gałąź You, Adept Heathcliff: zadaje obrażenia Gniewu równe 5% obrażeń Obżarstwa zadanych Umiejętnościami bazowymi",
+      "pl": "Wataha Heishou - Przodownik Gałęzi You Heathcliff: zadaje obrażenia Gniewu równe 5% obrażeń Obżarstwa zadanych Umiejętnościami bazowymi",
       "kr_sha256": "7e0ba27b809abefe4ef21fb8ae95701a0c566a48c37a0f8f7e13591208c8560c",
       "en_sha256": "fe77d4f5398c8019361cc541856f4ed32efaf86768e535c727dda987ba164681",
       "origin": "ai"
@@ -691,19 +691,19 @@
       "origin": "ai"
     },
     "dataList[id=SojiRyoshuEntangle].desc": {
-      "pl": "- Maks.: 4\n- Zyskuje 1 wartości za każdą pokonaną osobowość sojuszniczego Ojca Domu Pajęczyn\n- Zyskuje unikalny efekt zależnie od tego, która sojusznicza osobowość Domu Pajęczyn poległa\n- Otrzymuje -7,5% obrażeń za każdą wartość",
+      "pl": "- Maks.: 4\n- Zyskuje 1 wartości za każdą pokonaną osobowość sojuszniczego Ojca Domu Pająków\n- Zyskuje unikalny efekt zależnie od tego, która sojusznicza osobowość Domu Pająków poległa\n- Otrzymuje -7,5% obrażeń za każdą wartość",
       "kr_sha256": "67bf6a346b090fafa7ec53acee0188a87d67b51be9a975729ef05816032755d5",
       "en_sha256": "d83156b110fbb492078d7319af583212859fe9a25a749eb832fba15165bd9da9",
       "origin": "ai"
     },
     "dataList[id=SpiderHouse10115].desc": {
-      "pl": "Dom Pajęczyn: Ojciec Wskaziciela Yi Sang\n- Przy użyciu Umiejętności ataku bazowej zamienia ostatnią monetę w Niezniszczalną Monetę. Niezniszczalne Monety Umiejętności ataku bazowej zadają +10% obrażeń",
+      "pl": "Dom Pająków: Piastun ze Wskaziciela Yi Sang\n- Przy użyciu Umiejętności ataku bazowej zamienia ostatnią monetę w Niezniszczalną Monetę. Niezniszczalne Monety Umiejętności ataku bazowej zadają +10% obrażeń",
       "kr_sha256": "a3dda90c8aa203b0a186fcb1ba6a2617059d586d220d8d4212c8172355f66095",
       "en_sha256": "98facce3f01cd2ef193189afaa49e729e7442033b8d84b57fa7573f2ad82750e",
       "origin": "ai"
     },
     "dataList[id=SpiderHouse10215].desc": {
-      "pl": "Dom Pajęczyn: Uczeń Serdecznego Faust\n- Na początek tury zyskuje Tarczę równą 10% HP",
+      "pl": "Dom Pająków: Uczeń z Serdecznego Palca Faust\n- Na początek tury zyskuje Tarczę równą 10% HP",
       "kr_sha256": "c8e63b6f37a637a1e9c43c0674ed41fb7e631acb55e77766eb0fca51a5163dcc",
       "en_sha256": "07d42afa738875fa69a8b1a9e5beffa00cb0daa7f1aaee56adac6aaf07cde394",
       "origin": "ai"
@@ -715,37 +715,37 @@
       "origin": "ai"
     },
     "dataList[id=SpiderHouse10614].desc": {
-      "pl": "Dom Pajęczyn: Ojciec Serdecznego Hong Lu\n- Zyskuje Melodię Drgającego Ciała",
+      "pl": "Dom Pająków: Piastun z Serdecznego Palca Hong Lu\n- Zyskuje Melodię Drgającego Ciała",
       "kr_sha256": "1f56cdcee129a070633ebf962dfedc235a0763bdd462c7eb92b80f0a21ce0684",
       "en_sha256": "ba6a7b30f3eb8c81de2bf9870604887758dda555a2cbad32c07b616f0dce53d0",
       "origin": "ai"
     },
     "dataList[id=SpiderHouse10716].desc": {
-      "pl": "Dom Pajęczyn: Uczeń Kciuka Heathcliff: wygrywając Starcie Umiejętnością bazową, nadaje 2 Wstrząsu i wywołuje Wybuch Wstrząsu; Licznik Wstrząsu celu maleje o 1 (2 razy na turę)",
+      "pl": "Dom Pająków: Uczeń z Kciuka Heathcliff: wygrywając Starcie Umiejętnością bazową, nadaje 2 Wstrząsu i wywołuje Wybuch Wstrząsu; Licznik Wstrząsu celu maleje o 1 (2 razy na turę)",
       "kr_sha256": "e9995b76f47147eb5d35cf2d79158e62213e28c6c41c2608b173000fbc933a9e",
       "en_sha256": "91f91943f9cc3c6738623f74723b1249dbbc3f85e1df5338cf23bfe17742f196",
       "origin": "ai"
     },
     "dataList[id=SpiderHouse10814].desc": {
-      "pl": "Dom Pajęczyn: Uczeń Środkowego Ishmael\n- Poziom Obrony +2; Umiejętności bazowe nadają +1 Mocy Podpalenia",
+      "pl": "Dom Pająków: Uczeń ze Środkowego Palca Ishmael\n- Poziom Obrony +2; Umiejętności bazowe nadają +1 Mocy Podpalenia",
       "kr_sha256": "b4f44a4dc1798fd2af43cef56fa473ab8b2cf9ebf1df4e30f5456767da603718",
       "en_sha256": "0aedf9c6d37ea54a196a6efb866eeece70b0d8107a87309990a55c2854c7ae4d",
       "origin": "ai"
     },
     "dataList[id=SpiderHouse10916].desc": {
-      "pl": "Dom Pajęczyn: Ojciec Kciuka Rodion: Moc Monet Umiejętności obrony +1; Umiejętności ataku bazowe zadają +10% obrażeń celom z Tarczą",
+      "pl": "Dom Pająków: Piastun z Kciuka Rodion: Moc Monet Umiejętności obrony +1; Umiejętności ataku bazowe zadają +10% obrażeń celom z Tarczą",
       "kr_sha256": "b9f468ff73a6800ef3fbcddb8af6eac43b4de0be9fcabe3419369df4e7d3414d",
       "en_sha256": "a50e4811585b587401d439f7b898c65eafb657a7e9dd2ae1a87d96d4303606d3",
       "origin": "ai"
     },
     "dataList[id=SpiderHouse11015].desc": {
-      "pl": "Dom Pajęczyn: Uczeń Małego Palca Sinclair\n- Na początek tury zyskuje 1 Licznika Oddechu i 1 Wzrostu Obrażeń Krytycznych",
+      "pl": "Dom Pająków: Uczeń z Małego Palca Sinclair\n- Na początek tury zyskuje 1 Licznika Oddechu i 1 Wzrostu Obrażeń Krytycznych",
       "kr_sha256": "f06e6b9b668c3305715f956d22bdeb45fa1ce199a21c161ac8482652f583a331",
       "en_sha256": "660ffddeb58e2782af0ed68220a65830b5780b5e6ae86da759de0349b128a4db",
       "origin": "ai"
     },
     "dataList[id=SpiderHouse11115].desc": {
-      "pl": "Dom Pajęczyn: Ojciec Środkowego Outis: otrzymuje -20% obrażeń; przy trafieniu zyskuje 1 Wzrost Poziomu Ataku (2 razy na turę)",
+      "pl": "Dom Pająków: Piastun ze Środkowego Palca Outis: otrzymuje -20% obrażeń; przy trafieniu zyskuje 1 Wzrost Poziomu Ataku (2 razy na turę)",
       "kr_sha256": "91ccdc1020872b24f8fad8354da52c861e0b5304220b52f561081bc571d280da",
       "en_sha256": "55e04903c54ac4d325d8cb1dfd2b4a0945275b9814e02ebbeb6ead81f08b770e",
       "origin": "ai"

@@ -1705,7 +1705,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2010-1].texts[#2].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -2599,7 +2599,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2042].texts[#0].speaker": {
-      "pl": "King of Needleworks",
+      "pl": "Król Szycia",
       "kr_sha256": "36813d01500ae7954abcef8e0a4493e7e62b3baa76e25eb30f5395f4f2e5ae9b",
       "en_sha256": "76a23e18584ea3c10bdc756cc38364b869f49cabf3749ddc090471f474e24211",
       "origin": "ai"
@@ -2611,7 +2611,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2042].texts[#1].speaker": {
-      "pl": "King of Needleworks",
+      "pl": "Król Szycia",
       "kr_sha256": "36813d01500ae7954abcef8e0a4493e7e62b3baa76e25eb30f5395f4f2e5ae9b",
       "en_sha256": "76a23e18584ea3c10bdc756cc38364b869f49cabf3749ddc090471f474e24211",
       "origin": "ai"
@@ -2623,7 +2623,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2042].texts[#2].speaker": {
-      "pl": "King of Needleworks",
+      "pl": "Król Szycia",
       "kr_sha256": "36813d01500ae7954abcef8e0a4493e7e62b3baa76e25eb30f5395f4f2e5ae9b",
       "en_sha256": "76a23e18584ea3c10bdc756cc38364b869f49cabf3749ddc090471f474e24211",
       "origin": "ai"
@@ -3391,7 +3391,7 @@
       "origin": "ai"
     },
     "dataList[key=D20201560].texts[#1].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -3415,7 +3415,7 @@
       "origin": "ai"
     },
     "dataList[key=D20202250].texts[#0].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -3427,7 +3427,7 @@
       "origin": "ai"
     },
     "dataList[key=D20202260].texts[#0].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"

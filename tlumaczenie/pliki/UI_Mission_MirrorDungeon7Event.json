@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201003032].content": {
-      "pl": "Pokonaj bossów 4 Pakietów Tematycznych: „Ułuda, Błądzenie, Nieufność”, „Podręcznik”, „Ostrze i Dzieło”, „Nieodstępujący”, mając w składzie (bez rezerwy) co najmniej 3 Tożsamości Domu Pajęczyn, w tym „LCB Grzesznik Ryōshū” (nieosiągalne przy składzie wypożyczonym)",
+      "pl": "Pokonaj bossów 4 Pakietów Tematycznych: „Ułuda, Błądzenie, Nieufność”, „Podręcznik”, „Ostrze i Dzieło”, „Nieodstępujący”, mając w składzie (bez rezerwy) co najmniej 3 Tożsamości Domu Pająków, w tym „Grzesznik LCB Ryōshū” (nieosiągalne przy składzie wypożyczonym)",
       "kr_sha256": "08265692a2333e1ed496bf91c0650136c091b9ac564fbf63a222036c4f2a0cef",
       "en_sha256": "3db7929b95af233a4572d8fe365148ecae6d149ff44645ae94e144d940e48bf2",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=ui_condition_clear_201100007_CLEAR].content": {
-      "pl": "Ukończ Ukryty Węzeł — Dom Pajęczyn: Kciuk",
+      "pl": "Ukończ Ukryty Węzeł — Dom Pająków: Kciuk",
       "kr_sha256": "779c44646ca29f3b1a9d8caa5a45d07385fb382dd0048ff73b742852b8bc8522",
       "en_sha256": "287687be3ad0aaba4e88adb87aa0bd14962b393841654c3529a88b000bb14e8d",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=ui_condition_clear_201100008_CLEAR].content": {
-      "pl": "Ukończ Ukryty Węzeł — Dom Pajęczyn: Wskaziciel",
+      "pl": "Ukończ Ukryty Węzeł — Dom Pająków: Wskaziciel",
       "kr_sha256": "0dd6db70c11d249c69e560245412c7cc6b2d9054239eaaf3ea33927752131694",
       "en_sha256": "4539d14f3d304ea1097b2416650694e5e2143662cf004e9427234dc8278bf31b",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=ui_condition_clear_201100009_CLEAR].content": {
-      "pl": "Ukończ Ukryty Węzeł — Dom Pajęczyn: Środkowy",
+      "pl": "Ukończ Ukryty Węzeł — Dom Pająków: Środkowy",
       "kr_sha256": "4258e8ddf7abadf80e01b8debcdeab0825fa6f2c09722e518d4b92f73f1fe16c",
       "en_sha256": "24507a90d23defa89c1c3ffa911508101bf32a90efdef6ce5ccd60c66a62ee96",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=ui_condition_clear_201100010_CLEAR].content": {
-      "pl": "Ukończ Ukryty Węzeł — Dom Pajęczyn: Serdeczny",
+      "pl": "Ukończ Ukryty Węzeł — Dom Pająków: Serdeczny",
       "kr_sha256": "f520eea0ab5a52a66c9f01c5c09c6dccda430fc32775fba1b22887abdbf7fc17",
       "en_sha256": "f9dbe49c323716b9a6daa3d4358ab3e968e0c424b70eac7b8acb009762339d41",
       "origin": "ai"

@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=837601].eventDesc": {
-      "pl": "Lasso celuje prosto w nas...\n\nLasso, napędzane ruchami łowcy, pędzi prosto na nas.",
+      "pl": "Pętla celuje prosto w nas...\n\nPętla, napędzana ruchami łowcy, pędzi prosto na nas.",
       "kr_sha256": "01eb21d77f75a7f27ecc402b47debc027e5a3ead8f6241dd4097c962372c28ea",
       "en_sha256": "ed5f525a3181bbe5e80bd4bc8cb5ff484a48a8dc3af5b7ac8c5877840eb2a251",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=837601].prevDesc": {
-      "pl": "Łowca Róż mistrzowsko kręci Kolczastym Lasso nad własną głową.",
+      "pl": "Łowca Róż mistrzowsko kręci Kolczastą Pętlą nad własną głową.",
       "kr_sha256": "4f65c4d50937a648ec6321897581d15bfde0f43e4c360267d4ad97bb3fc37359",
       "en_sha256": "a4bda87b1e24af9ae2f87932ef05dd179a583526ac659563507ceb601e9dae5a",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=837601].title": {
-      "pl": "Rose Hunter",
+      "pl": "Łowca Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
       "origin": "ai"

@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=853901].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=853902].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=854001].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=854101].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=854102].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=854201].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=854202].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=854301].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=854401].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=854402].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=854501].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=854502].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=854503].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=854601].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=854701].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=854702].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=854801].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -325,19 +325,19 @@
       "origin": "ai"
     },
     "dataList[id=854901].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
     },
     "dataList[id=854901].name": {
-      "pl": "Fairy",
+      "pl": "Wróżka",
       "kr_sha256": "43eb83ab9d89fdb31b12a68cadfdb6465ad4b001601707436399bce8f3c62898",
       "en_sha256": "f46be28784b8ddccadb028609a20c49b9e090adaff43091527d03d214aac6fe5",
       "origin": "ai"
     },
     "dataList[id=854902].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -361,25 +361,25 @@
       "origin": "ai"
     },
     "dataList[id=855001].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
     },
     "dataList[id=855001].name": {
-      "pl": "Left Blade",
+      "pl": "Lewe Ostrze",
       "kr_sha256": "f19debd4fb8f3a30acf83dfb48c8f09b6fbe5ea8cfff2bd88af680f9752bfc04",
       "en_sha256": "1d3f1b48e7b097d51ad9e79ab43775f34145361d3c72c712e007c5aa476a2eff",
       "origin": "ai"
     },
     "dataList[id=855002].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
     },
     "dataList[id=855002].name": {
-      "pl": "Right Blade",
+      "pl": "Prawe Ostrze",
       "kr_sha256": "43706f740a557a00d2b9f71f18cf7adcab51f916fc6192023ddb371196a6f874",
       "en_sha256": "8feb9cb1a62b681c14922e40bb4147c01820c351e915601786532661d55de457",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=855101].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -421,7 +421,7 @@
       "origin": "ai"
     },
     "dataList[id=855501].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -433,13 +433,13 @@
       "origin": "ai"
     },
     "dataList[id=855502].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
     },
     "dataList[id=855502].name": {
-      "pl": "Steam Blaster",
+      "pl": "Miotacz Pary",
       "kr_sha256": "46200ca1abd4bc98cd0810e8941b4a0599e16405b2790930ed4c717860d2a0cb",
       "en_sha256": "b5b81c701c59afac014f88a1d92088faf8e36bcfb64deeb731d0ca1610fd411f",
       "origin": "ai"
@@ -457,25 +457,25 @@
       "origin": "ai"
     },
     "dataList[id=855601].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
     },
     "dataList[id=855601].name": {
-      "pl": "Signpost",
+      "pl": "Drogowskaz",
       "kr_sha256": "abeba5a587bf2e6568cdd8a2b21daa104647ff5f3c0c46e65e7cb1f4cb295e99",
       "en_sha256": "26fa2068c8c7ef3dac91242456faadfeaa66d69ba050a9927108fa4876a96294",
       "origin": "ai"
     },
     "dataList[id=855602].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
     },
     "dataList[id=855602].name": {
-      "pl": "Flesh",
+      "pl": "Ciało",
       "kr_sha256": "d804a5a98c800c56a6e44a1b2a859dfcb9e7daf9e1d7dbcac0c15df83b5f7097",
       "en_sha256": "6d3640e3df06b59f0d28e2462de04abe62f1af09f6a644280990333f1569568d",
       "origin": "ai"
@@ -493,7 +493,7 @@
       "origin": "ai"
     },
     "dataList[id=855701].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -517,7 +517,7 @@
       "origin": "ai"
     },
     "dataList[id=855801].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -541,7 +541,7 @@
       "origin": "ai"
     },
     "dataList[id=855901].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
@@ -565,13 +565,13 @@
       "origin": "ai"
     },
     "dataList[id=856001].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
     },
     "dataList[id=856001].name": {
-      "pl": "Dimension",
+      "pl": "Wymiar",
       "kr_sha256": "4a6d43705ae175fc83c74919a2b947de2fa52be0196ebdda90e0b424bb5cd7b9",
       "en_sha256": "0bc70684cf306b3ed9ab68fd40654349b8fdf96b2e6cdce61edc53442d7f738f",
       "origin": "ai"
@@ -589,13 +589,13 @@
       "origin": "ai"
     },
     "dataList[id=856101].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
     },
     "dataList[id=856101].name": {
-      "pl": "Dimension",
+      "pl": "Wymiar",
       "kr_sha256": "4a6d43705ae175fc83c74919a2b947de2fa52be0196ebdda90e0b424bb5cd7b9",
       "en_sha256": "0bc70684cf306b3ed9ab68fd40654349b8fdf96b2e6cdce61edc53442d7f738f",
       "origin": "ai"
@@ -613,13 +613,13 @@
       "origin": "ai"
     },
     "dataList[id=856201].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
     },
     "dataList[id=856201].name": {
-      "pl": "Dimension",
+      "pl": "Wymiar",
       "kr_sha256": "4a6d43705ae175fc83c74919a2b947de2fa52be0196ebdda90e0b424bb5cd7b9",
       "en_sha256": "0bc70684cf306b3ed9ab68fd40654349b8fdf96b2e6cdce61edc53442d7f738f",
       "origin": "ai"
@@ -637,13 +637,13 @@
       "origin": "ai"
     },
     "dataList[id=856301].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
     },
     "dataList[id=856301].name": {
-      "pl": "Dimension",
+      "pl": "Wymiar",
       "kr_sha256": "4a6d43705ae175fc83c74919a2b947de2fa52be0196ebdda90e0b424bb5cd7b9",
       "en_sha256": "0bc70684cf306b3ed9ab68fd40654349b8fdf96b2e6cdce61edc53442d7f738f",
       "origin": "ai"
@@ -661,13 +661,13 @@
       "origin": "ai"
     },
     "dataList[id=856401].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
     },
     "dataList[id=856401].name": {
-      "pl": "Flower",
+      "pl": "Kwiat",
       "kr_sha256": "1543c99e8fd9f44ded8ed7f857cbe972fb95d2e236d6f160c41083a149d650a6",
       "en_sha256": "77dc2a655f8ea639869e6d7bf1b33900484efc9e186db21167302588f630a05a",
       "origin": "ai"
@@ -685,13 +685,13 @@
       "origin": "ai"
     },
     "dataList[id=856501].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
     },
     "dataList[id=856501].name": {
-      "pl": "Flower",
+      "pl": "Kwiat",
       "kr_sha256": "1543c99e8fd9f44ded8ed7f857cbe972fb95d2e236d6f160c41083a149d650a6",
       "en_sha256": "77dc2a655f8ea639869e6d7bf1b33900484efc9e186db21167302588f630a05a",
       "origin": "ai"
@@ -709,13 +709,13 @@
       "origin": "ai"
     },
     "dataList[id=856601].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
     },
     "dataList[id=856601].name": {
-      "pl": "Flower",
+      "pl": "Kwiat",
       "kr_sha256": "1543c99e8fd9f44ded8ed7f857cbe972fb95d2e236d6f160c41083a149d650a6",
       "en_sha256": "77dc2a655f8ea639869e6d7bf1b33900484efc9e186db21167302588f630a05a",
       "origin": "ai"
@@ -733,13 +733,13 @@
       "origin": "ai"
     },
     "dataList[id=856701].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
     },
     "dataList[id=856701].name": {
-      "pl": "Flower",
+      "pl": "Kwiat",
       "kr_sha256": "1543c99e8fd9f44ded8ed7f857cbe972fb95d2e236d6f160c41083a149d650a6",
       "en_sha256": "77dc2a655f8ea639869e6d7bf1b33900484efc9e186db21167302588f630a05a",
       "origin": "ai"
@@ -757,13 +757,13 @@
       "origin": "ai"
     },
     "dataList[id=856801].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
     },
     "dataList[id=856801].name": {
-      "pl": "Flower",
+      "pl": "Kwiat",
       "kr_sha256": "1543c99e8fd9f44ded8ed7f857cbe972fb95d2e236d6f160c41083a149d650a6",
       "en_sha256": "77dc2a655f8ea639869e6d7bf1b33900484efc9e186db21167302588f630a05a",
       "origin": "ai"
@@ -781,13 +781,13 @@
       "origin": "ai"
     },
     "dataList[id=856901].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
     },
     "dataList[id=856901].name": {
-      "pl": "Flower",
+      "pl": "Kwiat",
       "kr_sha256": "1543c99e8fd9f44ded8ed7f857cbe972fb95d2e236d6f160c41083a149d650a6",
       "en_sha256": "77dc2a655f8ea639869e6d7bf1b33900484efc9e186db21167302588f630a05a",
       "origin": "ai"
@@ -805,13 +805,13 @@
       "origin": "ai"
     },
     "dataList[id=857001].desc": {
-      "pl": "Part",
+      "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
       "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
       "origin": "ai"
     },
     "dataList[id=857001].name": {
-      "pl": "Flower",
+      "pl": "Kwiat",
       "kr_sha256": "1543c99e8fd9f44ded8ed7f857cbe972fb95d2e236d6f160c41083a149d650a6",
       "en_sha256": "77dc2a655f8ea639869e6d7bf1b33900484efc9e186db21167302588f630a05a",
       "origin": "ai"

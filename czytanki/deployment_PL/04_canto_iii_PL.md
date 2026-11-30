@@ -1206,7 +1206,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 - **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-- **Młot Tej, Która Ściska** — gdy ta jednostka żyje, sojusznicy przywracają 10 Poczytalności na początku tury
+- **Młot Dzierżącej** — gdy ta jednostka żyje, sojusznicy przywracają 10 Poczytalności na początku tury
 gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 - **Będziesz Kuł** — jeżeli ta jednostka ma Fanatyzm, zadaje +50% obrażeń.
 
@@ -2520,7 +2520,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 - **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
 - **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-- **Młot Tej, Która Ściska** — gdy ta jednostka żyje, sojusznicy przywracają 10 Poczytalności na początku tury
+- **Młot Dzierżącej** — gdy ta jednostka żyje, sojusznicy przywracają 10 Poczytalności na początku tury
 gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 - **Będziesz Kuł** — jeżeli ta jednostka ma Fanatyzm, zadaje +50% obrażeń.
 - **Upór** — gdy HP spadnie poniżej 50%, w następnej turze usuwa wszystkie negatywne efekty statusowe, a następnie co turę zyskuje 4 Fanatyzmu, 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony.

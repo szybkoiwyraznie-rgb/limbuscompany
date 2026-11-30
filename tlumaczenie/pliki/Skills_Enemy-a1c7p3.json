@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=9016201].levelList[level=1].name": {
-      "pl": "Hardblood Stab",
+      "pl": "Dźgnięcie z Twardej Krwi",
       "kr_sha256": "2133f7eaccb20d78bcbff90201ae6fbfeb366e3722d0ebbf1496f19f323b811f",
       "en_sha256": "2d1ef151d7a7a751578b2d021fde2f0f63ccc16aa3b532b032f2b3fb5bba967a",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=9016202].levelList[level=1].name": {
-      "pl": "Hardblood Cleave",
+      "pl": "Cięcie z Twardej Krwi",
       "kr_sha256": "c460dc2072de188e02ebcfe4607f1cd526363ae8789083a5cc6d11c556ba4afa",
       "en_sha256": "6ac9914a2c841e64fa7401597affc495c94131fbdff964124a68dc642490ade7",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=9016203].levelList[level=1].name": {
-      "pl": "Hardblood Powercleave",
+      "pl": "Wzmocnione Cięcie z Twardej Krwi",
       "kr_sha256": "185872c2c8a8c84de18429fc396752984fbf489dfc8740755bf9fcdd8d92141a",
       "en_sha256": "a6f6835423dbc75c0c067bef4c9d7327c55ecc78b787a251c18540ad224f6074",
       "origin": "ai"

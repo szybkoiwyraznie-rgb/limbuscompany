@@ -6,9 +6,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 8-1 · Powrót do Domu
 
-- **Fala 1:** Swift Ambushing Stranger ×1 (poz. 45); Swift Ambushing Stranger ×1 (poz. 45); Swift Ambushing Stranger ×1 (poz. 45); Swift Ambushing Stranger ×1 (poz. 45); Swift Ambushing Stranger ×1 (poz. 45); Swift Ambushing Stranger ×1 (poz. 45) (wsparcie); Swift Ambushing Stranger ×1 (poz. 45) (wsparcie); Swift Pursuing Stranger ×1 (poz. 45) (wsparcie); Swift Pursuing Stranger ×1 (poz. 45) (wsparcie); Swift Pursuing Stranger ×1 (poz. 45) (wsparcie)
+- **Fala 1:** Zwinny Nieznajomy z Zasadzki ×1 (poz. 45); Zwinny Nieznajomy z Zasadzki ×1 (poz. 45); Zwinny Nieznajomy z Zasadzki ×1 (poz. 45); Zwinny Nieznajomy z Zasadzki ×1 (poz. 45); Zwinny Nieznajomy z Zasadzki ×1 (poz. 45); Zwinny Nieznajomy z Zasadzki ×1 (poz. 45) (wsparcie); Zwinny Nieznajomy z Zasadzki ×1 (poz. 45) (wsparcie); Zwinny Ścigający Nieznajomy ×1 (poz. 45) (wsparcie); Zwinny Ścigający Nieznajomy ×1 (poz. 45) (wsparcie); Zwinny Ścigający Nieznajomy ×1 (poz. 45) (wsparcie)
 
-#### Swift Ambushing Stranger
+#### Zwinny Nieznajomy z Zasadzki
 
 *Wystąpienia: ×7 (poz. 45) · też jako wsparcie.*
 
@@ -59,7 +59,7 @@ jeżeli celem jest Hong Lu, dodatkowo zyskuje 1 [Wzrost Mocy Starcia] i 1 [Wzros
 - **oh no** — po przegranej w Starciu traci 5 SP
 w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
-#### Swift Pursuing Stranger
+#### Zwinny Ścigający Nieznajomy
 
 *Wystąpienia: ×3 (poz. 45) · też jako wsparcie.*
 
@@ -112,9 +112,9 @@ w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
 ### Etap 8-3 · Zakłócenie
 
-- **Fala 1:** Swift Ambushing Stranger ×1 (poz. 47); Swift Ambushing Stranger ×1 (poz. 47); Swift Ambushing Stranger ×1 (poz. 47); Swift Pursuing Stranger ×1 (poz. 47); Swift Pursuing Stranger ×1 (poz. 47); Swift Ambushing Stranger ×1 (poz. 47) (wsparcie); Swift Ambushing Stranger ×1 (poz. 47) (wsparcie); Swift Ambushing Stranger ×1 (poz. 47) (wsparcie); Swift Pursuing Stranger ×1 (poz. 47) (wsparcie); Swift Pursuing Stranger ×1 (poz. 47) (wsparcie)
+- **Fala 1:** Zwinny Nieznajomy z Zasadzki ×1 (poz. 47); Zwinny Nieznajomy z Zasadzki ×1 (poz. 47); Zwinny Nieznajomy z Zasadzki ×1 (poz. 47); Zwinny Ścigający Nieznajomy ×1 (poz. 47); Zwinny Ścigający Nieznajomy ×1 (poz. 47); Zwinny Nieznajomy z Zasadzki ×1 (poz. 47) (wsparcie); Zwinny Nieznajomy z Zasadzki ×1 (poz. 47) (wsparcie); Zwinny Nieznajomy z Zasadzki ×1 (poz. 47) (wsparcie); Zwinny Ścigający Nieznajomy ×1 (poz. 47) (wsparcie); Zwinny Ścigający Nieznajomy ×1 (poz. 47) (wsparcie)
 
-#### Swift Ambushing Stranger
+#### Zwinny Nieznajomy z Zasadzki
 
 *Wystąpienia: ×6 (poz. 47) · też jako wsparcie.*
 
@@ -165,7 +165,7 @@ jeżeli celem jest Hong Lu, dodatkowo zyskuje 1 [Wzrost Mocy Starcia] i 1 [Wzros
 - **oh no** — po przegranej w Starciu traci 5 SP
 w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
-#### Swift Pursuing Stranger
+#### Zwinny Ścigający Nieznajomy
 
 *Wystąpienia: ×4 (poz. 47) · też jako wsparcie.*
 
@@ -218,9 +218,9 @@ w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
 ### Etap 8-4 · Zakłócenie 2
 
-- **Fala 1:** Swift Ambushing Stranger ×1 (poz. 47); Swift Ambushing Stranger ×1 (poz. 47); Swift Pursuing Stranger ×1 (poz. 47); Swift Pursuing Stranger ×1 (poz. 47); Swift Pursuing Stranger ×1 (poz. 47); Swift Ambushing Stranger ×1 (poz. 47) (wsparcie); Swift Ambushing Stranger ×1 (poz. 47) (wsparcie); Swift Pursuing Stranger ×1 (poz. 47) (wsparcie); Swift Pursuing Stranger ×1 (poz. 47) (wsparcie); Swift Pursuing Stranger ×1 (poz. 47) (wsparcie); Swift Pursuing Stranger ×1 (poz. 47) (wsparcie)
+- **Fala 1:** Zwinny Nieznajomy z Zasadzki ×1 (poz. 47); Zwinny Nieznajomy z Zasadzki ×1 (poz. 47); Zwinny Ścigający Nieznajomy ×1 (poz. 47); Zwinny Ścigający Nieznajomy ×1 (poz. 47); Zwinny Ścigający Nieznajomy ×1 (poz. 47); Zwinny Nieznajomy z Zasadzki ×1 (poz. 47) (wsparcie); Zwinny Nieznajomy z Zasadzki ×1 (poz. 47) (wsparcie); Zwinny Ścigający Nieznajomy ×1 (poz. 47) (wsparcie); Zwinny Ścigający Nieznajomy ×1 (poz. 47) (wsparcie); Zwinny Ścigający Nieznajomy ×1 (poz. 47) (wsparcie); Zwinny Ścigający Nieznajomy ×1 (poz. 47) (wsparcie)
 
-#### Swift Ambushing Stranger
+#### Zwinny Nieznajomy z Zasadzki
 
 *Wystąpienia: ×4 (poz. 47) · też jako wsparcie.*
 
@@ -271,7 +271,7 @@ jeżeli celem jest Hong Lu, dodatkowo zyskuje 1 [Wzrost Mocy Starcia] i 1 [Wzros
 - **oh no** — po przegranej w Starciu traci 5 SP
 w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
-#### Swift Pursuing Stranger
+#### Zwinny Ścigający Nieznajomy
 
 *Wystąpienia: ×7 (poz. 47) · też jako wsparcie.*
 
@@ -324,9 +324,9 @@ w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
 ### Etap 8-8 · Yihongyuan
 
-- **Fala 1:** Bandaged Wooden Dummy ×1 (poz. 48); Bandaged Wooden Dummy ×1 (poz. 48); Bandaged Wooden Dummy ×1 (poz. 48); Bandaged Wooden Dummy ×1 (poz. 48); Bandaged Wooden Dummy ×1 (poz. 48); Bandaged Wooden Dummy ×1 (poz. 48) (wsparcie); Bandaged Wooden Dummy ×1 (poz. 48) (wsparcie); Bandaged Wooden Dummy ×1 (poz. 48) (wsparcie); Bandaged Wooden Dummy ×1 (poz. 48) (wsparcie); Bandaged Wooden Dummy ×1 (poz. 48) (wsparcie); Bandaged Wooden Dummy ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48); Obandażowany Drewniany Manekin ×1 (poz. 48) (wsparcie); Obandażowany Drewniany Manekin ×1 (poz. 48) (wsparcie); Obandażowany Drewniany Manekin ×1 (poz. 48) (wsparcie); Obandażowany Drewniany Manekin ×1 (poz. 48) (wsparcie); Obandażowany Drewniany Manekin ×1 (poz. 48) (wsparcie); Obandażowany Drewniany Manekin ×1 (poz. 48) (wsparcie)
 
-#### Bandaged Wooden Dummy
+#### Obandażowany Drewniany Manekin
 
 *Wystąpienia: ×11 (poz. 48) · też jako wsparcie.*
 
@@ -374,9 +374,9 @@ jeżeli otrzymała trafienia od 3 lub mniej Umiejętności ataku, powyższa licz
 
 ### Etap 8-9 · Plac Ćwiczeń
 
-- **Fala 1:** Spiked Wooden Dummy ×1 (poz. 48); Spiked Wooden Dummy ×1 (poz. 48); Spiked Wooden Dummy ×1 (poz. 48); Spiked Wooden Dummy ×1 (poz. 48); Spiked Wooden Dummy ×1 (poz. 48); Spiked Wooden Dummy ×1 (poz. 48) (wsparcie); Spiked Wooden Dummy ×1 (poz. 48) (wsparcie); Spiked Wooden Dummy ×1 (poz. 48) (wsparcie); Spiked Wooden Dummy ×1 (poz. 48) (wsparcie); Spiked Wooden Dummy ×1 (poz. 48) (wsparcie); Spiked Wooden Dummy ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Kolczasty Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48); Kolczasty Drewniany Manekin ×1 (poz. 48) (wsparcie); Kolczasty Drewniany Manekin ×1 (poz. 48) (wsparcie); Kolczasty Drewniany Manekin ×1 (poz. 48) (wsparcie); Kolczasty Drewniany Manekin ×1 (poz. 48) (wsparcie); Kolczasty Drewniany Manekin ×1 (poz. 48) (wsparcie); Kolczasty Drewniany Manekin ×1 (poz. 48) (wsparcie)
 
-#### Spiked Wooden Dummy
+#### Kolczasty Drewniany Manekin
 
 *Wystąpienia: ×11 (poz. 48) · też jako wsparcie.*
 
@@ -424,9 +424,9 @@ jeżeli otrzymała trafienia od 3 lub mniej Umiejętności ataku, powyższa licz
 
 ### Etap 8-11 · N Corp.
 
-- **Fala 1:** Talisman Jar Monster ×1 (poz. 50); Talisman Jar Monster ×1 (poz. 50); Talisman Jar Monster ×1 (poz. 50); Nailed Jar Monster ×1 (poz. 50); Nailed Jar Monster ×1 (poz. 50); Monster from the Gorged and Devoured Jar of Loneliness ×1 (poz. 50); Talisman Jar Monster ×1 (poz. 50) (wsparcie); Talisman Jar Monster ×1 (poz. 50) (wsparcie); Nailed Jar Monster ×1 (poz. 50) (wsparcie); Monster from the Gorged and Devoured Jar of Loneliness ×1 (poz. 50) (wsparcie); Entangled Jar Monster ×1 (poz. 50) (wsparcie); Entangled Jar Monster ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Potwór z Dzbana z Talizmanem ×1 (poz. 50); Potwór z Dzbana z Talizmanem ×1 (poz. 50); Potwór z Dzbana z Talizmanem ×1 (poz. 50); Przybity Potwór z Dzbana ×1 (poz. 50); Przybity Potwór z Dzbana ×1 (poz. 50); Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem ×1 (poz. 50); Potwór z Dzbana z Talizmanem ×1 (poz. 50) (wsparcie); Potwór z Dzbana z Talizmanem ×1 (poz. 50) (wsparcie); Przybity Potwór z Dzbana ×1 (poz. 50) (wsparcie); Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem ×1 (poz. 50) (wsparcie); Spętany Potwór z Dzbana ×1 (poz. 50) (wsparcie); Spętany Potwór z Dzbana ×1 (poz. 50) (wsparcie)
 
-#### Talisman Jar Monster
+#### Potwór z Dzbana z Talizmanem
 
 *Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
 
@@ -471,7 +471,7 @@ jeżeli otrzymała trafienia od 3 lub mniej Umiejętności ataku, powyższa licz
 - **Klątwa Nawiedzająca Dzban** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
-#### Nailed Jar Monster
+#### Przybity Potwór z Dzbana
 
 *Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
 
@@ -517,7 +517,7 @@ jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 przy trafieniu: jeżeli cel ma 1 pozostałe [Rozdarcie], nakłada 2 [Rozdarcie] (2 razy na turę)
 jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarcie] wszystkim wrogom
 
-#### Monster from the Gorged and Devoured Jar of Loneliness
+#### Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
@@ -563,7 +563,7 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarc
 - **Klątwa Nawiedzająca Dzban** — Koniec tury: nakłada [Trucizna] wszystkim wrogom równy liczbie tur od dołączenia tej jednostki do walki (maks. 5)
 jeżeli jednostka zabije się sama, nakłada (liczba tur x 5) [Trucizna] wszystkim wrogom w następnej turze (maks. 25) oraz 2 Licznika [Rozdarcie]
 
-#### Entangled Jar Monster
+#### Spętany Potwór z Dzbana
 
 *Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
 
@@ -610,9 +610,9 @@ jeżeli jednostka zabije się sama, nakłada 3 [Spadek Poziomu Obrony] wszystkim
 
 ### Etap 8-12 · Kciuk
 
-- **Fala 1:** Talisman Jar Monster ×1 (poz. 51); Monster from the Gorged and Devoured Jar of Loneliness ×1 (poz. 51); Nailed Jar Monster ×1 (poz. 51); Entangled Jar Monster ×1 (poz. 51); Entangled Jar Monster ×1 (poz. 51); Monster from the Gorged and Devoured Jar of Loneliness ×1 (poz. 51) (wsparcie); Talisman Jar Monster ×1 (poz. 51) (wsparcie); Monster from the Gorged and Devoured Jar of Loneliness ×1 (poz. 51) (wsparcie); Nailed Jar Monster ×1 (poz. 51) (wsparcie); Monster from the Gorged and Devoured Jar of Loneliness ×1 (poz. 51) (wsparcie)
+- **Fala 1:** Potwór z Dzbana z Talizmanem ×1 (poz. 51); Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem ×1 (poz. 51); Przybity Potwór z Dzbana ×1 (poz. 51); Spętany Potwór z Dzbana ×1 (poz. 51); Spętany Potwór z Dzbana ×1 (poz. 51); Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem ×1 (poz. 51) (wsparcie); Potwór z Dzbana z Talizmanem ×1 (poz. 51) (wsparcie); Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem ×1 (poz. 51) (wsparcie); Przybity Potwór z Dzbana ×1 (poz. 51) (wsparcie); Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem ×1 (poz. 51) (wsparcie)
 
-#### Talisman Jar Monster
+#### Potwór z Dzbana z Talizmanem
 
 *Wystąpienia: ×2 (poz. 51) · też jako wsparcie.*
 
@@ -657,7 +657,7 @@ jeżeli jednostka zabije się sama, nakłada 3 [Spadek Poziomu Obrony] wszystkim
 - **Klątwa Nawiedzająca Dzban** — Koniec tury: jeżeli ta jednostka trafiła cel w tej turze, zyskuje 1 [Wzrost Mocy Ataku] w następnej turze
 jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
-#### Monster from the Gorged and Devoured Jar of Loneliness
+#### Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem
 
 *Wystąpienia: ×4 (poz. 51) · też jako wsparcie.*
 
@@ -703,7 +703,7 @@ jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 - **Klątwa Nawiedzająca Dzban** — Koniec tury: nakłada [Trucizna] wszystkim wrogom równy liczbie tur od dołączenia tej jednostki do walki (maks. 5)
 jeżeli jednostka zabije się sama, nakłada (liczba tur x 5) [Trucizna] wszystkim wrogom w następnej turze (maks. 25) oraz 2 Licznika [Rozdarcie]
 
-#### Nailed Jar Monster
+#### Przybity Potwór z Dzbana
 
 *Wystąpienia: ×2 (poz. 51) · też jako wsparcie.*
 
@@ -749,7 +749,7 @@ jeżeli jednostka zabije się sama, nakłada (liczba tur x 5) [Trucizna] wszystk
 przy trafieniu: jeżeli cel ma 1 pozostałe [Rozdarcie], nakłada 2 [Rozdarcie] (2 razy na turę)
 jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarcie] wszystkim wrogom
 
-#### Entangled Jar Monster
+#### Spętany Potwór z Dzbana
 
 *Wystąpienia: ×2 (poz. 51).*
 
@@ -796,9 +796,9 @@ jeżeli jednostka zabije się sama, nakłada 3 [Spadek Poziomu Obrony] wszystkim
 
 ### Etap 8-15 · Intruzi
 
-- **Fala 1:** Furtive Podao Assailant ×1 (poz. 52); Furtive Podao Assailant ×1 (poz. 52); Furtive Podao Assailant ×1 (poz. 52); Furtive Podao Assailant ×1 (poz. 52); Furtive Podao Assailant ×1 (poz. 52); Furtive Podao Assailant ×1 (poz. 52); Furtive Podao Assailant ×1 (poz. 52) (wsparcie); Furtive Podao Assailant ×1 (poz. 52) (wsparcie); Swift Podao Assailant ×1 (poz. 52) (wsparcie); Swift Podao Assailant ×1 (poz. 52) (wsparcie); Swift Podao Assailant ×1 (poz. 52) (wsparcie); Swift Podao Assailant ×1 (poz. 52) (wsparcie)
+- **Fala 1:** Skryty Napastnik z Podao ×1 (poz. 52); Skryty Napastnik z Podao ×1 (poz. 52); Skryty Napastnik z Podao ×1 (poz. 52); Skryty Napastnik z Podao ×1 (poz. 52); Skryty Napastnik z Podao ×1 (poz. 52); Skryty Napastnik z Podao ×1 (poz. 52); Skryty Napastnik z Podao ×1 (poz. 52) (wsparcie); Skryty Napastnik z Podao ×1 (poz. 52) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 52) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 52) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 52) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 52) (wsparcie)
 
-#### Furtive Podao Assailant
+#### Skryty Napastnik z Podao
 
 *Wystąpienia: ×8 (poz. 52) · też jako wsparcie.*
 
@@ -850,7 +850,7 @@ przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obraże
 - **Skupienie na Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
-#### Swift Podao Assailant
+#### Zwinny Napastnik z Podao
 
 *Wystąpienia: ×4 (poz. 52) · też jako wsparcie.*
 
@@ -904,9 +904,9 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 ### Etap 8-16 · Nocny Atak
 
-- **Fala 1:** Furtive Podao Assailant ×1 (poz. 52); Furtive Podao Assailant ×1 (poz. 52); Large Podao Assailant ×1 (poz. 52); Swift Podao Assailant ×1 (poz. 52); Large Podao Assailant ×1 (poz. 52); Large Podao Assailant ×1 (poz. 52); Furtive Podao Assailant ×1 (poz. 52) (wsparcie); Furtive Podao Assailant ×1 (poz. 52) (wsparcie); Large Podao Assailant ×1 (poz. 52) (wsparcie); Swift Podao Assailant ×1 (poz. 52) (wsparcie); Large Podao Assailant ×1 (poz. 52) (wsparcie); Large Podao Assailant ×1 (poz. 52) (wsparcie)
+- **Fala 1:** Skryty Napastnik z Podao ×1 (poz. 52); Skryty Napastnik z Podao ×1 (poz. 52); Wielki Napastnik z Podao ×1 (poz. 52); Zwinny Napastnik z Podao ×1 (poz. 52); Wielki Napastnik z Podao ×1 (poz. 52); Wielki Napastnik z Podao ×1 (poz. 52); Skryty Napastnik z Podao ×1 (poz. 52) (wsparcie); Skryty Napastnik z Podao ×1 (poz. 52) (wsparcie); Wielki Napastnik z Podao ×1 (poz. 52) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 52) (wsparcie); Wielki Napastnik z Podao ×1 (poz. 52) (wsparcie); Wielki Napastnik z Podao ×1 (poz. 52) (wsparcie)
 
-#### Furtive Podao Assailant
+#### Skryty Napastnik z Podao
 
 *Wystąpienia: ×4 (poz. 52) · też jako wsparcie.*
 
@@ -958,7 +958,7 @@ przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obraże
 - **Skupienie na Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
-#### Large Podao Assailant
+#### Wielki Napastnik z Podao
 
 *Wystąpienia: ×6 (poz. 52) · też jako wsparcie.*
 
@@ -1019,7 +1019,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 - nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Swift Podao Assailant
+#### Zwinny Napastnik z Podao
 
 *Wystąpienia: ×2 (poz. 52) · też jako wsparcie.*
 
@@ -1073,9 +1073,9 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 ### Etap 8-17 · Nocny Atak 2
 
-- **Fala 1:** Large Podao Assailant ×1 (poz. 53); Large Podao Assailant ×1 (poz. 53); Large Podao Assailant ×1 (poz. 53); Pijanica Nocny Wędrowiec ×1 (poz. 53)
+- **Fala 1:** Wielki Napastnik z Podao ×1 (poz. 53); Wielki Napastnik z Podao ×1 (poz. 53); Wielki Napastnik z Podao ×1 (poz. 53); Pijanica Nocny Wędrowiec ×1 (poz. 53)
 
-#### Large Podao Assailant
+#### Wielki Napastnik z Podao
 
 *Wystąpienia: ×3 (poz. 53).*
 
@@ -1191,7 +1191,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Drunklaim
+##### Umiejętność: Pijany Chwyt
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1262,7 +1262,7 @@ Szybkość w następnej turze jest ustalona na 10
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Drunklaim
+##### Umiejętność: Pijany Chwyt
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1303,7 +1303,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 ## Pula Canto VIII · część 2 (`a1c8p2`) — jednostki bez przypisanego etapu
 
-#### Impaled Failure
+#### Wbita Porażka
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1353,7 +1353,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 po pierwszym przejściu w Przełamanie efekt ten znika, a na Początku tury od następnej tury zyskuje 10 [Spadek Poziomu Obrony]
 
-#### Blooming Failure
+#### Rozkwitająca Porażka
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1405,7 +1405,7 @@ po pierwszym przejściu w Przełamanie efekt ten znika, a na Początku tury od n
 
 po pierwszym przejściu w Przełamanie albo po spadnięciu efektu przywracania do minimum zyskuje 3 [Wrażliwość] na każdym Początku tury
 
-#### Entangled Failure
+#### Spleciona Porażka
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1455,7 +1455,7 @@ po pierwszym przejściu w Przełamanie albo po spadnięciu efektu przywracania d
 
 nie uruchamia się w Przełamaniu
 
-#### Wicked Deathrite Monk
+#### Niegodziwy Mnich Obrzędu Śmierci
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1509,7 +1509,7 @@ wobec celów z [Złowieszczy Talizman] zadaje +(0 - SP jednostki)% obrażeń (ma
 - **Rozprzestrzeniające się Nieszczęście** — przy śmierci nakłada 10 [Złowieszczy Talizman] losowemu wrogowi bez [Złowieszczy Talizman]
 - jeżeli wszyscy wrogowie już mają [Złowieszczy Talizman], zamiast tego zmniejsza [Złowieszczy Talizman] wszystkich wrogów o 1
 
-#### Evil-possessed Deathrite Monk
+#### Opętany Mnich Obrzędu Śmierci
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1568,7 +1568,7 @@ Początek Tury: zyskaj 4 [Wzrost Obrażeń] i 2 [Wrażliwość]
 wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (maks. 50%, min. 0%)
 - **Technika Wysysania Dusz** — na Początku tury, przy HP równym 50% lub mniej, poświęca losowego Wicked Deathrite Monk, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
 
-#### Heavy Shi Family Mercenary
+#### Ciężki Najemnik Rodu Shi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1618,7 +1618,7 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 - **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 - **Poważne Przeciążenie** — Koniec tury: przy 5+ [Ładowanie], zyskuje 4 [Spadek Poziomu Obrony] i 3 [Wzrost Obrażeń] w następnej turze
 
-#### Furtive Podao Assailant
+#### Skryty Napastnik z Podao
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1670,7 +1670,7 @@ przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obraże
 - **Skupienie na Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
-#### Swift Podao Assailant
+#### Zwinny Napastnik z Podao
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1722,7 +1722,7 @@ przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obraże
 - **Skupienie na Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
-#### Large Podao Assailant
+#### Wielki Napastnik z Podao
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1783,7 +1783,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 - nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Wicked Deathrite Monk
+#### Niegodziwy Mnich Obrzędu Śmierci
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1837,7 +1837,7 @@ wobec celów z [Złowieszczy Talizman] zadaje +(0 - SP jednostki)% obrażeń (ma
 - **Rozprzestrzeniające się Nieszczęście** — przy śmierci nakłada 10 [Złowieszczy Talizman] losowemu wrogowi bez [Złowieszczy Talizman]
 - jeżeli wszyscy wrogowie już mają [Złowieszczy Talizman], zamiast tego zmniejsza [Złowieszczy Talizman] wszystkich wrogów o 1
 
-#### Evil-possessed Deathrite Monk
+#### Opętany Mnich Obrzędu Śmierci
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1896,7 +1896,7 @@ Początek Tury: zyskaj 4 [Wzrost Obrażeń] i 2 [Wrażliwość]
 wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (maks. 50%, min. 0%)
 - **Technika Wysysania Dusz** — na Początku tury, przy HP równym 50% lub mniej, poświęca losowego Wicked Deathrite Monk, by przywrócić HP równe (10% Maks. HP tej jednostki + 50% Maks. HP poświęconej jednostki), przywraca 25 SP i dochodzi do siebie z Przełamania (1 raz na turę)
 
-#### Swift Shi Family Mercenary
+#### Zwinny Najemnik Rodu Shi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1946,7 +1946,7 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 - **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 - **Przeciążenie** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
 
-#### Veteran Shi Family Mercenary
+#### Doświadczony Najemnik Rodu Shi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -1996,7 +1996,7 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 - **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 - **Przeciążenie** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
 
-#### Heavy Shi Family Mercenary
+#### Ciężki Najemnik Rodu Shi
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -2050,9 +2050,9 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 
 ### Etap 8-24 · Postępek Złodzieja
 
-- **Fala 1:** Swift Shi Family Mercenary ×1 (poz. 53); Swift Shi Family Mercenary ×1 (poz. 53); Swift Shi Family Mercenary ×1 (poz. 53); Veteran Shi Family Mercenary ×1 (poz. 53); Veteran Shi Family Mercenary ×1 (poz. 53); Swift Shi Family Mercenary ×1 (poz. 53) (wsparcie); Swift Shi Family Mercenary ×1 (poz. 53) (wsparcie); Swift Shi Family Mercenary ×1 (poz. 53) (wsparcie); Veteran Shi Family Mercenary ×1 (poz. 53) (wsparcie); Veteran Shi Family Mercenary ×1 (poz. 53) (wsparcie); Veteran Shi Family Mercenary ×1 (poz. 53) (wsparcie)
+- **Fala 1:** Zwinny Najemnik Rodu Shi ×1 (poz. 53); Zwinny Najemnik Rodu Shi ×1 (poz. 53); Zwinny Najemnik Rodu Shi ×1 (poz. 53); Doświadczony Najemnik Rodu Shi ×1 (poz. 53); Doświadczony Najemnik Rodu Shi ×1 (poz. 53); Zwinny Najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Zwinny Najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Zwinny Najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Doświadczony Najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Doświadczony Najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Doświadczony Najemnik Rodu Shi ×1 (poz. 53) (wsparcie)
 
-#### Swift Shi Family Mercenary
+#### Zwinny Najemnik Rodu Shi
 
 *Wystąpienia: ×6 (poz. 53) · też jako wsparcie.*
 
@@ -2102,7 +2102,7 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 - **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 - **Przeciążenie** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
 
-#### Veteran Shi Family Mercenary
+#### Doświadczony Najemnik Rodu Shi
 
 *Wystąpienia: ×5 (poz. 53) · też jako wsparcie.*
 
@@ -2154,9 +2154,9 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 
 ### Etap 8-25 · Wola Zmiany
 
-- **Fala 1:** Swift Shi Family Mercenary ×1 (poz. 53); Swift Shi Family Mercenary ×1 (poz. 53); Swift Shi Family Mercenary ×1 (poz. 53); Veteran Shi Family Mercenary ×1 (poz. 53); Veteran Shi Family Mercenary ×1 (poz. 53); Swift Shi Family Mercenary ×1 (poz. 53) (wsparcie); Swift Shi Family Mercenary ×1 (poz. 53) (wsparcie); Swift Shi Family Mercenary ×1 (poz. 53) (wsparcie); Veteran Shi Family Mercenary ×1 (poz. 53) (wsparcie); Veteran Shi Family Mercenary ×1 (poz. 53) (wsparcie); Veteran Shi Family Mercenary ×1 (poz. 53) (wsparcie)
+- **Fala 1:** Zwinny Najemnik Rodu Shi ×1 (poz. 53); Zwinny Najemnik Rodu Shi ×1 (poz. 53); Zwinny Najemnik Rodu Shi ×1 (poz. 53); Doświadczony Najemnik Rodu Shi ×1 (poz. 53); Doświadczony Najemnik Rodu Shi ×1 (poz. 53); Zwinny Najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Zwinny Najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Zwinny Najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Doświadczony Najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Doświadczony Najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Doświadczony Najemnik Rodu Shi ×1 (poz. 53) (wsparcie)
 
-#### Swift Shi Family Mercenary
+#### Zwinny Najemnik Rodu Shi
 
 *Wystąpienia: ×6 (poz. 53) · też jako wsparcie.*
 
@@ -2206,7 +2206,7 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 - **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 - **Przeciążenie** — Koniec tury: przy 3+ [Ładowanie], zyskuje 3 [Spadek Poziomu Obrony] i 1 [Wzrost Obrażeń] w następnej turze
 
-#### Veteran Shi Family Mercenary
+#### Doświadczony Najemnik Rodu Shi
 
 *Wystąpienia: ×5 (poz. 53) · też jako wsparcie.*
 
@@ -2258,9 +2258,9 @@ na koniec tury, przy 2+ [Ładowanie], zyskuje 1 [Wzrost Mocy Starcia] w następn
 
 ### Etap 8-26 · Niedorzeczny Pomysł
 
-- **Fala 1:** Furtive Podao Assailant ×1 (poz. 53); Furtive Podao Assailant ×1 (poz. 53); Furtive Podao Assailant ×1 (poz. 53); Swift Podao Assailant ×1 (poz. 53); Swift Podao Assailant ×1 (poz. 53); Furtive Podao Assailant ×1 (poz. 53) (wsparcie); Furtive Podao Assailant ×1 (poz. 53) (wsparcie); Furtive Podao Assailant ×1 (poz. 53) (wsparcie); Swift Podao Assailant ×1 (poz. 53) (wsparcie); Swift Podao Assailant ×1 (poz. 53) (wsparcie); Swift Podao Assailant ×1 (poz. 53) (wsparcie)
+- **Fala 1:** Skryty Napastnik z Podao ×1 (poz. 53); Skryty Napastnik z Podao ×1 (poz. 53); Skryty Napastnik z Podao ×1 (poz. 53); Zwinny Napastnik z Podao ×1 (poz. 53); Zwinny Napastnik z Podao ×1 (poz. 53); Skryty Napastnik z Podao ×1 (poz. 53) (wsparcie); Skryty Napastnik z Podao ×1 (poz. 53) (wsparcie); Skryty Napastnik z Podao ×1 (poz. 53) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 53) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 53) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 53) (wsparcie)
 
-#### Furtive Podao Assailant
+#### Skryty Napastnik z Podao
 
 *Wystąpienia: ×6 (poz. 53) · też jako wsparcie.*
 
@@ -2312,7 +2312,7 @@ przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obraże
 - **Skupienie na Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
-#### Swift Podao Assailant
+#### Zwinny Napastnik z Podao
 
 *Wystąpienia: ×5 (poz. 53) · też jako wsparcie.*
 
@@ -2366,9 +2366,9 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 ### Etap 8-27 · Drugie Pole Bitwy
 
-- **Fala 1:** Furtive Podao Assailant ×1 (poz. 53); Furtive Podao Assailant ×1 (poz. 53); Furtive Podao Assailant ×1 (poz. 53); Swift Podao Assailant ×1 (poz. 53); Swift Podao Assailant ×1 (poz. 53); Furtive Podao Assailant ×1 (poz. 53) (wsparcie); Furtive Podao Assailant ×1 (poz. 53) (wsparcie); Furtive Podao Assailant ×1 (poz. 53) (wsparcie); Swift Podao Assailant ×1 (poz. 53) (wsparcie); Swift Podao Assailant ×1 (poz. 53) (wsparcie); Swift Podao Assailant ×1 (poz. 53) (wsparcie)
+- **Fala 1:** Skryty Napastnik z Podao ×1 (poz. 53); Skryty Napastnik z Podao ×1 (poz. 53); Skryty Napastnik z Podao ×1 (poz. 53); Zwinny Napastnik z Podao ×1 (poz. 53); Zwinny Napastnik z Podao ×1 (poz. 53); Skryty Napastnik z Podao ×1 (poz. 53) (wsparcie); Skryty Napastnik z Podao ×1 (poz. 53) (wsparcie); Skryty Napastnik z Podao ×1 (poz. 53) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 53) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 53) (wsparcie); Zwinny Napastnik z Podao ×1 (poz. 53) (wsparcie)
 
-#### Furtive Podao Assailant
+#### Skryty Napastnik z Podao
 
 *Wystąpienia: ×6 (poz. 53) · też jako wsparcie.*
 
@@ -2420,7 +2420,7 @@ przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obraże
 - **Skupienie na Celu** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
-#### Swift Podao Assailant
+#### Zwinny Napastnik z Podao
 
 *Wystąpienia: ×5 (poz. 53) · też jako wsparcie.*
 
@@ -2474,9 +2474,9 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 ### Etap 8-28 · Ci, Którzy Nie Osądzają
 
-- **Fala 1:** Stern Soldato of the Thumb ×1 (poz. 54); Stern Soldato of the Thumb ×1 (poz. 54); Stern Soldato of the Thumb ×1 (poz. 54); Rigid Soldato of the Thumb ×1 (poz. 54); Rigid Soldato of the Thumb ×1 (poz. 54); Rigid Soldato of the Thumb ×1 (poz. 54); Stern Soldato of the Thumb ×1 (poz. 54) (wsparcie); Stern Soldato of the Thumb ×1 (poz. 54) (wsparcie); Stern Soldato of the Thumb ×1 (poz. 54) (wsparcie); Rigid Soldato of the Thumb ×1 (poz. 54) (wsparcie); Rigid Soldato of the Thumb ×1 (poz. 54) (wsparcie); Rigid Soldato of the Thumb ×1 (poz. 54) (wsparcie)
+- **Fala 1:** Surowy Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54); Sztywny Soldato Kciuka ×1 (poz. 54); Sztywny Soldato Kciuka ×1 (poz. 54); Sztywny Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Sztywny Soldato Kciuka ×1 (poz. 54) (wsparcie); Sztywny Soldato Kciuka ×1 (poz. 54) (wsparcie); Sztywny Soldato Kciuka ×1 (poz. 54) (wsparcie)
 
-#### Stern Soldato of the Thumb
+#### Surowy Soldato Kciuka
 
 *Wystąpienia: ×6 (poz. 54) · też jako wsparcie.*
 
@@ -2523,7 +2523,7 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następnej turze nakłada 2 [Wstrząs] przy trafieniu Umiejętnością po wygranej w Starciu (2 razy na turę)
 - **Regola Infranta** — jeżeli został pokonany co najmniej 1 sojusznik, zyskuje 1 [Wzrost Mocy Starcia] od następnej tury
 
-#### Rigid Soldato of the Thumb
+#### Sztywny Soldato Kciuka
 
 *Wystąpienia: ×6 (poz. 54) · też jako wsparcie.*
 
@@ -2572,9 +2572,9 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 
 ### Etap 8-29 · Ci, Którzy Nie Osądzają 2
 
-- **Fala 1:** Stern Soldato of the Thumb ×1 (poz. 54); Stern Soldato of the Thumb ×1 (poz. 54); Stern Soldato of the Thumb ×1 (poz. 54); Rigid Soldato of the Thumb ×1 (poz. 54); Rigid Soldato of the Thumb ×1 (poz. 54); Rigid Soldato of the Thumb ×1 (poz. 54); Stern Soldato of the Thumb ×1 (poz. 54) (wsparcie); Stern Soldato of the Thumb ×1 (poz. 54) (wsparcie); Stern Soldato of the Thumb ×1 (poz. 54) (wsparcie); Rigid Soldato of the Thumb ×1 (poz. 54) (wsparcie); Rigid Soldato of the Thumb ×1 (poz. 54) (wsparcie); Rigid Soldato of the Thumb ×1 (poz. 54) (wsparcie)
+- **Fala 1:** Surowy Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54); Sztywny Soldato Kciuka ×1 (poz. 54); Sztywny Soldato Kciuka ×1 (poz. 54); Sztywny Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Sztywny Soldato Kciuka ×1 (poz. 54) (wsparcie); Sztywny Soldato Kciuka ×1 (poz. 54) (wsparcie); Sztywny Soldato Kciuka ×1 (poz. 54) (wsparcie)
 
-#### Stern Soldato of the Thumb
+#### Surowy Soldato Kciuka
 
 *Wystąpienia: ×6 (poz. 54) · też jako wsparcie.*
 
@@ -2621,7 +2621,7 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następnej turze nakłada 2 [Wstrząs] przy trafieniu Umiejętnością po wygranej w Starciu (2 razy na turę)
 - **Regola Infranta** — jeżeli został pokonany co najmniej 1 sojusznik, zyskuje 1 [Wzrost Mocy Starcia] od następnej tury
 
-#### Rigid Soldato of the Thumb
+#### Sztywny Soldato Kciuka
 
 *Wystąpienia: ×6 (poz. 54) · też jako wsparcie.*
 
@@ -2670,7 +2670,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 
 ### Etap 8-30 · Serce
 
-- **Fala 1:** Lei Heng ×1 (poz. 83); Stern Soldato of the Thumb ×2 (poz. 55) (wsparcie)
+- **Fala 1:** Lei Heng ×1 (poz. 83); Surowy Soldato Kciuka ×2 (poz. 55) (wsparcie)
 
 #### Lei Heng
 
@@ -2736,7 +2736,7 @@ Początek Tury: zyskaj 1 [Wzmocnienie Monet Plus], 2 [Wzrost Obrażeń] i 2 [Wra
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Tanglecleaver [快刀亂麻]
+##### Umiejętność: Tnący Splątanie [快刀亂麻]
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2802,7 +2802,7 @@ na Początku walki, jeżeli ta jednostka ma 3+ [Spętanie], powyższy efekt nie 
 - [Gwiazda Tianhui [天退星]] zmienia się w [Shin (心) - Gwiazda Tiantui [天退星]]
 - jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania
 
-#### Stern Soldato of the Thumb
+#### Surowy Soldato Kciuka
 
 *Wystąpienia: ×2 (poz. 55) · też jako wsparcie.*
 
@@ -2853,9 +2853,9 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 ### Etap 8-32 · Wieczna Młodość i Nieśmiertelność
 
-- **Fala 1:** N Corp. E.G.O::Contempt, Awe Jia Huan ×1 (poz. 70); N Corp. E.G.O::Fell Bullet Gubo ×1 (poz. 58); Swift N Corp. E.G.O::Sticking ×1 (poz. 50); Nimble N Corp. E.G.O::Sticking ×1 (poz. 50); Nimble N Corp. E.G.O::Sticking ×1 (poz. 50)
+- **Fala 1:** E.G.O N Corp.::Pogarda, Bojaźń Jia Huan ×1 (poz. 70); E.G.O N Corp.::Złowieszcza Kula Gubo ×1 (poz. 58); Szybki E.G.O N Corp.::Lepkość ×1 (poz. 50); Zwinny E.G.O N Corp.::Lepkość ×1 (poz. 50); Zwinny E.G.O N Corp.::Lepkość ×1 (poz. 50)
 
-#### N Corp. E.G.O::Contempt, Awe Jia Huan
+#### E.G.O N Corp.::Pogarda, Bojaźń Jia Huan
 
 *Wystąpienia: ×1 (poz. 70).*
 
@@ -2938,7 +2938,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 - **Korozja E.G.O - N Corp.** — po dołączeniu do tej walki zyskuje 1 [Korozja E.G.O - Korporacja N] z każdym upływającym końcem tury
 - na koniec tury, jeżeli HP jest niższe niż 50% Maks. HP albo SP wynosi -20 lub mniej, zyskuje dodatkowe 1 [Korozja E.G.O - Korporacja N]
 
-#### N Corp. E.G.O::Fell Bullet Gubo
+#### E.G.O N Corp.::Złowieszcza Kula Gubo
 
 *Wystąpienia: ×1 (poz. 58).*
 
@@ -3009,7 +3009,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 - **Korozja E.G.O - N Corp.** — po dołączeniu do tej walki zyskuje 1 [Korozja E.G.O - Korporacja N] z każdym upływającym końcem tury
 - na koniec tury, jeżeli HP jest niższe niż 50% Maks. HP albo SP wynosi -20 lub mniej, zyskuje dodatkowe 1 [Korozja E.G.O - Korporacja N]
 
-#### Swift N Corp. E.G.O::Sticking
+#### Szybki E.G.O N Corp.::Lepkość
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -3070,7 +3070,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 - **Korozja E.G.O - N Corp.** — po dołączeniu do tej walki zyskuje 1 [Korozja E.G.O - Korporacja N] z każdym upływającym końcem tury
 - na koniec tury, jeżeli HP jest niższe niż 50% Maks. HP albo SP wynosi -20 lub mniej, zyskuje dodatkowe 1 [Korozja E.G.O - Korporacja N]
 
-#### Nimble N Corp. E.G.O::Sticking
+#### Zwinny E.G.O N Corp.::Lepkość
 
 *Wystąpienia: ×2 (poz. 50).*
 
@@ -3133,7 +3133,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 ### Etap 8-33 · Radość, Gniew, Smutek i Uciecha
 
-- **Fala 1:** Jia Mu ×1 (poz. 55); Muddled Heishou of the Corpse Palanquin [混覺轀輬黑獸] ×1 (poz. 55) (wsparcie); Baoyu, the Precious Jade ×1 (poz. 55) (wsparcie); Heavenly Elder ×1 (poz. 55) (wsparcie); Earthly Elder ×1 (poz. 55) (wsparcie); Brain Elder ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Jia Mu ×1 (poz. 55); Zmącony Heishou Lektyki Zwłok [混覺轀輬黑獸] ×1 (poz. 55) (wsparcie); Baoyu, Drogocenny Nefryt ×1 (poz. 55) (wsparcie); Starszy Niebios ×1 (poz. 55) (wsparcie); Starszy Ziemi ×1 (poz. 55) (wsparcie); Starszy Pioruna ×1 (poz. 55) (wsparcie)
 
 #### Jia Mu
 
@@ -3167,37 +3167,37 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 *Opis:* Część
 
-##### Umiejętność: Completed Heixian Bolus - Wei [未]
+##### Umiejętność: Ukończona Pigułka Heixian - Wei [未]
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Completed Heixian Bolus - Yin [寅]
+##### Umiejętność: Ukończona Pigułka Heixian - Yin [寅]
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          6 |         +7 |      1 |    1 |
 
-##### Umiejętność: Completed Heixian Bolus - Si [巳]
+##### Umiejętność: Ukończona Pigułka Heixian - Si [巳]
 
 | Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          5 |         +4 |      2 |    2 |
 
-##### Umiejętność: Completed Heixian Bolus - You [酉]
+##### Umiejętność: Ukończona Pigułka Heixian - You [酉]
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Completed Heixian Bolus - Hun [混]
+##### Umiejętność: Ukończona Pigułka Heixian - Hun [混]
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Obuch |          2 |         +4 |      3 |    4 |
 
-##### Umiejętność: Completed Heixian Bolus - You [酉] - Defense
+##### Umiejętność: Ukończona Pigułka Heixian - You [酉] - Obrona
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -3212,7 +3212,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 przy dochodzeniu do siebie z Paniki zyskuje 2 [Wzrost Mocy Ataku] i 2 [Wzrost Mocy Obrony] w następnej turze; jeżeli Hong Lu ma [Puste Uposłuszeństwo], przywraca 15 SP
 
-#### Muddled Heishou of the Corpse Palanquin [混覺轀輬黑獸]
+#### Zmącony Heishou Lektyki Zwłok [混覺轀輬黑獸]
 
 *Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
 
@@ -3246,7 +3246,7 @@ Zadawane obrażenia +30%. Jeśli PŻ Lektyki spadną do 0, zamiast tego zadawane
 
 *Opis:* Część
 
-##### Palanquin
+##### Lektyka
 
 | Parametr          | Wartość                                                                                                                                                                              |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -3316,7 +3316,7 @@ Zadawane obrażenia +30%. Jeśli PŻ Lektyki spadną do 0, zamiast tego zadawane
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          4 |        +10 |      1 |    1 |
 
-##### Umiejętność: O Xianren...!
+##### Umiejętność: O, Xianrenie…!
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -3356,7 +3356,7 @@ przy dochodzeniu do siebie z Paniki:
 - **-** — HP nie spada poniżej 50%
 - **-** — HP nie spada poniżej 20%
 
-#### Baoyu, the Precious Jade
+#### Baoyu, Drogocenny Nefryt
 
 *Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
 
@@ -3369,7 +3369,7 @@ przy dochodzeniu do siebie z Paniki:
 
 **Części (anatomia):**
 
-##### Jade
+##### Nefryt
 
 | Parametr   | Wartość                                                                              |
 | ---------- | ------------------------------------------------------------------------------------ |
@@ -3409,7 +3409,7 @@ przy dochodzeniu do siebie z Paniki:
 - postać uwięziona w tej jednostce przywraca SP do 45. przy powrocie zyskuje 2 [Wzrost Mocy Ataku]
 - zyskuje po 3 zasobów E.G.O każdej Afinności
 
-#### Heavenly Elder
+#### Starszy Niebios
 
 *Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
 
@@ -3454,7 +3454,7 @@ przy dochodzeniu do siebie z Paniki:
 przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Nieśmiertelność]
 - **Wiedza o Nieśmiertelności** — jeżeli przy otrzymaniu trafienia HP tej jednostki spadnie do 1, przywraca 10 SP Grzesznikowi, który ją zaatakował; następnie zyskuje 3 losowe zasoby E.G.O najsłabiej posiadanych Afinności Grzechu (uruchamia się 1 raz, dopóki ta jednostka żyje)
 
-#### Earthly Elder
+#### Starszy Ziemi
 
 *Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
 
@@ -3505,7 +3505,7 @@ przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Ni
 przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Nieśmiertelność]
 - **Wiedza o Nieśmiertelności** — jeżeli przy otrzymaniu trafienia HP tej jednostki spadnie do 1, przywraca 10 SP Grzesznikowi, który ją zaatakował; następnie zyskuje 3 losowe zasoby E.G.O najsłabiej posiadanych Afinności Grzechu (uruchamia się 1 raz, dopóki ta jednostka żyje)
 
-#### Brain Elder
+#### Starszy Pioruna
 
 *Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
 
@@ -3558,7 +3558,7 @@ przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Ni
 
 ## Pula Canto VIII · część 3 (`a1c8p3`) — jednostki bez przypisanego etapu
 
-#### Swift N Corp. E.G.O::Sticking
+#### Szybki E.G.O N Corp.::Lepkość
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3608,7 +3608,7 @@ przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Ni
 na etapie początku walki, jeżeli sojusznik z [Oddech] zada wrogowi trafienie krytyczne Umiejętnością, na następnym Początku tury nakłada losowemu sojusznikowi 5 Siły [Oddech] i 2 Licznika [Oddech]. (uruchamia się 1 raz na turę)
 - **Smakowite Mięso** — przy 50% HP lub mniej: przy trafieniu wrogów z [Krwawienie], przywraca 1% całkowitego HP za każdy [Krwawienie] celu (maks. 10%; 1 raz na walkę)
 
-#### Nimble N Corp. E.G.O::Sticking
+#### Zwinny E.G.O N Corp.::Lepkość
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -3828,7 +3828,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ### Spotkanie 7
 
-- **Fala 1:** Peccatulum Lenistwa ×1 (poz. 48); Peccatulum Pigritiae? ×1 (poz. 48); Peccatulum Przygnębienia ×1 (poz. 48); Peccatulum Morositatis? ×1 (poz. 48)
+- **Fala 1:** Peccatulum Lenistwa ×1 (poz. 48); Peccatula Lenistwa? ×1 (poz. 48); Peccatulum Przygnębienia ×1 (poz. 48); Peccatula Przygnębienia? ×1 (poz. 48)
 
 #### Peccatulum Lenistwa
 
@@ -3869,7 +3869,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +1 |      1 |    1 |
 
-#### Peccatulum Pigritiae?
+#### Peccatula Lenistwa?
 
 *Wystąpienia: ×1 (poz. 48).*
 
@@ -3957,7 +3957,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-#### Peccatulum Morositatis?
+#### Peccatula Przygnębienia?
 
 *Wystąpienia: ×1 (poz. 48).*
 
@@ -4010,7 +4010,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ### Spotkanie 8
 
-- **Fala 1:** Peccatulum Gniewu ×1 (poz. 48); Peccatulum Irae? ×1 (poz. 48); Peccatulum Przygnębienia ×1 (poz. 48); Peccatulum Morositatis? ×1 (poz. 48)
+- **Fala 1:** Peccatulum Gniewu ×1 (poz. 48); Peccatula Gniewu? ×1 (poz. 48); Peccatulum Przygnębienia ×1 (poz. 48); Peccatula Przygnębienia? ×1 (poz. 48)
 
 #### Peccatulum Gniewu
 
@@ -4051,7 +4051,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
 
-#### Peccatulum Irae?
+#### Peccatula Gniewu?
 
 *Wystąpienia: ×1 (poz. 48).*
 
@@ -4141,7 +4141,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-#### Peccatulum Morositatis?
+#### Peccatula Przygnębienia?
 
 *Wystąpienia: ×1 (poz. 48).*
 
@@ -4194,7 +4194,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ### Spotkanie 12
 
-- **Fala 1:** Peccatulum Obżarstwa ×1 (poz. 48); Peccatulum Gulae? ×1 (poz. 48); Peccatulum Pychy ×1 (poz. 48); Peccatulum Superbiae? ×1 (poz. 48)
+- **Fala 1:** Peccatulum Obżarstwa ×1 (poz. 48); Peccatula Obżarstwa? ×1 (poz. 48); Peccatulum Pychy ×1 (poz. 48); Peccatula Pychy? ×1 (poz. 48)
 
 #### Peccatulum Obżarstwa
 
@@ -4235,7 +4235,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          2 |         +1 |      3 |    1 |
 
-#### Peccatulum Gulae?
+#### Peccatula Obżarstwa?
 
 *Wystąpienia: ×1 (poz. 48).*
 
@@ -4323,7 +4323,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
 
-#### Peccatulum Superbiae?
+#### Peccatula Pychy?
 
 *Wystąpienia: ×1 (poz. 48).*
 
@@ -4376,7 +4376,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ### Spotkanie 16
 
-- **Fala 1:** Peccatulum Obżarstwa ×1 (poz. 50); Peccatulum Gulae? ×1 (poz. 50); Peccatulum Pychy ×1 (poz. 50); Peccatulum Superbiae? ×1 (poz. 50)
+- **Fala 1:** Peccatulum Obżarstwa ×1 (poz. 50); Peccatula Obżarstwa? ×1 (poz. 50); Peccatulum Pychy ×1 (poz. 50); Peccatula Pychy? ×1 (poz. 50)
 
 #### Peccatulum Obżarstwa
 
@@ -4417,7 +4417,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          2 |         +1 |      3 |    1 |
 
-#### Peccatulum Gulae?
+#### Peccatula Obżarstwa?
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -4505,7 +4505,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
 
-#### Peccatulum Superbiae?
+#### Peccatula Pychy?
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -4558,9 +4558,9 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ### Spotkanie 19
 
-- **Fala 1:** Peccatulum Morositatis?? ×1 (poz. 50); Peccatulum Morositatis? ×1 (poz. 50); Peccatulum Przygnębienia ×1 (poz. 50); Peccatulum Przygnębienia ×1 (poz. 50)
+- **Fala 1:** Peccatula Przygnębienia?? ×1 (poz. 50); Peccatula Przygnębienia? ×1 (poz. 50); Peccatulum Przygnębienia ×1 (poz. 50); Peccatulum Przygnębienia ×1 (poz. 50)
 
-#### Peccatulum Morositatis??
+#### Peccatula Przygnębienia??
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -4612,7 +4612,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: unik |          3 |        +12 |      1 |    1 |
 
-#### Peccatulum Morositatis?
+#### Peccatula Przygnębienia?
 
 *Wystąpienia: ×1 (poz. 50).*
 
@@ -4704,9 +4704,9 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ### Spotkanie 21
 
-- **Fala 1:** Peccatulum Pigritiae?? ×1 (poz. 51); Peccatulum Pigritiae?? ×1 (poz. 51)
+- **Fala 1:** Peccatula Lenistwa?? ×1 (poz. 51); Peccatula Lenistwa?? ×1 (poz. 51)
 
-#### Peccatulum Pigritiae??
+#### Peccatula Lenistwa??
 
 *Wystąpienia: ×2 (poz. 51).*
 
@@ -4760,9 +4760,9 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ### Spotkanie 23
 
-- **Fala 1:** Peccatulum Pigritiae? ×1 (poz. 52); Peccatulum Pigritiae? ×1 (poz. 52); Peccatulum Lenistwa ×1 (poz. 52); Peccatulum Lenistwa ×1 (poz. 52); Peccatulum Lenistwa ×1 (poz. 52)
+- **Fala 1:** Peccatula Lenistwa? ×1 (poz. 52); Peccatula Lenistwa? ×1 (poz. 52); Peccatulum Lenistwa ×1 (poz. 52); Peccatulum Lenistwa ×1 (poz. 52); Peccatulum Lenistwa ×1 (poz. 52)
 
-#### Peccatulum Pigritiae?
+#### Peccatula Lenistwa?
 
 *Wystąpienia: ×2 (poz. 52).*
 
@@ -4852,10 +4852,10 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ### Spotkanie 27
 
-- **Fala 1:** Heishou Pack - Mao: Featherstriker ×2 (poz. 60); Heishou Pack - Mao: Umbrastriker ×2 (poz. 60)
-- **Fala 2:** Jia Qiu ×1 (poz. 90); Zilu ×1 (poz. 75); Jia Qiu ×1 (poz. 90) (wsparcie); Heishou Pack - Mao: Featherstriker ×1 (poz. 60) (wsparcie); Heishou Pack - Mao: Umbrastriker ×1 (poz. 60) (wsparcie); Zilu ×1 (poz. 75) (wsparcie)
+- **Fala 1:** Wataha Heishou - Mao: Lekki Cios ×2 (poz. 60); Wataha Heishou - Mao: Mroczny Cios ×2 (poz. 60)
+- **Fala 2:** Jia Qiu ×1 (poz. 90); Zilu ×1 (poz. 75); Jia Qiu ×1 (poz. 90) (wsparcie); Wataha Heishou - Mao: Lekki Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Mao: Mroczny Cios ×1 (poz. 60) (wsparcie); Zilu ×1 (poz. 75) (wsparcie)
 
-#### Heishou Pack - Mao: Featherstriker
+#### Wataha Heishou - Mao: Lekki Cios
 
 *Wystąpienia: ×3 (poz. 60) · też jako wsparcie.*
 
@@ -4916,7 +4916,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 - **Próba Jia Qiu** — Początek 1. tury: zyskuje [Skryta Krwiożerczość]
 kończy walkę, gdy Hong Lu ginie
 
-#### Heishou Pack - Mao: Umbrastriker
+#### Wataha Heishou - Mao: Mroczny Cios
 
 *Wystąpienia: ×3 (poz. 60) · też jako wsparcie.*
 
@@ -5205,7 +5205,7 @@ na Początku tury przy 60% HP lub mniej zyskuje 500 Tarczy
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Obuch |          7 |        +13 |      1 |    3 |
 
-##### Umiejętność: Heishou - Mao Linkstrike - Bladestorm
+##### Umiejętność: Heishou - Połączony Cios Mao - Burza Ostrzy
 
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
@@ -5340,9 +5340,9 @@ na Początku tury zyskuje do 500 Tarczy
 
 ### Spotkanie 35
 
-- **Fala 1:** Shi Hua... something? ×1 (poz. 52); Swift Shi Family Mercenary ×2 (poz. 52); Veteran Shi Family Mercenary ×2 (poz. 52); Heavy Shi Family Mercenary ×1 (poz. 52)
+- **Fala 1:** Shi Hua… coś tam? ×1 (poz. 52); Zwinny Najemnik Rodu Shi ×2 (poz. 52); Doświadczony Najemnik Rodu Shi ×2 (poz. 52); Ciężki Najemnik Rodu Shi ×1 (poz. 52)
 
-#### Shi Hua... something?
+#### Shi Hua… coś tam?
 
 *Wystąpienia: ×1 (poz. 52).*
 
@@ -5403,7 +5403,7 @@ na Początku tury zyskuje do 500 Tarczy
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Swift Shi Family Mercenary
+#### Zwinny Najemnik Rodu Shi
 
 *Wystąpienia: ×2 (poz. 52).*
 
@@ -5462,7 +5462,7 @@ na Początku tury zyskuje do 500 Tarczy
 - **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
 - **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 
-#### Veteran Shi Family Mercenary
+#### Doświadczony Najemnik Rodu Shi
 
 *Wystąpienia: ×2 (poz. 52).*
 
@@ -5521,7 +5521,7 @@ na Początku tury zyskuje do 500 Tarczy
 - **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
 - **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 
-#### Heavy Shi Family Mercenary
+#### Ciężki Najemnik Rodu Shi
 
 *Wystąpienia: ×1 (poz. 52).*
 
@@ -5582,7 +5582,7 @@ na Początku tury zyskuje do 500 Tarczy
 
 ### Spotkanie 36
 
-- **Fala 1:** Wang Qingshan ×1 (poz. 53); Wicked Deathrite Monk ×2 (poz. 53); Evil-possessed Deathrite Monk ×2 (poz. 53); Wicked Deathrite Monk ×1 (poz. 53) (wsparcie); Wicked Deathrite Monk ×1 (poz. 53) (wsparcie); Evil-possessed Deathrite Monk ×1 (poz. 53) (wsparcie); Wicked Deathrite Monk ×1 (poz. 53) (wsparcie); Wicked Deathrite Monk ×1 (poz. 53) (wsparcie)
+- **Fala 1:** Wang Qingshan ×1 (poz. 53); Niegodziwy Mnich Obrzędu Śmierci ×2 (poz. 53); Opętany Mnich Obrzędu Śmierci ×2 (poz. 53); Niegodziwy Mnich Obrzędu Śmierci ×1 (poz. 53) (wsparcie); Niegodziwy Mnich Obrzędu Śmierci ×1 (poz. 53) (wsparcie); Opętany Mnich Obrzędu Śmierci ×1 (poz. 53) (wsparcie); Niegodziwy Mnich Obrzędu Śmierci ×1 (poz. 53) (wsparcie); Niegodziwy Mnich Obrzędu Śmierci ×1 (poz. 53) (wsparcie)
 
 #### Wang Qingshan
 
@@ -5652,7 +5652,7 @@ jeżeli nie ma już wrogów do zastąpienia albo jest ich za mało (tzn. jeżeli
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Wicked Deathrite Monk
+#### Niegodziwy Mnich Obrzędu Śmierci
 
 *Wystąpienia: ×6 (poz. 53) · też jako wsparcie.*
 
@@ -5719,7 +5719,7 @@ wobec celów z [Złowieszczy Talizman] zadaje +(0 - SP jednostki)% obrażeń (ma
 - jeżeli wszyscy wrogowie już mają [Złowieszczy Talizman], zamiast tego zmniejsza [Złowieszczy Talizman] wszystkich wrogów o 1
 - **Nikczemna Energia** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa 1–2 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
 
-#### Evil-possessed Deathrite Monk
+#### Opętany Mnich Obrzędu Śmierci
 
 *Wystąpienia: ×3 (poz. 53) · też jako wsparcie.*
 
@@ -5793,7 +5793,7 @@ wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (m
 
 ### Spotkanie 37
 
-- **Fala 1:** Shi Sijing ×1 (poz. 55); Swift Shi Family Mercenary ×2 (poz. 53); Veteran Shi Family Mercenary ×2 (poz. 53); Swift Shi Family Mercenary ×1 (poz. 53) (wsparcie); Veteran Shi Family Mercenary ×1 (poz. 53) (wsparcie); Swift Shi Family Mercenary ×1 (poz. 53) (wsparcie); Veteran Shi Family Mercenary ×1 (poz. 53) (wsparcie)
+- **Fala 1:** Shi Sijing ×1 (poz. 55); Zwinny Najemnik Rodu Shi ×2 (poz. 53); Doświadczony Najemnik Rodu Shi ×2 (poz. 53); Zwinny Najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Doświadczony Najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Zwinny Najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Doświadczony Najemnik Rodu Shi ×1 (poz. 53) (wsparcie)
 
 #### Shi Sijing
 
@@ -5856,7 +5856,7 @@ wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (m
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Koniec Walki** — gdy Shi Sijing traci w tej walce całe HP, walka się kończy
 
-#### Swift Shi Family Mercenary
+#### Zwinny Najemnik Rodu Shi
 
 *Wystąpienia: ×4 (poz. 53) · też jako wsparcie.*
 
@@ -5915,7 +5915,7 @@ wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (m
 - **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
 - **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 
-#### Veteran Shi Family Mercenary
+#### Doświadczony Najemnik Rodu Shi
 
 *Wystąpienia: ×4 (poz. 53) · też jako wsparcie.*
 
@@ -5976,7 +5976,7 @@ wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (m
 
 ### Spotkanie 38
 
-- **Fala 1:** Xue Pan ×1 (poz. 58); Talisman Jar Monster ×1 (poz. 55); Nailed Jar Monster ×1 (poz. 55); Entangled Jar Monster ×1 (poz. 55); Monster from the Gorged and Devoured Jar of Loneliness ×1 (poz. 55); Talisman Jar Monster ×1 (poz. 55) (wsparcie); Nailed Jar Monster ×1 (poz. 55) (wsparcie); Entangled Jar Monster ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Xue Pan ×1 (poz. 58); Potwór z Dzbana z Talizmanem ×1 (poz. 55); Przybity Potwór z Dzbana ×1 (poz. 55); Spętany Potwór z Dzbana ×1 (poz. 55); Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem ×1 (poz. 55); Potwór z Dzbana z Talizmanem ×1 (poz. 55) (wsparcie); Przybity Potwór z Dzbana ×1 (poz. 55) (wsparcie); Spętany Potwór z Dzbana ×1 (poz. 55) (wsparcie)
 
 #### Xue Pan
 
@@ -6040,7 +6040,7 @@ wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (m
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Talisman Jar Monster
+#### Potwór z Dzbana z Talizmanem
 
 *Wystąpienia: ×2 (poz. 55) · też jako wsparcie.*
 
@@ -6091,7 +6091,7 @@ wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (m
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: kontra |          3 |         +4 |      1 |    1 |
 
-#### Nailed Jar Monster
+#### Przybity Potwór z Dzbana
 
 *Wystąpienia: ×2 (poz. 55) · też jako wsparcie.*
 
@@ -6142,7 +6142,7 @@ wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (m
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: kontra |          3 |         +4 |      1 |    1 |
 
-#### Entangled Jar Monster
+#### Spętany Potwór z Dzbana
 
 *Wystąpienia: ×2 (poz. 55) · też jako wsparcie.*
 
@@ -6193,7 +6193,7 @@ wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (m
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: kontra |          3 |         +4 |      1 |    1 |
 
-#### Monster from the Gorged and Devoured Jar of Loneliness
+#### Potwór z Dzbana Samotności, w Którym Pożerano się Nawzajem
 
 *Wystąpienia: ×1 (poz. 55).*
 
@@ -6246,7 +6246,7 @@ wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (m
 
 ### Spotkanie 39
 
-- **Fala 1:** Shi Yihua ×1 (poz. 60); Swift Shi Family Mercenary ×1 (poz. 55); Veteran Shi Family Mercenary ×1 (poz. 55); Wicked Deathrite Monk ×1 (poz. 55); Evil-possessed Deathrite Monk ×1 (poz. 55)
+- **Fala 1:** Shi Yihua ×1 (poz. 60); Zwinny Najemnik Rodu Shi ×1 (poz. 55); Doświadczony Najemnik Rodu Shi ×1 (poz. 55); Niegodziwy Mnich Obrzędu Śmierci ×1 (poz. 55); Opętany Mnich Obrzędu Śmierci ×1 (poz. 55)
 
 #### Shi Yihua
 
@@ -6326,7 +6326,7 @@ jeżeli cel ma [Pióro z Gałką Oczową], dodatkowo przywraca HP równe (liczba
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Swift Shi Family Mercenary
+#### Zwinny Najemnik Rodu Shi
 
 *Wystąpienia: ×1 (poz. 55).*
 
@@ -6385,7 +6385,7 @@ jeżeli cel ma [Pióro z Gałką Oczową], dodatkowo przywraca HP równe (liczba
 - **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
 - **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 
-#### Veteran Shi Family Mercenary
+#### Doświadczony Najemnik Rodu Shi
 
 *Wystąpienia: ×1 (poz. 55).*
 
@@ -6444,7 +6444,7 @@ jeżeli cel ma [Pióro z Gałką Oczową], dodatkowo przywraca HP równe (liczba
 - **Rywalizujący Kandydat** — zadaje +10% obrażeń Hong Lu
 - **Aktywacja Obwodów Ładowania** — zadaje +5% obrażeń za każde 6 [Rozdarcie] celu (maks. 10%)
 
-#### Wicked Deathrite Monk
+#### Niegodziwy Mnich Obrzędu Śmierci
 
 *Wystąpienia: ×1 (poz. 55).*
 
@@ -6511,7 +6511,7 @@ wobec celów z [Złowieszczy Talizman] zadaje +(0 - SP jednostki)% obrażeń (ma
 - jeżeli wszyscy wrogowie już mają [Złowieszczy Talizman], zamiast tego zmniejsza [Złowieszczy Talizman] wszystkich wrogów o 1
 - **Nikczemna Energia** — gdy nakłada [Złowieszczy Talizman] wrogowi, jeżeli cel już posiada [Złowieszczy Talizman], zużywa 1–2 [Złowieszczy Talizman] celu i nakłada tyle samo [Spadek Poziomu Obrony] temu celowi w tej turze i następnej
 
-#### Evil-possessed Deathrite Monk
+#### Opętany Mnich Obrzędu Śmierci
 
 *Wystąpienia: ×1 (poz. 55).*
 

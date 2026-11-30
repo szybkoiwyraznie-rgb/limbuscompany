@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=40000901].desc": {
-      "pl": "Początek etapu: zyskuje [YellowHarpoon]\n\nPoczątek tury: jeżeli ta jednostka ma 0+ SP, a Ojciec Środkowego ma 2 [ReinforcedTattooSpider], zyskuje [YellowHarpoonSin]\n\nPrzy SP niższym niż 0 traci [YellowHarpoonSin]",
+      "pl": "Początek etapu: zyskuje [YellowHarpoon]\n\nPoczątek tury: jeżeli ta jednostka ma 0+ SP, a Piastun ze Środkowego Palca ma 2 [ReinforcedTattooSpider], zyskuje [YellowHarpoonSin]\n\nPrzy SP niższym niż 0 traci [YellowHarpoonSin]",
       "kr_sha256": "b09cb5a60ff04262f468de9651157d1df4892884b3f6c8b89bb4bc8514cd42c2",
       "en_sha256": "eea2966c0bc25522e23bffa9767d5841c59a97f622ac324c3e921ca00339bbb6",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=40001002].desc": {
-      "pl": "Gdy Ojciec Środkowego ma Lævateinn, ta jednostka zyskuje [MosesSin] i każdej tury używa „Inhale Deep the Red Breath”\n\nJeżeli ta jednostka ma [MosesRedBreathCharge], nie przechodzi w Panikę\n\n<color=#ff6000><mark color=#ff000040><b><u>Koniec tury: przy 3 [MosesRedBreathCharge] używa potężnej Umiejętności</u></b></mark></color>",
+      "pl": "Gdy Piastun ze Środkowego Palca ma Lævateinn, ta jednostka zyskuje [MosesSin] i każdej tury używa „Inhale Deep the Red Breath”\n\nJeżeli ta jednostka ma [MosesRedBreathCharge], nie przechodzi w Panikę\n\n<color=#ff6000><mark color=#ff000040><b><u>Koniec tury: przy 3 [MosesRedBreathCharge] używa potężnej Umiejętności</u></b></mark></color>",
       "kr_sha256": "8eeac9378896bda46bd7a03cf3d76fa79e64f9459ee91394e0bf9b0dcf17c96d",
       "en_sha256": "bae515662506d580bdeada57cc06ee799469067eb39fb5d9e1adaeb6e5f44e52",
       "origin": "ai"
@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[id=40001205].desc": {
-      "pl": "Gdy „Ojciec Kciuka - Valencina” ma [ObsessionAndGreed], ta jednostka zyskuje [VergiliusSin] w następnej turze",
+      "pl": "Gdy „Piastun z Kciuka - Valencina” ma [ObsessionAndGreed], ta jednostka zyskuje [VergiliusSin] w następnej turze",
       "kr_sha256": "dc031bdb289a0d8e24f4ed2836402b85022efe46ba5210119334a3be42d8240c",
       "en_sha256": "f07b76828c993c69f2e7e2458a3904535ea0180320091f235d83af2e4ea2d690",
       "origin": "ai"
@@ -565,7 +565,7 @@
       "origin": "ai"
     },
     "dataList[id=40001501].flavor": {
-      "pl": "„Muszę wyglądać, jakbym już uratował Arayę i wyniósł ją z Domu Pajęczyn.”\n\n„Ustawiam scenę: rąbam Ojców, którzy tropią Arayę — jakbym próbował ich powstrzymać.”",
+      "pl": "„Muszę wyglądać, jakbym już uratował Arayę i wyniósł ją z Domu Pająków.”\n\n„Ustawiam scenę: rąbam Ojców, którzy tropią Arayę — jakbym próbował ich powstrzymać.”",
       "kr_sha256": "c5d4032985d825f19049dcd014a5bea502efd8badfec75f929287f3707f919ab",
       "en_sha256": "e3deb8761e6587272426362ca2fe90705e07afa326e44551ad976fab207bc2eb",
       "origin": "ai"

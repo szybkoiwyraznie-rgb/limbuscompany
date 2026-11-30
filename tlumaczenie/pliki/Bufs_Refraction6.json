@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=ObservationTheRingsRail].desc": {
-      "pl": "- Bazowy Poziom Ataku -20\n- Bazowy Poziom Obrony -20\n- Jeśli Uczeń Pierścienia może walczyć, na początek tury zyskuje 7 Ochrony",
+      "pl": "- Bazowy Poziom Ataku -20\n- Bazowy Poziom Obrony -20\n- Jeśli Uczeń z Serdecznego Palca może walczyć, na początek tury zyskuje 7 Ochrony",
       "kr_sha256": "b77b31b89f95efb3580a837207e04726e4afb0fd0c4ebd152940a7c48c055595",
       "en_sha256": "4c649988395f2cebaa2ef5ebc244b67e890c08e1f34257b283aa7cf2f0312a08",
       "origin": "ai"

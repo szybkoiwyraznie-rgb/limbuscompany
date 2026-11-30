@@ -20,7 +20,12 @@ Tryby:
 * ``mapa`` — uzupełnia wpisy AI, które zostały po angielsku (PL = EN), jawną tabelą
   ``--mapa`` (TSV: KR, EN, PL, źródło; ``\n`` = łamanie wiersza) dla identycznej pary
   KR + EN, np. ``paczki_ai/B01_nazwy_pasywek.tsv`` (E-091). Wiersze z PL = EN to
-  świadome decyzje 1:1 i niczego nie zmieniają.
+  świadome decyzje 1:1 i niczego nie zmieniają;
+* ``podmiany`` — podmienia w tekstach AI stare formy nazw na formy Tłumacza jawną
+  tabelą ``--podmiany`` (TSV: zakres KR, wzorzec regex, zamiana, uwaga): reguła działa
+  tylko na wpisach, których KR zawiera ``zakres KR`` (``*`` = bez ograniczenia, ``=KR`` = KR
+  dokładnie równy), np.
+  ``paczki_ai/K06_nazwy_tlumacza_w_tekstach.tsv`` (E-092).
 
 Wpisy zwrotek ``--chronione`` (domyślnie te same co ``--nazwy``) nie są nigdy
 zmieniane — to teksty Tłumacza. Wpisy Tłumacza (bez ``origin``) nie są czytane.
@@ -32,6 +37,8 @@ Użycie::
         --out zwrotki/ai/K05_terminy_tlumacza
     python tools/korekta_ai.py mapa --id B01 --mapa paczki_ai/B01_nazwy_pasywek.tsv \\
         --nazwy zwrotki/ai/K03_nomenklatura_tlumacza --out zwrotki/ai/B01_nazwy_pasywek
+    python tools/korekta_ai.py podmiany --id K06 --podmiany paczki_ai/K06_nazwy_tlumacza_w_tekstach.tsv \\
+        --nazwy zwrotki/ai/K03_nomenklatura_tlumacza --out zwrotki/ai/K06_nazwy_tlumacza_w_tekstach
 """
 from __future__ import annotations
 
@@ -313,6 +320,36 @@ def load_map(path: Path) -> dict[tuple[str, str], str]:
     return out
 
 
+def load_substitutions(path: Path) -> list[tuple[str, re.Pattern, str, str]]:
+    """TSV zakres KR / wzorzec / zamiana / uwaga → lista reguł w kolejności pliku."""
+    rules = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not line or line.startswith("#"):
+            continue
+        cols = line.split("\t")
+        if len(cols) < 3:
+            raise ValueError(f"{path}: za mało kolumn: {line[:60]!r}")
+        scope, pattern, repl = cols[0], cols[1], cols[2]
+        if not scope or not pattern:
+            raise ValueError(f"{path}: pusty zakres lub wzorzec: {line[:60]!r}")
+        rules.append((scope, re.compile(pattern), repl, cols[3] if len(cols) > 3 else ""))
+    return rules
+
+
+def apply_substitutions(pl: str, kr: str, rules, counts: collections.Counter) -> str:
+    new = pl
+    for scope, pattern, repl, _ in rules:
+        if scope.startswith("="):
+            if scope[1:] != kr.strip():
+                continue
+        elif scope != "*" and scope not in kr:
+            continue
+        new, n = pattern.subn(repl, new)
+        if n:
+            counts["podmiany"] += n
+    return new
+
+
 def parse_return_addresses(paths: list[Path]) -> set[tuple[str, str]]:
     out: set[tuple[str, str]] = set()
     for root in paths:
@@ -338,7 +375,8 @@ def load_sources(snapshot: Snapshot, logical: str) -> tuple[dict, dict]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("tryb", choices=("artefakty", "terminy", "mapa"))
+    parser.add_argument("tryb", choices=("artefakty", "terminy", "mapa", "podmiany"))
+    parser.add_argument("--podmiany", type=Path, default=None, help="TSV reguł dla trybu podmiany")
     parser.add_argument("--mapa", type=Path, default=None, help="TSV KR/EN/PL dla trybu mapa")
     parser.add_argument("--id", required=True)
     parser.add_argument("--out", type=Path, required=True)
@@ -354,6 +392,9 @@ def main(argv: list[str] | None = None) -> int:
     if args.tryb == "mapa" and not args.mapa:
         parser.error("tryb mapa wymaga --mapa")
     mapping = load_map(args.mapa) if args.tryb == "mapa" else {}
+    if args.tryb == "podmiany" and not args.podmiany:
+        parser.error("tryb podmiany wymaga --podmiany")
+    subst = load_substitutions(args.podmiany) if args.tryb == "podmiany" else []
     protected = parse_return_addresses(args.chronione if args.chronione is not None else args.nazwy)
     if args.work.exists():
         shutil.rmtree(args.work)
@@ -384,7 +425,9 @@ def main(argv: list[str] | None = None) -> int:
                 if kr_map is None:
                     kr_map, en_map = load_sources(snapshot, logical)
                 kr, en, pl = kr_map.get(addr, ""), en_map.get(addr, ""), entry["pl"]
-                if args.tryb == "mapa":
+                if args.tryb == "podmiany":
+                    new = apply_substitutions(pl, kr, subst, counts)
+                elif args.tryb == "mapa":
                     new = pl
                     if pl.strip() == en.strip() and (kr.strip(), en.strip()) in mapping:
                         new = mapping[(kr.strip(), en.strip())]
@@ -429,7 +472,13 @@ def main(argv: list[str] | None = None) -> int:
                                           ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     if not changed:
         return 1
-    if args.tryb == "mapa":
+    if args.tryb == "podmiany":
+        title = args.tytul or f"formy Tłumacza w tekstach AI według {args.podmiany.name}"
+        opis = ("Korekta: w tekstach AI stare formy nazw zastąpione formami Tłumacza (`stan_pracy.zip`) według jawnej"
+                f" tabeli `{args.podmiany.name}` (zakres KR → wzorzec → zamiana). Wpisy pozostają `origin: ai` —"
+                " zwrotka Tłumacza je zastąpi. Wygenerowano `tools/korekta_ai.py podmiany`;"
+                " import wyłącznie przez `tools/import_zwrotki.py --ai`.")
+    elif args.tryb == "mapa":
         title = args.tytul or f"uzupełnienie wpisów AI po angielsku według {args.mapa.name}"
         opis = ("Uzupełnienie: wpisy AI, które zostały 1:1 po angielsku (PL = EN), przełożone według jawnej tabeli"
                 f" `{args.mapa.name}` (KR + EN → PL; glosariusz Tłumacza i istniejące przekłady tego samego KR"

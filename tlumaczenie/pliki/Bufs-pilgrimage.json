@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=BitOfEmotion].desc": {
-      "pl": "- Przy trafieniu wrogów: (50 / liczba Monet Umiejętności)% szans na 1 Zasób E.G.O Grzechu użytej Umiejętności\n- Gdy po zakończeniu ataku Umiejętnością sojusznika ginie wrog, zyskuje 2 najmniej posiadanych Zasobów E.G.O\n- W tej walce przy użyciu następujących Umiejętności E.G.O odzyskuje po 1 Zasobie E.G.O każdego zużytego Grzechu (2 sztuki przy Przeciążeniu)\n· Pozostać Sobą Hong Lu\n· Rozkaz : Roztopienie Faust\n· Nieolśniewająca Chwała Gregor\n· Elegia Fal Ishmael",
+      "pl": "- Przy trafieniu wrogów: (50 / liczba Monet Umiejętności)% szans na 1 Zasób E.G.O Grzechu użytej Umiejętności\n- Gdy po zakończeniu ataku Umiejętnością sojusznika ginie wrog, zyskuje 2 najmniej posiadanych Zasobów E.G.O\n- W tej walce przy użyciu następujących Umiejętności E.G.O odzyskuje po 1 Zasobie E.G.O każdego zużytego Grzechu (2 sztuki przy Przeciążeniu)\n· Pozostać Sobą Hong Lu\n· Rozkaz: Stopienie Faust\n· Nieolśniewająca Chwała Gregor\n· Elegia Fal Ishmael",
       "kr_sha256": "33bc7e2326e5bfebc385f969485df44a79617697ade1da29fa9bb4615b127c87",
       "en_sha256": "577601c05d2cadb3a5a14534cb0cd63216a935c47820f5aa68bbea63662d1c70",
       "origin": "ai"

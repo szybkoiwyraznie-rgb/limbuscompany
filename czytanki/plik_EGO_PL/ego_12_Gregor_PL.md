@@ -432,7 +432,7 @@ Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w P
 
 *Od ulepszenia 1:* [Niestarciowy]  
 przy pierwszym użyciu w walce wymagane zasoby E.G.O są niższe o 1 Gniew, 2 Lenistwo i 1 Pychę  
-przy 1+ [Człowiek w Pochwie] zamiast tego wywołuje „Nieoślepiająca Chwała - Żar"  
+przy 1+ [Człowiek w Pochwie] zamiast tego wywołuje „Nieolśniewająca Chwała - Blask"  
 ta Umiejętność nie trafia wrogów, nie uruchamia Umiejętności Obrony, a zewnętrzne efekty nie mogą ponownie jej użyć  
 [Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
 [Koniec Ataku] odzyskuje 25 SP  
@@ -440,7 +440,7 @@ ta Umiejętność nie trafia wrogów, nie uruchamia Umiejętności Obrony, a zew
 
 *Od ulepszenia 3:* [Niestarciowy]  
 przy pierwszym użyciu w walce wymagane zasoby E.G.O są niższe o 1 Gniew, 2 Lenistwo i 1 Pychę  
-przy 1+ [Człowiek w Pochwie] zamiast tego wywołuje „Nieoślepiająca Chwała - Żar"  
+przy 1+ [Człowiek w Pochwie] zamiast tego wywołuje „Nieolśniewająca Chwała - Blask"  
 ta Umiejętność nie trafia wrogów, nie uruchamia Umiejętności Obrony, a zewnętrzne efekty nie mogą ponownie jej użyć  
 [Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
 [Koniec Ataku] odzyskuje 25 SP  
@@ -448,7 +448,7 @@ ta Umiejętność nie trafia wrogów, nie uruchamia Umiejętności Obrony, a zew
 
 *Od ulepszenia 4:* [Niestarciowy]  
 przy pierwszym użyciu w walce wymagane zasoby E.G.O są niższe o 1 Gniew, 2 Lenistwo i 1 Pychę  
-przy 1+ [Człowiek w Pochwie] zamiast tego wywołuje „Nieoślepiająca Chwała - Żar"  
+przy 1+ [Człowiek w Pochwie] zamiast tego wywołuje „Nieolśniewająca Chwała - Blask"  
 ta Umiejętność nie trafia wrogów, nie uruchamia Umiejętności Obrony, a zewnętrzne efekty nie mogą ponownie jej użyć  
 [Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
 [Koniec Ataku] odzyskuje 25 SP  

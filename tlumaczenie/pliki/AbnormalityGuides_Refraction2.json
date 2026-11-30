@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=8550].name": {
-      "pl": "Wayward Passenger",
+      "pl": "Zbłąkany Pasażer",
       "kr_sha256": "edb4b8f792c8eba62c0da0130aa3dbf634e04a3d4144ddd52b287ebdeb1644d1",
       "en_sha256": "903e6d3cb38d6c3f7e8272fb62661b21bf3b0371965db4f80d81b76fbbcac5a8",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=8555].name": {
-      "pl": "Steam Transport Machine",
+      "pl": "Maszyna Transportowa na Parę",
       "kr_sha256": "ce49388c698aeb00ac802c21e3422c70abc2703a602b05de3ab5773795871192",
       "en_sha256": "c531672179e03aa8c13519aa5f0a08fc264203a70bc8bdc7c102aaa8217ee3d9",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=8556].name": {
-      "pl": "Sign of Roses",
+      "pl": "Znak Róż",
       "kr_sha256": "802c452f55c07f80d5b0859ea3ea3c4530f80de7fcecbefdfe05e29ab40b3fb9",
       "en_sha256": "c53c5c3e2bb7705e71df5d4f54d36bd48b51a8f2ed8b02f0287cc8985ef80138",
       "origin": "ai"

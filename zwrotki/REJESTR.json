@@ -101,6 +101,22 @@
     "zwrotki/ai/B01_nazwy_pasywek"
    ],
    "opis": "Uzupełnienie (E-091): 1568 adresów AI, które fala 4 zostawiła 1:1 po angielsku — nazwy i opisy pasywek przeciwników/Anomalii (Passive*) oraz te same pary KR+EN w innych plikach; tabela paczki_ai/B01_nazwy_pasywek.tsv (1086 par KR+EN: glosariusz Tłumacza, istniejące przekłady tego samego KR, nowy przekład AI; nazwy obce 1:1), tools/korekta_ai.py mapa."
+  },
+  {
+   "id": "B02",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/B02_przeciwnicy_umiejetnosci"
+   ],
+   "opis": "Uzupełnienie (E-092): 1199 adresów AI, które fala 4 zostawiła 1:1 po angielsku — nazwy i opisy przeciwników (Enemies*) oraz nazwy, abName i opisy umiejętności (Skills*), plus te same pary KR+EN w innych plikach; tabela paczki_ai/B02_przeciwnicy_umiejetnosci.tsv (706 par KR+EN; nazwy obce z oryginału 1:1), tools/korekta_ai.py mapa."
+  },
+  {
+   "id": "K06",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K06_nazwy_tlumacza_w_tekstach"
+   ],
+   "opis": "Korekta (E-093): 1937 adresów AI — formy Tłumacza z K03 przeniesione do pozostałych tekstów AI (nazwy E.G.O, tytuły Tożsamości, Dom Pająków: Piastun/Uczeń z/ze …, Bój odbić, Bongi…), 370 warunków zdobycia Tożsamości odtworzonych z tytułów Personalities oraz usunięte przecieki etykiet pakietu („— opis skrócony] ” itd.); tabela paczki_ai/K06_nazwy_tlumacza_w_tekstach.tsv, tools/korekta_ai.py podmiany. Wpisy zostają origin: ai — zwrotka Tłumacza je zastąpi."
   }
  ]
 }

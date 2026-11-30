@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=1174].name": {
-      "pl": "Śpiwór Dni Przeszłych",
+      "pl": "Śpiwór Minionych Dni",
       "kr_sha256": "0d8e6f3ae6898b1f36760c5bb5b96f64c48fdc6d7c87d18f21769f77c1a26881",
       "en_sha256": "d872effce50f3ecd47d7da3f3596c0195c6b362c98b21cebce5c10ab6986284b",
       "origin": "ai"
@@ -853,7 +853,7 @@
       "origin": "ai"
     },
     "dataList[id=8023].name": {
-      "pl": "Baba Yaga",
+      "pl": "Baba Jaga",
       "kr_sha256": "9d9ca77b21e0396b7f3ffa1f1661a72372140cb5ace96922b01aafa5746072b3",
       "en_sha256": "14ce2da599525593f604240bb4edbff7dd265b4d57be8cb810c1347495bc9684",
       "origin": "ai"
@@ -1273,7 +1273,7 @@
       "origin": "ai"
     },
     "dataList[id=8034].name": {
-      "pl": "Głowokurczak a.k.a. Bongy",
+      "pl": "Głowokurczak a.k.a. Bongi",
       "kr_sha256": "4e04d387207c3ba1a1c15cf65a2c60769e2690c3edbb748a43d90bc93055e16e",
       "en_sha256": "0b31865139aea93d55e36a0d32fead3dae09905b975f401c529ef4fd2c15f54b",
       "origin": "ai"
@@ -1297,7 +1297,7 @@
       "origin": "ai"
     },
     "dataList[id=8035].name": {
-      "pl": "Głowokurczak a.k.a. Bongy",
+      "pl": "Głowokurczak a.k.a. Bongi",
       "kr_sha256": "4e04d387207c3ba1a1c15cf65a2c60769e2690c3edbb748a43d90bc93055e16e",
       "en_sha256": "0b31865139aea93d55e36a0d32fead3dae09905b975f401c529ef4fd2c15f54b",
       "origin": "ai"
@@ -1321,7 +1321,7 @@
       "origin": "ai"
     },
     "dataList[id=8036].name": {
-      "pl": "Głowokurczak a.k.a. Bongy",
+      "pl": "Głowokurczak a.k.a. Bongi",
       "kr_sha256": "4e04d387207c3ba1a1c15cf65a2c60769e2690c3edbb748a43d90bc93055e16e",
       "en_sha256": "0b31865139aea93d55e36a0d32fead3dae09905b975f401c529ef4fd2c15f54b",
       "origin": "ai"
@@ -1345,7 +1345,7 @@
       "origin": "ai"
     },
     "dataList[id=8037].name": {
-      "pl": "Głowokurczak a.k.a. Bongy",
+      "pl": "Głowokurczak a.k.a. Bongi",
       "kr_sha256": "4e04d387207c3ba1a1c15cf65a2c60769e2690c3edbb748a43d90bc93055e16e",
       "en_sha256": "0b31865139aea93d55e36a0d32fead3dae09905b975f401c529ef4fd2c15f54b",
       "origin": "ai"
@@ -1369,7 +1369,7 @@
       "origin": "ai"
     },
     "dataList[id=8038].name": {
-      "pl": "Tata Bongy",
+      "pl": "Tata Bongi",
       "kr_sha256": "b4600dba635b608f72c641ae5a26446b2a887ec2533ccadc419576edcf6772ea",
       "en_sha256": "41f8e553000d54884e15f1995700ead358d1728250bfb52d8e7752a247c1b64c",
       "origin": "ai"
@@ -1405,7 +1405,7 @@
       "origin": "ai"
     },
     "dataList[id=8039].name": {
-      "pl": "Tata Bongy",
+      "pl": "Tata Bongi",
       "kr_sha256": "b4600dba635b608f72c641ae5a26446b2a887ec2533ccadc419576edcf6772ea",
       "en_sha256": "41f8e553000d54884e15f1995700ead358d1728250bfb52d8e7752a247c1b64c",
       "origin": "ai"
@@ -1441,7 +1441,7 @@
       "origin": "ai"
     },
     "dataList[id=8040].name": {
-      "pl": "Przyprawiony Tata Bongy",
+      "pl": "Przyprawiony Tata Bongi",
       "kr_sha256": "ad015538031a152f74d6eca83560900716a5a863c8adbc982bc41534d508a7e6",
       "en_sha256": "50e4331bad925b9e30b405ecae9240e3122949a939d6b3e040b49241619e4671",
       "origin": "ai"
@@ -5209,7 +5209,7 @@
       "origin": "ai"
     },
     "dataList[id=90082].name": {
-      "pl": "Pracownik Ekstrakcji 3. Klasy K Corp.",
+      "pl": "Pracownik ekscyzji 3. klasy K Corp.",
       "kr_sha256": "81c55849f0ac6b14a1cd39cec534052e40d5e8347b97a9a0cd953c9558ab009a",
       "en_sha256": "6400a665d498c973d87728df28024608088d4466f42ef902d46b8f613d1ea7dc",
       "origin": "ai"

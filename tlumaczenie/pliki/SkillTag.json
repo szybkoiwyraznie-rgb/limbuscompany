@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=AlwaysUseEGOPassive2010911].name": {
-      "pl": "[Efekt Stały - Wyłącznie dla Lobotomy E.G.O::Uroczysty Lament Yi Sanga]",
+      "pl": "[Efekt Stały - Wyłącznie dla Lobotomy E.G.O::Uroczysta Żałoba Yi Sanga]",
       "kr_sha256": "ea93ed71a9183d26a1f9e1e46fc9ae3ef9cffb1dfcb164c64c484eee897bf46a",
       "en_sha256": "db56c1f90af4675e5e59f7f490816bd0c783ddef82947ad64e512a9359ee2e66",
       "origin": "ai"
@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=WhenUseEGOPassive2010911].name": {
-      "pl": "[Efekt Użycia - Wyłącznie dla Lobotomy E.G.O::Uroczysty Lament Yi Sanga]",
+      "pl": "[Efekt Użycia - Wyłącznie dla Lobotomy E.G.O::Uroczysta Żałoba Yi Sanga]",
       "kr_sha256": "f3b30e141b4bb6f9a35e321219f60ef187e386e53d3daa78ea65940f5e31f2cc",
       "en_sha256": "c04bdfccb94d97ad22113741cec2c1cfa63571d274515880c4fe4455a2f38199",
       "origin": "ai"

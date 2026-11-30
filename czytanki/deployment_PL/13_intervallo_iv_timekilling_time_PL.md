@@ -6,9 +6,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 2 · Urzędnik Zarządu Czasu
 
-- **Fala 1:** T Corp. Class 2 Collection Staff ×2 (poz. 40); T Corp. Class 3 Collector - Neutralize ×3 (poz. 40)
+- **Fala 1:** Poborca 2. Klasy T Corp. ×2 (poz. 40); Poborca 3. Klasy T Corp. - Neutralizacja ×3 (poz. 40)
 
-#### T Corp. Class 2 Collection Staff
+#### Poborca 2. Klasy T Corp.
 
 *Wystąpienia: ×2 (poz. 40).*
 
@@ -53,7 +53,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Gotowość do Pożyczenia Czasu** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony Czas Korporacji T], zyskuje +5 Licznika Wstrząsu
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### T Corp. Class 3 Collector - Neutralize
+#### Poborca 3. Klasy T Corp. - Neutralizacja
 
 *Wystąpienia: ×3 (poz. 40).*
 
@@ -106,9 +106,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6 · Liga Białych Szalików
 
-- **Fala 1:** Aggressive Yurodivy ×4 (poz. 41); Quick-witted Yurodivy ×1 (poz. 41)
+- **Fala 1:** Agresywny Jurodiwy ×4 (poz. 41); Bystry Jurodiwy ×1 (poz. 41)
 
-#### Aggressive Yurodivy
+#### Agresywny Jurodiwy
 
 *Wystąpienia: ×4 (poz. 41).*
 
@@ -156,7 +156,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Quick-witted Yurodivy
+#### Bystry Jurodiwy
 
 *Wystąpienia: ×1 (poz. 41).*
 
@@ -206,9 +206,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 7 · Cofający się Zegar
 
-- **Fala 1:** Aggressive Yurodivy ×3 (poz. 42); Quick-witted Yurodivy ×2 (poz. 42)
+- **Fala 1:** Agresywny Jurodiwy ×3 (poz. 42); Bystry Jurodiwy ×2 (poz. 42)
 
-#### Aggressive Yurodivy
+#### Agresywny Jurodiwy
 
 *Wystąpienia: ×3 (poz. 42).*
 
@@ -256,7 +256,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Quick-witted Yurodivy
+#### Bystry Jurodiwy
 
 *Wystąpienia: ×2 (poz. 42).*
 
@@ -306,9 +306,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 8 · Urwany Trop
 
-- **Fala 1:** Aggressive Yurodivy ×3 (poz. 42); Quick-witted Yurodivy ×2 (poz. 42); Aggressive Yurodivy ×1 (poz. 42) (wsparcie); Quick-witted Yurodivy ×1 (poz. 42) (wsparcie); Aggressive Yurodivy ×1 (poz. 42) (wsparcie); Quick-witted Yurodivy ×1 (poz. 42) (wsparcie); Quick-witted Yurodivy ×1 (poz. 42) (wsparcie)
+- **Fala 1:** Agresywny Jurodiwy ×3 (poz. 42); Bystry Jurodiwy ×2 (poz. 42); Agresywny Jurodiwy ×1 (poz. 42) (wsparcie); Bystry Jurodiwy ×1 (poz. 42) (wsparcie); Agresywny Jurodiwy ×1 (poz. 42) (wsparcie); Bystry Jurodiwy ×1 (poz. 42) (wsparcie); Bystry Jurodiwy ×1 (poz. 42) (wsparcie)
 
-#### Aggressive Yurodivy
+#### Agresywny Jurodiwy
 
 *Wystąpienia: ×5 (poz. 42) · też jako wsparcie.*
 
@@ -356,7 +356,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Quick-witted Yurodivy
+#### Bystry Jurodiwy
 
 *Wystąpienia: ×5 (poz. 42) · też jako wsparcie.*
 
@@ -406,9 +406,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 9 · Umierający Detektyw
 
-- **Fala 1:** Aggressive Yurodivy ×3 (poz. 43); Quick-witted Yurodivy ×2 (poz. 43); Aggressive Yurodivy ×1 (poz. 43) (wsparcie); Quick-witted Yurodivy ×1 (poz. 43) (wsparcie); Aggressive Yurodivy ×1 (poz. 43) (wsparcie); Quick-witted Yurodivy ×1 (poz. 43) (wsparcie); Quick-witted Yurodivy ×1 (poz. 43) (wsparcie)
+- **Fala 1:** Agresywny Jurodiwy ×3 (poz. 43); Bystry Jurodiwy ×2 (poz. 43); Agresywny Jurodiwy ×1 (poz. 43) (wsparcie); Bystry Jurodiwy ×1 (poz. 43) (wsparcie); Agresywny Jurodiwy ×1 (poz. 43) (wsparcie); Bystry Jurodiwy ×1 (poz. 43) (wsparcie); Bystry Jurodiwy ×1 (poz. 43) (wsparcie)
 
-#### Aggressive Yurodivy
+#### Agresywny Jurodiwy
 
 *Wystąpienia: ×5 (poz. 43) · też jako wsparcie.*
 
@@ -456,7 +456,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Quick-witted Yurodivy
+#### Bystry Jurodiwy
 
 *Wystąpienia: ×5 (poz. 43) · też jako wsparcie.*
 
@@ -506,10 +506,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 10 · Tajemnica Jurodiwych
 
-- **Fala 1:** Aggressive Yurodivy ×3 (poz. 44); Quick-witted Yurodivy ×2 (poz. 44)
-- **Fala 2:** Aggressive Yurodivy ×1 (poz. 44); Quick-witted Yurodivy ×1 (poz. 44); District 20 Yurodiviye Captain ×1 (poz. 44); Quick-witted Yurodivy ×1 (poz. 44)
+- **Fala 1:** Agresywny Jurodiwy ×3 (poz. 44); Bystry Jurodiwy ×2 (poz. 44)
+- **Fala 2:** Agresywny Jurodiwy ×1 (poz. 44); Bystry Jurodiwy ×1 (poz. 44); Kapitan Jurodiwych z Dystryktu 20 ×1 (poz. 44); Bystry Jurodiwy ×1 (poz. 44)
 
-#### Aggressive Yurodivy
+#### Agresywny Jurodiwy
 
 *Wystąpienia: ×4 (poz. 44).*
 
@@ -569,7 +569,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Quick-witted Yurodivy
+#### Bystry Jurodiwy
 
 *Wystąpienia: ×4 (poz. 44).*
 
@@ -629,7 +629,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### District 20 Yurodiviye Captain
+#### Kapitan Jurodiwych z Dystryktu 20
 
 *Wystąpienia: ×1 (poz. 44).*
 
@@ -709,9 +709,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 12 · Rozpruwacz Czasu
 
-- **Fala 1:** The Time Ripper ×1 (poz. 45); Unfolded Time Rippers ×3 (poz. 45); The Time Ripper ×1 (poz. 45) (wsparcie)
+- **Fala 1:** Rozpruwacz Czasu ×1 (poz. 45); Rozłożone Rozpruwacze Czasu ×3 (poz. 45); Rozpruwacz Czasu ×1 (poz. 45) (wsparcie)
 
-#### The Time Ripper
+#### Rozpruwacz Czasu
 
 *Wystąpienia: ×1 (poz. 45).*
 
@@ -798,7 +798,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Ocalony Czas** — na początku walki posiada 1000 [Skradziony Czas]
 - **Przyspieszona Regeneracja** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
 
-#### Unfolded Time Rippers
+#### Rozłożone Rozpruwacze Czasu
 
 *Wystąpienia: ×3 (poz. 45).*
 
@@ -849,7 +849,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: unik |          2 |         +8 |      1 |    1 |
 
-#### The Time Ripper
+#### Rozpruwacz Czasu
 
 *Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
 
@@ -869,7 +869,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Części (anatomia):**
 
-##### Brain
+##### Mózg
 
 | Parametr          | Wartość                                                                                                                                                                     |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -881,7 +881,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Opis:* Część
 
-##### Brain
+##### Mózg
 
 | Parametr          | Wartość                                                                                                                                                                     |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -893,7 +893,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Opis:* Część
 
-##### Brain
+##### Mózg
 
 | Parametr          | Wartość                                                                                                                                                                     |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -905,7 +905,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Opis:* Część
 
-##### Brain
+##### Mózg
 
 | Parametr          | Wartość                                                                                                                                                                     |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -917,7 +917,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Opis:* Część
 
-##### Brain
+##### Mózg
 
 | Parametr          | Wartość                                                                                                                                                                     |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -989,9 +989,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 14 · Wieża Zegarowa Strachu
 
-- **Fala 1:** The Time Ripper ×1 (poz. 45)
+- **Fala 1:** Rozpruwacz Czasu ×1 (poz. 45)
 
-#### The Time Ripper
+#### Rozpruwacz Czasu
 
 *Wystąpienia: ×1 (poz. 45).*
 
@@ -1082,9 +1082,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 2
 
-- **Fala 1:** T Corp. Class 2 Collection Staff ×2 (poz. 55); T Corp. Class 3 Collector - Neutralize ×3 (poz. 55)
+- **Fala 1:** Poborca 2. Klasy T Corp. ×2 (poz. 55); Poborca 3. Klasy T Corp. - Neutralizacja ×3 (poz. 55)
 
-#### T Corp. Class 2 Collection Staff
+#### Poborca 2. Klasy T Corp.
 
 *Wystąpienia: ×2 (poz. 55).*
 
@@ -1129,7 +1129,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Gotowość do Pożyczenia Czasu** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony Czas Korporacji T], zyskuje +5 Licznika Wstrząsu
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### T Corp. Class 3 Collector - Neutralize
+#### Poborca 3. Klasy T Corp. - Neutralizacja
 
 *Wystąpienia: ×3 (poz. 55).*
 
@@ -1182,9 +1182,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 6
 
-- **Fala 1:** Aggressive Yurodivy ×4 (poz. 55); Quick-witted Yurodivy ×1 (poz. 55)
+- **Fala 1:** Agresywny Jurodiwy ×4 (poz. 55); Bystry Jurodiwy ×1 (poz. 55)
 
-#### Aggressive Yurodivy
+#### Agresywny Jurodiwy
 
 *Wystąpienia: ×4 (poz. 55).*
 
@@ -1232,7 +1232,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Quick-witted Yurodivy
+#### Bystry Jurodiwy
 
 *Wystąpienia: ×1 (poz. 55).*
 
@@ -1282,9 +1282,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 7
 
-- **Fala 1:** Aggressive Yurodivy ×3 (poz. 55); Quick-witted Yurodivy ×2 (poz. 55)
+- **Fala 1:** Agresywny Jurodiwy ×3 (poz. 55); Bystry Jurodiwy ×2 (poz. 55)
 
-#### Aggressive Yurodivy
+#### Agresywny Jurodiwy
 
 *Wystąpienia: ×3 (poz. 55).*
 
@@ -1332,7 +1332,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Quick-witted Yurodivy
+#### Bystry Jurodiwy
 
 *Wystąpienia: ×2 (poz. 55).*
 
@@ -1382,9 +1382,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 8
 
-- **Fala 1:** Aggressive Yurodivy ×3 (poz. 55); Quick-witted Yurodivy ×2 (poz. 55); Aggressive Yurodivy ×1 (poz. 55) (wsparcie); Quick-witted Yurodivy ×1 (poz. 55) (wsparcie); Aggressive Yurodivy ×1 (poz. 55) (wsparcie); Quick-witted Yurodivy ×1 (poz. 55) (wsparcie); Quick-witted Yurodivy ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Agresywny Jurodiwy ×3 (poz. 55); Bystry Jurodiwy ×2 (poz. 55); Agresywny Jurodiwy ×1 (poz. 55) (wsparcie); Bystry Jurodiwy ×1 (poz. 55) (wsparcie); Agresywny Jurodiwy ×1 (poz. 55) (wsparcie); Bystry Jurodiwy ×1 (poz. 55) (wsparcie); Bystry Jurodiwy ×1 (poz. 55) (wsparcie)
 
-#### Aggressive Yurodivy
+#### Agresywny Jurodiwy
 
 *Wystąpienia: ×5 (poz. 55) · też jako wsparcie.*
 
@@ -1432,7 +1432,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Quick-witted Yurodivy
+#### Bystry Jurodiwy
 
 *Wystąpienia: ×5 (poz. 55) · też jako wsparcie.*
 
@@ -1482,9 +1482,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 9
 
-- **Fala 1:** Aggressive Yurodivy ×3 (poz. 55); Quick-witted Yurodivy ×2 (poz. 55); Aggressive Yurodivy ×1 (poz. 55) (wsparcie); Quick-witted Yurodivy ×1 (poz. 55) (wsparcie); Aggressive Yurodivy ×1 (poz. 55) (wsparcie); Quick-witted Yurodivy ×1 (poz. 55) (wsparcie); Quick-witted Yurodivy ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Agresywny Jurodiwy ×3 (poz. 55); Bystry Jurodiwy ×2 (poz. 55); Agresywny Jurodiwy ×1 (poz. 55) (wsparcie); Bystry Jurodiwy ×1 (poz. 55) (wsparcie); Agresywny Jurodiwy ×1 (poz. 55) (wsparcie); Bystry Jurodiwy ×1 (poz. 55) (wsparcie); Bystry Jurodiwy ×1 (poz. 55) (wsparcie)
 
-#### Aggressive Yurodivy
+#### Agresywny Jurodiwy
 
 *Wystąpienia: ×5 (poz. 55) · też jako wsparcie.*
 
@@ -1532,7 +1532,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Quick-witted Yurodivy
+#### Bystry Jurodiwy
 
 *Wystąpienia: ×5 (poz. 55) · też jako wsparcie.*
 
@@ -1582,10 +1582,10 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 10
 
-- **Fala 1:** Aggressive Yurodivy ×3 (poz. 55); Quick-witted Yurodivy ×2 (poz. 55)
-- **Fala 2:** Aggressive Yurodivy ×1 (poz. 55); Quick-witted Yurodivy ×1 (poz. 55); District 20 Yurodiviye Captain ×1 (poz. 55); Quick-witted Yurodivy ×1 (poz. 55)
+- **Fala 1:** Agresywny Jurodiwy ×3 (poz. 55); Bystry Jurodiwy ×2 (poz. 55)
+- **Fala 2:** Agresywny Jurodiwy ×1 (poz. 55); Bystry Jurodiwy ×1 (poz. 55); Kapitan Jurodiwych z Dystryktu 20 ×1 (poz. 55); Bystry Jurodiwy ×1 (poz. 55)
 
-#### Aggressive Yurodivy
+#### Agresywny Jurodiwy
 
 *Wystąpienia: ×4 (poz. 55).*
 
@@ -1645,7 +1645,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Quick-witted Yurodivy
+#### Bystry Jurodiwy
 
 *Wystąpienia: ×4 (poz. 55).*
 
@@ -1705,7 +1705,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### District 20 Yurodiviye Captain
+#### Kapitan Jurodiwych z Dystryktu 20
 
 *Wystąpienia: ×1 (poz. 55).*
 
@@ -1785,9 +1785,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 12
 
-- **Fala 1:** The Time Ripper ×1 (poz. 55); Unfolded Time Rippers ×3 (poz. 55); The Time Ripper ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Rozpruwacz Czasu ×1 (poz. 55); Rozłożone Rozpruwacze Czasu ×3 (poz. 55); Rozpruwacz Czasu ×1 (poz. 55) (wsparcie)
 
-#### The Time Ripper
+#### Rozpruwacz Czasu
 
 *Wystąpienia: ×1 (poz. 55).*
 
@@ -1875,7 +1875,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Przyspieszona Regeneracja** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
 - **Pełna Godzina** — na koniec tury, jeżeli [Skradziony Czas] tej jednostki dzieli się bez reszty przez 60, zyskuje w następnej turze 2 [Wzrost Obrażeń Cięcia] i 2 [Wzrost Obrażeń Przebicia]
 
-#### Unfolded Time Rippers
+#### Rozłożone Rozpruwacze Czasu
 
 *Wystąpienia: ×3 (poz. 55).*
 
@@ -1930,7 +1930,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Hiperprzyspieszenie Czasu** — na koniec tury, jeżeli ta jednostka żyje, nakłada 1 [Ochrona] w następnej turze na losową Część The Time Ripper.
 
-#### The Time Ripper
+#### Rozpruwacz Czasu
 
 *Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
 
@@ -1950,7 +1950,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Części (anatomia):**
 
-##### Brain
+##### Mózg
 
 | Parametr          | Wartość                                                                                                                                                                     |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1962,7 +1962,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Opis:* Część
 
-##### Brain
+##### Mózg
 
 | Parametr          | Wartość                                                                                                                                                                     |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1974,7 +1974,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Opis:* Część
 
-##### Brain
+##### Mózg
 
 | Parametr          | Wartość                                                                                                                                                                     |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1986,7 +1986,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Opis:* Część
 
-##### Brain
+##### Mózg
 
 | Parametr          | Wartość                                                                                                                                                                     |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1998,7 +1998,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 *Opis:* Część
 
-##### Brain
+##### Mózg
 
 | Parametr          | Wartość                                                                                                                                                                     |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2071,9 +2071,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 14
 
-- **Fala 1:** The Time Ripper ×1 (poz. 55)
+- **Fala 1:** Rozpruwacz Czasu ×1 (poz. 55)
 
-#### The Time Ripper
+#### Rozpruwacz Czasu
 
 *Wystąpienia: ×1 (poz. 55).*
 
@@ -2163,7 +2163,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ## Pula Część `tkt-re` — jednostki bez przypisanego etapu
 
-#### District 20 Yurodiviye Captain
+#### Kapitan Jurodiwych z Dystryktu 20
 
 *Wystąpienia: ×0 (poz. —).*
 

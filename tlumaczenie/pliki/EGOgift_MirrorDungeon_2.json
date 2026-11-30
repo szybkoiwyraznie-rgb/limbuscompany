@@ -25,31 +25,31 @@
       "origin": "ai"
     },
     "dataList[id=9158].simpleDesc[abilityID=91581].simpleDesc": {
-      "pl": "— opis skrócony] Wywołuje [Combustion] 1 dodatkowy raz",
+      "pl": "Wywołuje [Combustion] 1 dodatkowy raz",
       "kr_sha256": "7987d43b4307c51a8013c12ef75b438ade74a8b0cddd60024a485758cc777724",
       "en_sha256": "9452aca996f662aa64bc24c44770d80a10b083214e4a0e850ccf5c2d9d18dddc",
       "origin": "ai"
     },
     "dataList[id=9158].simpleDesc[abilityID=91582].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Moc [Combustion] równą pozostałej Mocy Podpalenia pokonanego wroga",
+      "pl": "Nakłada Moc [Combustion] równą pozostałej Mocy Podpalenia pokonanego wroga",
       "kr_sha256": "8df51c8864b18c1543affd9a0936beb83ca32f5d72c2b4d5bce69fe786851979",
       "en_sha256": "b25a11adb812bf32e660e07498130341af249e34c132b22d3525834aba9efcef",
       "origin": "ai"
     },
     "dataList[id=9158].simpleDesc[abilityID=91583#2].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje 2 [AttackDmgUp]",
+      "pl": "Zyskuje 2 [AttackDmgUp]",
       "kr_sha256": "e700aca49eb46c7c8b73c780f259286e97d03cb66e8c28a594ca329307ad2fdd",
       "en_sha256": "9e5ad230c7c56be6a019c1798556a15e25b74c4cc86b8e3538e72b4b30f6ecac",
       "origin": "ai"
     },
     "dataList[id=9158].simpleDesc[abilityID=91583].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 4 [AttackDown]",
+      "pl": "Nakłada 4 [AttackDown]",
       "kr_sha256": "c5d8e5a3b976ccc69588c013b12e007472f6b8de92bd0b5baac8957e5f9e2573",
       "en_sha256": "efe34bba0d0a626a2b1d23d2afdd1fc14806285c110b06ee2104cc4e96c8f37d",
       "origin": "ai"
     },
     "dataList[id=9158].simpleDesc[abilityID=9158].simpleDesc": {
-      "pl": "— opis skrócony] Wywołuje [Combustion] 1 raz",
+      "pl": "Wywołuje [Combustion] 1 raz",
       "kr_sha256": "6cd2cd09898971ff07aedd3934f5419d2c637a72d91221a63d5d6e5c2a3f2332",
       "en_sha256": "b4b4e7c7b6e85ae0e48f3fa3f48847d167269413e92aae9573a19ce130f87164",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=9160].simpleDesc[abilityID=9160].simpleDesc": {
-      "pl": "— opis skrócony] Wywołuje Krwawienie 1 raz (Liczniki Krwawienia maleją o 1)",
+      "pl": "Wywołuje Krwawienie 1 raz (Liczniki Krwawienia maleją o 1)",
       "kr_sha256": "134711813d3130aaba3082fe5992e5e26ac3cc5ef285980dd45c4230ee178278",
       "en_sha256": "f9dc7ce0ae837cac7aa95dc6c9519cef221fee6fd789c81ea81f60dac98aec53",
       "origin": "ai"
@@ -85,25 +85,25 @@
       "origin": "ai"
     },
     "dataList[id=9162].simpleDesc[abilityID=91621].simpleDesc": {
-      "pl": "— opis skrócony] Po zakończeniu Starcia wywołuje Krwawienie wroga tyle razy, ile wynosi liczba pozostałych monet (Liczniki Krwawienia maleją o liczbę wywołań)",
+      "pl": "Po zakończeniu Starcia wywołuje Krwawienie wroga tyle razy, ile wynosi liczba pozostałych monet (Liczniki Krwawienia maleją o liczbę wywołań)",
       "kr_sha256": "ea2a3a2e48a176e1cfcde7cbcbf9de93624c77128cc3abcbc19269a0e089aa75",
       "en_sha256": "9a3a1dec4aa53a5f69f97014bd62e0fb1d054b459b26a4d84828f2fb52296a31",
       "origin": "ai"
     },
     "dataList[id=9162].simpleDesc[abilityID=91622].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje (liczba wywołanych Krwawień x 2) Spadek Poziomu Obrony",
+      "pl": "Zyskuje (liczba wywołanych Krwawień x 2) Spadek Poziomu Obrony",
       "kr_sha256": "2afd779f73a7f05de37b74c9b1d417bbcc9f3b70a5d379783a5bcb6efe3395a5",
       "en_sha256": "70b0163cfeeb8e89254b9831ee9a28f50951d155781885f9c759733b355d0cca",
       "origin": "ai"
     },
     "dataList[id=9162].simpleDesc[abilityID=91623].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 3 Moc Krwawienia i 1 Licznik Krwawienia",
+      "pl": "Nakłada 3 Moc Krwawienia i 1 Licznik Krwawienia",
       "kr_sha256": "4dff24c3b91ffbe25bb24b5df09659ced3e61f81feda2e051b4262538cee93f5",
       "en_sha256": "b6cac8a54065d70419af8947e66bea59caaeeea2d10f2db7eb7ebe3c47da899e",
       "origin": "ai"
     },
     "dataList[id=9162].simpleDesc[abilityID=9162].simpleDesc": {
-      "pl": "— opis skrócony] Przy wygranej Starciu wywołuje Krwawienie wroga 1 raz (Liczniki Krwawienia maleją o 1)",
+      "pl": "Przy wygranej Starciu wywołuje Krwawienie wroga 1 raz (Liczniki Krwawienia maleją o 1)",
       "kr_sha256": "13ee68b2426c5d4161471d5842e24ae208e1aa59bd8240ded1499771067249b1",
       "en_sha256": "9098986c48f9234dc82a35b40d887c2ac57eccb280070b4859093d4c568064fd",
       "origin": "ai"
@@ -121,13 +121,13 @@
       "origin": "ai"
     },
     "dataList[id=9163].simpleDesc[abilityID=91631].simpleDesc": {
-      "pl": "— opis skrócony] Przy wygranej Starciu Umiejętnością zużywającą Liczniki Wstrząsu i Rezonansie Lenistwa 3 lub wyższym, zwiększa Liczniki [Vibration] celu o 3",
+      "pl": "Przy wygranej Starciu Umiejętnością zużywającą Liczniki Wstrząsu i Rezonansie Lenistwa 3 lub wyższym, zwiększa Liczniki [Vibration] celu o 3",
       "kr_sha256": "3c77c078916f00a9ec4b00281b0dfce4fb144041a11c6212411bd320aaf06b00",
       "en_sha256": "8d88d6524ea9ad3d71fe1aefcf81c61569da18aa2831b9b14247d82c5419ba7a",
       "origin": "ai"
     },
     "dataList[id=9163].simpleDesc[abilityID=9163].simpleDesc": {
-      "pl": "— opis skrócony] Przy wygranej Starciu Umiejętnością zużywającą Liczniki Wstrząsu, zwiększa Liczniki [Vibration] celu o 2",
+      "pl": "Przy wygranej Starciu Umiejętnością zużywającą Liczniki Wstrząsu, zwiększa Liczniki [Vibration] celu o 2",
       "kr_sha256": "ef6f66651e7ed741e6226ee8aa3e3f91ef94faa180884d09fed2b855d3c7f770",
       "en_sha256": "326aabfc781b08ef18fc75d29408e92084f138f9869973af19f4a67301a82e69",
       "origin": "ai"
@@ -145,13 +145,13 @@
       "origin": "ai"
     },
     "dataList[id=9164].simpleDesc[abilityID=91641].simpleDesc": {
-      "pl": "— opis skrócony] Gdy pokona wroga lub przełamie go Umiejętnością zużywającą Liczniki Wstrząsu, zwiększa Liczniki Wstrząsu",
+      "pl": "Gdy pokona wroga lub przełamie go Umiejętnością zużywającą Liczniki Wstrząsu, zwiększa Liczniki Wstrząsu",
       "kr_sha256": "ad04b725369dac6364b4307e9245947bdf253376026f2f54eb2a7119bc9e0efb",
       "en_sha256": "23a5442404a1d465b0ef6ea7b78a1240f8566ea448ab5e2ffb6ac538445ad38c",
       "origin": "ai"
     },
     "dataList[id=9164].simpleDesc[abilityID=9164].simpleDesc": {
-      "pl": "— opis skrócony] Przy co najmniej 8 własnych Licznikach Wstrząsu Moc Starcia +1",
+      "pl": "Przy co najmniej 8 własnych Licznikach Wstrząsu Moc Starcia +1",
       "kr_sha256": "8b0c2343433fda16cfa2e082dbaaf81a2fa49b28d953656162d40ba1d0f98370",
       "en_sha256": "28ec8a3ddfde719133d0301c18d4683db9714ac554abeca24553bdd8bbed1cba",
       "origin": "ai"
@@ -169,19 +169,19 @@
       "origin": "ai"
     },
     "dataList[id=9166].simpleDesc[abilityID=91661].simpleDesc": {
-      "pl": "— opis skrócony] Na początku tury Moc Starcia rośnie o (własne Liczniki [Vibration]/5)",
+      "pl": "Na początku tury Moc Starcia rośnie o (własne Liczniki [Vibration]/5)",
       "kr_sha256": "165722e2334151354a6ab5ab70c66cae2751351454bf3f289f003e836cae0be4",
       "en_sha256": "0166a5599e2de9b7a0af899cc0e003ea53fe77d9968d4d1b610ca03d7a00daee",
       "origin": "ai"
     },
     "dataList[id=9166].simpleDesc[abilityID=91662].simpleDesc": {
-      "pl": "— opis skrócony] Gdy pokona wroga lub przełamie go Umiejętnością zużywającą Liczniki Wstrząsu, zwiększa Liczniki Wstrząsu",
+      "pl": "Gdy pokona wroga lub przełamie go Umiejętnością zużywającą Liczniki Wstrząsu, zwiększa Liczniki Wstrząsu",
       "kr_sha256": "ad04b725369dac6364b4307e9245947bdf253376026f2f54eb2a7119bc9e0efb",
       "en_sha256": "23a5442404a1d465b0ef6ea7b78a1240f8566ea448ab5e2ffb6ac538445ad38c",
       "origin": "ai"
     },
     "dataList[id=9166].simpleDesc[abilityID=9166].simpleDesc": {
-      "pl": "— opis skrócony] Przy wygranej Starciu Umiejętnością zużywającą własne Liczniki [Vibration], jeżeli cel nie ma [Vibration], zwiększa Liczniki [Vibration] celu o 3",
+      "pl": "Przy wygranej Starciu Umiejętnością zużywającą własne Liczniki [Vibration], jeżeli cel nie ma [Vibration], zwiększa Liczniki [Vibration] celu o 3",
       "kr_sha256": "184f24ab02b9c99d4527ae377d2c6df72f992d3d9935ca0622f2ef495f8ca7de",
       "en_sha256": "cc28542d8f3111b7fdb9619477a0a7551b180b874e4c550db7b4184dbaae9f22",
       "origin": "ai"
@@ -199,31 +199,31 @@
       "origin": "ai"
     },
     "dataList[id=9167].simpleDesc[abilityID=91671].simpleDesc": {
-      "pl": "— opis skrócony] Na początku tury zyskuje Wzrost Mocy Starcia proporcjonalny do Liczników Wstrząsu",
+      "pl": "Na początku tury zyskuje Wzrost Mocy Starcia proporcjonalny do Liczników Wstrząsu",
       "kr_sha256": "be34ab4c89f597cb05c0a77dfe4f8be499df636dff9dfd524a3191c2b7d6a093",
       "en_sha256": "c42ffc0bfc44fc5bf974d76c1159bfeeee16f9774b95673d71d3eef4cc5493fb",
       "origin": "ai"
     },
     "dataList[id=9167].simpleDesc[abilityID=91672].simpleDesc": {
-      "pl": "— opis skrócony] Gdy pokona wroga lub przełamie go Umiejętnością zużywającą Liczniki Wstrząsu, zwiększa Liczniki Wstrząsu",
+      "pl": "Gdy pokona wroga lub przełamie go Umiejętnością zużywającą Liczniki Wstrząsu, zwiększa Liczniki Wstrząsu",
       "kr_sha256": "ad04b725369dac6364b4307e9245947bdf253376026f2f54eb2a7119bc9e0efb",
       "en_sha256": "23a5442404a1d465b0ef6ea7b78a1240f8566ea448ab5e2ffb6ac538445ad38c",
       "origin": "ai"
     },
     "dataList[id=9167].simpleDesc[abilityID=91673].simpleDesc": {
-      "pl": "— opis skrócony] Umiejętności zużywające własne Liczniki Wstrząsu zadają więcej obrażeń",
+      "pl": "Umiejętności zużywające własne Liczniki Wstrząsu zadają więcej obrażeń",
       "kr_sha256": "716afaf6f15f59286fe8d8dbf7d71a98a1290dd056e9800fe6e3c47fb97d6735",
       "en_sha256": "d4cce95dad3ce421fed532dbdd4eb318736922ed66ab17f085d4e1a70fd34950",
       "origin": "ai"
     },
     "dataList[id=9167].simpleDesc[abilityID=91674].simpleDesc": {
-      "pl": "— opis skrócony] Na koniec tury przedłuża Wstrząs - Superpozycja celu na następną turę",
+      "pl": "Na koniec tury przedłuża Wstrząs - Superpozycja celu na następną turę",
       "kr_sha256": "0f22ebc8e2d62fded81864bf3f025bced0b0c464608a080a38e9ac1d75bad13d",
       "en_sha256": "c7d829a5e33961c43afd8a52fdbc2abc8fd049dc1115bc4de160a84e9258f0e6",
       "origin": "ai"
     },
     "dataList[id=9167].simpleDesc[abilityID=9167].simpleDesc": {
-      "pl": "— opis skrócony] Przy wygranej Starciu nakłada Wstrząs równy pozostałym monetom. Jeżeli cel nie ma [Vibration], zwiększa Liczniki Wstrząsu",
+      "pl": "Przy wygranej Starciu nakłada Wstrząs równy pozostałym monetom. Jeżeli cel nie ma [Vibration], zwiększa Liczniki Wstrząsu",
       "kr_sha256": "9442e9ffb70caf3e50eb898655306b2481f360be08f18e0048e6a1409850c778",
       "en_sha256": "95d6b28fc7e4e2a3c315cf88199e54b16af7a2672017896998eb26f4d5f28bf5",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=9168].simpleDesc[abilityID=9168].simpleDesc": {
-      "pl": "— opis skrócony] Przy nakładaniu Mocy [Burst] nakłada dodatkowo 1 Moc [Burst]",
+      "pl": "Przy nakładaniu Mocy [Burst] nakłada dodatkowo 1 Moc [Burst]",
       "kr_sha256": "969584b3482ef6e28da112b4d8eaa7742eada529deabe54cb814c4c019a3226e",
       "en_sha256": "372ce3f33c7fb65dee76a460777dfe9c2640f3daaa520e678701a5b52c4c4289",
       "origin": "ai"
@@ -259,19 +259,19 @@
       "origin": "ai"
     },
     "dataList[id=9170].simpleDesc[abilityID=91701].simpleDesc": {
-      "pl": "— opis skrócony] Przy nakładaniu Mocy [Burst] nakłada dodatkowo 2 Moc [Burst]",
+      "pl": "Przy nakładaniu Mocy [Burst] nakłada dodatkowo 2 Moc [Burst]",
       "kr_sha256": "c3ca3af11ff3376d8627995a428fb00ca41ce0966c87ebdf7bfdff51cbb8e41d",
       "en_sha256": "00c86f469e4024fbc7d1f9c28538f463c3c8715ada4aefac62b04151fdf1a42f",
       "origin": "ai"
     },
     "dataList[id=9170].simpleDesc[abilityID=91702].simpleDesc": {
-      "pl": "— opis skrócony] Gdy [Burst] nie może być nałożony z powodu efektów Umiejętności, zyskuje Moc Monet/Bazową",
+      "pl": "Gdy [Burst] nie może być nałożony z powodu efektów Umiejętności, zyskuje Moc Monet/Bazową",
       "kr_sha256": "67413727d9857d59743d8400ecc8161819ea1b34c24966baebdc1baad0a06c7f",
       "en_sha256": "1dc98ae6d943a4bf6134e0e64a98cfe5468fc5d9ca31c18f468c1e85673e06b9",
       "origin": "ai"
     },
     "dataList[id=9170].simpleDesc[abilityID=9170].simpleDesc": {
-      "pl": "— opis skrócony] Efekty Rozdarcia zadają +100% obrażeń Tarczom",
+      "pl": "Efekty Rozdarcia zadają +100% obrażeń Tarczom",
       "kr_sha256": "93fd85f2e2a2a07e30ff9feb7ade2a6ed70429c01f4c78ad9855aa929d9dc2da",
       "en_sha256": "33644a00686fae1b8005044866dc419fa1cdad326ae8de7d074cb2edda879d8a",
       "origin": "ai"
@@ -289,25 +289,25 @@
       "origin": "ai"
     },
     "dataList[id=9171].simpleDesc[abilityID=91711].simpleDesc": {
-      "pl": "— opis skrócony] Wrogowie z nałożonym [Burst] mają obniżony Poziom Ataku i Obrony",
+      "pl": "Wrogowie z nałożonym [Burst] mają obniżony Poziom Ataku i Obrony",
       "kr_sha256": "2e28ef561eda44ad1bd59ce6e74f1adfc3d01bae81f4431e829fda7763046285",
       "en_sha256": "c41f82c062c8ce4ad2535991ca945787a1972166bfb069bf36698d583c652ff8",
       "origin": "ai"
     },
     "dataList[id=9171].simpleDesc[abilityID=91712].simpleDesc": {
-      "pl": "— opis skrócony] Za każde nałożenie Mocy [Burst] efektem Umiejętności nakłada na cel 2 Moc [Burst] i 1 Licznik [Burst]",
+      "pl": "Za każde nałożenie Mocy [Burst] efektem Umiejętności nakłada na cel 2 Moc [Burst] i 1 Licznik [Burst]",
       "kr_sha256": "389e73b2e275aa5b828cf3f92fc11aa0cc3edd627786c9d2dff0f27add35163f",
       "en_sha256": "21f56eef31800dc10c537ab42a14faadfc89305548145f855e8c666bb988232b",
       "origin": "ai"
     },
     "dataList[id=9171].simpleDesc[abilityID=91713].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Monet",
+      "pl": "Zyskuje Moc Monet",
       "kr_sha256": "bf5c2f7caf0566d5727d3311c773e60fc5d72f182b7b3d22268aa293e274bd3f",
       "en_sha256": "8e383fecb177f664831ae26c492a26e77c42d41f19fbc22373011662524bb135",
       "origin": "ai"
     },
     "dataList[id=9171].simpleDesc[abilityID=9171].simpleDesc": {
-      "pl": "— opis skrócony] Efekty [Burst] zadają +150% obrażeń Tarczom",
+      "pl": "Efekty [Burst] zadają +150% obrażeń Tarczom",
       "kr_sha256": "2dd4381369ad862146a4a109245c89461aec20f6bf1d77fd2c37539b6f17ae9b",
       "en_sha256": "c9da5c5d05ce552fa9497e0087910658d07cbb91bb749c86414987e344168a59",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=9172].simpleDesc[abilityID=9172].simpleDesc": {
-      "pl": "— opis skrócony] Odzyskuje Poczytalność proporcjonalnie do Zatonięcia celu",
+      "pl": "Odzyskuje Poczytalność proporcjonalnie do Zatonięcia celu",
       "kr_sha256": "b4143681c04d3f2e1fc6f2f3fd85e5150d0d66eae6045a7014f42bf3a4730fbd",
       "en_sha256": "6bb4bd83c61df6f19dbf00d856f0592da2013e8255a8b439051da2206e6dfcf8",
       "origin": "ai"
@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=9173].simpleDesc[abilityID=9173].simpleDesc": {
-      "pl": "— opis skrócony] Wszyscy sojusznicy zyskują 2 [AttackUp]",
+      "pl": "Wszyscy sojusznicy zyskują 2 [AttackUp]",
       "kr_sha256": "cb166de4dbe54eb8bbe1a873d5a49fa9c5dc4b2f8cbb185433d13f80deb212de",
       "en_sha256": "a5a439baa658534406d6cd913d66d7169cc2bb1ab15c6d90973e8f7ceaa5ca30",
       "origin": "ai"
@@ -361,13 +361,13 @@
       "origin": "ai"
     },
     "dataList[id=9175].simpleDesc[abilityID=91751].simpleDesc": {
-      "pl": "— opis skrócony] Wszyscy sojusznicy zyskują [AttackUp] w liczbie równej liczbie wrogów z Poczytalnością -45",
+      "pl": "Wszyscy sojusznicy zyskują [AttackUp] w liczbie równej liczbie wrogów z Poczytalnością -45",
       "kr_sha256": "489136582b50d98cd42b50aa39f1c864432c0593e1eed644a7f5470cafd12e5b",
       "en_sha256": "c8c3e0e6af03150002833604be32665f1512c7421dcae003a99b056b00485350",
       "origin": "ai"
     },
     "dataList[id=9175].simpleDesc[abilityID=9175].simpleDesc": {
-      "pl": "— opis skrócony] Odzyskuje Poczytalność proporcjonalnie do Zatonięcia celu",
+      "pl": "Odzyskuje Poczytalność proporcjonalnie do Zatonięcia celu",
       "kr_sha256": "b4143681c04d3f2e1fc6f2f3fd85e5150d0d66eae6045a7014f42bf3a4730fbd",
       "en_sha256": "6bb4bd83c61df6f19dbf00d856f0592da2013e8255a8b439051da2206e6dfcf8",
       "origin": "ai"
@@ -385,13 +385,13 @@
       "origin": "ai"
     },
     "dataList[id=9176].simpleDesc[abilityID=91761].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Spadek Poziomu Obrony",
+      "pl": "Nakłada Spadek Poziomu Obrony",
       "kr_sha256": "669db5abb80ab60e61ea14632db54280a1f5a648aaf3d6d3a741ad79d644fa96",
       "en_sha256": "a550233d7487f7f137ffc05a8673ce243c05e4337c739b40ee3c2597cd1f1cc7",
       "origin": "ai"
     },
     "dataList[id=9176].simpleDesc[abilityID=91762].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Wzrost Poziomu Ataku",
+      "pl": "Nakłada Wzrost Poziomu Ataku",
       "kr_sha256": "60a07eb8942eeed654824e1cefa10a62b28aaba897f9304a6d17f64e071c46ce",
       "en_sha256": "c0f4a49f1f4e6612ae7caf215492bc40f71da93382402b9ac6981b9d0869cc60",
       "origin": "ai"
@@ -403,13 +403,13 @@
       "origin": "ai"
     },
     "dataList[id=9176].simpleDesc[abilityID=91764].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Zatonięcie",
+      "pl": "Nakłada Zatonięcie",
       "kr_sha256": "14a077a5ee56f90d6796ae3a913d2709851bbf56d523d0a164210ac9b1c75030",
       "en_sha256": "f36fa359a7a98da352edb84345b6accbfff54f31e54c082d389da6d8f44c0490",
       "origin": "ai"
     },
     "dataList[id=9176].simpleDesc[abilityID=91765].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Moc Monet",
+      "pl": "Zyskuje Moc Monet",
       "kr_sha256": "bf5c2f7caf0566d5727d3311c773e60fc5d72f182b7b3d22268aa293e274bd3f",
       "en_sha256": "8e383fecb177f664831ae26c492a26e77c42d41f19fbc22373011662524bb135",
       "origin": "ai"
@@ -421,19 +421,19 @@
       "origin": "ai"
     },
     "dataList[id=9176].simpleDesc[abilityID=91767].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Refluks",
+      "pl": "Nakłada Refluks",
       "kr_sha256": "34a0cdf88afdd9382e9dd5d35d0149f5ba27c141eacef193b02d5408285faf2f",
       "en_sha256": "d20a5336b84fdf1dd9e81f4c77dce0b30cbc8c4272221e5194e53872cf93e872",
       "origin": "ai"
     },
     "dataList[id=9176].simpleDesc[abilityID=91768].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Refluks",
+      "pl": "Nakłada Refluks",
       "kr_sha256": "34a0cdf88afdd9382e9dd5d35d0149f5ba27c141eacef193b02d5408285faf2f",
       "en_sha256": "d20a5336b84fdf1dd9e81f4c77dce0b30cbc8c4272221e5194e53872cf93e872",
       "origin": "ai"
     },
     "dataList[id=9176].simpleDesc[abilityID=9176].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada Zatonięcie",
+      "pl": "Nakłada Zatonięcie",
       "kr_sha256": "14a077a5ee56f90d6796ae3a913d2709851bbf56d523d0a164210ac9b1c75030",
       "en_sha256": "f36fa359a7a98da352edb84345b6accbfff54f31e54c082d389da6d8f44c0490",
       "origin": "ai"
@@ -451,7 +451,7 @@
       "origin": "ai"
     },
     "dataList[id=9178].simpleDesc[abilityID=9178].simpleDesc": {
-      "pl": "— opis skrócony] Zużywa 1 Moc Oddechu, by zwiększyć Liczniki Oddechu o 1",
+      "pl": "Zużywa 1 Moc Oddechu, by zwiększyć Liczniki Oddechu o 1",
       "kr_sha256": "f53caa9ff263fdaae581a229edde1ac5b6d2935a02b7ee9521a22a0b4248f01f",
       "en_sha256": "43adf7c1a32e3cef123323283b5d8b57176365f9ed57989753b3fc1692a6b63b",
       "origin": "ai"
@@ -469,25 +469,25 @@
       "origin": "ai"
     },
     "dataList[id=9180].simpleDesc[abilityID=91801].simpleDesc": {
-      "pl": "— opis skrócony] Nakłada 2 Pośpiech, 1 Wzrost Poziomu Ataku i 1 Wzrost Obrażeń",
+      "pl": "Nakłada 2 Pośpiech, 1 Wzrost Poziomu Ataku i 1 Wzrost Obrażeń",
       "kr_sha256": "fb44fcabe13102d985cc171a91dce206f3d949f6505b26d26a68f4759d9ec61f",
       "en_sha256": "3ef6f0c7ee75173d18cba1c6194ad88f6b7f2da8eb6c9f6bbfbd2bf199ec7bca",
       "origin": "ai"
     },
     "dataList[id=9180].simpleDesc[abilityID=91802].simpleDesc": {
-      "pl": "— opis skrócony] Za każde zyskanie Mocy Oddechu efektem Umiejętności zyskuje dodatkowo Moc i Liczniki",
+      "pl": "Za każde zyskanie Mocy Oddechu efektem Umiejętności zyskuje dodatkowo Moc i Liczniki",
       "kr_sha256": "86da8de8215b4db8473b536bb2b767449228d7faa33b89379d6f46a117f65cbd",
       "en_sha256": "9e96810706b6404e2980d7d7415306e088254bd054765c2f533d8d93049ad938",
       "origin": "ai"
     },
     "dataList[id=9180].simpleDesc[abilityID=91803].simpleDesc": {
-      "pl": "— opis skrócony] Odrzuca Umiejętność o najniższej Randze ze slotów Umiejętności",
+      "pl": "Odrzuca Umiejętność o najniższej Randze ze slotów Umiejętności",
       "kr_sha256": "f2afcc037764cb5087a5f4d8a7122d9a966cf21d01e0b42742fdd9f6b3a55b52",
       "en_sha256": "1122fd5a34075de6c90f89791a7d3c061a8c113cc861ba8f4ae9a419ec0fe01f",
       "origin": "ai"
     },
     "dataList[id=9180].simpleDesc[abilityID=9180].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Liczniki Oddechu",
+      "pl": "Zyskuje Liczniki Oddechu",
       "kr_sha256": "7c9ec55101931a6c8df1b3856c502659d503d624d1609f612f705f1c5d715777",
       "en_sha256": "7efe1354189f50b9c34124f439edd4968b8e79a11a93b10bbc0726eced6d5ea9",
       "origin": "ai"
@@ -499,13 +499,13 @@
       "origin": "ai"
     },
     "dataList[id=9181].name": {
-      "pl": "Miniatura Telepole",
+      "pl": "Miniaturowy Słup Telegraficzny",
       "kr_sha256": "6178fed6c40a9532bcc1c43aeb58193d9dd8a6c9d01c22c723fc9e69af3ef5ad",
       "en_sha256": "5097b5872fdbd3c435912bf178ae1976f1c539ffbd04f592ce1944789d845ffb",
       "origin": "ai"
     },
     "dataList[id=9181].simpleDesc[abilityID=9181].simpleDesc": {
-      "pl": "— opis skrócony] Zwiększa własne Liczniki [Charge] proporcjonalnie do zużytych Liczników [Charge]",
+      "pl": "Zwiększa własne Liczniki [Charge] proporcjonalnie do zużytych Liczników [Charge]",
       "kr_sha256": "f47518a02c5c0c24c446f896a0bb083f98295802f4a5d37781b125b612d297a6",
       "en_sha256": "8ea88ef035fdeea0528ef2ab7e71ebcba1cfe6b1ca7c7c027019ea64867e297e",
       "origin": "ai"
@@ -523,13 +523,13 @@
       "origin": "ai"
     },
     "dataList[id=9183].simpleDesc[abilityID=91831].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Liczniki [Charge] lub 1 [AttackDmgUp] zależnie od Liczników [Charge]",
+      "pl": "Zyskuje Liczniki [Charge] lub 1 [AttackDmgUp] zależnie od Liczników [Charge]",
       "kr_sha256": "c2bfad1fa698c1e89f662ed90b5064346a3114593e8da3e0497774479958c80c",
       "en_sha256": "899793a09883378420a7f155c3eaea719a3db85d149476e909b87a3891f9e462",
       "origin": "ai"
     },
     "dataList[id=9183].simpleDesc[abilityID=9183].simpleDesc": {
-      "pl": "— opis skrócony] Zwiększa własne Liczniki [Charge] proporcjonalnie do zużytych Liczników [Charge]",
+      "pl": "Zwiększa własne Liczniki [Charge] proporcjonalnie do zużytych Liczników [Charge]",
       "kr_sha256": "f47518a02c5c0c24c446f896a0bb083f98295802f4a5d37781b125b612d297a6",
       "en_sha256": "8ea88ef035fdeea0528ef2ab7e71ebcba1cfe6b1ca7c7c027019ea64867e297e",
       "origin": "ai"
@@ -547,19 +547,19 @@
       "origin": "ai"
     },
     "dataList[id=9184].simpleDesc[abilityID=91841].simpleDesc": {
-      "pl": "— opis skrócony] Zwiększa Liczniki [Charge] proporcjonalnie do zużytych; na następną turę zyskuje [PlusCoinValueUp]",
+      "pl": "Zwiększa Liczniki [Charge] proporcjonalnie do zużytych; na następną turę zyskuje [PlusCoinValueUp]",
       "kr_sha256": "30422b103f8e23444c51e69076b0ddcb813a959ea698e2beb60fa5577e39757a",
       "en_sha256": "ca74c1bd5c33b59749dfc9d181bc5b9b5eaf2b621d8d496aaa69262fb3c4925d",
       "origin": "ai"
     },
     "dataList[id=9184].simpleDesc[abilityID=91842].simpleDesc": {
-      "pl": "— opis skrócony] Na koniec ataku Umiejętnością 3 zużywającą [Charge] dodaje 1 Umiejętność 3 do listy Umiejętności",
+      "pl": "Na koniec ataku Umiejętnością 3 zużywającą [Charge] dodaje 1 Umiejętność 3 do listy Umiejętności",
       "kr_sha256": "87c89877826b320620e08942a000d89d76722bc080430d374426f3f5fb86be18",
       "en_sha256": "b83b8bd0a1b51569ea7f9da95e001b425eb9c0f3f174ce3cc05012104442e130",
       "origin": "ai"
     },
     "dataList[id=9184].simpleDesc[abilityID=9184].simpleDesc": {
-      "pl": "— opis skrócony] Zyskuje Liczniki [Charge] lub 1 [AttackDmgUp] zależnie od Liczników [Charge]",
+      "pl": "Zyskuje Liczniki [Charge] lub 1 [AttackDmgUp] zależnie od Liczników [Charge]",
       "kr_sha256": "c2bfad1fa698c1e89f662ed90b5064346a3114593e8da3e0497774479958c80c",
       "en_sha256": "899793a09883378420a7f155c3eaea719a3db85d149476e909b87a3891f9e462",
       "origin": "ai"

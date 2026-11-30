@@ -965,38 +965,38 @@ The two Sinners had a head start, but it didn't take very long before we caught 
 **Rodion:** You're...
 **Hong Lu:** Rodya~ Dante~ The culprit ran that way!
 **Rodion:** You're... The Time Ripper.
-**The Time Ripper:** Correct.
+**Rozpruwacz Czasu:** Correct.
 **Rodion:** …!
 **Dante:** This isn't good... It'll take a while for Hong Lu and Ryōshū to get here...!
-**The Time Ripper:** But before we get down to business, allow me to make a few corrections.
-**The Time Ripper:** One. I am no longer bound to an organization like the Yurodiviye.
-**The Time Ripper:** In fact, I found their hypocrisy detestable. Did you know that even the Yurodiviye do not use their hours equally amongst one another? That is why I have chosen action.
-**The Time Ripper:** Two. I am not 'killing time'. You will not compare my crusade to something so hollow.
-**The Time Ripper:** I merely reap the dying hours... to share it among those who need it most.
-**The Time Ripper:** You may call me the Time Saint instead.
+**Rozpruwacz Czasu:** But before we get down to business, allow me to make a few corrections.
+**Rozpruwacz Czasu:** One. I am no longer bound to an organization like the Yurodiviye.
+**Rozpruwacz Czasu:** In fact, I found their hypocrisy detestable. Did you know that even the Yurodiviye do not use their hours equally amongst one another? That is why I have chosen action.
+**Rozpruwacz Czasu:** Two. I am not 'killing time'. You will not compare my crusade to something so hollow.
+**Rozpruwacz Czasu:** I merely reap the dying hours... to share it among those who need it most.
+**Rozpruwacz Czasu:** You may call me the Time Saint instead.
 **Rodion:** What... the hell are you talking about? Shut up and—
-**The Time Ripper:** All this is flying over your head, isn't it? You poor little thing, starved for even a morsel of praise...
-**The Time Ripper:** This is both a correction of your ignorance, and our final warning.
-**The Time Ripper:** If you wish to capture me... no, us... then you must be prepared to pay the price in time.
+**Rozpruwacz Czasu:** All this is flying over your head, isn't it? You poor little thing, starved for even a morsel of praise...
+**Rozpruwacz Czasu:** This is both a correction of your ignorance, and our final warning.
+**Rozpruwacz Czasu:** If you wish to capture me... no, us... then you must be prepared to pay the price in time.
 **Rodion:** Was that an attempt at a threat? Ha, do you seriously think you can scare me like that?
 **Rodion:** Sure, you're the big, scary 'Time Ripper', but I've got ya all figured out. I know your patterns. There's something staying your hand, isn't there? Whether it's your creed, some kind of a design flaw in your tech... you can't touch my time.
 **Rodion:** How'd ya like this ace detective's deductions, huh? Fuhu.
-**The Time Ripper:** Half right. But you have given me two more corrections to make.
-**The Time Ripper:** One. I am not the one killing time. It's you, and everyone like you who's killing time.
-**The Time Ripper:** Two. Indeed, we cannot rip time away from just anyone, no. But... I can take yours.
-**The Time Ripper:** Because you, at this very moment...
-**The Time Ripper:** ... are mired in tedium.
+**Rozpruwacz Czasu:** Half right. But you have given me two more corrections to make.
+**Rozpruwacz Czasu:** One. I am not the one killing time. It's you, and everyone like you who's killing time.
+**Rozpruwacz Czasu:** Two. Indeed, we cannot rip time away from just anyone, no. But... I can take yours.
+**Rozpruwacz Czasu:** Because you, at this very moment...
+**Rozpruwacz Czasu:** ... are mired in tedium.
 **Rodion:** … What?
-**The Time Ripper:** Just biding the time, aren't you? Waiting for something to happen. Killing time.
-**The Time Ripper:** We are merely taking back the time that you would have killed anyway.
+**Rozpruwacz Czasu:** Just biding the time, aren't you? Waiting for something to happen. Killing time.
+**Rozpruwacz Czasu:** We are merely taking back the time that you would have killed anyway.
 **Rodion:** Hah, ha... haha...
-**The Time Ripper:** Swing that axe and you might carve a small chunk of our flesh. But...
-**The Time Ripper:** ... We... will rip a chunk out of your existence.
-**The Time Ripper:** You will stir awake when the clock strikes four, in fifty-years' time; having done nothing, having lived through nothing, all in the blink of an eye.
-**The Time Ripper:** That's when it shall dawn on you, that despair. It'll all come rushing in like a flood; that disparity, the unfamiliarity... of all the time you killed.
-**The Time Ripper:** ... Every pain a reminder of every single second you've killed, thinking about how tedious it all is.
+**Rozpruwacz Czasu:** Swing that axe and you might carve a small chunk of our flesh. But...
+**Rozpruwacz Czasu:** ... We... will rip a chunk out of your existence.
+**Rozpruwacz Czasu:** You will stir awake when the clock strikes four, in fifty-years' time; having done nothing, having lived through nothing, all in the blink of an eye.
+**Rozpruwacz Czasu:** That's when it shall dawn on you, that despair. It'll all come rushing in like a flood; that disparity, the unfamiliarity... of all the time you killed.
+**Rozpruwacz Czasu:** ... Every pain a reminder of every single second you've killed, thinking about how tedious it all is.
 **Rodion:** …….
-**The Time Ripper:** You look scared. I—we—like that look in your eyes.
+**Rozpruwacz Czasu:** You look scared. I—we—like that look in your eyes.
 Rodya stood there, completely frozen. No one could stop the Time Ripper as he walked away from us. Not me, not Rodya.
 **Ryōshū:** The culprit. Where are they?
 **Rodion:** I... I thought I could take them on. But... when I came face-to-face with the Ripper, I...
@@ -1146,29 +1146,29 @@ I thought the condition of getting exempt from our Time Tax was that we had to c
 **Dante:** Will this really work?
 **Ryōshū:** Tsk. Annoying.
 **Rodion:** ... Shh, let's hide.
-**The Time Ripper:** …….
+**Rozpruwacz Czasu:** …….
 **Hong Lu:** Hiya. I've been waiting for you.
 **Dante:** …….
 **Rodion:** ... Did he just say 'Hiya' to the Ripper...?
-**The Time Ripper:** How interesting... Not only did you know that I'd be coming here, but you also had the manners to extend your greetings?
-**The Time Ripper:** I see. You've been tailing us this whole time.
+**Rozpruwacz Czasu:** How interesting... Not only did you know that I'd be coming here, but you also had the manners to extend your greetings?
+**Rozpruwacz Czasu:** I see. You've been tailing us this whole time.
 **Hong Lu:** Hehe, of course. You were right under our noses all this time, weren't you?
-**The Time Ripper:** You're one of those fools playing pretend as a detective, aren't you? Killing time...
+**Rozpruwacz Czasu:** You're one of those fools playing pretend as a detective, aren't you? Killing time...
 **Hong Lu:** You're right. Say, can you teach me how to make the most of my time?
-**The Time Ripper:** Give us your time and we might tell you.
-**The Time Ripper:** What, thirty hours? What is this, a bloody joke? That ain't enough.
-**The Time Ripper:** Just think about all those hours we've lost fleeing from these sods! We could've spent that time ripping more hours from others. I say that it's only fair that we take 300 hours from him.
-**The Time Ripper:** Agreed. He's one of the Nest's lackeys... working with those filthy watch chains of T Corp... He deserves it. If we let him go, he'll only bring further trouble. Let's show them what happens to those that oppose us.
-**The Time Ripper:** Seconded. Let's try to extract the exact amount of hours that evenly splits into twelve pieces.
-**The Time Ripper:** Sod it, let's stab as deep as we can go! We don't want the repeat of the fat cat at the factory, do we? We're aiming straight for the center. We're not letting this bastard slip away with just a gash of a hundred hours!
-**The Time Ripper:** Silence. I will decide the time. We will stab as deep as we can and rip a thousand hours from him. That should be more than enough time for us to happily share.
-**The Time Ripper:** Well, I suppose we'll be losing our sense of taste for the next thousand hours. If we divide the burden of thousand hours equally amongst one 'nother... yeah, I can roll with that.
+**Rozpruwacz Czasu:** Give us your time and we might tell you.
+**Rozpruwacz Czasu:** What, thirty hours? What is this, a bloody joke? That ain't enough.
+**Rozpruwacz Czasu:** Just think about all those hours we've lost fleeing from these sods! We could've spent that time ripping more hours from others. I say that it's only fair that we take 300 hours from him.
+**Rozpruwacz Czasu:** Agreed. He's one of the Nest's lackeys... working with those filthy watch chains of T Corp... He deserves it. If we let him go, he'll only bring further trouble. Let's show them what happens to those that oppose us.
+**Rozpruwacz Czasu:** Seconded. Let's try to extract the exact amount of hours that evenly splits into twelve pieces.
+**Rozpruwacz Czasu:** Sod it, let's stab as deep as we can go! We don't want the repeat of the fat cat at the factory, do we? We're aiming straight for the center. We're not letting this bastard slip away with just a gash of a hundred hours!
+**Rozpruwacz Czasu:** Silence. I will decide the time. We will stab as deep as we can and rip a thousand hours from him. That should be more than enough time for us to happily share.
+**Rozpruwacz Czasu:** Well, I suppose we'll be losing our sense of taste for the next thousand hours. If we divide the burden of thousand hours equally amongst one 'nother... yeah, I can roll with that.
 **Dante:** Huh... it's almost like there are multiple personalities in there, all taking turns to speak...
 The culprit wasn't the only one who suddenly began to behave strangely. Hong Lu did, too.
 His face relaxed into a tranquil look, as though he was ready to let something go.  ... Or perhaps... that was an expression of liberation.
 **Hong Lu:** A thousand hours...
 **Hong Lu:** Will a thousand hours have passed in the blink of an eye?
-**The Time Ripper:** Yes. And there will be no pain. Only the despair that awaits you upon your awakening.
+**Rozpruwacz Czasu:** Yes. And there will be no pain. Only the despair that awaits you upon your awakening.
 **Hong Lu:** Then... I like that.
 **Hong Lu:** Rip my time away.
 **Dante:** …!
@@ -1176,14 +1176,14 @@ His face relaxed into a tranquil look, as though he was ready to let something g
 **Ryōshū:** A time-tearing razor, is it?
 **Assistant** (*T Corp.*): So that is the core of the power that extracts time. Though it was no invention at all, but a Distortion...
 **Assistant:** My, this is still highly fascinating! So this is the kind of power that a Distortion can grant? Powers that only one could have dreamt of...
-**The Time Ripper:** …!
+**Rozpruwacz Czasu:** …!
 **Hong Lu:** …….
 After a lengthy silence, as though the world itself had come to a grinding halt...
-**The Time Ripper:** Why... can't we rip away your time?
+**Rozpruwacz Czasu:** Why... can't we rip away your time?
 **Hong Lu:** I see. Everything went according to plan. It's all... so same.
 **Hong Lu:** I blinked, but the world is just as familiar and changeless as ever.
-**The Time Ripper:** Wh-what...?!
-**The Time Ripper:** We've walked right into a trap, you daft idiots! Don't you understand?!
+**Rozpruwacz Czasu:** Wh-what...?!
+**Rozpruwacz Czasu:** We've walked right into a trap, you daft idiots! Don't you understand?!
 **Ryōshū:** Detectives. A.O.T.S.
 **Dante:** Phew... that's a relief. Had me worried for a moment there...
 About 30 minutes ago...
@@ -1230,9 +1230,9 @@ About 30 minutes ago...
 
 #### Clock Tower
 
-**The Time Ripper:** Have you ever wept in such deep longing for that extra minute, that extra second you let slip through your fingers?
-**The Time Ripper:** Where you wished that your heart would forever sleep, for its every beat was but a painful reminder of the merciless march of time?
-**The Time Ripper:** I don't suppose you have... Because you all have plenty of time to spare...
+**Rozpruwacz Czasu:** Have you ever wept in such deep longing for that extra minute, that extra second you let slip through your fingers?
+**Rozpruwacz Czasu:** Where you wished that your heart would forever sleep, for its every beat was but a painful reminder of the merciless march of time?
+**Rozpruwacz Czasu:** I don't suppose you have... Because you all have plenty of time to spare...
 With that, the Time Ripper slips into the shimmering portal.
 **Meursault:** A Mirror Dungeon of the Fathoms. It appears to be the same kind as the one we have seen before.
 **Rodion:** …….
@@ -1306,19 +1306,19 @@ Can't wait for the moment that won't come.
 Now is the time for action.
 I'll find everyone so content with killing their time.
 And I'll...
-**The Time Ripper:** Though a clock may look as though it turns evenly on the outside... the cogs that make up the clockwork within each turn at disparate rates.
-**The Time Ripper:** Some living forty-four hour days. Some living four hour days.
-**The Time Ripper:** I—we—are not like the Yurodiviye. We know that we must take action.
+**Rozpruwacz Czasu:** Though a clock may look as though it turns evenly on the outside... the cogs that make up the clockwork within each turn at disparate rates.
+**Rozpruwacz Czasu:** Some living forty-four hour days. Some living four hour days.
+**Rozpruwacz Czasu:** I—we—are not like the Yurodiviye. We know that we must take action.
 **Rodion:** …….
 **Heathcliff:** So that's... what you've turned yourself into?
-**The Time Ripper:** Within me is a place where all may live in equal hours. Our nest.
-**The Time Ripper:** A place for all who have felt the very same pain.
+**Rozpruwacz Czasu:** Within me is a place where all may live in equal hours. Our nest.
+**Rozpruwacz Czasu:** A place for all who have felt the very same pain.
 **Meursault:** Your explanations fail to justify your 'timekilling'.
-**The Time Ripper:** Yet I am not the Timekiller.
-**The Time Ripper:** It is the people of the City who have been slaughtering time!
-**The Time Ripper:** No one even took a moment to doubt that the Clock Tower may have been broken. Instead, they stopped at merely complaining that it was a 'slow day' and that they should just 'pass the time'!
-**The Time Ripper:** ... Killing... time...
-**The Time Ripper:** I saved the dying times from their wasteful clutches. Will you still claim that I am... in the wrong?
+**Rozpruwacz Czasu:** Yet I am not the Timekiller.
+**Rozpruwacz Czasu:** It is the people of the City who have been slaughtering time!
+**Rozpruwacz Czasu:** No one even took a moment to doubt that the Clock Tower may have been broken. Instead, they stopped at merely complaining that it was a 'slow day' and that they should just 'pass the time'!
+**Rozpruwacz Czasu:** ... Killing... time...
+**Rozpruwacz Czasu:** I saved the dying times from their wasteful clutches. Will you still claim that I am... in the wrong?
 
 ### Etap 12
 
@@ -1326,33 +1326,33 @@ And I'll...
 
 #### Mirror Dungeon of the Fathoms
 
-**The Time Ripper:** Tsk, irritating little tricks...
-**The Time Ripper:** Oi, remember what you said earlier? Might be the time to put that to use.
-**The Time Ripper:** But... I'm sorry, doesn't that use too much time?
-**The Time Ripper:** It drains too much time from all of us!
-**The Time Ripper:** Shush, my friends...
-**The Time Ripper:** Letting this drag on for any longer will cost us more in the long term.
-**The Time Ripper:** This attack will surely eliminate them.
-**The Time Ripper:** Think of how much time we will save by taking care of them here and now. We shall share this burden of time together.
+**Rozpruwacz Czasu:** Tsk, irritating little tricks...
+**Rozpruwacz Czasu:** Oi, remember what you said earlier? Might be the time to put that to use.
+**Rozpruwacz Czasu:** But... I'm sorry, doesn't that use too much time?
+**Rozpruwacz Czasu:** It drains too much time from all of us!
+**Rozpruwacz Czasu:** Shush, my friends...
+**Rozpruwacz Czasu:** Letting this drag on for any longer will cost us more in the long term.
+**Rozpruwacz Czasu:** This attack will surely eliminate them.
+**Rozpruwacz Czasu:** Think of how much time we will save by taking care of them here and now. We shall share this burden of time together.
 
 *— W trakcie walki —*
 
-**The Time Ripper:** N-no, this doesn't make sense! That had to work...! More tricks, is it...?!
-**The Time Ripper:** Oi, wait up. You took five hours from me earlier. What's up with you taking another three hours from me? You only took two from that sod.
-**The Time Ripper:** We will settle that as soon as we deal with this present threat. Focus on the battle for now.
-**The Time Ripper:** Deal with this present threat when?! In three hours? Four? This fight's been goin' on for too bloody long!
-**The Time Ripper:** I understand. That is why we must all sacrifice our collective time to—
-**The Time Ripper:** Nope. I ain't givin' you more than an hour of my time. Take more from the rest. I got the short end of the stick last time when the numbers didn't evenly divide by twel—
-**The Time Ripper:** Shut up about the 'last time'! You're just an uneducated fool who doesn't even understand basic additions and subtractions...
-**The Time Ripper:** Oi, what the hell was that? Who said that?! It's the new one, innit?
+**Rozpruwacz Czasu:** N-no, this doesn't make sense! That had to work...! More tricks, is it...?!
+**Rozpruwacz Czasu:** Oi, wait up. You took five hours from me earlier. What's up with you taking another three hours from me? You only took two from that sod.
+**Rozpruwacz Czasu:** We will settle that as soon as we deal with this present threat. Focus on the battle for now.
+**Rozpruwacz Czasu:** Deal with this present threat when?! In three hours? Four? This fight's been goin' on for too bloody long!
+**Rozpruwacz Czasu:** I understand. That is why we must all sacrifice our collective time to—
+**Rozpruwacz Czasu:** Nope. I ain't givin' you more than an hour of my time. Take more from the rest. I got the short end of the stick last time when the numbers didn't evenly divide by twel—
+**Rozpruwacz Czasu:** Shut up about the 'last time'! You're just an uneducated fool who doesn't even understand basic additions and subtractions...
+**Rozpruwacz Czasu:** Oi, what the hell was that? Who said that?! It's the new one, innit?
 **Dante:** They're starting to fight each other.
 **Hong Lu:** Ah, I get it. You're saying that now is our chance, right?
 
 *— W trakcie walki —*
 
-**The Time Ripper:** Bloody hell, this is really gettin' on my nerves. Oi!
-**The Time Ripper:** Quit hidin' us, yeah? Give us a proper view!
-**The Time Ripper:** Dammit... I hoped that I wouldn't have to show them my true form...
+**Rozpruwacz Czasu:** Bloody hell, this is really gettin' on my nerves. Oi!
+**Rozpruwacz Czasu:** Quit hidin' us, yeah? Give us a proper view!
+**Rozpruwacz Czasu:** Dammit... I hoped that I wouldn't have to show them my true form...
 Though we couldn't be sure if there were multiple personalities in the Ripper's head, or if it was truly the voice of the 'many', we did hear several voices of varying pitches echoing from all corners of the room.
 The Time Ripper, cornered, grabs the lapels of his long coat, and...
 **Ryōshū:** …!
@@ -1365,15 +1365,15 @@ The Time Ripper, cornered, grabs the lapels of his long coat, and...
 
 #### Clock Tower
 
-**The Time Ripper:** …….
+**Rozpruwacz Czasu:** …….
 **Assistant** (*T Corp.*): "If only I had 10 more minutes...! No, a minute, a few more seconds, even...!"
 **Assistant:** "I could've changed so much more if only I had the time...!"
 **Assistant:** ... Or so I thought, once upon a time.
-**The Time Ripper:** S...o...
-**The Time Ripper:** What... did you do...? Did you... even try to change... anything...?
+**Rozpruwacz Czasu:** S...o...
+**Rozpruwacz Czasu:** What... did you do...? Did you... even try to change... anything...?
 **Assistant:** Believe it or not...
 **Assistant:** I am the creator of every change you see around you.
-**The Time Ripper:** …….
+**Rozpruwacz Czasu:** …….
 **Assistant:** I know, I know. I know what the burning question is. "What changes?!", right? Because, at the end of the day, this place became no different from the other horrible, horrible Nests. There's so much pain here... just like any other place in the City.
 **Assistant:** So... listen up, and listen close. Because there's only one way to truly be free from suffering.
 **Assistant:** Stopping time.

@@ -419,10 +419,10 @@ Moneta 1: ta jednostka otrzymuje obrażenia stałe równe Mocy Końcowej tej Umi
 *Od ulepszenia 1:* ta Umiejętność nie zużywa zasobów E.G.O  
 [Niestarciowy]  
 zadaje +2% obrażeń za każde [Klin Pogrzebania Kwiatów [埋花櫼]] na tej jednostce (maks. 6%)  
-zadaje +4% obrażeń za każde [Splamiona Krew] na tej jednostce (maks. 20%)  
+zadaje +4% obrażeń za każde [Skażona Krew] na tej jednostce (maks. 20%)  
 [Przy Użyciu] przy 5+ [Rozdarcie] głównego celu Moc Monety +1  
-[Przy Użyciu] przy 3+ [Splamiona Krew] Waga Ataku +1, Moc Bazowa +1  
-[Koniec Ataku] usuwa [Klin Pogrzebania Kwiatów [埋花櫼]] i [Splamiona Krew] od tej jednostki, po czym ginie  
+[Przy Użyciu] przy 3+ [Skażona Krew] Waga Ataku +1, Moc Bazowa +1  
+[Koniec Ataku] usuwa [Klin Pogrzebania Kwiatów [埋花櫼]] i [Skażona Krew] od tej jednostki, po czym ginie  
 Moneta 1: [Przy Trafieniu] Nakłada +3 Licznika [Rozdarcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
 Moneta 3: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
@@ -431,11 +431,11 @@ Moneta 4: [Przy Trafieniu] Nakłada 2 [Rozdarcie]
 *Od ulepszenia 3:* ta Umiejętność nie zużywa zasobów E.G.O  
 [Niestarciowy]  
 zadaje +3% (maks. 9%) obrażeń za każde [Klin Pogrzebania Kwiatów [埋花櫼]] na tej jednostce  
-zadaje +6% (maks. 30%) obrażeń za każde [Splamiona Krew] na tej jednostce  
+zadaje +6% (maks. 30%) obrażeń za każde [Skażona Krew] na tej jednostce  
 [Przy Użyciu] Moc Monety +1 za każde 5 [Rozdarcie] głównego celu (maks. 2)  
-[Przy Użyciu] przy 3+ [Splamiona Krew] Waga Ataku +1, Moc Bazowa +1  
-- przy 4+ [Splamiona Krew] zamiast tego Waga Ataku +2, Moc Bazowa +2  
-[Koniec Ataku] usuwa [Klin Pogrzebania Kwiatów [埋花櫼]] i [Splamiona Krew] od tej jednostki, po czym ginie  
+[Przy Użyciu] przy 3+ [Skażona Krew] Waga Ataku +1, Moc Bazowa +1  
+- przy 4+ [Skażona Krew] zamiast tego Waga Ataku +2, Moc Bazowa +2  
+[Koniec Ataku] usuwa [Klin Pogrzebania Kwiatów [埋花櫼]] i [Skażona Krew] od tej jednostki, po czym ginie  
 Moneta 1: [Przy Trafieniu] nakłada +3 Licznika [Rozdarcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
 Moneta 3: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
@@ -444,12 +444,12 @@ Moneta 4: [Przy Trafieniu] Nakłada 2 [Rozdarcie]
 *Od ulepszenia 4:* ta Umiejętność nie zużywa zasobów E.G.O  
 [Niestarciowy]  
 zadaje +3% obrażeń za każde [Klin Pogrzebania Kwiatów [埋花櫼]] na tej jednostce (maks. 9%)  
-zadaje +6% obrażeń za każde [Splamiona Krew] na tej jednostce (maks. 30%)  
+zadaje +6% obrażeń za każde [Skażona Krew] na tej jednostce (maks. 30%)  
 [Przy Użyciu] Moc Monety +1 za każde 5 [Rozdarcie] głównego celu (maks. 3)  
-[Przy Użyciu] przy 3+ [Splamiona Krew] Waga Ataku +1, Moc Bazowa +1  
-- przy 4+ [Splamiona Krew] zamiast tego Waga Ataku +2, Moc Bazowa +2  
-- przy 5+ [Splamiona Krew] zamiast tego Waga Ataku +3, Moc Bazowa +3  
-[Koniec Ataku] usuwa [Klin Pogrzebania Kwiatów [埋花櫼]] i [Splamiona Krew] od tej jednostki, po czym ginie  
+[Przy Użyciu] przy 3+ [Skażona Krew] Waga Ataku +1, Moc Bazowa +1  
+- przy 4+ [Skażona Krew] zamiast tego Waga Ataku +2, Moc Bazowa +2  
+- przy 5+ [Skażona Krew] zamiast tego Waga Ataku +3, Moc Bazowa +3  
+[Koniec Ataku] usuwa [Klin Pogrzebania Kwiatów [埋花櫼]] i [Skażona Krew] od tej jednostki, po czym ginie  
 Moneta 1: [Przy Trafieniu] nakłada +3 Licznika [Rozdarcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  
 Moneta 3: [Przy Trafieniu] Nakłada 2 [Rozdarcie]  

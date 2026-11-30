@@ -6,9 +6,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 5-62
 
-- **Fala 1:** Threatening Gear Worshipper ×4 (poz. 40); Threatening Gear Worshipper ×1 (poz. 40) (wsparcie); Nimble Gear Worshipper ×1 (poz. 40) (wsparcie); Nimble Gear Worshipper ×1 (poz. 40) (wsparcie); Nimble Gear Worshipper ×1 (poz. 40) (wsparcie); Threatening Gear Worshipper ×1 (poz. 40) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 41) (wsparcie); Nimble Gear Worshipper ×1 (poz. 43) (wsparcie); Threatening Gear Worshipper ×1 (poz. 43) (wsparcie); Nimble Gear Worshipper ×1 (poz. 43) (wsparcie); Nimble Gear Worshipper ×1 (poz. 43) (wsparcie); Threatening Gear Worshipper ×1 (poz. 44) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 45) (wsparcie); Threatening Gear Worshipper ×1 (poz. 45) (wsparcie); Threatening Gear Worshipper ×1 (poz. 45) (wsparcie); Threatening Gear Worshipper ×1 (poz. 45) (wsparcie); Nimble Gear Worshipper ×1 (poz. 45) (wsparcie); Nimble Gear Worshipper ×1 (poz. 45) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 46) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 50) (wsparcie); Threatening Gear Worshipper ×1 (poz. 50) (wsparcie); Threatening Gear Worshipper ×1 (poz. 50) (wsparcie); Nimble Gear Worshipper ×1 (poz. 50) (wsparcie); Threatening Gear Worshipper ×1 (poz. 50) (wsparcie); Nimble Gear Worshipper ×1 (poz. 50) (wsparcie); Nimble Gear Worshipper ×1 (poz. 50) (wsparcie); Nimble Gear Worshipper ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Groźny Wyznawca Trybów ×4 (poz. 40); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 41) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 45) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 45) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 45) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 45) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 45) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 45) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 46) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 50) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 50) (wsparcie)
 
-#### Threatening Gear Worshipper
+#### Groźny Wyznawca Trybów
 
 *Wystąpienia: ×14 (poz. 40, 43, 44, 45, 50) · też jako wsparcie.*
 
@@ -62,7 +62,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 - **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
 - **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
-#### Nimble Gear Worshipper
+#### Zwinny Wyznawca Trybów
 
 *Wystąpienia: ×12 (poz. 40, 43, 45, 50) · też jako wsparcie.*
 
@@ -116,7 +116,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 - **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
 - **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
-#### Aggressive Gear Fanatic
+#### Agresywny Fanatyk Trybów
 
 *Wystąpienia: ×4 (poz. 41, 45, 46, 50) · też jako wsparcie.*
 
@@ -178,9 +178,9 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 ### Etap 5-63
 
-- **Fala 1:** Threatening Gear Worshipper ×4 (poz. 40); Nimble Gear Worshipper ×1 (poz. 40) (wsparcie); Threatening Gear Worshipper ×1 (poz. 40) (wsparcie); Nimble Gear Worshipper ×1 (poz. 40) (wsparcie); Nimble Gear Worshipper ×1 (poz. 40) (wsparcie); Threatening Gear Worshipper ×1 (poz. 40) (wsparcie); Nimble Gear Worshipper ×1 (poz. 40) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 40) (wsparcie); Threatening Gear Worshipper ×1 (poz. 40) (wsparcie); Nimble Gear Worshipper ×1 (poz. 40) (wsparcie); Threatening Gear Worshipper ×1 (poz. 40) (wsparcie); Nimble Gear Worshipper ×1 (poz. 40) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 41) (wsparcie); Nimble Gear Worshipper ×1 (poz. 41) (wsparcie); Threatening Gear Worshipper ×1 (poz. 41) (wsparcie); Nimble Gear Worshipper ×1 (poz. 41) (wsparcie); Threatening Gear Worshipper ×1 (poz. 41) (wsparcie); Threatening Gear Worshipper ×1 (poz. 41) (wsparcie); Nimble Gear Worshipper ×1 (poz. 41) (wsparcie); Threatening Gear Worshipper ×1 (poz. 41) (wsparcie); Nimble Gear Worshipper ×1 (poz. 41) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 42) (wsparcie); Threatening Gear Worshipper ×1 (poz. 42) (wsparcie); Nimble Gear Worshipper ×1 (poz. 42) (wsparcie); Threatening Gear Worshipper ×1 (poz. 42) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 42) (wsparcie); Nimble Gear Worshipper ×1 (poz. 42) (wsparcie); Threatening Gear Worshipper ×1 (poz. 42) (wsparcie); Nimble Gear Worshipper ×1 (poz. 42) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 42) (wsparcie); Threatening Gear Worshipper ×1 (poz. 43) (wsparcie); Nimble Gear Worshipper ×1 (poz. 43) (wsparcie); Threatening Gear Worshipper ×1 (poz. 43) (wsparcie); Threatening Gear Worshipper ×1 (poz. 43) (wsparcie); Nimble Gear Worshipper ×1 (poz. 43) (wsparcie); Threatening Gear Worshipper ×1 (poz. 43) (wsparcie); Nimble Gear Worshipper ×1 (poz. 43) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 44) (wsparcie); Threatening Gear Worshipper ×1 (poz. 44) (wsparcie); Nimble Gear Worshipper ×1 (poz. 44) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 44) (wsparcie); Threatening Gear Worshipper ×1 (poz. 44) (wsparcie); Nimble Gear Worshipper ×1 (poz. 44) (wsparcie); Threatening Gear Worshipper ×1 (poz. 44) (wsparcie); Nimble Gear Worshipper ×1 (poz. 44) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 45) (wsparcie); Threatening Gear Worshipper ×1 (poz. 46) (wsparcie); Nimble Gear Worshipper ×1 (poz. 46) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 47) (wsparcie); Threatening Gear Worshipper ×1 (poz. 47) (wsparcie); Nimble Gear Worshipper ×1 (poz. 47) (wsparcie); Threatening Gear Worshipper ×1 (poz. 47) (wsparcie); Nimble Gear Worshipper ×1 (poz. 47) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 47) (wsparcie); Threatening Gear Worshipper ×1 (poz. 47) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 48) (wsparcie); Threatening Gear Worshipper ×1 (poz. 48) (wsparcie); Threatening Gear Worshipper ×1 (poz. 48) (wsparcie); Nimble Gear Worshipper ×1 (poz. 48) (wsparcie); Threatening Gear Worshipper ×1 (poz. 48) (wsparcie); Nimble Gear Worshipper ×1 (poz. 48) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 49) (wsparcie); Threatening Gear Worshipper ×1 (poz. 49) (wsparcie); Threatening Gear Worshipper ×1 (poz. 49) (wsparcie); Threatening Gear Worshipper ×1 (poz. 49) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 50) (wsparcie); Threatening Gear Worshipper ×1 (poz. 49) (wsparcie); Threatening Gear Worshipper ×1 (poz. 49) (wsparcie); Threatening Gear Worshipper ×1 (poz. 49) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 50) (wsparcie); Threatening Gear Worshipper ×1 (poz. 49) (wsparcie); Threatening Gear Worshipper ×1 (poz. 49) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 50) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Groźny Wyznawca Trybów ×4 (poz. 40); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 40) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 41) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 42) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 42) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 42) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 44) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 44) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 45) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 46) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 46) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 47) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 47) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 47) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 47) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 47) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 47) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 47) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 48) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 48) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 48) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 48) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 48) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 48) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 50) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 50) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 50) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 50) (wsparcie)
 
-#### Threatening Gear Worshipper
+#### Groźny Wyznawca Trybów
 
 *Wystąpienia: ×37 (poz. 40, 41, 42, 43, 44, 46, 47, 48, 49) · też jako wsparcie.*
 
@@ -234,7 +234,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 - **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
 - **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
-#### Nimble Gear Worshipper
+#### Zwinny Wyznawca Trybów
 
 *Wystąpienia: ×24 (poz. 40, 41, 42, 43, 44, 46, 47, 48) · też jako wsparcie.*
 
@@ -288,7 +288,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 - **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
 - **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
-#### Aggressive Gear Fanatic
+#### Agresywny Fanatyk Trybów
 
 *Wystąpienia: ×16 (poz. 40, 41, 42, 44, 45, 47, 48, 49, 50) · też jako wsparcie.*
 
@@ -350,9 +350,9 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 ### Etap 5-64
 
-- **Fala 1:** Threatening Gear Worshipper ×4 (poz. 40); Threatening Gear Worshipper ×1 (poz. 40) (wsparcie); Nimble Gear Worshipper ×1 (poz. 40) (wsparcie); Nimble Gear Worshipper ×1 (poz. 40) (wsparcie); Nimble Gear Worshipper ×1 (poz. 40) (wsparcie); Threatening Gear Worshipper ×1 (poz. 40) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 41) (wsparcie); Nimble Gear Worshipper ×1 (poz. 43) (wsparcie); Threatening Gear Worshipper ×1 (poz. 43) (wsparcie); Nimble Gear Worshipper ×1 (poz. 43) (wsparcie); Nimble Gear Worshipper ×1 (poz. 43) (wsparcie); Threatening Gear Worshipper ×1 (poz. 44) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 45) (wsparcie); Threatening Gear Worshipper ×1 (poz. 45) (wsparcie); Threatening Gear Worshipper ×1 (poz. 45) (wsparcie); Threatening Gear Worshipper ×1 (poz. 45) (wsparcie); Nimble Gear Worshipper ×1 (poz. 45) (wsparcie); Nimble Gear Worshipper ×1 (poz. 45) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 46) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 50) (wsparcie); Threatening Gear Worshipper ×1 (poz. 50) (wsparcie); Threatening Gear Worshipper ×1 (poz. 50) (wsparcie); Nimble Gear Worshipper ×1 (poz. 50) (wsparcie); Threatening Gear Worshipper ×1 (poz. 50) (wsparcie); Nimble Gear Worshipper ×1 (poz. 50) (wsparcie); Nimble Gear Worshipper ×1 (poz. 50) (wsparcie); Nimble Gear Worshipper ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Groźny Wyznawca Trybów ×4 (poz. 40); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 41) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 45) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 45) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 45) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 45) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 45) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 45) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 46) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 50) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 50) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 50) (wsparcie)
 
-#### Threatening Gear Worshipper
+#### Groźny Wyznawca Trybów
 
 *Wystąpienia: ×14 (poz. 40, 43, 44, 45, 50) · też jako wsparcie.*
 
@@ -406,7 +406,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 - **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
 - **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
-#### Nimble Gear Worshipper
+#### Zwinny Wyznawca Trybów
 
 *Wystąpienia: ×12 (poz. 40, 43, 45, 50) · też jako wsparcie.*
 
@@ -460,7 +460,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 - **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
 - **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
-#### Aggressive Gear Fanatic
+#### Agresywny Fanatyk Trybów
 
 *Wystąpienia: ×4 (poz. 41, 45, 46, 50) · też jako wsparcie.*
 
@@ -522,9 +522,9 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 ### Etap 5-65
 
-- **Fala 1:** Threatening Gear Worshipper ×4 (poz. 40); Nimble Gear Worshipper ×1 (poz. 40) (wsparcie); Threatening Gear Worshipper ×1 (poz. 40) (wsparcie); Nimble Gear Worshipper ×1 (poz. 40) (wsparcie); Nimble Gear Worshipper ×1 (poz. 40) (wsparcie); Threatening Gear Worshipper ×1 (poz. 40) (wsparcie); Nimble Gear Worshipper ×1 (poz. 40) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 40) (wsparcie); Threatening Gear Worshipper ×1 (poz. 40) (wsparcie); Nimble Gear Worshipper ×1 (poz. 40) (wsparcie); Threatening Gear Worshipper ×1 (poz. 40) (wsparcie); Nimble Gear Worshipper ×1 (poz. 40) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 41) (wsparcie); Nimble Gear Worshipper ×1 (poz. 41) (wsparcie); Threatening Gear Worshipper ×1 (poz. 41) (wsparcie); Nimble Gear Worshipper ×1 (poz. 41) (wsparcie); Threatening Gear Worshipper ×1 (poz. 41) (wsparcie); Threatening Gear Worshipper ×1 (poz. 41) (wsparcie); Nimble Gear Worshipper ×1 (poz. 41) (wsparcie); Threatening Gear Worshipper ×1 (poz. 41) (wsparcie); Nimble Gear Worshipper ×1 (poz. 41) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 42) (wsparcie); Threatening Gear Worshipper ×1 (poz. 42) (wsparcie); Nimble Gear Worshipper ×1 (poz. 42) (wsparcie); Threatening Gear Worshipper ×1 (poz. 42) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 42) (wsparcie); Nimble Gear Worshipper ×1 (poz. 42) (wsparcie); Threatening Gear Worshipper ×1 (poz. 42) (wsparcie); Nimble Gear Worshipper ×1 (poz. 42) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 42) (wsparcie); Threatening Gear Worshipper ×1 (poz. 43) (wsparcie); Nimble Gear Worshipper ×1 (poz. 43) (wsparcie); Threatening Gear Worshipper ×1 (poz. 43) (wsparcie); Threatening Gear Worshipper ×1 (poz. 43) (wsparcie); Nimble Gear Worshipper ×1 (poz. 43) (wsparcie); Threatening Gear Worshipper ×1 (poz. 43) (wsparcie); Nimble Gear Worshipper ×1 (poz. 43) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 44) (wsparcie); Threatening Gear Worshipper ×1 (poz. 44) (wsparcie); Nimble Gear Worshipper ×1 (poz. 44) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 44) (wsparcie); Threatening Gear Worshipper ×1 (poz. 44) (wsparcie); Nimble Gear Worshipper ×1 (poz. 44) (wsparcie); Threatening Gear Worshipper ×1 (poz. 44) (wsparcie); Nimble Gear Worshipper ×1 (poz. 44) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 45) (wsparcie); Threatening Gear Worshipper ×1 (poz. 46) (wsparcie); Nimble Gear Worshipper ×1 (poz. 46) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 47) (wsparcie); Threatening Gear Worshipper ×1 (poz. 47) (wsparcie); Nimble Gear Worshipper ×1 (poz. 47) (wsparcie); Threatening Gear Worshipper ×1 (poz. 47) (wsparcie); Nimble Gear Worshipper ×1 (poz. 47) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 47) (wsparcie); Threatening Gear Worshipper ×1 (poz. 47) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 48) (wsparcie); Threatening Gear Worshipper ×1 (poz. 48) (wsparcie); Threatening Gear Worshipper ×1 (poz. 48) (wsparcie); Nimble Gear Worshipper ×1 (poz. 48) (wsparcie); Threatening Gear Worshipper ×1 (poz. 48) (wsparcie); Nimble Gear Worshipper ×1 (poz. 48) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 49) (wsparcie); Threatening Gear Worshipper ×1 (poz. 49) (wsparcie); Threatening Gear Worshipper ×1 (poz. 49) (wsparcie); Threatening Gear Worshipper ×1 (poz. 49) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 50) (wsparcie); Threatening Gear Worshipper ×1 (poz. 49) (wsparcie); Threatening Gear Worshipper ×1 (poz. 49) (wsparcie); Threatening Gear Worshipper ×1 (poz. 49) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 50) (wsparcie); Threatening Gear Worshipper ×1 (poz. 49) (wsparcie); Threatening Gear Worshipper ×1 (poz. 49) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 50) (wsparcie); Aggressive Gear Fanatic ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Groźny Wyznawca Trybów ×4 (poz. 40); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 40) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 40) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 41) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 41) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 42) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 42) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 42) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 42) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 43) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 44) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 44) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 44) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 45) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 46) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 46) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 47) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 47) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 47) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 47) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 47) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 47) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 47) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 48) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 48) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 48) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 48) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 48) (wsparcie); Zwinny Wyznawca Trybów ×1 (poz. 48) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 50) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 50) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Groźny Wyznawca Trybów ×1 (poz. 49) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 50) (wsparcie); Agresywny Fanatyk Trybów ×1 (poz. 50) (wsparcie)
 
-#### Threatening Gear Worshipper
+#### Groźny Wyznawca Trybów
 
 *Wystąpienia: ×37 (poz. 40, 41, 42, 43, 44, 46, 47, 48, 49) · też jako wsparcie.*
 
@@ -578,7 +578,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 - **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
 - **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
-#### Nimble Gear Worshipper
+#### Zwinny Wyznawca Trybów
 
 *Wystąpienia: ×24 (poz. 40, 41, 42, 43, 44, 46, 47, 48) · też jako wsparcie.*
 
@@ -632,7 +632,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 - **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
 - **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
-#### Aggressive Gear Fanatic
+#### Agresywny Fanatyk Trybów
 
 *Wystąpienia: ×16 (poz. 40, 41, 42, 44, 45, 47, 48, 49, 50) · też jako wsparcie.*
 
@@ -694,7 +694,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 ## Pula Część `wp5` — jednostki bez przypisanego etapu
 
-#### Threatening Gear Worshipper
+#### Groźny Wyznawca Trybów
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -748,7 +748,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 - **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
 - **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
-#### Nimble Gear Worshipper
+#### Zwinny Wyznawca Trybów
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -802,7 +802,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 - **Tryb Myśli** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
 - **Awaria Silnika Spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
 
-#### Aggressive Gear Fanatic
+#### Agresywny Fanatyk Trybów
 
 *Wystąpienia: ×0 (poz. —).*
 

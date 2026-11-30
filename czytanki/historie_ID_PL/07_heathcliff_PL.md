@@ -66,7 +66,7 @@ I za każdym razem wspomnienia jakby powoli się topią…
 Co?
 Co ja… przed chwilą powiedziałem?
 
-## Lobotomy E.G.O::Lisi Deszcz: historia Heathcliffa — Lobotomy E.G.O:: Ślepy Deszcz
+## Lobotomy E.G.O::Ślepy Deszcz: historia Heathcliffa — Lobotomy E.G.O:: Ślepy Deszcz
 
 **Heathcliff** (*Technology Liberation Alliance*): My colleagues have died.
 **Heathcliff:** Three, five? Maybe six.
@@ -1170,7 +1170,7 @@ And I'd be another step closer to the "runway."
 | 10702 | Południowa Sekcja 5 Stowarzyszenia Shi: historia Heathcliffa | PL |
 | 10703 | Zespół Królików 4. Stada R Corp.: historia Heathcliffa | PL |
 | 10704 | Mały Młot N Corp.: historia Heathcliffa | PL |
-| 10705 | Lobotomy E.G.O::Lisi Deszcz: historia Heathcliffa | EN (fallback) |
+| 10705 | Lobotomy E.G.O::Ślepy Deszcz: historia Heathcliffa | EN (fallback) |
 | 10706 | Południowa Sekcja 4 Stowarzyszenia Seven: historia Heathcliffa | EN (fallback) |
 | 10707 | Harpunnik Pequoda: historia Heathcliffa | EN (fallback) |
 | 10708 | Południowa Sekcja 3 Stowarzyszenia Öufi: historia Heathcliffa | EN (fallback) |

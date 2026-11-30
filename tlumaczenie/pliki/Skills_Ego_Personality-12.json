@@ -859,7 +859,7 @@
       "origin": "ai"
     },
     "dataList[id=2120911].levelList[level=1].desc": {
-      "pl": "[CantDuel]\nprzy pierwszym użyciu w walce wymagane zasoby E.G.O są niższe o 1 Gniew, 2 Lenistwo i 1 Pychę\nprzy 1+ [MlynarWaiting] zamiast tego wywołuje „Nieoślepiająca Chwała - Żar\"\nta Umiejętność nie trafia wrogów, nie uruchamia Umiejętności Obrony, a zewnętrzne efekty nie mogą ponownie jej użyć\n[EndSkill] zyskuje 1 [MlynarWaiting]\n[EndSkill] odzyskuje 25 SP\n[EndSkill] następnej tury zyskuje 1 [AttackUp]",
+      "pl": "[CantDuel]\nprzy pierwszym użyciu w walce wymagane zasoby E.G.O są niższe o 1 Gniew, 2 Lenistwo i 1 Pychę\nprzy 1+ [MlynarWaiting] zamiast tego wywołuje „Nieolśniewająca Chwała - Blask\"\nta Umiejętność nie trafia wrogów, nie uruchamia Umiejętności Obrony, a zewnętrzne efekty nie mogą ponownie jej użyć\n[EndSkill] zyskuje 1 [MlynarWaiting]\n[EndSkill] odzyskuje 25 SP\n[EndSkill] następnej tury zyskuje 1 [AttackUp]",
       "kr_sha256": "e084bec3f0cd621f05903aaa467f41eaa46022090dc636972af8a4bbc3fe2861",
       "en_sha256": "5da0dd275b73344999c617d6345cb469a753197c7d6aa37a210eb21dc305b196",
       "origin": "ai"
@@ -877,7 +877,7 @@
       "origin": "ai"
     },
     "dataList[id=2120911].levelList[level=3].desc": {
-      "pl": "[CantDuel]\nprzy pierwszym użyciu w walce wymagane zasoby E.G.O są niższe o 1 Gniew, 2 Lenistwo i 1 Pychę\nprzy 1+ [MlynarWaiting] zamiast tego wywołuje „Nieoślepiająca Chwała - Żar\"\nta Umiejętność nie trafia wrogów, nie uruchamia Umiejętności Obrony, a zewnętrzne efekty nie mogą ponownie jej użyć\n[EndSkill] zyskuje 1 [MlynarWaiting]\n[EndSkill] odzyskuje 25 SP\n[EndSkill] następnej tury zyskuje <style=\"highlight\">2</style> [AttackUp]",
+      "pl": "[CantDuel]\nprzy pierwszym użyciu w walce wymagane zasoby E.G.O są niższe o 1 Gniew, 2 Lenistwo i 1 Pychę\nprzy 1+ [MlynarWaiting] zamiast tego wywołuje „Nieolśniewająca Chwała - Blask\"\nta Umiejętność nie trafia wrogów, nie uruchamia Umiejętności Obrony, a zewnętrzne efekty nie mogą ponownie jej użyć\n[EndSkill] zyskuje 1 [MlynarWaiting]\n[EndSkill] odzyskuje 25 SP\n[EndSkill] następnej tury zyskuje <style=\"highlight\">2</style> [AttackUp]",
       "kr_sha256": "ebca2cb425890820ac6d4f68b62d6c5dedd9794e8b7b02b8f96391fd3e03ee1a",
       "en_sha256": "0fc16650530e81f17109158063d23b2c5de919cb5fd87e89ab8a841f509dbb04",
       "origin": "ai"
@@ -895,7 +895,7 @@
       "origin": "ai"
     },
     "dataList[id=2120911].levelList[level=4].desc": {
-      "pl": "[CantDuel]\nprzy pierwszym użyciu w walce wymagane zasoby E.G.O są niższe o 1 Gniew, 2 Lenistwo i 1 Pychę\nprzy 1+ [MlynarWaiting] zamiast tego wywołuje „Nieoślepiająca Chwała - Żar\"\nta Umiejętność nie trafia wrogów, nie uruchamia Umiejętności Obrony, a zewnętrzne efekty nie mogą ponownie jej użyć\n[EndSkill] zyskuje 1 [MlynarWaiting]\n[EndSkill] odzyskuje 25 SP\n[EndSkill] następnej tury zyskuje 2 [AttackUp] <style=\"highlight\">i 1 [AttackDmgUp]</style>",
+      "pl": "[CantDuel]\nprzy pierwszym użyciu w walce wymagane zasoby E.G.O są niższe o 1 Gniew, 2 Lenistwo i 1 Pychę\nprzy 1+ [MlynarWaiting] zamiast tego wywołuje „Nieolśniewająca Chwała - Blask\"\nta Umiejętność nie trafia wrogów, nie uruchamia Umiejętności Obrony, a zewnętrzne efekty nie mogą ponownie jej użyć\n[EndSkill] zyskuje 1 [MlynarWaiting]\n[EndSkill] odzyskuje 25 SP\n[EndSkill] następnej tury zyskuje 2 [AttackUp] <style=\"highlight\">i 1 [AttackDmgUp]</style>",
       "kr_sha256": "3a26bb368b84f31203519a0ec5c18bea59d4493cff605db3b8aab2e61487a2b7",
       "en_sha256": "69524bc31333db70f108bd511fe4e6cbaa4633d240e0ad43314a6c0d22f8f1c5",
       "origin": "ai"

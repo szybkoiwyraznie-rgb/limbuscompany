@@ -1219,7 +1219,7 @@
       "origin": "ai"
     },
     "dataList[id=1021102].levelList[level=1].name": {
-      "pl": "E.G.O Gwiazda Żarzącego Kwiatu",
+      "pl": "E.G.O Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "2aec1ea21448cd0fc646443aa9ca70f15a29317eece9a047e1946b0d2298fdd5",
       "en_sha256": "bbcf165b63f11c394a91335a2820a3c402d8ac74e84effb9018fadd68815b721",
       "origin": "ai"
@@ -1255,7 +1255,7 @@
       "origin": "ai"
     },
     "dataList[id=1021102].levelList[level=2].name": {
-      "pl": "E.G.O Gwiazda Żarzącego Kwiatu",
+      "pl": "E.G.O Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "2aec1ea21448cd0fc646443aa9ca70f15a29317eece9a047e1946b0d2298fdd5",
       "en_sha256": "bbcf165b63f11c394a91335a2820a3c402d8ac74e84effb9018fadd68815b721",
       "origin": "ai"
@@ -1297,7 +1297,7 @@
       "origin": "ai"
     },
     "dataList[id=1021102].levelList[level=4].name": {
-      "pl": "E.G.O Gwiazda Żarzącego Kwiatu",
+      "pl": "E.G.O Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "2aec1ea21448cd0fc646443aa9ca70f15a29317eece9a047e1946b0d2298fdd5",
       "en_sha256": "bbcf165b63f11c394a91335a2820a3c402d8ac74e84effb9018fadd68815b721",
       "origin": "ai"
@@ -1315,7 +1315,7 @@
       "origin": "ai"
     },
     "dataList[id=1021103].levelList[level=3].desc": {
-      "pl": "[StartBattle] Zyskuje 7 [Combustion] i zwiększa własny Licznik [Combustion] o 1\n[BeforeUse] Przy 30+ [Combustion] zamiast tego uruchamia „Maks. Dostrojenie Gwiazdy Żarzącego Kwiatu 【Degradacja】”\nZadaje +7.5% obrażeń za każde 5 [Combustion] (maks. 30%)\n[WhenUse] Przy 10+ ([Combustion] własnej + [Combustion] celu) Moc Bazowa +1\n[WhenUse] Jeżeli brakuje tej jednostce 30%+ HP, Moc Monet +1",
+      "pl": "[StartBattle] Zyskuje 7 [Combustion] i zwiększa własny Licznik [Combustion] o 1\n[BeforeUse] Przy 30+ [Combustion] zamiast tego uruchamia „Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Degradacja】”\nZadaje +7.5% obrażeń za każde 5 [Combustion] (maks. 30%)\n[WhenUse] Przy 10+ ([Combustion] własnej + [Combustion] celu) Moc Bazowa +1\n[WhenUse] Jeżeli brakuje tej jednostce 30%+ HP, Moc Monet +1",
       "kr_sha256": "ba5e675b33f945274f9e759fff2749dfb55ef2d7ca4bb44f643e611b682f7b4f",
       "en_sha256": "cb4a137a2d8063fead8d7ce23ab0e851ddbf35d767216ab2c0b40d05ef90aaf4",
       "origin": "ai"
@@ -1339,7 +1339,7 @@
       "origin": "ai"
     },
     "dataList[id=1021103].levelList[level=4].desc": {
-      "pl": "[StartBattle] Zyskuje 7 [Combustion] i zwiększa własny Licznik [Combustion] o 1\n[BeforeUse] Przy 30+ [Combustion] zamiast tego uruchamia „Maks. Dostrojenie Gwiazdy Żarzącego Kwiatu 【Degradacja】”\nZadaje +12.5% obrażeń za każde 5 [Combustion] (maks. 50%)\n[WhenUse] Moc Bazowa +1 za każde 10 ([Combustion] własnej + [Combustion] celu) (maks. 2)\n[WhenUse] Moc Monet +1 za każde 30% brakującego HP tej jednostki (maks. 2)",
+      "pl": "[StartBattle] Zyskuje 7 [Combustion] i zwiększa własny Licznik [Combustion] o 1\n[BeforeUse] Przy 30+ [Combustion] zamiast tego uruchamia „Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Degradacja】”\nZadaje +12.5% obrażeń za każde 5 [Combustion] (maks. 50%)\n[WhenUse] Moc Bazowa +1 za każde 10 ([Combustion] własnej + [Combustion] celu) (maks. 2)\n[WhenUse] Moc Monet +1 za każde 30% brakującego HP tej jednostki (maks. 2)",
       "kr_sha256": "ea0259535909ad17e58e5e77672019f2b0c32cf99973808f609a8fb83a46fc75",
       "en_sha256": "10d8245d4f64ae20c0d6eb5c92dbea2e39dd71877b882f4a7eada4336b7f24ff",
       "origin": "ai"
@@ -1357,7 +1357,7 @@
       "origin": "ai"
     },
     "dataList[id=1021104].levelList[level=1].name": {
-      "pl": "Rezonans przez Dostrojenie Gwiazdy Żarzącego Kwiatu.",
+      "pl": "Rezonans przez Dostrojenie Gwiazdy Płomiennego Kwiatu.",
       "kr_sha256": "dba0777e646ff18d36011f34f771bb07f136be265d4c4bcba0286d42b52efc5d",
       "en_sha256": "7a48cc929295a988f4c1ae63b89c62d20d72f32eee149d53d664a272db08ee94",
       "origin": "ai"
@@ -1369,7 +1369,7 @@
       "origin": "ai"
     },
     "dataList[id=1021104].levelList[level=4].name": {
-      "pl": "Rezonans przez Dostrojenie Gwiazdy Żarzącego Kwiatu.",
+      "pl": "Rezonans przez Dostrojenie Gwiazdy Płomiennego Kwiatu.",
       "kr_sha256": "dba0777e646ff18d36011f34f771bb07f136be265d4c4bcba0286d42b52efc5d",
       "en_sha256": "7a48cc929295a988f4c1ae63b89c62d20d72f32eee149d53d664a272db08ee94",
       "origin": "ai"
@@ -1417,7 +1417,7 @@
       "origin": "ai"
     },
     "dataList[id=1021105].levelList[level=1].name": {
-      "pl": "Maks. Dostrojenie Gwiazdy Żarzącego Kwiatu 【Degradacja】",
+      "pl": "Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Degradacja】",
       "kr_sha256": "e5213a759bd3b5bd58fee3a5bfcda418f95da8c64d98c779ba535438d7f9edea",
       "en_sha256": "69a15c3940180a11aff8ffca194f473f93c9fe2dadf16cd86d62aafe26dda043",
       "origin": "ai"
@@ -1465,7 +1465,7 @@
       "origin": "ai"
     },
     "dataList[id=1021105].levelList[level=4].name": {
-      "pl": "Maks. Dostrojenie Gwiazdy Żarzącego Kwiatu 【Degradacja】",
+      "pl": "Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Degradacja】",
       "kr_sha256": "e5213a759bd3b5bd58fee3a5bfcda418f95da8c64d98c779ba535438d7f9edea",
       "en_sha256": "69a15c3940180a11aff8ffca194f473f93c9fe2dadf16cd86d62aafe26dda043",
       "origin": "ai"

@@ -6,9 +6,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 2
 
-- **Fala 1:** Deceitful Tri-axe Office Fixer ×1 (poz. 55); Deceitful Tri-axe Office Fixer ×1 (poz. 55); Awkward Tri-axe Office Fixer ×1 (poz. 55); Awkward Tri-axe Office Fixer ×1 (poz. 55); Awkward Tri-axe Office Fixer ×1 (poz. 55)
+- **Fala 1:** Podstępny Fikser Biura Trzech Toporów ×1 (poz. 55); Podstępny Fikser Biura Trzech Toporów ×1 (poz. 55); Niezgrabny Fikser Biura Trzech Toporów ×1 (poz. 55); Niezgrabny Fikser Biura Trzech Toporów ×1 (poz. 55); Niezgrabny Fikser Biura Trzech Toporów ×1 (poz. 55)
 
-#### Deceitful Tri-axe Office Fixer
+#### Podstępny Fikser Biura Trzech Toporów
 
 *Wystąpienia: ×2 (poz. 55).*
 
@@ -53,7 +53,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Awkward Tri-axe Office Fixer
+#### Niezgrabny Fikser Biura Trzech Toporów
 
 *Wystąpienia: ×3 (poz. 55).*
 
@@ -100,9 +100,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 4
 
-- **Fala 1:** Tough-looking Stranger ×1 (poz. 53); Tough-looking Stranger ×1 (poz. 53); Tough-looking Stranger ×1 (poz. 53); Sharp-looking Stranger ×1 (poz. 53); Sharp-looking Stranger ×1 (poz. 53); Tough-looking Stranger ×1 (poz. 53) (wsparcie); Tough-looking Stranger ×1 (poz. 53) (wsparcie); Tough-looking Stranger ×1 (poz. 53) (wsparcie); Sharp-looking Stranger ×1 (poz. 53) (wsparcie); Sharp-looking Stranger ×1 (poz. 53) (wsparcie)
+- **Fala 1:** Twardo Wyglądający Nieznajomy ×1 (poz. 53); Twardo Wyglądający Nieznajomy ×1 (poz. 53); Twardo Wyglądający Nieznajomy ×1 (poz. 53); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53); Twardo Wyglądający Nieznajomy ×1 (poz. 53) (wsparcie); Twardo Wyglądający Nieznajomy ×1 (poz. 53) (wsparcie); Twardo Wyglądający Nieznajomy ×1 (poz. 53) (wsparcie); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53) (wsparcie); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53) (wsparcie)
 
-#### Tough-looking Stranger
+#### Twardo Wyglądający Nieznajomy
 
 *Wystąpienia: ×6 (poz. 53) · też jako wsparcie.*
 
@@ -145,7 +145,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: kontra |          5 |         +3 |      1 |    1 |
 
-#### Sharp-looking Stranger
+#### Nieznajomy o Ostrym Spojrzeniu
 
 *Wystąpienia: ×4 (poz. 53) · też jako wsparcie.*
 
@@ -190,9 +190,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 5
 
-- **Fala 1:** Sharp-looking Stranger ×1 (poz. 53); Sharp-looking Stranger ×1 (poz. 53); Sharp-looking Stranger ×1 (poz. 53); Tough-looking Stranger ×1 (poz. 53); Tough-looking Stranger ×1 (poz. 53); Sharp-looking Stranger ×1 (poz. 53) (wsparcie); Sharp-looking Stranger ×1 (poz. 53) (wsparcie); Sharp-looking Stranger ×1 (poz. 53) (wsparcie); Tough-looking Stranger ×1 (poz. 53) (wsparcie); Tough-looking Stranger ×1 (poz. 53) (wsparcie)
+- **Fala 1:** Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53); Twardo Wyglądający Nieznajomy ×1 (poz. 53); Twardo Wyglądający Nieznajomy ×1 (poz. 53); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53) (wsparcie); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53) (wsparcie); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53) (wsparcie); Twardo Wyglądający Nieznajomy ×1 (poz. 53) (wsparcie); Twardo Wyglądający Nieznajomy ×1 (poz. 53) (wsparcie)
 
-#### Sharp-looking Stranger
+#### Nieznajomy o Ostrym Spojrzeniu
 
 *Wystąpienia: ×6 (poz. 53) · też jako wsparcie.*
 
@@ -235,7 +235,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: kontra |          5 |         +3 |      1 |    1 |
 
-#### Tough-looking Stranger
+#### Twardo Wyglądający Nieznajomy
 
 *Wystąpienia: ×4 (poz. 53) · też jako wsparcie.*
 
@@ -280,9 +280,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 8
 
-- **Fala 1:** Heishou Pack - Mao: Featherstriker ×3 (poz. 60); Heishou Pack - Mao: Umbrastriker ×2 (poz. 60)
+- **Fala 1:** Wataha Heishou - Mao: Lekki Cios ×3 (poz. 60); Wataha Heishou - Mao: Mroczny Cios ×2 (poz. 60)
 
-#### Heishou Pack - Mao: Featherstriker
+#### Wataha Heishou - Mao: Lekki Cios
 
 *Wystąpienia: ×3 (poz. 60).*
 
@@ -327,7 +327,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Heishou Pack - Mao: Umbrastriker
+#### Wataha Heishou - Mao: Mroczny Cios
 
 *Wystąpienia: ×2 (poz. 60).*
 
@@ -374,9 +374,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 9
 
-- **Fala 1:** Heishou Pack - Mao: Featherstriker ×2 (poz. 60); Heishou Pack - Mao: Umbrastriker ×3 (poz. 60)
+- **Fala 1:** Wataha Heishou - Mao: Lekki Cios ×2 (poz. 60); Wataha Heishou - Mao: Mroczny Cios ×3 (poz. 60)
 
-#### Heishou Pack - Mao: Featherstriker
+#### Wataha Heishou - Mao: Lekki Cios
 
 *Wystąpienia: ×2 (poz. 60).*
 
@@ -421,7 +421,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Heishou Pack - Mao: Umbrastriker
+#### Wataha Heishou - Mao: Mroczny Cios
 
 *Wystąpienia: ×3 (poz. 60).*
 
@@ -469,8 +469,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 ### Etap 10
 
 - **Fala 1:** Zilu ×1 (poz. 75)
-- **Fala 2:** Stern Little Brother of the Middle ×1 (poz. 50); Stern Little Brother of the Middle ×1 (poz. 50); Sturdy Little Brother of the Middle ×1 (poz. 50); Sturdy Little Brother of the Middle ×1 (poz. 50)
-- **Fala 3:** Ricardo ×1 (poz. 60); Little Brother Werner ×1 (poz. 55); Stern Little Brother of the Middle ×1 (poz. 50); Stern Little Brother of the Middle ×1 (poz. 50) (wsparcie); Sturdy Little Brother of the Middle ×1 (poz. 50) (wsparcie)
+- **Fala 2:** Surowy Młodszy Brat Środkowego Palca ×1 (poz. 50); Surowy Młodszy Brat Środkowego Palca ×1 (poz. 50); Krzepki Młodszy Brat Środkowego Palca ×1 (poz. 50); Krzepki Młodszy Brat Środkowego Palca ×1 (poz. 50)
+- **Fala 3:** Ricardo ×1 (poz. 60); Młodszy Brat Werner ×1 (poz. 55); Surowy Młodszy Brat Środkowego Palca ×1 (poz. 50); Surowy Młodszy Brat Środkowego Palca ×1 (poz. 50) (wsparcie); Krzepki Młodszy Brat Środkowego Palca ×1 (poz. 50) (wsparcie)
 
 #### Zilu
 
@@ -539,7 +539,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Powierzona Misja** — przy wejściu na etap, zyskuje [Rozgnieciona Krwiożerczość]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Stern Little Brother of the Middle
+#### Surowy Młodszy Brat Środkowego Palca
 
 *Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
 
@@ -607,7 +607,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Mała Zemsta** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
 
-#### Sturdy Little Brother of the Middle
+#### Krzepki Młodszy Brat Środkowego Palca
 
 *Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
 
@@ -774,7 +774,7 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 - **Ranny w Walce** — rozpoczyna walkę z 10% mniej HP (łącznie z Częściami)
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Little Brother Werner
+#### Młodszy Brat Werner
 
 *Wystąpienia: ×1 (poz. 55).*
 
@@ -839,11 +839,11 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 ### Etap 11
 
-- **Fala 1:** The City's Sweeper A ×2 (poz. 60); The City's Sweeper B ×2 (poz. 60); The City's Sweeper C ×1 (poz. 60); The City's Sweeper D ×2 (poz. 60); The City's Sweeper A ×1 (poz. 60) (wsparcie); The City's Sweeper B ×1 (poz. 60) (wsparcie); The City's Sweeper C ×1 (poz. 60) (wsparcie); The City's Sweeper D ×1 (poz. 60) (wsparcie); The City's Sweeper A ×1 (poz. 60) (wsparcie); The City's Sweeper C ×1 (poz. 60) (wsparcie); The City's Sweeper D ×1 (poz. 60) (wsparcie)
-- **Fala 2:** The City's Sweeper A ×2 (poz. 60); The City's Sweeper B ×2 (poz. 60); The City's Sweeper C ×2 (poz. 60); The City's Sweeper D ×1 (poz. 60); The City's Sweeper B ×1 (poz. 60) (wsparcie); The City's Sweeper C ×1 (poz. 60) (wsparcie); The City's Sweeper D ×1 (poz. 60) (wsparcie); The City's Sweeper A ×1 (poz. 60) (wsparcie); The City's Sweeper B ×1 (poz. 60) (wsparcie); The City's Sweeper C ×1 (poz. 60) (wsparcie); The City's Sweeper D ×1 (poz. 60) (wsparcie)
-- **Fala 3:** The City's Sweeper A ×2 (poz. 60); The City's Sweeper B ×1 (poz. 60); The City's Sweeper C ×2 (poz. 60); The City's Sweeper D ×1 (poz. 60); The City's Sweeper A ×1 (poz. 60) (wsparcie); The City's Sweeper B ×1 (poz. 60) (wsparcie); The City's Sweeper C ×1 (poz. 60) (wsparcie); The City's Sweeper D ×1 (poz. 60) (wsparcie); The City's Sweeper B ×1 (poz. 60) (wsparcie); The City's Sweeper D ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Sprzątacz Miasta A ×2 (poz. 60); Sprzątacz Miasta B ×2 (poz. 60); Sprzątacz Miasta C ×1 (poz. 60); Sprzątacz Miasta D ×2 (poz. 60); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta C ×1 (poz. 60) (wsparcie); Sprzątacz Miasta D ×1 (poz. 60) (wsparcie); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta C ×1 (poz. 60) (wsparcie); Sprzątacz Miasta D ×1 (poz. 60) (wsparcie)
+- **Fala 2:** Sprzątacz Miasta A ×2 (poz. 60); Sprzątacz Miasta B ×2 (poz. 60); Sprzątacz Miasta C ×2 (poz. 60); Sprzątacz Miasta D ×1 (poz. 60); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta C ×1 (poz. 60) (wsparcie); Sprzątacz Miasta D ×1 (poz. 60) (wsparcie); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta C ×1 (poz. 60) (wsparcie); Sprzątacz Miasta D ×1 (poz. 60) (wsparcie)
+- **Fala 3:** Sprzątacz Miasta A ×2 (poz. 60); Sprzątacz Miasta B ×1 (poz. 60); Sprzątacz Miasta C ×2 (poz. 60); Sprzątacz Miasta D ×1 (poz. 60); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta C ×1 (poz. 60) (wsparcie); Sprzątacz Miasta D ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta D ×1 (poz. 60) (wsparcie)
 
-#### The City's Sweeper A
+#### Sprzątacz Miasta A
 
 *Wystąpienia: ×10 (poz. 60) · też jako wsparcie.*
 
@@ -892,7 +892,7 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 - **Noc w Zaułkach** — jeżeli wchodzi po Drugiej Fali, wchodzi z 30 SP
 wszystkie jednostki biorące udział w tej walce nie mogą się wycofać
 
-#### The City's Sweeper B
+#### Sprzątacz Miasta B
 
 *Wystąpienia: ×10 (poz. 60) · też jako wsparcie.*
 
@@ -947,7 +947,7 @@ wszystkie jednostki biorące udział w tej walce nie mogą się wycofać
 - **Noc w Zaułkach** — jeżeli wchodzi po Drugiej Fali, wchodzi z 30 SP
 wszystkie jednostki biorące udział w tej walce nie mogą się wycofać
 
-#### The City's Sweeper C
+#### Sprzątacz Miasta C
 
 *Wystąpienia: ×10 (poz. 60) · też jako wsparcie.*
 
@@ -1002,7 +1002,7 @@ wszystkie jednostki biorące udział w tej walce nie mogą się wycofać
 - **Noc w Zaułkach** — jeżeli wchodzi po Drugiej Fali, wchodzi z 30 SP
 wszystkie jednostki biorące udział w tej walce nie mogą się wycofać
 
-#### The City's Sweeper D
+#### Sprzątacz Miasta D
 
 *Wystąpienia: ×10 (poz. 60) · też jako wsparcie.*
 

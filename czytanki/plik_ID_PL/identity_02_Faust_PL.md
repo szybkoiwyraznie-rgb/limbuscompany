@@ -856,7 +856,7 @@ Zmniejsza Licznik Wstrząsu o 3
 
 *Od ulepszenia 4:* [Przy Użyciu] Zwiększa własny Licznik Wstrząsu o 6
 
-#### Pasywka bojowa: Wymuszona Skrucha
+#### Pasywka bojowa: Wymuszony Żal
 
 *od ulepszenia 2; posiadane 6× Gniew*
 
@@ -864,7 +864,7 @@ Zmniejsza Licznik Wstrząsu o 3
 - Dopóki ta jednostka żyje, wróg dotknięty [Wybuch Wstrząsu] zyskuje 2 Spadki Poziomu Obrony (maks. 1 raz na turę na wroga)  
 - Skażenie Umysłu: jeżeli na koniec tury Poczytalność jest poniżej -25, zyskuje w następnej turze 2 Spętania i 1 Wzrost Mocy Uderzenia
 
-#### Pasywka bojowa: Wymuszona Skrucha
+#### Pasywka bojowa: Wymuszony Żal
 
 *od ulepszenia 4; posiadane 6× Gniew*
 
@@ -1358,7 +1358,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Podpalenie]
 Moneta 2: [Przy Trafieniu] Przy 10+ [Podpalenie] nakłada dodatkowo 3 [Podpalenie]  
 Moneta 2: [Przy Trafieniu] Zyskuje 2 [Podpalenie]
 
-#### Umiejętność 2 (×2): E.G.O Gwiazda Żarzącego Kwiatu
+#### Umiejętność 2 (×2): E.G.O Gwiazda Płomiennego Kwiatu
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1398,7 +1398,7 @@ Moneta 3: [Przy Trafieniu] Jeżeli cel ma 15+ [Podpalenie], zwiększa Licznik [P
 |          4 | Gniew  | Obuch |          5 |         +4 |      3 |           +5 |    1 |
 
 *Od ulepszenia 3:* [Początek Walki] Zyskuje 7 [Podpalenie] i zwiększa własny Licznik [Podpalenie] o 1  
-[Przed Użyciem] Przy 30+ [Podpalenie] zamiast tego uruchamia „Maks. Dostrojenie Gwiazdy Żarzącego Kwiatu 【Degradacja】”  
+[Przed Użyciem] Przy 30+ [Podpalenie] zamiast tego uruchamia „Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Degradacja】”  
 Zadaje +7.5% obrażeń za każde 5 [Podpalenie] (maks. 30%)  
 [Przy Użyciu] Przy 10+ ([Podpalenie] własnej + [Podpalenie] celu) Moc Bazowa +1  
 [Przy Użyciu] Jeżeli brakuje tej jednostce 30%+ HP, Moc Monet +1  
@@ -1406,14 +1406,14 @@ Moneta 1: [Przy Trafieniu] Nakłada 3 [Podpalenie]
 Moneta 2: [Przy Trafieniu] Nakłada 3 [Podpalenie]
 
 *Od ulepszenia 4:* [Początek Walki] Zyskuje 7 [Podpalenie] i zwiększa własny Licznik [Podpalenie] o 1  
-[Przed Użyciem] Przy 30+ [Podpalenie] zamiast tego uruchamia „Maks. Dostrojenie Gwiazdy Żarzącego Kwiatu 【Degradacja】”  
+[Przed Użyciem] Przy 30+ [Podpalenie] zamiast tego uruchamia „Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Degradacja】”  
 Zadaje +12.5% obrażeń za każde 5 [Podpalenie] (maks. 50%)  
 [Przy Użyciu] Moc Bazowa +1 za każde 10 ([Podpalenie] własnej + [Podpalenie] celu) (maks. 2)  
 [Przy Użyciu] Moc Monet +1 za każde 30% brakującego HP tej jednostki (maks. 2)  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Podpalenie]  
 Moneta 2: [Przy Trafieniu] Nakłada 3 [Podpalenie]
 
-#### Umiejętność 4 (×0): Maks. Dostrojenie Gwiazdy Żarzącego Kwiatu 【Degradacja】
+#### Umiejętność 4 (×0): Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Degradacja】
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1446,7 +1446,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 4 [Podpalenie]
 Moneta 3: [Moneta Niezniszczalna]  
 Moneta 3: [Przy Trafieniu] Zadaje +10% obrażeń za każde 20% brakującego HP tej jednostki (maks. 30%)
 
-#### Obrona: Rezonans przez Dostrojenie Gwiazdy Żarzącego Kwiatu.
+#### Obrona: Rezonans przez Dostrojenie Gwiazdy Płomiennego Kwiatu.
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1484,7 +1484,7 @@ Po śmierci uruchamia następujące efekty:
 - Nakłada 2 [Podpalenie] na wszystkich wrogów i dzieli własne [Podpalenie] między nich (maks. 3 na wroga)  
 - Zyskuje po 2 zasoby E.G.O dla 2 atrybutów o najmniejszym stanie  
   
-Jeżeli ta jednostka umarła wskutek efektu Umiejętności „Maks. Dostrojenie Gwiazdy Żarzącego Kwiatu 【Degradacja】”, efekt jest wzmocniony:  
+Jeżeli ta jednostka umarła wskutek efektu Umiejętności „Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Degradacja】”, efekt jest wzmocniony:  
 - Nakłada 3 [Podpalenie] na wszystkich wrogów i dzieli własne [Podpalenie] między nich (maks. 5 na wroga)  
 - Zyskuje po 2 zasoby E.G.O dla 2 atrybutów o najmniejszym stanie  
 - Jeżeli ta jednostka miała 30+ [Podpalenie], nakłada 3 [Wzrost Poziomu Ataku] na 1 Sojusznika wchodzącego z rezerwy

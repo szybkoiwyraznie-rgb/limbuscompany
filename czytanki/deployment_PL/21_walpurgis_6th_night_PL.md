@@ -33,7 +33,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Progi przełamania | 90% / 10%                                   |
 | Odporności        | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* KoD Part
+*Opis:* Część Rycerza Rozpaczy
 
 ##### Umiejętność: Kaskada Rozpaczy
 
@@ -108,7 +108,7 @@ na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimn
 | Szybkość   | 1–3                                                                                                                                                            |
 | Odporności | Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* KoD Sword Part
+*Opis:* Część Miecza Rycerza Rozpaczy
 
 ##### Umiejętność: Wyblakła Wiara
 
@@ -150,7 +150,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 ### Etap 5-67
 
-- **Fala 1:** Rycerz Rozpaczy ×1 (poz. 55); Heart-breaking Sword ×1 (poz. 55) (wsparcie); Heart-tearing Sword ×1 (poz. 55) (wsparcie); Heart-piercing Sword ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Rycerz Rozpaczy ×1 (poz. 55); Miecz Łamiący Serce ×1 (poz. 55) (wsparcie); Miecz Rozdzierający Serce ×1 (poz. 55) (wsparcie); Miecz Przeszywający Serce ×1 (poz. 55) (wsparcie)
 
 #### Rycerz Rozpaczy
 
@@ -177,7 +177,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 | Progi przełamania | 90% / 10%                                   |
 | Odporności        | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* KoD Part
+*Opis:* Część Rycerza Rozpaczy
 
 ##### Umiejętność: Kaskada Rozpaczy
 
@@ -228,7 +228,7 @@ przy 3 [Pokruszona Duma] jednostka przestaje zyskiwać [Ochrona] i Tarczę co tu
 na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimne, Czarne Łzy], zyskuje w następnej turze [Błogosławieństwo Rozpaczy]
 - **Ostatnia Sprawiedliwość** — gdy ta jednostka zostanie trafiona ARCANA SLAVE mając [Zwietczały Rycerz] i mniej niż 600 HP: nie traci HP poniżej 5%, a na koniec tury unicestwia się
 
-#### Heart-breaking Sword
+#### Miecz Łamiący Serce
 
 *Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
 
@@ -252,7 +252,7 @@ na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimn
 | Szybkość   | 1–3                                                                                                                                                                                                |
 | Odporności | Cięcie ×0,1; Kłucie ×0,1; Obuch ×2; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* KoD Sword Part
+*Opis:* Część Miecza Rycerza Rozpaczy
 
 ##### Umiejętność: Wyblakła Wiara
 
@@ -292,7 +292,7 @@ na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimn
 - **Wytchnienie** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
 na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
 
-#### Heart-tearing Sword
+#### Miecz Rozdzierający Serce
 
 *Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
 
@@ -316,7 +316,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 | Szybkość   | 1–3                                                                                                                                                                                                |
 | Odporności | Cięcie ×2; Kłucie ×0,1; Obuch ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* KoD Sword Part
+*Opis:* Część Miecza Rycerza Rozpaczy
 
 ##### Umiejętność: Wyblakła Wiara
 
@@ -356,7 +356,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 - **Wytchnienie** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
 na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
 
-#### Heart-piercing Sword
+#### Miecz Przeszywający Serce
 
 *Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
 
@@ -380,7 +380,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 | Szybkość   | 1–3                                                                                                                                                                                                |
 | Odporności | Cięcie ×0,1; Kłucie ×2; Obuch ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* KoD Sword Part
+*Opis:* Część Miecza Rycerza Rozpaczy
 
 ##### Umiejętność: Wyblakła Wiara
 
@@ -449,7 +449,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 | Progi przełamania | 90% / 10%                                   |
 | Odporności        | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* KoD Part
+*Opis:* Część Rycerza Rozpaczy
 
 ##### Umiejętność: Kaskada Rozpaczy
 
@@ -524,7 +524,7 @@ na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimn
 | Szybkość   | 1–3                                                                                                                                                            |
 | Odporności | Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* KoD Sword Part
+*Opis:* Część Miecza Rycerza Rozpaczy
 
 ##### Umiejętność: Wyblakła Wiara
 
@@ -566,7 +566,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 ### Etap 5-69
 
-- **Fala 1:** Rycerz Rozpaczy ×1 (poz. 55); Heart-breaking Sword ×1 (poz. 55) (wsparcie); Heart-tearing Sword ×1 (poz. 55) (wsparcie); Heart-piercing Sword ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Rycerz Rozpaczy ×1 (poz. 55); Miecz Łamiący Serce ×1 (poz. 55) (wsparcie); Miecz Rozdzierający Serce ×1 (poz. 55) (wsparcie); Miecz Przeszywający Serce ×1 (poz. 55) (wsparcie)
 
 #### Rycerz Rozpaczy
 
@@ -593,7 +593,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 | Progi przełamania | 90% / 10%                                   |
 | Odporności        | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* KoD Part
+*Opis:* Część Rycerza Rozpaczy
 
 ##### Umiejętność: Kaskada Rozpaczy
 
@@ -644,7 +644,7 @@ przy 3 [Pokruszona Duma] jednostka przestaje zyskiwać [Ochrona] i Tarczę co tu
 na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimne, Czarne Łzy], zyskuje w następnej turze [Błogosławieństwo Rozpaczy]
 - **Ostatnia Sprawiedliwość** — gdy ta jednostka zostanie trafiona ARCANA SLAVE mając [Zwietczały Rycerz] i mniej niż 600 HP: nie traci HP poniżej 5%, a na koniec tury unicestwia się
 
-#### Heart-breaking Sword
+#### Miecz Łamiący Serce
 
 *Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
 
@@ -668,7 +668,7 @@ na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimn
 | Szybkość   | 1–3                                                                                                                                                                                                |
 | Odporności | Cięcie ×0,1; Kłucie ×0,1; Obuch ×2; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* KoD Sword Part
+*Opis:* Część Miecza Rycerza Rozpaczy
 
 ##### Umiejętność: Wyblakła Wiara
 
@@ -708,7 +708,7 @@ na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimn
 - **Wytchnienie** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
 na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
 
-#### Heart-tearing Sword
+#### Miecz Rozdzierający Serce
 
 *Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
 
@@ -732,7 +732,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 | Szybkość   | 1–3                                                                                                                                                                                                |
 | Odporności | Cięcie ×2; Kłucie ×0,1; Obuch ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* KoD Sword Part
+*Opis:* Część Miecza Rycerza Rozpaczy
 
 ##### Umiejętność: Wyblakła Wiara
 
@@ -772,7 +772,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 - **Wytchnienie** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
 na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
 
-#### Heart-piercing Sword
+#### Miecz Przeszywający Serce
 
 *Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
 
@@ -796,7 +796,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 | Szybkość   | 1–3                                                                                                                                                                                                |
 | Odporności | Cięcie ×0,1; Kłucie ×2; Obuch ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* KoD Sword Part
+*Opis:* Część Miecza Rycerza Rozpaczy
 
 ##### Umiejętność: Wyblakła Wiara
 
