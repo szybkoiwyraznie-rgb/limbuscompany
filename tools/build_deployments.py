@@ -445,7 +445,8 @@ def _event_chain(events: dict[int, list[tuple[str, dict]]], start: int, map_stem
         row = _pick_event(events, eid, map_stem)
         if row is None:
             return
-        entry = {"id": eid, "type": row.get("eventType") or "EVENT", "parent": parent,
+        kind = row.get("eventType") or ("COIN_EVENT" if row.get("personalityEvent") else "EVENT")
+        entry = {"id": eid, "type": kind, "parent": parent,
                  "branches": _event_branches(row)}
         out.append(entry)
         for key, nexts, _ in entry["branches"]:
@@ -719,43 +720,172 @@ def _narration(text: str) -> str:
     return "\n\n".join("  \n".join(ln.rstrip() for ln in p.split("\n")) for p in paragraphs if p.strip())
 
 
+UNUSED_NOTE = re.compile(r"^\s*(unused text|nieużywany tekst)\s*$", re.IGNORECASE)
+
+
+def _clean(text: str) -> str:
+    """Tekst narracji bez roboczych notatek (KR „subDesc가 뭘까?”, „UNUSED TEXT”)."""
+    return "" if not text or HANGUL.search(text) or UNUSED_NOTE.match(text) else text
+
+
+def _meaningful_title(title: str, unit_name: str = "") -> str:
+    """Tytuł wydarzenia bez roboczych etykiet (KR „백설선택지1”, CamelCase, nazwa karty)."""
+    if (not title or title in ("-", unit_name) or HANGUL.search(title)
+            or re.fullmatch(r"[A-Z][a-z]+(?:[A-Z][a-z]+)+", title)):
+        return ""
+    return title
+
+
+def _chain_lines(out: list[str], renderer: "Renderer", lang: str, chain: list[dict],
+                 action_loc: dict[int, dict], events_loc: dict[int, dict], first_head,
+                 battles: dict[int, list] | None = None, waves_out=None,
+                 omen: str | None = None) -> None:
+    """Wydarzenie i jego ciągi dalsze — sama narracja (E-099/E-100/E-102).
+
+    ``EVENT`` (``ActionEvents*``): zapowiedź, opis, „Wybór N” z narracją wyniku;
+    ``COIN_EVENT`` (``AbEvents*``): zapowiedź, opis, pytanie, Sukces/Porażka.
+    Bez opisów efektów (``messageDesc``) i bez id. ``first_head(nazwa)`` daje
+    nagłówek pierwszego wydarzenia; ``omen`` zastępuje jego zapowiedź (np.
+    ``prevDesc`` z ``AbEvents`` dla wydarzeń wyboru Anomalii). Walki wynikające
+    z wyboru (``battles``) wypisuje ``waves_out(out, fale)``."""
+    battles = battles or {}
+    text = lambda value: _clean(_event_text(renderer, value, lang))  # noqa: E731
+    names: dict[int, str] = {}
+    options: dict[int, list] = {}
+    for entry in chain:
+        if entry["type"] == "COIN_EVENT":
+            row = events_loc.get(entry["id"]) or {}
+            title = _meaningful_title(one_line(text(row.get("title"))))
+        else:
+            row = action_loc.get(entry["id"]) or {}
+            title = _meaningful_title(one_line(text(row.get("name"))))
+            options[entry["id"]] = row.get("options") or []
+        names[entry["id"]] = title
+    for k, entry in enumerate(chain):
+        eid = entry["id"]
+        if k == 0:
+            # wydarzenie bez nazwy (robocza etykieta KR) → nazwa z jego ciągu dalszego
+            head = first_head(names[eid] or next((n for n in names.values() if n), ""))
+        else:
+            pid, key = entry["parent"]
+            if key == "success":
+                after = "po sukcesie"
+            elif key == "failure":
+                after = "po porażce"
+            else:
+                opts = options.get(pid) or []
+                msg = one_line(text(opts[key].get("message"))) if isinstance(key, int) and key < len(opts) else ""
+                after = f"po wyborze „{msg}”" if msg else "dalej"
+            head = (f"**{names[eid]} — ciąg dalszy**" if names[eid] else "**Ciąg dalszy wydarzenia**") + f" *({after})*"
+        out += [head, ""]
+        branches = {key: (nexts, bids) for key, nexts, bids in entry["branches"]}
+
+        def tail(key: object, label: str) -> None:
+            nexts, bids = branches.get(key, ([], []))
+            for bid in bids:
+                if bid in battles and waves_out:
+                    out.extend([f"*{label}*", ""])
+                    waves_out(out, battles[bid])
+            for nxt in nexts:
+                if nxt in names:
+                    label_next = f"{names[nxt]} (ciąg dalszy poniżej)" if names[nxt] else "ciąg dalszy poniżej"
+                    out.extend([f"*Dalej: {label_next}.*", ""])
+
+        if k == 0 and omen is not None:
+            prev = text(omen)
+        elif k == 0:
+            prev = text((events_loc.get(eid) or {}).get("prevDesc") if entry["type"] == "COIN_EVENT"
+                        else (action_loc.get(eid) or {}).get("subDesc"))
+        else:
+            prev = ""
+        if prev:
+            out += ["*Zapowiedź:* " + _narration(prev), ""]
+        if entry["type"] == "COIN_EVENT":
+            row = events_loc.get(eid) or {}
+            desc = text(row.get("eventDesc"))
+            if desc:
+                out += [_narration(desc), ""]
+            behave = text(row.get("behaveDesc"))
+            if behave:
+                out += ["*Wybór:* " + _narration(behave), ""]
+            for kind, lbl in (("success", "Sukces"), ("failure", "Porażka")):
+                for body in row.get(f"{kind}Desc") or []:
+                    body = text(body)
+                    if body:
+                        out += [f"*{lbl}:* " + _narration(body), ""]
+                tail(kind, f"Walka po {'sukcesie' if kind == 'success' else 'porażce'}:")
+            continue
+        row = action_loc.get(eid) or {}
+        desc = text(row.get("desc"))
+        if desc:
+            out += [_narration(desc), ""]
+        for i, opt in enumerate(row.get("options") or []):
+            msg = one_line(text(opt.get("message")))
+            out += [f"**Wybór {i + 1}:** {msg}" if msg else f"**Wybór {i + 1}**", ""]
+            results = [text(r) for r in opt.get("result") or []]
+            results = [r for r in results if r]
+            for j, body in enumerate(results, 1):
+                prefix = f"*Wynik {j}:* " if len(results) > 1 else ""
+                out += [prefix + _narration(body), ""]
+            tail(i, "Walka po tym wyborze:")
+
+
 def _render_events(out: list[str], renderer: "Renderer", event_ids: list[int],
                    events: dict[int, dict], logs: dict, lang: str, heading: str,
-                   unit_name: str = "") -> None:
-    """Punkty wyboru (``AbEvents``) — fabularne wydarzenia wyboru Anomalii.
+                   unit_name: str = "", action: dict[int, dict] | None = None,
+                   static_events: dict[int, list[tuple[str, dict]]] | None = None) -> None:
+    """Punkty wyboru — fabularne wydarzenia wyboru Anomalii.
+
+    Lista ``abnormalityEventList`` walki miesza dwa rodzaje (E-102): wydarzenia
+    z testem monet (``COIN_EVENT``, tekst w ``AbEvents*``) i wydarzenia z
+    wyborami (``EVENT`` wg ``abnormality-event``, tekst w ``ActionEvents*``,
+    zapowiedź ``prevDesc`` w ``AbEvents*``, np. 800201 Kalendarza Zagłady).
+    Ciągi dalsze (``nextEventID``) pod wydarzeniem, z którego wynikają.
 
     Tylko narracja (decyzja właściciela, E-099): bez id technicznych, bez
     cytatów „>”, „Grzesznik” zamiast znacznika imienia, bez komunikatów
-    efektów sukcesu/porażki (``AbEventsResultLog``)."""
-    rendered = [eid for eid in event_ids if eid in events]
-    if not rendered:
+    efektów sukcesu/porażki (``AbEventsResultLog``) i opisów opcji
+    (``messageDesc``)."""
+    action = action or {}
+    static_events = static_events or {}
+
+    def kind(eid: int) -> str | None:
+        rows = static_events.get(eid)
+        if rows:
+            row = rows[0][1]
+            return "EVENT" if row.get("eventType") == "EVENT" or row.get("actionEvent") else "COIN_EVENT"
+        return "COIN_EVENT" if eid in events else ("EVENT" if eid in action else None)
+
+    def chain_of(eid: int) -> list[dict]:
+        if eid in static_events:
+            chain = _event_chain(static_events, eid, "")
+        else:
+            chain = [{"id": eid, "type": kind(eid), "parent": None, "branches": []}]
+        for entry in chain:
+            entry["type"] = kind(entry["id"]) or entry["type"]
+        return chain
+
+    def localized(eid: int) -> bool:
+        return eid in (events if kind(eid) == "COIN_EVENT" else action)
+
+    listed = [eid for eid in event_ids if isinstance(eid, int) and kind(eid)]
+    follow = {e["id"] for eid in listed for e in chain_of(eid)[1:]}
+    chains = [chain_of(eid) for eid in listed if eid not in follow and localized(eid)]
+    if not chains:
         return
     out += [f"{heading} Punkty wyboru (wydarzenia wyboru)", "",
             "*Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*"
             if lang == "pl" else "*The omen appears in battle before the event starts.*", ""]
-    for number, eid in enumerate(rendered, 1):
-        row = events[eid]
-        title = one_line(_event_text(renderer, row.get("title"), lang))
+    for number, chain in enumerate(chains, 1):
+        eid = chain[0]["id"]
         label = f"**Punkt wyboru {number}**" if lang == "pl" else f"**Choice {number}**"
-        # bez tytułów = nazwa karty, roboczych etykiet KR („백설선택지1”) i CamelCase
-        if (title and title not in ("-", unit_name) and not HANGUL.search(title)
-                and not re.fullmatch(r"[A-Z][a-z]+(?:[A-Z][a-z]+)+", title)):
-            label += f" — {title}"
-        out += [label, ""]
-        prev = _event_text(renderer, row.get("prevDesc"), lang)
-        if prev and not HANGUL.search(prev):
-            out += ["*Zapowiedź:* " + _narration(prev), ""]
-        desc = _event_text(renderer, row.get("eventDesc"), lang)
-        if desc:
-            out += [_narration(desc), ""]
-        behave = _event_text(renderer, row.get("behaveDesc"), lang)
-        if behave:
-            out += ["*Wybór:* " + _narration(behave), ""]
-        for kind, lbl in (("success", "Sukces"), ("failure", "Porażka")):
-            for text in row.get(f"{kind}Desc") or []:
-                body = _event_text(renderer, text, lang)
-                if body:
-                    out += [f"*{lbl}:* " + _narration(body), ""]
+
+        def head(name: str, label: str = label) -> str:
+            name = _meaningful_title(name, unit_name)
+            return f"{label} — {name}" if name else label
+
+        omen = (events.get(eid) or {}).get("prevDesc") if chain[0]["type"] == "EVENT" and eid in events else None
+        _chain_lines(out, renderer, lang, chain, action, events, head, omen=omen)
 
 
 def _unit2nameid(static: StaticData) -> dict[int, int]:
@@ -1021,6 +1151,7 @@ class Context:
         self.unit_events = _unit_events(self.static, self.uid2static)
         self.events_loc, self.event_logs = _ab_event_maps(texts)
         self.action_loc = _action_event_map(texts)
+        self.choice_events = _choice_events(self.static)
         self.panic_map = _panic_map(texts.snapshot)
         self.stage_fam = _stage_fam_map(texts)
         dungeon_ab = _dungeon_ab_ids(self.static)
@@ -1097,7 +1228,7 @@ class Context:
         if desc:
             out += [f"*Opis:* {desc}", ""]
         _render_events(out, self.renderer, self.unit_events.get(uid, []), self.events_loc,
-                       self.event_logs, self.lang, f"{heading}#", name)
+                       self.event_logs, self.lang, f"{heading}#", name, self.action_loc, self.choice_events)
         raw_parts = row.get("abnormalityPartList", []) or []
         part_ids = [int(p if isinstance(p, (int, float)) else p.get("id", 0) or 0) for p in raw_parts]
         if part_ids:
@@ -1223,96 +1354,15 @@ def _dungeon_lines(ctx: Context, out: list[str], dungeon: dict) -> None:
         _waves_lines(ctx, out, step["waves"])
 
 
-def _clean(text: str) -> str:
-    """Tekst narracji bez roboczych notatek KR (np. „subDesc가 뭘까?”)."""
-    return "" if not text or HANGUL.search(text) else text
-
-
 def _dungeon_event_lines(ctx: Context, out: list[str], step: dict,
                          battles: dict[int, list]) -> None:
-    """Wydarzenie węzła lochu i jego ciągi dalsze — sama narracja (E-099/E-100):
-    zapowiedź, opis, wybory i ich skutki fabularne; bez opisów efektów
-    (``messageDesc``) i bez id. Walki wynikające z wyboru — z falami."""
-    renderer, lang = ctx.renderer, ctx.lang
-    text = lambda value: _clean(_event_text(renderer, value, lang))  # noqa: E731
-    names: dict[int, str] = {}
-    options: dict[int, list] = {}
-    for entry in step["chain"]:
-        if entry["type"] == "COIN_EVENT":
-            row = ctx.events_loc.get(entry["id"]) or {}
-            title = one_line(text(row.get("title")))
-            if re.fullmatch(r"[A-Z][a-z]+(?:[A-Z][a-z]+)+", title or ""):
-                title = ""
-        else:
-            row = ctx.action_loc.get(entry["id"]) or {}
-            title = one_line(text(row.get("name")))
-            options[entry["id"]] = row.get("options") or []
-        names[entry["id"]] = title
-    for k, entry in enumerate(step["chain"]):
-        eid = entry["id"]
-        if k == 0:
-            head = (f"**Wydarzenie · {names[eid]}**" if names[eid] else "**Wydarzenie**") + f" ({_place(step)})"
-            if step["title"]:
-                head += f" — *{step['title']}*"
-        else:
-            pid, key = entry["parent"]
-            if key == "success":
-                after = "po sukcesie"
-            elif key == "failure":
-                after = "po porażce"
-            else:
-                opts = options.get(pid) or []
-                msg = one_line(text(opts[key].get("message"))) if isinstance(key, int) and key < len(opts) else ""
-                after = f"po wyborze „{msg}”" if msg else "dalej"
-            head = (f"**{names[eid]} — ciąg dalszy**" if names[eid] else "**Ciąg dalszy wydarzenia**") + f" *({after})*"
-        out += [head, ""]
-        branches = {key: (nexts, bids) for key, nexts, bids in entry["branches"]}
+    """Wydarzenie węzła lochu i jego ciągi dalsze (E-100) — patrz ``_chain_lines``."""
+    def head(name: str) -> str:
+        line = (f"**Wydarzenie · {name}**" if name else "**Wydarzenie**") + f" ({_place(step)})"
+        return line + (f" — *{step['title']}*" if step["title"] else "")
 
-        def tail(key: object, label: str) -> None:
-            nexts, bids = branches.get(key, ([], []))
-            for bid in bids:
-                if bid in battles:
-                    out.extend([f"*{label}*", ""])
-                    _waves_lines(ctx, out, battles[bid])
-            for nxt in nexts:
-                if nxt in names:
-                    label_next = f"{names[nxt]} (ciąg dalszy poniżej)" if names[nxt] else "ciąg dalszy poniżej"
-                    out.extend([f"*Dalej: {label_next}.*", ""])
-
-        if entry["type"] == "COIN_EVENT":
-            row = ctx.events_loc.get(eid) or {}
-            prev = text(row.get("prevDesc")) if k == 0 else ""
-            if prev:
-                out += ["*Zapowiedź:* " + _narration(prev), ""]
-            desc = text(row.get("eventDesc"))
-            if desc:
-                out += [_narration(desc), ""]
-            behave = text(row.get("behaveDesc"))
-            if behave:
-                out += ["*Wybór:* " + _narration(behave), ""]
-            for kind, lbl in (("success", "Sukces"), ("failure", "Porażka")):
-                for body in row.get(f"{kind}Desc") or []:
-                    body = text(body)
-                    if body:
-                        out += [f"*{lbl}:* " + _narration(body), ""]
-                tail(kind, f"Walka po {'sukcesie' if kind == 'success' else 'porażce'}:")
-            continue
-        row = ctx.action_loc.get(eid) or {}
-        sub = text(row.get("subDesc")) if k == 0 else ""
-        if sub:
-            out += ["*Zapowiedź:* " + _narration(sub), ""]
-        desc = text(row.get("desc"))
-        if desc:
-            out += [_narration(desc), ""]
-        for i, opt in enumerate(row.get("options") or []):
-            msg = one_line(text(opt.get("message")))
-            out += [f"**Wybór {i + 1}:** {msg}" if msg else f"**Wybór {i + 1}**", ""]
-            results = [text(r) for r in opt.get("result") or []]
-            results = [r for r in results if r]
-            for j, body in enumerate(results, 1):
-                prefix = f"*Wynik {j}:* " if len(results) > 1 else ""
-                out += [prefix + _narration(body), ""]
-            tail(i, "Walka po tym wyborze:")
+    _chain_lines(out, ctx.renderer, ctx.lang, step["chain"], ctx.action_loc, ctx.events_loc, head,
+                 battles, lambda o, waves: _waves_lines(ctx, o, waves))
 
 
 def _loose_dungeon_block(ctx: Context, out: list[str], dungeon: dict) -> int:

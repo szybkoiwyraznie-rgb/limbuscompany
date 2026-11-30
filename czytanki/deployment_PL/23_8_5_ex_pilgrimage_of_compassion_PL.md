@@ -1161,6 +1161,35 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 **Punkt wyboru 1** — Wchodzi Ostatni Rycerz
 
+*Pewnego dnia zasiane przez niego ziarna pszenicy nie wykiełkowały.  
+Pewnego dnia przestał czuć między oddechami woń życia.*
+
+*Toteż płynie pod prąd, polując na fale.  
+Szuka fal, karci je i ostatecznie doprowadza do ich zguby.*
+
+Po tym, jak przez głębie Amiyi przesmyknęły się słabe wspomnienia,  
+rycerz Seaborn wymierza wielką włócznię w wynurzone Sea Terrory.
+
+Drga, jakby czuł wstręt, lecz nie przestaje.
+
+"Zagradzacie drogę i przykrywacie lądy."  
+"Nie wolno tak."  
+"To jest... ląd."
+
+Rycerz i Sea Terrory nie zdają się być po tej samej stronie.  
+Może da się z nim porozmawiać?
+
+**Wybór 1:** Przebijając się przez szał ryku, zwracamy się do rycerza.
+
+*Dalej: Wchodzi Ostatni Rycerz (ciąg dalszy poniżej).*
+
+**Wybór 2:** Rycerz to też tylko wróg.
+
+*Morze odpowiada rycerzowi milczeniem.  
+I naszą odpowiedź przyjmie rycerz w milczeniu.*
+
+**Wchodzi Ostatni Rycerz — ciąg dalszy** *(po wyborze „Przebijając się przez szał ryku, zwracamy się do rycerza.”)*
+
 *Wybór:* Kto przemówi do rycerza, przekrzykując jego okrzyk?
 
 *Sukces:* "……."
@@ -1179,6 +1208,25 @@ Ona przebija wszystko, co stanie mu na drodze.*
 
 **Punkt wyboru 2** — Zamarznięci Grzesznicy
 
+Natarcie Grzeszników na rycerza słabnie.
+
+Choć nie łączy nas z rycerzem nic wspólnego...  
+pod bladym światłem z jego rykiem rozlewa się lodowata samotność.
+
+*Czym jesteśmy w jego oczach — falą czy skałą?  
+Morze moczy nasze połki, nie dając czasu na odpowiedź.*
+
+**Wybór 1:** Ktoś musi stanąć przy skamieniałych Grzesznikach.
+
+*Dalej: Zamarznięci Grzesznicy (ciąg dalszy poniżej).*
+
+**Wybór 2:** Trzeba szarżować na rycerza.
+
+*Szarża rycerza przebija wichr jak niepowstrzymana fala.  
+Samotności nie można było podzielić.*
+
+**Zamarznięci Grzesznicy — ciąg dalszy** *(po wyborze „Ktoś musi stanąć przy skamieniałych Grzesznikach.”)*
+
 *Wybór:* Kto utrzyma pozycję obok Zamarzniętych Grzeszników?
 
 *Sukces:* Ciepło Grzesznika rozpala na nowo ogień determinacji pozostałych Grzeszników.
@@ -1194,6 +1242,30 @@ Samotności nie można było podzielić.*
 
 **Punkt wyboru 3** — Ostatni Rycerz i Rocinante
 
+Rycerz dosiada dziko rżącego konia.  
+Włócznia wzniesiona, rycerz dzieli fale i pędzi przez morze.
+
+"Tak nie będziemy w stanie..."  
+"Zatrzymajcie go, proszę... choć na sekundę."
+
+Irene wymierza działko ręczne w rycerza.  
+I cel, i wola falują w rytm fal.
+
+*Potrzebujemy tylko chwili.  
+Powalajcie fale.  
+Celujcie w nogi, nie we włócznię.*
+
+**Wybór 1:** Trzeba powstrzymać szarżę rycerza.
+
+*Dalej: Ostatni Rycerz i Rocinante (ciąg dalszy poniżej).*
+
+**Wybór 2:** Trzeba się przyjrzeć sytuacji nieco dłużej.
+
+Wysokie, potężne rżenie niesie się echem.  
+Koń rycerza przestrzega przed czymś.
+
+**Ostatni Rycerz i Rocinante — ciąg dalszy** *(po wyborze „Trzeba powstrzymać szarżę rycerza.”)*
+
 *Wybór:* Kto zdoła powstrzymać szarżę rycerza?
 
 *Sukces:* Szaleńcza szarża rycerza na moment zwalnia, gdy Grzesznik rzuca się mu pod nogi.
@@ -1201,13 +1273,15 @@ Samotności nie można było podzielić.*
 Inkwizytorka natychmiast korzysta z tej krótkiej luki—  
 Oślepiający błysk wystrzeliwuje z jej ręcznego działka i rycerz spada z konia.
 
+*Dalej: Ostatni Rycerz i Rocinante (ciąg dalszy poniżej).*
+
 *Porażka:* Grzesznik rzuca się prosto pod nogi Rycerza i gorzko za to płaci.
 
 *Dokądkolwiek się skręcisz, horyzont zamyka morze.  
 A tam, gdzie morze — Rycerz pędzi.  
 A pędząc, nie potrafi się zatrzymać.*
 
-**Punkt wyboru 4** — Ostatni Rycerz i Rocinante
+**Ostatni Rycerz i Rocinante — ciąg dalszy** *(po sukcesie)*
 
 Gęsty cień zbiera się pod samotnym Rycerzem.  
 Sporu spod wody dobiega szelest ciała ocierającego się o ciało.
@@ -1716,7 +1790,7 @@ na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakła
 
 - **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×3 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
 
-**Wydarzenie** (sektor 2; ścieżka 1 z 2) — *Głębia Mayors*
+**Wydarzenie · Iberczycy i Ægirowie - #3** (sektor 2; ścieżka 1 z 2) — *Głębia Mayors*
 
 Na placu wsi huczy gwar.
 
@@ -1848,7 +1922,7 @@ Po wręczeniu notatek Ægir odchodzi, z ulgą na twarzy.
 
 "Ægir ściśle przytula do piersi notatki badawcze i odchodzi, postanowiony."
 
-**Wydarzenie** (sektor 2; ścieżka 2 z 2) — *Głębia Mayors*
+**Wydarzenie · Wspaniała Przeszłość Iberii** (sektor 2; ścieżka 2 z 2) — *Głębia Mayors*
 
 Napotykamy jaskinię, w której spoczywają wraki statków i złote skarby naniesione przez fale.
 
@@ -1924,7 +1998,7 @@ Postanowiliśmy ruszać dalej.
 
 - **Fala 1:** Biegacz Wybrzeża ×2 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Żniwiarz Morskiej Niecki ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie)
 
-**Wydarzenie** (sektor 5; ścieżka 1 z 3) — *Głębia Mayors*
+**Wydarzenie · Opowieść o latarnikach i Wielkiej Ciszy — #3** (sektor 5; ścieżka 1 z 3) — *Głębia Mayors*
 
 Na stromym, nadmorskim klifie...
 
@@ -2012,7 +2086,7 @@ Gdy schodziliśmy ze skalnego urwiska po pożegnaniu ze starcem, od tyłu dobieg
 
 Na urwisku starca już nie było.
 
-**Wydarzenie** (sektor 5; ścieżka 2 z 3) — *Głębia Mayors*
+**Wydarzenie · Kościół Głębin rozdaje tu jedzenie z Sea Terrorów pod przykrywką pomocy, by zamienić Iberczyków w Sea Terrory** (sektor 5; ścieżka 2 z 3) — *Głębia Mayors*
 
 Przed naprężonym budynkiem ustawia się długa kolej ludzi.
 
@@ -2469,6 +2543,108 @@ Po wystarczającym odpoczynku kontynuujemy marsz ku refraktowemu światłu.
 - Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Wrażliwość]
 
 *Opis:* Główne Ciało
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** — Mayors, Tęskniący Dryf — pierwsze Zdarzenie Wyboru
+
+Rozpacz, której doświadczyła Mayors.
+
+Obrzydzenie wobec złej woli ludzi.
+
+I nadzieja na światło odnalezione między nimi.
+
+Niezliczone emocje i wspomnienia wynurzają się na powierzchnię głębi Amiyi, po czym znikają pod nią.
+
+A te wszystkie myśli, które przywołała Amiya, sączą się też do mnie bez filtrów.
+
+"... Grzechy, które ludzie popełnili, nie znikną."
+
+"Zła wola, którą nosi ludzkość, też będzie się rozprzestrzeniać bez końca."
+
+"Lecz fale, które pani Mayors chce przywołać, by je zgasić..."
+
+"... połkną ludzkość, cywilizację... i miasto, z którego pochodzicie."
+
+"Uważam... że tak nie może być."
+
+"Chyba że Dante i ludzie z Limbus Company tak sobie życzą."
+
+To nie to samo, co wtedy, gdy wydobywałem E.G.O.
+
+Zamiast światła przed nami zapada drobny cień mroku.
+
+**Wybór 1:** Wyciągamy rękę w mrok.
+
+Dziwna moc przepływa przeze mnie, po czym rozlewa się ku Grzesznikom.
+
+**Punkt wyboru 2** — Mayors, Tęskniący Dryf — drugie Zdarzenie Wyboru
+
+Fale porwały okna na przeszłość Mayors, rychło pożerając je z pola widzenia.
+
+Wygląda to niemal tak, jakby Mayors i Loch Umysłu — nie, ocean sam w sobie — zlewały się w jedno.
+
+"Większość Zniekształconych, które spotkała drużyna autobusu, przybrała formę ogólnie pojętej 'istoty żywej'."
+
+"Lecz nie ma nic, co powstrzymałoby formę Zniekształconego przed przełamaniem tej granicy — kształt może być dowolny, według pragnień jednostki."
+
+"Jeśli jej Zniekształcenie będzie się dalej pogłębiać... może w końcu skorodować tę samą przestrzeń, w której stoimy."
+
+Gdy łapaliśmy oddech, z drżącej głębi potoczyło się na ziemię kilka małych maszyn.
+
+Chyba te tajemnicze maszyny z domu Mayors, które widzieliśmy, prześwitując jej wspomnienia.
+
+Maszyny wciąż głośno buczały, jakby fale je połamały...
+
+Na gniazdach po bokach maszyn widziały się rozmaite przyrządy.
+
+"Choć wyglądają drogo... to w jakiej obfitości."
+
+"No wiecie. Może jest jak ci Fikserzy, co to oszaleli na punkcie kupowania każdego nowego sprzętu prosto z Warsztatu."
+
+"He, pod maszyną jest napisane... Pomocnik."
+
+"Struktura dziwnie podobna do Dłoni Świętego, którą przyniósł Inkwizytor."
+
+"O rety! Czyż ta cudowna, tajemnicza maszyna zdoła wesprzeć nas w bitwach?!"
+
+Rhodes Island, tamująca hordy Sea Terrorów, na pierwszy rzut oka nie ma ani chwili wytchnienia.
+
+Lepiej zabrać tylko jedną, a resztę pozostawić im.
+
+Po krótkiej naradzie z Grzesznikami postanowiliśmy zabrać zaledwie jedną maszynę.
+
+**Wybór 1:** Bierzemy Pomocnika z Jednostką Przetrwania w Terenie.
+
+"Wykryto Jednostkę Przetrwania w Terenie. Aktywuję rozkaz przetrwania."
+
+Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
+
+**Wybór 2:** Bierzemy Pomocnika z Modułem Pomocy Domowej.
+
+"Wykryto Moduł Pomocy Domowej. Przełączam Dłoń Świętego w tryb patrolowania."
+
+Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
+
+**Wybór 3:** Bierzemy Pomocnika z Firmware Zwiększania Ruchu.
+
+"Wykryto Firmware Zwiększania Ruchu. Aktywuję rozkaz blokady."
+
+Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
+
+**Wybór 4:** Bierzemy Pomocnika z Zestawem do Usuwania Plam.
+
+"Wykryto Zestaw do Usuwania Plam. Neutralizuję toksyczność Piętna Morza Otchłani."
+
+Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
+
+**Wybór 5:** Bierzemy Pomocnika z Zewnętrznym Urządzeniem Wzmacniającym.
+
+"Wykryto Zewnętrzne Urządzenie Wzmacniające. Aktywuję rozkaz ataku."
+
+Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
 
 **Części (anatomia):**
 
@@ -3702,6 +3878,35 @@ Podwaja ilość Siły [Podpalenie], [Krwawienie], [Wstrząs] oraz [Rozdarcie] zy
 
 **Punkt wyboru 1** — Wchodzi Ostatni Rycerz
 
+*Pewnego dnia zasiane przez niego ziarna pszenicy nie wykiełkowały.  
+Pewnego dnia przestał czuć między oddechami woń życia.*
+
+*Toteż płynie pod prąd, polując na fale.  
+Szuka fal, karci je i ostatecznie doprowadza do ich zguby.*
+
+Po tym, jak przez głębie Amiyi przesmyknęły się słabe wspomnienia,  
+rycerz Seaborn wymierza wielką włócznię w wynurzone Sea Terrory.
+
+Drga, jakby czuł wstręt, lecz nie przestaje.
+
+"Zagradzacie drogę i przykrywacie lądy."  
+"Nie wolno tak."  
+"To jest... ląd."
+
+Rycerz i Sea Terrory nie zdają się być po tej samej stronie.  
+Może da się z nim porozmawiać?
+
+**Wybór 1:** Przebijając się przez szał ryku, zwracamy się do rycerza.
+
+*Dalej: Wchodzi Ostatni Rycerz (ciąg dalszy poniżej).*
+
+**Wybór 2:** Rycerz to też tylko wróg.
+
+*Morze odpowiada rycerzowi milczeniem.  
+I naszą odpowiedź przyjmie rycerz w milczeniu.*
+
+**Wchodzi Ostatni Rycerz — ciąg dalszy** *(po wyborze „Przebijając się przez szał ryku, zwracamy się do rycerza.”)*
+
 *Wybór:* Kto przemówi do rycerza, przekrzykując jego okrzyk?
 
 *Sukces:* "……."
@@ -3720,6 +3925,25 @@ Ona przebija wszystko, co stanie mu na drodze.*
 
 **Punkt wyboru 2** — Zamarznięci Grzesznicy
 
+Natarcie Grzeszników na rycerza słabnie.
+
+Choć nie łączy nas z rycerzem nic wspólnego...  
+pod bladym światłem z jego rykiem rozlewa się lodowata samotność.
+
+*Czym jesteśmy w jego oczach — falą czy skałą?  
+Morze moczy nasze połki, nie dając czasu na odpowiedź.*
+
+**Wybór 1:** Ktoś musi stanąć przy skamieniałych Grzesznikach.
+
+*Dalej: Zamarznięci Grzesznicy (ciąg dalszy poniżej).*
+
+**Wybór 2:** Trzeba szarżować na rycerza.
+
+*Szarża rycerza przebija wichr jak niepowstrzymana fala.  
+Samotności nie można było podzielić.*
+
+**Zamarznięci Grzesznicy — ciąg dalszy** *(po wyborze „Ktoś musi stanąć przy skamieniałych Grzesznikach.”)*
+
 *Wybór:* Kto utrzyma pozycję obok Zamarzniętych Grzeszników?
 
 *Sukces:* Ciepło Grzesznika rozpala na nowo ogień determinacji pozostałych Grzeszników.
@@ -3735,6 +3959,30 @@ Samotności nie można było podzielić.*
 
 **Punkt wyboru 3** — Ostatni Rycerz i Rocinante
 
+Rycerz dosiada dziko rżącego konia.  
+Włócznia wzniesiona, rycerz dzieli fale i pędzi przez morze.
+
+"Tak nie będziemy w stanie..."  
+"Zatrzymajcie go, proszę... choć na sekundę."
+
+Irene wymierza działko ręczne w rycerza.  
+I cel, i wola falują w rytm fal.
+
+*Potrzebujemy tylko chwili.  
+Powalajcie fale.  
+Celujcie w nogi, nie we włócznię.*
+
+**Wybór 1:** Trzeba powstrzymać szarżę rycerza.
+
+*Dalej: Ostatni Rycerz i Rocinante (ciąg dalszy poniżej).*
+
+**Wybór 2:** Trzeba się przyjrzeć sytuacji nieco dłużej.
+
+Wysokie, potężne rżenie niesie się echem.  
+Koń rycerza przestrzega przed czymś.
+
+**Ostatni Rycerz i Rocinante — ciąg dalszy** *(po wyborze „Trzeba powstrzymać szarżę rycerza.”)*
+
 *Wybór:* Kto zdoła powstrzymać szarżę rycerza?
 
 *Sukces:* Szaleńcza szarża rycerza na moment zwalnia, gdy Grzesznik rzuca się mu pod nogi.
@@ -3742,13 +3990,15 @@ Samotności nie można było podzielić.*
 Inkwizytorka natychmiast korzysta z tej krótkiej luki—  
 Oślepiający błysk wystrzeliwuje z jej ręcznego działka i rycerz spada z konia.
 
+*Dalej: Ostatni Rycerz i Rocinante (ciąg dalszy poniżej).*
+
 *Porażka:* Grzesznik rzuca się prosto pod nogi Rycerza i gorzko za to płaci.
 
 *Dokądkolwiek się skręcisz, horyzont zamyka morze.  
 A tam, gdzie morze — Rycerz pędzi.  
 A pędząc, nie potrafi się zatrzymać.*
 
-**Punkt wyboru 4** — Ostatni Rycerz i Rocinante
+**Ostatni Rycerz i Rocinante — ciąg dalszy** *(po sukcesie)*
 
 Gęsty cień zbiera się pod samotnym Rycerzem.  
 Sporu spod wody dobiega szelest ciała ocierającego się o ciało.
@@ -4257,7 +4507,7 @@ na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakła
 
 - **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×3 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
 
-**Wydarzenie** (sektor 2; ścieżka 1 z 2) — *Głębia Mayors*
+**Wydarzenie · Iberczycy i Ægirowie - #3** (sektor 2; ścieżka 1 z 2) — *Głębia Mayors*
 
 Na placu wsi huczy gwar.
 
@@ -4389,7 +4639,7 @@ Po wręczeniu notatek Ægir odchodzi, z ulgą na twarzy.
 
 "Ægir ściśle przytula do piersi notatki badawcze i odchodzi, postanowiony."
 
-**Wydarzenie** (sektor 2; ścieżka 2 z 2) — *Głębia Mayors*
+**Wydarzenie · Wspaniała Przeszłość Iberii** (sektor 2; ścieżka 2 z 2) — *Głębia Mayors*
 
 Napotykamy jaskinię, w której spoczywają wraki statków i złote skarby naniesione przez fale.
 
@@ -4465,7 +4715,7 @@ Postanowiliśmy ruszać dalej.
 
 - **Fala 1:** Biegacz Wybrzeża ×2 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Żniwiarz Morskiej Niecki ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie)
 
-**Wydarzenie** (sektor 5; ścieżka 1 z 3) — *Głębia Mayors*
+**Wydarzenie · Opowieść o latarnikach i Wielkiej Ciszy — #3** (sektor 5; ścieżka 1 z 3) — *Głębia Mayors*
 
 Na stromym, nadmorskim klifie...
 
@@ -4553,7 +4803,7 @@ Gdy schodziliśmy ze skalnego urwiska po pożegnaniu ze starcem, od tyłu dobieg
 
 Na urwisku starca już nie było.
 
-**Wydarzenie** (sektor 5; ścieżka 2 z 3) — *Głębia Mayors*
+**Wydarzenie · Kościół Głębin rozdaje tu jedzenie z Sea Terrorów pod przykrywką pomocy, by zamienić Iberczyków w Sea Terrory** (sektor 5; ścieżka 2 z 3) — *Głębia Mayors*
 
 Przed naprężonym budynkiem ustawia się długa kolej ludzi.
 
@@ -5010,6 +5260,108 @@ Po wystarczającym odpoczynku kontynuujemy marsz ku refraktowemu światłu.
 - Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Wrażliwość]
 
 *Opis:* Główne Ciało
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** — Mayors, Tęskniący Dryf — pierwsze Zdarzenie Wyboru
+
+Rozpacz, której doświadczyła Mayors.
+
+Obrzydzenie wobec złej woli ludzi.
+
+I nadzieja na światło odnalezione między nimi.
+
+Niezliczone emocje i wspomnienia wynurzają się na powierzchnię głębi Amiyi, po czym znikają pod nią.
+
+A te wszystkie myśli, które przywołała Amiya, sączą się też do mnie bez filtrów.
+
+"... Grzechy, które ludzie popełnili, nie znikną."
+
+"Zła wola, którą nosi ludzkość, też będzie się rozprzestrzeniać bez końca."
+
+"Lecz fale, które pani Mayors chce przywołać, by je zgasić..."
+
+"... połkną ludzkość, cywilizację... i miasto, z którego pochodzicie."
+
+"Uważam... że tak nie może być."
+
+"Chyba że Dante i ludzie z Limbus Company tak sobie życzą."
+
+To nie to samo, co wtedy, gdy wydobywałem E.G.O.
+
+Zamiast światła przed nami zapada drobny cień mroku.
+
+**Wybór 1:** Wyciągamy rękę w mrok.
+
+Dziwna moc przepływa przeze mnie, po czym rozlewa się ku Grzesznikom.
+
+**Punkt wyboru 2** — Mayors, Tęskniący Dryf — drugie Zdarzenie Wyboru
+
+Fale porwały okna na przeszłość Mayors, rychło pożerając je z pola widzenia.
+
+Wygląda to niemal tak, jakby Mayors i Loch Umysłu — nie, ocean sam w sobie — zlewały się w jedno.
+
+"Większość Zniekształconych, które spotkała drużyna autobusu, przybrała formę ogólnie pojętej 'istoty żywej'."
+
+"Lecz nie ma nic, co powstrzymałoby formę Zniekształconego przed przełamaniem tej granicy — kształt może być dowolny, według pragnień jednostki."
+
+"Jeśli jej Zniekształcenie będzie się dalej pogłębiać... może w końcu skorodować tę samą przestrzeń, w której stoimy."
+
+Gdy łapaliśmy oddech, z drżącej głębi potoczyło się na ziemię kilka małych maszyn.
+
+Chyba te tajemnicze maszyny z domu Mayors, które widzieliśmy, prześwitując jej wspomnienia.
+
+Maszyny wciąż głośno buczały, jakby fale je połamały...
+
+Na gniazdach po bokach maszyn widziały się rozmaite przyrządy.
+
+"Choć wyglądają drogo... to w jakiej obfitości."
+
+"No wiecie. Może jest jak ci Fikserzy, co to oszaleli na punkcie kupowania każdego nowego sprzętu prosto z Warsztatu."
+
+"He, pod maszyną jest napisane... Pomocnik."
+
+"Struktura dziwnie podobna do Dłoni Świętego, którą przyniósł Inkwizytor."
+
+"O rety! Czyż ta cudowna, tajemnicza maszyna zdoła wesprzeć nas w bitwach?!"
+
+Rhodes Island, tamująca hordy Sea Terrorów, na pierwszy rzut oka nie ma ani chwili wytchnienia.
+
+Lepiej zabrać tylko jedną, a resztę pozostawić im.
+
+Po krótkiej naradzie z Grzesznikami postanowiliśmy zabrać zaledwie jedną maszynę.
+
+**Wybór 1:** Bierzemy Pomocnika z Jednostką Przetrwania w Terenie.
+
+"Wykryto Jednostkę Przetrwania w Terenie. Aktywuję rozkaz przetrwania."
+
+Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
+
+**Wybór 2:** Bierzemy Pomocnika z Modułem Pomocy Domowej.
+
+"Wykryto Moduł Pomocy Domowej. Przełączam Dłoń Świętego w tryb patrolowania."
+
+Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
+
+**Wybór 3:** Bierzemy Pomocnika z Firmware Zwiększania Ruchu.
+
+"Wykryto Firmware Zwiększania Ruchu. Aktywuję rozkaz blokady."
+
+Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
+
+**Wybór 4:** Bierzemy Pomocnika z Zestawem do Usuwania Plam.
+
+"Wykryto Zestaw do Usuwania Plam. Neutralizuję toksyczność Piętna Morza Otchłani."
+
+Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
+
+**Wybór 5:** Bierzemy Pomocnika z Zewnętrznym Urządzeniem Wzmacniającym.
+
+"Wykryto Zewnętrzne Urządzenie Wzmacniające. Aktywuję rozkaz ataku."
+
+Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
 
 **Części (anatomia):**
 

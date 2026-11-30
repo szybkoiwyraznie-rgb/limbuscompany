@@ -2256,3 +2256,34 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Wydanie:** patch v37 (`7 691 214` B, SHA-256 `5e343ab1…ba16`; `114 982 /
   193 309` liści, +7 z B03); Czytanki v28 (112 MD, `3 206 977` B, SHA-256
   `68aba946…a2fc`).
+
+## E-102 · 2026-11-30 · Wszystkie wydarzenia Anomalii w deploymentach (EVENT z ActionEvents) — Czytanki v29
+
+- **Zgłoszenie właściciela:** w Czytankach deploymentów nadal brak części
+  wydarzeń, np. Canto I, Kalendarz Zagłady: brak „Jest wiele sposobów, by
+  kogoś uspokoić,” i „By osłabić płomień, potrzeba zimnej wody.”.
+- **Przyczyna:** `abnormalityEventList` walki miesza dwa rodzaje wydarzeń.
+  `COIN_EVENT` (test monet) ma tekst w `AbEvents*`, ale `EVENT` (zwykły
+  wybór; typ w `abnormality-event`) ma tekst w `ActionEvents*`, a w
+  `AbEvents*` tylko zapowiedź `prevDesc`. Stary `_render_events` czytał
+  wyłącznie `AbEvents*` — z 800201/800203/800205 zostawała sama zapowiedź,
+  a ich ciągi dalsze (800202/800204) wychodziły jako osobne „Punkty wyboru”
+  bez kontekstu. Spośród 63 wydarzeń walk: 32 COIN (wiersze
+  `personalityEvent` bez `eventType`), 5 `COIN_EVENT`, 25 `EVENT` (18 tylko
+  w `ActionEvents*`, 7 w obu), 1 śmieciowe id `6`.
+- **Naprawa (`build_deployments.py`):** typ z `eventType`, a przy braku i
+  obecnym `personalityEvent` = `COIN_EVENT`; wspólne `_chain_lines` dla walk
+  i lochów — `EVENT`: `desc`, „Wybór N: `message`”, wyniki; ciągi dalsze
+  wplecione pod wydarzeniem (nie osobne punkty), nazwa z pierwszego ogniwa
+  z sensowną nazwą (`_meaningful_title`: bez Hangul, CamelCase, „-”, nazwy
+  jednostki — np. „Ahab” zamiast „Ahab 2”); notatki „UNUSED TEXT” /
+  „NIEUŻYWANY TEKST” pomijane (`UNUSED_NOTE`).
+- **Kontrola:** wszystkie 63 wydarzenia walk i 248 wydarzeń lochów obecne w
+  `deployment_PL` (porównanie bez znaczników `<i>`/`\<`). Nieużyte
+  pozostają teksty bez odwołań w StaticData: Lustrzane Lochy, Kolej
+  Refrakcyjna, wycięte (800102/800104 „백설선택지”, 802901 Kromer). Zmienione
+  pliki: Canto I, II, IV, V, VI, VII, IX, Intervallo IV i V, Noc Walpurgii 4,
+  8.5 EX.
+- **Testy:** +1 (`test_anomaly_action_event_with_follow_up`) — razem 110.
+- **Wydanie:** Czytanki v29 (112 MD, `3 223 456` B, SHA-256
+  `6c23b69f…a9ac`); patch v37 bez zmian.

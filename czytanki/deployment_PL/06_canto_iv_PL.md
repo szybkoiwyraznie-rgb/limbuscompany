@@ -6545,7 +6545,7 @@ A sam Grzesznik wyglądał też na zmęczonego.
 
 - **Fala 1:** Ożywione Lobotomy E.G.O::Czerwone Prześcieradło ×3 (poz. 31)
 
-**Wydarzenie · PickingRowAndColumn** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
+**Wydarzenie · Picking a Row and Column** (piętro 1, sektor 1) — *Rozkwitający Krąg Dziewięciu*
 
 Przestrzeń poskręcała się, a z niej ukazała się szafa.  
 Widzisz w jej szufladach jakieś przedmioty.
@@ -6832,7 +6832,7 @@ Po jej śladzie znaleźliśmy niebieski płyn.
 
 - **Fala 1:** Wyobrażony Zbieracz 3. Klasy T Corp. ×3 (poz. 34)
 
-**Wydarzenie · PodchodzenieDoKwiatu** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
+**Wydarzenie** (piętro 3, sektor 1) — *Kwadratowy Pokój N Corp.*
 
 *DrzewoKwitnącestoi naśrodkuRówniny.  
 ŻadneInneDrzewoKwitnącieniejestwPobliżu(近處).  
@@ -8196,6 +8196,24 @@ podwaja posiadaną liczbę Samoładowania.
 
 **Punkt wyboru 1** — Postaw mu przeszkodę.
 
+Dongrang nie czuje już litości dla obiekty testów.
+
+Nawet gdyby jego technika nie została uznana...  
+Nawet gdyby myślał o żółtawym cielaku w rodzinnej wsi...  
+Nie jest już smutny.
+
+"Przeszłość jest zupełnie bezużyteczna. Spalę ją całą."
+
+"A Yi Sangu, chciałbym, byś i ty zniknął."
+
+Dongrang zaczyna natarcie na Yi Sanga.
+
+**Wybór 1:** Postaw mu przeszkodę.
+
+*Dalej: Postaw mu przeszkodę. (ciąg dalszy poniżej).*
+
+**Postaw mu przeszkodę. — ciąg dalszy** *(po wyborze „Postaw mu przeszkodę.”)*
+
 *Wybór:* Powstrzymać Dongranga?
 
 *Sukces:* Grzesznik zdołał zablokować atak Dongranga.
@@ -8217,6 +8235,22 @@ Chyba atak był mocniejszy, niż się spodziewał. To Grzesznika odrzuciło.
 Pod kpiącym uśmiechem kryła się zimna furia.
 
 **Punkt wyboru 2** — Postaw mu przeszkodę.
+
+"Postanowiłem... wymazać całą przeszłość."
+
+"Innymi słowy, gdy tylko Yi Sang zniknie, nie będę już mieć z wami żadnych spraw."
+
+Dongrang pociemniał twarzą, wydając się dość niezadowolony.
+
+"Lecz... dlaczego ciągle przeszkadzacie?"
+
+Dongrang zdaje się szykować potężne uderzenie. Może tę lukę zdołamy dobrze wykorzystać.
+
+**Wybór 1:** Postaw mu przeszkodę.
+
+*Dalej: Postaw mu przeszkodę. (ciąg dalszy poniżej).*
+
+**Postaw mu przeszkodę. — ciąg dalszy** *(po wyborze „Postaw mu przeszkodę.”)*
 
 *Wybór:* Znowu powstrzymać Dongranga?
 
@@ -8243,6 +8277,25 @@ Grzesznika odrzucił jego atak.
 "Nie zostawiacie mi wyboru. Pozbędę się was wszystkich razem z Yi Sangiem i jego ideałem."
 
 **Punkt wyboru 3** — Postaw mu przeszkodę.
+
+"Naprawdę nie powinienem marnować czasu w taki sposób."
+
+Dongrang nagle jakby doszedł do wniosku, stając sztywno w miejscu.  
+A następnie spojrzał na sufit, jakby patrzył w gwiazdy na niebie.
+
+"W tej właśnie chwili... tracę na tym przez każdą sekundę, w której nie kwili."
+
+"Okazje i czas, by zmienić świat... się rozsypują."
+
+Dongrang spojrzał wyszulonymi od krwi oczami.
+
+"Yi Sangu... Tylko ty, wystarczy, że tylko ty znikniesz, by to się skończyło!"
+
+**Wybór 1:** Postaw mu przeszkodę.
+
+*Dalej: Postaw mu przeszkodę. (ciąg dalszy poniżej).*
+
+**Postaw mu przeszkodę. — ciąg dalszy** *(po wyborze „Postaw mu przeszkodę.”)*
 
 "……."
 

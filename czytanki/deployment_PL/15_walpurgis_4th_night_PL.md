@@ -365,6 +365,8 @@ Jeśli się spieszyć, może zdążymy uruchomić Regenerator przed Południem.
 
 Wnet komunikat oznajmia, że układ rozpoznawczy Regeneratora został zmodyfikowany, przywracając większość funkcji Regeneratora.
 
+*Dalej: ciąg dalszy poniżej.*
+
 *Porażka:* Twarz Grzesznik robi się ponura, gdy czyta instrukcję w kółko.
 
 Chyba trafił na mur; przez chwilę mrużył oczy na kartkę...
@@ -374,6 +376,28 @@ Chyba trafił na mur; przez chwilę mrużył oczy na kartkę...
 Do następnej Próby nie zostało dużo czasu.
 
 Nie było czasu dłużej potykać się z tą konsolą. Z Grzesznikami pośpieszyliśmy do holu.
+
+**Ciąg dalszy wydarzenia** *(po sukcesie)*
+
+Wygląda na to, że oprócz podstawowych funkcji Regeneratora możemy przywrócić jeden z dezaktywowanych systemów Zespołu Bezpieczeństwa.
+
+Który system reaktywujemy?
+
+**Wybór 1:** Regenerator Mk2
+
+Regenerator Mk2 został reaktywowany.
+
+Czuję, jak ciała Grzeszników szybko się odbudowują.
+
+Zmęczenie i drobne rany również wkrótce całkowicie zniknęły.
+
+**Wybór 2:** Mental Corruption Neutralizing Gas
+
+Mental Corruption Neutralizing Gas został aktywowany.
+
+Grzesznicy wszyscy wyglądają na zauważalnie swobodniejszych, jakby im się oczyściły głowy.
+
+Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 **Części (anatomia):**
 
@@ -809,6 +833,8 @@ Jeśli się spieszyć, może zdążymy uruchomić Regenerator przed Południem.
 
 Wnet komunikat oznajmia, że układ rozpoznawczy Regeneratora został zmodyfikowany, przywracając większość funkcji Regeneratora.
 
+*Dalej: ciąg dalszy poniżej.*
+
 *Porażka:* Twarz Grzesznik robi się ponura, gdy czyta instrukcję w kółko.
 
 Chyba trafił na mur; przez chwilę mrużył oczy na kartkę...
@@ -818,6 +844,28 @@ Chyba trafił na mur; przez chwilę mrużył oczy na kartkę...
 Do następnej Próby nie zostało dużo czasu.
 
 Nie było czasu dłużej potykać się z tą konsolą. Z Grzesznikami pośpieszyliśmy do holu.
+
+**Ciąg dalszy wydarzenia** *(po sukcesie)*
+
+Wygląda na to, że oprócz podstawowych funkcji Regeneratora możemy przywrócić jeden z dezaktywowanych systemów Zespołu Bezpieczeństwa.
+
+Który system reaktywujemy?
+
+**Wybór 1:** Regenerator Mk2
+
+Regenerator Mk2 został reaktywowany.
+
+Czuję, jak ciała Grzeszników szybko się odbudowują.
+
+Zmęczenie i drobne rany również wkrótce całkowicie zniknęły.
+
+**Wybór 2:** Mental Corruption Neutralizing Gas
+
+Mental Corruption Neutralizing Gas został aktywowany.
+
+Grzesznicy wszyscy wyglądają na zauważalnie swobodniejszych, jakby im się oczyściły głowy.
+
+Jesteśmy teraz wszyscy gotowi stoczyć następną bitwę.
 
 **Części (anatomia):**
 

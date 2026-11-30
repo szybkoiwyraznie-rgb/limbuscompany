@@ -6206,7 +6206,23 @@ Gdy przebiliśmy się przez ciernie, każdy Grzesznik miał ciało nabite kolcam
 
 *Zapowiedź:* Miś z pluszu spogląda na nas smutnym spojrzeniem. Kilka ostrych gwoździ przebija jego ciało.
 
-**Punkt wyboru 2**
+Miś z pluszu spogląda na nas smutnym spojrzeniem. Kilka ostrych gwoździ przebija jego ciało.
+
+**Wybór 1:** Przytul pluszowego misia.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Wybór 2:** Odwracamy wzrok.
+
+Chyba te gwoździe wyglądały zbyt groźnie.
+
+Nikt nie chciał podchodzić do pluszowego misia.
+
+Miś opada ramionami, wyraźnie zraniony.
+
+Większość Grzeszników ewidentnie żałowała tej decyzji.
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Przytul pluszowego misia.”)*
 
 *Wybór:* Co robimy?
 

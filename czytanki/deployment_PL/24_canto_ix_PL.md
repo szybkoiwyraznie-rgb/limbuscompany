@@ -1153,6 +1153,48 @@ Grzesznik próbował uciec, lecz jej właściwe ciało już oplatało mu nogi.
 
 I... co dalej?
 
+**Punkt wyboru 2**
+
+"C-czaruj. Co się dzieje z tą rzeczą? Nie czuję, by to była ta sama istota, którą spotkaliśmy w Lochach Lustra!"  
+"... Gdy się głębiej przyjrzeć, zdaje się lustrzanym odbiciem tej z Refraction Railway."
+
+"... Prawdą jest, że Hohenheim żywi pewne zainteresowanie tą dziedziną..."
+
+"Nie jest tak wielkim geniuszem, by tę ciekawość przełożyć na rzeczywistość."  
+"To jak to w takim razie możliwe...?"
+
+"Zaraz— ktoś to tu zostawił."  
+"Hm. Wygląda na wyrwaną stronę zapisków. Pokryto ją fluorescentową farbą, by łatwiej było ją spostrzec."
+
+Ktokolwiek ją zostawił, nie mógł wiedzieć, że nadejdziemy. To chyba zapiska dla ewentualnych ocalałych.  
+Nie ma powodu, by jej nie czytać.
+
+- Zapis Obserwacji: Nieprawidłowości  
+Autor: Moses, lider Zespołu Śledczego LCD w terenie
+
+Ta istota nagle wymknęła się z jednostki izolacji w trakcie napastu.  
+Czytelników tej zapiski należy ostrzec: istota wykazuje nieprawidłowości wcześniej nieobserwowane.
+
+**Wybór 1:** Czytamy zapis dalej
+
+Gdy w Obiekcie Badawczym zginęła znaczna liczba pracowników, Faelantern naruszył izolację.
+
+Według protokołów kontroli Anomalii LCE takie ucieczki zdarzają się — jak wiadomo — tylko wtedy, gdy pracownik o z natury niskim uzdolnieniu wykazuje Dostrojenie przekraczające 75% z LCE E.G.O::Faelantern, albo gdy wynik pracy Kierownika oceniono powyżej "Bardzo Dobry".
+
+Faelantern, którego ucieczkę wywołały śmierci wokół niego, odbiegł od spodziewanego wzorca polowania na zaczarowane ofiary pojedynczo — zaczął pożerać wiele celów naraz.  
+Przypuszczalnie istota pojęła, że jej zapasy pożywienia gwałtownie się wyczerpują.
+
+Po tym, jak Ezra zniszczył wab... sprostowanie: po tym, jak Ezra dwukrotnie zniszczył jednostkę wabiącą (oznaczoną w Dzienniku Obserwacji LCB jako "Blue Fairy"), agresywność Faelantern znacząco wzrosła. W tamtym momencie Ezra nie podlegał już jej czarowi.
+
+Na podstawie tych obserwacji zdołałem ustanowić hipotezę: każdy, kto przygląda się "Blue Fairy" przez co najmniej 7 sekund, a następnie natychmiast niszczy jej głowę, staje się odporny na jej wpływ. Ponieważ efekt dotyczy wyłącznie niszczącego, informacja ta może niewielu badaczom się przydać; niemniej zapisuję ją, by móc sięgnąć, gdy zajdzie potrzeba.
+
+Aneks: Gdy Faelantern wykrył tylko jedną osobę, nie próbował jej czarować — wydawał się na tyle czujny, by jedynie się jej przyglądać. Ze względu na małą próbę konieczne będą dalsze potwierdzenia.
+
+"To całkiem pokaźny zbiór przydatnych wskazówek."  
+"Cóż... Chyba mam już przybliżone pojęcie, jak się z nim rozprawić."
+
+\<...Dobrze. Opierając się na tym zapisie, spróbujmy stłumić go ponownie.>
+
 **Części (anatomia):**
 
 ##### Wróżka

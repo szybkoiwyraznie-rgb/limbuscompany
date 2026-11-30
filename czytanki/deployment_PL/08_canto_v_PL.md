@@ -7348,7 +7348,40 @@ Początek tury: przy SP równym -45, na koniec tury dochodzi do siebie z Paniki 
 
 *Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
 
-**Punkt wyboru 1** — Ahab 2
+**Punkt wyboru 1** — Ahab
+
+"Poniosłam porażkę."
+
+"\<...!>"
+
+Czy to złudzenie? Czy... to znowu Ishmael?
+
+Za plecami Kapitan pojawia się sylwetka Ishmael, jakby owinięta w tę bladą błonę.
+
+"Nie zdołałam niczego rozwiązać. Poniosłam porażkę we wszystkim."
+
+"Jedyne, co potrafiłam, to przetrwać. Żałośnie, jak nędznica. Zwisając na trumnie mojej drogiej przyjaciółki."
+
+Kapitan wybuchuje szaloną wesołością. "No właśnie, Ishmael! Nie uratowałaś nikogo! Ani załogi! Ani przyjaciółki! Nikogo!"
+
+"I znów się poddasz. Bo się boisz! Przemyślisz, że się nie da, zanim jeszcze spróbujesz!"
+
+Grzesznicy zaczynają się niepokoić.
+
+"Ten przeklęty dran...!"
+
+"Nie słuchaj jej, Ishmael! O-ona nie wie, co mówi!"
+
+"\<......>"
+
+Kierownik trwa w milczeniu.  
+Po czym cicho wypowiada jedno zdanie.
+
+**Wybór 1:** To nie Ishmael.
+
+*Dalej: Ahab 2 (ciąg dalszy poniżej).*
+
+**Ahab 2 — ciąg dalszy** *(po wyborze „To nie Ishmael.”)*
 
 Można by tak rzec.  
 Ale… czy ostatecznie nie najważniejsze jest to, co ona sama o tym sądzi?  
@@ -7372,7 +7405,9 @@ Czy nie dokończyła rozmyślań? A może uznała, że te słowa są złe?
 Rzeczywiście… na to chyba jeszcze za wcześnie.  
 By wyciągnąć wniosek.
 
-**Punkt wyboru 2** — Ahab 3
+*Dalej: Ahab 3 (ciąg dalszy poniżej).*
+
+**Ahab 3 — ciąg dalszy** *(po porażce)*
 
 „\<Ishmael.>"  
 „\<To jeszcze nie koniec.>"  

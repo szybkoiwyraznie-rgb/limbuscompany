@@ -322,7 +322,17 @@ powtarzają między etapami):
   wiersza walki (`battle-ab`,
   `battle-story`), wydarzenie → jednostka `id // 100` (lub `// 10000`),
   inaczej pierwsza Anomalia walki; wydarzenia bez wiersza walki (wycięte,
-  np. 800102 z zapowiedzią „백설 선택지 2 뜰 예정”) się nie renderują;
+  np. 800102 z zapowiedzią „백설 선택지 2 뜰 예정”) się nie renderują.
+  E-102: lista walki miesza dwa rodzaje wydarzeń — typ z `abnormality-event`
+  (`eventType`; wiersze `personalityEvent` bez typu = `COIN_EVENT`):
+  `COIN_EVENT` z `AbEvents*` jak wyżej, `EVENT` z `ActionEvents*` (`desc`,
+  „Wybór N: `message`”, wyniki `result[]`) z zapowiedzią `prevDesc` z
+  `AbEvents*` (np. Canto I, Kalendarz Zagłady: „Jest wiele sposobów, by
+  kogoś uspokoić”). Ciągi dalsze (`nextEventID`, także 2 → 3 …) wplecione
+  pod wydarzeniem jak w lochach (wspólne `_chain_lines`), nie jako osobne
+  punkty wyboru; nazwa z pierwszego ogniwa z sensowną nazwą (bez Hangul,
+  CamelCase, „-” i nazwy jednostki), notatki „UNUSED TEXT”/„NIEUŻYWANY
+  TEKST” pomijane;
 * pule jednostek: tabele StaticData `enemy` i `abnormality-unit` poza
   proceduralnymi Lustrzanymi Lochami (`mirrordungeon*`, `schema-craft`,
   `shadowenemy`); jednostki nieoczekujące w żadnym etapie lądują w puli na

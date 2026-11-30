@@ -3347,7 +3347,7 @@ Amortyzacja rozłożyła się na kilka ciał, a malutka poduszka przynajmniej ob
 
 ... gdy wszystko się skończyło, większość Grzeszników szwankowała na boku ze złamanymi rękami lub pękniętymi kręgosłupami.
 
-**Wydarzenie** (sektor 4; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Poborca T Corp.** (sektor 4; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
 
 "Zatrzymać! Ten rejon jest niedostępny dla obcych!"
 
@@ -3523,7 +3523,7 @@ Alkohol przelewa się z najwyższego pucharu, spływając i napełniając puchar
 
 Zbędnymi wymówkami o pilnych zajęciach błyskawicznie wymykasz się z kryjówki.
 
-**Wydarzenie** (sektor 8; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Jurodiwi** (sektor 8; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
 
 Z daleka dobiega rozpaczliwy głos.
 
@@ -3593,7 +3593,7 @@ Grzesznik dołożył jeszcze parę słów obrony, jakby mu to na prawdę leżał
 
 Ów człowiek najwyraźniej nie zamierzał zmieniać zdania; mknął obok nas bez zatrzymania.
 
-**Wydarzenie** (sektor 9; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Jurodiwi** (sektor 9; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
 
 Zawracamy za róg i natykamy się na dość topornie namalowany plakat.
 

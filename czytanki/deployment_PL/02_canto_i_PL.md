@@ -1950,7 +1950,20 @@ W każdym umyśle znajdziesz poczucie niższości, co lubi umniejszać samego si
 *Zapowiedź:* Anomalia wygląda na zdenerwowaną.  
 Chyba czegoś pragnie — co jej dać?
 
-**Punkt wyboru 2**
+Jest wiele sposobów, by kogoś uspokoić,  
+ale ta Anomalia zdaje się najbardziej lubić podarunki.  
+Świeża porcja krwi być może zdoła ją uciszyć.
+
+**Wybór 1:** Poświęcamy glinianą laleczkę.
+
+Żywa gliniana laleczka została wręczona Anomalii jako podarunek.  
+Zadowolona, Anomalia na chwilę ucichnęła.
+
+**Wybór 2:** Poświęcić Grzesznika.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Poświęcić Grzesznika.”)*
 
 Chyba jeden z Grzeszników będzie musiał wypełnić rolę glinianej lalki.
 
@@ -1962,12 +1975,24 @@ Nasycona, Anomalia na chwilę się uspokoiła.
 *Porażka:* Chyba nie spodobała mu się krew Grzesznika.  
 Anomalia wygląda na jeszcze bardziej oszalałą niż wcześniej.
 
-**Punkt wyboru 3**
+**Punkt wyboru 2**
 
 *Zapowiedź:* Gorąco Anomalii męczy wszystkich.  
 By ukojić jej gniew, trzeba złożyć ofiarę.
 
-**Punkt wyboru 4**
+By osłabić płomień, potrzeba zimnej wody.  
+Nie mamy przy sobie wiader, więc wręczmy w podarku kogoś zimnego.
+
+**Wybór 1:** Poświęcamy glinianą laleczkę.
+
+Żywa gliniana laleczka została wręczona Anomalii jako podarunek.  
+Płomień skurczył się do drobnego migocania.
+
+**Wybór 2:** Poświęcić Grzesznika.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Poświęcić Grzesznika.”)*
 
 Chyba jeden z Grzeszników będzie musiał wypełnić rolę glinianej lalki.
 
@@ -1979,15 +2004,19 @@ Płomień skurczył się do drobnego drgania.
 *Porażka:* Chyba Grzesznik był cieplejszy, niż myśleliśmy.  
 Anomalia zieje teraz jeszcze gwałtowniejszym płomieniem.
 
-**Punkt wyboru 5**
+**Punkt wyboru 3**
 
 *Zapowiedź:* Czujesz niebezpieczny blask.
 
-*Wybór:* Gwiazdy migoczą.  
+Gwiazdy migoczą.  
 Gdy zaiskrzą, odbiorą nam wszystkim wzrok.  
 Jaki podarunek lubią gwiazdy?
 
-**Punkt wyboru 6**
+**Wybór 1:** Poświęcić Grzesznika.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Poświęcić Grzesznika.”)*
 
 Chyba jeden z Grzeszników będzie musiał wypełnić rolę glinianej lalki.
 

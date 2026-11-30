@@ -1582,7 +1582,7 @@ Bierzemy podarunek E.G.O „Iluzoryczne Polowanie”.
 
 - **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50)
 
-**Wydarzenie** (sektor 3; ścieżka 1 z 2) — *Głębia Hohenheima*
+**Wydarzenie · To my jesteśmy 'próbkami'.** (sektor 3; ścieżka 1 z 2) — *Głębia Hohenheima*
 
 Napotykamy grupę badaczy gorliwie przeglądających różne dokumenty.
 
@@ -1636,7 +1636,7 @@ Grzesznik też krzywi minę — lecz głównie z bólu.
 
 "Przymierz go parę razy, a jeśli uznasz, że nie do zniesienia, przynieś mi go z powrotem."
 
-**Wydarzenie** (sektor 3; ścieżka 2 z 2) — *Głębia Hohenheima*
+**Wydarzenie · Zjedz to.** (sektor 3; ścieżka 2 z 2) — *Głębia Hohenheima*
 
 Kilku badaczy porusza się zajętym ruchem w gorączkowo wyglądającym laboratorium.
 
@@ -1772,7 +1772,7 @@ Badacz przeczkał obok nas.
 
 - **Fala 1:** Peccatulum Lenistwa ×1 (poz. 50); Peccatula Lenistwa? ×1 (poz. 50); Peccatulum Pychy ×1 (poz. 50); Peccatula Pychy? ×1 (poz. 50)
 
-**Wydarzenie** (sektor 8; ścieżka 1 z 2) — *Głębia Hohenheima*
+**Wydarzenie · Przyjmij i prowadź badania.** (sektor 8; ścieżka 1 z 2) — *Głębia Hohenheima*
 
 Na końcu tego korytarza grupa badaczy prowadzi dyskusję przed nienaturalnie ciemnym miejscem.
 
@@ -1814,7 +1814,7 @@ Kilkoro naukowców podeszło do Grzeszników i zaczęło ich przeglądać.
 
 Gdy krótki czas minął, Grzesznicy wrócili do pełni formy.
 
-**Wydarzenie** (sektor 8; ścieżka 2 z 2) — *Głębia Hohenheima*
+**Wydarzenie · Rozglądaj się uważnie.** (sektor 8; ścieżka 2 z 2) — *Głębia Hohenheima*
 
 Kilka nieuporządkowanych, rozpaczliwych liter wykrojonych jest w ścianie nożami.
 
@@ -2390,6 +2390,300 @@ Użyliśmy ampułki i odeszliśmy, lecz miny Grzeszników nie wyglądają wcale 
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wrażliwość] i 3 [Słabsze Leczenie Poczytalności].
 
 *Opis:* Korpus
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1**
+
+„Co cię trapi, Kierowniku? Twoje wysiłki tłumienia płyną gładko.”
+
+„Mm. Jest dokładnie tak, jak widziałeś, Kierowniku, z wyjątkiem kilku ocenzurowanych fragmentów. Nie ukrywałem przed tobą niczego.”
+
+„Nie wierzę, bym popełnił cokolwiek złego, uciekając z tamtego miejsca w pojedynkę, pozostawiając resztę, by je tam pogrzebano.”
+
+„Ach, oczywiście. Może to być naganne ze stanowiska moralnego. Lecz po co ktokolwiek miałby na to patrzeć z tej perspektywy, Kierowniku?”
+
+„Zwłaszcza kiedy doskonale wiesz, że w Mieście taka perspektywa jest całkowicie nieistotna i bezwartościowa.”
+
+Czuję jego wzrok na sobie.
+
+Jak powiedział, tłumienie przebiega dobrze. Lecz to czuje się źle—że nie powinno tak się kończyć.
+
+Co mu powiedzieć?
+
+Czego Hohenheim chce przed nami ukryć?
+
+**Wybór 1:** A gdybyś jednak *czuł*, że zrobiłeś coś złego?
+
+Faust przekazała moje słowa Hohenheimowi.
+
+„Widzę, jak mogłeś dojść do tego wniosku.”
+
+„Lecz się mylisz.”
+
+„Już wiele nad tamtą sprawą się zastanawiałem i dawno temu definitywnie stwierdziłem, że rzeczywiście nie zrobiłem nic złego.”
+
+„Powiem to z góry: jestem rzadkim gatunkiem badacza, który nienawidzi badania prawdopodobieństwa i statystyki.”
+
+„Ja, Hohenheim, nie jestem kimś, kto czyniłby nieracjonalne sugestie, jak losowanie, któremu przypadnie przetrwanie. Nie jestem też kimś, kto brałby udział w barbarzyńskich zawodach siły, by przeżyć.”
+
+„Rzeczywiście, nie było innego wyjścia.”
+
+„Moją jedyną opcją było przyjść z argumentem, który ostatecznie był próżny wobec naglącej potrzeby przetrwania—argumentować za swoim przetrwaniem na podstawie tego, że byłem z nas wszystkich najbardziej użyteczny.”
+
+„Lecz... oni wszyscy podjęli za mnie całkiem obiektywną decyzję. Przezwyciężyli swe bazowe pragnienia zwykłego przetrwania i podjęli myślącą o przyszłości decyzję.”
+
+„Więc nie. Nie mam powodów, by wierzyć, że zrobiłem coś złego.”
+
+„... To nie powinno być złe.”
+
+'Nie zrobiłem nic złego. To nie jest grzech.'
+
+Nawet gdy Hohenheim bronił się, zdawało się, jakby jakieś poczucie odpowiedzialności ciągnęło go w dół.
+
+Zwłaszcza te ostatnie słowa... Z ledwością czułem jego zwykłą aurę pewności siebie.
+
+**Wybór 2:** Chyba uciekasz przed czymś.
+
+Faust przekazała moje słowa Hohenheimowi.
+
+„Ucieczka? Ciekawe spostrzeżenie.”
+
+„Lecz na to, pozwól, że zareaguję. Mój wybór nie był ucieczką. Zaprzeczanie i unikanie tego, co się stało, to zbyt patologiczny wybór, czyż nie?”
+
+„Bardzo dobrze wiem, że jedynym sposobem na rozwiązanie problemu jest stawienie mu czoła.”
+
+„Co jest kolejnym aspektem mojej osoby, który odróżnia mnie od zwykłego człowieka.”
+
+„Kiedy pojawia się problem, albo, w bardzo rzadkich przypadkach, gdy znajdę się w turbulencjach natury emocjonalnej... najpierw próbuję ustalić logiczne wyjaśnienie.”
+
+„Rekonstruję to, co spostrzeżone, i reguluję emocje. Okazywanie furii i gniewu to zwykłe marnotrawstwo zasobów.”
+
+„... Lecz muszę coś przyznać. Teraz, gdy przeprowadziłem pewien poziom zimnej introspekcji...”
+
+„... przyznam, że nie było to całkiem dojrzałe z mojej strony—cenzurować tak dużo mojej Głębi.”
+
+„Oczywiście, nie znaczy to, że zamierzam teraz usunąć ocenzurowane wspomnienia. Moje ego nie jest tak kruche, by wstrząsnęło nim kilka słów.”
+
+Nie zrozumiałem naprawdę większości tego, o czym mówił Hohenheim, lecz...
+
+... nie mogę otrząsnąć się z myśli, że wszystko, co mówił, było po prostu wysiłkiem, by zdystansować się od własnych emocji.
+
+**Wybór 3:** W tamtej opowieści jest druga strona.
+
+Faust przekazała moje słowa Hohenheimowi.
+
+„Druga strona mej opowieści, mówisz? Rzeczywiście, rzeczywiście. To całkiem możliwe.”
+
+„Masz rację. Ta „druga strona” to to, co często ginie w procesie obsesyjnego rozmyślania nad pozornymi konceptami, jak Głębia i serce.”
+
+„Mówiąc z punktu widzenia konsekwencji, perspektywa zapewniana przez pamięć jest z natury wąska.”
+
+„Nawet w Głębi—najgłębszej części czyjegoś serca, gdzie wielu wierzy, że leży nic poza empiryczną, absolutną prawdą—nadal jesteśmy zdolni kłamać. Fascynujące, czyż nie?”
+
+„Mianują to „błędem metapoznania”. Niektórzy mianują to również „nieświadomym uprzedzeniem”.”
+
+„... Widzę. Twierdzisz, że opowieść, którą ci pokazałem, była po prostu fabrykacją.”
+
+„... Rzeczywiście, nie podzieliłem się żadnymi perspektywami moich pracowników. Lecz i tak nie ma sposobu, by zweryfikować je. Czyż nie jest oczywiste, dlaczego?”
+
+„Wszyscy oni pogrzebani są pod ziemią. Odebrano im nawet ostatnie słowa.”
+
+... Zdołałem w końcu, przynajmniej w jakimś stopniu, zrozumieć, co Vergilius i Don Quixote mówili mi.
+
+Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzką „twarz”...
+
+... zdaje się, że dostrzegłem chwilkę samotności w wyrazie twarzy Hohenheima.
+
+**Punkt wyboru 2**
+
+„Zdaje się, że jest coś jeszcze, co chciałbyś mi powiedzieć.”
+
+„Dobrze, pytaj śmiało. Jestem przygotowany odpowiedzieć na każde z twoich pytań.”
+
+Czuję wzrok Hohenheima, przywierający do mnie.
+
+Co powiedzieć tym razem?
+
+Czego Hohenheim chce przed nami ukryć?
+
+**Wybór 1:** A gdybyś jednak *czuł*, że zrobiłeś coś złego?
+
+Faust przekazała moje słowa Hohenheimowi.
+
+„Widzę, jak mogłeś dojść do tego wniosku.”
+
+„Lecz się mylisz.”
+
+„Już wiele nad tamtą sprawą się zastanawiałem i dawno temu definitywnie stwierdziłem, że rzeczywiście nie zrobiłem nic złego.”
+
+„Powiem to z góry: jestem rzadkim gatunkiem badacza, który nienawidzi badania prawdopodobieństwa i statystyki.”
+
+„Ja, Hohenheim, nie jestem kimś, kto czyniłby nieracjonalne sugestie, jak losowanie, któremu przypadnie przetrwanie. Nie jestem też kimś, kto brałby udział w barbarzyńskich zawodach siły, by przeżyć.”
+
+„Rzeczywiście, nie było innego wyjścia.”
+
+„Moją jedyną opcją było przyjść z argumentem, który ostatecznie był próżny wobec naglącej potrzeby przetrwania—argumentować za swoim przetrwaniem na podstawie tego, że byłem z nas wszystkich najbardziej użyteczny.”
+
+„Lecz... oni wszyscy podjęli za mnie całkiem obiektywną decyzję. Przezwyciężyli swe bazowe pragnienia zwykłego przetrwania i podjęli myślącą o przyszłości decyzję.”
+
+„Więc nie. Nie mam powodów, by wierzyć, że zrobiłem coś złego.”
+
+„... To nie powinno być złe.”
+
+'Nie zrobiłem nic złego. To nie jest grzech.'
+
+Nawet gdy Hohenheim bronił się, zdawało się, jakby jakieś poczucie odpowiedzialności ciągnęło go w dół.
+
+Zwłaszcza te ostatnie słowa... Z ledwością czułem jego zwykłą aurę pewności siebie.
+
+**Wybór 2:** Chyba uciekasz przed czymś.
+
+Faust przekazała moje słowa Hohenheimowi.
+
+„Ucieczka? Ciekawe spostrzeżenie.”
+
+„Lecz na to, pozwól, że zareaguję. Mój wybór nie był ucieczką. Zaprzeczanie i unikanie tego, co się stało, to zbyt patologiczny wybór, czyż nie?”
+
+„Bardzo dobrze wiem, że jedynym sposobem na rozwiązanie problemu jest stawienie mu czoła.”
+
+„Co jest kolejnym aspektem mojej osoby, który odróżnia mnie od zwykłego człowieka.”
+
+„Kiedy pojawia się problem, albo, w bardzo rzadkich przypadkach, gdy znajdę się w turbulencjach natury emocjonalnej... najpierw próbuję ustalić logiczne wyjaśnienie.”
+
+„Rekonstruję to, co spostrzeżone, i reguluję emocje. Okazywanie furii i gniewu to zwykłe marnotrawstwo zasobów.”
+
+„... Lecz muszę coś przyznać. Teraz, gdy przeprowadziłem pewien poziom zimnej introspekcji...”
+
+„... przyznam, że nie było to całkiem dojrzałe z mojej strony—cenzurować tak dużo mojej Głębi.”
+
+„Oczywiście, nie znaczy to, że zamierzam teraz usunąć ocenzurowane wspomnienia. Moje ego nie jest tak kruche, by wstrząsnęło nim kilka słów.”
+
+Nie zrozumiałem naprawdę większości tego, o czym mówił Hohenheim, lecz...
+
+... nie mogę otrząsnąć się z myśli, że wszystko, co mówił, było po prostu wysiłkiem, by zdystansować się od własnych emocji.
+
+**Wybór 3:** W tamtej opowieści jest druga strona.
+
+Faust przekazała moje słowa Hohenheimowi.
+
+„Druga strona mej opowieści, mówisz? Rzeczywiście, rzeczywiście. To całkiem możliwe.”
+
+„Masz rację. Ta „druga strona” to to, co często ginie w procesie obsesyjnego rozmyślania nad pozornymi konceptami, jak Głębia i serce.”
+
+„Mówiąc z punktu widzenia konsekwencji, perspektywa zapewniana przez pamięć jest z natury wąska.”
+
+„Nawet w Głębi—najgłębszej części czyjegoś serca, gdzie wielu wierzy, że leży nic poza empiryczną, absolutną prawdą—nadal jesteśmy zdolni kłamać. Fascynujące, czyż nie?”
+
+„Mianują to „błędem metapoznania”. Niektórzy mianują to również „nieświadomym uprzedzeniem”.”
+
+„... Widzę. Twierdzisz, że opowieść, którą ci pokazałem, była po prostu fabrykacją.”
+
+„... Rzeczywiście, nie podzieliłem się żadnymi perspektywami moich pracowników. Lecz i tak nie ma sposobu, by zweryfikować je. Czyż nie jest oczywiste, dlaczego?”
+
+„Wszyscy oni pogrzebani są pod ziemią. Odebrano im nawet ostatnie słowa.”
+
+... Zdołałem w końcu, przynajmniej w jakimś stopniu, zrozumieć, co Vergilius i Don Quixote mówili mi.
+
+Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzką „twarz”...
+
+... zdaje się, że dostrzegłem chwilkę samotności w wyrazie twarzy Hohenheima.
+
+**Punkt wyboru 3**
+
+„Mam wrażenie, że udzieliłem ci całkiem wielu odpowiedzi... Lecz jest po prostu tyle ciekawości w twoich tykających odgłosach.”
+
+„Może masz pewne zdatności do bycia badaczem, poza tymi Kierownika.”
+
+„Jednakże... nie na każde pytanie da się odpowiedzieć. To będzie moja ostatnia odpowiedź, jaką ci udzielę.”
+
+Czuję jego wzrok na sobie.
+
+Zadajmy mu ostatnie pytanie.
+
+**Wybór 1:** A gdybyś jednak *czuł*, że zrobiłeś coś złego?
+
+Faust przekazała moje słowa Hohenheimowi.
+
+„Widzę, jak mogłeś dojść do tego wniosku.”
+
+„Lecz się mylisz.”
+
+„Już wiele nad tamtą sprawą się zastanawiałem i dawno temu definitywnie stwierdziłem, że rzeczywiście nie zrobiłem nic złego.”
+
+„Powiem to z góry: jestem rzadkim gatunkiem badacza, który nienawidzi badania prawdopodobieństwa i statystyki.”
+
+„Ja, Hohenheim, nie jestem kimś, kto czyniłby nieracjonalne sugestie, jak losowanie, któremu przypadnie przetrwanie. Nie jestem też kimś, kto brałby udział w barbarzyńskich zawodach siły, by przeżyć.”
+
+„Rzeczywiście, nie było innego wyjścia.”
+
+„Moją jedyną opcją było przyjść z argumentem, który ostatecznie był próżny wobec naglącej potrzeby przetrwania—argumentować za swoim przetrwaniem na podstawie tego, że byłem z nas wszystkich najbardziej użyteczny.”
+
+„Lecz... oni wszyscy podjęli za mnie całkiem obiektywną decyzję. Przezwyciężyli swe bazowe pragnienia zwykłego przetrwania i podjęli myślącą o przyszłości decyzję.”
+
+„Więc nie. Nie mam powodów, by wierzyć, że zrobiłem coś złego.”
+
+„... To nie powinno być złe.”
+
+'Nie zrobiłem nic złego. To nie jest grzech.'
+
+Nawet gdy Hohenheim bronił się, zdawało się, jakby jakieś poczucie odpowiedzialności ciągnęło go w dół.
+
+Zwłaszcza te ostatnie słowa... Z ledwością czułem jego zwykłą aurę pewności siebie.
+
+**Wybór 2:** Chyba uciekasz przed czymś.
+
+Faust przekazała moje słowa Hohenheimowi.
+
+„Ucieczka? Ciekawe spostrzeżenie.”
+
+„Lecz na to, pozwól, że zareaguję. Mój wybór nie był ucieczką. Zaprzeczanie i unikanie tego, co się stało, to zbyt patologiczny wybór, czyż nie?”
+
+„Bardzo dobrze wiem, że jedynym sposobem na rozwiązanie problemu jest stawienie mu czoła.”
+
+„Co jest kolejnym aspektem mojej osoby, który odróżnia mnie od zwykłego człowieka.”
+
+„Kiedy pojawia się problem, albo, w bardzo rzadkich przypadkach, gdy znajdę się w turbulencjach natury emocjonalnej... najpierw próbuję ustalić logiczne wyjaśnienie.”
+
+„Rekonstruję to, co spostrzeżone, i reguluję emocje. Okazywanie furii i gniewu to zwykłe marnotrawstwo zasobów.”
+
+„... Lecz muszę coś przyznać. Teraz, gdy przeprowadziłem pewien poziom zimnej introspekcji...”
+
+„... przyznam, że nie było to całkiem dojrzałe z mojej strony—cenzurować tak dużo mojej Głębi.”
+
+„Oczywiście, nie znaczy to, że zamierzam teraz usunąć ocenzurowane wspomnienia. Moje ego nie jest tak kruche, by wstrząsnęło nim kilka słów.”
+
+Nie zrozumiałem naprawdę większości tego, o czym mówił Hohenheim, lecz...
+
+... nie mogę otrząsnąć się z myśli, że wszystko, co mówił, było po prostu wysiłkiem, by zdystansować się od własnych emocji.
+
+**Wybór 3:** W tamtej opowieści jest druga strona.
+
+Faust przekazała moje słowa Hohenheimowi.
+
+„Druga strona mej opowieści, mówisz? Rzeczywiście, rzeczywiście. To całkiem możliwe.”
+
+„Masz rację. Ta „druga strona” to to, co często ginie w procesie obsesyjnego rozmyślania nad pozornymi konceptami, jak Głębia i serce.”
+
+„Mówiąc z punktu widzenia konsekwencji, perspektywa zapewniana przez pamięć jest z natury wąska.”
+
+„Nawet w Głębi—najgłębszej części czyjegoś serca, gdzie wielu wierzy, że leży nic poza empiryczną, absolutną prawdą—nadal jesteśmy zdolni kłamać. Fascynujące, czyż nie?”
+
+„Mianują to „błędem metapoznania”. Niektórzy mianują to również „nieświadomym uprzedzeniem”.”
+
+„... Widzę. Twierdzisz, że opowieść, którą ci pokazałem, była po prostu fabrykacją.”
+
+„... Rzeczywiście, nie podzieliłem się żadnymi perspektywami moich pracowników. Lecz i tak nie ma sposobu, by zweryfikować je. Czyż nie jest oczywiste, dlaczego?”
+
+„Wszyscy oni pogrzebani są pod ziemią. Odebrano im nawet ostatnie słowa.”
+
+... Zdołałem w końcu, przynajmniej w jakimś stopniu, zrozumieć, co Vergilius i Don Quixote mówili mi.
+
+Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzką „twarz”...
+
+... zdaje się, że dostrzegłem chwilkę samotności w wyrazie twarzy Hohenheima.
 
 **Części (anatomia):**
 
@@ -4020,7 +4314,7 @@ Bierzemy podarunek E.G.O „Iluzoryczne Polowanie”.
 
 - **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60)
 
-**Wydarzenie** (sektor 3; ścieżka 1 z 2) — *Głębia Hohenheima*
+**Wydarzenie · To my jesteśmy 'próbkami'.** (sektor 3; ścieżka 1 z 2) — *Głębia Hohenheima*
 
 Napotykamy grupę badaczy gorliwie przeglądających różne dokumenty.
 
@@ -4074,7 +4368,7 @@ Grzesznik też krzywi minę — lecz głównie z bólu.
 
 "Przymierz go parę razy, a jeśli uznasz, że nie do zniesienia, przynieś mi go z powrotem."
 
-**Wydarzenie** (sektor 3; ścieżka 2 z 2) — *Głębia Hohenheima*
+**Wydarzenie · Zjedz to.** (sektor 3; ścieżka 2 z 2) — *Głębia Hohenheima*
 
 Kilku badaczy porusza się zajętym ruchem w gorączkowo wyglądającym laboratorium.
 
@@ -4333,7 +4627,7 @@ W końcu nie mogliśmy zrobić nic innego, niż patrzeć, jak Faelantern rzeźbi
 
 - **Fala 1:** Peccatulum Lenistwa ×1 (poz. 60); Peccatula Lenistwa? ×1 (poz. 60); Peccatulum Pychy ×1 (poz. 60); Peccatula Pychy? ×1 (poz. 60)
 
-**Wydarzenie** (sektor 9; ścieżka 1 z 2) — *Głębia Hohenheima*
+**Wydarzenie · Przyjmij i prowadź badania.** (sektor 9; ścieżka 1 z 2) — *Głębia Hohenheima*
 
 Na końcu tego korytarza grupa badaczy prowadzi dyskusję przed nienaturalnie ciemnym miejscem.
 
@@ -4375,7 +4669,7 @@ Kilkoro naukowców podeszło do Grzeszników i zaczęło ich przeglądać.
 
 Gdy krótki czas minął, Grzesznicy wrócili do pełni formy.
 
-**Wydarzenie** (sektor 9; ścieżka 2 z 2) — *Głębia Hohenheima*
+**Wydarzenie · Rozglądaj się uważnie.** (sektor 9; ścieżka 2 z 2) — *Głębia Hohenheima*
 
 Kilka nieuporządkowanych, rozpaczliwych liter wykrojonych jest w ścianie nożami.
 
@@ -5021,6 +5315,300 @@ W pewnym momencie pojąłem, że marnujemy zbyt wiele czasu, forsując drzwi, na
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wrażliwość] i 3 [Słabsze Leczenie Poczytalności].
 
 *Opis:* Korpus
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1**
+
+„Co cię trapi, Kierowniku? Twoje wysiłki tłumienia płyną gładko.”
+
+„Mm. Jest dokładnie tak, jak widziałeś, Kierowniku, z wyjątkiem kilku ocenzurowanych fragmentów. Nie ukrywałem przed tobą niczego.”
+
+„Nie wierzę, bym popełnił cokolwiek złego, uciekając z tamtego miejsca w pojedynkę, pozostawiając resztę, by je tam pogrzebano.”
+
+„Ach, oczywiście. Może to być naganne ze stanowiska moralnego. Lecz po co ktokolwiek miałby na to patrzeć z tej perspektywy, Kierowniku?”
+
+„Zwłaszcza kiedy doskonale wiesz, że w Mieście taka perspektywa jest całkowicie nieistotna i bezwartościowa.”
+
+Czuję jego wzrok na sobie.
+
+Jak powiedział, tłumienie przebiega dobrze. Lecz to czuje się źle—że nie powinno tak się kończyć.
+
+Co mu powiedzieć?
+
+Czego Hohenheim chce przed nami ukryć?
+
+**Wybór 1:** A gdybyś jednak *czuł*, że zrobiłeś coś złego?
+
+Faust przekazała moje słowa Hohenheimowi.
+
+„Widzę, jak mogłeś dojść do tego wniosku.”
+
+„Lecz się mylisz.”
+
+„Już wiele nad tamtą sprawą się zastanawiałem i dawno temu definitywnie stwierdziłem, że rzeczywiście nie zrobiłem nic złego.”
+
+„Powiem to z góry: jestem rzadkim gatunkiem badacza, który nienawidzi badania prawdopodobieństwa i statystyki.”
+
+„Ja, Hohenheim, nie jestem kimś, kto czyniłby nieracjonalne sugestie, jak losowanie, któremu przypadnie przetrwanie. Nie jestem też kimś, kto brałby udział w barbarzyńskich zawodach siły, by przeżyć.”
+
+„Rzeczywiście, nie było innego wyjścia.”
+
+„Moją jedyną opcją było przyjść z argumentem, który ostatecznie był próżny wobec naglącej potrzeby przetrwania—argumentować za swoim przetrwaniem na podstawie tego, że byłem z nas wszystkich najbardziej użyteczny.”
+
+„Lecz... oni wszyscy podjęli za mnie całkiem obiektywną decyzję. Przezwyciężyli swe bazowe pragnienia zwykłego przetrwania i podjęli myślącą o przyszłości decyzję.”
+
+„Więc nie. Nie mam powodów, by wierzyć, że zrobiłem coś złego.”
+
+„... To nie powinno być złe.”
+
+'Nie zrobiłem nic złego. To nie jest grzech.'
+
+Nawet gdy Hohenheim bronił się, zdawało się, jakby jakieś poczucie odpowiedzialności ciągnęło go w dół.
+
+Zwłaszcza te ostatnie słowa... Z ledwością czułem jego zwykłą aurę pewności siebie.
+
+**Wybór 2:** Chyba uciekasz przed czymś.
+
+Faust przekazała moje słowa Hohenheimowi.
+
+„Ucieczka? Ciekawe spostrzeżenie.”
+
+„Lecz na to, pozwól, że zareaguję. Mój wybór nie był ucieczką. Zaprzeczanie i unikanie tego, co się stało, to zbyt patologiczny wybór, czyż nie?”
+
+„Bardzo dobrze wiem, że jedynym sposobem na rozwiązanie problemu jest stawienie mu czoła.”
+
+„Co jest kolejnym aspektem mojej osoby, który odróżnia mnie od zwykłego człowieka.”
+
+„Kiedy pojawia się problem, albo, w bardzo rzadkich przypadkach, gdy znajdę się w turbulencjach natury emocjonalnej... najpierw próbuję ustalić logiczne wyjaśnienie.”
+
+„Rekonstruję to, co spostrzeżone, i reguluję emocje. Okazywanie furii i gniewu to zwykłe marnotrawstwo zasobów.”
+
+„... Lecz muszę coś przyznać. Teraz, gdy przeprowadziłem pewien poziom zimnej introspekcji...”
+
+„... przyznam, że nie było to całkiem dojrzałe z mojej strony—cenzurować tak dużo mojej Głębi.”
+
+„Oczywiście, nie znaczy to, że zamierzam teraz usunąć ocenzurowane wspomnienia. Moje ego nie jest tak kruche, by wstrząsnęło nim kilka słów.”
+
+Nie zrozumiałem naprawdę większości tego, o czym mówił Hohenheim, lecz...
+
+... nie mogę otrząsnąć się z myśli, że wszystko, co mówił, było po prostu wysiłkiem, by zdystansować się od własnych emocji.
+
+**Wybór 3:** W tamtej opowieści jest druga strona.
+
+Faust przekazała moje słowa Hohenheimowi.
+
+„Druga strona mej opowieści, mówisz? Rzeczywiście, rzeczywiście. To całkiem możliwe.”
+
+„Masz rację. Ta „druga strona” to to, co często ginie w procesie obsesyjnego rozmyślania nad pozornymi konceptami, jak Głębia i serce.”
+
+„Mówiąc z punktu widzenia konsekwencji, perspektywa zapewniana przez pamięć jest z natury wąska.”
+
+„Nawet w Głębi—najgłębszej części czyjegoś serca, gdzie wielu wierzy, że leży nic poza empiryczną, absolutną prawdą—nadal jesteśmy zdolni kłamać. Fascynujące, czyż nie?”
+
+„Mianują to „błędem metapoznania”. Niektórzy mianują to również „nieświadomym uprzedzeniem”.”
+
+„... Widzę. Twierdzisz, że opowieść, którą ci pokazałem, była po prostu fabrykacją.”
+
+„... Rzeczywiście, nie podzieliłem się żadnymi perspektywami moich pracowników. Lecz i tak nie ma sposobu, by zweryfikować je. Czyż nie jest oczywiste, dlaczego?”
+
+„Wszyscy oni pogrzebani są pod ziemią. Odebrano im nawet ostatnie słowa.”
+
+... Zdołałem w końcu, przynajmniej w jakimś stopniu, zrozumieć, co Vergilius i Don Quixote mówili mi.
+
+Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzką „twarz”...
+
+... zdaje się, że dostrzegłem chwilkę samotności w wyrazie twarzy Hohenheima.
+
+**Punkt wyboru 2**
+
+„Zdaje się, że jest coś jeszcze, co chciałbyś mi powiedzieć.”
+
+„Dobrze, pytaj śmiało. Jestem przygotowany odpowiedzieć na każde z twoich pytań.”
+
+Czuję wzrok Hohenheima, przywierający do mnie.
+
+Co powiedzieć tym razem?
+
+Czego Hohenheim chce przed nami ukryć?
+
+**Wybór 1:** A gdybyś jednak *czuł*, że zrobiłeś coś złego?
+
+Faust przekazała moje słowa Hohenheimowi.
+
+„Widzę, jak mogłeś dojść do tego wniosku.”
+
+„Lecz się mylisz.”
+
+„Już wiele nad tamtą sprawą się zastanawiałem i dawno temu definitywnie stwierdziłem, że rzeczywiście nie zrobiłem nic złego.”
+
+„Powiem to z góry: jestem rzadkim gatunkiem badacza, który nienawidzi badania prawdopodobieństwa i statystyki.”
+
+„Ja, Hohenheim, nie jestem kimś, kto czyniłby nieracjonalne sugestie, jak losowanie, któremu przypadnie przetrwanie. Nie jestem też kimś, kto brałby udział w barbarzyńskich zawodach siły, by przeżyć.”
+
+„Rzeczywiście, nie było innego wyjścia.”
+
+„Moją jedyną opcją było przyjść z argumentem, który ostatecznie był próżny wobec naglącej potrzeby przetrwania—argumentować za swoim przetrwaniem na podstawie tego, że byłem z nas wszystkich najbardziej użyteczny.”
+
+„Lecz... oni wszyscy podjęli za mnie całkiem obiektywną decyzję. Przezwyciężyli swe bazowe pragnienia zwykłego przetrwania i podjęli myślącą o przyszłości decyzję.”
+
+„Więc nie. Nie mam powodów, by wierzyć, że zrobiłem coś złego.”
+
+„... To nie powinno być złe.”
+
+'Nie zrobiłem nic złego. To nie jest grzech.'
+
+Nawet gdy Hohenheim bronił się, zdawało się, jakby jakieś poczucie odpowiedzialności ciągnęło go w dół.
+
+Zwłaszcza te ostatnie słowa... Z ledwością czułem jego zwykłą aurę pewności siebie.
+
+**Wybór 2:** Chyba uciekasz przed czymś.
+
+Faust przekazała moje słowa Hohenheimowi.
+
+„Ucieczka? Ciekawe spostrzeżenie.”
+
+„Lecz na to, pozwól, że zareaguję. Mój wybór nie był ucieczką. Zaprzeczanie i unikanie tego, co się stało, to zbyt patologiczny wybór, czyż nie?”
+
+„Bardzo dobrze wiem, że jedynym sposobem na rozwiązanie problemu jest stawienie mu czoła.”
+
+„Co jest kolejnym aspektem mojej osoby, który odróżnia mnie od zwykłego człowieka.”
+
+„Kiedy pojawia się problem, albo, w bardzo rzadkich przypadkach, gdy znajdę się w turbulencjach natury emocjonalnej... najpierw próbuję ustalić logiczne wyjaśnienie.”
+
+„Rekonstruję to, co spostrzeżone, i reguluję emocje. Okazywanie furii i gniewu to zwykłe marnotrawstwo zasobów.”
+
+„... Lecz muszę coś przyznać. Teraz, gdy przeprowadziłem pewien poziom zimnej introspekcji...”
+
+„... przyznam, że nie było to całkiem dojrzałe z mojej strony—cenzurować tak dużo mojej Głębi.”
+
+„Oczywiście, nie znaczy to, że zamierzam teraz usunąć ocenzurowane wspomnienia. Moje ego nie jest tak kruche, by wstrząsnęło nim kilka słów.”
+
+Nie zrozumiałem naprawdę większości tego, o czym mówił Hohenheim, lecz...
+
+... nie mogę otrząsnąć się z myśli, że wszystko, co mówił, było po prostu wysiłkiem, by zdystansować się od własnych emocji.
+
+**Wybór 3:** W tamtej opowieści jest druga strona.
+
+Faust przekazała moje słowa Hohenheimowi.
+
+„Druga strona mej opowieści, mówisz? Rzeczywiście, rzeczywiście. To całkiem możliwe.”
+
+„Masz rację. Ta „druga strona” to to, co często ginie w procesie obsesyjnego rozmyślania nad pozornymi konceptami, jak Głębia i serce.”
+
+„Mówiąc z punktu widzenia konsekwencji, perspektywa zapewniana przez pamięć jest z natury wąska.”
+
+„Nawet w Głębi—najgłębszej części czyjegoś serca, gdzie wielu wierzy, że leży nic poza empiryczną, absolutną prawdą—nadal jesteśmy zdolni kłamać. Fascynujące, czyż nie?”
+
+„Mianują to „błędem metapoznania”. Niektórzy mianują to również „nieświadomym uprzedzeniem”.”
+
+„... Widzę. Twierdzisz, że opowieść, którą ci pokazałem, była po prostu fabrykacją.”
+
+„... Rzeczywiście, nie podzieliłem się żadnymi perspektywami moich pracowników. Lecz i tak nie ma sposobu, by zweryfikować je. Czyż nie jest oczywiste, dlaczego?”
+
+„Wszyscy oni pogrzebani są pod ziemią. Odebrano im nawet ostatnie słowa.”
+
+... Zdołałem w końcu, przynajmniej w jakimś stopniu, zrozumieć, co Vergilius i Don Quixote mówili mi.
+
+Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzką „twarz”...
+
+... zdaje się, że dostrzegłem chwilkę samotności w wyrazie twarzy Hohenheima.
+
+**Punkt wyboru 3**
+
+„Mam wrażenie, że udzieliłem ci całkiem wielu odpowiedzi... Lecz jest po prostu tyle ciekawości w twoich tykających odgłosach.”
+
+„Może masz pewne zdatności do bycia badaczem, poza tymi Kierownika.”
+
+„Jednakże... nie na każde pytanie da się odpowiedzieć. To będzie moja ostatnia odpowiedź, jaką ci udzielę.”
+
+Czuję jego wzrok na sobie.
+
+Zadajmy mu ostatnie pytanie.
+
+**Wybór 1:** A gdybyś jednak *czuł*, że zrobiłeś coś złego?
+
+Faust przekazała moje słowa Hohenheimowi.
+
+„Widzę, jak mogłeś dojść do tego wniosku.”
+
+„Lecz się mylisz.”
+
+„Już wiele nad tamtą sprawą się zastanawiałem i dawno temu definitywnie stwierdziłem, że rzeczywiście nie zrobiłem nic złego.”
+
+„Powiem to z góry: jestem rzadkim gatunkiem badacza, który nienawidzi badania prawdopodobieństwa i statystyki.”
+
+„Ja, Hohenheim, nie jestem kimś, kto czyniłby nieracjonalne sugestie, jak losowanie, któremu przypadnie przetrwanie. Nie jestem też kimś, kto brałby udział w barbarzyńskich zawodach siły, by przeżyć.”
+
+„Rzeczywiście, nie było innego wyjścia.”
+
+„Moją jedyną opcją było przyjść z argumentem, który ostatecznie był próżny wobec naglącej potrzeby przetrwania—argumentować za swoim przetrwaniem na podstawie tego, że byłem z nas wszystkich najbardziej użyteczny.”
+
+„Lecz... oni wszyscy podjęli za mnie całkiem obiektywną decyzję. Przezwyciężyli swe bazowe pragnienia zwykłego przetrwania i podjęli myślącą o przyszłości decyzję.”
+
+„Więc nie. Nie mam powodów, by wierzyć, że zrobiłem coś złego.”
+
+„... To nie powinno być złe.”
+
+'Nie zrobiłem nic złego. To nie jest grzech.'
+
+Nawet gdy Hohenheim bronił się, zdawało się, jakby jakieś poczucie odpowiedzialności ciągnęło go w dół.
+
+Zwłaszcza te ostatnie słowa... Z ledwością czułem jego zwykłą aurę pewności siebie.
+
+**Wybór 2:** Chyba uciekasz przed czymś.
+
+Faust przekazała moje słowa Hohenheimowi.
+
+„Ucieczka? Ciekawe spostrzeżenie.”
+
+„Lecz na to, pozwól, że zareaguję. Mój wybór nie był ucieczką. Zaprzeczanie i unikanie tego, co się stało, to zbyt patologiczny wybór, czyż nie?”
+
+„Bardzo dobrze wiem, że jedynym sposobem na rozwiązanie problemu jest stawienie mu czoła.”
+
+„Co jest kolejnym aspektem mojej osoby, który odróżnia mnie od zwykłego człowieka.”
+
+„Kiedy pojawia się problem, albo, w bardzo rzadkich przypadkach, gdy znajdę się w turbulencjach natury emocjonalnej... najpierw próbuję ustalić logiczne wyjaśnienie.”
+
+„Rekonstruję to, co spostrzeżone, i reguluję emocje. Okazywanie furii i gniewu to zwykłe marnotrawstwo zasobów.”
+
+„... Lecz muszę coś przyznać. Teraz, gdy przeprowadziłem pewien poziom zimnej introspekcji...”
+
+„... przyznam, że nie było to całkiem dojrzałe z mojej strony—cenzurować tak dużo mojej Głębi.”
+
+„Oczywiście, nie znaczy to, że zamierzam teraz usunąć ocenzurowane wspomnienia. Moje ego nie jest tak kruche, by wstrząsnęło nim kilka słów.”
+
+Nie zrozumiałem naprawdę większości tego, o czym mówił Hohenheim, lecz...
+
+... nie mogę otrząsnąć się z myśli, że wszystko, co mówił, było po prostu wysiłkiem, by zdystansować się od własnych emocji.
+
+**Wybór 3:** W tamtej opowieści jest druga strona.
+
+Faust przekazała moje słowa Hohenheimowi.
+
+„Druga strona mej opowieści, mówisz? Rzeczywiście, rzeczywiście. To całkiem możliwe.”
+
+„Masz rację. Ta „druga strona” to to, co często ginie w procesie obsesyjnego rozmyślania nad pozornymi konceptami, jak Głębia i serce.”
+
+„Mówiąc z punktu widzenia konsekwencji, perspektywa zapewniana przez pamięć jest z natury wąska.”
+
+„Nawet w Głębi—najgłębszej części czyjegoś serca, gdzie wielu wierzy, że leży nic poza empiryczną, absolutną prawdą—nadal jesteśmy zdolni kłamać. Fascynujące, czyż nie?”
+
+„Mianują to „błędem metapoznania”. Niektórzy mianują to również „nieświadomym uprzedzeniem”.”
+
+„... Widzę. Twierdzisz, że opowieść, którą ci pokazałem, była po prostu fabrykacją.”
+
+„... Rzeczywiście, nie podzieliłem się żadnymi perspektywami moich pracowników. Lecz i tak nie ma sposobu, by zweryfikować je. Czyż nie jest oczywiste, dlaczego?”
+
+„Wszyscy oni pogrzebani są pod ziemią. Odebrano im nawet ostatnie słowa.”
+
+... Zdołałem w końcu, przynajmniej w jakimś stopniu, zrozumieć, co Vergilius i Don Quixote mówili mi.
+
+Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzką „twarz”...
+
+... zdaje się, że dostrzegłem chwilkę samotności w wyrazie twarzy Hohenheima.
 
 **Części (anatomia):**
 

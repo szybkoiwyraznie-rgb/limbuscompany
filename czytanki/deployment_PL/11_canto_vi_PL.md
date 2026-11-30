@@ -6294,6 +6294,30 @@ przy trafieniu w wroga w Przełamaniu zadaje +20% obrażeń
 
 **Punkt wyboru 1**
 
+"Słyszysz? Słyszysz mnie?!"
+
+Nagle pojęliśmy, że obcy głos rozbrzmiewa wprost w mej głowie.
+
+"\<To... czy ten dźwięk niesie się wprost przez Złotą Gałąź...?>"
+
+"... Ty też to słyszysz, Zegarogłowy?"
+
+Obejrzałem się ku Heathcliffowi. Wyglądał wyczerpany długą walką, ciałem i duchem.
+
+Złota Gałąź, która kiedyś przebiła jego pierś, została usunięta, gdy mój zegar się rozkręcił...
+
+...lecz jej wpływ z jakiegoś powodu zdaje się trwać.
+
+"Catherine...?"
+
+Mruczy Heathcliff.
+
+**Wybór 1:** Wsłuchujemy się uważniej.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Wsłuchujemy się uważniej.”)*
+
 "Co się... dzieje...?"
 
 Słaby, rozpaczliwy głos niesie echem. Straszliwie drży.
@@ -6361,6 +6385,30 @@ Heathcliff zaciska zęby, pełen determinacji. Pozostali Grzesznicy ustawiają s
 Tak. Jeszcze możemy to zrobić.
 
 **Punkt wyboru 2**
+
+Mą głowę znów wypełnia głos.
+
+"Nigdy nie powinnam była przyzywać tamtej Catherine..."
+
+"Myślałam... myślałam, że Heathcliff już nigdy nie będzie musiał cierpieć, jeśli każda Catherine przestanie istnieć..."
+
+"...A przecież powinnam była wiedzieć, że Heathcliff pomyślał dokładnie tak samo...!"
+
+Czuję jej rozdzierające serce smutek.
+
+"...Ah... Nigdy nie powinnam była uciekać. Powinnam była z nią porozmawiać, zamiast zniknąć."
+
+Heathcliff miał rację. Każde niedopowiedziane słowo, każda nieprowadzona rozmowa tylko rozdzierały ich serca coraz dalej od siebie... aż ich słowa zaczęły biec równolegle, już by się nie zeszły.
+
+"Gdybym tylko mogła się cofnąć..."
+
+"Czy naprawdę nie ma drogi ucieczki z tej pułapki, którą zastawiła nam ona...?"
+
+**Wybór 1:** Heathcliff krzyczy.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Heathcliff krzyczy.”)*
 
 "Cathy, ja...!"
 

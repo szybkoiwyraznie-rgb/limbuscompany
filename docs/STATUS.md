@@ -1,6 +1,6 @@
 # Status
 
-Stan na **2026-11-30** (E-101).
+Stan na **2026-11-30** (E-102).
 
 ## Gdzie jesteśmy
 
@@ -8,7 +8,7 @@ Stan na **2026-11-30** (E-101).
   SHA-256 `5e343ab1…ba16`, build Steam **`26917622`**): `2 422` pliki JSON,
   **`114 982 / 193 309` = `59,48%`** liści po polsku, fallback EN dla reszty,
   0 znaczników diagnostycznych. Zbudowana z repozytorium (`build_lang.py`).
-- **Czytanki PL v28:** `LCB_Czytanki_PL_2026-11-30_v28.zip` — 112 plików MD w
+- **Czytanki PL v29:** `LCB_Czytanki_PL_2026-11-30_v29.zip` — 112 plików MD w
   6 seriach (fabuła, plik ID, E.G.O, META, Historie Grzeszników, deploymenty),
   jedno polecenie `build_czytanki.py`. W Gicie także fabuła i plik ID EN/KR.
 - **Magazyn przekładów (`tlumaczenie/`):** `1 552` pliki, **`11 934` wpisy
@@ -81,6 +81,10 @@ Stan na **2026-11-30** (E-101).
   tekstach AI; `B03` — 4 opisy przeciwników Canto X pokazywane przez grę po
   koreańsku (Boss 4. piętra, Boss piętra B2/B3, Część potwora Czarnej Nici);
   Czytanki bez pasywek-zaślepek z notatką KR i z przynależnością z `UnitKeyword`.
+- **Wydarzenia Anomalii (E-102):** punkty wyboru w walkach pokazują oba
+  rodzaje wydarzeń — test monet (`AbEvents`) i zwykły wybór (`ActionEvents`,
+  zapowiedź z `AbEvents`) — z ciągami dalszymi pod wydarzeniem; wszystkie 63
+  wydarzenia walk obecne w Czytankach.
 - **AI-tymczasowe:** paczki `P01`–`P87` (D-11) i fala 4 (D-13: komentatorzy,
   piosenki, dymki, dzienniki obserwacji, zdarzenia Anomalii, kwestie E.G.O,
   lore Notatek Dantego, RPGSystem 6 742/6 742, kwestie 76 Tożsamości do
@@ -93,7 +97,7 @@ Stan na **2026-11-30** (E-101).
 - **Pakiety dla Tłumacza na Dysku:** bazowy `plik_dla_tlumacza_v2.zip`
   (`26652290`, E-008) i przyrostowy
   `pakiet_przyrostowy_26652290_do_26917622.zip` (E-013).
-- **Repozytorium:** decyzje `D-01`…`D-14` (otwarta `O-08`), 109/109 testów,
+- **Repozytorium:** decyzje `D-01`…`D-14` (otwarta `O-08`), 110/110 testów,
   CI Ubuntu + Windows × Python 3.11/3.12 (kontrola indeksu, testy, zgodność
   magazynu z rejestrem). Jedyna lista narzędzi: [WORKFLOW.md](WORKFLOW.md).
 
@@ -106,7 +110,7 @@ Stan na **2026-11-30** (E-101).
      wobec v32 kwestie komentatorów bez nadmiarowego „ — E-094; wobec v31 także 1 199
      nazw i opisów przeciwników i umiejętności po polsku — E-092, 1 937
      tekstów AI z formami Tłumacza i bez przecieków etykiet — E-093) i
-     przeczytać Czytanki v28 (nowości: Jurodiwi, bez koreańskich notatek z danych gry, przynależność Tożsamości po polsku — E-101; wydarzenia fabularne lochów w miejscu
+     przeczytać Czytanki v29 (nowości: wszystkie wydarzenia Anomalii w walkach, także zwykłe wybory z `ActionEvents` z ciągami dalszymi, np. Kalendarz Zagłady — E-102; Jurodiwi, bez koreańskich notatek z danych gry, przynależność Tożsamości po polsku — E-101; wydarzenia fabularne lochów w miejscu
      na mapie — E-100; wszystkie walki lochów ze zwykłymi
      przeciwnikami i ich karty, wydarzenia Anomalii jako sama narracja — E-099;
      tutoriale lochu 1-11 w „Tekstach z misji” — E-095);

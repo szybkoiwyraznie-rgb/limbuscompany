@@ -2359,9 +2359,210 @@ Wzmocnieni cisnęli w nas coś, po czym gdzieś odeszli.
 
 *Zapowiedź:* Pokonaliśmy wroga, a on znów wstaje. Co się dzieje?
 
+Czemu ci cyborgi wciąż odradzają się?  
+Grzesznicy szepczeli.
+
+"Możliwość, że te istoty wcale nie żyją.  
+Wtedy nie mogłyby też umierać."
+
+"Nie, nie robiemy tu z tego filozofii."
+
+"Hmm~ Według mnie, to jak odbudowywanie muru z cegieł."
+
+"... Chyba słyszę coś z tej fabryki z tyłu."
+
+Grupa skierowała wzrok ku fabryce za cyborgami.  
+Z miejsca, które do tej pory było ciche, dobiegał brzęk metalu.
+
+Zbadamy tę podejrzaną fabrykę?
+
+**Wybór 1:** Badamy fabrykę.
+
+Zdecydowano sprawdzić fabrykę.  
+Lecz, dla bezpieczeństwa, najpierw trzeba coś zrobić z cyborgami.
+
+Chyba zdołamy zyskać czas, by przejść, unieszkodliwiając największego?
+
+**Wybór 2:** Nie wolno wchodzić w nieznane niebezpieczeństwa. Walczymy z nimi dalej.
+
+"Czy naprawdę trzeba wciskać się w takie miejsce?"
+
+Jeden z Grzeszników powiedział prosto.  
+Ma rację. Nie ma potrzeby ryzykować.
+
+Jeśli będą się odradzać, po prostu będziemy ich pobijać, aż przestaną.
+
 **Punkt wyboru 2**
 
 *Zapowiedź:* Celowaj w największego!
+
+Zgodnie z planem, unieszkodliwiwszy największego cyborga, zdążyliśmy do fabryki.
+
+"Hę, to..."
+
+"Wygląda na jakąś fabrykę zabawek."
+
+Grzesznicy komentują ogromny mechanizm.
+
+"Ah! Spójrzcie na tę osobliwość!"
+
+Grzesznik wskazał panel sterowania z kilkoma przyciskami.
+
+\<CZY KOCHASZ MIASTO, W KTÓRYM ŻYJESZ?>
+
+Co przycisnąć?
+
+**Wybór 1:** Tak.
+
+Nieprawidłowe wejście.
+
+"Hę? Teraz nie mogę przycisnąć żadnego…"
+
+Rozpoczynamy zatapianie obiektu. 3, 2…
+
+"Uciekamy!!"
+
+Po krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.  
+Zdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.
+
+Wygląda na to, że najpierw trzeba stąd wydostać się, prawda?
+
+**Wybór 2:** Nie.
+
+*Wynik 1:* Nieprawidłowe wejście.
+
+"Hę? Teraz nie mogę przycisnąć żadnego…"
+
+Rozpoczynamy zatapianie obiektu. 3, 2…
+
+"Uciekamy!!"
+
+Po krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.  
+Zdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.
+
+Wygląda na to, że najpierw trzeba stąd wydostać się, prawda?
+
+*Wynik 2:* Wykryto trzy wprowadzenia.  
+Protokół Awaryjny nr 3: Wyłączenie Obiektu.
+
+"Wygląda na to, że się zatrzymał."
+
+Maszyny przez chwilę wyły, po czym zamarły.  
+Od teraz cyborgi już się nie odradzą.
+
+Wyjdźmy znowu z fabryki?
+
+**Punkt wyboru 3**
+
+Kontynuowanie wzmocnień.
+
+Ty  
+musisz  
+stać się  
+silny.
+
+Proszę kontynuować wprowadzanie.
+
+\<CZY KOCHASZ MIASTO, W KTÓRYM ŻYJESZ?>
+
+Co przycisnąć?
+
+**Wybór 1:** Tak.
+
+Nieprawidłowe wejście.
+
+"Hę? Teraz nie mogę przycisnąć żadnego…"
+
+Rozpoczynamy zatapianie obiektu. 3, 2…
+
+"Uciekamy!!"
+
+Po krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.  
+Zdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.
+
+Wygląda na to, że najpierw trzeba stąd wydostać się, prawda?
+
+**Wybór 2:** Nie.
+
+*Wynik 1:* Nieprawidłowe wejście.
+
+"Hę? Teraz nie mogę przycisnąć żadnego…"
+
+Rozpoczynamy zatapianie obiektu. 3, 2…
+
+"Uciekamy!!"
+
+Po krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.  
+Zdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.
+
+Wygląda na to, że najpierw trzeba stąd wydostać się, prawda?
+
+*Wynik 2:* Wykryto trzy wprowadzenia.  
+Protokół Awaryjny nr 3: Wyłączenie Obiektu.
+
+"Wygląda na to, że się zatrzymał."
+
+Maszyny przez chwilę wyły, po czym zamarły.  
+Od teraz cyborgi już się nie odradzą.
+
+Wyjdźmy znowu z fabryki?
+
+**Punkt wyboru 4**
+
+Nieprawidłowe wejście.
+
+Ty  
+musisz  
+stać się  
+silny.
+
+Proszę wprowadzić odpowiedź ponownie.
+
+UWAGA: Przyciśnięcie przycisku trzykrotnie spowoduje wyłączenie obiektu.
+
+\<CZY KOCHASZ MIASTO, W KTÓRYM ŻYJESZ?>
+
+Co przycisnąć?
+
+**Wybór 1:** Tak.
+
+Nieprawidłowe wejście.
+
+"Hę? Teraz nie mogę przycisnąć żadnego…"
+
+Rozpoczynamy zatapianie obiektu. 3, 2…
+
+"Uciekamy!!"
+
+Po krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.  
+Zdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.
+
+Wygląda na to, że najpierw trzeba stąd wydostać się, prawda?
+
+**Wybór 2:** Nie.
+
+*Wynik 1:* Nieprawidłowe wejście.
+
+"Hę? Teraz nie mogę przycisnąć żadnego…"
+
+Rozpoczynamy zatapianie obiektu. 3, 2…
+
+"Uciekamy!!"
+
+Po krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.  
+Zdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.
+
+Wygląda na to, że najpierw trzeba stąd wydostać się, prawda?
+
+*Wynik 2:* Wykryto trzy wprowadzenia.  
+Protokół Awaryjny nr 3: Wyłączenie Obiektu.
+
+"Wygląda na to, że się zatrzymał."
+
+Maszyny przez chwilę wyły, po czym zamarły.  
+Od teraz cyborgi już się nie odradzą.
+
+Wyjdźmy znowu z fabryki?
 
 **Części (anatomia):**
 
@@ -2577,14 +2778,36 @@ Wzmocnieni cisnęli w nas coś, po czym gdzieś odeszli.
 
 *Zapowiedź:* Pasy różowych wstążek dryfują w naszą stronę.
 
-**Punkt wyboru 2**
+Pośród trzepoczących wstążek przemyka głos.
 
-*Zapowiedź:* "Ochłoń! Cokolwiek mówi, to same kłamstwa!"
+"Czego pragniesz?"
 
-Ktoś krzyknął.
+"Załóż mnie."
 
-Dzięki temu ostrzeżeniu dostrzegliśmy, że wstążki były ozdobione błyskotkami chciwości.  
-Trzeba rozpleść węzeł utkany z pragnień.
+"Zaniosę cię, dokąkolwiek zechcesz."
+
+Sugestie są niesamowicie podejrzane, lecz z jakiegoś powodu Grzesznicy trudzą się z decyzją.
+
+Co odpowiemy?
+
+**Wybór 1:** Zakładamy różowe pantofle,
+
+"Ah... Nieźle."
+
+"Dotyk jest gładziutki."
+
+Grzesznicy wypowiadali słowa zachwytu.  
+Te wstążki przemieniły się w błyszczące pary różowych pantofli.
+
+Teraz każdy zdoła pójść, dokąd zechce.
+
+Chyba.
+
+**Wybór 2:** Odmawiamy.
+
+*Dalej: ciąg dalszy poniżej.*
+
+**Ciąg dalszy wydarzenia** *(po wyborze „Odmawiamy.”)*
 
 Węzeł zawiązany pragnieniami musi zostać rozpleciony.
 

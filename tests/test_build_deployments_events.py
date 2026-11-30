@@ -236,5 +236,36 @@ class DeploymentEventTests(unittest.TestCase):
         self.assertEqual(out, [])
 
 
+    def test_anomaly_action_event_with_follow_up(self) -> None:
+        """E-102: an Anomaly choice event of type EVENT (text in ActionEvents,
+        omen in AbEvents) is rendered with its options; the coin follow-up it
+        leads to is shown under it, not as a separate choice."""
+        events = {800201: {"id": 800201, "prevDesc": "Synthetic omen upset"},
+                  800202: {"id": 800202, "title": "합성선택지2", "eventDesc": "Synthetic doll job",
+                           "behaveDesc": "Synthetic who?", "successDesc": ["{0} blood fresh"], "failureDesc": []}}
+        action = {800201: {"id": 800201, "name": "합성 선택지1", "subDesc": "UNUSED TEXT",
+                           "desc": "Synthetic many ways",
+                           "options": [{"message": "Synthetic offer doll", "messageDesc": "Synthetic effect",
+                                        "result": ["Synthetic calmed"]},
+                                       {"message": "Synthetic offer sinner", "result": [""]}]}}
+        static = {800201: [("x", {"id": 800201, "eventType": "EVENT", "actionEvent": {"eachOptionList": [
+                      {"index": 0}, {"index": 1, "resultList": [{"nextEventID": 800202}]}]}})],
+                  800202: [("x", {"id": 800202, "personalityEvent": {}})]}
+        out: list[str] = []
+        _render_events(out, Renderer(self.texts, "pl"), [800201, 800202], events, {}, "pl", "#####",
+                       "Synthetic Unit", action, static)
+        text = "\n".join(out)
+        self.assertIn("**Punkt wyboru 1**\n", text + "\n")
+        self.assertNotIn("Punkt wyboru 2", text)
+        self.assertIn("*Zapowiedź:* Synthetic omen upset", text)
+        self.assertIn("Synthetic many ways", text)
+        self.assertIn("**Wybór 1:** Synthetic offer doll", text)
+        self.assertIn("Synthetic calmed", text)
+        self.assertIn("**Ciąg dalszy wydarzenia** *(po wyborze „Synthetic offer sinner”)*", text)
+        self.assertIn("*Sukces:* Grzesznik blood fresh", text)
+        for gone in ("UNUSED", "Synthetic effect", "합성", "800201", "{0}"):
+            self.assertNotIn(gone, text)
+
+
 if __name__ == "__main__":
     unittest.main()
