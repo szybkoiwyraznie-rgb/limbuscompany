@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=10511].desc": {
-      "pl": "Kolejny ruchliwy, ruchliwy zakład zegarkowy.\\n\\n„!@#$!#$#!$@#$!$#@$.”\\n\\nMężczyzna w błyszczących sznurowych butach i schludnym garniturze, widać właściciel fabryki, wrzeszczy na pracowników w poplamionych, zaolejonych kombinezonach.\\n\\nCoś przyciąga jego wzrok, przez co mruży oczy na jednego z pracowników i krzyczy z gniewu.\\n\\nPracownik, zajęty już swoją robotą, gubi się i próbuje coś powiedzieć, lecz jest tak spowolniony, że i na otwarcie ust potrzebuje mu wieków.\\n\\nWłaściciel, umierający z frustracji, wyciąga magnetofon, by odtworzyć własny głos, lecz porozumiewać się nie udaje.\\n\\n„Sprawdziłem właśnie kamerę. Spałeś przez dwie pełne godziny! Masz coś na swoją obronę?”\\n\\n„F… … … a… … …”\\n\\n„… … b… … … r… … …”\\n\\n„No mów szybciej, człowieku!”\\n\\nMoże gdzieś obok jest coś, co rozplącze tę sytuację?",
+      "pl": "Kolejny ruchliwy, ruchliwy zakład zegarkowy.\n\n„!@#$!#$#!$@#$!$#@$.”\n\nMężczyzna w błyszczących sznurowych butach i schludnym garniturze, widać właściciel fabryki, wrzeszczy na pracowników w poplamionych, zaolejonych kombinezonach.\n\nCoś przyciąga jego wzrok, przez co mruży oczy na jednego z pracowników i krzyczy z gniewu.\n\nPracownik, zajęty już swoją robotą, gubi się i próbuje coś powiedzieć, lecz jest tak spowolniony, że i na otwarcie ust potrzebuje mu wieków.\n\nWłaściciel, umierający z frustracji, wyciąga magnetofon, by odtworzyć własny głos, lecz porozumiewać się nie udaje.\n\n„Sprawdziłem właśnie kamerę. Spałeś przez dwie pełne godziny! Masz coś na swoją obronę?”\n\n„F… … … a… … …”\n\n„… … b… … … r… … …”\n\n„No mów szybciej, człowieku!”\n\nMoże gdzieś obok jest coś, co rozplącze tę sytuację?",
       "kr_sha256": "af87746317285bbe0e6b94120b166b18020e84c9bfbf435ed9404642f7ad0905",
       "en_sha256": "7999fce93fe35acd2c380d89a232e6a673a120cf900722287633bb0a748c0f2c",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=10512].desc": {
-      "pl": "Znajdujemy się na przypadkowej ulicy T Corp. Pracownik Poboru zbiera podatki od obywatela.\\n\\n„Będziecie płacić w czasie, czy w gotówce?”\\n\\n„Jak już powiedzieliśmy, nasz Podatek Czasu już w całości zapłacony! Poza tym trzysta milionów Ahn? To absurd...!”\\n\\n„Zapisy stwierdzają, że nabraliście dodatkowych zobowiązań Podatku Czasu z tytułu podatku od darowizny.”\\n\\n„Nie wierzę. Czy to przez to, że rozdałem swój czas dzieciom z Zaułków?”\\n\\n„Podarowałem im tylko trzysta godzin, więc jak to nagle turli się w trzysta milionów Ahn podatku?! To nie ma żadnego sensu!”\\n\\n„Obliczenia podatkowe T Corp. są zawsze wyjątkowo dokładne.”\\n\\nPoborca Czasu kroczy ku obywatelowi, by go zneutralizować.",
+      "pl": "Znajdujemy się na przypadkowej ulicy T Corp. Pracownik Poboru zbiera podatki od obywatela.\n\n„Będziecie płacić w czasie, czy w gotówce?”\n\n„Jak już powiedzieliśmy, nasz Podatek Czasu już w całości zapłacony! Poza tym trzysta milionów Ahn? To absurd...!”\n\n„Zapisy stwierdzają, że nabraliście dodatkowych zobowiązań Podatku Czasu z tytułu podatku od darowizny.”\n\n„Nie wierzę. Czy to przez to, że rozdałem swój czas dzieciom z Zaułków?”\n\n„Podarowałem im tylko trzysta godzin, więc jak to nagle turli się w trzysta milionów Ahn podatku?! To nie ma żadnego sensu!”\n\n„Obliczenia podatkowe T Corp. są zawsze wyjątkowo dokładne.”\n\nPoborca Czasu kroczy ku obywatelowi, by go zneutralizować.",
       "kr_sha256": "0b09d1da275d22d1e63b37d1425c97537c6b184921702d6fc93fcc92d1b49639",
       "en_sha256": "e147a933b5867c2945fdc5ba9cf924e99b0044cda309a57640a2683103aef651",
       "origin": "ai"
@@ -67,13 +67,13 @@
       "origin": "ai"
     },
     "dataList[id=10512].options[#1].result[#0]": {
-      "pl": "Wygląda na to, że będzie się musiał jakoś bronić w Biurze Poboru.\\n\\nNie tak, by twoja interwencja cokolwiek zmieniła.\\n\\n... Nagle zdajesz sobie sprawę, że to właśnie takie myśli uczyniły z T Corp. to miejsce. Odwracasz się gwałtownie i próbujesz interweniować...\\n\\n... Lecz Poborca Czasu zdążył już wydrzeć czas obywatelowi, spowalniając go do pełzania.",
+      "pl": "Wygląda na to, że będzie się musiał jakoś bronić w Biurze Poboru.\n\nNie tak, by twoja interwencja cokolwiek zmieniła.\n\n... Nagle zdajesz sobie sprawę, że to właśnie takie myśli uczyniły z T Corp. to miejsce. Odwracasz się gwałtownie i próbujesz interweniować...\n\n... Lecz Poborca Czasu zdążył już wydrzeć czas obywatelowi, spowalniając go do pełzania.",
       "kr_sha256": "3879ed25604cab094d7df371c4489c5fb557b0d8ae30e90998a4c06e9a8cd00a",
       "en_sha256": "e8a1922b527212c0b924baf859b52be01721a4446c33ac0f331b3caa30cbddb4",
       "origin": "ai"
     },
     "dataList[id=10513].desc": {
-      "pl": "Ludzie każdego stanu, z różną liczbą godzin do dyspozycji w ciągu dnia, mówią i poruszają się w różnym tempie.\\n\\nDźwięk tej dziwnej nierówności napełnia ulicę niespójnością.\\n\\nW tym chaosie dwoje ludzi przykuwa twoją uwagę.\\n\\nBogato wyglądający młodzieniec, mimo oczywistego dostatku czasu, szybko rusza w stronę ulic...\\n\\n... a biednie wyglądający starzec, mimo oczywistego niedostatku czasu, powoli wchodzi do zaułka z pogodną miną.\\n\\nKogo śledzić?",
+      "pl": "Ludzie każdego stanu, z różną liczbą godzin do dyspozycji w ciągu dnia, mówią i poruszają się w różnym tempie.\n\nDźwięk tej dziwnej nierówności napełnia ulicę niespójnością.\n\nW tym chaosie dwoje ludzi przykuwa twoją uwagę.\n\nBogato wyglądający młodzieniec, mimo oczywistego dostatku czasu, szybko rusza w stronę ulic...\n\n... a biednie wyglądający starzec, mimo oczywistego niedostatku czasu, powoli wchodzi do zaułka z pogodną miną.\n\nKogo śledzić?",
       "kr_sha256": "8d7417b81a51d734e732c07c0be4e150df332226ac458a4299804426428ffdc8",
       "en_sha256": "0c934c4a164cfcfa686834ae2cf2014b051fafc565aed0a4140d5cabbb4b86b6",
       "origin": "ai"
@@ -115,13 +115,13 @@
       "origin": "ai"
     },
     "dataList[id=10513].options[#2].result[#0]": {
-      "pl": "Oni po prostu zajmują się swoimi sprawami, spędzając swój czas po swojemu.\\n\\nCzemu ich ścigać? My też wydamy nasz czas po swojemu.\\n\\nRozmyślając o nierówności czasu, szliście dalej ulicą.",
+      "pl": "Oni po prostu zajmują się swoimi sprawami, spędzając swój czas po swojemu.\n\nCzemu ich ścigać? My też wydamy nasz czas po swojemu.\n\nRozmyślając o nierówności czasu, szliście dalej ulicą.",
       "kr_sha256": "52fe5ad7d8e72b14098539da16e93e0ec8c00d6b88442fd0b0d73b1f95874837",
       "en_sha256": "60a3b43c53a28820c25fea84285c548a9a7dc82c3487f33052981f721573c96c",
       "origin": "ai"
     },
     "dataList[id=10514].desc": {
-      "pl": "Tajna kryjówka Yurodiviye. Yurodivy z zapałem recytuje teksty, które przekazał im Święty.\\n\\n„Staliśmy się niczym więcej niż trybikami w maszynie, która istnieje wyłącznie dla przemysłowców, burżuazji i Skrzydeł.”\\n\\n„Cóż innego, jakie inne ludzkie więzi pozostały między Obywatelami poza wąskim własnym interesem i bezdusznymi więzami tworzonymi przez kapitał?\\n\\n„Wobec tego odrzucimy zimny, pozbawiony uczuć metal, który nazywamy monetą; zamiast tego wymieniać się będziemy ciepłem, którego wzajemnie potrzebujemy!”\\n\\n„Dla mających prawa Gniazd są tarczami chroniącymi ich przywileje; dla nieposiadających są natomiast łańcuchami, które nas kują!”\\n\\n„Więc wzniecimy się przeciw prawom Gniazda! Pokażemy im gniew nieposiadających!”\\n\\n„Yurodiviye nie ma do stracenia nic prócz naszych łańcuchów; a do zdobycia — świat, w którym nikt nie zna głodu!”\\n\\nYurodivy nagle wskazuje w naszą stronę.\\n\\nWygląda na to, że będziemy musieli coś odpowiedzieć.",
+      "pl": "Tajna kryjówka Yurodiviye. Yurodivy z zapałem recytuje teksty, które przekazał im Święty.\n\n„Staliśmy się niczym więcej niż trybikami w maszynie, która istnieje wyłącznie dla przemysłowców, burżuazji i Skrzydeł.”\n\n„Cóż innego, jakie inne ludzkie więzi pozostały między Obywatelami poza wąskim własnym interesem i bezdusznymi więzami tworzonymi przez kapitał?\n\n„Wobec tego odrzucimy zimny, pozbawiony uczuć metal, który nazywamy monetą; zamiast tego wymieniać się będziemy ciepłem, którego wzajemnie potrzebujemy!”\n\n„Dla mających prawa Gniazd są tarczami chroniącymi ich przywileje; dla nieposiadających są natomiast łańcuchami, które nas kują!”\n\n„Więc wzniecimy się przeciw prawom Gniazda! Pokażemy im gniew nieposiadających!”\n\n„Yurodiviye nie ma do stracenia nic prócz naszych łańcuchów; a do zdobycia — świat, w którym nikt nie zna głodu!”\n\nYurodivy nagle wskazuje w naszą stronę.\n\nWygląda na to, że będziemy musieli coś odpowiedzieć.",
       "kr_sha256": "e09cd9ba3c198f887dad7498f6fdcc78778c7d9c89117b8f61a9eae71af062c1",
       "en_sha256": "99a57e2dea8e249e9b7c14772b89ce9bdee5e039ca471623dcfbe87bed68fd0c",
       "origin": "ai"
@@ -151,13 +151,13 @@
       "origin": "ai"
     },
     "dataList[id=10514].options[#1].result[#0]": {
-      "pl": "Ledwie Grzesznik kończy, w pokoju natychmiast robi się zimno i cicho.\\n\\nYurodivy wyglądający na przywódcę wskazuje na drzwi i daje znak, byście wyszli.\\n\\nOpuszczacie miejsce, zanim coś się stanie.",
+      "pl": "Ledwie Grzesznik kończy, w pokoju natychmiast robi się zimno i cicho.\n\nYurodivy wyglądający na przywódcę wskazuje na drzwi i daje znak, byście wyszli.\n\nOpuszczacie miejsce, zanim coś się stanie.",
       "kr_sha256": "0e494c4806c3a1d542e2658549a5be0f5c136926c3c5c912686b0d04a71fe4db",
       "en_sha256": "21ace796d7bab845acb27970028b11118c20fc6562e8a1a7783c999091a25b4f",
       "origin": "ai"
     },
     "dataList[id=10515].desc": {
-      "pl": "Widzisz ofiarę Time Rippera.\\n\\nNie sposób jej nawet dotknąć przez zjawisko superpozycji przemieszczenia czasoprzestrzennego.\\n\\nCzy da się jakoś pomóc?",
+      "pl": "Widzisz ofiarę Time Rippera.\n\nNie sposób jej nawet dotknąć przez zjawisko superpozycji przemieszczenia czasoprzestrzennego.\n\nCzy da się jakoś pomóc?",
       "kr_sha256": "141d8f13b10d46b8d5a17db5cf347389efa6e2fa04990250137c75767778d7d6",
       "en_sha256": "99a9e4f7068b4f02d0e7c41d00629201f23eacea04c3920a0b71de86b953e049",
       "origin": "ai"
@@ -187,13 +187,13 @@
       "origin": "ai"
     },
     "dataList[id=10515].options[#1].result[#0]": {
-      "pl": "Trzeba ruszyć w pogoń za Time Ripperem.\\n\\nNie ma czasu do stracenia.",
+      "pl": "Trzeba ruszyć w pogoń za Time Ripperem.\n\nNie ma czasu do stracenia.",
       "kr_sha256": "21ec9e96338b6dae890d20a9facbb7c5d941df18d304646386496cd0d769d372",
       "en_sha256": "e0836b7ef93354a7ff7f3b88175d82c82c4f79f141d968e4d6c88f042f4d4bb2",
       "origin": "ai"
     },
     "dataList[id=910901].desc": {
-      "pl": "Wkraczamy do Dungeonu Głębin. Przypomina ulicę T Corp.\\n\\nPośród tłumów zapracowanych przechodniów spostrzegamy świecącą maszynę sprzedającą nieopodal.\\n\\nZ ulicami całkowicie pozbawionymi barwy...\\n\\n... świat maszyny zdaje się rezonować o wiele żywiej z naszym sercem.\\n\\nRozglądając się, inni przechodnie zdają się niczego niezwykłego nie zauważać.\\n\\nNa automacie widnieją rzędy przycisków.\\n\\nCo robimy?",
+      "pl": "Wkraczamy do Dungeonu Głębin. Przypomina ulicę T Corp.\n\nPośród tłumów zapracowanych przechodniów spostrzegamy świecącą maszynę sprzedającą nieopodal.\n\nZ ulicami całkowicie pozbawionymi barwy...\n\n... świat maszyny zdaje się rezonować o wiele żywiej z naszym sercem.\n\nRozglądając się, inni przechodnie zdają się niczego niezwykłego nie zauważać.\n\nNa automacie widnieją rzędy przycisków.\n\nCo robimy?",
       "kr_sha256": "f16943791e6ef1baba3c899763f3077a2e5ab826341e897c75d994b84da4ec67",
       "en_sha256": "9e6de7420f2991549548d9cbae1bd2a0f9260add6d3493286e76adfc72aef136",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=910901].options[#0].result[#0]": {
-      "pl": "Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.\\n\\nJesteśmy <i>tak</i> blisko odsłonięcia prawdy Czasu Zabijania Czasu.\\n\\nDokładnie nie wiemy, jak ta sprawa się zakończy...\\n\\n... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.",
+      "pl": "Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.\n\nJesteśmy <i>tak</i> blisko odsłonięcia prawdy Czasu Zabijania Czasu.\n\nDokładnie nie wiemy, jak ta sprawa się zakończy...\n\n... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.",
       "kr_sha256": "d900de00f8b0ecd85429195f8ee2e10656aa5b1826ae10c8015a9b3426c899ca",
       "en_sha256": "fca7eae11277d7ccf1a137c1719129b9e81d9b6a1206f9ff818fa0805e0a9f8b",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=910901].options[#1].result[#0]": {
-      "pl": "Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.\\n\\nJesteśmy <i>tak</i> blisko odsłonięcia prawdy Czasu Zabijania Czasu.\\n\\nDokładnie nie wiemy, jak ta sprawa się zakończy...\\n\\n... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.",
+      "pl": "Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.\n\nJesteśmy <i>tak</i> blisko odsłonięcia prawdy Czasu Zabijania Czasu.\n\nDokładnie nie wiemy, jak ta sprawa się zakończy...\n\n... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.",
       "kr_sha256": "d900de00f8b0ecd85429195f8ee2e10656aa5b1826ae10c8015a9b3426c899ca",
       "en_sha256": "fca7eae11277d7ccf1a137c1719129b9e81d9b6a1206f9ff818fa0805e0a9f8b",
       "origin": "ai"
@@ -253,13 +253,13 @@
       "origin": "ai"
     },
     "dataList[id=910901].options[#2].result[#0]": {
-      "pl": "Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.\\n\\nJesteśmy <i>tak</i> blisko odsłonięcia prawdy Czasu Zabijania Czasu.\\n\\nDokładnie nie wiemy, jak ta sprawa się zakończy...\\n\\n... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.",
+      "pl": "Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.\n\nJesteśmy <i>tak</i> blisko odsłonięcia prawdy Czasu Zabijania Czasu.\n\nDokładnie nie wiemy, jak ta sprawa się zakończy...\n\n... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.",
       "kr_sha256": "d900de00f8b0ecd85429195f8ee2e10656aa5b1826ae10c8015a9b3426c899ca",
       "en_sha256": "fca7eae11277d7ccf1a137c1719129b9e81d9b6a1206f9ff818fa0805e0a9f8b",
       "origin": "ai"
     },
     "dataList[id=910902].desc": {
-      "pl": "Zastajemy znajome miejsce odpoczynku.\\n\\nWejście jest zamknięte, a na szklanych drzwiach przylepiona jest nota.\\n\\n„Przepraszamy. Z powodów osobistych właściciela nie jesteśmy dziś otwarci.”\\n\\n„W zamian urządzenie Syntezy pozostaje dostępne; klienci pragnący skorzystać z Syntezy uprzejmie proszeni są o użycie urządzenia obok wejścia!”\\n\\nCo robimy?",
+      "pl": "Zastajemy znajome miejsce odpoczynku.\n\nWejście jest zamknięte, a na szklanych drzwiach przylepiona jest nota.\n\n„Przepraszamy. Z powodów osobistych właściciela nie jesteśmy dziś otwarci.”\n\n„W zamian urządzenie Syntezy pozostaje dostępne; klienci pragnący skorzystać z Syntezy uprzejmie proszeni są o użycie urządzenia obok wejścia!”\n\nCo robimy?",
       "kr_sha256": "46ab25be2c2ef0613488e21fcf7117a388bb2e70dbfd7f82acad89a2e8f0466f",
       "en_sha256": "ff1062b18f1dc44180c6be6d7e85e4db16432b2e372614f84275763ff9b8ccaa",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=910902].options[#4].result[#0]": {
-      "pl": "Nie posiadamy niczego szczególnie nadającego się do włożenia w urządzenie.\\n\\nNie pozostaje nic innego, jak zawrócić na drogę.",
+      "pl": "Nie posiadamy niczego szczególnie nadającego się do włożenia w urządzenie.\n\nNie pozostaje nic innego, jak zawrócić na drogę.",
       "kr_sha256": "92f82ce4d1df27f2734441afd9f9fb1df78ff56f6d1d5325ad9d52c3f464cca2",
       "en_sha256": "08cf13cbefebccaab66e0d1c41aa96ae62ee6c2bcd396b5c0aa679573f35c584",
       "origin": "ai"

@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=863201].desc": {
-      "pl": "Wielka czaszka podnosi powoli głowę, a wraz z głośnym zgrzytem przeraźliwy rechot wypełnia przestrzeń.\\n\\nPod spodem uspokojonego powietrza drga energia gotowa eksplodować; czaszka szykuje potężny atak.\\n\\nLecz musi to być skutek jej nadwyrężenia;\\n\\nkorpus pęka i chwie się, dając nam okazję.\\n\\nLepiej zaatakować okazję w jej korpusie, niż czekać, aż zaatakuje nas.\\n\\nCo robimy?",
+      "pl": "Wielka czaszka podnosi powoli głowę, a wraz z głośnym zgrzytem przeraźliwy rechot wypełnia przestrzeń.\n\nPod spodem uspokojonego powietrza drga energia gotowa eksplodować; czaszka szykuje potężny atak.\n\nLecz musi to być skutek jej nadwyrężenia;\n\nkorpus pęka i chwie się, dając nam okazję.\n\nLepiej zaatakować okazję w jej korpusie, niż czekać, aż zaatakuje nas.\n\nCo robimy?",
       "kr_sha256": "86c5cadb2edaa1c0618522e138bcac6425bf8ad330c6fdeef012295aee9e4ee2",
       "en_sha256": "d09eb1290bed66eb155601959381a13aa5345d6936e7d89b9558432a7ee74903",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=863201].options[#0].result[#0]": {
-      "pl": "Grzesznicy z przedniej linii błyskawicznie wbiegli w szczelinę i celnym ciosem ostrzelali korpus istoty.\\n\\nPęknięcie na jej korpusie pogłębia się, otwierając w szczelinę.\\n\\nW tamtej chwili poczułem, jak para oczu spogląda na mnie z odmętu ciemności za kośćmi.",
+      "pl": "Grzesznicy z przedniej linii błyskawicznie wbiegli w szczelinę i celnym ciosem ostrzelali korpus istoty.\n\nPęknięcie na jej korpusie pogłębia się, otwierając w szczelinę.\n\nW tamtej chwili poczułem, jak para oczu spogląda na mnie z odmętu ciemności za kośćmi.",
       "kr_sha256": "fc1a0f290e12d1e6d3eb5a034f4f0ae44957acbe36c899bc41761065c9035b7c",
       "en_sha256": "3fe9216a1d4dc036f21f3b54016bc365e97bc8ff470a6d65f96587e007ef8033",
       "origin": "ai"
@@ -37,13 +37,13 @@
       "origin": "ai"
     },
     "dataList[id=863201].options[#1].result[#0]": {
-      "pl": "Tuż przed wydaniem rozkazu ataku, przez nieustający strumień wydechu, ujrzałem oczy figury w cieniach.\\n\\nByć może prawdziwym zagrożeniem nie jest ochronna czaszka, lecz ów cień-postać.\\n\\nPewna ulotna intuicja powstrzymuje moją dłoń. Nie powinniśmy działać pochopnie; zachowajmy obronę i przyglądnijmy się, jak to się rozegra.",
+      "pl": "Tuż przed wydaniem rozkazu ataku, przez nieustający strumień wydechu, ujrzałem oczy figury w cieniach.\n\nByć może prawdziwym zagrożeniem nie jest ochronna czaszka, lecz ów cień-postać.\n\nPewna ulotna intuicja powstrzymuje moją dłoń. Nie powinniśmy działać pochopnie; zachowajmy obronę i przyglądnijmy się, jak to się rozegra.",
       "kr_sha256": "64f7fab64a9fff322f098b87e130bd14c0fca7f017d632b56707570020e6137f",
       "en_sha256": "0666aa95bbac7720fc1ef9500636b77f7c3633052a3e631608c1c30427a7029d",
       "origin": "ai"
     },
     "dataList[id=863301].desc": {
-      "pl": "Róża pije krew chłonnie, przechwalając się swoją czerwienią.\\n\\nLecz czy nawet tej zalewowej ilości krwi było jej mało?\\n\\nJej lśniące oczy żarliwie patrzą na Grzesznika spomiędzy płatków.",
+      "pl": "Róża pije krew chłonnie, przechwalając się swoją czerwienią.\n\nLecz czy nawet tej zalewowej ilości krwi było jej mało?\n\nJej lśniące oczy żarliwie patrzą na Grzesznika spomiędzy płatków.",
       "kr_sha256": "6b524aae6c553ef0a67a1c2bfefe78accc58ad9ec3120a93a1db1fe568c4c80f",
       "en_sha256": "47759d8730605ee33d239931697ea53d435736e47636a6a68549100df2730263",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=863301].options[#0].result[#0]": {
-      "pl": "Postanowiliśmy nie dawać mu krwi.\\n\\nNiezaspokojone pragnienie rodzi frustrację, jak się zdaje.\\n\\nRóża stroszy ostre kolce i szarżuje na Grzeszników.",
+      "pl": "Postanowiliśmy nie dawać mu krwi.\n\nNiezaspokojone pragnienie rodzi frustrację, jak się zdaje.\n\nRóża stroszy ostre kolce i szarżuje na Grzeszników.",
       "kr_sha256": "729cc371673d9150e154426424bbf03b2fb1d9a3b41584b353f9b06f622bc500",
       "en_sha256": "263e06c3bb5d9cc70e1a3588bea88164b174695336ae2d07f4e2a87adafa958d",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=863301].options[#1].result[#0]": {
-      "pl": "Kiedy rozdaliśmy krwi Grzeszników, róża wydaje się zadowolona.\\n\\nRóża chowa swój lśniący wzrok i kurzy płatki.",
+      "pl": "Kiedy rozdaliśmy krwi Grzeszników, róża wydaje się zadowolona.\n\nRóża chowa swój lśniący wzrok i kurzy płatki.",
       "kr_sha256": "ae467eae6dcbd2bae4f2d544c8c4d9a7141621215facd2a516050f7e5a1ba52f",
       "en_sha256": "f296b79f6b0be6167df8bdb268ddeb4a34c0493f41b047946dca400303edda24",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=863301].options[#2].result[#0]": {
-      "pl": "Kiedy rozdaliśmy krwi Grzeszników, róża wydaje się zadowolona.\\n\\nRóża chowa swój lśniący wzrok i kurzy płatki.",
+      "pl": "Kiedy rozdaliśmy krwi Grzeszników, róża wydaje się zadowolona.\n\nRóża chowa swój lśniący wzrok i kurzy płatki.",
       "kr_sha256": "ae467eae6dcbd2bae4f2d544c8c4d9a7141621215facd2a516050f7e5a1ba52f",
       "en_sha256": "f296b79f6b0be6167df8bdb268ddeb4a34c0493f41b047946dca400303edda24",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=863301].options[#3].result[#0]": {
-      "pl": "Grzesznicy sprawnie rozbiegli się, sprzątając ile w ich mocy krwi z otoczenia.\\n\\nPrzede wszystkim dlatego, że krwi do picia jest jeszcze mniej...\\n\\n... jej płatki zaczynają dziwacznie drżeć, a kolce groźnie straszą.",
+      "pl": "Grzesznicy sprawnie rozbiegli się, sprzątając ile w ich mocy krwi z otoczenia.\n\nPrzede wszystkim dlatego, że krwi do picia jest jeszcze mniej...\n\n... jej płatki zaczynają dziwacznie drżeć, a kolce groźnie straszą.",
       "kr_sha256": "7ae9e6935088c62edc27605f229bbc39d20da1423d60793a5c6137eea33c07ff",
       "en_sha256": "adcdfdd49e72abbaa2a74d25f3e5e383cd80a1393be1d86e795ef06b02dadcc5",
       "origin": "ai"

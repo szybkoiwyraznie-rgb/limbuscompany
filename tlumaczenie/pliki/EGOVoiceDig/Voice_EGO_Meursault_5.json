@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20501_2].dlg": {
-      "pl": "Choć spojrzenie mnóstwa zawsze zacieśnia swój uchwyt...\\nJa chętnie—!",
+      "pl": "Choć spojrzenie mnóstwa zawsze zacieśnia swój uchwyt...\nJa chętnie—!",
       "kr_sha256": "9dd603b0176e1f1dbc40840c6463d7bc2ae776b0660092baeb50896925f7240f",
       "en_sha256": "09556cd2d31753bdbb154c8c9e08a15b24d4bc57c85f559c79a9563409a7a5ee",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20507_1].dlg": {
-      "pl": "Rozkwitaj z krwi, o piękny kwiecie.\\nChętnie uczynię cię swoim!",
+      "pl": "Rozkwitaj z krwi, o piękny kwiecie.\nChętnie uczynię cię swoim!",
       "kr_sha256": "46f37a2c30f350df05fbc772b0d21ed5d63d5e9590eb8cc57d2bf4a511dba564",
       "en_sha256": "e9e2fd8ac2d94ef27ab88549edf559b3ad9f606fd10e9d4ef104507e5bc254b2",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20508_1].dlg": {
-      "pl": "Zdjęto limit ciśnienia tłoka sprężania pary.\\nObliczenie obserwowanego wektora czasu ukończone...\\nPrzekształć Zgromadzoną Przeszłość; utrzymaj wartość momentu... Start.",
+      "pl": "Zdjęto limit ciśnienia tłoka sprężania pary.\nObliczenie obserwowanego wektora czasu ukończone...\nPrzekształć Zgromadzoną Przeszłość; utrzymaj wartość momentu... Start.",
       "kr_sha256": "25aa25bc70598b30c2190b567365498e52fce5fcd64bd90db9e20a6e9dda5280",
       "en_sha256": "3dcff367282706443330ad51f6944ac5ec2b2eb742179dda13b45b670eaeae70",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20510_1].dlg": {
-      "pl": "Pojedynczy strzał.\\nWycelowany w odbicie ciemnej nocy na lśniącej muszce,\\nkula... spotka spojrzenie innego.",
+      "pl": "Pojedynczy strzał.\nWycelowany w odbicie ciemnej nocy na lśniącej muszce,\nkula... spotka spojrzenie innego.",
       "kr_sha256": "ded8f117294b129ace37f16c5a2fcc862e596b265872c335bc4a11a577b63bc6",
       "en_sha256": "a287383a0a521b9fafb2bf6999f4080b9e6a4ce28c9376226c0fab8557394cdd",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20510_2].dlg": {
-      "pl": "Pojedynczy strzał.\\nWycelowany w odbicie ciemnej nocy na lśniącej muszce,\\nkula...",
+      "pl": "Pojedynczy strzał.\nWycelowany w odbicie ciemnej nocy na lśniącej muszce,\nkula...",
       "kr_sha256": "f7dacc8e00cae6ea235febfbe2009f70828614625f8cf21993c0c51f6de8b3d7",
       "en_sha256": "5741450d7da1a121d14e366c89977ef59b8def1ed2ddd5f7c38b52b9e2fe9e4d",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_20507_1].dlg": {
-      "pl": "Jeszcze, jeszcze! To nie ugasi tego parzącego pragnienia...\\nPrzerwij tamy...! Wbij w nie korzenie!!!",
+      "pl": "Jeszcze, jeszcze! To nie ugasi tego parzącego pragnienia...\nPrzerwij tamy...! Wbij w nie korzenie!!!",
       "kr_sha256": "dde8a30b54fae7549b4a74ebd2eaba58122ea2414ba24ee6b785bf2b83d41fcb",
       "en_sha256": "3dad01b66bd3c045edb2dfa4da55dbcafc13347b93199734cdedf8e3f2fa7d91",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_20508_1].dlg": {
-      "pl": "Kompresuj. Kompresuj. Ignoruj cofanie pary... nie da się ignorować.\\nPrzeszłość skorodowana. Pamięć skorodowana.\\nUżytkownik dotknięty cofaniem czasu, nngh...\\nZrozumienie... niemożliwe...",
+      "pl": "Kompresuj. Kompresuj. Ignoruj cofanie pary... nie da się ignorować.\nPrzeszłość skorodowana. Pamięć skorodowana.\nUżytkownik dotknięty cofaniem czasu, nngh...\nZrozumienie... niemożliwe...",
       "kr_sha256": "bb59183c083f6860bde200287faccc248c500a1e40bb36e36f7d01a8d966a07a",
       "en_sha256": "025705ba0190fb4963a196d75670a576ebda246f06e5a1d3639dd6d980b60242",
       "origin": "ai"

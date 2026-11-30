@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_specialcheer_38_2].dlg": {
-      "pl": "Diagnostyka Usługi Monitorowania pociągu WARP: Agent Porządkowy w stanie krytycznym.\\nW Corp. nie przewiduje instrukcji dla takich przypadków. Prosimy o samodzielne leczenie wedle uznania.",
+      "pl": "Diagnostyka Usługi Monitorowania pociągu WARP: Agent Porządkowy w stanie krytycznym.\nW Corp. nie przewiduje instrukcji dla takich przypadków. Prosimy o samodzielne leczenie wedle uznania.",
       "kr_sha256": "863adf4a964f9d4c23faf356b44a461e7ad94328aa7b8cc9d22eec6d63681591",
       "en_sha256": "6e1e18c6a98de07838f987c4c5270d12c6966b2bc5beae3fb3ccc72aae3a4d98",
       "origin": "ai"

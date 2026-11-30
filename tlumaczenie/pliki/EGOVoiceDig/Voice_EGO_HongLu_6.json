@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20601_2].dlg": {
-      "pl": "Oczyszczenie wszelkiej nietrwałości i obojętności może być niczym.\\nMimo to i tak rzucam się w ten świat zamętu.",
+      "pl": "Oczyszczenie wszelkiej nietrwałości i obojętności może być niczym.\nMimo to i tak rzucam się w ten świat zamętu.",
       "kr_sha256": "dff19431291f0b39f9d270ffe93196856fbd254e12a91da05d347cca0e73a47e",
       "en_sha256": "39f1a2ec29e5d07d1d6dbc15b7acfe1d534b2d35e9d66d4fdd0053d503883d4a",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20608_2].dlg": {
-      "pl": "Rozmyślaniem zaciemnię jasne niebiosa nade mną;\\npoświęceniem wyleję swoją cielesną krew na tę ziemię.",
+      "pl": "Rozmyślaniem zaciemnię jasne niebiosa nade mną;\npoświęceniem wyleję swoją cielesną krew na tę ziemię.",
       "kr_sha256": "cadcf0a6d9afc3d384adfe068fcf2322289c24457e5a26d9837756f2b8b340a9",
       "en_sha256": "070bfef08417eeb2aa9c432b7cd92bfcf9a7068dbda0b3ac6d68bd88da254aec",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20609_1].dlg": {
-      "pl": "Blady blask lampy rozlewa się po starannie złożonym papierze;\\nkreska pędzla z wiersza staje się loongiem na wyschłym kamieniu kałamarza.",
+      "pl": "Blady blask lampy rozlewa się po starannie złożonym papierze;\nkreska pędzla z wiersza staje się loongiem na wyschłym kamieniu kałamarza.",
       "kr_sha256": "6908928e414cdbbef5cf395230526fa13e52ad362ff6267d523596a89e029e49",
       "en_sha256": "8fd2a7985794ad77d8a19bc4c85154a22a372006bbb8cdb51c93e674a926c6b7",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20610_1].dlg": {
-      "pl": "Pewnego dnia i ty zaczniesz za nim tęsknić...\\nza światem, który był nasz. Ah—Aah—!",
+      "pl": "Pewnego dnia i ty zaczniesz za nim tęsknić...\nza światem, który był nasz. Ah—Aah—!",
       "kr_sha256": "0a38599b00da3935d56b8f74b2962733aca61d0c55f0f17af8c51c645795467b",
       "en_sha256": "ed1a1e5904345024e4a219fe364798b1c116507a208d60c473015d8e4af27c5c",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20610_2].dlg": {
-      "pl": "Pewnego dnia i ty zaczniesz za nim tęsknić...\\nza światem, który był nasz.",
+      "pl": "Pewnego dnia i ty zaczniesz za nim tęsknić...\nza światem, który był nasz.",
       "kr_sha256": "f1155229a3c45ff5f43e9be7061bf32df24c80c87790287663722d2eeb1c4711",
       "en_sha256": "86864317020183ec11db34205ec08dae74dd02a1a5367ebfcfd8a3fd55af2a72",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20611_1].dlg": {
-      "pl": "Ten miecz, naostrzony niedotrzymanymi przysięgami...\\n...musi znać żal głębszy niż jakikolwiek inny...\\n...gdy nie pozostał już nikt, by podzielić smutek.",
+      "pl": "Ten miecz, naostrzony niedotrzymanymi przysięgami...\n...musi znać żal głębszy niż jakikolwiek inny...\n...gdy nie pozostał już nikt, by podzielić smutek.",
       "kr_sha256": "a1397544a4b605b5e349cf7bbabe371eecba1b6b453385807d1170e3720b2571",
       "en_sha256": "bf9b20bcc84daca7516c2e3c30166ed2a58198a736cf76ebb0531a064673b221",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_20607_1].dlg": {
-      "pl": "Hahah! Mam cię~! Tak dzieje się, gdy\\nnie znasz swojego miejsca i uciekasz, zbiegu.",
+      "pl": "Hahah! Mam cię~! Tak dzieje się, gdy\nnie znasz swojego miejsca i uciekasz, zbiegu.",
       "kr_sha256": "64e947d0207f9e7aafd2d9c9c9d380de886de6a199d8f8dd6d0ea942bb43cd7c",
       "en_sha256": "de879e96e02ecb9a479e7394b49a3ccdd5caefdfec0fd51a6037e142767adcfa",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_20608_1].dlg": {
-      "pl": "Niebiosa przemówiły: to splamione, plugawe ciało nie ma nieba, ku któremu mogłoby wzlecieć…\\nO, wszystkie złośliwe rzeczy tego świata, trwajcie tu ze mną na wieczność!",
+      "pl": "Niebiosa przemówiły: to splamione, plugawe ciało nie ma nieba, ku któremu mogłoby wzlecieć…\nO, wszystkie złośliwe rzeczy tego świata, trwajcie tu ze mną na wieczność!",
       "kr_sha256": "47d4a05a7a3b34edcfdac7b78fefb2cc0ce4cf7b1b774fb5b8e0f0b1b39d09fc",
       "en_sha256": "57769828beab8ad3c5d820c19c023df88e217203ecebf194e16fab733a7df568",
       "origin": "ai"
@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_20610_1].dlg": {
-      "pl": "Nie! Nie, nie! Trzymaj się ode mnie z daleka!\\nNie wyciągaj do mnie ręki!!",
+      "pl": "Nie! Nie, nie! Trzymaj się ode mnie z daleka!\nNie wyciągaj do mnie ręki!!",
       "kr_sha256": "3a2e2ab028983580a2777c83b64672d76db1a66c5ccbc257399a94694becd5ca",
       "en_sha256": "a7ed2edb5a856c2ae427e9652cca4ee2fa7b4c5f31189f44213e168167aec5eb",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_20611_1].dlg": {
-      "pl": "Przysięgi, których nie dotrzymano... i wytarta duma...\\nNiech wszystkie skwierkną i zbledną.",
+      "pl": "Przysięgi, których nie dotrzymano... i wytarta duma...\nNiech wszystkie skwierkną i zbledną.",
       "kr_sha256": "81e9ce4530c05206a22b5289a31877c3193eba8315ce59e70438de7e4e37161d",
       "en_sha256": "a02700898f658fb9c35118d8320999af8e6629e90eb7438adfb11b741c8daabc",
       "origin": "ai"

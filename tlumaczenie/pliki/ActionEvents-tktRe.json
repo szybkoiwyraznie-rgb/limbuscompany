@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=10814].desc": {
-      "pl": "\"Ach, tam...!\"\\n\\nOdwracam wzrok i widzę kogoś chwiejnie kiwającego się przy poręczy... po czym spadającego w dół.\\n\\nSpadającego... jak piórko opadające z wysokości ani zbyt wielkiej, ani zbyt małej; jak ktoś powoli tonący w wodzie.\\n\\n\"UWAGA!!!\"\\n\\nJeden z Grzeszników donośnie krzyczy, uprzedzając nas o niebezpieczeństwie.\\n\\nWszyscy pognaliśmy w stronę miejsca, gdzie spadała ta osoba, lecz gdy dotarliśmy, wciąż powoli opadała z góry; nawet zdążyliśmy wyrównać oddech.\\n\\nCoś w tej masywności jej upadku każe mi zastanowić się, czy złapać ją będzie tak łatwo i lekko, jak pochwycić powoli opadający arkusz papieru.\\n\\n\"... Masa jako czynnik nie do przecenienia w tym wypadku. Mimo ciężkiego tempa upadku, gdybyśmy zatrzymali ją nagle...\"\\n\\n\"Możemy przypatrywać się każdej milisekundzie jej kręgosłupa powoli zamieniającego się w pył, i późniejszej, zdecydowanie ostatecznej agonii, rozciągniętej na minuty.\"\\n\\n\"Fy...\"\\n\\nMamy jeszcze trochę czasu, nim uderzy o ziemię. Trzeba znaleźć coś, co złagodzi upadek...",
+      "pl": "\"Ach, tam...!\"\n\nOdwracam wzrok i widzę kogoś chwiejnie kiwającego się przy poręczy... po czym spadającego w dół.\n\nSpadającego... jak piórko opadające z wysokości ani zbyt wielkiej, ani zbyt małej; jak ktoś powoli tonący w wodzie.\n\n\"UWAGA!!!\"\n\nJeden z Grzeszników donośnie krzyczy, uprzedzając nas o niebezpieczeństwie.\n\nWszyscy pognaliśmy w stronę miejsca, gdzie spadała ta osoba, lecz gdy dotarliśmy, wciąż powoli opadała z góry; nawet zdążyliśmy wyrównać oddech.\n\nCoś w tej masywności jej upadku każe mi zastanowić się, czy złapać ją będzie tak łatwo i lekko, jak pochwycić powoli opadający arkusz papieru.\n\n\"... Masa jako czynnik nie do przecenienia w tym wypadku. Mimo ciężkiego tempa upadku, gdybyśmy zatrzymali ją nagle...\"\n\n\"Możemy przypatrywać się każdej milisekundzie jej kręgosłupa powoli zamieniającego się w pył, i późniejszej, zdecydowanie ostatecznej agonii, rozciągniętej na minuty.\"\n\n\"Fy...\"\n\nMamy jeszcze trochę czasu, nim uderzy o ziemię. Trzeba znaleźć coś, co złagodzi upadek...",
       "kr_sha256": "0b7f622b84afb3027749d61ee7c9b3b231003799e01405b844918238d2cddc69",
       "en_sha256": "cfbad8edd12b3249430dc9a649a774f7ab38106e9a449c6fe5776d277557cd0a",
       "origin": "ai"
@@ -31,19 +31,19 @@
       "origin": "ai"
     },
     "dataList[id=10814].options[#1].result[#0]": {
-      "pl": "\"Po co aż tyle. Ludzie, patrzcie, jak się to robi.\"\\n\\nGrzesznicy, jakby to było zbędne, zbierają się w krąg i z powodzeniem łapią spadającego.\\n\\n\"D-dziękuję bardzo...\"\\n\\nPodziękowawszy, przekazuje nam część tego, co niósł.\\n\\n...Bardzo powoli. Grzesznicy zdążyli się przyzwyczaić, więc wszyscy cierpliwie poczekali, po czym odprowadzili go.",
+      "pl": "\"Po co aż tyle. Ludzie, patrzcie, jak się to robi.\"\n\nGrzesznicy, jakby to było zbędne, zbierają się w krąg i z powodzeniem łapią spadającego.\n\n\"D-dziękuję bardzo...\"\n\nPodziękowawszy, przekazuje nam część tego, co niósł.\n\n...Bardzo powoli. Grzesznicy zdążyli się przyzwyczaić, więc wszyscy cierpliwie poczekali, po czym odprowadzili go.",
       "kr_sha256": "a78d17c3dae475ad3191a5b4c95dd8ef6c057bdb6223f863c4a6bf341b719137",
       "en_sha256": "f27bcfc32e73c9f32263c007f6a43f08b4c939695e3ac568adecd047a2114aa2",
       "origin": "ai"
     },
     "dataList[id=10814].options[#1].result[#1]": {
-      "pl": "\"Po co aż tyle. Ludzie, patrzcie, jak się to robi.\"\\n\\nGrzesznicy, jakby to było zbędne, zbierają się w krąg i z powodzeniem łapią spadającego.\\n\\n\"D-dziękuję bardzo...\"\\n\\nPodziękowawszy, przekazuje nam część tego, co niósł.\\n\\nLecz jestem niemal pewien, że widziałem, jak jednemu Grzesznikowi skręciła się kostka...",
+      "pl": "\"Po co aż tyle. Ludzie, patrzcie, jak się to robi.\"\n\nGrzesznicy, jakby to było zbędne, zbierają się w krąg i z powodzeniem łapią spadającego.\n\n\"D-dziękuję bardzo...\"\n\nPodziękowawszy, przekazuje nam część tego, co niósł.\n\nLecz jestem niemal pewien, że widziałem, jak jednemu Grzesznikowi skręciła się kostka...",
       "kr_sha256": "b7d5c14467a39802c4b8ed7e8aec6eb1f19b79fbc198aa847c0c9a347df5a501",
       "en_sha256": "09652e0b8a55e948941305279ae69e52c89f1f878ac15c571f8138cdcbd2d322",
       "origin": "ai"
     },
     "dataList[id=10815].desc": {
-      "pl": "\"Zatrzymać! Ten rejon jest niedostępny dla obcych!\"\\n\\nCzłowiek w wysokim cylindrze — chyba pracownik T Corp. — zatrzymuje nas.\\n\\n\"Tylko ci, którzy mają kontrakt z T Corp. albo specjalne przepustki, mogą tędy przechodzić.\"\\n\\nWidząc, że stoimy zdezorientowani, nie wiedząc, co począć, wskazuje w bok i kontynuuje.\\n\\n\"Hmm, wygląda na to, że macie prawo tędy przechodzić. Chyba zgubiliście przepustkę.\"\\n\\n\"Możecie złożyć wniosek o ponowne wydanie tam, obok. Spróbujcie tam swojego szczęścia.\"",
+      "pl": "\"Zatrzymać! Ten rejon jest niedostępny dla obcych!\"\n\nCzłowiek w wysokim cylindrze — chyba pracownik T Corp. — zatrzymuje nas.\n\n\"Tylko ci, którzy mają kontrakt z T Corp. albo specjalne przepustki, mogą tędy przechodzić.\"\n\nWidząc, że stoimy zdezorientowani, nie wiedząc, co począć, wskazuje w bok i kontynuuje.\n\n\"Hmm, wygląda na to, że macie prawo tędy przechodzić. Chyba zgubiliście przepustkę.\"\n\n\"Możecie złożyć wniosek o ponowne wydanie tam, obok. Spróbujcie tam swojego szczęścia.\"",
       "kr_sha256": "8ef3f83c5a18b0f869843f08f5851ac0edbe2e2d6462ef4564d2c325b5e6c4f1",
       "en_sha256": "6c54f3b3a74b9f1042cb61826486efaf764d92a0af10cb5313111419535e51df",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=10815].options[#1].result[#0]": {
-      "pl": "\"Cóż, ostatnio w T Corp. nie brakuje kłopotliwych spraw. Chętnie przyjmiemy pomoc z zewnątrz.\"\\n\\n\"Między innymi od Yurodiviye — ogłosili manifest czy coś tam, że zamierzają tutaj urządzić zamieszanie. Wyeliminujcie ich, a wręczymy wam odznakę bez przechodzenia procedury osobnej przepustki.\" Jak na zawołanie, otoczyła nas grupa ludzi w jaskrawych szalach.",
+      "pl": "\"Cóż, ostatnio w T Corp. nie brakuje kłopotliwych spraw. Chętnie przyjmiemy pomoc z zewnątrz.\"\n\n\"Między innymi od Yurodiviye — ogłosili manifest czy coś tam, że zamierzają tutaj urządzić zamieszanie. Wyeliminujcie ich, a wręczymy wam odznakę bez przechodzenia procedury osobnej przepustki.\" Jak na zawołanie, otoczyła nas grupa ludzi w jaskrawych szalach.",
       "kr_sha256": "4109540403d4b4858e883cb97cbeb3cfa652a63bc418ef6a8425e83ae7ef4a0e",
       "en_sha256": "0759c7915b16731815f250eccb18295b45f7174a8ff307292f9123d549c7feed",
       "origin": "ai"
@@ -91,13 +91,13 @@
       "origin": "ai"
     },
     "dataList[id=10815].options[#2].result[#0]": {
-      "pl": "\"... Rozumiem? Ale... po co?\"\\n\\n\"Jaki pożytek moglibyście mieć z prezentowania tego Ostrzeżenia?\"\\n\\n\"Zresztą i tak miałem wyszukać wasze nazwiska w systemie, co pokazałoby, że jesteście ostrzeżeni; to znaczy, prędzej czy później i tak— zaraz, może chcialiście mi oszczędzić czasu?\"\\n\\n\"Doceniam taką troskę, drodzy państwo. Nie marnujmy więc więcej czasu i załatwmy to elegancko.\"\\n\\nWtem, jak na zawołanie, przed punktem przyjęć opada żaluzja, a syrena zaczyna wyć.\\n\\n...Nie minęło długo, a już zostaliśmy otoczeni przez pracowników T Corp.",
+      "pl": "\"... Rozumiem? Ale... po co?\"\n\n\"Jaki pożytek moglibyście mieć z prezentowania tego Ostrzeżenia?\"\n\n\"Zresztą i tak miałem wyszukać wasze nazwiska w systemie, co pokazałoby, że jesteście ostrzeżeni; to znaczy, prędzej czy później i tak— zaraz, może chcialiście mi oszczędzić czasu?\"\n\n\"Doceniam taką troskę, drodzy państwo. Nie marnujmy więc więcej czasu i załatwmy to elegancko.\"\n\nWtem, jak na zawołanie, przed punktem przyjęć opada żaluzja, a syrena zaczyna wyć.\n\n...Nie minęło długo, a już zostaliśmy otoczeni przez pracowników T Corp.",
       "kr_sha256": "444c81cca28ee15764c5f997b2a57737c355a184f25eb548e1420591368befff",
       "en_sha256": "572d542895bf9fa4d44b588db075910b4fd861d491779ca1841b8df2d71bd494",
       "origin": "ai"
     },
     "dataList[id=10816].desc": {
-      "pl": "Zawracamy za róg i natykamy się na dość topornie namalowany plakat.\\n\\nNa plakacie krótka treść obok małej notki z drogowskazem.\\n\\n'Czas ci siada na karku, a w środku tylko frustracja? Przyłącz się do Yurodiviye.\\n\\nZgadzasz się żyć, pozwoliwszy bezprawiu deptać cię po twarzy?\\n\\nCzy wolisz żyć, by je zburzyć?\\n\\nPragnij, pragnij mocno!\\n\\nZabierz ten plakat; niech będzie twym biletem kolejowym.\\n\\nPod ■■■ zaułkiem, twarzą do ■■ drogi, idź w tempie 120 km na dzień. Sam.'",
+      "pl": "Zawracamy za róg i natykamy się na dość topornie namalowany plakat.\n\nNa plakacie krótka treść obok małej notki z drogowskazem.\n\n'Czas ci siada na karku, a w środku tylko frustracja? Przyłącz się do Yurodiviye.\n\nZgadzasz się żyć, pozwoliwszy bezprawiu deptać cię po twarzy?\n\nCzy wolisz żyć, by je zburzyć?\n\nPragnij, pragnij mocno!\n\nZabierz ten plakat; niech będzie twym biletem kolejowym.\n\nPod ■■■ zaułkiem, twarzą do ■■ drogi, idź w tempie 120 km na dzień. Sam.'",
       "kr_sha256": "6304ecd474ab6752a0a92493c57b6f142b7eb87ec0efcaf3a083547e357a809e",
       "en_sha256": "b441416ed796539c451ec7af82a6e8a7fba5bd8412115d33a3b1d73e94d4a2db",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=10816].options[#1].result[#0]": {
-      "pl": "Ciekawi mnie, do czego Yurodiviye rekrutują, lecz trwonić tu czas wydaje się stratą.\\n\\nOdrywam wzrok od plakatu i spieszymy dalej z Grzesznikami.",
+      "pl": "Ciekawi mnie, do czego Yurodiviye rekrutują, lecz trwonić tu czas wydaje się stratą.\n\nOdrywam wzrok od plakatu i spieszymy dalej z Grzesznikami.",
       "kr_sha256": "ef37c9bd27e3bd11b27a4152f841e40f3fa29f2cd57a6e583ba5970b48b22d95",
       "en_sha256": "c8476f2f40f370fe851de1e8ce4622fc12109c278fe67758d0fb101d094579c3",
       "origin": "ai"
@@ -139,13 +139,13 @@
       "origin": "ai"
     },
     "dataList[id=10816].options[#2].result[#0]": {
-      "pl": "Z daleka ktoś się zbliża.\\n\\n\"Zaraz, ten kielich...\"\\n\\n\"No certo, słyszałem opowieści. Ktoś, kto pracuje ku redystrybucji bogactwa, choć nie nosi naszej barwy...\"\\n\\n\"Trudna droga, towarzyszu... ta maszyna się przyda, weź.\"\\n\\nWidocznie pomylił nas z kimś. Klepnął mnie w ramię i zostawił coś w moich dłoniach.",
+      "pl": "Z daleka ktoś się zbliża.\n\n\"Zaraz, ten kielich...\"\n\n\"No certo, słyszałem opowieści. Ktoś, kto pracuje ku redystrybucji bogactwa, choć nie nosi naszej barwy...\"\n\n\"Trudna droga, towarzyszu... ta maszyna się przyda, weź.\"\n\nWidocznie pomylił nas z kimś. Klepnął mnie w ramię i zostawił coś w moich dłoniach.",
       "kr_sha256": "3f467f2738fd25d184b7114f3568cbe5d0099daf0cbf841a8f753ceca6b65d32",
       "en_sha256": "4dcc723ca0f97bc5b7a37d1b37879aa0545f4c4d9d078610d7541a91ef695159",
       "origin": "ai"
     },
     "dataList[id=10817].desc": {
-      "pl": "Z daleka dobiega rozpaczliwy głos.\\n\\n\"Przyłącz się do nas. Wspólnie rozbijemy to bezprawie.\"\\n\\nOdzywa się inny głos.\\n\\n\"Ratujemy czas przed ich żałosną, nędzną śmiercią. To święty uczynek.\"\\n\\nInny głos mówi podekscytowany.\\n\\n\"Zostań fantomowym złodziejem. Fantomowym, rozumiesz? Sprawiedliwym złodziejem. Nie, raczej rozbójnikiem sprawiedliwości?\"\\n\\n...Może wykorzystamy tę sposobność, by ich przechytrzyć.",
+      "pl": "Z daleka dobiega rozpaczliwy głos.\n\n\"Przyłącz się do nas. Wspólnie rozbijemy to bezprawie.\"\n\nOdzywa się inny głos.\n\n\"Ratujemy czas przed ich żałosną, nędzną śmiercią. To święty uczynek.\"\n\nInny głos mówi podekscytowany.\n\n\"Zostań fantomowym złodziejem. Fantomowym, rozumiesz? Sprawiedliwym złodziejem. Nie, raczej rozbójnikiem sprawiedliwości?\"\n\n...Może wykorzystamy tę sposobność, by ich przechytrzyć.",
       "kr_sha256": "1e032c7d6752305953924417868cf8740962842c32ef0d6a8b16bed00898965f",
       "en_sha256": "98a1e259aee37d7ccf2578ee3169a5328e5b3233e2e61b9ad0717aa822701d52",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=10817].options[#1].result[#0]": {
-      "pl": "\"Odmowa...? Odrzuciliście naszą propozycję...?\"\\n\\n\"Nie, wręcz lepiej. Jeszcze nie nadszedł czas, by nasza istota wyszła na jaw.\"\\n\\n\"Z początku i tak im nie wierzyłem!\"\\n\\n\"Trzeba było być ostrożniejszym! Już usłyszeli nasz cel!\"\\n\\nGłosy zdają się chwilę kłócić między sobą, po czym postać w końcu podchodzi.\\n\\n\"Zapomnijcie o tej rozmowie. Widocznie złożyliśmy propozycję w pośpiechu, bez porozumienia nawet wśród nas.\"",
+      "pl": "\"Odmowa...? Odrzuciliście naszą propozycję...?\"\n\n\"Nie, wręcz lepiej. Jeszcze nie nadszedł czas, by nasza istota wyszła na jaw.\"\n\n\"Z początku i tak im nie wierzyłem!\"\n\n\"Trzeba było być ostrożniejszym! Już usłyszeli nasz cel!\"\n\nGłosy zdają się chwilę kłócić między sobą, po czym postać w końcu podchodzi.\n\n\"Zapomnijcie o tej rozmowie. Widocznie złożyliśmy propozycję w pośpiechu, bez porozumienia nawet wśród nas.\"",
       "kr_sha256": "2ef4b991433d64bd0a5ee6eda0b895d55b8ff0e972614833d70ba445a6afeb26",
       "en_sha256": "82304d66bad16f8ab1a1a91edcad1119735f89a691c2fb866e8faaedd5ca5d60",
       "origin": "ai"

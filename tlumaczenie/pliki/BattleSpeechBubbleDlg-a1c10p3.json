@@ -439,7 +439,7 @@
       "origin": "ai"
     },
     "dataList[id=10SV-124].dlg": {
-      "pl": "Niech przestępca pamięta.\\nCi, którzy nie pokutują...\\nWrócą do prochu...",
+      "pl": "Niech przestępca pamięta.\nCi, którzy nie pokutują...\nWrócą do prochu...",
       "kr_sha256": "107f9c3fd504c2428b4a0949376c6900dd903010a0514e5890f15f7c554e8654",
       "en_sha256": "5875f2b8f745b430ae41521c15053dc8c1183e16c9b2e8bec2d92d3deb952c9e",
       "origin": "ai"
@@ -463,7 +463,7 @@
       "origin": "ai"
     },
     "dataList[id=10SV-126].dlg": {
-      "pl": "Świat został zamknięty...\\nŻadnego odpoczynku nie zaznają ci, którzy opierają się bez wiary i uciekają od tego, co mają znieść...",
+      "pl": "Świat został zamknięty...\nŻadnego odpoczynku nie zaznają ci, którzy opierają się bez wiary i uciekają od tego, co mają znieść...",
       "kr_sha256": "d7964b6ccc894afddedf81ecebe93a9cf83ec48dbe31d66aa784c8eba177fee0",
       "en_sha256": "7259fccea7a10b4cdd046a6e22f60be1e5b3ae4dbd8c6d7bfc08766660a2c08c",
       "origin": "ai"
@@ -487,7 +487,7 @@
       "origin": "ai"
     },
     "dataList[id=10SV-128_C].dlg": {
-      "pl": "Oczy głupca zasnuje mgła.\\nSpoglądaj już tylko na swój grzech.",
+      "pl": "Oczy głupca zasnuje mgła.\nSpoglądaj już tylko na swój grzech.",
       "kr_sha256": "0e763185e27ce8525af2b658000700715d6a4570de51e9b304e6bb089420e45b",
       "en_sha256": "98132f6d2426950954005f3d86ed380d2bf0e6ebf3d7fe86d182bb7390cdee57",
       "origin": "ai"

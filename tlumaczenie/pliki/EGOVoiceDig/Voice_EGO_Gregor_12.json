@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_21207_1].dlg": {
-      "pl": "Jakie nieszczęsne, tragiczne dzieci...\\nPozostaje mi jedynie je opłakiwać.",
+      "pl": "Jakie nieszczęsne, tragiczne dzieci...\nPozostaje mi jedynie je opłakiwać.",
       "kr_sha256": "38dc59559aef37f44bc11da0011c83c28b40f28ae4734ec1e418f1b8d86491b5",
       "en_sha256": "b9801efba29d0d1201278bad7620da93a300b30e6a259ef2fd04078e3a5cb3c4",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_21210_1].dlg": {
-      "pl": "... Ha! Wygrzebałem prawdziwe trofeum! Teraz każdy turysta, który odmówi współpracy...\\nzostanie potraktowany zgodnie z Regułą A62GBFE1!",
+      "pl": "... Ha! Wygrzebałem prawdziwe trofeum! Teraz każdy turysta, który odmówi współpracy...\nzostanie potraktowany zgodnie z Regułą A62GBFE1!",
       "kr_sha256": "4f376e0d5114fc9881611610785dbc39f8cb0adb23a1bf73f9b7a8e6c5424cc4",
       "en_sha256": "3ebccd506938022428ea940a62d7329cae7dff41af59804ec7450896765f3a5e",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_21207_1].dlg": {
-      "pl": "Ta wiara to nic prócz pustej nadziei, prawda...?\\nOdpuść ją i zanurz się łagodnie w głęboką, kojącą noc.",
+      "pl": "Ta wiara to nic prócz pustej nadziei, prawda...?\nOdpuść ją i zanurz się łagodnie w głęboką, kojącą noc.",
       "kr_sha256": "57b479a9173023416a676bb38cd05a3db0eb8a9a13aacdae2b2cb51ab4b8ff37",
       "en_sha256": "37d97f92a4ec6e2ad3e16a3a17857e8595aa203980124c178de647da49fe040a",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_21210_1].dlg": {
-      "pl": "Wywołuję Administratora... PORAŻKA, PORAŻKA. Restart... ODRZUCONO, ODRZUCONO!\\nProtokół Przechwycenia... KONTYNUUJ, KONTYNUUJ! KONTYNUUJ WYKONYWANIE PROTOKOŁU!!",
+      "pl": "Wywołuję Administratora... PORAŻKA, PORAŻKA. Restart... ODRZUCONO, ODRZUCONO!\nProtokół Przechwycenia... KONTYNUUJ, KONTYNUUJ! KONTYNUUJ WYKONYWANIE PROTOKOŁU!!",
       "kr_sha256": "36c2521109e5ef82a19787ee46184c30f956d639ae486515dbee99fcd7ff1a06",
       "en_sha256": "5683c644427fb6e5dcf2dd0c4a06134adf07748244ef22481589baa58d25dd92",
       "origin": "ai"

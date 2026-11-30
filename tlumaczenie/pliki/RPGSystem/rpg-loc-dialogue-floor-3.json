@@ -2041,7 +2041,7 @@
       "origin": "ai"
     },
     "dataList[key=D3086].texts[#2].text": {
-      "pl": "Oh, co tu jest...? Starannie złożyłeś i schowałeś coś głębokiego i upartego w tym ciemnym kącie...\\nTak ciekawa jestem, by zajrzeć, że wbrew kodeksowi Alterationist byłoby grzebać w twoich szufladach bez zgody. Trzymam to porządnie zamknięte.",
+      "pl": "Oh, co tu jest...? Starannie złożyłeś i schowałeś coś głębokiego i upartego w tym ciemnym kącie...\nTak ciekawa jestem, by zajrzeć, że wbrew kodeksowi Alterationist byłoby grzebać w twoich szufladach bez zgody. Trzymam to porządnie zamknięte.",
       "kr_sha256": "731939fe6dea46f84492071794ac3466dea4754dfb69b4434bbf2666cc345936",
       "en_sha256": "9eb40221cc5bfc0e6740690b8e8c18ea519b5abd0b900d74e2e5d01969b1792e",
       "origin": "ai"
@@ -4303,7 +4303,7 @@
       "origin": "ai"
     },
     "dataList[key=D3807].texts[#0].text": {
-      "pl": "To urządzenie wygląda jak wentylator. \\nW środku tak zakurzone... Musiał być zepsuty od jakiegoś czasu.",
+      "pl": "To urządzenie wygląda jak wentylator. \nW środku tak zakurzone... Musiał być zepsuty od jakiegoś czasu.",
       "kr_sha256": "f55efa7274a306228963681910887147a72f3deb7ea2777788d8608f1c3e48b1",
       "en_sha256": "6480d2424ecc40491d56064932a24b20b11f302e2199a1b3b2a74624c5de5cfb",
       "origin": "ai"
@@ -4669,7 +4669,7 @@
       "origin": "ai"
     },
     "dataList[key=D3832].texts[#0].text": {
-      "pl": "Napis: [Origami CollectioN° 92, 4 of 5.]\\nWłaściwie nie wygląda bardzo różnie od pierwszej.",
+      "pl": "Napis: [Origami CollectioN° 92, 4 of 5.]\nWłaściwie nie wygląda bardzo różnie od pierwszej.",
       "kr_sha256": "9e38abf85e7a3b391c6082afcf31ebf59b99904ed67d4f8a0d43a03f75a27242",
       "en_sha256": "373ef62b22bd40acaf3b302de5647a10275fae4beed2e28cfdd6a27162666735",
       "origin": "ai"
@@ -4759,7 +4759,7 @@
       "origin": "ai"
     },
     "dataList[key=D3835].texts[#0].text": {
-      "pl": "Napis: [Off-Season / Prêt-à-porter].\\nKilka metek cenowych zostało naklejonych na wierzch. Pewnie na wyprzedaży.",
+      "pl": "Napis: [Off-Season / Prêt-à-porter].\nKilka metek cenowych zostało naklejonych na wierzch. Pewnie na wyprzedaży.",
       "kr_sha256": "7441314315a97bb011e4c566a5101bf32ce6951fbdc7c2ec9046c572dae12fa2",
       "en_sha256": "91fff580e34a66bd4d57454e02d5b646fe21a366ac3f1695a0457b75a2dde0d9",
       "origin": "ai"
@@ -4909,7 +4909,7 @@
       "origin": "ai"
     },
     "dataList[key=D3848].texts[#0].text": {
-      "pl": "Ten strój zowie się [La Première Superposition].\\nW przeciwieństwie do innych sztuk odzieży tu, ta ma tylko jeden zwisający kawałek na rękawie. Jest też tańsza. Musi być bardziej „przystępną” wersją kolekcji Sygnaturowej na ekspozycji.",
+      "pl": "Ten strój zowie się [La Première Superposition].\nW przeciwieństwie do innych sztuk odzieży tu, ta ma tylko jeden zwisający kawałek na rękawie. Jest też tańsza. Musi być bardziej „przystępną” wersją kolekcji Sygnaturowej na ekspozycji.",
       "kr_sha256": "2d336e817bbc9ddd4d9cff71ad2694d7ae55ca265a6e72b176ee4bbad6cd071a",
       "en_sha256": "dd592da2c6ea6dc1baae3539f3cd5f10a5eb900e85ab66960b37881e4e0e47cf",
       "origin": "ai"
@@ -4927,7 +4927,7 @@
       "origin": "ai"
     },
     "dataList[key=D3850].texts[#1].text": {
-      "pl": "[La Troisieme Superposition. \\nFascynujące zespolenie peleryny, surduta i kurtki w integrację typu all-in-one. Najwyższy prestiż w kolekcji tego Sezonu.\\nProsimy udać się do recepcji po wycenę i rezerwacje.]",
+      "pl": "[La Troisieme Superposition. \nFascynujące zespolenie peleryny, surduta i kurtki w integrację typu all-in-one. Najwyższy prestiż w kolekcji tego Sezonu.\nProsimy udać się do recepcji po wycenę i rezerwacje.]",
       "kr_sha256": "853d9c2ba905b4e4470e1fde6ba9eab6e5b95d2f65625d800fc06431cd0ef63e",
       "en_sha256": "a9fca555779efff31f058b311a0ea00c4bf77a91aa39a9246837a9bfd5e2cfc3",
       "origin": "ai"
@@ -4939,7 +4939,7 @@
       "origin": "ai"
     },
     "dataList[key=D3851].texts[#0].text": {
-      "pl": "[La Troisieme Superposition. \\nFascynujące zespolenie peleryny, surduta i kurtki w integrację typu all-in-one. Najwyższy prestiż w kolekcji tego Sezonu.\\nProsimy udać się do recepcji po wycenę i rezerwacje.]",
+      "pl": "[La Troisieme Superposition. \nFascynujące zespolenie peleryny, surduta i kurtki w integrację typu all-in-one. Najwyższy prestiż w kolekcji tego Sezonu.\nProsimy udać się do recepcji po wycenę i rezerwacje.]",
       "kr_sha256": "853d9c2ba905b4e4470e1fde6ba9eab6e5b95d2f65625d800fc06431cd0ef63e",
       "en_sha256": "a9fca555779efff31f058b311a0ea00c4bf77a91aa39a9246837a9bfd5e2cfc3",
       "origin": "ai"
@@ -5077,7 +5077,7 @@
       "origin": "ai"
     },
     "dataList[key=D3908].texts[#0].text": {
-      "pl": "[Differential of Falling Seria 2: „Siegel”\\nTa instalacja została zainspirowana upadkiem Mannequina przez Grand Magasin. Obrazowanie przywołuje upadającą ciągłość czasu.]",
+      "pl": "[Differential of Falling Seria 2: „Siegel”\nTa instalacja została zainspirowana upadkiem Mannequina przez Grand Magasin. Obrazowanie przywołuje upadającą ciągłość czasu.]",
       "kr_sha256": "e57a8f934593d496e32e1a3d72101ab63dac22520e5fba17bfa6daabedee7189",
       "en_sha256": "4bcfb5f14589ec14ad56494af8b13b1864849b7c8d108f588be91757f14e9882",
       "origin": "ai"
@@ -5089,7 +5089,7 @@
       "origin": "ai"
     },
     "dataList[key=D3909].texts[#0].text": {
-      "pl": "[Differential of Falling Seria 3: „Stockmann”\\nTa instalacja została zainspirowana upadkiem Mannequina przez Grand Magasin. Obrazowanie przywołuje upadającą ciągłość czasu.\\nWyrzeźbiona w mniejszym rozmiarze w stosunku do instalacji Serii 1.]",
+      "pl": "[Differential of Falling Seria 3: „Stockmann”\nTa instalacja została zainspirowana upadkiem Mannequina przez Grand Magasin. Obrazowanie przywołuje upadającą ciągłość czasu.\nWyrzeźbiona w mniejszym rozmiarze w stosunku do instalacji Serii 1.]",
       "kr_sha256": "21a5b1d6717bd0896a2ad4ccb2a7e24ee9b80048ae7f2c43134938c4a25b1395",
       "en_sha256": "a4dd410b6507c8a12ba88397e5b7a53c5e3baa8e95a65951611418083b1839f0",
       "origin": "ai"
@@ -5209,7 +5209,7 @@
       "origin": "ai"
     },
     "dataList[key=D3914].texts[#0].text": {
-      "pl": "[Le Président 67' Signature Collection.\\nUcieleśnienie unikatowego wyboru materiału Le Rouge i minionych dziedzictw, to wyjatkowe zespolenie ustaliło sobie unikatową, a jednak pasującą tożsamość w epoce zmian. - Prosimy zasięgnąć przedstawiciela klienta po więcej informacji o jego cenie.]",
+      "pl": "[Le Président 67' Signature Collection.\nUcieleśnienie unikatowego wyboru materiału Le Rouge i minionych dziedzictw, to wyjatkowe zespolenie ustaliło sobie unikatową, a jednak pasującą tożsamość w epoce zmian. - Prosimy zasięgnąć przedstawiciela klienta po więcej informacji o jego cenie.]",
       "kr_sha256": "0fe84ece1b340152983aa560efada48261595e05ccd41b3081d17d3ffb6834fc",
       "en_sha256": "6d6c15558aec9e675c739c2715653661256b56d08cf0aebc01750a40f3a4bfe3",
       "origin": "ai"
@@ -5413,7 +5413,7 @@
       "origin": "ai"
     },
     "dataList[key=D3940].texts[#0].text": {
-      "pl": "[Differential of Falling Seria 1: „Cynthia”\\nTa instalacja przedstawia upadek Cynthii, pierwszego Mannequina, który upadł w Grand Magasin. Jedyna wielkoskalowa instalacja w serii, wyróżnia się spośród reszty serii tym, że jest jedynym dziełem przedstawiającym dokładny moment, w którym jej upadek się zaczął, w bolesnej pieczołowitości.]",
+      "pl": "[Differential of Falling Seria 1: „Cynthia”\nTa instalacja przedstawia upadek Cynthii, pierwszego Mannequina, który upadł w Grand Magasin. Jedyna wielkoskalowa instalacja w serii, wyróżnia się spośród reszty serii tym, że jest jedynym dziełem przedstawiającym dokładny moment, w którym jej upadek się zaczął, w bolesnej pieczołowitości.]",
       "kr_sha256": "9ee379112b9145740aa6b4ceb51c71809d3fd70945f05c3945aabd128938b281",
       "en_sha256": "87407bdd5b7f6ee0a30f6e69c6d68b2d4f8d44cfedf8d21eaea40f6bd66955e0",
       "origin": "ai"
@@ -5503,7 +5503,7 @@
       "origin": "ai"
     },
     "dataList[key=D3960].texts[#0].text": {
-      "pl": "[„Les Oiseaux” Kolekcja Eksperymentalna.]\\nPodpis pod nią głosi, że zainspirował ją ptak. Pokryta od góry do dołu grubą powłoką piór—skąd w ogóle wzięli pióra?",
+      "pl": "[„Les Oiseaux” Kolekcja Eksperymentalna.]\nPodpis pod nią głosi, że zainspirował ją ptak. Pokryta od góry do dołu grubą powłoką piór—skąd w ogóle wzięli pióra?",
       "kr_sha256": "81b3b2da57c7e40f4205665c1dda9c533860e0bd959047284bda26d313ef3c8e",
       "en_sha256": "0695cade0c8cc2966ca6c8e3b11445700513971283329afe83b38f2f33c4543d",
       "origin": "ai"

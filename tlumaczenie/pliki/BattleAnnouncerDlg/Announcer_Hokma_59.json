@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_battle_defeat_59_1].dlg": {
-      "pl": "Nie ma potrzeby czepiać się przegranych spraw. No, spróbujmy jeszcze raz. Następnym razem. Ze mną.\\nNie wiem, czy sobie państwo przypominacie, lecz zawsze byłem po waszej stronie.",
+      "pl": "Nie ma potrzeby czepiać się przegranych spraw. No, spróbujmy jeszcze raz. Następnym razem. Ze mną.\nNie wiem, czy sobie państwo przypominacie, lecz zawsze byłem po waszej stronie.",
       "kr_sha256": "a92a0538c6507b5318dbace9b5b3b80e33e7a63c1c36beed326fec725923db87",
       "en_sha256": "503c2f1ae85952366146cda6662f0572e10d7c1e7031d8608156a608a54b4f0a",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_danger_59_1].dlg": {
-      "pl": "Być może nawet przy nieskończenie rozciągniętym nurcie czasu w końcu dotrzemy do ostatniej strony.\\nCzy zapiszecie ostatni wpis?",
+      "pl": "Być może nawet przy nieskończenie rozciągniętym nurcie czasu w końcu dotrzemy do ostatniej strony.\nCzy zapiszecie ostatni wpis?",
       "kr_sha256": "89ba5db88b2b4689efc967744e6789c85fbad889be115bef2b59111c8d5ed8a1",
       "en_sha256": "be679345a42fff1be3b2e2807cf3cf582467e71b62d2c923db0497bff19b3672",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_equip_59_1].dlg": {
-      "pl": "Spodziewałem się pana przybycia. Wiedziałem, że wkrótce przyjdzie pan, choć czekałem tutaj — gdzie wszystko osunęło się w bezruch.\\nMoże pan nazywać mnie Hokma. Odpowiadam za zapisywanie i kontrolowanie wszystkiego, co się dzieje.",
+      "pl": "Spodziewałem się pana przybycia. Wiedziałem, że wkrótce przyjdzie pan, choć czekałem tutaj — gdzie wszystko osunęło się w bezruch.\nMoże pan nazywać mnie Hokma. Odpowiadam za zapisywanie i kontrolowanie wszystkiego, co się dzieje.",
       "kr_sha256": "f7cad79cb6b404f749aff00baa9a716fdf82ce8024a4415846caa54c226732c6",
       "en_sha256": "8f534dd01ab4bb217b8e9643e758ea4d78768d02421835d4e97ebcbe449ca5b0",
       "origin": "ai"

@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=10711].desc": {
-      "pl": "Chyba zarządzanie bezpieczeństwem jednostki izolacyjnej rozluźniało się.\\nArdor Blossom Moth dryfuje leniwie wzdłuż korytarza, ciągnąc za sobą klaster jaskrawoczerwonych żarów i płomieni.\\n\\nWkrótce system ogłoszeń obiektu wybucha ostrzeżeniami o naruszeniu izolacji. Badacze wbiegają korytarzem, rwąc się, by zareagować.\\n\\nCzy przyłaczymy się do tłumienia i pomożemy badaczom stłumić Anomalię, czy zostawimy im to i ruszymy w drogę?",
+      "pl": "Chyba zarządzanie bezpieczeństwem jednostki izolacyjnej rozluźniało się.\nArdor Blossom Moth dryfuje leniwie wzdłuż korytarza, ciągnąc za sobą klaster jaskrawoczerwonych żarów i płomieni.\n\nWkrótce system ogłoszeń obiektu wybucha ostrzeżeniami o naruszeniu izolacji. Badacze wbiegają korytarzem, rwąc się, by zareagować.\n\nCzy przyłaczymy się do tłumienia i pomożemy badaczom stłumić Anomalię, czy zostawimy im to i ruszymy w drogę?",
       "kr_sha256": "15299f629356a18af1ad83683e8ca8c5d7b15ce3c75efa44eb2ab4461467c9e9",
       "en_sha256": "41758babefcdb4fd1025e3e6176c79d9e66b33ea6bac5b4fcc15e88a9a284a83",
       "origin": "ai"
@@ -37,13 +37,13 @@
       "origin": "ai"
     },
     "dataList[id=10711].options[#1].result[#0]": {
-      "pl": "Uzbrojeni są po zęby w sprzęty E.G.O. Stłumienie Anomalii nie powinno stanowić dla nich większego zagrożenia.\\n\\nNaglimy kroku i ruszajmy w dalszą drogę.",
+      "pl": "Uzbrojeni są po zęby w sprzęty E.G.O. Stłumienie Anomalii nie powinno stanowić dla nich większego zagrożenia.\n\nNaglimy kroku i ruszajmy w dalszą drogę.",
       "kr_sha256": "fe85009c54139346bb43eb41e6a7cb199fe352d616cfdb7799a96822feb844fa",
       "en_sha256": "5f2324a538bce4e47972af8ef1345735a04edfe3731b4e72fd622750d6e959fd",
       "origin": "ai"
     },
     "dataList[id=10712].desc": {
-      "pl": "Fluorescencyjny, bijący odcień turkusowej barwy tańczy i faluje gdzieś w dół korytarza.\\n\\nNiewytłumaczalny impuls, by iść ku światłu, pogrąża nas.\\n\\nLecz patrząc na badaczy rwących się ku niemu, jakby pociągnęła ich nieodparta przynęta, staje się jasne, że to dzieło Anomalii.\\n\\nCzy powstrzymamy badaczy i pomożemy stłumić Anomalię, czy ominiemy, co może być pułapką przed nami, i ruszymy dalej?",
+      "pl": "Fluorescencyjny, bijący odcień turkusowej barwy tańczy i faluje gdzieś w dół korytarza.\n\nNiewytłumaczalny impuls, by iść ku światłu, pogrąża nas.\n\nLecz patrząc na badaczy rwących się ku niemu, jakby pociągnęła ich nieodparta przynęta, staje się jasne, że to dzieło Anomalii.\n\nCzy powstrzymamy badaczy i pomożemy stłumić Anomalię, czy ominiemy, co może być pułapką przed nami, i ruszymy dalej?",
       "kr_sha256": "81704f88241e3a79464cfabe0e7cf301cbe39850f8fa00ef120a92a5272fe882",
       "en_sha256": "fffefe629d81887f23d36af08128908e89ecc9ca331c6570658a068bf9ad9fa9",
       "origin": "ai"
@@ -79,13 +79,13 @@
       "origin": "ai"
     },
     "dataList[id=10712].options[#1].result[#0]": {
-      "pl": "Anomalia, która wabi swą ofiarę światłem... może to oznaczać tylko Faelantern.\\n\\nPróbowanie skonfrontowania z nią bez jasnego poczucia, gdzie się czai, byłoby niebezpiecznym zakładem.\\n\\nLepiej ominąć to miejsce i zachować naszą siłę bojową nienaruszoną.\\n\\n... Naglimy kroku i ruszajmy dalej.",
+      "pl": "Anomalia, która wabi swą ofiarę światłem... może to oznaczać tylko Faelantern.\n\nPróbowanie skonfrontowania z nią bez jasnego poczucia, gdzie się czai, byłoby niebezpiecznym zakładem.\n\nLepiej ominąć to miejsce i zachować naszą siłę bojową nienaruszoną.\n\n... Naglimy kroku i ruszajmy dalej.",
       "kr_sha256": "3cdc0da273910a3f92bd138d8ba2436a79e84c23972c33b67bef0c87b70fd22e",
       "en_sha256": "5a52a190800471b0a860b340e11f0181adfa9314971812e772060b6306df8b9d",
       "origin": "ai"
     },
     "dataList[id=10713].desc": {
-      "pl": "Po szkle jednostki izolacyjnej widzimy Shock Centipede.\\n\\n„Ah, pośrodku badania jest, jak Shock Centipede staje się efektywnie „nieśmiertelny” na krótką chwilę tuż przed stłumieniem.”\\n\\n„Zobaczcie, praca naukowa naszego zespołu skupia się na odkrywaniu potencjalnych źródeł energii, pozwalających na wysoce wydajne sprzęty ładujące.”\\n\\n„Wierzę, że wszyscy jesteście świadomi nazwy podarunku E.G.O wydobywanego z tej Anomalii?”\\n\\n... Co to było znowu?",
+      "pl": "Po szkle jednostki izolacyjnej widzimy Shock Centipede.\n\n„Ah, pośrodku badania jest, jak Shock Centipede staje się efektywnie „nieśmiertelny” na krótką chwilę tuż przed stłumieniem.”\n\n„Zobaczcie, praca naukowa naszego zespołu skupia się na odkrywaniu potencjalnych źródeł energii, pozwalających na wysoce wydajne sprzęty ładujące.”\n\n„Wierzę, że wszyscy jesteście świadomi nazwy podarunku E.G.O wydobywanego z tej Anomalii?”\n\n... Co to było znowu?",
       "kr_sha256": "db909c04a44cdfed059fc2312302bb2452a0c767f7b204002ffb26c0a9f1114a",
       "en_sha256": "31ce238bf545b7095b8cbfc5260c097d46a1c294fda07177143982d0c7aac111",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=10713].options[#0].result[#0]": {
-      "pl": "„Zgadza się! Ponadto bezpiecznie zatrzymują tymczasowe przeładowania, jest też praktycznie żadnej straty w wyjściu! To rzeczywiście najbardziej niezwykłe zjawisko...”\\n\\nBadacz gawędził z radością szybkim tempem, po czym wyciągnął coś z szafki za nim.\\n\\n„Niedawno wdrożyliśmy nowy mechanizm kalibrowania Ekstrakcji—wyprodukował całkiem niezwykłą formę podarunku E.G.O.”\\n\\n„Może bylibyście gotowi wypróbować go? Och, docenilibyśmy też jakiekolwiek uwagi o jego działaniu...”",
+      "pl": "„Zgadza się! Ponadto bezpiecznie zatrzymują tymczasowe przeładowania, jest też praktycznie żadnej straty w wyjściu! To rzeczywiście najbardziej niezwykłe zjawisko...”\n\nBadacz gawędził z radością szybkim tempem, po czym wyciągnął coś z szafki za nim.\n\n„Niedawno wdrożyliśmy nowy mechanizm kalibrowania Ekstrakcji—wyprodukował całkiem niezwykłą formę podarunku E.G.O.”\n\n„Może bylibyście gotowi wypróbować go? Och, docenilibyśmy też jakiekolwiek uwagi o jego działaniu...”",
       "kr_sha256": "f075d07f9b5436e80dba5b55be22505b111883fb974315994aeb863f6b4f4f3f",
       "en_sha256": "1c1357922b92539613c1f120c510d56a89bd6fe8f38bf1c45cfb3eca13c63a9e",
       "origin": "ai"
@@ -127,13 +127,13 @@
       "origin": "ai"
     },
     "dataList[id=10713].options[#1].result[#0]": {
-      "pl": "„.......”\\n\\n„Sądziłem, że będziecie je pamiętać. Znaczy, korzystaliście z niego całkiem często...”\\n\\n„Chyba potrzebujecie więcej sesji obserwacyjnych.”\\n\\nZ długim, rozczarowanym westchnieniem badacz oddalił się od nas.",
+      "pl": "„.......”\n\n„Sądziłem, że będziecie je pamiętać. Znaczy, korzystaliście z niego całkiem często...”\n\n„Chyba potrzebujecie więcej sesji obserwacyjnych.”\n\nZ długim, rozczarowanym westchnieniem badacz oddalił się od nas.",
       "kr_sha256": "f954cadae9f5080b3774152c8d1886e94a8bd8b60c684c924b416378c9b5092d",
       "en_sha256": "09d6cf7ee46734b96fffc4d9a3456d099c6f7989896a1396ca9e1b04cecb4a81",
       "origin": "ai"
     },
     "dataList[id=10714].desc": {
-      "pl": "„Zobaczmy, co to powiada... „Wstęp Zabroniony”...?”\\n\\nWłaśnie minęliśmy ścianę wykrojoną nieuporządkowanymi, rozpaczliwymi literami, gdy kolejne drzwi ukazały się nam.\\n\\nDrzwi były pokryte wgnieceniami, jakby coś masywnego wielokrotnie taranowało je brutalną siłą.\\n\\n„Nadal... sądzicie, że moglibyśmy po prostu sforsować je siłą?”\\n\\n„Nie, prąd wciąż płynie przez nie. Byłoby roztropniej otworzyć je właściwym środkiem i ustrzec się konsekwencji nieczułego obchodzenia.”\\n\\nPanel czytnika kart przylega obok zdewastowanych drzwi.\\n\\nCo robimy?",
+      "pl": "„Zobaczmy, co to powiada... „Wstęp Zabroniony”...?”\n\nWłaśnie minęliśmy ścianę wykrojoną nieuporządkowanymi, rozpaczliwymi literami, gdy kolejne drzwi ukazały się nam.\n\nDrzwi były pokryte wgnieceniami, jakby coś masywnego wielokrotnie taranowało je brutalną siłą.\n\n„Nadal... sądzicie, że moglibyśmy po prostu sforsować je siłą?”\n\n„Nie, prąd wciąż płynie przez nie. Byłoby roztropniej otworzyć je właściwym środkiem i ustrzec się konsekwencji nieczułego obchodzenia.”\n\nPanel czytnika kart przylega obok zdewastowanych drzwi.\n\nCo robimy?",
       "kr_sha256": "50077568eaa95ad33f983ed1677f41b2b988bea1fbc35a908f1803a43c60f6c0",
       "en_sha256": "4ea57d7dbff74e137e99df82b49fd679a4ab81dd34f094a6353734770cc78bc0",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=10714].options[#0].message": {
-      "pl": "Otwieramy drzwi Kartą Autoryzacji Operacji.\\n<size=75%><color=#a16a3b>Wybór odblokowany z 'Kartą Autoryzacji Operacji'</color></size>",
+      "pl": "Otwieramy drzwi Kartą Autoryzacji Operacji.\n<size=75%><color=#a16a3b>Wybór odblokowany z 'Kartą Autoryzacji Operacji'</color></size>",
       "kr_sha256": "8984c37bf78b29581be5920e115456a813b76b9209803f830221ee52832b1972",
       "en_sha256": "40d92c4d49f8cf83773f9a8d1f054273be13eba689eb48815ec7d0ed6ce508fe",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=10714].options[#0].result[#0]": {
-      "pl": "Metaliczny zgrzyt forsowania pokruszonych drzwi drapał nasze uszy, lecz ostatecznie wysiłek się opłacił.\\n\\nCo nas przywitało, to widok pokoju pokrytego warstwami krwi, obsypanego kawałkami i śladami rozpaczliwej walki.\\n\\n„... To zdaje się być karta pracownika.”\\n\\nPrzyjrzałem się małej plastikowej karcie, którą przyniósł Grzesznik.\\n\\nKrew obeschła na karcie w takich grubych warstwach, że nie mogłem odczytać ani twarzy, ani imienia na niej wyrysowanego.\\n\\n... Może najlepiej będzie przytrzymać ją sobie na razie.",
+      "pl": "Metaliczny zgrzyt forsowania pokruszonych drzwi drapał nasze uszy, lecz ostatecznie wysiłek się opłacił.\n\nCo nas przywitało, to widok pokoju pokrytego warstwami krwi, obsypanego kawałkami i śladami rozpaczliwej walki.\n\n„... To zdaje się być karta pracownika.”\n\nPrzyjrzałem się małej plastikowej karcie, którą przyniósł Grzesznik.\n\nKrew obeschła na karcie w takich grubych warstwach, że nie mogłem odczytać ani twarzy, ani imienia na niej wyrysowanego.\n\n... Może najlepiej będzie przytrzymać ją sobie na razie.",
       "kr_sha256": "07d7f323df68e06b03f029d9702945dfbf8a51c63e5102d80c81c158f47035df",
       "en_sha256": "45d3add448bccfa604d4c88ee0a8b21452289b833be1e6f4d4a05c34ba119105",
       "origin": "ai"
@@ -187,13 +187,13 @@
       "origin": "ai"
     },
     "dataList[id=10714].options[#2].result[#0]": {
-      "pl": "Są ślady kogoś—lub <i>czegoś</i>—forsującego wejście do miejsca, które wyraźnie ostrzegało „Wstęp Zabroniony”.\\n\\nSzczelina jest dalece za mała dla człowieka, by mógł się przez nią przeczołgać, lecz mały pies czy ptak zdołałby wślizgnąć się w nią z łatwością.\\n\\nA jeśli to, co weszło przez tę szczelinę, jest Anomalią...\\n\\nWtedy to, co czeka w środku, jest prawdopodobnie widokiem, którego nie życzylibyśmy sobie zobaczyć ani choć wyobrazić w głowie.\\n\\nIdąc dalej jest teraz najbezpieczniejszym wyborem.",
+      "pl": "Są ślady kogoś—lub <i>czegoś</i>—forsującego wejście do miejsca, które wyraźnie ostrzegało „Wstęp Zabroniony”.\n\nSzczelina jest dalece za mała dla człowieka, by mógł się przez nią przeczołgać, lecz mały pies czy ptak zdołałby wślizgnąć się w nią z łatwością.\n\nA jeśli to, co weszło przez tę szczelinę, jest Anomalią...\n\nWtedy to, co czeka w środku, jest prawdopodobnie widokiem, którego nie życzylibyśmy sobie zobaczyć ani choć wyobrazić w głowie.\n\nIdąc dalej jest teraz najbezpieczniejszym wyborem.",
       "kr_sha256": "ffc2164c2e10dfd18dcb56d2d0e0679e7a22904b8bdfc18235b4aa2920e9508b",
       "en_sha256": "bc682fb3576f1d9efb3d6f1c61dfd078bbab40a5cb4bb93461b125a2db0d4399",
       "origin": "ai"
     },
     "dataList[id=971100].desc": {
-      "pl": "Chyba zarządzanie bezpieczeństwem jednostki izolacyjnej rozluźniało się.\\nArdor Blossom Moth dryfuje leniwie wzdłuż korytarza, ciągnąc za sobą klaster jaskrawoczerwonych żarów i płomieni.\\n\\nWkrótce system ogłoszeń obiektu wybucha ostrzeżeniami o naruszeniu izolacji. Badacze wbiegają korytarzem, rwąc się, by zareagować.\\n\\nCzy przyłaczymy się do tłumienia i pomożemy badaczom stłumić Anomalię, czy zostawimy im to i ruszymy w drogę?",
+      "pl": "Chyba zarządzanie bezpieczeństwem jednostki izolacyjnej rozluźniało się.\nArdor Blossom Moth dryfuje leniwie wzdłuż korytarza, ciągnąc za sobą klaster jaskrawoczerwonych żarów i płomieni.\n\nWkrótce system ogłoszeń obiektu wybucha ostrzeżeniami o naruszeniu izolacji. Badacze wbiegają korytarzem, rwąc się, by zareagować.\n\nCzy przyłaczymy się do tłumienia i pomożemy badaczom stłumić Anomalię, czy zostawimy im to i ruszymy w drogę?",
       "kr_sha256": "15299f629356a18af1ad83683e8ca8c5d7b15ce3c75efa44eb2ab4461467c9e9",
       "en_sha256": "41758babefcdb4fd1025e3e6176c79d9e66b33ea6bac5b4fcc15e88a9a284a83",
       "origin": "ai"
@@ -229,13 +229,13 @@
       "origin": "ai"
     },
     "dataList[id=971100].options[#1].result[#0]": {
-      "pl": "Uzbrojeni są po zęby w sprzęty E.G.O. Stłumienie Anomalii nie powinno stanowić dla nich większego zagrożenia.\\n\\nNaglimy kroku i ruszajmy w dalszą drogę.",
+      "pl": "Uzbrojeni są po zęby w sprzęty E.G.O. Stłumienie Anomalii nie powinno stanowić dla nich większego zagrożenia.\n\nNaglimy kroku i ruszajmy w dalszą drogę.",
       "kr_sha256": "fe85009c54139346bb43eb41e6a7cb199fe352d616cfdb7799a96822feb844fa",
       "en_sha256": "5f2324a538bce4e47972af8ef1345735a04edfe3731b4e72fd622750d6e959fd",
       "origin": "ai"
     },
     "dataList[id=971101].desc": {
-      "pl": "Fluorescencyjny, bijący odcień turkusowej barwy tańczy i faluje gdzieś w dół korytarza.\\n\\nNiewytłumaczalny impuls, by iść ku światłu, pogrąża nas.\\n\\nLecz patrząc na badaczy rwących się ku niemu, jakby pociągnęła ich nieodparta przynęta, staje się jasne, że to dzieło Anomalii.\\n\\nCzy powstrzymamy badaczy i pomożemy stłumić Anomalię, czy ominiemy, co może być pułapką przed nami, i ruszymy dalej?",
+      "pl": "Fluorescencyjny, bijący odcień turkusowej barwy tańczy i faluje gdzieś w dół korytarza.\n\nNiewytłumaczalny impuls, by iść ku światłu, pogrąża nas.\n\nLecz patrząc na badaczy rwących się ku niemu, jakby pociągnęła ich nieodparta przynęta, staje się jasne, że to dzieło Anomalii.\n\nCzy powstrzymamy badaczy i pomożemy stłumić Anomalię, czy ominiemy, co może być pułapką przed nami, i ruszymy dalej?",
       "kr_sha256": "81704f88241e3a79464cfabe0e7cf301cbe39850f8fa00ef120a92a5272fe882",
       "en_sha256": "fffefe629d81887f23d36af08128908e89ecc9ca331c6570658a068bf9ad9fa9",
       "origin": "ai"
@@ -271,13 +271,13 @@
       "origin": "ai"
     },
     "dataList[id=971101].options[#1].result[#0]": {
-      "pl": "Anomalia, która wabi swą ofiarę światłem... może to oznaczać tylko Faelantern.\\n\\nPróbowanie skonfrontowania z nią bez jasnego poczucia, gdzie się czai, byłoby niebezpiecznym zakładem.\\n\\nLepiej ominąć to miejsce i zachować naszą siłę bojową nienaruszoną.\\n\\n... Naglimy kroku i ruszajmy dalej.",
+      "pl": "Anomalia, która wabi swą ofiarę światłem... może to oznaczać tylko Faelantern.\n\nPróbowanie skonfrontowania z nią bez jasnego poczucia, gdzie się czai, byłoby niebezpiecznym zakładem.\n\nLepiej ominąć to miejsce i zachować naszą siłę bojową nienaruszoną.\n\n... Naglimy kroku i ruszajmy dalej.",
       "kr_sha256": "3cdc0da273910a3f92bd138d8ba2436a79e84c23972c33b67bef0c87b70fd22e",
       "en_sha256": "5a52a190800471b0a860b340e11f0181adfa9314971812e772060b6306df8b9d",
       "origin": "ai"
     },
     "dataList[id=971102].desc": {
-      "pl": "Po szkle jednostki izolacyjnej widzimy Shock Centipede.\\n\\n„Ah, pośrodku badania jest, jak Shock Centipede staje się efektywnie „nieśmiertelny” na krótką chwilę tuż przed stłumieniem.”\\n\\n„Zobaczcie, praca naukowa naszego zespołu skupia się na odkrywaniu potencjalnych źródeł energii, pozwalających na wysoce wydajne sprzęty ładujące.”\\n\\n„Wierzę, że wszyscy jesteście świadomi nazwy podarunku E.G.O wydobywanego z tej Anomalii?”\\n\\n... Co to było znowu?",
+      "pl": "Po szkle jednostki izolacyjnej widzimy Shock Centipede.\n\n„Ah, pośrodku badania jest, jak Shock Centipede staje się efektywnie „nieśmiertelny” na krótką chwilę tuż przed stłumieniem.”\n\n„Zobaczcie, praca naukowa naszego zespołu skupia się na odkrywaniu potencjalnych źródeł energii, pozwalających na wysoce wydajne sprzęty ładujące.”\n\n„Wierzę, że wszyscy jesteście świadomi nazwy podarunku E.G.O wydobywanego z tej Anomalii?”\n\n... Co to było znowu?",
       "kr_sha256": "db909c04a44cdfed059fc2312302bb2452a0c767f7b204002ffb26c0a9f1114a",
       "en_sha256": "31ce238bf545b7095b8cbfc5260c097d46a1c294fda07177143982d0c7aac111",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=971102].options[#0].result[#0]": {
-      "pl": "„Zgadza się! Ponadto bezpiecznie zatrzymują tymczasowe przeładowania, jest też praktycznie żadnej straty w wyjściu! To rzeczywiście najbardziej niezwykłe zjawisko...”\\n\\nBadacz gawędził z radością szybkim tempem, po czym wyciągnął coś z szafki za nim.\\n\\n„Niedawno wdrożyliśmy nowy mechanizm kalibrowania Ekstrakcji—wyprodukował całkiem niezwykłą formę podarunku E.G.O.”\\n\\n„Może bylibyście gotowi wypróbować go? Och, docenilibyśmy też jakiekolwiek uwagi o jego działaniu...”",
+      "pl": "„Zgadza się! Ponadto bezpiecznie zatrzymują tymczasowe przeładowania, jest też praktycznie żadnej straty w wyjściu! To rzeczywiście najbardziej niezwykłe zjawisko...”\n\nBadacz gawędził z radością szybkim tempem, po czym wyciągnął coś z szafki za nim.\n\n„Niedawno wdrożyliśmy nowy mechanizm kalibrowania Ekstrakcji—wyprodukował całkiem niezwykłą formę podarunku E.G.O.”\n\n„Może bylibyście gotowi wypróbować go? Och, docenilibyśmy też jakiekolwiek uwagi o jego działaniu...”",
       "kr_sha256": "f075d07f9b5436e80dba5b55be22505b111883fb974315994aeb863f6b4f4f3f",
       "en_sha256": "1c1357922b92539613c1f120c510d56a89bd6fe8f38bf1c45cfb3eca13c63a9e",
       "origin": "ai"
@@ -319,13 +319,13 @@
       "origin": "ai"
     },
     "dataList[id=971102].options[#1].result[#0]": {
-      "pl": "„.......”\\n\\n„Sądziłem, że będziecie je pamiętać. Znaczy, korzystaliście z niego całkiem często...”\\n\\n„Chyba potrzebujecie więcej sesji obserwacyjnych.”\\n\\nZ długim, rozczarowanym westchnieniem badacz oddalił się od nas.",
+      "pl": "„.......”\n\n„Sądziłem, że będziecie je pamiętać. Znaczy, korzystaliście z niego całkiem często...”\n\n„Chyba potrzebujecie więcej sesji obserwacyjnych.”\n\nZ długim, rozczarowanym westchnieniem badacz oddalił się od nas.",
       "kr_sha256": "f954cadae9f5080b3774152c8d1886e94a8bd8b60c684c924b416378c9b5092d",
       "en_sha256": "09d6cf7ee46734b96fffc4d9a3456d099c6f7989896a1396ca9e1b04cecb4a81",
       "origin": "ai"
     },
     "dataList[id=971103].desc": {
-      "pl": "„Zobaczmy, co to powiada... „Wstęp Zabroniony”...?”\\n\\nWłaśnie minęliśmy ścianę wykrojoną nieuporządkowanymi, rozpaczliwymi literami, gdy kolejne drzwi ukazały się nam.\\n\\nDrzwi były pokryte wgnieceniami, jakby coś masywnego wielokrotnie taranowało je brutalną siłą.\\n\\n„Nadal... sądzicie, że moglibyśmy po prostu sforsować je siłą?”\\n\\n„Nie, prąd wciąż płynie przez nie. Byłoby roztropniej otworzyć je właściwym środkiem i ustrzec się konsekwencji nieczułego obchodzenia.”\\n\\nPanel czytnika kart przylega obok zdewastowanych drzwi.\\n\\nCo robimy?",
+      "pl": "„Zobaczmy, co to powiada... „Wstęp Zabroniony”...?”\n\nWłaśnie minęliśmy ścianę wykrojoną nieuporządkowanymi, rozpaczliwymi literami, gdy kolejne drzwi ukazały się nam.\n\nDrzwi były pokryte wgnieceniami, jakby coś masywnego wielokrotnie taranowało je brutalną siłą.\n\n„Nadal... sądzicie, że moglibyśmy po prostu sforsować je siłą?”\n\n„Nie, prąd wciąż płynie przez nie. Byłoby roztropniej otworzyć je właściwym środkiem i ustrzec się konsekwencji nieczułego obchodzenia.”\n\nPanel czytnika kart przylega obok zdewastowanych drzwi.\n\nCo robimy?",
       "kr_sha256": "50077568eaa95ad33f983ed1677f41b2b988bea1fbc35a908f1803a43c60f6c0",
       "en_sha256": "4ea57d7dbff74e137e99df82b49fd679a4ab81dd34f094a6353734770cc78bc0",
       "origin": "ai"
@@ -337,7 +337,7 @@
       "origin": "ai"
     },
     "dataList[id=971103].options[#0].message": {
-      "pl": "Otwieramy drzwi Kartą Autoryzacji Operacji.\\n<size=75%><color=#a16a3b>Wybór odblokowany z 'Kartą Autoryzacji Operacji'</color></size>",
+      "pl": "Otwieramy drzwi Kartą Autoryzacji Operacji.\n<size=75%><color=#a16a3b>Wybór odblokowany z 'Kartą Autoryzacji Operacji'</color></size>",
       "kr_sha256": "8984c37bf78b29581be5920e115456a813b76b9209803f830221ee52832b1972",
       "en_sha256": "40d92c4d49f8cf83773f9a8d1f054273be13eba689eb48815ec7d0ed6ce508fe",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=971103].options[#0].result[#0]": {
-      "pl": "Metaliczny zgrzyt forsowania pokruszonych drzwi drapał nasze uszy, lecz ostatecznie wysiłek się opłacił.\\n\\nCo nas przywitało, to widok pokoju pokrytego warstwami krwi, obsypanego kawałkami i śladami rozpaczliwej walki.\\n\\n„... To zdaje się być karta pracownika.”\\n\\nPrzyjrzałem się małej plastikowej karcie, którą przyniósł Grzesznik.\\n\\nKrew obeschła na karcie w takich grubych warstwach, że nie mogłem odczytać ani twarzy, ani imienia na niej wyrysowanego.\\n\\n... Może najlepiej będzie przytrzymać ją sobie na razie.",
+      "pl": "Metaliczny zgrzyt forsowania pokruszonych drzwi drapał nasze uszy, lecz ostatecznie wysiłek się opłacił.\n\nCo nas przywitało, to widok pokoju pokrytego warstwami krwi, obsypanego kawałkami i śladami rozpaczliwej walki.\n\n„... To zdaje się być karta pracownika.”\n\nPrzyjrzałem się małej plastikowej karcie, którą przyniósł Grzesznik.\n\nKrew obeschła na karcie w takich grubych warstwach, że nie mogłem odczytać ani twarzy, ani imienia na niej wyrysowanego.\n\n... Może najlepiej będzie przytrzymać ją sobie na razie.",
       "kr_sha256": "07d7f323df68e06b03f029d9702945dfbf8a51c63e5102d80c81c158f47035df",
       "en_sha256": "45d3add448bccfa604d4c88ee0a8b21452289b833be1e6f4d4a05c34ba119105",
       "origin": "ai"
@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=971103].options[#2].result[#0]": {
-      "pl": "Są ślady kogoś—lub <i>czegoś</i>—forsującego wejście do miejsca, które wyraźnie ostrzegało „Wstęp Zabroniony”.\\n\\nSzczelina jest dalece za mała dla człowieka, by mógł się przez nią przeczołgać, lecz mały pies czy ptak zdołałby wślizgnąć się w nią z łatwością.\\n\\nA jeśli to, co weszło przez tę szczelinę, jest Anomalią...\\n\\nWtedy to, co czeka w środku, jest prawdopodobnie widokiem, którego nie życzylibyśmy sobie zobaczyć ani choć wyobrazić w głowie.\\n\\nIdąc dalej jest teraz najbezpieczniejszym wyborem.",
+      "pl": "Są ślady kogoś—lub <i>czegoś</i>—forsującego wejście do miejsca, które wyraźnie ostrzegało „Wstęp Zabroniony”.\n\nSzczelina jest dalece za mała dla człowieka, by mógł się przez nią przeczołgać, lecz mały pies czy ptak zdołałby wślizgnąć się w nią z łatwością.\n\nA jeśli to, co weszło przez tę szczelinę, jest Anomalią...\n\nWtedy to, co czeka w środku, jest prawdopodobnie widokiem, którego nie życzylibyśmy sobie zobaczyć ani choć wyobrazić w głowie.\n\nIdąc dalej jest teraz najbezpieczniejszym wyborem.",
       "kr_sha256": "ffc2164c2e10dfd18dcb56d2d0e0679e7a22904b8bdfc18235b4aa2920e9508b",
       "en_sha256": "bc682fb3576f1d9efb3d6f1c61dfd078bbab40a5cb4bb93461b125a2db0d4399",
       "origin": "ai"

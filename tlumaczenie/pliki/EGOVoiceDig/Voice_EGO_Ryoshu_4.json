@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20401_1].dlg": {
-      "pl": "O.S.H.A.R.E.\\n(Obligate style hearkens aflame this robust earth.)",
+      "pl": "O.S.H.A.R.E.\n(Obligate style hearkens aflame this robust earth.)",
       "kr_sha256": "042d126e3fd06c6e8832788bcc42d68dc51f54b5dfb9f464a2cd446b97bf3315",
       "en_sha256": "83d967dfb4cf3fe4b0778d936900a4c28344d2534d68fd8c231213607ed3b22c",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20401_2].dlg": {
-      "pl": "O.S.H.A.R.E.\\n(Overcome the Searing Hellfire for Araya, to Reality's Extinction.)",
+      "pl": "O.S.H.A.R.E.\n(Overcome the Searing Hellfire for Araya, to Reality's Extinction.)",
       "kr_sha256": "be29c1014f86dee09849cefb6ed81f46eb4d4b8141fbbd3e2823fe929302eae8",
       "en_sha256": "d765921ccdca9b1b2dce527353f07ac38dd5f8b4ff06039f48cf7f6e13749948",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20408_1].dlg": {
-      "pl": "Uraza, pokuta... wszystko to na nic.\\nJedynie sięgałam, by uchwycić coś, cokolwiek.",
+      "pl": "Uraza, pokuta... wszystko to na nic.\nJedynie sięgałam, by uchwycić coś, cokolwiek.",
       "kr_sha256": "fa5e1f6a9f927ac3f57b3e3a8a047590fef8bb25aacca5cff8f863c9770c271e",
       "en_sha256": "a29034cd8a2e699e835a7e5c6054ffb93d319d5507b964f7a9dcbc4bb1ef4316",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20409_5].dlg": {
-      "pl": "rozeszarpnij kṣaṇę obrotu o kolejne tysiąc.\\nSanzendaisekai (三千大世界).",
+      "pl": "rozeszarpnij kṣaṇę obrotu o kolejne tysiąc.\nSanzendaisekai (三千大世界).",
       "kr_sha256": "dd6394c872b6faac548415631fb45ce42ed33c4c6b6605dbc4e0fdee266c825d",
       "en_sha256": "0ef8e50203ff6e95dc2bf42a0e83115b3e016cb4ba46cebdcb07e9f000e4a5c0",
       "origin": "ai"

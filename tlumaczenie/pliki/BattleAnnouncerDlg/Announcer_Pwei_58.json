@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_adv_58_1].dlg": {
-      "pl": "Oni krwawią wokoło... a wy z wygodną miną tniecie ich na mniejsze kawałki...\\n... Oh, to jest to, co znaczy «remont»?",
+      "pl": "Oni krwawią wokoło... a wy z wygodną miną tniecie ich na mniejsze kawałki...\n... Oh, to jest to, co znaczy «remont»?",
       "kr_sha256": "b8bafc0aa064a182a4e153675face1e6d7832f0a4c27c8e38e12b15d12da3a8c",
       "en_sha256": "860f9e93f66a65f9182fa13e38d3db39e49babba4308a427bc36a8030c1e43db",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_break_58_1].dlg": {
-      "pl": "Czemu się nie ruszacie? Mm... Nogi was bolą?\\n... Dobrze. Nie lubię czekać, ale... Poczekam na was.",
+      "pl": "Czemu się nie ruszacie? Mm... Nogi was bolą?\n... Dobrze. Nie lubię czekać, ale... Poczekam na was.",
       "kr_sha256": "0c2f2a9fab377ccd952068ab29bbc46189a479216fd018a1f913d1ff8242ac14",
       "en_sha256": "eb59429f9c3d69726498f2b3c0ed8a59099ef43c116bdf4fd32ada3f9aad504b",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_specialdebuff_58_1].dlg": {
-      "pl": "Wszyscy jesteście w złym humorze... Jesteście głodni? Hmm, nie mam czym się podzielić...\\n... Teraz i ja jestem głodna.",
+      "pl": "Wszyscy jesteście w złym humorze... Jesteście głodni? Hmm, nie mam czym się podzielić...\n... Teraz i ja jestem głodna.",
       "kr_sha256": "fe8251b6cb968c38482ca646e93f1ee32534e0a7e6024cfe13dd59c1a69feb39",
       "en_sha256": "f48c7200307ec5664c443d0e7fd3817a05f3c1a5af4ceb95991910b854651742",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_danger_58_1].dlg": {
-      "pl": "Chyba... Wszystko skończy się wkrótce. A gdy się skończy... Martwię się, że zostanę sama...\\nChcę, by wszyscy zostali ze mną po końcu.",
+      "pl": "Chyba... Wszystko skończy się wkrótce. A gdy się skończy... Martwię się, że zostanę sama...\nChcę, by wszyscy zostali ze mną po końcu.",
       "kr_sha256": "2edd671cf71408c3b0b8562e210e8e1d8bb60a2c0edcb9b63d45e561d7ead13c",
       "en_sha256": "5c2e4d2442dfeb99b94fcfd8637d0b3aa857cac5249ee503efb57410e36ca0b3",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialbuff_58_1].dlg": {
-      "pl": "Wyglądają pełni energii, jakby właśnie zjedli całą stertę czegoś. Dziwne, nie widziałam, by cokolwiek włożyli do ust...\\n... Czy istnieje inny sposób spożywania niż jedzenie?",
+      "pl": "Wyglądają pełni energii, jakby właśnie zjedli całą stertę czegoś. Dziwne, nie widziałam, by cokolwiek włożyli do ust...\n... Czy istnieje inny sposób spożywania niż jedzenie?",
       "kr_sha256": "cf20d3709dbd300b993a229ef77b969eab3bf5863e6452e70aba4399cb8dbd78",
       "en_sha256": "ec1872a10266a5d376fac515c94dfc1a4acc5597610cc25cf8dfad472ca33a49",
       "origin": "ai"

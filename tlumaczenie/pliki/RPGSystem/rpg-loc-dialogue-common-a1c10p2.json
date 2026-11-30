@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[key=D91003_B].texts[#3].text": {
-      "pl": "Bierzemy zwykłe drgania dźwiękowe, pozbawione znaczenia, i zamykamy je w formie języka — i przez to się komunikujemy.\\n",
+      "pl": "Bierzemy zwykłe drgania dźwiękowe, pozbawione znaczenia, i zamykamy je w formie języka — i przez to się komunikujemy.\n",
       "kr_sha256": "086c9be73983f7884ee9dd7236295402517de27788443509d0fdeb80001c6878",
       "en_sha256": "2d581a94e318fef968e8a00056ed8c0136a00622e4eddc7a4795b9d38658ea1d",
       "origin": "ai"
@@ -409,7 +409,7 @@
       "origin": "ai"
     },
     "dataList[key=D91005_B].texts[#13].text": {
-      "pl": "Dla mojej ukochanej młodszej,\\n- Carmen.",
+      "pl": "Dla mojej ukochanej młodszej,\n- Carmen.",
       "kr_sha256": "ed75c7869d2a6bd8c212ba4510995f208fd7b3ee1d7bcf019946120896d69371",
       "en_sha256": "3905d39d57080c7e4fccad2dc96c11eafea52be3f85b57869f14e0714f3e698f",
       "origin": "ai"

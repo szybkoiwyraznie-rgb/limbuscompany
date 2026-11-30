@@ -2329,7 +2329,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1203M].texts[#0].text": {
-      "pl": "<Wygląda, że zaraz na nas rzuci się...> ",
+      "pl": "<Wygląda, że zaraz na nas rzuci się...>",
       "kr_sha256": "eb188b579cd35d17caeb31911b8696059447f6a5d9af035985c3c01c37d8dab0",
       "en_sha256": "248b365fbead814bfa9f5a5c648c2473abc023ee5387fdcaa10073fdbcebf1ae",
       "origin": "ai"
@@ -2803,7 +2803,7 @@
       "origin": "ai"
     },
     "dataList[key=D-12052].texts[#4].text": {
-      "pl": " <To... nie tak szło rzecz ostatnim razem...>",
+      "pl": "<To... nie tak szło rzecz ostatnim razem...>",
       "kr_sha256": "cd999b949211967b6bef19bd7847c16118318d3ac243f661fd9791f12df4adf6",
       "en_sha256": "3d7edaddc7f3922e6c62dc7b4b439ab45894e417b3bdba849dc297dacf152aad",
       "origin": "ai"
@@ -3511,7 +3511,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1207].texts[#7].text": {
-      "pl": "<... Pwie naprawdę wie, jak obciążać winą, nie mając tego na myśli...> ",
+      "pl": "<... Pwie naprawdę wie, jak obciążać winą, nie mając tego na myśli...>",
       "kr_sha256": "91c60a05acec6233a740d9c1fffbda99b10d82ed01e7aca1ea46c2e7ae170310",
       "en_sha256": "f25261747782db6d41f406f8e1758d59e8711808735e52ef885e2826981506a2",
       "origin": "ai"
@@ -5113,7 +5113,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1268].texts[#0].text": {
-      "pl": "Jest coś na dnie zbiornika wodnego, powoli miażdżone wagą tego, co złożone na wierzchu niego.\\nNie mija długo, nim więcej jest wlewane ponad nim, miażdżąc to, co niegdyś na wierzchu zbiornika.",
+      "pl": "Jest coś na dnie zbiornika wodnego, powoli miażdżone wagą tego, co złożone na wierzchu niego.\nNie mija długo, nim więcej jest wlewane ponad nim, miażdżąc to, co niegdyś na wierzchu zbiornika.",
       "kr_sha256": "ed6187dc1f75fb6be5ddb77f2229064825d2eaa37cb9fe1869991eae2848c7ee",
       "en_sha256": "b993b69d1f66bc158dc1c72be8481c53a2dd225fe297540462ad95a37cb2c430",
       "origin": "ai"
@@ -6163,7 +6163,7 @@
       "origin": "ai"
     },
     "dataList[key=SO-1808].texts[#0].text": {
-      "pl": "Jest coś na dnie zbiornika wodnego, powoli miażdżone wagą tego, co złożone na wierzchu niego.\\nNie mija długo, nim więcej jest wlewane ponad nim, miażdżąc to, co niegdyś na wierzchu zbiornika.",
+      "pl": "Jest coś na dnie zbiornika wodnego, powoli miażdżone wagą tego, co złożone na wierzchu niego.\nNie mija długo, nim więcej jest wlewane ponad nim, miażdżąc to, co niegdyś na wierzchu zbiornika.",
       "kr_sha256": "ed6187dc1f75fb6be5ddb77f2229064825d2eaa37cb9fe1869991eae2848c7ee",
       "en_sha256": "b993b69d1f66bc158dc1c72be8481c53a2dd225fe297540462ad95a37cb2c430",
       "origin": "ai"

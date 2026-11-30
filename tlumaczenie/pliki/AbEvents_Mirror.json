@@ -7,13 +7,13 @@
       "origin": "ai"
     },
     "dataList[id=90100201].failureDesc[#0]": {
-      "pl": "Choć odwróciłeś wzrok, ono wciąż cię przyciąga.\\nNiczym opiłki żelaza magnesem,\\nwszystkie oczy ciągnie ku niemu.\\n\\nSpirala nie wybaczyła.\\nPogarda dla twej zwłoki, by okazać odwagę niezwracania się ku niej, wzięła górę.\\n\\nCzujesz, jak wdzierająca się spirala powoli rozpycha się w środku.",
+      "pl": "Choć odwróciłeś wzrok, ono wciąż cię przyciąga.\nNiczym opiłki żelaza magnesem,\nwszystkie oczy ciągnie ku niemu.\n\nSpirala nie wybaczyła.\nPogarda dla twej zwłoki, by okazać odwagę niezwracania się ku niej, wzięła górę.\n\nCzujesz, jak wdzierająca się spirala powoli rozpycha się w środku.",
       "kr_sha256": "8248d0d9c9eba84eafa1102f4dba11dd9804ca00288b3012bbcb46967a5db7b8",
       "en_sha256": "701bad3b924983ad9f94e665fde234d5a044c32b811ec08a40df749281b1930e",
       "origin": "ai"
     },
     "dataList[id=90100201].successDesc[#0]": {
-      "pl": "Wirowata spirala zwalnia,\\njakby okazując wybaczenie.\\n\\nCzczenie istoty nic nieznaczącej\\npocząte jest lekką pogardą wobec siebie.\\n\\nTymczasem spirala zniknęła powoli z widoku.",
+      "pl": "Wirowata spirala zwalnia,\njakby okazując wybaczenie.\n\nCzczenie istoty nic nieznaczącej\npocząte jest lekką pogardą wobec siebie.\n\nTymczasem spirala zniknęła powoli z widoku.",
       "kr_sha256": "7401fb8aba3bc80e2e9f6d69f716c71d4cbe20a2ac94489a67b574d2df0fb65d",
       "en_sha256": "e6a19e8cc920b2c53f3d614468cf2ad345d7d40779d630c0a159916fb86577c9",
       "origin": "ai"
@@ -25,13 +25,13 @@
       "origin": "ai"
     },
     "dataList[id=90100301].failureDesc[#0]": {
-      "pl": "Ostrożnie kroczymy w gęstą mgłę.\\nDookoła rozbrzmiewają przeraźliwe wycia.\\n\\nNie sposób już rozróżnić, gdzie przód, a gdzie tył.\\nJedyne, co możemy robić, to iść dalej.\\nPo chwili przerażające stało się samo robienie kroku.\\n\\nMgła gęstnieje.\\nCzujesz, że już nie zdołasz się z niej wydostać.",
+      "pl": "Ostrożnie kroczymy w gęstą mgłę.\nDookoła rozbrzmiewają przeraźliwe wycia.\n\nNie sposób już rozróżnić, gdzie przód, a gdzie tył.\nJedyne, co możemy robić, to iść dalej.\nPo chwili przerażające stało się samo robienie kroku.\n\nMgła gęstnieje.\nCzujesz, że już nie zdołasz się z niej wydostać.",
       "kr_sha256": "979b856ae77a149b1e843ef64cedec5d42947354dd35ff9263e1af3e35c11cee",
       "en_sha256": "c0fbab3f7c00cbd3f83a95565b38ad2c55178da6cd2f6f4314b2997b349063b5",
       "origin": "ai"
     },
     "dataList[id=90100301].successDesc[#0]": {
-      "pl": "Ostrożnie kroczymy w gęstą mgłę.\\nDookoła rozbrzmiewają przeraźliwe wycia.\\n\\nNie sposób już rozróżnić, gdzie przód, a gdzie tył.\\nJedyne, co możemy robić, to iść dalej.\\n\\nW pewnym momencie mgła się rozproszyła,\\na naprzeciw czekała trybuna z bezkresnego popiołu.\\n\\nWtedy pojęliśmy, że to nie była mgła.",
+      "pl": "Ostrożnie kroczymy w gęstą mgłę.\nDookoła rozbrzmiewają przeraźliwe wycia.\n\nNie sposób już rozróżnić, gdzie przód, a gdzie tył.\nJedyne, co możemy robić, to iść dalej.\n\nW pewnym momencie mgła się rozproszyła,\na naprzeciw czekała trybuna z bezkresnego popiołu.\n\nWtedy pojęliśmy, że to nie była mgła.",
       "kr_sha256": "4fbe67e3c8a675260733d17862a427f0eb093b94a0b5ee8a314b9beed82cc4f8",
       "en_sha256": "7d96afa7991d447ce4050ce420ea7f519790dc20019b28422bf5dbc73f294d93",
       "origin": "ai"
@@ -43,13 +43,13 @@
       "origin": "ai"
     },
     "dataList[id=90100302].failureDesc[#0]": {
-      "pl": "Wpatrywałeś się w tamte rzeczy podobne do oczu.\\nOdpowiedziało spojrzeniem, śpiewając bezkresną rozpacz.\\n\\nLedwo pomyślałeś, że figura zdaje się większa niż przed chwilą,\\npochłonęła nas mgła.",
+      "pl": "Wpatrywałeś się w tamte rzeczy podobne do oczu.\nOdpowiedziało spojrzeniem, śpiewając bezkresną rozpacz.\n\nLedwo pomyślałeś, że figura zdaje się większa niż przed chwilą,\npochłonęła nas mgła.",
       "kr_sha256": "5f26ad2e6d851c0f72cb4117b5efccc0c17a00d4bffb80e06973eeb7902d70c5",
       "en_sha256": "35b73109c3ab96dccdc52a306defd5d65e12ddb238d4a0d752979adbac39d328",
       "origin": "ai"
     },
     "dataList[id=90100302].successDesc[#0]": {
-      "pl": "Wpatrywałeś się w tamte rzeczy podobne do oczu.\\nTwój przenikliwy wzrok zderzył się z pieśnią\\nbezkresnej rozpaczy i zawodzących oczodołów.\\n\\nWtedy pojąłeś, że nie mgła stała ci przed twarzą.\\nTo, co brałeś za jego oczy i usta,\\nokazało się figlem cieni.\\n\\nA kiedy zrozumiałeś, że jego wycie to jedynie świst wiatru,\\nwszystko zniknęło.",
+      "pl": "Wpatrywałeś się w tamte rzeczy podobne do oczu.\nTwój przenikliwy wzrok zderzył się z pieśnią\nbezkresnej rozpaczy i zawodzących oczodołów.\n\nWtedy pojąłeś, że nie mgła stała ci przed twarzą.\nTo, co brałeś za jego oczy i usta,\nokazało się figlem cieni.\n\nA kiedy zrozumiałeś, że jego wycie to jedynie świst wiatru,\nwszystko zniknęło.",
       "kr_sha256": "526e15d8ae49484494322046940b3997164a5ca850d823c645b658495749da68",
       "en_sha256": "f555d33ad40b083c5cb30c10ace73fac4b68afc92273724b41adce14b6d1a587",
       "origin": "ai"
@@ -61,13 +61,13 @@
       "origin": "ai"
     },
     "dataList[id=90100501].failureDesc[#0]": {
-      "pl": "Z każdą rozwiązaną liną jęk staje się głośniejszy.\\n\\nW trumnie nie ma jednego.\\nKilka postaci tuli się do siebie, wszystkie płaczą.\\n\\nTrumna pęka, a one wypadają na zewnątrz.",
+      "pl": "Z każdą rozwiązaną liną jęk staje się głośniejszy.\n\nW trumnie nie ma jednego.\nKilka postaci tuli się do siebie, wszystkie płaczą.\n\nTrumna pęka, a one wypadają na zewnątrz.",
       "kr_sha256": "8e8a399b7e106edeff96bda867b002a2a37772578e8389ca7c184253baea5107",
       "en_sha256": "d14d1a5431f9c037751c7b2a68e1e3816ede14b64b8f3befc97c8d543ebe45ac",
       "origin": "ai"
     },
     "dataList[id=90100501].successDesc[#0]": {
-      "pl": "Z każdą rozwiązaną liną jęk staje się głośniejszy.\\n\\nCzujesz współczucie dla uwięzionej istoty.\\n\\nRozwiązując liny, zaczynasz szlochać\\nw rytm ich zawodzenia.\\n\\nJeden rozwiązany węzeł niesie smutek.\\nJeden rozwiązany węzeł niesie tęsknotę.\\n\\nGdy ostatni został rozwiązany,\\nokazało się, że w środku nie ma nikogo.\\n\\nZakłopotany obejrzałeś wnętrze\\ni znalazłeś pojedynczego, rubinowego żuka.",
+      "pl": "Z każdą rozwiązaną liną jęk staje się głośniejszy.\n\nCzujesz współczucie dla uwięzionej istoty.\n\nRozwiązując liny, zaczynasz szlochać\nw rytm ich zawodzenia.\n\nJeden rozwiązany węzeł niesie smutek.\nJeden rozwiązany węzeł niesie tęsknotę.\n\nGdy ostatni został rozwiązany,\nokazało się, że w środku nie ma nikogo.\n\nZakłopotany obejrzałeś wnętrze\ni znalazłeś pojedynczego, rubinowego żuka.",
       "kr_sha256": "06d0ff4c23b8ee1e91349dd3e3eb133305cfea7a19c8c2826051713045616174",
       "en_sha256": "afdcb0d6e1bd77929ce4e2103a06bc38bce425d000ac0c2aafb1abc51f1807a2",
       "origin": "ai"
@@ -79,13 +79,13 @@
       "origin": "ai"
     },
     "dataList[id=90100502].failureDesc[#0]": {
-      "pl": "Odrzuciłeś chłodne uczucie i ruszyłeś dalej.\\n\\nLecz to wrażenie trwa,\\nmimo długiej drogi.\\n\\nW pewnym momencie zatrzymałeś się i obejrzałeś\\n— tam była dłoń.\\n\\nPołączona z nienaturalnie wychudzonym, czerwonym ramieniem.\\n\\nUchwyciło ono swojej oniemiałej ofiary.\\nDo jęku trumny dołączył znajomy ton.",
+      "pl": "Odrzuciłeś chłodne uczucie i ruszyłeś dalej.\n\nLecz to wrażenie trwa,\nmimo długiej drogi.\n\nW pewnym momencie zatrzymałeś się i obejrzałeś\n— tam była dłoń.\n\nPołączona z nienaturalnie wychudzonym, czerwonym ramieniem.\n\nUchwyciło ono swojej oniemiałej ofiary.\nDo jęku trumny dołączył znajomy ton.",
       "kr_sha256": "4b1a2c5ef93e060b611919a03fd11a5f18ef214abb366a0f91e79718d3273ea7",
       "en_sha256": "528ce37db50ffd2d2d29c1cb804e517e7a1bd59efaa09d943fc1983e69a0ba3a",
       "origin": "ai"
     },
     "dataList[id=90100502].successDesc[#0]": {
-      "pl": "Czerwone ramiona wyginają się w powietrzu,\\njakby błagały, by ich nie zostawiać.\\n\\nAle po drugim spojrzeniu\\nto raczej dziękują, że pozostawiono je w spokoju.\\n\\nChoć jęk nie ustał,\\nszloch zdaje się nieco ucichnąć.",
+      "pl": "Czerwone ramiona wyginają się w powietrzu,\njakby błagały, by ich nie zostawiać.\n\nAle po drugim spojrzeniu\nto raczej dziękują, że pozostawiono je w spokoju.\n\nChoć jęk nie ustał,\nszloch zdaje się nieco ucichnąć.",
       "kr_sha256": "1f8ff54f1281a3a285103b4576e5afeb17657b4ffdb449b91cc880178a02c665",
       "en_sha256": "785f3cd86fd8ff3cc19493c8c313c6529f723aa62aefb7db60fae488ad85e86f",
       "origin": "ai"
@@ -97,13 +97,13 @@
       "origin": "ai"
     },
     "dataList[id=90100503].failureDesc[#0]": {
-      "pl": "Grzesznik {0} podnosi leżący na ziemi nóż i przecina nim własną dłoń.\\n\\nCiało pęka cienką linią, a ciemna krew skrapia się na trumnę.\\n\\nSzkarłatny płyn sączy się wzdłuż związanej liny...\\n\\nTrumna zaczyna się trząść. Coś drapie jej ściany.\\n\\nSłychać, jakby coś stąpało po ziemi; węzeł tańczy na wietrze.\\n\\nZ trumny wyłania się wyschłe ramię i chwyta Grzesznika {0}.\\n\\nJednak rozwiązany węzeł i wyschłe ramię wnet znikają jak fatamorgana.",
+      "pl": "Grzesznik {0} podnosi leżący na ziemi nóż i przecina nim własną dłoń.\n\nCiało pęka cienką linią, a ciemna krew skrapia się na trumnę.\n\nSzkarłatny płyn sączy się wzdłuż związanej liny...\n\nTrumna zaczyna się trząść. Coś drapie jej ściany.\n\nSłychać, jakby coś stąpało po ziemi; węzeł tańczy na wietrze.\n\nZ trumny wyłania się wyschłe ramię i chwyta Grzesznika {0}.\n\nJednak rozwiązany węzeł i wyschłe ramię wnet znikają jak fatamorgana.",
       "kr_sha256": "8d4ea81d1a75ba68e1228f491a078982091a2de67ed643d6400ee16f8018d416",
       "en_sha256": "4464cd4ebce7ba904c8c95b1b512576eb28644f335ae3a71b7d979823f41656a",
       "origin": "ai"
     },
     "dataList[id=90100503].successDesc[#0]": {
-      "pl": "Grzesznik {0} podnosi leżący na ziemi nóż i przecina nim własną dłoń.\\n\\nCiało pęka cienką linią, a ciemna krew skrapia się na trumnę.\\n\\nSzkarłatny płyn sączy się wzdłuż związanej liny...\\n\\nŁoskot trumny powoli cichnie, a jęk gaśnie.",
+      "pl": "Grzesznik {0} podnosi leżący na ziemi nóż i przecina nim własną dłoń.\n\nCiało pęka cienką linią, a ciemna krew skrapia się na trumnę.\n\nSzkarłatny płyn sączy się wzdłuż związanej liny...\n\nŁoskot trumny powoli cichnie, a jęk gaśnie.",
       "kr_sha256": "562d78e14439e0fe39f1cd693760e63c9d035b1a65ea0772c33fc3651999664c",
       "en_sha256": "164ad0a6fc21973dfe7f591501b812c728f895b9b3ea37ec6c7ea6ac13b049b0",
       "origin": "ai"
@@ -115,13 +115,13 @@
       "origin": "ai"
     },
     "dataList[id=90100601].failureDesc[#0]": {
-      "pl": "„Na pewno dobrze odczytałeś zapis?”\\n\\n„Ciałem takim jak twoje nie zdołasz spełnić umowy spisanej tutaj!”\\n\\nPapier oblał podłogę kawą,\\nsypiąc obelgi.\\n\\nNim zdążyliśmy cokolwiek wykręcić,\\nzostaliśmy wyrzuceni.",
+      "pl": "„Na pewno dobrze odczytałeś zapis?”\n\n„Ciałem takim jak twoje nie zdołasz spełnić umowy spisanej tutaj!”\n\nPapier oblał podłogę kawą,\nsypiąc obelgi.\n\nNim zdążyliśmy cokolwiek wykręcić,\nzostaliśmy wyrzuceni.",
       "kr_sha256": "a9b1a67c450d2d592c0c86046a6c348c89c28423db4c364d821e66a63d49ce32",
       "en_sha256": "1d847d1555954ae77fa0825943f0d774d1147df2829528fff622623e93293242",
       "origin": "ai"
     },
     "dataList[id=90100601].successDesc[#0]": {
-      "pl": "„Rozpoznałeś to?”\\n\\nPapier załomotał w niedowierzaniu.\\n\\n„Cóż, skoro nalegasz, wiedząc, co cię czeka…”\\n\\nZrobił krok w tył, maczając się w kawie.\\nWtedy żołnierz z papieru\\nnagle rzucił się na ciebie.\\n\\n„Nie powinno się lekceważyć wytrzymałości papieru.”\\n\\nNim zdążyłeś odpedzać na ten osobliwy głos,\\nżołnierz uderzył.",
+      "pl": "„Rozpoznałeś to?”\n\nPapier załomotał w niedowierzaniu.\n\n„Cóż, skoro nalegasz, wiedząc, co cię czeka…”\n\nZrobił krok w tył, maczając się w kawie.\nWtedy żołnierz z papieru\nnagle rzucił się na ciebie.\n\n„Nie powinno się lekceważyć wytrzymałości papieru.”\n\nNim zdążyłeś odpedzać na ten osobliwy głos,\nżołnierz uderzył.",
       "kr_sha256": "de435e13a0fa915a467accf82434cba74354b747f5645adfc447ae1047754a20",
       "en_sha256": "a0da9d58476568228722ed25d856d031564e8603f8c39bff36b92aa17a978641",
       "origin": "ai"
@@ -133,13 +133,13 @@
       "origin": "ai"
     },
     "dataList[id=90100602].failureDesc[#0]": {
-      "pl": "„Tak odrzucasz ludzi?”\\n\\nZirytowany papier skrupił się.\\n\\n„Istnieją podstawy przyzwoitej rozmowy.\\nNie mam ochoty gadać z kimś,\\nkto nie szanuje tych podstaw.”\\n\\nNim zdążyliśmy cokolwiek wykręcić,\\nzostaliśmy wyrzuceni.",
+      "pl": "„Tak odrzucasz ludzi?”\n\nZirytowany papier skrupił się.\n\n„Istnieją podstawy przyzwoitej rozmowy.\nNie mam ochoty gadać z kimś,\nkto nie szanuje tych podstaw.”\n\nNim zdążyliśmy cokolwiek wykręcić,\nzostaliśmy wyrzuceni.",
       "kr_sha256": "bfad47ff46e4717e0507f45765160755f02cc974a9446a6f340bfc85fefa524f",
       "en_sha256": "f0656dbc120c509739664fe5d06de23f6f22a31766646b78f5efd2c6564c85fa",
       "origin": "ai"
     },
     "dataList[id=90100602].successDesc[#0]": {
-      "pl": "„Dziękuję. Ułatwiłeś robotę.”\\n\\nPapierowi żołnierze obok\\nzaczynają walczyć między sobą.\\n\\nPo chwili ciała pokonanych żołnierzy się rwą,\\nwybuchając żurawiami z papieru.\\n\\nJeden z żurawi pełzna twoim kierunku.\\n\\n„Zaopiekuj się dobrze tym arkuszem.”\\n\\nZadowolona kartka nasącza się kawą.",
+      "pl": "„Dziękuję. Ułatwiłeś robotę.”\n\nPapierowi żołnierze obok\nzaczynają walczyć między sobą.\n\nPo chwili ciała pokonanych żołnierzy się rwą,\nwybuchając żurawiami z papieru.\n\nJeden z żurawi pełzna twoim kierunku.\n\n„Zaopiekuj się dobrze tym arkuszem.”\n\nZadowolona kartka nasącza się kawą.",
       "kr_sha256": "ce2784cf7525f763f258d31822bddd3712a207cb46ccb6c57d2c9eb6fbfde759",
       "en_sha256": "377571535f799b479fb38057a20212c8ef6a47fb03931b3283f4aa770de32ceb",
       "origin": "ai"
@@ -151,13 +151,13 @@
       "origin": "ai"
     },
     "dataList[id=90100801].failureDesc[#0]": {
-      "pl": "Gwoździe wbite w jego pierś siedziały głęboko.\\n\\nNic nie drgnęło mimo kilku szarpnięć.\\nWszystko mocno tkwi w bawełnianym wnętrzu.\\n\\nMaskotka patrzy na to z góry,\\njakby nic się nie działo.\\n\\nMoże nie zdoła czuć bólu.",
+      "pl": "Gwoździe wbite w jego pierś siedziały głęboko.\n\nNic nie drgnęło mimo kilku szarpnięć.\nWszystko mocno tkwi w bawełnianym wnętrzu.\n\nMaskotka patrzy na to z góry,\njakby nic się nie działo.\n\nMoże nie zdoła czuć bólu.",
       "kr_sha256": "4fa7064460eca53943cfe16bc1164ba34fed3dd79b907766faa58b037a75920e",
       "en_sha256": "aa0a4ec2209b21f1e7194d652c1a177a04f94c97c23f8052506ad4d087c98921",
       "origin": "ai"
     },
     "dataList[id=90100801].successDesc[#0]": {
-      "pl": "Wyciągnąłeś gwoździe z maskotki.\\n\\nZ otworów wylewa się krwawa ropa.\\n\\nGdy obfite sączenie ustało,\\nwe wnętrzu została ciemna pustka.\\n\\nTo pusta otchłań.",
+      "pl": "Wyciągnąłeś gwoździe z maskotki.\n\nZ otworów wylewa się krwawa ropa.\n\nGdy obfite sączenie ustało,\nwe wnętrzu została ciemna pustka.\n\nTo pusta otchłań.",
       "kr_sha256": "6a5b33415fcdec13d0376bf442ca6905fe49100ca9810c89a36757846ba461a8",
       "en_sha256": "919132ecfbdef1c56af631e26ef3894e5ad83a73233371acbb68f064e2c1c27e",
       "origin": "ai"
@@ -169,13 +169,13 @@
       "origin": "ai"
     },
     "dataList[id=90101001].failureDesc[#0]": {
-      "pl": "Próbowałeś podnieść pierścień z jego dłoni.\\nNadgarstek nagle zakręcił się w kółko.\\n\\nSięgasz ponownie po pierścień,\\nlecz nadgarstek znów wiruje, odmawiając ci.\\n\\nJakby dawał do zrozumienia, że nie jesteś godzien.",
+      "pl": "Próbowałeś podnieść pierścień z jego dłoni.\nNadgarstek nagle zakręcił się w kółko.\n\nSięgasz ponownie po pierścień,\nlecz nadgarstek znów wiruje, odmawiając ci.\n\nJakby dawał do zrozumienia, że nie jesteś godzien.",
       "kr_sha256": "7a79279a1f6414fa5228ba0f3b0818fb5dbfe6d06b2460c3190e881ff9e111bb",
       "en_sha256": "1c144ca089341de7ab3bc21ef603b8939ddbeadc8495320b4b2aee9d48691e34",
       "origin": "ai"
     },
     "dataList[id=90101001].successDesc[#0]": {
-      "pl": "Podniosłeś pierścień z jego dłoni.\\nPozostaje nieruchome, nie przerywając recytacji.\\n\\nTa figura się nie poruszy,\\nnieważ co się wokół dzieje.\\n\\nChoć trwa wiecznie w bezruchu,\\na ton jego mantry pozostaje niezmienny…\\n\\nPojąłeś jedno.\\n\\nJego recytacja przesiąknięta jest klątwą.",
+      "pl": "Podniosłeś pierścień z jego dłoni.\nPozostaje nieruchome, nie przerywając recytacji.\n\nTa figura się nie poruszy,\nnieważ co się wokół dzieje.\n\nChoć trwa wiecznie w bezruchu,\na ton jego mantry pozostaje niezmienny…\n\nPojąłeś jedno.\n\nJego recytacja przesiąknięta jest klątwą.",
       "kr_sha256": "4da84e8f44b7fb25af646ff9090311d42afc35787f4c47a2ef69d9fe3a668b92",
       "en_sha256": "8a6763f9da0503e3bb3cd3b0b27eb19313820ba9fc870dc48df8b46345602383",
       "origin": "ai"
@@ -187,13 +187,13 @@
       "origin": "ai"
     },
     "dataList[id=90101101].failureDesc[#0]": {
-      "pl": "Kiedy wyciągasz dłoń, by go pogłaskać,\\nwarczy głośniej.\\n\\nGdy palec dotyka jego szorstkiego futra,\\npodskakuje, skomląc gwałtownie.\\n\\nPróbujesz podejść, choć mierzy cię dzikim spojrzeniem,\\nale ucieka bez oglądania się.\\n\\nCo jeszcze powinienieś był zrobić?",
+      "pl": "Kiedy wyciągasz dłoń, by go pogłaskać,\nwarczy głośniej.\n\nGdy palec dotyka jego szorstkiego futra,\npodskakuje, skomląc gwałtownie.\n\nPróbujesz podejść, choć mierzy cię dzikim spojrzeniem,\nale ucieka bez oglądania się.\n\nCo jeszcze powinienieś był zrobić?",
       "kr_sha256": "daca3582fdfbd8a62f30097a6d4c8b241ec34ff96ae5e5d82f0572d8ac71aa9e",
       "en_sha256": "2939e41bf3c4224a49fca18cdb0277c305dd806a917072c889b66b7e57690889",
       "origin": "ai"
     },
     "dataList[id=90101101].successDesc[#0]": {
-      "pl": "Jego warczenie cichnie.\\n\\nGłaskasz go ponownie,\\na on z zadowoleniem przymyka oczy.\\n\\nGłaskasz go ponownie,\\na on, ukołysany, siada powoli na ziemi.\\n\\nGłaskasz go ponownie,\\na on kurczy się, stając się figurką.",
+      "pl": "Jego warczenie cichnie.\n\nGłaskasz go ponownie,\na on z zadowoleniem przymyka oczy.\n\nGłaskasz go ponownie,\na on, ukołysany, siada powoli na ziemi.\n\nGłaskasz go ponownie,\na on kurczy się, stając się figurką.",
       "kr_sha256": "bc392638dfe8bc0364f4a93d1ce0918f0771f89e6be49c9d365b247cd12cfcfa",
       "en_sha256": "14a1c5bf784ce6516786c4bb85e6aaa82c9f398614030ae427c4e58d260580a2",
       "origin": "ai"
@@ -205,13 +205,13 @@
       "origin": "ai"
     },
     "dataList[id=90101301].failureDesc[#0]": {
-      "pl": "Nic się nie stało.\\nLalka po prostu stoi, skrzypiąc cicho.\\n\\nTalizmany w dłoni zmieniły się w lepką krew,\\nściekając między palce.",
+      "pl": "Nic się nie stało.\nLalka po prostu stoi, skrzypiąc cicho.\n\nTalizmany w dłoni zmieniły się w lepką krew,\nściekając między palce.",
       "kr_sha256": "b439dfa806b4d7cb3f4a1dc2dfca5ac3e0e94bd43f6e171fcff29240d17ae1ce",
       "en_sha256": "aef2821738c7461cc642a7fea851a719e97e65381a2fe6e3e45831daa498b7bb",
       "origin": "ai"
     },
     "dataList[id=90101301].successDesc[#0]": {
-      "pl": "Kiedy oderwałeś jeden,\\nświeca w pokoju nagle zajaśniała.\\n\\nGdy oderwałeś kolejny,\\npłomień płonie jeszcze jaśniej.\\n\\nDrewniana lalka zaczyna\\ndelikatnie się trząść.\\n\\nCzy słusznie się to robi?\\n\\nCzy o to jej pragnienie?",
+      "pl": "Kiedy oderwałeś jeden,\nświeca w pokoju nagle zajaśniała.\n\nGdy oderwałeś kolejny,\npłomień płonie jeszcze jaśniej.\n\nDrewniana lalka zaczyna\ndelikatnie się trząść.\n\nCzy słusznie się to robi?\n\nCzy o to jej pragnienie?",
       "kr_sha256": "42325d76204912577bfe46eb1d29fdcca0bece7d36944cec9855f1e13dfc239b",
       "en_sha256": "1f0b3d57f7d3dbfd1a569ae1660f7a748aaa13d48f0b1bc9a036d2cf966c910a",
       "origin": "ai"
@@ -223,13 +223,13 @@
       "origin": "ai"
     },
     "dataList[id=90101501].failureDesc[#0]": {
-      "pl": "\"Aha, dobrze! Proszę, oto kieliszek.\"\\n\\nCzujesz, jak twardy, palący płyn szaleje w ciele.\\n\\n\"Hej... Wszystko okej?\"\\n\\nNagle nudzi, a widok powoli obraca się w prawo.\\n\\n\"Szkoda... Naprawdę znakomity trunek... ale twoje ciało najwyraźniej się nie zgadza. Przestań pić.\"\\n\\nUsiłując przytrzymać oczy i głowę, które zaczynają wirować coraz szybciej, spiesznie opuściliście to miejsce.\\n\\nDroga na zewnątrz obfitowała chyba w potknięcia i uderzenia w ściany, lecz i to zatarło się w pamięci.",
+      "pl": "\"Aha, dobrze! Proszę, oto kieliszek.\"\n\nCzujesz, jak twardy, palący płyn szaleje w ciele.\n\n\"Hej... Wszystko okej?\"\n\nNagle nudzi, a widok powoli obraca się w prawo.\n\n\"Szkoda... Naprawdę znakomity trunek... ale twoje ciało najwyraźniej się nie zgadza. Przestań pić.\"\n\nUsiłując przytrzymać oczy i głowę, które zaczynają wirować coraz szybciej, spiesznie opuściliście to miejsce.\n\nDroga na zewnątrz obfitowała chyba w potknięcia i uderzenia w ściany, lecz i to zatarło się w pamięci.",
       "kr_sha256": "05f99d755a9457728b2903cefa3e303143f6d0596e178d7c8fa2df057bc240c6",
       "en_sha256": "a006400210b73f1f5b428d3c59a845497ee70f419146b519503d567e0b487ad7",
       "origin": "ai"
     },
     "dataList[id=90101501].successDesc[#0]": {
-      "pl": "\"Aha, dobrze! Proszę, oto kieliszek.\"\\n\\nCzujesz, jak twardy, palący płyn szaleje w ciele.\\n\\n\"Mmm, podoba mi się, jak pijesz!\"\\n\\nCiało unosi się przyjemnie, a somehow czujesz się lepiej.\\n\\n\"Czujesz działanie? To jest właśnie nalewka lecznicza! No dalej, jeszcze jedna!\"\\n\\nPo kilku kolejnych kieliszkach opuściliście to miejsce wesołym krokiem.",
+      "pl": "\"Aha, dobrze! Proszę, oto kieliszek.\"\n\nCzujesz, jak twardy, palący płyn szaleje w ciele.\n\n\"Mmm, podoba mi się, jak pijesz!\"\n\nCiało unosi się przyjemnie, a somehow czujesz się lepiej.\n\n\"Czujesz działanie? To jest właśnie nalewka lecznicza! No dalej, jeszcze jedna!\"\n\nPo kilku kolejnych kieliszkach opuściliście to miejsce wesołym krokiem.",
       "kr_sha256": "3f19369b441d9c4eb2cc22c502820ed3e7bed5d1c6db7cb73218ddec3f87939d",
       "en_sha256": "9d3d83e26d95e7c1dc929494c83309958f0549f8f51f9bbce4559fb8c2776ae0",
       "origin": "ai"
@@ -241,13 +241,13 @@
       "origin": "ai"
     },
     "dataList[id=90101503].failureDesc[#0]": {
-      "pl": "\"Oho! No to proszę, oto kieliszek.\"\\n\\nGrzesznik {0} zaciąga się mocnym trunkiem.\\nNie wiadomo, czy {0} naprawdę lubi pić, czy po prostu chce sprawić przyjemność istocie.\\n\\n\"Psia krew, wygląda na to, że bimber w końcu znalazł godnego rywala!\"\\n\"Wiesz, co jest lepsze niż wypicie całej butelki na raz?\"\\n\\nZza gęstej pary leci w naszą stronę ogromna beczka alkoholu.\\nNagłość tego agresywnego rzutu kompletnie nas zaskoczyła; beczka rozbija się o ziemię.\\n\\n\"Chodzi o to, by pić prosto z be— O, nie! Wiesz, ile była warta?!\"\\n\"Ech! Zabierz przynajmniej drzazgi beczki. Mają w sobie wyborny, pierwszorzędny aromat.\"",
+      "pl": "\"Oho! No to proszę, oto kieliszek.\"\n\nGrzesznik {0} zaciąga się mocnym trunkiem.\nNie wiadomo, czy {0} naprawdę lubi pić, czy po prostu chce sprawić przyjemność istocie.\n\n\"Psia krew, wygląda na to, że bimber w końcu znalazł godnego rywala!\"\n\"Wiesz, co jest lepsze niż wypicie całej butelki na raz?\"\n\nZza gęstej pary leci w naszą stronę ogromna beczka alkoholu.\nNagłość tego agresywnego rzutu kompletnie nas zaskoczyła; beczka rozbija się o ziemię.\n\n\"Chodzi o to, by pić prosto z be— O, nie! Wiesz, ile była warta?!\"\n\"Ech! Zabierz przynajmniej drzazgi beczki. Mają w sobie wyborny, pierwszorzędny aromat.\"",
       "kr_sha256": "337b44b5f1fb4343592901a23fb83d5e817fe6b213f15a013677f6523f0f29d7",
       "en_sha256": "c9d1ac66d51d061da0ab485ede14c853f1e7a362546aaba4ff4c625a5ea981fc",
       "origin": "ai"
     },
     "dataList[id=90101503].successDesc[#0]": {
-      "pl": "\"Oho! No to proszę, oto kieliszek.\"\\n\\nGrzesznik {0} zaciąga się mocnym trunkiem.\\nNie wiadomo, czy {0} naprawdę lubi pić, czy po prostu chce sprawić przyjemność istocie.\\n\\n\"Psia krew, wygląda na to, że bimber w końcu znalazł godnego rywala!\"\\n\"Wiesz, co jest lepsze niż wypicie całej butelki na raz?\"\\n\\nZza gęstej pary leci w naszą stronę ogromna beczka alkoholu.\\nLedwo zdołaliśmy złapać beczkę. Radosny głos huczy w naszym kierunku.\\n\\n\"Picie prosto z beczki!\"",
+      "pl": "\"Oho! No to proszę, oto kieliszek.\"\n\nGrzesznik {0} zaciąga się mocnym trunkiem.\nNie wiadomo, czy {0} naprawdę lubi pić, czy po prostu chce sprawić przyjemność istocie.\n\n\"Psia krew, wygląda na to, że bimber w końcu znalazł godnego rywala!\"\n\"Wiesz, co jest lepsze niż wypicie całej butelki na raz?\"\n\nZza gęstej pary leci w naszą stronę ogromna beczka alkoholu.\nLedwo zdołaliśmy złapać beczkę. Radosny głos huczy w naszym kierunku.\n\n\"Picie prosto z beczki!\"",
       "kr_sha256": "66c9ac5d350ea0ac81586abd5dd6e4a43a3ed6ec663acdbce5196dbf6b832234",
       "en_sha256": "e997b9fe9b5695ba1fa83443cd5a980fd913a44bc8614e9ad9eb241408aceb33",
       "origin": "ai"
@@ -259,13 +259,13 @@
       "origin": "ai"
     },
     "dataList[id=90101701].failureDesc[#0]": {
-      "pl": "To tablica z nieznanymi znakami.\\n\\nWydaje ci się, że zdołasz ją pojąć.\\nWystarczy jeszcze odrobina wysiłku.\\n\\nJeszcze odrobina… Tylko odrobina…\\n\\nGdy otrząsasz się, istota zniknęła.\\nZostałeś sam z tablicą w dłoniach.",
+      "pl": "To tablica z nieznanymi znakami.\n\nWydaje ci się, że zdołasz ją pojąć.\nWystarczy jeszcze odrobina wysiłku.\n\nJeszcze odrobina… Tylko odrobina…\n\nGdy otrząsasz się, istota zniknęła.\nZostałeś sam z tablicą w dłoniach.",
       "kr_sha256": "0f08836656fe417b7916771b88629a18813d70e6ae8fdec34de2cdeea21ba733",
       "en_sha256": "7e2bed8350c6d982ee54c93af539ff4463227231b826858974473fcdb1dacadf",
       "origin": "ai"
     },
     "dataList[id=90101701].successDesc[#0]": {
-      "pl": "To tablica z nieznanymi znakami.\\n\\nChoć nie zdołasz pojąć jej w całości,\\nkilka słów rzuca się w oczy.\\n\\nSąd…\\nOdwet…\\nKara…\\n\\nWidzisz też takie zestawienia słów,\\nktórych pojęcie mogłoby mieć zgubne skutki.\\n\\nKiedy podnosisz wzrok, pisarz kiwa krótko\\ni wzlatuje w niebo.",
+      "pl": "To tablica z nieznanymi znakami.\n\nChoć nie zdołasz pojąć jej w całości,\nkilka słów rzuca się w oczy.\n\nSąd…\nOdwet…\nKara…\n\nWidzisz też takie zestawienia słów,\nktórych pojęcie mogłoby mieć zgubne skutki.\n\nKiedy podnosisz wzrok, pisarz kiwa krótko\ni wzlatuje w niebo.",
       "kr_sha256": "724aa08a6e53ddfd2936337f0ddf7cbc9dd75f9a176b6790b0ff1d3acbeabec1",
       "en_sha256": "f809a6292b15156bf2e68d0dbfd59c48e07d593191d5709d208e0397ce97e0c9",
       "origin": "ai"
@@ -277,19 +277,19 @@
       "origin": "ai"
     },
     "dataList[id=90101801].failureDesc[#0]": {
-      "pl": "Zrywasz z niego różę.\\n\\nNiedbałe oderwanie\\nrozgniotło kwiat o osobliwej fakturze.\\n\\nTablica nie wykazuje zmian.",
+      "pl": "Zrywasz z niego różę.\n\nNiedbałe oderwanie\nrozgniotło kwiat o osobliwej fakturze.\n\nTablica nie wykazuje zmian.",
       "kr_sha256": "2f89920b24570020a24f37cfdf7a9747ef39b3320a33e7e1fb64aea6a35fe1f0",
       "en_sha256": "34164e29414fa90c2b8d1d9079bc527e0158c6bdd6c02d8aa008fc7f6117b83d",
       "origin": "ai"
     },
     "dataList[id=90101801].failureDesc[#1]": {
-      "pl": "Przed twoimi oczami rozkwita obfity gąszcz róż,\\na jednak nie widzisz ani jednej, którą zdołałbyś zerwać.\\n\\nPrzeciągasz dłonią przez splątane kwiaty,\\nlecz dłoń nie czuje żadnego dotyku.\\n\\nTak wygląda odmowa bez słów?\\nPo chwili wewnętrznego rozdarcia postanawiasz iść dalej.",
+      "pl": "Przed twoimi oczami rozkwita obfity gąszcz róż,\na jednak nie widzisz ani jednej, którą zdołałbyś zerwać.\n\nPrzeciągasz dłonią przez splątane kwiaty,\nlecz dłoń nie czuje żadnego dotyku.\n\nTak wygląda odmowa bez słów?\nPo chwili wewnętrznego rozdarcia postanawiasz iść dalej.",
       "kr_sha256": "f17d194907d8bd3636472ca78f3778c7d0c5f15e926ac87741b1b96665db81d0",
       "en_sha256": "d45f38d42f115a5d3398067282c65bedf89c5ff8c5b17ba7910aba395491f43e",
       "origin": "ai"
     },
     "dataList[id=90101801].successDesc[#0]": {
-      "pl": "Zrywasz z niego różę.\\n\\nPo bliższym oglądzie zauważasz,\\nże ma fakturę przypominającą trzewia.\\n\\nPo co organ w kształcie kwiatu?",
+      "pl": "Zrywasz z niego różę.\n\nPo bliższym oglądzie zauważasz,\nże ma fakturę przypominającą trzewia.\n\nPo co organ w kształcie kwiatu?",
       "kr_sha256": "f07f248e8f9fc75d224246eace17cbf7341a56ca49643123a044c4a84aedb5da",
       "en_sha256": "3f4b9e6b96eceef89cbe6f9aff4609d5f2d54cbc1bb22b24c4f04bc40a6dfe8e",
       "origin": "ai"
@@ -301,13 +301,13 @@
       "origin": "ai"
     },
     "dataList[id=90101901].failureDesc[#0]": {
-      "pl": "Podchodzisz ze słoikiem w dłoni.\\n\\nLecz wahanie bierze górę i w końcu się odwracasz.\\n\\nNie zdołasz przemóc się,\\nby wyciągnąć dłoń i zamknąć tę nieczystość.\\n\\nA nawet masz wrażenie, że to rzecz, której trzymać nie wolno.",
+      "pl": "Podchodzisz ze słoikiem w dłoni.\n\nLecz wahanie bierze górę i w końcu się odwracasz.\n\nNie zdołasz przemóc się,\nby wyciągnąć dłoń i zamknąć tę nieczystość.\n\nA nawet masz wrażenie, że to rzecz, której trzymać nie wolno.",
       "kr_sha256": "df8d20d860da8a85a677d68bf27e2ffe48e89d903911ca13e446b067165327d1",
       "en_sha256": "c1ff8b74569d26b1dca701dfe8684fcedbe4f861285bf706e0149e04e052896b",
       "origin": "ai"
     },
     "dataList[id=90101901].successDesc[#0]": {
-      "pl": "Zamykasz odrobinę szlamu w słoiku.\\n\\nTo nie jest zwykła maź nieczystości.\\n\\nW środku pływają liczne larwy.\\n\\nTe malutkie istotki pożerają się nawzajem;\\nmoże to potomstwo małża?",
+      "pl": "Zamykasz odrobinę szlamu w słoiku.\n\nTo nie jest zwykła maź nieczystości.\n\nW środku pływają liczne larwy.\n\nTe malutkie istotki pożerają się nawzajem;\nmoże to potomstwo małża?",
       "kr_sha256": "2bd6d97720e75edd567846f5ec1b4bdde7da4bde25cd6ef64cdc4443d2b17984",
       "en_sha256": "75f4c578491c101691a732ffe574be8197d7c9941b7a9bac5965a32ff5e7d6ed",
       "origin": "ai"
@@ -319,19 +319,19 @@
       "origin": "ai"
     },
     "dataList[id=90102001].failureDesc[#0]": {
-      "pl": "Kroczysz ku gigantycznemu kwiatowi.\\n\\nMałe kwiaty wokół krzątają się i miętuszą.\\n\\nZdają się wpatrywać ze wszystkich stron.\\nCzujesz, że możesz się zgubić.\\n\\nGdy podnosisz wzrok,\\ngigantyczny kwiat wciąż do ciebie mruga.",
+      "pl": "Kroczysz ku gigantycznemu kwiatowi.\n\nMałe kwiaty wokół krzątają się i miętuszą.\n\nZdają się wpatrywać ze wszystkich stron.\nCzujesz, że możesz się zgubić.\n\nGdy podnosisz wzrok,\ngigantyczny kwiat wciąż do ciebie mruga.",
       "kr_sha256": "ccf59f81787b8263a7cf0462d3a6977d275afe42e77981f59554a6bd07b1be1a",
       "en_sha256": "ebdf63e5514d7cc1366c0d68559a7d76d957c81b644f0186337b03fad50f6dc0",
       "origin": "ai"
     },
     "dataList[id=90102001].failureDesc[#1]": {
-      "pl": "Nie zdołałeś podejść do kwiatu, cokolwiek byś nie próbował.\\n\\nJedyne, co pozostawało, to spoglądać na niego z daleka.\\n\\nNagły zawrót tęsknoty skłonił cię do pomachania.\\n\\nW mgnieniu oka wszystkie kwiaty spłynęły czerwienią,\\njednocześnie odwracając się ku tobie.\\n\\nPo chwili wpatrywania się w nas\\nich czerwone płatki runęły na nas.\\n\\nJakby kara za wyciągniętą do połowy serca dłoń.",
+      "pl": "Nie zdołałeś podejść do kwiatu, cokolwiek byś nie próbował.\n\nJedyne, co pozostawało, to spoglądać na niego z daleka.\n\nNagły zawrót tęsknoty skłonił cię do pomachania.\n\nW mgnieniu oka wszystkie kwiaty spłynęły czerwienią,\njednocześnie odwracając się ku tobie.\n\nPo chwili wpatrywania się w nas\nich czerwone płatki runęły na nas.\n\nJakby kara za wyciągniętą do połowy serca dłoń.",
       "kr_sha256": "838085c13305559faebb8c0b51c5cb938869db2e58364c3abefe70b0fea25faa",
       "en_sha256": "cb089a8055d0425a9a5d7696ae4a2a55233cfb66e87cd59415350c5c2a1dc6c0",
       "origin": "ai"
     },
     "dataList[id=90102001].successDesc[#0]": {
-      "pl": "Gdy kroczysz ku gigantycznemu kwiatowi,\\nmałe kwiaty rozchylają się, torując drogę.\\n\\nZamykają płatki, gdy przechodzisz,\\njakby kłaniały się z szacunkiem.\\n\\nKiedy dotarłeś na koniec,\\ngigantyczny kwiat skłonił się nisko, by ofiarować podarunek.",
+      "pl": "Gdy kroczysz ku gigantycznemu kwiatowi,\nmałe kwiaty rozchylają się, torując drogę.\n\nZamykają płatki, gdy przechodzisz,\njakby kłaniały się z szacunkiem.\n\nKiedy dotarłeś na koniec,\ngigantyczny kwiat skłonił się nisko, by ofiarować podarunek.",
       "kr_sha256": "d2e874ef1965847ccd4490ce0f25d3198b70dfe4b3e3b2d6032c6318b32b29ff",
       "en_sha256": "6cf72a8eed74c804936aaee1e2b576e8c4f4c76f1ce1125fb93b35e8c6143514",
       "origin": "ai"
@@ -343,13 +343,13 @@
       "origin": "ai"
     },
     "dataList[id=90102101].failureDesc[#0]": {
-      "pl": "Gdy jeszcze się rozmyślałeś,\\nono powoli zaczęło się zbliżać.\\n\\nKiedy w panice wskazałeś losowy kierunek,\\nono zawróciło, by iść za wskazaniem.\\n\\nChwilę później\\nusłyszałeś gniecenie blach i coś, co rwa się jeszcze.",
+      "pl": "Gdy jeszcze się rozmyślałeś,\nono powoli zaczęło się zbliżać.\n\nKiedy w panice wskazałeś losowy kierunek,\nono zawróciło, by iść za wskazaniem.\n\nChwilę później\nusłyszałeś gniecenie blach i coś, co rwa się jeszcze.",
       "kr_sha256": "c8f0719bb109bb69ba47b9f8bcf85b3e2b209a505b79804f71a317e5ced285de",
       "en_sha256": "8ae550d8b42136b101ba570d342c11c9429f67459cdd0b768cbdb83ffc4283d1",
       "origin": "ai"
     },
     "dataList[id=90102101].successDesc[#0]": {
-      "pl": "Gdy tylko wskazano mu drogę,\\nrusza w tamtym kierunku.\\n\\nZauważasz, że coś upuściło, ruszając pędem.\\n\\nNiebieska zapalniczka z logo Skrzydła.\\n\\nSłyszałeś opowieści o tym Skrzydle\\nzaopatrującym pracowników w takie przybory.\\n\\nWygląda na to, że to był pracownik firmy transportowej, nie pasażer.",
+      "pl": "Gdy tylko wskazano mu drogę,\nrusza w tamtym kierunku.\n\nZauważasz, że coś upuściło, ruszając pędem.\n\nNiebieska zapalniczka z logo Skrzydła.\n\nSłyszałeś opowieści o tym Skrzydle\nzaopatrującym pracowników w takie przybory.\n\nWygląda na to, że to był pracownik firmy transportowej, nie pasażer.",
       "kr_sha256": "71f2b5eecb4657299205bf646c6cf68785ede38751e480a12d98f2853ca0d0d6",
       "en_sha256": "e191e955a2e3b6377949008cfeb5d67cbbde2a40890b5721a37048159815bd52",
       "origin": "ai"
@@ -361,13 +361,13 @@
       "origin": "ai"
     },
     "dataList[id=90102102].failureDesc[#0]": {
-      "pl": "Grzesznik {0} robi kilka kroków, a pasażer naśladuje go.\\n\\nPo chwili {0} przez przypadek zawraca nas tam, skąd wyszliśmy.\\n\\nPasażer stoi chwilę zmieszany, niezgrabnie machając ramionami, po czym rusza przodem, przywołując nas, by szli za nim.\\n\\nZaprowadził nas do wyjścia.",
+      "pl": "Grzesznik {0} robi kilka kroków, a pasażer naśladuje go.\n\nPo chwili {0} przez przypadek zawraca nas tam, skąd wyszliśmy.\n\nPasażer stoi chwilę zmieszany, niezgrabnie machając ramionami, po czym rusza przodem, przywołując nas, by szli za nim.\n\nZaprowadził nas do wyjścia.",
       "kr_sha256": "3a6bb82fd8ee69b9eeea057c20c0df2cb44489588926d71cfebf3e48edf8bc99",
       "en_sha256": "1ead5df1deedf38895aad87bee3905b765f0d14bc2c9c248519ceef5534a89ed",
       "origin": "ai"
     },
     "dataList[id=90102102].successDesc[#0]": {
-      "pl": "Grzesznik {0} robi kilka kroków, a pasażer naśladuje go.\\n\\nGdy zbliżamy się do czegoś, co wygląda na wyjście, pasażer kłania się, jakby dziękował.\\n\\nCoś upadło; zostawił po sobie latarkę wyglądającą na patrolową.\\n\\nWygląda na to, że wcale się nie zgubił. Może to był pracownik firmy transportowej patrolujący okolicę.\\n\\nMoże to nie my go poprowadziliśmy — może on szedł za nami tylko po to, by upewnić się, że znajdziemy właściwe wyjście.",
+      "pl": "Grzesznik {0} robi kilka kroków, a pasażer naśladuje go.\n\nGdy zbliżamy się do czegoś, co wygląda na wyjście, pasażer kłania się, jakby dziękował.\n\nCoś upadło; zostawił po sobie latarkę wyglądającą na patrolową.\n\nWygląda na to, że wcale się nie zgubił. Może to był pracownik firmy transportowej patrolujący okolicę.\n\nMoże to nie my go poprowadziliśmy — może on szedł za nami tylko po to, by upewnić się, że znajdziemy właściwe wyjście.",
       "kr_sha256": "2cd3e97a747b364eea9a1c121be76142ab836ea52a6d597ca7058d35743d6aff",
       "en_sha256": "5e08d3f2e13ac0bec7ebfdac8f879149a9e21514d1a39841334c866406999cf4",
       "origin": "ai"
@@ -379,13 +379,13 @@
       "origin": "ai"
     },
     "dataList[id=90102201].failureDesc[#0]": {
-      "pl": "Błyskawicznie usunąłeś się z jego drogi.\\n\\nLecz nie było to łatwe —\\numknąć jego obsesyjnym ramionom.\\n\\nKilka z nich zdołało nas złapać i podrapać.\\n\\nChoć zdołaliśmy uciec, straciliśmy sporo.",
+      "pl": "Błyskawicznie usunąłeś się z jego drogi.\n\nLecz nie było to łatwe —\numknąć jego obsesyjnym ramionom.\n\nKilka z nich zdołało nas złapać i podrapać.\n\nChoć zdołaliśmy uciec, straciliśmy sporo.",
       "kr_sha256": "d599149ffdac048da8eed0ef1c7901161067b63762590f35989a8a57c14ba226",
       "en_sha256": "92f4a3fd7fcb66e1a7eceac41a79753b8fe3b7b213a38c993019dea8f7fd5d3f",
       "origin": "ai"
     },
     "dataList[id=90102201].successDesc[#0]": {
-      "pl": "Błyskawicznie usunąłeś się z jego drogi.\\n\\nWśród naporu obsesyjnie wdzierających się rąk jest jedna szczególnie mała.\\n\\nSięgasz i pociągasz ją. Figura zamiera.\\n\\nW twych dłoniach nieprzewidziana, symetryczna figurka.",
+      "pl": "Błyskawicznie usunąłeś się z jego drogi.\n\nWśród naporu obsesyjnie wdzierających się rąk jest jedna szczególnie mała.\n\nSięgasz i pociągasz ją. Figura zamiera.\n\nW twych dłoniach nieprzewidziana, symetryczna figurka.",
       "kr_sha256": "5d1c17c5294ca3bb9e357e40635d77521b0bf2f22bcee29d6af6739efe70b105",
       "en_sha256": "d09a1ed6d4792a100eff8773a9b26e8bdd7f1d3fa7208009b2377df372391821",
       "origin": "ai"
@@ -397,13 +397,13 @@
       "origin": "ai"
     },
     "dataList[id=90103001].failureDesc[#0]": {
-      "pl": "Podniesiono śmiejącą się czaszkę.\\n\\nDziwnym trafem mina czaszki nagle zmieniła się w kamienną, ledwie ją uniesiono.\\n\\nCiekaw, co jest nie tak, Grzesznik przybliżył głowę do czaszki, i...\\n\\n\"?!\"\\n\\nCzaszka rozwarła paszczą i ukąsiła Grzesznika {0}, po czym zniknęła.",
+      "pl": "Podniesiono śmiejącą się czaszkę.\n\nDziwnym trafem mina czaszki nagle zmieniła się w kamienną, ledwie ją uniesiono.\n\nCiekaw, co jest nie tak, Grzesznik przybliżył głowę do czaszki, i...\n\n\"?!\"\n\nCzaszka rozwarła paszczą i ukąsiła Grzesznika {0}, po czym zniknęła.",
       "kr_sha256": "ac04157e3dd171b9380ba5079648c076a3b1db811d0c63f61173d20a673e4349",
       "en_sha256": "94f95188778068676716f26313b08fd62c3867d126b928f16d45913fbbf76584",
       "origin": "ai"
     },
     "dataList[id=90103001].successDesc[#0]": {
-      "pl": "Podniesiono śmiejącą się czaszkę.\\n\\nUradowana z niewiadomych przyczyn, wciąż szczęka zębami i wygłupia na dłoniach.\\n\\nNagle czujesz, jak ciało robi się lżejsze.\\n\\nRozglądając się, zauważasz, że wszyscy zdają się przeżywać to samo.\\n\\nGdy znów spojrzałeś na dłonie, czaszka zniknęła, nim zdążyłeś to zauważyć.",
+      "pl": "Podniesiono śmiejącą się czaszkę.\n\nUradowana z niewiadomych przyczyn, wciąż szczęka zębami i wygłupia na dłoniach.\n\nNagle czujesz, jak ciało robi się lżejsze.\n\nRozglądając się, zauważasz, że wszyscy zdają się przeżywać to samo.\n\nGdy znów spojrzałeś na dłonie, czaszka zniknęła, nim zdążyłeś to zauważyć.",
       "kr_sha256": "043c285eb89c2a2fc318b117c5363dc2e9bd81f1632196af821b6aae218ab063",
       "en_sha256": "da6ab2d1f6b3a6aa98bd67f766ca73b6b0e73e09a52a1d5132a9445eb198b7e6",
       "origin": "ai"
@@ -415,13 +415,13 @@
       "origin": "ai"
     },
     "dataList[id=90103002].failureDesc[#0]": {
-      "pl": "Podniesiono gniewną czaszkę.\\n\\nDziwnym trafem mina czaszki nagle zmieniła się w kamienną, ledwie ją uniesiono.\\n\\nCiekaw, co jest nie tak, Grzesznik przybliżył głowę do czaszki, i...\\n\\n\"?!\"\\n\\nCzaszka rozwarła paszczą i ukąsiła Grzesznika {0}, po czym zniknęła.",
+      "pl": "Podniesiono gniewną czaszkę.\n\nDziwnym trafem mina czaszki nagle zmieniła się w kamienną, ledwie ją uniesiono.\n\nCiekaw, co jest nie tak, Grzesznik przybliżył głowę do czaszki, i...\n\n\"?!\"\n\nCzaszka rozwarła paszczą i ukąsiła Grzesznika {0}, po czym zniknęła.",
       "kr_sha256": "809b72fad8ff9502ccc8fe9928934d811d1ea8cbc4104d223296e7b9ece256b8",
       "en_sha256": "a99f29e1508e8d38f90fca98b5e1639a6e0b89102fecee8d4c67d5fa25bbcf64",
       "origin": "ai"
     },
     "dataList[id=90103002].successDesc[#0]": {
-      "pl": "Podniesiono gniewną czaszkę.\\n\\nZirytowana z niewiadomych przyczyn, szczęka zębami, jakby próbowała kąsać coś w powietrzu.\\n\\nNagle dłonie robią się lżejsze.\\n\\n\"To może...\"\\n\\nCzaszka rozpłynęła się w powietrzu, a na dłoniach pozostała świecąca rzecz.",
+      "pl": "Podniesiono gniewną czaszkę.\n\nZirytowana z niewiadomych przyczyn, szczęka zębami, jakby próbowała kąsać coś w powietrzu.\n\nNagle dłonie robią się lżejsze.\n\n\"To może...\"\n\nCzaszka rozpłynęła się w powietrzu, a na dłoniach pozostała świecąca rzecz.",
       "kr_sha256": "395b5e124da48166a83e9960398ca3bdd687d69f308399f95db7a252d309cc58",
       "en_sha256": "77660c0b3532da19d069396316a4565cea3710bfcc6fc4cab0a2f7d34290f48b",
       "origin": "ai"
@@ -433,13 +433,13 @@
       "origin": "ai"
     },
     "dataList[id=90103003].failureDesc[#0]": {
-      "pl": "Podniesiono czaszkę o niepojętej minie.\\n\\nDziwnym trafem mina czaszki nagle zmieniła się w kamienną, ledwie ją uniesiono.\\n\\nCiekaw, co jest nie tak, Grzesznik przybliżył głowę do czaszki, i...\\n\\n\"?!\"\\n\\nCzaszka rozwarła paszczą i ukąsiła Grzesznika {0}, po czym zniknęła.",
+      "pl": "Podniesiono czaszkę o niepojętej minie.\n\nDziwnym trafem mina czaszki nagle zmieniła się w kamienną, ledwie ją uniesiono.\n\nCiekaw, co jest nie tak, Grzesznik przybliżył głowę do czaszki, i...\n\n\"?!\"\n\nCzaszka rozwarła paszczą i ukąsiła Grzesznika {0}, po czym zniknęła.",
       "kr_sha256": "b38855ca4d2006d0b4b29c4823a2832414a2e9c7313de39206b97954ade75418",
       "en_sha256": "5a82cbb0184c8ec40e1cf1d390d23d6fa13ea6f73e1e82337255b90e306d7d3e",
       "origin": "ai"
     },
     "dataList[id=90103003].successDesc[#0]": {
-      "pl": "Podniesiono czaszkę o niepojętej minie.\\n\\nJakby opętana, tarzała się i szczękała zębami bez ładu i składu.\\n\\nGdy zacząłeś już nie wiedzieć, co z nią począć, dłonie zrobiły się lżejsze, więc spojrzałeś w dół...\\n\\nI zobaczyłeś, że zamieniła się w drobną trybinkę.",
+      "pl": "Podniesiono czaszkę o niepojętej minie.\n\nJakby opętana, tarzała się i szczękała zębami bez ładu i składu.\n\nGdy zacząłeś już nie wiedzieć, co z nią począć, dłonie zrobiły się lżejsze, więc spojrzałeś w dół...\n\nI zobaczyłeś, że zamieniła się w drobną trybinkę.",
       "kr_sha256": "0b2d0c42cf3fc056b6f28ddf46fb990ad631ffb25412e82883511488fdba7339",
       "en_sha256": "1e1fea6f90b87759705c9b4512a10b8ca8346c9efd5547073abdf9f7cd8c53bd",
       "origin": "ai"
@@ -451,13 +451,13 @@
       "origin": "ai"
     },
     "dataList[id=90103101].failureDesc[#0]": {
-      "pl": "Podnosi leżący obok przedmiot,\\nby przenieść go z prawej na lewą.\\n\\nW trakcie przenoszenia\\nnagle zamiera.\\n\\nLampy próżniowe w jego korpusie błyskają.\\n\\nPo migotaniu przypadkowych cyfr i liter\\nwszystko gaśnie.\\n\\nBez zasilania przedmiot wymyka się z jego rąk i spada.\\n…Kilku z nas stało w strefie uderzenia.",
+      "pl": "Podnosi leżący obok przedmiot,\nby przenieść go z prawej na lewą.\n\nW trakcie przenoszenia\nnagle zamiera.\n\nLampy próżniowe w jego korpusie błyskają.\n\nPo migotaniu przypadkowych cyfr i liter\nwszystko gaśnie.\n\nBez zasilania przedmiot wymyka się z jego rąk i spada.\n…Kilku z nas stało w strefie uderzenia.",
       "kr_sha256": "a779cad734a1cccb9e6d649010f27322353800c01fba7620765ecc52607a5e9a",
       "en_sha256": "1cfc239ad7c049bbe1ce4cc987c4bee2308c2ae1859510e9566af6c4cd13bce8",
       "origin": "ai"
     },
     "dataList[id=90103101].successDesc[#0]": {
-      "pl": "Podnosi leżący obok przedmiot,\\nby przenieść go z lewej na prawą.\\n\\nLiczba na jego korpusie rośnie o 1.\\n\\nGdy zaczynałeś się zastanawiać, czy to wszystko,\\nmaszyna wymienia jedną z lamp próżniowych na nową.\\n\\nPodaje ci starą,\\na ty naturalnie ją przyjmujesz.",
+      "pl": "Podnosi leżący obok przedmiot,\nby przenieść go z lewej na prawą.\n\nLiczba na jego korpusie rośnie o 1.\n\nGdy zaczynałeś się zastanawiać, czy to wszystko,\nmaszyna wymienia jedną z lamp próżniowych na nową.\n\nPodaje ci starą,\na ty naturalnie ją przyjmujesz.",
       "kr_sha256": "e3c9c4c12baa25f2af414f55622adc94166baffc929f19a46a91afaabde55ed3",
       "en_sha256": "0f91a21aa65b84898ee0d861e6240b3afcf5fef1fbef5d7d3b383cb6654226f4",
       "origin": "ai"
@@ -469,13 +469,13 @@
       "origin": "ai"
     },
     "dataList[id=90103301].failureDesc[#0]": {
-      "pl": "„Podawaj stonodze bodźce i ból,\\nby zwiększyć intensywność wyładowań.”\\n\\nTak brzmi napis nad przyciskami.\\n\\nGdy nacisnąłeś przycisk w kształcie kropli, zbiornik napełnił się wodą.\\n\\nStonoga wykręca ciało, jakby tańczyła jakiś taniec.\\n\\nUjrzałeś, jak ogon stonogi drapie powierzchnię zbiornika.\\nSzkło pękło i rozpadło się w drobny pył.\\n\\nElektryczna woda oblała nas wszystkich.",
+      "pl": "„Podawaj stonodze bodźce i ból,\nby zwiększyć intensywność wyładowań.”\n\nTak brzmi napis nad przyciskami.\n\nGdy nacisnąłeś przycisk w kształcie kropli, zbiornik napełnił się wodą.\n\nStonoga wykręca ciało, jakby tańczyła jakiś taniec.\n\nUjrzałeś, jak ogon stonogi drapie powierzchnię zbiornika.\nSzkło pękło i rozpadło się w drobny pył.\n\nElektryczna woda oblała nas wszystkich.",
       "kr_sha256": "68eb6de6665bb31598e235a235e42b4c3e4069cba19fde62257635318acd7b2d",
       "en_sha256": "50df299960109b610993da8a7bc7c067359001877ea4170f285261cf1b9158e7",
       "origin": "ai"
     },
     "dataList[id=90103301].successDesc[#0]": {
-      "pl": "„Podawaj stonodze bodźce i ból,\\nby zwiększyć intensywność wyładowań.”\\n\\nTak brzmi napis nad przyciskami.\\n\\nGdy nacisnąłeś przycisk w kształcie kropli, zbiornik napełnił się wodą.\\n\\nStonoga wykręca ciało, jakby tańczyła jakiś taniec.\\n\\nNie wyglądało to na taniec z radości.",
+      "pl": "„Podawaj stonodze bodźce i ból,\nby zwiększyć intensywność wyładowań.”\n\nTak brzmi napis nad przyciskami.\n\nGdy nacisnąłeś przycisk w kształcie kropli, zbiornik napełnił się wodą.\n\nStonoga wykręca ciało, jakby tańczyła jakiś taniec.\n\nNie wyglądało to na taniec z radości.",
       "kr_sha256": "98e78966fb302d42364e123033153ba5fd64234e9627380f55b29e70a572615d",
       "en_sha256": "1771003359a7d14f761e9f037b3ceb4009f46c4e30d7f98ccfe1fabea127f26e",
       "origin": "ai"
@@ -487,13 +487,13 @@
       "origin": "ai"
     },
     "dataList[id=90103701].failureDesc[#0]": {
-      "pl": "\"Jak mam pocieszyć kroplę...\"\\n\\nChoć rozkaz brzmi osobliwie, Grzesznik dokłada wszelkich starań, by podnieść ją na duchu.\\n\\nA jednak... nie pomogło to kropli zrzucić ponurego nastroju.\\n\\n\"Dziękuję mimo wszystko, to za twój trud.\"\\n\\nTakie słowa zdają się dobiegać.\\n\\nKropla wręczyła nam połowę siebie i zniknęła w mgnieniu oka.\\n\\nSkoro Grzesznicy mówią, że czują się odczęstowani lekkością, jej połowa musiała być podarkiem.",
+      "pl": "\"Jak mam pocieszyć kroplę...\"\n\nChoć rozkaz brzmi osobliwie, Grzesznik dokłada wszelkich starań, by podnieść ją na duchu.\n\nA jednak... nie pomogło to kropli zrzucić ponurego nastroju.\n\n\"Dziękuję mimo wszystko, to za twój trud.\"\n\nTakie słowa zdają się dobiegać.\n\nKropla wręczyła nam połowę siebie i zniknęła w mgnieniu oka.\n\nSkoro Grzesznicy mówią, że czują się odczęstowani lekkością, jej połowa musiała być podarkiem.",
       "kr_sha256": "06974081543cb23c812dfbd983ac57fdf146b5e2821c472c2ce7fe37e483042b",
       "en_sha256": "ac89f1a1392097091816f19f53dd991d8b4301c4cd922912c64448f817987f33",
       "origin": "ai"
     },
     "dataList[id=90103701].successDesc[#0]": {
-      "pl": "\"Jak mam pocieszyć kroplę...\"\\n\\nChoć rozkaz brzmi osobliwie, Grzesznik dokłada wszelkich starań, by podnieść ją na duchu.\\n\\nDzięki temu kropla zdaje się otrząsnąć.\\n\\n\"Dzięki tobie mogłam stać się wolna.\"\\n\\nTakie słowa zdają się dobiegać.\\n\\nPo chwili kropla znika z pola widzenia, a na jej miejscu zostaje rzecz przypominająca wielkie szklane naczynie.",
+      "pl": "\"Jak mam pocieszyć kroplę...\"\n\nChoć rozkaz brzmi osobliwie, Grzesznik dokłada wszelkich starań, by podnieść ją na duchu.\n\nDzięki temu kropla zdaje się otrząsnąć.\n\n\"Dzięki tobie mogłam stać się wolna.\"\n\nTakie słowa zdają się dobiegać.\n\nPo chwili kropla znika z pola widzenia, a na jej miejscu zostaje rzecz przypominająca wielkie szklane naczynie.",
       "kr_sha256": "0d0d5ebe825e271fc8262719ffe77a44ca0ad0af96c78ff1f3dd699bb0c094d4",
       "en_sha256": "83939654b1eb264c7a3c5907e7d2fed88e9495a2974952934779464b5b11a531",
       "origin": "ai"
@@ -505,13 +505,13 @@
       "origin": "ai"
     },
     "dataList[id=90103702].failureDesc[#0]": {
-      "pl": "Słusznie jest zwrócić rzecz na jej miejsce.\\n\\nKropla zostaje podniesiona i wepchnięta do gigantycznego szklanego naczynia.\\n\\nA my patrzyliśmy.\\n\\nPatrzyliśmy, jak twarz kropli wypełniają groza, pogarda, gniew i wstręt, gdy zsuwa się w dół naczynia.\\n\\n\"...Ahh!\"\\n\\nPóki rozproszeni byliśmy jej miną, kropla odbiła się i wymknęła z pola widzenia.\\n\\n...Może nie powinieniśmy byli tego robić.",
+      "pl": "Słusznie jest zwrócić rzecz na jej miejsce.\n\nKropla zostaje podniesiona i wepchnięta do gigantycznego szklanego naczynia.\n\nA my patrzyliśmy.\n\nPatrzyliśmy, jak twarz kropli wypełniają groza, pogarda, gniew i wstręt, gdy zsuwa się w dół naczynia.\n\n\"...Ahh!\"\n\nPóki rozproszeni byliśmy jej miną, kropla odbiła się i wymknęła z pola widzenia.\n\n...Może nie powinieniśmy byli tego robić.",
       "kr_sha256": "d834b2ac2365d34f076fc1b7f2545d01b8becb02eecdb3fd7a576cbdca4c9109",
       "en_sha256": "a6f869c470603baac3bdc981e5cb06c85d18384ed5641919a9bf191d2aac4e16",
       "origin": "ai"
     },
     "dataList[id=90103702].successDesc[#0]": {
-      "pl": "Słusznie jest zwrócić rzecz na jej miejsce.\\n\\nKropla zostaje podniesiona i wepchnięta do gigantycznego szklanego naczynia.\\n\\nA my patrzyliśmy.\\n\\nPatrzyliśmy, jak twarz kropli wypełniają groza, pogarda, gniew i wstręt, gdy zsuwa się w dół naczynia.\\n\\n\"Nie powinienieś był tego robić.\"\\n\\n\"W twoich oczach mogliśmy wyglądać jak jedno. Lecz dla mnie to miejsce jest piekłem.\"\\n\\nTakie słowa zdawały się do nas docierać.\\n\\nRazem ze szklanym naczyniem słyszeliśmy, jak coś w naszych sercach pęka.",
+      "pl": "Słusznie jest zwrócić rzecz na jej miejsce.\n\nKropla zostaje podniesiona i wepchnięta do gigantycznego szklanego naczynia.\n\nA my patrzyliśmy.\n\nPatrzyliśmy, jak twarz kropli wypełniają groza, pogarda, gniew i wstręt, gdy zsuwa się w dół naczynia.\n\n\"Nie powinienieś był tego robić.\"\n\n\"W twoich oczach mogliśmy wyglądać jak jedno. Lecz dla mnie to miejsce jest piekłem.\"\n\nTakie słowa zdawały się do nas docierać.\n\nRazem ze szklanym naczyniem słyszeliśmy, jak coś w naszych sercach pęka.",
       "kr_sha256": "6524787f986957f5698f9a23c730054423718d90b08250935153e6005252e9c4",
       "en_sha256": "1483c30c84806edb0f9f0041afb923a7c7b6f38e08a935814ca33c7a0168a53d",
       "origin": "ai"
@@ -523,25 +523,25 @@
       "origin": "ai"
     },
     "dataList[id=90104001].failureDesc[#0]": {
-      "pl": "Rzekliśmy istocie, że rzeczy w jej dłoniach to zwyczajne niebieskie kule.\\n\\n\"Brzmi dość pewnie. A wiesz w ogóle, czym jest gwiazda?\"\\n\\n\"Punkty światła unoszące się w ciemności. Tak nazywamy gwiazdy.\"\\n\\nDelikatnie wykręca kulami w swoich dłoniach.\\n\\n\"Gwiazdy mieszczą się w umyśle. Więc te niebieskie kule są gwiazdami.\"\\n\\nGdy ten prostoduszny sposób mówienia zaczynał zadzierać się w sercu, zniknęła, zapewniając, że \"uda się ku niebieskiej gwieździe\".\\n\\nCzujemy, jakbyśmy pojęli coś ważnego.",
+      "pl": "Rzekliśmy istocie, że rzeczy w jej dłoniach to zwyczajne niebieskie kule.\n\n\"Brzmi dość pewnie. A wiesz w ogóle, czym jest gwiazda?\"\n\n\"Punkty światła unoszące się w ciemności. Tak nazywamy gwiazdy.\"\n\nDelikatnie wykręca kulami w swoich dłoniach.\n\n\"Gwiazdy mieszczą się w umyśle. Więc te niebieskie kule są gwiazdami.\"\n\nGdy ten prostoduszny sposób mówienia zaczynał zadzierać się w sercu, zniknęła, zapewniając, że \"uda się ku niebieskiej gwieździe\".\n\nCzujemy, jakbyśmy pojęli coś ważnego.",
       "kr_sha256": "579e4781f9bc521702950fcd7fc0dbf4cae277d7fc7fac3a52ccefe7817b035b",
       "en_sha256": "c3ace935c03ed5290c99f7af1b3b0b872239f0519413df02938bba3729e21d1a",
       "origin": "ai"
     },
     "dataList[id=90104001].successDesc[#0]": {
-      "pl": "Rzekliśmy istocie, że rzeczy w jej dłoniach to zwyczajne niebieskie kule.\\n\\n\"Rzeczywiście. Tak je widzisz.\"\\n\\nIstota pozostała spokojna, jakby wiedziała, że tak powiesz.\\n\\n\"Jeśli chcesz tak na nie patrzeć, to czemu nie.\"\\n\\nZniknęła, delikatnie wykręcając kulami.\\n\\nCzujemy, jakbyśmy pojęli coś ważnego.",
+      "pl": "Rzekliśmy istocie, że rzeczy w jej dłoniach to zwyczajne niebieskie kule.\n\n\"Rzeczywiście. Tak je widzisz.\"\n\nIstota pozostała spokojna, jakby wiedziała, że tak powiesz.\n\n\"Jeśli chcesz tak na nie patrzeć, to czemu nie.\"\n\nZniknęła, delikatnie wykręcając kulami.\n\nCzujemy, jakbyśmy pojęli coś ważnego.",
       "kr_sha256": "405a5d1deb2b4763d65b03e9638700215126c35c611610e6b98de274ba22cfce",
       "en_sha256": "36c23e65012c0f7e7340d4bf367cbe97a68daeb591d09aefca4fe0ee591c90df",
       "origin": "ai"
     },
     "dataList[id=90104002].failureDesc[#0]": {
-      "pl": "Skoro w nich mieszka tyle odcieni światła, to na pewno gwiazdy.\\n\\n\"No tak, ale...\"\\n\\nTon nagle robi się melancholijny.\\n\\n\"Wiem. Że nie mogę już tam wrócić.\"\\n\\n\"Że po prostu macham ramionami i promienię niebieskim blaskiem, by sama stać się gwiazdą.\"\\n\\nZ świstem rozpłynęła się w powietrzu.\\n\\nGłowy jakoś zrobiły się lżejsze.",
+      "pl": "Skoro w nich mieszka tyle odcieni światła, to na pewno gwiazdy.\n\n\"No tak, ale...\"\n\nTon nagle robi się melancholijny.\n\n\"Wiem. Że nie mogę już tam wrócić.\"\n\n\"Że po prostu macham ramionami i promienię niebieskim blaskiem, by sama stać się gwiazdą.\"\n\nZ świstem rozpłynęła się w powietrzu.\n\nGłowy jakoś zrobiły się lżejsze.",
       "kr_sha256": "92a149a7c8b47fd15ec6c5ffd911e9d9c2cc3b59415f381747d4eaa4705ef52c",
       "en_sha256": "638b035df67f42962d97d061d78a91719a0123ec50bce9d4636e1a46daba7931",
       "origin": "ai"
     },
     "dataList[id=90104002].successDesc[#0]": {
-      "pl": "Skoro w nich mieszka tyle odcieni światła, to na pewno gwiazdy.\\n\\n\"Chcę kiedyś wrócić ku niebieskiej gwieździe.\"\\n\\nCzy tam pochodzi? Czy ja też zdołam tam trafić?\\n\\n\"Ty też tak myślisz? Że chcesz tam wrócić.\"\\n\\nKiwasz głową. Nie masz pojęcia, gdzie to może być i na pewno stamtąd nie pochodzisz, lecz czujesz przymus powrotu.\\n\\n\"To wtedy dam ci to.\"\\n\\nWręczyła niebieską gwiazdę, którą trzymała, i zniknęła.",
+      "pl": "Skoro w nich mieszka tyle odcieni światła, to na pewno gwiazdy.\n\n\"Chcę kiedyś wrócić ku niebieskiej gwieździe.\"\n\nCzy tam pochodzi? Czy ja też zdołam tam trafić?\n\n\"Ty też tak myślisz? Że chcesz tam wrócić.\"\n\nKiwasz głową. Nie masz pojęcia, gdzie to może być i na pewno stamtąd nie pochodzisz, lecz czujesz przymus powrotu.\n\n\"To wtedy dam ci to.\"\n\nWręczyła niebieską gwiazdę, którą trzymała, i zniknęła.",
       "kr_sha256": "efb2c89a0f4155c41f8f6674ad0a7789132c62f0244db6cc745b503e2a6efcc9",
       "en_sha256": "3164dd4bd63a4529639d673740a38cbde691e4eb084f17cfa8a2a2e1bfbbdc53",
       "origin": "ai"
@@ -553,13 +553,13 @@
       "origin": "ai"
     },
     "dataList[id=90104101].failureDesc[#0]": {
-      "pl": "Była pogrążona w modlitwie.\\n\\nPrzemagając fetor rozkładu, zdołasz zdjąć z jej ciała modlitewnik.\\n\\n\"Gieeeek?!\"\\n\\nCzy nas zauważyła? Ledwie zeszyt został zerwany, wyrywa się nieprzyjemny wrzask.\\n\\nGotujesz się na atak, lecz ona wyraźnie cię nie liczy.\\n\\nSzczęką drapie po ziemi, coś wypisując.\\n\\n...Zdaje się, treść modlitewnika.",
+      "pl": "Była pogrążona w modlitwie.\n\nPrzemagając fetor rozkładu, zdołasz zdjąć z jej ciała modlitewnik.\n\n\"Gieeeek?!\"\n\nCzy nas zauważyła? Ledwie zeszyt został zerwany, wyrywa się nieprzyjemny wrzask.\n\nGotujesz się na atak, lecz ona wyraźnie cię nie liczy.\n\nSzczęką drapie po ziemi, coś wypisując.\n\n...Zdaje się, treść modlitewnika.",
       "kr_sha256": "d0b0447e494fbc3fd73a7aadd7d33759544b3ac04cd74d6b776498207637287d",
       "en_sha256": "8aa1a6559828ee5b80de029bed42b435e747fa96598a024fdaad02bd8a734c51",
       "origin": "ai"
     },
     "dataList[id=90104101].successDesc[#0]": {
-      "pl": "Była pogrążona w modlitwie.\\n\\nPrzemagając fetor rozkładu, zdołasz zdjąć z jej ciała modlitewnik.\\n\\nJest tak zanurzona w modlitwie, że w ogóle nie zauważa, jak podchodzisz i zabierasz zeszyt.\\n\\nMoże jej wiara jest tak głęboka, że modlitewniki nie znaczą już nic.\\n\\nCokolwiek wyznaje i czemu śuby oddaje — to już głęboko zakorzenione w jej umyśle i sercu.",
+      "pl": "Była pogrążona w modlitwie.\n\nPrzemagając fetor rozkładu, zdołasz zdjąć z jej ciała modlitewnik.\n\nJest tak zanurzona w modlitwie, że w ogóle nie zauważa, jak podchodzisz i zabierasz zeszyt.\n\nMoże jej wiara jest tak głęboka, że modlitewniki nie znaczą już nic.\n\nCokolwiek wyznaje i czemu śuby oddaje — to już głęboko zakorzenione w jej umyśle i sercu.",
       "kr_sha256": "cf292a0c16230b078c92a6518f83c3351b77e521ea7f92063f798b11e32cef51",
       "en_sha256": "6a9571645fbe77d5f0347f430a619e6cee13aa890ac6101f8ec5f08ed4724f1a",
       "origin": "ai"
@@ -571,13 +571,13 @@
       "origin": "ai"
     },
     "dataList[id=90104201].failureDesc[#0]": {
-      "pl": "Gdy zamierała na chwilę, ostrożnie się zbliżyliśmy.\\n\\nJeśli oderwiemy jej kawałek, te przywiązane rzeczy mogą zaznać chwilowego spokoju.\\n\\n\"...!\"\\n\\nZnaliśmy strukturę drutu zbyt słabo. Dłoń skręca się i w mgnieniu oka wciąga ją w druty.\\n\\n\"W-Wyciągnijcie mnie, szybko!\"\\n\\nRamię wyciągnięto dzięki pomocy kilku osób, lecz było postrzępione.",
+      "pl": "Gdy zamierała na chwilę, ostrożnie się zbliżyliśmy.\n\nJeśli oderwiemy jej kawałek, te przywiązane rzeczy mogą zaznać chwilowego spokoju.\n\n\"...!\"\n\nZnaliśmy strukturę drutu zbyt słabo. Dłoń skręca się i w mgnieniu oka wciąga ją w druty.\n\n\"W-Wyciągnijcie mnie, szybko!\"\n\nRamię wyciągnięto dzięki pomocy kilku osób, lecz było postrzępione.",
       "kr_sha256": "dcdd7117898b2151f9f2bf122e78e680941dcc414838e8be712b6110b33bc3b5",
       "en_sha256": "8b305aac98a9e55c286589bd7df974ae6b7e9f7756975c44ae576ff43f7fcf58",
       "origin": "ai"
     },
     "dataList[id=90104201].successDesc[#0]": {
-      "pl": "Gdy zamierała na chwilę, ostrożnie się zbliżyliśmy.\\n\\nJeśli oderwiemy jej kawałek, te przywiązane rzeczy mogą zaznać chwilowego spokoju.\\n\\n\"...!\"\\n\\nZaskakująco łatwo udało się odłączyć kawał drutu.\\n\\nLecz bryły ciała nie wykazują żadnej zmiany.\\n\\nJakby dawały do zrozumienia, że to daleko niewystarczy, by wybawić je od tamtej doby cierpienia.",
+      "pl": "Gdy zamierała na chwilę, ostrożnie się zbliżyliśmy.\n\nJeśli oderwiemy jej kawałek, te przywiązane rzeczy mogą zaznać chwilowego spokoju.\n\n\"...!\"\n\nZaskakująco łatwo udało się odłączyć kawał drutu.\n\nLecz bryły ciała nie wykazują żadnej zmiany.\n\nJakby dawały do zrozumienia, że to daleko niewystarczy, by wybawić je od tamtej doby cierpienia.",
       "kr_sha256": "d45089e6d97010cd380c7b060a5b74da011011d809140d22a5015fdde193ec76",
       "en_sha256": "594846931c2d62ab834a807b3cadfeaaed8bacc01186b9e07e8e5c7d28d82dea",
       "origin": "ai"
@@ -589,13 +589,13 @@
       "origin": "ai"
     },
     "dataList[id=90104202].failureDesc[#0]": {
-      "pl": "Czy z litości? Czy z jakiejś odmiany współczucia?\\n\\nCzy może sądziłeś, że dzieląc ból, zmniejszysz ich ciężar?\\n\\nKrople krwi spadają z czubka dłoni i powoli przesąkają w ciało.\\n\\n\"...Urk!\"\\n\\nWszystkie trupy i ciała związane drutem wyrywają jednocześnie krzyk.\\n\\nRzecz szaleje w zgodnym rytmie.\\n\\nNie brałem udziału w wojnie, nie byłem tam, by to widzieć — nie zdołam się z nimi zmieszać ani ich pojąć.\\n\\nTo była jedynie pora pychy.\\n\\nNie zostało nic innego, jak uciec z tego miejsca, zostawiając szalejącą rzecz za sobą.",
+      "pl": "Czy z litości? Czy z jakiejś odmiany współczucia?\n\nCzy może sądziłeś, że dzieląc ból, zmniejszysz ich ciężar?\n\nKrople krwi spadają z czubka dłoni i powoli przesąkają w ciało.\n\n\"...Urk!\"\n\nWszystkie trupy i ciała związane drutem wyrywają jednocześnie krzyk.\n\nRzecz szaleje w zgodnym rytmie.\n\nNie brałem udziału w wojnie, nie byłem tam, by to widzieć — nie zdołam się z nimi zmieszać ani ich pojąć.\n\nTo była jedynie pora pychy.\n\nNie zostało nic innego, jak uciec z tego miejsca, zostawiając szalejącą rzecz za sobą.",
       "kr_sha256": "941345d586c9d02e59fb293da06cdf6544c57a42c1b5122c65c0ada9783069c8",
       "en_sha256": "906009962838c051653276766ac24746e7fe8e3ff8844b4b5421263669d003b2",
       "origin": "ai"
     },
     "dataList[id=90104202].successDesc[#0]": {
-      "pl": "Czy z litości? Czy z jakiejś odmiany współczucia?\\n\\nCzy może sądziłeś, że dzieląc ból, zmniejszysz ich ciężar?\\n\\nKrople krwi spadają z czubka dłoni i powoli przesąkają w ciało.\\n\\nWtedy rzecz w końcu reaguje, podchodząc, jakby spoglądała na ciebie z góry.\\n\\nMoże wzięła mnie za tych, którzy zginęli w gęstej mgle.\\n\\nGdy otworzyła paszczę z litościwą miną, w środku świeciła jakaś rzecz.\\n\\nMoże drobny znak pociechy. Zabrałeś ją.",
+      "pl": "Czy z litości? Czy z jakiejś odmiany współczucia?\n\nCzy może sądziłeś, że dzieląc ból, zmniejszysz ich ciężar?\n\nKrople krwi spadają z czubka dłoni i powoli przesąkają w ciało.\n\nWtedy rzecz w końcu reaguje, podchodząc, jakby spoglądała na ciebie z góry.\n\nMoże wzięła mnie za tych, którzy zginęli w gęstej mgle.\n\nGdy otworzyła paszczę z litościwą miną, w środku świeciła jakaś rzecz.\n\nMoże drobny znak pociechy. Zabrałeś ją.",
       "kr_sha256": "a269c90854ef4fce222ff688b63156e13a0e9e9a46dd4fa05b2f8cb1b93fe3a9",
       "en_sha256": "4368a09631b388452ad16195e251db0733cd6bc62b2da9b7d4fedde3df28f12a",
       "origin": "ai"
@@ -607,13 +607,13 @@
       "origin": "ai"
     },
     "dataList[id=90104301].failureDesc[#0]": {
-      "pl": "Może pierścień był twardszy, niż się zdawał, a może brakło ci wprawy?\\n\\nOstrze wciąż odbijało się od śliskiego O-pierścienia...\\n\\n\"Brgrrgh...\"\\n\\nZanurzone śliczności odepchnęło cię i uciekło.\\n\\nWoli tak zostać?\\n\\nZostawiła po sobie tylko niewielki identyfikator pracownika.",
+      "pl": "Może pierścień był twardszy, niż się zdawał, a może brakło ci wprawy?\n\nOstrze wciąż odbijało się od śliskiego O-pierścienia...\n\n\"Brgrrgh...\"\n\nZanurzone śliczności odepchnęło cię i uciekło.\n\nWoli tak zostać?\n\nZostawiła po sobie tylko niewielki identyfikator pracownika.",
       "kr_sha256": "41c98d62e8b1977590d39971518ed16f7792fe0270ff5f1be439add5f58ff221",
       "en_sha256": "3b918c0ee24de2ca4e29e42e5ea43da29c79bf710ff2d6936254920784c7a5e3",
       "origin": "ai"
     },
     "dataList[id=90104301].successDesc[#0]": {
-      "pl": "O-pierścień pęka zaskakująco łatwo. Może nadweręcił go czas.\\n\\n\"Kff, kurgh...\"\\n\\nGdy Enkefalina wylewa się z pudełka, przez szklane okienko na pudełku dostrzegamy osobę wzdętą i przesiąkniętą tą substancją.\\n\\nŚwiadomość, że to już nie człowiek, każe litości wyciągnąć dłoń.\\n\\n\"Odłóż to.\"\\n\\nPrzemówiła.\\n\\n\"To był mój jedyny wybór. Żeby przetrwać...\"\\n\\n\"Zostaliśmy tu pogrzebani bez nadziei ocalenia. Porzuceni.\"\\n\\n\"Ja... my wbiliśmy głowy w Enkefalinę, by znieść ten czas.\"\\n\\nPo wyjaśnieniu dochodzi resentyment.\\n\\n\"Czemu ratujecie nas dopiero teraz? Nie pragnę niczego bardziej, niż zanurzyć głowę w tej zielonej wodzie, już tu i teraz!\"\\n\\nTwarz pełna gniewu — runęła gdzieś z pustym pudełkiem na głowie.\\n\\nZostawiła po sobie tylko niewielki identyfikator pracownika i winę za czyn, którego czynić nie powinna.",
+      "pl": "O-pierścień pęka zaskakująco łatwo. Może nadweręcił go czas.\n\n\"Kff, kurgh...\"\n\nGdy Enkefalina wylewa się z pudełka, przez szklane okienko na pudełku dostrzegamy osobę wzdętą i przesiąkniętą tą substancją.\n\nŚwiadomość, że to już nie człowiek, każe litości wyciągnąć dłoń.\n\n\"Odłóż to.\"\n\nPrzemówiła.\n\n\"To był mój jedyny wybór. Żeby przetrwać...\"\n\n\"Zostaliśmy tu pogrzebani bez nadziei ocalenia. Porzuceni.\"\n\n\"Ja... my wbiliśmy głowy w Enkefalinę, by znieść ten czas.\"\n\nPo wyjaśnieniu dochodzi resentyment.\n\n\"Czemu ratujecie nas dopiero teraz? Nie pragnę niczego bardziej, niż zanurzyć głowę w tej zielonej wodzie, już tu i teraz!\"\n\nTwarz pełna gniewu — runęła gdzieś z pustym pudełkiem na głowie.\n\nZostawiła po sobie tylko niewielki identyfikator pracownika i winę za czyn, którego czynić nie powinna.",
       "kr_sha256": "a87d05a90788534bc3078dc1557b6c427f362f8793f6f96115711aa4cbb4bdf8",
       "en_sha256": "b6e0fb792eb35a4ca178e046d8a49d4d015dd41ef15b809ffce71174a14cd094",
       "origin": "ai"
@@ -625,13 +625,13 @@
       "origin": "ai"
     },
     "dataList[id=90104701].failureDesc[#0]": {
-      "pl": "Gdy właśnie miałeś powiedzieć prawdę, poczułeś drgnięcie przy nodze.\\n\\n\"...Ukrywałeś to.\"\\n\\nPróbujesz zaprzeczyć, lecz ono już wpadło w gniew.\\n\\n\"Precz stąd!\"\\n\\nBezlitośnie chłosta cię cierniową lasso...\\n\\nA gdy zdołałeś umknąć temu naporowi, okazało się, że lasso złapało zgniłe jabłko.\\n\\n\"To naturalny bieg. Przyjmij go.\"\\n\\nZłapawszy jabłko, pędem runęła w przeciwnym kierunku.",
+      "pl": "Gdy właśnie miałeś powiedzieć prawdę, poczułeś drgnięcie przy nodze.\n\n\"...Ukrywałeś to.\"\n\nPróbujesz zaprzeczyć, lecz ono już wpadło w gniew.\n\n\"Precz stąd!\"\n\nBezlitośnie chłosta cię cierniową lasso...\n\nA gdy zdołałeś umknąć temu naporowi, okazało się, że lasso złapało zgniłe jabłko.\n\n\"To naturalny bieg. Przyjmij go.\"\n\nZłapawszy jabłko, pędem runęła w przeciwnym kierunku.",
       "kr_sha256": "ee048c6664f7819e4fcef9c8bf595bb675fbeac98b559efc396cffbaf77b0ecc",
       "en_sha256": "579db1c769b3a083c331dbd21dacbaa1b9a6d356f74b15fae2a3825d4574eb76",
       "origin": "ai"
     },
     "dataList[id=90104701].successDesc[#0]": {
-      "pl": "\"Ah...\"\\n\\nOdsunąłeś nogę w bok i wskazałeś niżej, ku zakłopotaniu drżącego jabłka.\\n\\n\"Ha, mam cię.\"\\n\\n\"Nie! Nie chcę tego!\"\\n\\n\"Opowieści muszą płynąć swym naturalnym biegiem. To prąd, którego będziemy się trzymać, przyjmij go.\"\\n\\nPodniosła malutkie jabłko i położyła je na grzbiecie konia.\\n\\n\"Tego już nie będzie trzeba. Nie najbardziej godny podarunek, lecz dam ci go w nagrodę za to, że mi dałeś znać.\"",
+      "pl": "\"Ah...\"\n\nOdsunąłeś nogę w bok i wskazałeś niżej, ku zakłopotaniu drżącego jabłka.\n\n\"Ha, mam cię.\"\n\n\"Nie! Nie chcę tego!\"\n\n\"Opowieści muszą płynąć swym naturalnym biegiem. To prąd, którego będziemy się trzymać, przyjmij go.\"\n\nPodniosła malutkie jabłko i położyła je na grzbiecie konia.\n\n\"Tego już nie będzie trzeba. Nie najbardziej godny podarunek, lecz dam ci go w nagrodę za to, że mi dałeś znać.\"",
       "kr_sha256": "30ccdd104056b33c54662a8485a2db36c9675531bcdb7a9471551fc251cbf6e7",
       "en_sha256": "784bc845dd5407e210de8b5473e2a3d19121728770dc02c21f80f04ee97f719f",
       "origin": "ai"
@@ -643,13 +643,13 @@
       "origin": "ai"
     },
     "dataList[id=90104703].failureDesc[#0]": {
-      "pl": "Kiedy wskazuję całkiem losowy, niewłaściwy kierunek, istota podchodzi i wyrasta nade mną.\\nZamiast głowy ma jedynie różę bez oczu, a jednak... czuję jej przenikliwe spojrzenie.\\n\\n\"Takiej opowieści pragniesz? Wtedy mam nadzieję, że masz w sobie dość, by ponosić odpowiedzialność za własne słowa.\"\\n\"Jeśli w swojej wędrówce napotkasz jabłko, kazuję ci związać je tą lasso.\"\\n\\nTe ostatnie słowa musiały przestraszyć jabłko — drgnęło.\\nIstota dostrzegła, jak lekko drży u dołu moja spódnica spodnich warstw, i wybuchła furią, wywijając lasso.\\n\\n\"PRECZ!\"\\n\\nJabłko próbuje uciekać, lecz szybko łapie je cierniowa lasso.\\nPrzywiąazwszy jabłko do nogi konia z pnączy, istota galopuje w las.\\nRozpaczliwe wołania jabłka o pomoc powoli zanikają w oddali.",
+      "pl": "Kiedy wskazuję całkiem losowy, niewłaściwy kierunek, istota podchodzi i wyrasta nade mną.\nZamiast głowy ma jedynie różę bez oczu, a jednak... czuję jej przenikliwe spojrzenie.\n\n\"Takiej opowieści pragniesz? Wtedy mam nadzieję, że masz w sobie dość, by ponosić odpowiedzialność za własne słowa.\"\n\"Jeśli w swojej wędrówce napotkasz jabłko, kazuję ci związać je tą lasso.\"\n\nTe ostatnie słowa musiały przestraszyć jabłko — drgnęło.\nIstota dostrzegła, jak lekko drży u dołu moja spódnica spodnich warstw, i wybuchła furią, wywijając lasso.\n\n\"PRECZ!\"\n\nJabłko próbuje uciekać, lecz szybko łapie je cierniowa lasso.\nPrzywiąazwszy jabłko do nogi konia z pnączy, istota galopuje w las.\nRozpaczliwe wołania jabłka o pomoc powoli zanikają w oddali.",
       "kr_sha256": "1a46649038c1870210f82ddf472438b708771cde710793b4141835e62ac3698c",
       "en_sha256": "9d3a8be7aeadd37570cd004a77fff708ad85dca270f87a3f92f25cf68abece78",
       "origin": "ai"
     },
     "dataList[id=90104703].successDesc[#0]": {
-      "pl": "Kiedy wskazuję całkiem losowy, niewłaściwy kierunek, istota podchodzi i wyrasta nade mną.\\nZamiast głowy ma jedynie różę bez oczu, a jednak... czuję jej przenikliwe spojrzenie.\\n\\n\"Takiej opowieści pragniesz? Wtedy mam nadzieję, że masz w sobie dość, by ponosić odpowiedzialność za własne słowa.\"\\n\"Jeśli w swojej wędrówce napotkasz jabłko, kazuję ci związać je tą lasso.\"\\n\\nIstota rzuciła nam lasso i galopem odjechała na wielkim koniu z pnączy we wskazaną stronę.\\nDopiero gdy wygasł odgłos galopujących kopyt, jabłko nieśmiało wyjrzało zza mojej nogi, dygocząc.\\n\\n\"C-czy nie da się pozbyć tej lasso? Proszę... boję się.\"\\n\\nJabłko błagało, lecz niektórzy Grzesznicy byli przeciwni.\\nLasso może się przydać.\\nOdrzuciłem prośbę jabłka, owinąłem lasso na ramieniu i ruszyłem naprzód.",
+      "pl": "Kiedy wskazuję całkiem losowy, niewłaściwy kierunek, istota podchodzi i wyrasta nade mną.\nZamiast głowy ma jedynie różę bez oczu, a jednak... czuję jej przenikliwe spojrzenie.\n\n\"Takiej opowieści pragniesz? Wtedy mam nadzieję, że masz w sobie dość, by ponosić odpowiedzialność za własne słowa.\"\n\"Jeśli w swojej wędrówce napotkasz jabłko, kazuję ci związać je tą lasso.\"\n\nIstota rzuciła nam lasso i galopem odjechała na wielkim koniu z pnączy we wskazaną stronę.\nDopiero gdy wygasł odgłos galopujących kopyt, jabłko nieśmiało wyjrzało zza mojej nogi, dygocząc.\n\n\"C-czy nie da się pozbyć tej lasso? Proszę... boję się.\"\n\nJabłko błagało, lecz niektórzy Grzesznicy byli przeciwni.\nLasso może się przydać.\nOdrzuciłem prośbę jabłka, owinąłem lasso na ramieniu i ruszyłem naprzód.",
       "kr_sha256": "dcf36a146d656e596adcbcadc09ea4d31f6d1030a352ff0ea1712f57bc25d35d",
       "en_sha256": "d4c71b0c7f1e926a4cd1cba90856b1d35bb49b9e6060efe1ae5ad82c2760e7a6",
       "origin": "ai"
@@ -661,13 +661,13 @@
       "origin": "ai"
     },
     "dataList[id=90104901].failureDesc[#0]": {
-      "pl": "Rozkazuję mu śmierć.\\n\\n\"...Rozkaz został pojęty. Jednakże-\"\\n\\n\"W twoim głosie nie widzę żadnego celu. Mówisz, nie wiedząc, po co rozkaz ma zostać wydany.\"\\n\\n\"Zostaniesz ukarany za wydawanie rozkazów pozbawionych znaczenia.\"\\n\\nNim padło choć słowo, dłoń na jego ogonie rusza ku mnie.",
+      "pl": "Rozkazuję mu śmierć.\n\n\"...Rozkaz został pojęty. Jednakże-\"\n\n\"W twoim głosie nie widzę żadnego celu. Mówisz, nie wiedząc, po co rozkaz ma zostać wydany.\"\n\n\"Zostaniesz ukarany za wydawanie rozkazów pozbawionych znaczenia.\"\n\nNim padło choć słowo, dłoń na jego ogonie rusza ku mnie.",
       "kr_sha256": "a0452c577d9b6b42a51d94d2bdb4c4e218e6142ad8751ddc9610bcb953aecb42",
       "en_sha256": "459c6a5f714f97a97db5752492729dda0e0014f3d6d090f803f6a9d17566a80f",
       "origin": "ai"
     },
     "dataList[id=90104901].successDesc[#0]": {
-      "pl": "Rozkazuję mu śmierć.\\n\\n\"...Rozkaz został pojęty. Wykryto w twoim głosie głęboki cel.\"\\n\\n\"Rozkaz zostanie wykonany.\"\\n\\nOdpowiedziawszy krótko, zniknęło gdzieś bez śladu.\\n\\nNiebawem z daleka dobiegł ogromny huk.\\n\\n...Wtedy ciało zrobiło się lżejsze i napełniło siłą.",
+      "pl": "Rozkazuję mu śmierć.\n\n\"...Rozkaz został pojęty. Wykryto w twoim głosie głęboki cel.\"\n\n\"Rozkaz zostanie wykonany.\"\n\nOdpowiedziawszy krótko, zniknęło gdzieś bez śladu.\n\nNiebawem z daleka dobiegł ogromny huk.\n\n...Wtedy ciało zrobiło się lżejsze i napełniło siłą.",
       "kr_sha256": "680914ca8aae5e18922576cc2ccd9156402a72f25213911aabb68425e7048a46",
       "en_sha256": "755eeccd871885f6b48b447d62f25b78cf5b5910cbc7f822f6e116be1a8b1fab",
       "origin": "ai"
@@ -679,13 +679,13 @@
       "origin": "ai"
     },
     "dataList[id=90104902].failureDesc[#0]": {
-      "pl": "Rozkazuję mu życie.\\n\\n\"...Rozkaz został pojęty. Jednakże-\"\\n\\n\"W twoim głosie nie widzę żadnego celu. Mówisz, nie wiedząc, po co rozkaz ma zostać wydany.\"\\n\\n\"Zostaniesz ukarany za wydawanie rozkazów pozbawionych znaczenia.\"\\n\\nZabrało zebrane dotąd świecące rzeczy.",
+      "pl": "Rozkazuję mu życie.\n\n\"...Rozkaz został pojęty. Jednakże-\"\n\n\"W twoim głosie nie widzę żadnego celu. Mówisz, nie wiedząc, po co rozkaz ma zostać wydany.\"\n\n\"Zostaniesz ukarany za wydawanie rozkazów pozbawionych znaczenia.\"\n\nZabrało zebrane dotąd świecące rzeczy.",
       "kr_sha256": "f5e3a9bbaf5d88a79c67a18f08084d8e475cef26d8de0e48eb88189bc09b084e",
       "en_sha256": "5c631d1028410a5dfde61a863605b411f190c53ab3f74c446e9db5167c5da845",
       "origin": "ai"
     },
     "dataList[id=90104902].successDesc[#0]": {
-      "pl": "Rozkazuję mu życie.\\n\\n\"...Rozkaz został pojęty. Wykryto w twoim głosie głęboki cel.\"\\n\\n\"Rozkaz zostanie wykonany.\"\\n\\nOdpowiedziawszy krótko, zniknęło gdzieś bez śladu.\\n\\nNiebawem rozległy się żywe kroki.\\n\\nGdy przebiegały nad głową, z góry spadła świecąca rzecz.\\n\\n...Czyżby ich podziękowanie?",
+      "pl": "Rozkazuję mu życie.\n\n\"...Rozkaz został pojęty. Wykryto w twoim głosie głęboki cel.\"\n\n\"Rozkaz zostanie wykonany.\"\n\nOdpowiedziawszy krótko, zniknęło gdzieś bez śladu.\n\nNiebawem rozległy się żywe kroki.\n\nGdy przebiegały nad głową, z góry spadła świecąca rzecz.\n\n...Czyżby ich podziękowanie?",
       "kr_sha256": "f2af8c7ea98ba31435ac50013c117a19ad784efb98f12541883ba41ec3b30560",
       "en_sha256": "ba39aa5c0fcbadbb9643d8dafdfef8254a4227935fe78a2c021d0bdd1a4cf5e0",
       "origin": "ai"
@@ -697,13 +697,13 @@
       "origin": "ai"
     },
     "dataList[id=90104903].failureDesc[#0]": {
-      "pl": "Nie wydałem mu żadnego rozkazu.\\n\\n\"Nikt nie może obyć się bez wydawania rozkazów.\"\\n\\nWidząc, jak groźnie miaruje ogonem, pośpiesznie zamachaliśmy dłońmi i sypnęliśmy wymówkę.\\n\\n\"Na dodatek popełniłeś zbrodnię zaniedbania wydawania rozkazów nawet samemu sobie.\"\\n\\n\"Zbrodnia zaniedbania tego obowiązku zostanie należycie ukarana.\"\\n\\nImprowizowana wymówka nie zdołała ostać się, a ogon zamachał w naszą stronę szerokim łukiem.",
+      "pl": "Nie wydałem mu żadnego rozkazu.\n\n\"Nikt nie może obyć się bez wydawania rozkazów.\"\n\nWidząc, jak groźnie miaruje ogonem, pośpiesznie zamachaliśmy dłońmi i sypnęliśmy wymówkę.\n\n\"Na dodatek popełniłeś zbrodnię zaniedbania wydawania rozkazów nawet samemu sobie.\"\n\n\"Zbrodnia zaniedbania tego obowiązku zostanie należycie ukarana.\"\n\nImprowizowana wymówka nie zdołała ostać się, a ogon zamachał w naszą stronę szerokim łukiem.",
       "kr_sha256": "8010f995838145d2c6793abe865dda1dd8430de61d2d96ece01638d8a406d04c",
       "en_sha256": "990b5561a3ed941c023d814b6133f446369a6ca842fcab1d8b0e60c6da61bccc",
       "origin": "ai"
     },
     "dataList[id=90104903].successDesc[#0]": {
-      "pl": "Nie wydałem mu żadnego rozkazu.\\n\\n\"Nikt nie może obyć się bez wydawania rozkazów.\"\\n\\nWidząc, jak groźnie miaruje ogonem, pośpiesznie zamachaliśmy dłońmi i sypnęliśmy wymówkę.\\n\\n\"...Rozkaz został pojęty. Już wiem, co miałeś na myśli.\"\\n\\nCzy coś, co powiedzieliśmy, poruszyło je?\\n\\n\"Rozkaz zostanie wykonany.\"\\n\\nZostawiło przed nami tajemniczy przedmiot, po czym odeszło.",
+      "pl": "Nie wydałem mu żadnego rozkazu.\n\n\"Nikt nie może obyć się bez wydawania rozkazów.\"\n\nWidząc, jak groźnie miaruje ogonem, pośpiesznie zamachaliśmy dłońmi i sypnęliśmy wymówkę.\n\n\"...Rozkaz został pojęty. Już wiem, co miałeś na myśli.\"\n\nCzy coś, co powiedzieliśmy, poruszyło je?\n\n\"Rozkaz zostanie wykonany.\"\n\nZostawiło przed nami tajemniczy przedmiot, po czym odeszło.",
       "kr_sha256": "7f2b8ecffdab4afa97e66a420722ae34d4078b3c71e3e91c430ecbdf33ea29af",
       "en_sha256": "7e01786b73dd476e3f554868c1a538e363c3e2f6647fa3bd90578af8cab44d3b",
       "origin": "ai"
@@ -715,13 +715,13 @@
       "origin": "ai"
     },
     "dataList[id=90105101].failureDesc[#0]": {
-      "pl": "By złożyć swoje życzenie na niezliczonych innych...\\n\\nDłoń musiała być lżejsza i bardziej roztropna.\\n\\nJeden kamień spada na ziemię, a wkrótce zaczynają się sypać kolejne.\\n\\nCena za zburzenie wieży nie będzie licha.",
+      "pl": "By złożyć swoje życzenie na niezliczonych innych...\n\nDłoń musiała być lżejsza i bardziej roztropna.\n\nJeden kamień spada na ziemię, a wkrótce zaczynają się sypać kolejne.\n\nCena za zburzenie wieży nie będzie licha.",
       "kr_sha256": "37c668b1a41336e23ba8e09c015fecff823e86b682947fd24e6c4815cc0aa1a4",
       "en_sha256": "66d1708ed5410844891ccadef1b0fbcbc3b7fc5cfa5e374aeb5bb58fadf8e6b2",
       "origin": "ai"
     },
     "dataList[id=90105101].successDesc[#0]": {
-      "pl": "Czy złożono je z żarliwością?\\n\\nWtedy życzenie może się spełnić.",
+      "pl": "Czy złożono je z żarliwością?\n\nWtedy życzenie może się spełnić.",
       "kr_sha256": "629c05b262f310a1df6d17946ad8b136fd3ae0cf10222295535b3284aa2a1e3d",
       "en_sha256": "9357158059bb14093a256651571b46447e44aa83af5a5d7b9fa63db854835431",
       "origin": "ai"
@@ -733,13 +733,13 @@
       "origin": "ai"
     },
     "dataList[id=90105102].failureDesc[#0]": {
-      "pl": "Kamienie w oka mgnieniu zawaliły się, sypiąc się na dół.\\n\\nPróbowałeś uchylić się od ich uderzenia, lecz nic z tego — przygniótł cię ich ciężar.\\n\\nI to ty stałeś się tym, kto jest teraz uwięziony w kamiennym kopcu.",
+      "pl": "Kamienie w oka mgnieniu zawaliły się, sypiąc się na dół.\n\nPróbowałeś uchylić się od ich uderzenia, lecz nic z tego — przygniótł cię ich ciężar.\n\nI to ty stałeś się tym, kto jest teraz uwięziony w kamiennym kopcu.",
       "kr_sha256": "9b90fed3d2c2646a0d05b816081a22817d26544944a54ef14d3f94aa0af3e858",
       "en_sha256": "fd307e286e72ae39687d30e4b87bd76bef665f2265519c7fe7aca1cd99686f66",
       "origin": "ai"
     },
     "dataList[id=90105102].successDesc[#0]": {
-      "pl": "Wśród gruzów zawalonego kopca dostrzegasz coś zakopanego.\\n\\nNigdy być może nie dowiemy się, czemu musiało być pogrzebane tak skrycie.",
+      "pl": "Wśród gruzów zawalonego kopca dostrzegasz coś zakopanego.\n\nNigdy być może nie dowiemy się, czemu musiało być pogrzebane tak skrycie.",
       "kr_sha256": "7806fab633d7a14a81456fc25f6d5a07944c07c1e816ecf4c235f248f438c933",
       "en_sha256": "6e7db2cfd18eab2325a47f64af1b2fa224ad18fdb6ec677d49204e43a7e8a0dc",
       "origin": "ai"
@@ -751,13 +751,13 @@
       "origin": "ai"
     },
     "dataList[id=90105601].failureDesc[#0]": {
-      "pl": "'O rety... Rozpieszczają je...'\\n\\nWysoka wróżka pędzi ku nam w wesołych podskokach, wciąż trzymając parasol.\\n\\nOdsłania ukryte ramię poplamione krwią. Pędzi w popłochu, a wydłużone ramię rozciąga się ku nam, próbując pochwycić nas za kark.",
+      "pl": "'O rety... Rozpieszczają je...'\n\nWysoka wróżka pędzi ku nam w wesołych podskokach, wciąż trzymając parasol.\n\nOdsłania ukryte ramię poplamione krwią. Pędzi w popłochu, a wydłużone ramię rozciąga się ku nam, próbując pochwycić nas za kark.",
       "kr_sha256": "c60c4b94e83a63e7894bec822393fa1ca8ea26e7f594c059bcda8769f1ae5784",
       "en_sha256": "3debf1c9e69d20cc1f57ffd57a5fe0ce7a9967685ee01e5bbc5d652300994b89",
       "origin": "ai"
     },
     "dataList[id=90105601].successDesc[#0]": {
-      "pl": "Odrzuciwszy propozycję, ruszyliśmy dalej w deszczu.\\n\\nW pędzie zauważyłeś, że coś ściskasz w dłoni.\\n\\nByć może to szczęście odmowy wejścia pod tamten parasol.",
+      "pl": "Odrzuciwszy propozycję, ruszyliśmy dalej w deszczu.\n\nW pędzie zauważyłeś, że coś ściskasz w dłoni.\n\nByć może to szczęście odmowy wejścia pod tamten parasol.",
       "kr_sha256": "cbf3f201229947f0259c9595a03876e677d1881f987c83736500d7d374fee6a3",
       "en_sha256": "9194187e8b16f985d7d2f06457a48820aac1c591e4e1e085217b19641d36d493",
       "origin": "ai"
@@ -769,13 +769,13 @@
       "origin": "ai"
     },
     "dataList[id=90106201].failureDesc[#0]": {
-      "pl": "{0} przesłuchuje Anomalię, sugerując, że być może po prostu za mało zrobiła, by przygotować się do rozmowy o pracę.\\nJa pośpiesznie próbowałem dodać, że liczy się przede wszystkim wola zdania...\\n... lecz Anomalia już opuszcza wzrok, skruszona brutalnie racjonalną radą {0}.\\n\\n'Teraz nie chcę słuchać rad.'\\n'Nie, właściwie to nie sądzę, by twoja rada miała mnie dziś czy później pocieszyć.'\\n\\nLatarnia uliczna gaśnie, a przestrzeń wypełnia cień.\\nObecności Anomalii już nie czuć.",
+      "pl": "{0} przesłuchuje Anomalię, sugerując, że być może po prostu za mało zrobiła, by przygotować się do rozmowy o pracę.\nJa pośpiesznie próbowałem dodać, że liczy się przede wszystkim wola zdania...\n... lecz Anomalia już opuszcza wzrok, skruszona brutalnie racjonalną radą {0}.\n\n'Teraz nie chcę słuchać rad.'\n'Nie, właściwie to nie sądzę, by twoja rada miała mnie dziś czy później pocieszyć.'\n\nLatarnia uliczna gaśnie, a przestrzeń wypełnia cień.\nObecności Anomalii już nie czuć.",
       "kr_sha256": "22c23249056c239be1f481355b5d64049ac4cb8751b340cdad33abab3b5854b9",
       "en_sha256": "a33811cb0e29c2d4b5bdf491ec0e949bf275d08b77e9dc42a1b98a0a31a2475c",
       "origin": "ai"
     },
     "dataList[id=90106201].successDesc[#0]": {
-      "pl": "{0} pociesza Anomalię, zapewniając, że następnym razem jej się uda.\\nJa pośpiesznie dodaję, że liczy się przede wszystkim wola zdania...\\n... a nawet jeśli znów się nie uda, zawsze znajdzie się inna droga.\\n\\n'Dzielisz tak miłe słowa z nieznajomą.'\\n'Tak. Spróbuję jeszcze raz i tym razem mi się uda.'\\n'A jeśli nie... gdy będę dalej żyć, to pewnie kiedyś natknę się na inną sposobność. Inną drogę.'\\n'Dziękuję.'\\n\\nMotyle miatają się wokół nas, ustawiają w sznur, po czym podążają za cieniem {0}.",
+      "pl": "{0} pociesza Anomalię, zapewniając, że następnym razem jej się uda.\nJa pośpiesznie dodaję, że liczy się przede wszystkim wola zdania...\n... a nawet jeśli znów się nie uda, zawsze znajdzie się inna droga.\n\n'Dzielisz tak miłe słowa z nieznajomą.'\n'Tak. Spróbuję jeszcze raz i tym razem mi się uda.'\n'A jeśli nie... gdy będę dalej żyć, to pewnie kiedyś natknę się na inną sposobność. Inną drogę.'\n'Dziękuję.'\n\nMotyle miatają się wokół nas, ustawiają w sznur, po czym podążają za cieniem {0}.",
       "kr_sha256": "c0870835d4ba27a6fe9e569c8e944275731b6405aaadca0cd44ac2f970e1e6f3",
       "en_sha256": "d88201686dc46b74ba15cba7f81180ec95200694ce46ad73a111096f2980f72b",
       "origin": "ai"
@@ -787,13 +787,13 @@
       "origin": "ai"
     },
     "dataList[id=90106301].failureDesc[#0]": {
-      "pl": "'Skoro milczysz...'\\n\\n'To znaczy, że pamiętasz i będziesz pamiętać dalej.'\\n\\n'Wyświadczę ci przysługę.'\\n\\n'Tacy, których kochasz, zapamiętają cię jako kolejną ofiarę, która straciła głowę.'\\n\\nTo wciąż pole bitwy;\\n\\nStrzelec z wprawą nabija pociski.",
+      "pl": "'Skoro milczysz...'\n\n'To znaczy, że pamiętasz i będziesz pamiętać dalej.'\n\n'Wyświadczę ci przysługę.'\n\n'Tacy, których kochasz, zapamiętają cię jako kolejną ofiarę, która straciła głowę.'\n\nTo wciąż pole bitwy;\n\nStrzelec z wprawą nabija pociski.",
       "kr_sha256": "fb7dcab25ed3db323492f152143d91a212bb3f0d7613a5c451fccc490d134f21",
       "en_sha256": "e09837f52b6f53ded89455cd4890fb40e555f30ffabfe5ec0bca2a2e7c449b23",
       "origin": "ai"
     },
     "dataList[id=90106301].successDesc[#0]": {
-      "pl": "'Dobrze, niech święto trwa dalej.'\\n\\nTajemnicze święto szaleło na polu bitwy, gdzie deszczują pociski.\\n\\nPo chwili patrzenia wymknąłeś się stąd, zabierając leżące na ziemi zapasy medyczne.\\n\\nGłosy strzałów trwały, aż opuściłeś to miejsce.",
+      "pl": "'Dobrze, niech święto trwa dalej.'\n\nTajemnicze święto szaleło na polu bitwy, gdzie deszczują pociski.\n\nPo chwili patrzenia wymknąłeś się stąd, zabierając leżące na ziemi zapasy medyczne.\n\nGłosy strzałów trwały, aż opuściłeś to miejsce.",
       "kr_sha256": "dcd69e509f42845d159a55544feedc0ea12719322b7359fe2fefc6701062da29",
       "en_sha256": "7a12e45663c6e351286084bad07f3dfedb97b1bac1dabc36d21c844428043ff2",
       "origin": "ai"
@@ -805,25 +805,25 @@
       "origin": "ai"
     },
     "dataList[id=90107601].failureDesc[#0]": {
-      "pl": "Linie kroplówki były zbyt poplątane, by dało się je rozplątać.\\n\\nRozgrzebując się w węzłach, czujesz kłucie w dłoni.\\n\\nSpoglądasz w dół i widzisz, że jedna z igieł tkwi w grzbiecie dłoni.\\n\\nBłyskawicznie ją wyciągasz, lecz z niewiadomych przyczyn kręci ci się w głowie.",
+      "pl": "Linie kroplówki były zbyt poplątane, by dało się je rozplątać.\n\nRozgrzebując się w węzłach, czujesz kłucie w dłoni.\n\nSpoglądasz w dół i widzisz, że jedna z igieł tkwi w grzbiecie dłoni.\n\nBłyskawicznie ją wyciągasz, lecz z niewiadomych przyczyn kręci ci się w głowie.",
       "kr_sha256": "f080559481ac72379632619a653c2dc3610a1c6b4ff7df2bc11f918b7935efc6",
       "en_sha256": "15614f6cd324f23484ffe7e680199ab9d56887e9fe67abdf720ef98c5132e49b",
       "origin": "ai"
     },
     "dataList[id=90107601].successDesc[#0]": {
-      "pl": "Ciało zostało oswobodzone od linii kroplówki.\\n\\nGdy czerwona linia została wyciągnięta, ciało odzyskało wigor, jakby zdjęto z niego klątwę.\\n\\nMoże kroplówka nie dostarczała mu pokarmu, lecz wysysała go.",
+      "pl": "Ciało zostało oswobodzone od linii kroplówki.\n\nGdy czerwona linia została wyciągnięta, ciało odzyskało wigor, jakby zdjęto z niego klątwę.\n\nMoże kroplówka nie dostarczała mu pokarmu, lecz wysysała go.",
       "kr_sha256": "4e889a63da6b88075552132c2202f3d5d3fa6e28662b9a82a46ea837f78dec9e",
       "en_sha256": "f7c03b9cac5980cbe0dd4edbcc4122dfbfca14fa445139b967cf08060bcbc22a",
       "origin": "ai"
     },
     "dataList[id=90107701].failureDesc[#0]": {
-      "pl": "Nawet najbardziej zręczny lekarz nie sprawi, że każda operacja zakończy się sukcesem.\\n\\nTak więc porażka jest naturalna, nawet gdy lekarzy jest wielu.\\n\\nCo tu począć?\\n\\nTrzeba jak zawsze znieść ból i wracać kulawym krokiem.",
+      "pl": "Nawet najbardziej zręczny lekarz nie sprawi, że każda operacja zakończy się sukcesem.\n\nTak więc porażka jest naturalna, nawet gdy lekarzy jest wielu.\n\nCo tu począć?\n\nTrzeba jak zawsze znieść ból i wracać kulawym krokiem.",
       "kr_sha256": "f196b73c0e580eccfee3b5d997ced57122e90046a6911bc051eedbdbdbf9b341",
       "en_sha256": "1a5ef820d35142e48c17f992648c6e3acf14efadd3d1820e0d325825fe23a5d1",
       "origin": "ai"
     },
     "dataList[id=90107701].successDesc[#0]": {
-      "pl": "'Zostanie najnowszym pacjentem naszego szpitala.'\\n\\n'To mały ogród i przystań.'\\n\\n'Zaprzyjaźni się z pozostałymi pacjentami.'\\n\\n'Nie będzie bolało; środków znieczulających mamy pod dostatkiem.'\\n\\nNabawiliśmy się po drodze wielu ran, wielkich i małych.\\n\\nCzy dotyczą ciała, czy umysłu — rany wymagają opatrzenia na czas.\\n\\nJeśli pozwolimy im wróść w bliznę, nie zejdą na pewno.",
+      "pl": "'Zostanie najnowszym pacjentem naszego szpitala.'\n\n'To mały ogród i przystań.'\n\n'Zaprzyjaźni się z pozostałymi pacjentami.'\n\n'Nie będzie bolało; środków znieczulających mamy pod dostatkiem.'\n\nNabawiliśmy się po drodze wielu ran, wielkich i małych.\n\nCzy dotyczą ciała, czy umysłu — rany wymagają opatrzenia na czas.\n\nJeśli pozwolimy im wróść w bliznę, nie zejdą na pewno.",
       "kr_sha256": "7c084a8625bcf9904ae99c14d870e726dd546549d3920f4daeb7f8db4aecac76",
       "en_sha256": "200c5a6ed01c1cb762d2fd82eea0702d8e8fd22e8c4e85f81af5da5c53f82419",
       "origin": "ai"
@@ -835,13 +835,13 @@
       "origin": "ai"
     },
     "dataList[id=90107801].failureDesc[#0]": {
-      "pl": "Niestety, krwi wylano więcej, niż się spodziewano.\\n\\nUpadasz na podłogę, jakbyś to ty stał się młotem.\\n\\nNasycony ciężarem krwi, łeb podnosi się z podłogi i znów wycelowuje w sufit.",
+      "pl": "Niestety, krwi wylano więcej, niż się spodziewano.\n\nUpadasz na podłogę, jakbyś to ty stał się młotem.\n\nNasycony ciężarem krwi, łeb podnosi się z podłogi i znów wycelowuje w sufit.",
       "kr_sha256": "5525fe63db449fdd93683ef4d51fa952de693dda990e00fd801afb09ce5fd0b0",
       "en_sha256": "2d6c06f72d962afe321f9247afde7cf0164de1d6e2afc1139eabcb54471dd45d",
       "origin": "ai"
     },
     "dataList[id=90107801].successDesc[#0]": {
-      "pl": "Kolba na plecach napełnia się czerwienią.\\n\\nNasycony ciężarem krwi, łeb podnosi się z podłogi i znów wycelowuje w sufit.",
+      "pl": "Kolba na plecach napełnia się czerwienią.\n\nNasycony ciężarem krwi, łeb podnosi się z podłogi i znów wycelowuje w sufit.",
       "kr_sha256": "ab55fb9c4cbaf141600841bd5f9acf0cad9be7ab03214878a70e271b8ca6a4a0",
       "en_sha256": "eec3064601f9345451c72d0f5f707758c8eff2e96b97f6c8cc230422ef742e9b",
       "origin": "ai"
@@ -853,13 +853,13 @@
       "origin": "ai"
     },
     "dataList[id=90107901].failureDesc[#0]": {
-      "pl": "Myśleliśmy, że już go odrwaliśmy, lecz naprzód nie zdołaliśmy ruszyć.\\n\\nWidząc, jak do samego końca czepia się poł okrycia, czujesz opadnięcie sił, związany przerażającą zawziętością.",
+      "pl": "Myśleliśmy, że już go odrwaliśmy, lecz naprzód nie zdołaliśmy ruszyć.\n\nWidząc, jak do samego końca czepia się poł okrycia, czujesz opadnięcie sił, związany przerażającą zawziętością.",
       "kr_sha256": "34c1e71ccf02a257c24bbcbb58712564481b6606ffb5e3ef68dda9b66038279e",
       "en_sha256": "9ad716eceb4cd10eb999f829c3e038998705f95cc054bf831a9e0bd08444aa74",
       "origin": "ai"
     },
     "dataList[id=90107901].successDesc[#0]": {
-      "pl": "Próba lekkiego zdjęcia jej to niczym strzepnięcie kurzu\\n\\nZniewaga dla chciwości, która nie chciała osłabnąć nawet po wciśnięciu w nią głowy.\\n\\nNie pozostało nic innego, jak patrzeć, jak sięga dłoń.",
+      "pl": "Próba lekkiego zdjęcia jej to niczym strzepnięcie kurzu\n\nZniewaga dla chciwości, która nie chciała osłabnąć nawet po wciśnięciu w nią głowy.\n\nNie pozostało nic innego, jak patrzeć, jak sięga dłoń.",
       "kr_sha256": "75e73b9fafd6e6deda8dd1c21620f491eb42a70d9ee6e28d4816a807b89b1990",
       "en_sha256": "6bbaa8125f92554458f18e78c8ab5431136ca20a9651ffd11944fba0234e289c",
       "origin": "ai"
@@ -871,13 +871,13 @@
       "origin": "ai"
     },
     "dataList[id=90107902].failureDesc[#0]": {
-      "pl": "Zaniedbano podobno podstawową grzeczność: otarcie potu z dłoni, zanim wyciągnie się ją na uścisęk.\\n\\nTwoja dłoń się wyślizgnęła, a opróżniony chwyt wygina się, jakby szukał kolejnej lewej dłoni.\\n\\nLecz już nie próbuje bezładnie łapać rzeczy; sama próba najwyraźniej nasyciła jego głód.",
+      "pl": "Zaniedbano podobno podstawową grzeczność: otarcie potu z dłoni, zanim wyciągnie się ją na uścisęk.\n\nTwoja dłoń się wyślizgnęła, a opróżniony chwyt wygina się, jakby szukał kolejnej lewej dłoni.\n\nLecz już nie próbuje bezładnie łapać rzeczy; sama próba najwyraźniej nasyciła jego głód.",
       "kr_sha256": "dbf8a3350e9ea62b0718bfe41125231f024d691dd63ba11bd8463180248fdd01",
       "en_sha256": "0289d188b70480fba5a0177e5bf2b82ada5707842c1efcb3c0b71a2892e80ade",
       "origin": "ai"
     },
     "dataList[id=90107902].successDesc[#0]": {
-      "pl": "Przytulić to objąć drugiego.\\n\\nPalce, które wyciągały się, by łapać rzeczy, po raz pierwszy splotły się z czyimiś przydatkami.\\n\\nW cicho splecionych palcach tliło się ciepło krwi, która zaczynała krążyć.\\n\\nI tak sztywna chciwość puściła.",
+      "pl": "Przytulić to objąć drugiego.\n\nPalce, które wyciągały się, by łapać rzeczy, po raz pierwszy splotły się z czyimiś przydatkami.\n\nW cicho splecionych palcach tliło się ciepło krwi, która zaczynała krążyć.\n\nI tak sztywna chciwość puściła.",
       "kr_sha256": "9ce7fe6cb58ad391147c4499eca47f4b113dc70fc5d981f212b802030bdb1ae2",
       "en_sha256": "a93094b52feb11bfc3e00a621896a51fdb3c897b239823eae7da9c2d057c0935",
       "origin": "ai"
@@ -889,13 +889,13 @@
       "origin": "ai"
     },
     "dataList[id=90110001].failureDesc[#0]": {
-      "pl": "{0} mija gliniane laleczki i staje przed istotą.\\n\\nGrzesznik podnosi klocek i próbuje wpiąć go w szparę, lecz forma istoty zmieniła się zbyt bardzo. Nie ma już miejsca na klocek.\\nKlik. Klik.\\nLedwo słyszalny odgłos robi się coraz wyraźniejszy.\\nTo dźwięk zazębiających się, obracających się klocków.\\n{0} niepewnie podnosi wzrok na groźno narastający łoskot.\\nTarcza ma już barwę ciemną i gęstą jak nocne niebo, iskrząc światłem.\\n\\n{0} szybko usiłuje wycofać się z tej złowrogiej przemiany, przełykając ślinę ze strachu...\\nlecz wszystkie gliniane laleczki w tępych, hipnotycznych ruchach chwytają {0}, więżąc Grzesznika na miejscu.\\nDopiero otrząsnąwszy się z nich wszystkich, {0} zdołał wreszcie umknąć w bezpieczne miejsce.",
+      "pl": "{0} mija gliniane laleczki i staje przed istotą.\n\nGrzesznik podnosi klocek i próbuje wpiąć go w szparę, lecz forma istoty zmieniła się zbyt bardzo. Nie ma już miejsca na klocek.\nKlik. Klik.\nLedwo słyszalny odgłos robi się coraz wyraźniejszy.\nTo dźwięk zazębiających się, obracających się klocków.\n{0} niepewnie podnosi wzrok na groźno narastający łoskot.\nTarcza ma już barwę ciemną i gęstą jak nocne niebo, iskrząc światłem.\n\n{0} szybko usiłuje wycofać się z tej złowrogiej przemiany, przełykając ślinę ze strachu...\nlecz wszystkie gliniane laleczki w tępych, hipnotycznych ruchach chwytają {0}, więżąc Grzesznika na miejscu.\nDopiero otrząsnąwszy się z nich wszystkich, {0} zdołał wreszcie umknąć w bezpieczne miejsce.",
       "kr_sha256": "611f1e7e1cf9667e6f3cb67838fa481dc715639d03005279e3f3a59cf0e20b46",
       "en_sha256": "732bf6492b87ad4dc045076bd5ffed43fa9f7a0097fe4093a830baf8d2d53937",
       "origin": "ai"
     },
     "dataList[id=90110001].successDesc[#0]": {
-      "pl": "{0} mija gliniane laleczki i staje przed istotą.\\n\\nGrzesznik podnosi klocek i próbuje wpiąć go w szparę, lecz forma istoty zmieniła się zbyt bardzo. Nie ma już miejsca na klocek.\\nKlik. Klik.\\nLedwo słyszalny odgłos robi się coraz wyraźniejszy.\\nTo dźwięk zazębiających się, obracających się klocków.\\n{0} niepewnie podnosi wzrok na groźno narastający łoskot.\\nTarcza ma już barwę ciemną i gęstą jak nocne niebo, iskrząc światłem.\\n\\n{0} szybko wycofuje się z tej złowrogiej przemiany, przełykając ślinę ze strachu.",
+      "pl": "{0} mija gliniane laleczki i staje przed istotą.\n\nGrzesznik podnosi klocek i próbuje wpiąć go w szparę, lecz forma istoty zmieniła się zbyt bardzo. Nie ma już miejsca na klocek.\nKlik. Klik.\nLedwo słyszalny odgłos robi się coraz wyraźniejszy.\nTo dźwięk zazębiających się, obracających się klocków.\n{0} niepewnie podnosi wzrok na groźno narastający łoskot.\nTarcza ma już barwę ciemną i gęstą jak nocne niebo, iskrząc światłem.\n\n{0} szybko wycofuje się z tej złowrogiej przemiany, przełykając ślinę ze strachu.",
       "kr_sha256": "652b41a9af46f555d181433e62c1cb106fa020628c114f4bbbd47cb75475f732",
       "en_sha256": "11037783f5a5700bff0c0553baabc44bb00cd4ba5ed268d4a4587cc80a87e5b7",
       "origin": "ai"
@@ -907,13 +907,13 @@
       "origin": "ai"
     },
     "dataList[id=90110101].failureDesc[#0]": {
-      "pl": "{0} wyrwał najmniejszy telepol.\\n\\nDobiega cichy, ostrzegawczy warkot; iskra śmiga w górę po telepolu.\\n\\n{0} błyskawicznie upuścił telepol, lecz było za późno.\\n\\n{0} wraca pustymi rękami, przysmażony gromem.",
+      "pl": "{0} wyrwał najmniejszy telepol.\n\nDobiega cichy, ostrzegawczy warkot; iskra śmiga w górę po telepolu.\n\n{0} błyskawicznie upuścił telepol, lecz było za późno.\n\n{0} wraca pustymi rękami, przysmażony gromem.",
       "kr_sha256": "75cd678ffe20093ae68d3abe8b612b13778c204e332b3e463735df84e1542619",
       "en_sha256": "599d2a49b46e2a48c9b51ac36751d33e7e949527d8a27eac821caf50ac3c4f40",
       "origin": "ai"
     },
     "dataList[id=90110101].successDesc[#0]": {
-      "pl": "{0} wyrwał najmniejszy telepol.\\n\\nDobiega cichy, ostrzegawczy warkot, ale na tym koniec.\\n\\nMoże ten stopień wtargnięcia był do zniesienia.\\n\\nUlżeni opuszczamy miejsce, wciąż pełne piorunów.",
+      "pl": "{0} wyrwał najmniejszy telepol.\n\nDobiega cichy, ostrzegawczy warkot, ale na tym koniec.\n\nMoże ten stopień wtargnięcia był do zniesienia.\n\nUlżeni opuszczamy miejsce, wciąż pełne piorunów.",
       "kr_sha256": "38dc60fae0eafaf07a703a66e147713f2b5505082baf75263698795067b8f43d",
       "en_sha256": "a1ff9c86dace8b0e0a7edc5802bc22e621c32346344e1a7c64981125c24094ae",
       "origin": "ai"
@@ -925,13 +925,13 @@
       "origin": "ai"
     },
     "dataList[id=90110301].failureDesc[#0]": {
-      "pl": "{0} chwycił kocioł i zdjął go z ognia...\\n\\n... lecz potknął się o wystający kamień, oblewając pozostałych Grzeszników gorącym gulaszem.\\n\\n'O-o nie, wszystko w porządku? Musiało być bardzo gorące.'\\n'Mimo wszystko dziękuję. Zachowajcie kocioł...'\\n\\nPłomień ogniska podziękował nam, choć trochę z przeprosinami.",
+      "pl": "{0} chwycił kocioł i zdjął go z ognia...\n\n... lecz potknął się o wystający kamień, oblewając pozostałych Grzeszników gorącym gulaszem.\n\n'O-o nie, wszystko w porządku? Musiało być bardzo gorące.'\n'Mimo wszystko dziękuję. Zachowajcie kocioł...'\n\nPłomień ogniska podziękował nam, choć trochę z przeprosinami.",
       "kr_sha256": "63cf01639923cc75eaa44c2a759f17342aac9ce4e0c77fb21949ed2a309f1130",
       "en_sha256": "b90067576bc25bb5a6920f094ea10f95b670bd8e65b2cd45f6adb566c7e5f262",
       "origin": "ai"
     },
     "dataList[id=90110301].successDesc[#0]": {
-      "pl": "{0} chwycił kocioł i zdjął go z ognia.\\n\\nDłoń lekko się poparzyła, ale nic poważnego.\\n\\n'Dziękuję. Zachowajcie kocioł.'\\n\\nPłomień ogniska podziękował nam.",
+      "pl": "{0} chwycił kocioł i zdjął go z ognia.\n\nDłoń lekko się poparzyła, ale nic poważnego.\n\n'Dziękuję. Zachowajcie kocioł.'\n\nPłomień ogniska podziękował nam.",
       "kr_sha256": "c55826af048344aa16011b4d72e20ad2776b765e3c2a6a768b7411a88814063e",
       "en_sha256": "8a06974dd187254718338fc515e2062c9765632f3f8eb980eda4033fa42f9c51",
       "origin": "ai"
@@ -943,13 +943,13 @@
       "origin": "ai"
     },
     "dataList[id=90200301].failureDesc[#0]": {
-      "pl": "Ostrożnie kroczymy w gęstą mgłę.\\nDookoła rozbrzmiewają przeraźliwe wycia.\\n\\nNie sposób już rozróżnić, gdzie przód, a gdzie tył.\\nJedyne, co możemy robić, to iść dalej.\\nPo chwili przerażające stało się samo robienie kroku.\\n\\nMgła gęstnieje.\\nCzujesz, że już nie zdołasz się z niej wydostać.",
+      "pl": "Ostrożnie kroczymy w gęstą mgłę.\nDookoła rozbrzmiewają przeraźliwe wycia.\n\nNie sposób już rozróżnić, gdzie przód, a gdzie tył.\nJedyne, co możemy robić, to iść dalej.\nPo chwili przerażające stało się samo robienie kroku.\n\nMgła gęstnieje.\nCzujesz, że już nie zdołasz się z niej wydostać.",
       "kr_sha256": "979b856ae77a149b1e843ef64cedec5d42947354dd35ff9263e1af3e35c11cee",
       "en_sha256": "c0fbab3f7c00cbd3f83a95565b38ad2c55178da6cd2f6f4314b2997b349063b5",
       "origin": "ai"
     },
     "dataList[id=90200301].successDesc[#0]": {
-      "pl": "Ostrożnie kroczymy w gęstą mgłę.\\nDookoła rozbrzmiewają przeraźliwe wycia.\\n\\nNie sposób już rozróżnić, gdzie przód, a gdzie tył.\\nJedyne, co możemy robić, to iść dalej.\\n\\nW pewnym momencie mgła się rozproszyła,\\na naprzeciw czekała trybuna z bezkresnego popiołu.\\n\\nWtedy pojęliśmy, że to nie była mgła.",
+      "pl": "Ostrożnie kroczymy w gęstą mgłę.\nDookoła rozbrzmiewają przeraźliwe wycia.\n\nNie sposób już rozróżnić, gdzie przód, a gdzie tył.\nJedyne, co możemy robić, to iść dalej.\n\nW pewnym momencie mgła się rozproszyła,\na naprzeciw czekała trybuna z bezkresnego popiołu.\n\nWtedy pojęliśmy, że to nie była mgła.",
       "kr_sha256": "4fbe67e3c8a675260733d17862a427f0eb093b94a0b5ee8a314b9beed82cc4f8",
       "en_sha256": "7d96afa7991d447ce4050ce420ea7f519790dc20019b28422bf5dbc73f294d93",
       "origin": "ai"
@@ -961,13 +961,13 @@
       "origin": "ai"
     },
     "dataList[id=90200302].failureDesc[#0]": {
-      "pl": "Wpatrywałeś się w tamte rzeczy podobne do oczu.\\nOdpowiedziało spojrzeniem, śpiewając bezkresną rozpacz.\\n\\nLedwo pomyślałeś, że figura zdaje się większa niż przed chwilą,\\npochłonęła nas mgła.",
+      "pl": "Wpatrywałeś się w tamte rzeczy podobne do oczu.\nOdpowiedziało spojrzeniem, śpiewając bezkresną rozpacz.\n\nLedwo pomyślałeś, że figura zdaje się większa niż przed chwilą,\npochłonęła nas mgła.",
       "kr_sha256": "5f26ad2e6d851c0f72cb4117b5efccc0c17a00d4bffb80e06973eeb7902d70c5",
       "en_sha256": "35b73109c3ab96dccdc52a306defd5d65e12ddb238d4a0d752979adbac39d328",
       "origin": "ai"
     },
     "dataList[id=90200302].successDesc[#0]": {
-      "pl": "Wpatrywałeś się w tamte rzeczy podobne do oczu.\\nTwój przenikliwy wzrok zderzył się z pieśnią\\nbezkresnej rozpaczy i zawodzących oczodołów.\\n\\nWtedy pojąłeś, że nie mgła stała ci przed twarzą.\\nTo, co brałeś za jego oczy i usta,\\nokazało się figlem cieni.\\n\\nA kiedy zrozumiałeś, że jego wycie to jedynie świst wiatru,\\nwszystko zniknęło.",
+      "pl": "Wpatrywałeś się w tamte rzeczy podobne do oczu.\nTwój przenikliwy wzrok zderzył się z pieśnią\nbezkresnej rozpaczy i zawodzących oczodołów.\n\nWtedy pojąłeś, że nie mgła stała ci przed twarzą.\nTo, co brałeś za jego oczy i usta,\nokazało się figlem cieni.\n\nA kiedy zrozumiałeś, że jego wycie to jedynie świst wiatru,\nwszystko zniknęło.",
       "kr_sha256": "526e15d8ae49484494322046940b3997164a5ca850d823c645b658495749da68",
       "en_sha256": "f555d33ad40b083c5cb30c10ace73fac4b68afc92273724b41adce14b6d1a587",
       "origin": "ai"
@@ -979,13 +979,13 @@
       "origin": "ai"
     },
     "dataList[id=90200501].failureDesc[#0]": {
-      "pl": "Z każdą rozwiązaną liną jęk staje się głośniejszy.\\n\\nW trumnie nie ma jednego.\\nKilka postaci tuli się do siebie, wszystkie płaczą.\\n\\nTrumna pęka, a one wypadają na zewnątrz.",
+      "pl": "Z każdą rozwiązaną liną jęk staje się głośniejszy.\n\nW trumnie nie ma jednego.\nKilka postaci tuli się do siebie, wszystkie płaczą.\n\nTrumna pęka, a one wypadają na zewnątrz.",
       "kr_sha256": "8e8a399b7e106edeff96bda867b002a2a37772578e8389ca7c184253baea5107",
       "en_sha256": "d14d1a5431f9c037751c7b2a68e1e3816ede14b64b8f3befc97c8d543ebe45ac",
       "origin": "ai"
     },
     "dataList[id=90200501].successDesc[#0]": {
-      "pl": "Z każdą rozwiązaną liną jęk staje się głośniejszy.\\n\\nCzujesz współczucie dla uwięzionej istoty.\\n\\nRozwiązując liny, zaczynasz szlochać\\nw rytm ich zawodzenia.\\n\\nJeden rozwiązany węzeł niesie smutek.\\nJeden rozwiązany węzeł niesie tęsknotę.\\n\\nGdy ostatni został rozwiązany,\\nokazało się, że w środku nie ma nikogo.\\n\\nZakłopotany obejrzałeś wnętrze\\ni znalazłeś pojedynczego, rubinowego żuka.",
+      "pl": "Z każdą rozwiązaną liną jęk staje się głośniejszy.\n\nCzujesz współczucie dla uwięzionej istoty.\n\nRozwiązując liny, zaczynasz szlochać\nw rytm ich zawodzenia.\n\nJeden rozwiązany węzeł niesie smutek.\nJeden rozwiązany węzeł niesie tęsknotę.\n\nGdy ostatni został rozwiązany,\nokazało się, że w środku nie ma nikogo.\n\nZakłopotany obejrzałeś wnętrze\ni znalazłeś pojedynczego, rubinowego żuka.",
       "kr_sha256": "06d0ff4c23b8ee1e91349dd3e3eb133305cfea7a19c8c2826051713045616174",
       "en_sha256": "afdcb0d6e1bd77929ce4e2103a06bc38bce425d000ac0c2aafb1abc51f1807a2",
       "origin": "ai"
@@ -997,13 +997,13 @@
       "origin": "ai"
     },
     "dataList[id=90200502].failureDesc[#0]": {
-      "pl": "Odrzuciłeś chłodne uczucie i ruszyłeś dalej.\\n\\nLecz to wrażenie trwa,\\nmimo długiej drogi.\\n\\nW pewnym momencie zatrzymałeś się i obejrzałeś\\n— tam była dłoń.\\n\\nPołączona z nienaturalnie wychudzonym, czerwonym ramieniem.\\n\\nUchwyciło ono swojej oniemiałej ofiary.\\nDo jęku trumny dołączył znajomy ton.",
+      "pl": "Odrzuciłeś chłodne uczucie i ruszyłeś dalej.\n\nLecz to wrażenie trwa,\nmimo długiej drogi.\n\nW pewnym momencie zatrzymałeś się i obejrzałeś\n— tam była dłoń.\n\nPołączona z nienaturalnie wychudzonym, czerwonym ramieniem.\n\nUchwyciło ono swojej oniemiałej ofiary.\nDo jęku trumny dołączył znajomy ton.",
       "kr_sha256": "4b1a2c5ef93e060b611919a03fd11a5f18ef214abb366a0f91e79718d3273ea7",
       "en_sha256": "528ce37db50ffd2d2d29c1cb804e517e7a1bd59efaa09d943fc1983e69a0ba3a",
       "origin": "ai"
     },
     "dataList[id=90200502].successDesc[#0]": {
-      "pl": "Czerwone ramiona wyginają się w powietrzu,\\njakby błagały, by ich nie zostawiać.\\n\\nAle po drugim spojrzeniu\\nto raczej dziękują, że pozostawiono je w spokoju.\\n\\nChoć jęk nie ustał,\\nszloch zdaje się nieco ucichnąć.",
+      "pl": "Czerwone ramiona wyginają się w powietrzu,\njakby błagały, by ich nie zostawiać.\n\nAle po drugim spojrzeniu\nto raczej dziękują, że pozostawiono je w spokoju.\n\nChoć jęk nie ustał,\nszloch zdaje się nieco ucichnąć.",
       "kr_sha256": "1f8ff54f1281a3a285103b4576e5afeb17657b4ffdb449b91cc880178a02c665",
       "en_sha256": "785f3cd86fd8ff3cc19493c8c313c6529f723aa62aefb7db60fae488ad85e86f",
       "origin": "ai"
@@ -1015,13 +1015,13 @@
       "origin": "ai"
     },
     "dataList[id=90200601].failureDesc[#0]": {
-      "pl": "„Na pewno dobrze odczytałeś zapis?”\\n\\n„Ciałem takim jak twoje nie zdołasz spełnić umowy spisanej tutaj!”\\n\\nPapier oblał podłogę kawą,\\nsypiąc obelgi.\\n\\nNim zdążyliśmy cokolwiek wykręcić,\\nzostaliśmy wyrzuceni.",
+      "pl": "„Na pewno dobrze odczytałeś zapis?”\n\n„Ciałem takim jak twoje nie zdołasz spełnić umowy spisanej tutaj!”\n\nPapier oblał podłogę kawą,\nsypiąc obelgi.\n\nNim zdążyliśmy cokolwiek wykręcić,\nzostaliśmy wyrzuceni.",
       "kr_sha256": "a9b1a67c450d2d592c0c86046a6c348c89c28423db4c364d821e66a63d49ce32",
       "en_sha256": "1d847d1555954ae77fa0825943f0d774d1147df2829528fff622623e93293242",
       "origin": "ai"
     },
     "dataList[id=90200601].successDesc[#0]": {
-      "pl": "„Rozpoznałeś to?”\\n\\nPapier załomotał w niedowierzaniu.\\n\\n„Cóż, skoro nalegasz, wiedząc, co cię czeka…”\\n\\nZrobił krok w tył, maczając się w kawie.\\nWtedy żołnierz z papieru\\nnagle rzucił się na ciebie.\\n\\n„Nie powinno się lekceważyć wytrzymałości papieru.”\\n\\nNim zdążyłeś odpedzać na ten osobliwy głos,\\nżołnierz uderzył.",
+      "pl": "„Rozpoznałeś to?”\n\nPapier załomotał w niedowierzaniu.\n\n„Cóż, skoro nalegasz, wiedząc, co cię czeka…”\n\nZrobił krok w tył, maczając się w kawie.\nWtedy żołnierz z papieru\nnagle rzucił się na ciebie.\n\n„Nie powinno się lekceważyć wytrzymałości papieru.”\n\nNim zdążyłeś odpedzać na ten osobliwy głos,\nżołnierz uderzył.",
       "kr_sha256": "de435e13a0fa915a467accf82434cba74354b747f5645adfc447ae1047754a20",
       "en_sha256": "a0da9d58476568228722ed25d856d031564e8603f8c39bff36b92aa17a978641",
       "origin": "ai"
@@ -1033,13 +1033,13 @@
       "origin": "ai"
     },
     "dataList[id=90200602].failureDesc[#0]": {
-      "pl": "„Tak odrzucasz ludzi?”\\n\\nZirytowany papier skrupił się.\\n\\n„Istnieją podstawy przyzwoitej rozmowy.\\nNie mam ochoty gadać z kimś,\\nkto nie szanuje tych podstaw.”\\n\\nNim zdążyliśmy cokolwiek wykręcić,\\nzostaliśmy wyrzuceni.",
+      "pl": "„Tak odrzucasz ludzi?”\n\nZirytowany papier skrupił się.\n\n„Istnieją podstawy przyzwoitej rozmowy.\nNie mam ochoty gadać z kimś,\nkto nie szanuje tych podstaw.”\n\nNim zdążyliśmy cokolwiek wykręcić,\nzostaliśmy wyrzuceni.",
       "kr_sha256": "bfad47ff46e4717e0507f45765160755f02cc974a9446a6f340bfc85fefa524f",
       "en_sha256": "f0656dbc120c509739664fe5d06de23f6f22a31766646b78f5efd2c6564c85fa",
       "origin": "ai"
     },
     "dataList[id=90200602].successDesc[#0]": {
-      "pl": "„Dziękuję. Ułatwiłeś robotę.”\\n\\nPapierowi żołnierze obok\\nzaczynają walczyć między sobą.\\n\\nPo chwili ciała pokonanych żołnierzy się rwą,\\nwybuchając żurawiami z papieru.\\n\\nJeden z żurawi pełzna twoim kierunku.\\n\\n„Zaopiekuj się dobrze tym arkuszem.”\\n\\nZadowolona kartka nasącza się kawą.",
+      "pl": "„Dziękuję. Ułatwiłeś robotę.”\n\nPapierowi żołnierze obok\nzaczynają walczyć między sobą.\n\nPo chwili ciała pokonanych żołnierzy się rwą,\nwybuchając żurawiami z papieru.\n\nJeden z żurawi pełzna twoim kierunku.\n\n„Zaopiekuj się dobrze tym arkuszem.”\n\nZadowolona kartka nasącza się kawą.",
       "kr_sha256": "ce2784cf7525f763f258d31822bddd3712a207cb46ccb6c57d2c9eb6fbfde759",
       "en_sha256": "377571535f799b479fb38057a20212c8ef6a47fb03931b3283f4aa770de32ceb",
       "origin": "ai"

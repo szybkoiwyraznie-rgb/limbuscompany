@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20107_1].dlg": {
-      "pl": "Poczuję ciężar lufy, spoczywający na moich trzewiach.\\nNiech przeklęta kula przebije je na wylot...!",
+      "pl": "Poczuję ciężar lufy, spoczywający na moich trzewiach.\nNiech przeklęta kula przebije je na wylot...!",
       "kr_sha256": "00e22529f9435183cfc20ee057daa6460e1d52291a58834906927a7c7d54a7f9",
       "en_sha256": "e599d9e5255c5ad68b8ff4d2c6ab1955e7bcccfeb744ace0c01645f646e84412",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20108_5].dlg": {
-      "pl": "konstytucja wszechświata w ślad za jedynym,\\nnieuchronnym obrotem—Trisāhasramahāsāhasra (三千大天)!",
+      "pl": "konstytucja wszechświata w ślad za jedynym,\nnieuchronnym obrotem—Trisāhasramahāsāhasra (三千大天)!",
       "kr_sha256": "72b2635ef9a9365ccb4f17689eca6c07ec1d6912a3ddb6c1c21a146f912fd1f4",
       "en_sha256": "98e1083b076acec00c25dd5b77aba0f615d2f2c3bd3e4514e3186e309ff6a31a",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_20108_1].dlg": {
-      "pl": "Niech mnogie światy pięciuset tysięcy\\nnayuta asaṃkhyeya znowu się zabarwią.",
+      "pl": "Niech mnogie światy pięciuset tysięcy\nnayuta asaṃkhyeya znowu się zabarwią.",
       "kr_sha256": "ab96ad7294b4a7cbfe219fc3e711a192a16df459e6e82ba69402a0699f554cf5",
       "en_sha256": "444508d4a6e9250bc2c79ab3f205ae0213c4409f696eea6ae80d8db234924510",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_20108_2].dlg": {
-      "pl": "W nich przyjdę odwiedzić siebie,\\nrozbitego na kalapy,\\nktórego niezliczone kalpy przyszłości legły rozszarpane.",
+      "pl": "W nich przyjdę odwiedzić siebie,\nrozbitego na kalapy,\nktórego niezliczone kalpy przyszłości legły rozszarpane.",
       "kr_sha256": "0b966a3a12dc8defe57f3b678eb52fe1640e7201afd17a27cf2032b4680dbe3c",
       "en_sha256": "e1d2defcc706fc72eb10493d724dca452943dbe65881ddcd82e72388bfc21415",
       "origin": "ai"
@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_20109_2].dlg": {
-      "pl": "Punkty proksymalny i dystalny przecinają łuk,\\nssawka motyla przeszywa obwódkę nektarników.",
+      "pl": "Punkty proksymalny i dystalny przecinają łuk,\nssawka motyla przeszywa obwódkę nektarników.",
       "kr_sha256": "0fb55fda39683ddde04f6a49cc4da25239bbab27b913766105418863a233bc0e",
       "en_sha256": "465129d7ec454f6c9032bc463c692be6ac23752679c8018b8dca9b0a78291a34",
       "origin": "ai"

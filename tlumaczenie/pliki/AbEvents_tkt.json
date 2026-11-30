@@ -7,13 +7,13 @@
       "origin": "ai"
     },
     "dataList[id=1051101].failureDesc[#0]": {
-      "pl": "{0} ze zdziwieniem zauważył, że nikt, łącznie z samym pracownikiem, nie spostrzegł, iż ten przespał dwie pełne godziny.\\n\\n\"Ck, ck. To rzuca cień na wizerunek naszej fabryki.\"\\n\\n\"Zwalniam cię. Wynoś się.\"\\n\\nCoś było nie tak, lecz było już za późno.\\n\\nPracownik bardzo powoli osunął się na kolana, łzy napierały mu do oczu, lecz właściciel fabryki nawet nie mrugnął, zanim odwrócił się i opuścił pomieszczenie.\\n\\nPozostaliśmy sami z powolnym, rozdzierającym zawodzeniem pracownika.",
+      "pl": "{0} ze zdziwieniem zauważył, że nikt, łącznie z samym pracownikiem, nie spostrzegł, iż ten przespał dwie pełne godziny.\n\n\"Ck, ck. To rzuca cień na wizerunek naszej fabryki.\"\n\n\"Zwalniam cię. Wynoś się.\"\n\nCoś było nie tak, lecz było już za późno.\n\nPracownik bardzo powoli osunął się na kolana, łzy napierały mu do oczu, lecz właściciel fabryki nawet nie mrugnął, zanim odwrócił się i opuścił pomieszczenie.\n\nPozostaliśmy sami z powolnym, rozdzierającym zawodzeniem pracownika.",
       "kr_sha256": "46aa059ad62ba00c4c97187312130e4b9d4f736932a42c57efc91f09eb1616da",
       "en_sha256": "b86e43261cc759f01f5608d772406b1836b29d91445e4dd261253e5255a2cd81",
       "origin": "ai"
     },
     "dataList[id=1051101].successDesc[#0]": {
-      "pl": "Rozejrzawszy się i pomyślawszy chwilę, {0} spostrzegł, że maszyna w fabryce pracuje na wysokich obrotach.\\n\\n{0} mówi, że dwie godziny snu mogły rzucać nadmierny ciężar na pozostałych pracowników...\\n\\ni nawet negatywnie odbić się na liniach produkcyjnych fabryki.\\n\\n\"Masz wprawne oko do problemów.\"\\n\\n\"Słyszeliście? Koniec z wymówkami — wracajcie do pracy.\"\\n\\nWłaściciel fabryki mierzy wzrokiem pracownika, który powoli schodzi ze schodów, po czym wręcza nam coś.\\n\\n\"Chciałem dać to mojemu pracownikowi w nagrodę za dobre wyniki, ale chyba nie dam. Proszę, weźcie.\"",
+      "pl": "Rozejrzawszy się i pomyślawszy chwilę, {0} spostrzegł, że maszyna w fabryce pracuje na wysokich obrotach.\n\n{0} mówi, że dwie godziny snu mogły rzucać nadmierny ciężar na pozostałych pracowników...\n\ni nawet negatywnie odbić się na liniach produkcyjnych fabryki.\n\n\"Masz wprawne oko do problemów.\"\n\n\"Słyszeliście? Koniec z wymówkami — wracajcie do pracy.\"\n\nWłaściciel fabryki mierzy wzrokiem pracownika, który powoli schodzi ze schodów, po czym wręcza nam coś.\n\n\"Chciałem dać to mojemu pracownikowi w nagrodę za dobre wyniki, ale chyba nie dam. Proszę, weźcie.\"",
       "kr_sha256": "2cc4473126f462d8fa776882900cd11735076522e812796e71794dbe6615a063",
       "en_sha256": "cc1c06a8cf949bee56a09a1c7b819155965b1f4db417e63cdb92067dbe8b418d",
       "origin": "ai"
@@ -31,13 +31,13 @@
       "origin": "ai"
     },
     "dataList[id=1051102].failureDesc[#0]": {
-      "pl": "{0} podkreślił, że pracownik żyje krótszymi dniami niż właściciel.\\n\\n\"I czemu miałbym to brać na siebie?\"\\n\\n\"Dziewięć minut, dwie godziny — nie ma różnicy. Nadal postanowiłeś spać w środku dnia pracy. Zwalniam cię.\"\\n\\nCoś było nie tak — lecz było już za późno.\\n\\nPracownik bardzo powoli osunął się na kolana, łzy napierały mu do oczu, lecz właściciel fabryki nawet nie mrugnął, zanim odwrócił się i opuścił pomieszczenie.\\n\\nPozostaliśmy sami z powolnym, rozdzierającym zawodzeniem pracownika.",
+      "pl": "{0} podkreślił, że pracownik żyje krótszymi dniami niż właściciel.\n\n\"I czemu miałbym to brać na siebie?\"\n\n\"Dziewięć minut, dwie godziny — nie ma różnicy. Nadal postanowiłeś spać w środku dnia pracy. Zwalniam cię.\"\n\nCoś było nie tak — lecz było już za późno.\n\nPracownik bardzo powoli osunął się na kolana, łzy napierały mu do oczu, lecz właściciel fabryki nawet nie mrugnął, zanim odwrócił się i opuścił pomieszczenie.\n\nPozostaliśmy sami z powolnym, rozdzierającym zawodzeniem pracownika.",
       "kr_sha256": "938cde1b05e3d4f601b1294057614a01920a4f3fa88f59b5b0d3dca2bfc5ff31",
       "en_sha256": "34929866f2bde139cd977aecbf5e5f6adfda6268f1f14a66f2541ce8cc7a4af9",
       "origin": "ai"
     },
     "dataList[id=1051102].successDesc[#0]": {
-      "pl": "{0} przechadzał chwilę między nimi dwojgiem, po czym pojął, że długość ich dni jest zupełnie różna.\\n\\nW oczach właściciela fabryki, który żyje ośmdziesięciogodzinnymi dniami, mogło wyglądać tak, jakby pracownik przespał dwie pełne godziny.\\n\\nLecz dla pracownika, który żyje tylko sześciogodzinnymi dniami, musiała to być zaledwie dziewięciominutowa drzemka. {0} przekazuje tę informację.\\n\\n\"Hm. Ile godzin dziennie pracujesz?\"\\n\\n\"P...i...ę...ć... g...o...d...z...i...n...\"\\n\\n\"Hm, tak. Brzmi wiarygodnie. Tym razem przejdzie mi to płazem, lecz uważaj, by nie popełnić tego błędu ponownie.\"\\n\\nPo tych słowach właściciel mija pracownika.\\n\\nPracownik bardzo powoli skłonił się przed nami z wdzięczności, po czym zostawił coś w naszych dłoniach.",
+      "pl": "{0} przechadzał chwilę między nimi dwojgiem, po czym pojął, że długość ich dni jest zupełnie różna.\n\nW oczach właściciela fabryki, który żyje ośmdziesięciogodzinnymi dniami, mogło wyglądać tak, jakby pracownik przespał dwie pełne godziny.\n\nLecz dla pracownika, który żyje tylko sześciogodzinnymi dniami, musiała to być zaledwie dziewięciominutowa drzemka. {0} przekazuje tę informację.\n\n\"Hm. Ile godzin dziennie pracujesz?\"\n\n\"P...i...ę...ć... g...o...d...z...i...n...\"\n\n\"Hm, tak. Brzmi wiarygodnie. Tym razem przejdzie mi to płazem, lecz uważaj, by nie popełnić tego błędu ponownie.\"\n\nPo tych słowach właściciel mija pracownika.\n\nPracownik bardzo powoli skłonił się przed nami z wdzięczności, po czym zostawił coś w naszych dłoniach.",
       "kr_sha256": "9152acf9f12db5e41990f8e3172ef27f476f907c39c9b61b89e3bb0f2f71a0b0",
       "en_sha256": "46c385b572a1259f52e041a0479fe130aeecca4f400955dac7a601ec76b31a98",
       "origin": "ai"
@@ -55,13 +55,13 @@
       "origin": "ai"
     },
     "dataList[id=1051201].failureDesc[#0]": {
-      "pl": "{0} twierdzi, że w ich rachubie jest coś nie tak.\\n\\nPozostali Grzesznicy dodają, że powinniśmy chyba zweryfikować tę kwotę. Ktoś zauważa, że akurat w pobliżu znajduje się biuro poboru.\\n\\nSzeptana gromada rośnie wokół zamieszania.\\n\\n\"Wygląda na to, że nie nosisz przy sobie zegarka.\"\\n\\n\"Co więcej, zakładasz spokój naszych poczciwych obywateli. Będę musiał pobrać od ciebie podatek.\"",
+      "pl": "{0} twierdzi, że w ich rachubie jest coś nie tak.\n\nPozostali Grzesznicy dodają, że powinniśmy chyba zweryfikować tę kwotę. Ktoś zauważa, że akurat w pobliżu znajduje się biuro poboru.\n\nSzeptana gromada rośnie wokół zamieszania.\n\n\"Wygląda na to, że nie nosisz przy sobie zegarka.\"\n\n\"Co więcej, zakładasz spokój naszych poczciwych obywateli. Będę musiał pobrać od ciebie podatek.\"",
       "kr_sha256": "0cc85641474e4da2e046573ca75c542ace007f21d2371a662e81961124ce1e40",
       "en_sha256": "82f22f0224478306ec422104efe9006557aa293d265ae5b37b1c77feedc9eed4",
       "origin": "ai"
     },
     "dataList[id=1051201].successDesc[#0]": {
-      "pl": "{0} twierdzi, że w ich rachubie jest coś nie tak.\\n\\nPozostali Grzesznicy dodają, że powinniśmy chyba zweryfikować tę kwotę. Ktoś zauważa, że akurat w pobliżu znajduje się biuro poboru.\\n\\nSzeptana gromada rośnie wokół zamieszania, a Pobieracz czasu w końcu ustępuje.\\n\\n\"Wygląda na to, że nie nosisz przy sobie zegarka.\"\\n\\n\"Na twoim miejscu nie szukałbym kłopotów.\"\\n\\nWyraźnie zirytowany przeszkodą Pobieracz czasu pomrukuje coś pod nosem i odchodzi; lecz najpierw przykleja coś do ubrania Grzesznika.",
+      "pl": "{0} twierdzi, że w ich rachubie jest coś nie tak.\n\nPozostali Grzesznicy dodają, że powinniśmy chyba zweryfikować tę kwotę. Ktoś zauważa, że akurat w pobliżu znajduje się biuro poboru.\n\nSzeptana gromada rośnie wokół zamieszania, a Pobieracz czasu w końcu ustępuje.\n\n\"Wygląda na to, że nie nosisz przy sobie zegarka.\"\n\n\"Na twoim miejscu nie szukałbym kłopotów.\"\n\nWyraźnie zirytowany przeszkodą Pobieracz czasu pomrukuje coś pod nosem i odchodzi; lecz najpierw przykleja coś do ubrania Grzesznika.",
       "kr_sha256": "39e1ee4ac599b91c74a5d5554a1e97e27f22f80b8142f07f351995e6f8e85299",
       "en_sha256": "c04275c84bdca9354cd5e1d4b84cefdcbaf836c700f53757c77f3c09b2de65c9",
       "origin": "ai"
@@ -73,13 +73,13 @@
       "origin": "ai"
     },
     "dataList[id=1051301].failureDesc[#0]": {
-      "pl": "Nie zdołałeś dogonić młodzieńca.\\n\\nNo cóż.",
+      "pl": "Nie zdołałeś dogonić młodzieńca.\n\nNo cóż.",
       "kr_sha256": "ddff0ee42b8e35d7dddccd768e0fc9721e3756296e31f330bda47950039389ad",
       "en_sha256": "015da14c2353236d27d84ef161e46b3677fe5f7a8160db819dce314e73227f69",
       "origin": "ai"
     },
     "dataList[id=1051301].successDesc[#0]": {
-      "pl": "Ledwo dogoniwszy młodzieńca, {0} pyta, co go tak spieszy.\\n\\nMłodzieniec wciąż zerka na zegarek, wyraźnie niecierpliwiąc się nawet dokończeniem pytania {0}. Co rusz przechadza się z miejsca na miejsce.\\n\\n\"Musisz pracować szybko, żeby zdobyć więcej czasu!\"\\n\\n\"Ten właściciel fabryki? Pewno ma o dziesięć godzin życia więcej niż ja!\"\\n\\n{0} nachyla się i pyta młodzieńca: \"na co zamierzasz zużyć cały ten czas?\"\\n\\n\"Im więcej czasu, tym więcej godzin mogę pracować! A, spóźniam się! Biegnę, pa!\"\\n\\nMłodzieniec pośpiesznie wpada do budynku.\\n\\nNigdy się nie dowiedzieliśmy, na co naprawdę chciał wydać cały ten czas.\\n\\nWygląda na to, że w pośpiechu coś upuścił...\\n\\nLecz jest już za daleko, by mu to oddać.",
+      "pl": "Ledwo dogoniwszy młodzieńca, {0} pyta, co go tak spieszy.\n\nMłodzieniec wciąż zerka na zegarek, wyraźnie niecierpliwiąc się nawet dokończeniem pytania {0}. Co rusz przechadza się z miejsca na miejsce.\n\n\"Musisz pracować szybko, żeby zdobyć więcej czasu!\"\n\n\"Ten właściciel fabryki? Pewno ma o dziesięć godzin życia więcej niż ja!\"\n\n{0} nachyla się i pyta młodzieńca: \"na co zamierzasz zużyć cały ten czas?\"\n\n\"Im więcej czasu, tym więcej godzin mogę pracować! A, spóźniam się! Biegnę, pa!\"\n\nMłodzieniec pośpiesznie wpada do budynku.\n\nNigdy się nie dowiedzieliśmy, na co naprawdę chciał wydać cały ten czas.\n\nWygląda na to, że w pośpiechu coś upuścił...\n\nLecz jest już za daleko, by mu to oddać.",
       "kr_sha256": "a84c2b5105e6bc761060c654ad3acb43d695f0f273ba8c8f1350c6dc92049089",
       "en_sha256": "702a2bd89251f61139b8dbc1e8a28b5806ca2ca97a8231def8f82b769eeabf73",
       "origin": "ai"
@@ -91,13 +91,13 @@
       "origin": "ai"
     },
     "dataList[id=1051302].failureDesc[#0]": {
-      "pl": "Pytasz starca: \"Jak możesz się tak uśmiechać, skoro jasne jest, że masz tak mało czasu?\"\\n\\nStarzec łagodnie się uśmiecha, po czym zaczyna coś pisać na kartce.\\n\\nNie mamy czasu na te bzdury.\\n\\nSpieszysz swoją drogą, zostawiając starca za sobą.",
+      "pl": "Pytasz starca: \"Jak możesz się tak uśmiechać, skoro jasne jest, że masz tak mało czasu?\"\n\nStarzec łagodnie się uśmiecha, po czym zaczyna coś pisać na kartce.\n\nNie mamy czasu na te bzdury.\n\nSpieszysz swoją drogą, zostawiając starca za sobą.",
       "kr_sha256": "42e8f78d50a4f1f4cc6719df073e0c4efe818ae3a97f503e1f553ff551938b7a",
       "en_sha256": "d06c422a3f7c247fbda10dec264e29da26040c022cc6fc45887f1db9e1ad9384",
       "origin": "ai"
     },
     "dataList[id=1051302].successDesc[#0]": {
-      "pl": "Pytasz starca: \"Jak możesz się tak uśmiechać, skoro jasne jest, że masz tak mało czasu?\"\\n\\nStarzec łagodnie się uśmiecha, po czym zaczyna coś pisać na kartce.\\n\\n'Życie to nie kwestia tego, ile mamy czasu.'\\n\\n'Prawdziwie istotne jest to, jak zużywamy dany nam czas.'\\n\\n'Jakże mogłbym przybrać inną minę niż uśmiech, skoro w tej chwili przydana mi jest chwila wytchnienia w tak spieszącym się świecie?'\\n\\nStarzec powoli zawraca i odchodzi.\\n\\nWygląda na to, że coś zostawił.\\n\\nPodnosisz wzrok, by mu to oddać... lecz starca już nie ma.",
+      "pl": "Pytasz starca: \"Jak możesz się tak uśmiechać, skoro jasne jest, że masz tak mało czasu?\"\n\nStarzec łagodnie się uśmiecha, po czym zaczyna coś pisać na kartce.\n\n'Życie to nie kwestia tego, ile mamy czasu.'\n\n'Prawdziwie istotne jest to, jak zużywamy dany nam czas.'\n\n'Jakże mogłbym przybrać inną minę niż uśmiech, skoro w tej chwili przydana mi jest chwila wytchnienia w tak spieszącym się świecie?'\n\nStarzec powoli zawraca i odchodzi.\n\nWygląda na to, że coś zostawił.\n\nPodnosisz wzrok, by mu to oddać... lecz starca już nie ma.",
       "kr_sha256": "1046b91295c085395f960efa73d668d661ab195f464eca880811ec220a88f6e3",
       "en_sha256": "b967c64ecc2b96d3b733924fdbb8dcac61ee847391261fc0cfcdae2f4c601507",
       "origin": "ai"
@@ -109,13 +109,13 @@
       "origin": "ai"
     },
     "dataList[id=1051401].failureDesc[#0]": {
-      "pl": "To było bardzo niezręczne hasło. Wszyscy nagle mierzą cię podejrzliwym wzrokiem.\\n\\nZbędnymi wymówkami o pilnych zajęciach błyskawicznie wymykasz się z kryjówki.",
+      "pl": "To było bardzo niezręczne hasło. Wszyscy nagle mierzą cię podejrzliwym wzrokiem.\n\nZbędnymi wymówkami o pilnych zajęciach błyskawicznie wymykasz się z kryjówki.",
       "kr_sha256": "dbf27f4573493f976c3da13bc813ef2d992d1f66051f9dc8c4897e663b96ad9c",
       "en_sha256": "5555d7c8e48b02af90833b58bdcecf6433ea570c7a924fc292da5f508d1b0d0e",
       "origin": "ai"
     },
     "dataList[id=1051401].successDesc[#0]": {
-      "pl": "ZJEDNOCZCIE SIĘ!\\n\\nYurodivy wyciąga kilka butelek alkoholu skradzionych bogaczom i nalewa go na stertę pucharów, nie przestając wykrzykiwać hasła.\\n\\nAlkohol przelewa się z najwyższego pucharu, spływając i napełniając puchary niższe.",
+      "pl": "ZJEDNOCZCIE SIĘ!\n\nYurodivy wyciąga kilka butelek alkoholu skradzionych bogaczom i nalewa go na stertę pucharów, nie przestając wykrzykiwać hasła.\n\nAlkohol przelewa się z najwyższego pucharu, spływając i napełniając puchary niższe.",
       "kr_sha256": "8d555a6fd4fb6bd6408617139948dd5fbc28abce4023c3254ac2325c06b6577c",
       "en_sha256": "de5fafeb199e75de2ee94e9fe067d46ec3e355c9b483a7478f3326641a4876e0",
       "origin": "ai"
@@ -127,13 +127,13 @@
       "origin": "ai"
     },
     "dataList[id=1051501].failureDesc[#0]": {
-      "pl": "Zrobiliście wszystko, co mogliście, lecz nic z tego nie dało znaczącego skutku.\\n\\nNie mogą się ruszać, a nie da się ich fizycznie dotknąć.",
+      "pl": "Zrobiliście wszystko, co mogliście, lecz nic z tego nie dało znaczącego skutku.\n\nNie mogą się ruszać, a nie da się ich fizycznie dotknąć.",
       "kr_sha256": "c2bb8d901e23558a11045167b1ae5e87dca05a6ca702a490eb9a136c7c791a94",
       "en_sha256": "85edbb2c91cec4acab4b59dabddaeec11806cc2eafc3ea2a29ba7fb3f550bc98",
       "origin": "ai"
     },
     "dataList[id=1051501].successDesc[#0]": {
-      "pl": "Zrobiliście wszystko, co mogliście, lecz nic z tego nie dało znaczącego skutku.\\n\\nNie mogą się ruszać, a nie da się ich fizycznie dotknąć.\\n\\nNatomiast spod stopy ofiary wyjmujesz podejrzanie wyglądający paragon.\\n\\nTo może być poszlaka.",
+      "pl": "Zrobiliście wszystko, co mogliście, lecz nic z tego nie dało znaczącego skutku.\n\nNie mogą się ruszać, a nie da się ich fizycznie dotknąć.\n\nNatomiast spod stopy ofiary wyjmujesz podejrzanie wyglądający paragon.\n\nTo może być poszlaka.",
       "kr_sha256": "8e063717dd4a687ee627a4b42c2dba7c4e3d7fade24593baca84f8b27b2ec318",
       "en_sha256": "ca972b3a1708337984377d74bd93288a854f7f7543471f74b68778ca67b3c342",
       "origin": "ai"

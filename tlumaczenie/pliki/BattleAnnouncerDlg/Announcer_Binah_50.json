@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialgimmick_50_1].dlg": {
-      "pl": "„Nauczyliście się już zapewne, że w każdym człowieku śpi inny świat, odmienny tak bardzo, jak ludzie różnią się między sobą.\\nJaka rzeka teraz popłynie, jaki świat się objawi? *chichot* Obserwowanie tego zapowiada się ciekawie.",
+      "pl": "„Nauczyliście się już zapewne, że w każdym człowieku śpi inny świat, odmienny tak bardzo, jak ludzie różnią się między sobą.\nJaka rzeka teraz popłynie, jaki świat się objawi? *chichot* Obserwowanie tego zapowiada się ciekawie.",
       "kr_sha256": "e3cc9caf2370c2a692666df700bc191fa2ffc9bbb2b1985e7743fb76ef5ccfd0",
       "en_sha256": "1df5e3a586367f7bdb181ca3440b1da749b858511b6dd93913ce4ea9e5d0b455",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_equip_50_1].dlg": {
-      "pl": "„Nie pytajcie o moje imię. „Binah” nie jest imieniem osoby. To smutne miano miejsca, gdzie spoczywa wiele grobów.\\nJestem tylko tym, kto czerpie wodę. Czego chciecie, żebym dziś nabrała, skoro tu przybyliście?",
+      "pl": "„Nie pytajcie o moje imię. „Binah” nie jest imieniem osoby. To smutne miano miejsca, gdzie spoczywa wiele grobów.\nJestem tylko tym, kto czerpie wodę. Czego chciecie, żebym dziś nabrała, skoro tu przybyliście?",
       "kr_sha256": "ae4d156fb8000ca0eb0172caf4b67fbe7a4d4911e8a5c102000523746e15dc7b",
       "en_sha256": "cd02bac474836e6d0965643c63853851973c863b63acf4c6aeefca4ccd6fbf9e",
       "origin": "ai"

@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=10100101].desc": {
-      "pl": "Wygląda na to, że Grzesznicy nie wchodzą w grę.\\n\\nCzy poświęcić tę umierającą osobę?\\nA może…",
+      "pl": "Wygląda na to, że Grzesznicy nie wchodzą w grę.\n\nCzy poświęcić tę umierającą osobę?\nA może…",
       "kr_sha256": "4a495293f187f51edd922c0dca0b7982a11027606b3cab98deb1796204e23ecc",
       "en_sha256": "ba73bc8a827ba61ce9783af1a67078d1748a065e0c9cdf63e6a6106e1fc8755f",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=101001].desc": {
-      "pl": "Grzebią w zwłokach, jakby czegoś szukali.\\nNieustanne głosy żądające ofiary dzwonią w uszach.\\nWyglądają, jakby w każdej chwili mogli na nas rzucić się z góry.\\n\\nNieopodal widać umierającego człowieka, łapiącego powietrze.\\nCzy poświęcić tę osobę?\\nA może…",
+      "pl": "Grzebią w zwłokach, jakby czegoś szukali.\nNieustanne głosy żądające ofiary dzwonią w uszach.\nWyglądają, jakby w każdej chwili mogli na nas rzucić się z góry.\n\nNieopodal widać umierającego człowieka, łapiącego powietrze.\nCzy poświęcić tę osobę?\nA może…",
       "kr_sha256": "1084193dc9d607a4feb48d427d9f7cafdae5b220a819e108ca6bcf01c4c5a849",
       "en_sha256": "6c065d8398f78479c7d4b879b898f037ef44ef0d21d191e07f523057de8da65b",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=101001].options[#2].result[#0]": {
-      "pl": "\"Kierowniku, czy śruby ci się odkręciły?\"\\n\\nGrzesznicy zdają się być rozgniewani twoją decyzją.",
+      "pl": "\"Kierowniku, czy śruby ci się odkręciły?\"\n\nGrzesznicy zdają się być rozgniewani twoją decyzją.",
       "kr_sha256": "2afc2f1c43f47ad889a4764d3e44e09b8809a689e61e6f4bb2227498403a827d",
       "en_sha256": "95629a8fb08d05b7befc1a8a60abbbc42cf8e55291860d722f2765a2cdec1319",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=101002].desc": {
-      "pl": "Słychać cichy głos.\\n\\n\"Proszę, pomóżcie…\"\\n\\nPójdziemy za dźwiękiem? A może…",
+      "pl": "Słychać cichy głos.\n\n\"Proszę, pomóżcie…\"\n\nPójdziemy za dźwiękiem? A może…",
       "kr_sha256": "822896c1f3be00528fe6da4f301e63f22408cdad8163639e58835a7bb4a2394b",
       "en_sha256": "8db35579e5873582363dadfc2398aad80fea7289c208ff6336515747139b9811",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=101002].options[#0].result[#0]": {
-      "pl": "Żołnierz zmiażdżony pod gruzem jęczy w agonii.\\n\\n\"Zabijcie mnie, proszę… Zbyt to boli.\"\\n\\nNie można zignorować tej osoby.\\nKto dostanie rozkaz zesłać tego żołnierza w pokój?",
+      "pl": "Żołnierz zmiażdżony pod gruzem jęczy w agonii.\n\n\"Zabijcie mnie, proszę… Zbyt to boli.\"\n\nNie można zignorować tej osoby.\nKto dostanie rozkaz zesłać tego żołnierza w pokój?",
       "kr_sha256": "5fb7fd2ad5ff7a446807c95bb0dc0710d9169eab6a6420b4f5710a3914325b0c",
       "en_sha256": "ac52e2940690ef3b620e8343fc9464081e11cf4ea6397fa9073d36d0c3246115",
       "origin": "ai"
@@ -163,13 +163,13 @@
       "origin": "ai"
     },
     "dataList[id=101002].options[#1].result[#0]": {
-      "pl": "Może to tylko twoje zmysły grają na złość.\\nNie jest rzadkością, że wycie wiatru bierze się za ludzki głos.\\n\\nPostanowiliśmy przyspieszyć krok.",
+      "pl": "Może to tylko twoje zmysły grają na złość.\nNie jest rzadkością, że wycie wiatru bierze się za ludzki głos.\n\nPostanowiliśmy przyspieszyć krok.",
       "kr_sha256": "ac9eb3a0c1253a501184ecf9b6a5ef9f90f3c643d78fdd11361eec16c6fcab5c",
       "en_sha256": "b7acaffbbc316ce4b08416d35bb159037904a39454c9bcb7c1a05e83a8dfff51",
       "origin": "ai"
     },
     "dataList[id=101003].desc": {
-      "pl": "W trakcie przemierzania wąskiego zaułka na drogę wypadła rojowisko karaluchów.\\nSzurający odgłos i widok wzbudzają niemal odruch wymiotny.\\n\\nCzy przejść obok nich? A może…",
+      "pl": "W trakcie przemierzania wąskiego zaułka na drogę wypadła rojowisko karaluchów.\nSzurający odgłos i widok wzbudzają niemal odruch wymiotny.\n\nCzy przejść obok nich? A może…",
       "kr_sha256": "5d9e68645d55b0e39707d7f7cbf9487afebd84cbb47de9d550318b06cd0e1a03",
       "en_sha256": "fc89d318cfc976c1dc5e24b41b7f8e1cf0f54c63da604020a0bcf3f1cc9d73c8",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=101003].options[#0].result[#0]": {
-      "pl": "\"Ewwww… Jeden mi wszedł na nogę!\"\\n\\nWszyscy zdołali przejść przez zaułek, lecz ich obrzydzenie jest wyraźnie widoczne.\\nZdają się być zmęczeni tym doświadczeniem.",
+      "pl": "\"Ewwww… Jeden mi wszedł na nogę!\"\n\nWszyscy zdołali przejść przez zaułek, lecz ich obrzydzenie jest wyraźnie widoczne.\nZdają się być zmęczeni tym doświadczeniem.",
       "kr_sha256": "c862f58cedbe2e88267079091fea634418db3a8bcae9cad791c4265b2cde409c",
       "en_sha256": "f3a57ad3753091c36febeb7c137d1c0d49effa099c05553ada7a408448aab423",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=101003].options[#1].result[#0]": {
-      "pl": "\"Ck...\"\\n\\nGregor odwrócił głowę od tej masakry, zniechęcony.\\nWkrótce potem rój rozzłoszczonych żołnierzy-robaków rzucił się na nas.",
+      "pl": "\"Ck...\"\n\nGregor odwrócił głowę od tej masakry, zniechęcony.\nWkrótce potem rój rozzłoszczonych żołnierzy-robaków rzucił się na nas.",
       "kr_sha256": "9ab75004b09f4862b11509dd4d7c68412821184c7c271d523388cd6af129a54f",
       "en_sha256": "6a10b475b8379f9707669cf9c483e1bede3b2a7077c5f2488807a9eb57f4bcf8",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=102001].desc": {
-      "pl": "W samym środku fabryki znajdujesz automat z wielkimi przyciskami.\\n\\nKolorowe i efektowne…\\nCzujesz silną pokusę, by je przycisnąć.\\n\\nKtóry przyciśniesz?",
+      "pl": "W samym środku fabryki znajdujesz automat z wielkimi przyciskami.\n\nKolorowe i efektowne…\nCzujesz silną pokusę, by je przycisnąć.\n\nKtóry przyciśniesz?",
       "kr_sha256": "aeeeb3d37d20c70401891b130439b867c98773e1f51770223e24f66718e83325",
       "en_sha256": "4bba0b98bd7f85039b5e63c8ec9f08b253d175471409e3db6d405339651fbcf2",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=102001].options[#0].result[#0]": {
-      "pl": "\"Gratulacje! Gratulacje!\"\\n\\nCoś z hukiem sturlało się w dół zsuwu.\\n\\nWygląda to na zabawkową pięść.",
+      "pl": "\"Gratulacje! Gratulacje!\"\n\nCoś z hukiem sturlało się w dół zsuwu.\n\nWygląda to na zabawkową pięść.",
       "kr_sha256": "2ff564ca4ad7415b85008da8f95f7c8808baba42d41e95447d17c5d885e6b08a",
       "en_sha256": "b4b66c1341f16d3d5905d8f45b68e6ffbcac126c89ed3e0b818a8bf81aabff9b",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=102001].options[#1].result[#0]": {
-      "pl": "\"Gratulacje! Gratulacje!\"\\n\\nCoś z hukiem sturlało się w dół zsuwu.\\n\\nWygląda to na zabawkową stopę.",
+      "pl": "\"Gratulacje! Gratulacje!\"\n\nCoś z hukiem sturlało się w dół zsuwu.\n\nWygląda to na zabawkową stopę.",
       "kr_sha256": "fe77113fcb9cc6c192ba1112b358c9118b796e3dafbb4d1f6ebc5d3c5a6fabee",
       "en_sha256": "e240cdd5a735f081a0700a6f809091b081f8d4afeca32c7cdf3beda2d6de7963",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=102001].options[#2].result[#0]": {
-      "pl": "\"Gratulacje! Gratulacje!\"\\n\\nCoś z hukiem sturlało się w dół zsuwu.\\n\\nWygląda to na zabawkową śrubę.",
+      "pl": "\"Gratulacje! Gratulacje!\"\n\nCoś z hukiem sturlało się w dół zsuwu.\n\nWygląda to na zabawkową śrubę.",
       "kr_sha256": "f962da319614160909c6cc83ba3036b839b486beddcd897f06a3c313468f9f4b",
       "en_sha256": "204a0defe7595741c4b69d6f01ce86379f73ce3cc6a81d325a5ac2fc219c9525",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=102001].options[#3].result[#0]": {
-      "pl": "\"Błąd! Błąd!\"\\n\\nAutomat nagle zaczął się gwałtownie trząść.\\n\\n\"T-to czemu ta rzecz się tak zachowuje?\"\\n\\n\"Haa, więc nie należy być chciw—\"\\n\\nNim Grzesznik zdążył skończyć, maszyna wybuchła, ciskając w powietrze roje części zabawek.",
+      "pl": "\"Błąd! Błąd!\"\n\nAutomat nagle zaczął się gwałtownie trząść.\n\n\"T-to czemu ta rzecz się tak zachowuje?\"\n\n\"Haa, więc nie należy być chciw—\"\n\nNim Grzesznik zdążył skończyć, maszyna wybuchła, ciskając w powietrze roje części zabawek.",
       "kr_sha256": "564e552bcc6bce732c7fa1b90e5dcbe023421504dbeee37783761b5dbbd5771b",
       "en_sha256": "a70cc98942a026a9e0222e7fdccef5f0aa08613f983c37148b726176857f8d5e",
       "origin": "ai"
@@ -313,13 +313,13 @@
       "origin": "ai"
     },
     "dataList[id=102001].options[#4].result[#0]": {
-      "pl": "Tego rodzaju dziwne impulsy należy odrzucać.\\nMieszać się z nieznanym to na pewno zły pomysł.\\n\\nBez podjęcia jakiejkolwiek czynności oddalasz się od automatu.",
+      "pl": "Tego rodzaju dziwne impulsy należy odrzucać.\nMieszać się z nieznanym to na pewno zły pomysł.\n\nBez podjęcia jakiejkolwiek czynności oddalasz się od automatu.",
       "kr_sha256": "783c81e66bddfe50a5ff8e0293aeca2d44d80eadc5158b7eb143f868d11ac7cb",
       "en_sha256": "f3227338e1388d2198210d6d25e4cfd82eea613d75b3129ce9bc2b01705bec96",
       "origin": "ai"
     },
     "dataList[id=102002].desc": {
-      "pl": "Wychodząc z zaułka, dostrzegasz cyborgów zgromadzonych wokół wielkiej ruletki.\\n\\n\"O. Wysoce. Pobudzeni. Zdecydowanie. Zabawni.\"\\n\"GA. RA. O. ŻYCIE. I. ŚMIER—CI!\"\\n\\nZbliżają się, wykrzykując dziwnie zrytmizowane słowa.\\nWygląda na to, że chcą, byśmy zagrali w ruletkę. Co robimy?",
+      "pl": "Wychodząc z zaułka, dostrzegasz cyborgów zgromadzonych wokół wielkiej ruletki.\n\n\"O. Wysoce. Pobudzeni. Zdecydowanie. Zabawni.\"\n\"GA. RA. O. ŻYCIE. I. ŚMIER—CI!\"\n\nZbliżają się, wykrzykując dziwnie zrytmizowane słowa.\nWygląda na to, że chcą, byśmy zagrali w ruletkę. Co robimy?",
       "kr_sha256": "954b8bf2c9c7a719df30386fea03d0e8e33fae5d446d7e3ab754320844507cba",
       "en_sha256": "729c57ebe86b53fbd79759d8564693126c4e98e53943fa1bb0b3be4f34eab499",
       "origin": "ai"
@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=102002].options[#0].result[#0]": {
-      "pl": "\"Wiesz, to ja się tu błyszczę!\"\\n\\nRodya dźwięcznie ogłosiła, wysuwając się naprzód.\\nNa jej twarzy widać mieszaninę oczekiwania i podniecenia.",
+      "pl": "\"Wiesz, to ja się tu błyszczę!\"\n\nRodya dźwięcznie ogłosiła, wysuwając się naprzód.\nNa jej twarzy widać mieszaninę oczekiwania i podniecenia.",
       "kr_sha256": "48e6f2744c9c787af9c087c1bccc03f816bdccd1913de4c5f173ece3dc1c5446",
       "en_sha256": "df034cd424ca4cd01cb9766e7d0535ea0a53aa1148a751924577818b170dee34",
       "origin": "ai"
@@ -361,13 +361,13 @@
       "origin": "ai"
     },
     "dataList[id=102002].options[#1].result[#0]": {
-      "pl": "To nie jest czas na gry.\\nPo prostu rozprawimy się z tymi oszalałymi cyborgami i ruszymy dalej.\\n\\n\"…Cm.\"\\n\\nRodya mlaskała niezadowolona, lecz wiesz, że nie zawsze można spełnić każde życzenie każdego Grzesznika.",
+      "pl": "To nie jest czas na gry.\nPo prostu rozprawimy się z tymi oszalałymi cyborgami i ruszymy dalej.\n\n\"…Cm.\"\n\nRodya mlaskała niezadowolona, lecz wiesz, że nie zawsze można spełnić każde życzenie każdego Grzesznika.",
       "kr_sha256": "4b4d725bfae1ab0cde32fad67da808823be3207d37d76ab8be243a2c72de9507",
       "en_sha256": "7093a05f4c5d63cbeeda6c261e3173551d5d9fb6bfaf4fbdbc6fcc00ce6db383",
       "origin": "ai"
     },
     "dataList[id=10200301].desc": {
-      "pl": "'Jest para różowych pantofli, która może zabrać cię do szczęścia.'\\n\\nEkran zaświecił się na czerwono.\\n\\n'Chcecie je przymierzyć?'",
+      "pl": "'Jest para różowych pantofli, która może zabrać cię do szczęścia.'\n\nEkran zaświecił się na czerwono.\n\n'Chcecie je przymierzyć?'",
       "kr_sha256": "348024f0f7a83a1db85a9297209aa814538dcf2e1186eaccd878fffbbee696fe",
       "en_sha256": "1580a032432f0b9439022c154c2155431986e6da2fd69aa0672d76928423dd34",
       "origin": "ai"
@@ -391,7 +391,7 @@
       "origin": "ai"
     },
     "dataList[id=10200301].options[#0].result[#0]": {
-      "pl": "Szklane drzwi otworzyły się, odsłaniając wspomnianą parę różowych pantofli.\\n\\nGdy je założysz, czujesz, jak pasma wstążek owijają się wokół twoich nóg.\\nŚciskają twoje ciało, lecz to nie jest przykre uczucie.\\n\\nCzujesz, jakbyś teraz mógł iść... dokąkolwiek.",
+      "pl": "Szklane drzwi otworzyły się, odsłaniając wspomnianą parę różowych pantofli.\n\nGdy je założysz, czujesz, jak pasma wstążek owijają się wokół twoich nóg.\nŚciskają twoje ciało, lecz to nie jest przykre uczucie.\n\nCzujesz, jakbyś teraz mógł iść... dokąkolwiek.",
       "kr_sha256": "5d327d96c07db0d9db97d10da91802255f4e0b59f24b29fc092135370535af1f",
       "en_sha256": "2dc843f8bbdc1e23b68762faadc176f3b565811a486b9187a9e1933876647fe3",
       "origin": "ai"
@@ -409,13 +409,13 @@
       "origin": "ai"
     },
     "dataList[id=10200301].options[#1].result[#0]": {
-      "pl": "\"Nie uciekaj przed majestatem różowych pantofli!\"\\n\\nŚwiatło nad pantoflami zgasło, gdy się cofnąłeś.\\n\\n\"Zabiorą was tam, dokąd zechcecie!\"\\n\\nEkran zaczyna szaleńco migać,\\na grupa ludzi owiniętych różowymi wstążkami wlecze się przez drzwi.",
+      "pl": "\"Nie uciekaj przed majestatem różowych pantofli!\"\n\nŚwiatło nad pantoflami zgasło, gdy się cofnąłeś.\n\n\"Zabiorą was tam, dokąd zechcecie!\"\n\nEkran zaczyna szaleńco migać,\na grupa ludzi owiniętych różowymi wstążkami wlecze się przez drzwi.",
       "kr_sha256": "0841ec6dada332fa7a758487949aca68b2ccc268e679db3afdb39c2034de4367",
       "en_sha256": "c8b8b35c082a50ba782f9b79cba6381c0a5d8adf038a91e7197817635393b118",
       "origin": "ai"
     },
     "dataList[id=102003].desc": {
-      "pl": "Grube szklane drzwi mocno stały w różowej ramie.\\nElektroniczny ekran nad nimi nagle ożył, rzucając pytanie.\\n\\n'Czy jesteś szczęśliwy?'\\n\\nCo odpowiedzieć?",
+      "pl": "Grube szklane drzwi mocno stały w różowej ramie.\nElektroniczny ekran nad nimi nagle ożył, rzucając pytanie.\n\n'Czy jesteś szczęśliwy?'\n\nCo odpowiedzieć?",
       "kr_sha256": "a0a23ec1b1739c52493bc877c996c0868e453761ceb8d51cd2d69f4028be1103",
       "en_sha256": "a0fbba81818bb54c819edd2fb263e7a4795633d8fb79df57e82a8e61ae4675f1",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=102003].options[#0].result[#0]": {
-      "pl": "\"Świetnie!\"\\n\\nEkran zabłysnął zielonym, a drzwi otworzyły się z hukiem.\\nWygląda na to, że możemy iść dalej.",
+      "pl": "\"Świetnie!\"\n\nEkran zabłysnął zielonym, a drzwi otworzyły się z hukiem.\nWygląda na to, że możemy iść dalej.",
       "kr_sha256": "17bdf723aaf80cd7af2fc33eec28ff962f0fa451183548bbe996acf7c2619745",
       "en_sha256": "edf906228ed51e89f7e9708a56bd60c6f8deed3b20aeb343ebf44b6907bca33c",
       "origin": "ai"
@@ -445,7 +445,7 @@
       "origin": "ai"
     },
     "dataList[id=103001].desc": {
-      "pl": "Spotykamy Inkwizytora N Corp.\\n\\nZamiast atakować, pyta, czy gardzimy protezami.\\nCo odpowiemy?",
+      "pl": "Spotykamy Inkwizytora N Corp.\n\nZamiast atakować, pyta, czy gardzimy protezami.\nCo odpowiemy?",
       "kr_sha256": "7c302c7478a45813a23170722c8ddd807ade00ca23fb49a95446ea18cbeb9207",
       "en_sha256": "de11058766b606bf7d1eaffc9ae43aba671a743ec62656f64fdb02dc71327014",
       "origin": "ai"
@@ -463,7 +463,7 @@
       "origin": "ai"
     },
     "dataList[id=103001].options[#0].result[#0]": {
-      "pl": "Przytakiwaliśmy Inkwizytorowi.\\nRoześmiał się i odszedł.",
+      "pl": "Przytakiwaliśmy Inkwizytorowi.\nRoześmiał się i odszedł.",
       "kr_sha256": "c52b87b679870b04ad0da190a9ff790b488025281d833e020e2cc77ed5ed1c55",
       "en_sha256": "1b405994f70d9ce59ea71f979d60bd3346049128cb6be2b23d2d134e7ef81798",
       "origin": "ai"
@@ -475,7 +475,7 @@
       "origin": "ai"
     },
     "dataList[id=103001].options[#1].result[#0]": {
-      "pl": "Zaprzeczyliśmy Inkwizytorowi.\\nSinclair cicho przytakiwał.\\nRozwścieczony Inkwizytor przywołał swoich podwładnych.",
+      "pl": "Zaprzeczyliśmy Inkwizytorowi.\nSinclair cicho przytakiwał.\nRozwścieczony Inkwizytor przywołał swoich podwładnych.",
       "kr_sha256": "08b6a68481e53b9b08fc890f0c9df08e6c8dbacce1b7828355dab7e832c979e4",
       "en_sha256": "77a635a4b57588c56bef3970ffcfe66bc8ad1747824e5262cde19bc5e88d2527",
       "origin": "ai"
@@ -487,13 +487,13 @@
       "origin": "ai"
     },
     "dataList[id=103001].options[#2].result[#0]": {
-      "pl": "Spojrzieliśmy na Inkwizytora milcząc.\\nSzybko stracił do nas zainteresowanie i odszedł.",
+      "pl": "Spojrzieliśmy na Inkwizytora milcząc.\nSzybko stracił do nas zainteresowanie i odszedł.",
       "kr_sha256": "941a6fe3cf617802a65112b5bf2a2e98f77607a30c3a9c09737338f8621ab8aa",
       "en_sha256": "8c37d815d503ba4cc6e5a1996566e901c4b5ecfe02d74d5ffc7eb1a43e7bba4d",
       "origin": "ai"
     },
     "dataList[id=103002].desc": {
-      "pl": "Inkwizytorzy N Corp. katują ludzi z protezami.\\nWidzisz Sinclaira drżącego ze strachu i gniewu.\\nCo zrobimy?",
+      "pl": "Inkwizytorzy N Corp. katują ludzi z protezami.\nWidzisz Sinclaira drżącego ze strachu i gniewu.\nCo zrobimy?",
       "kr_sha256": "70b3f27ccd34ea372c8605fe97298abef1000b19eb518324fb04d39633ec93b4",
       "en_sha256": "1470bd0637a9a901ebfc778a87148102220bc3e82979a1d963f25b884ea3545e",
       "origin": "ai"
@@ -511,7 +511,7 @@
       "origin": "ai"
     },
     "dataList[id=103002].options[#0].result[#0]": {
-      "pl": "Bolesne to patrzeć, lecz mogłoby to wywołać niepotrzebny konflikt.\\nPoczekajmy, aż skończą.",
+      "pl": "Bolesne to patrzeć, lecz mogłoby to wywołać niepotrzebny konflikt.\nPoczekajmy, aż skończą.",
       "kr_sha256": "96536be17238628aa728a35d6d3d37ad5e51326513c33da12313fe70b9e5d705",
       "en_sha256": "55af288acf235450268e2826d13d293ba3c3c6f76003d6d0bdff9a12f0b4ac85",
       "origin": "ai"
@@ -523,13 +523,13 @@
       "origin": "ai"
     },
     "dataList[id=103002].options[#1].result[#0]": {
-      "pl": "Nie możemy po prostu patrzeć, choćby miało skończyć się walką, której można było uniknąć.\\nZdecydowany Sinclair zacisnął broń.",
+      "pl": "Nie możemy po prostu patrzeć, choćby miało skończyć się walką, której można było uniknąć.\nZdecydowany Sinclair zacisnął broń.",
       "kr_sha256": "6b030ab3c35d49961e4cc2e5df4448307a1d7faf9d6d6dfc264b4f237a760d55",
       "en_sha256": "ee9d51a416b4c57298cfc779021c2f58becf71c913c292fd68803967587a3307",
       "origin": "ai"
     },
     "dataList[id=103006].desc": {
-      "pl": "Dziwacznej postaci Inkwizytorzy N Corp. strzegą bramy.\\n\\n'Tylko... ci z wartością... mogą wejść.'\\n\\n'By przejść... pokażecie... swoją wartość.'\\n\\nCo robimy?",
+      "pl": "Dziwacznej postaci Inkwizytorzy N Corp. strzegą bramy.\n\n'Tylko... ci z wartością... mogą wejść.'\n\n'By przejść... pokażecie... swoją wartość.'\n\nCo robimy?",
       "kr_sha256": "150f34bb1755e03850a362dbf2796df694b08b6f8c5fc943dbb652ab01e12262",
       "en_sha256": "37f8c2252863d40409edd396643039e7ccbc4ac56dbef35b96f75ca8fe7265b0",
       "origin": "ai"
@@ -547,7 +547,7 @@
       "origin": "ai"
     },
     "dataList[id=103006].options[#0].result[#0]": {
-      "pl": "Pokazaliśmy Inkwizytorom znaki zdobyte w rytuałach.\\n\\nPo cichu otworzyli drzwi.\\nPrzechodząc, wręczyli nam coś.",
+      "pl": "Pokazaliśmy Inkwizytorom znaki zdobyte w rytuałach.\n\nPo cichu otworzyli drzwi.\nPrzechodząc, wręczyli nam coś.",
       "kr_sha256": "e3729402018a29c2d72a4a93e3fcac91e5418efc09b74f87eb383b8ee11d64b2",
       "en_sha256": "3f9f6fa531fe32dfaf0bcaee167350c756abbb1d79d2fecef81566b0b22eec96",
       "origin": "ai"
@@ -565,13 +565,13 @@
       "origin": "ai"
     },
     "dataList[id=103006].options[#2].result[#0]": {
-      "pl": "Jedyne, co możemy, to walczyć.\\nRozwiążemy to siłą.",
+      "pl": "Jedyne, co możemy, to walczyć.\nRozwiążemy to siłą.",
       "kr_sha256": "355b3b036ce761b05ba40182b1a90b96932595359837bb69dd75bed1f9bdb9c0",
       "en_sha256": "d2945a5614d45334c66dbd163f296ad476c565369969e0f0659b2954b2901f8c",
       "origin": "ai"
     },
     "dataList[id=1030101].desc": {
-      "pl": "Urzeczywistnić spontaniczną myśl to jak dla dziecka przyciągnięcie zakazanych pianek — impulsywne i bez zahamowań.\\n\\nGdy pociągasz dźwignię w dół, zaraz dobiega stuknięcie.\\nSprężyny zaczynają się obracać; jedne wolno, inne szybko.\\nJedne zgodnie z ruchem wskazówek, inne przeciwnie.\\n\\nWpatrując się w coraz dzikiejszy ryk maszyny, czujesz niepokój.",
+      "pl": "Urzeczywistnić spontaniczną myśl to jak dla dziecka przyciągnięcie zakazanych pianek — impulsywne i bez zahamowań.\n\nGdy pociągasz dźwignię w dół, zaraz dobiega stuknięcie.\nSprężyny zaczynają się obracać; jedne wolno, inne szybko.\nJedne zgodnie z ruchem wskazówek, inne przeciwnie.\n\nWpatrując się w coraz dzikiejszy ryk maszyny, czujesz niepokój.",
       "kr_sha256": "acf344c35a02f66535403cc4c577d36b5f84554623706e82984f6c39ea55024d",
       "en_sha256": "a933f7f7037e6528054c58568ac20ebd8efb37bd8df08e49b79b12f3855f0bb1",
       "origin": "ai"
@@ -595,19 +595,19 @@
       "origin": "ai"
     },
     "dataList[id=1030101].options[#0].result[#0]": {
-      "pl": "Maszyna w końcu zatrzymała się.\\n\\n\"Hę... Spójrzcie tylko!\"\\n\\nZ podłogi, skrzypiąc, podniosła się mała drewniana skrzynia.\\nOstrożnie ją otwierasz — w środku stos pochodni.\\n\\nNie wiele, ale powinny dać na chwilę pociechę w ciemności.\\nZabierasz pochodnie i wychodzisz z pokoju.",
+      "pl": "Maszyna w końcu zatrzymała się.\n\n\"Hę... Spójrzcie tylko!\"\n\nZ podłogi, skrzypiąc, podniosła się mała drewniana skrzynia.\nOstrożnie ją otwierasz — w środku stos pochodni.\n\nNie wiele, ale powinny dać na chwilę pociechę w ciemności.\nZabierasz pochodnie i wychodzisz z pokoju.",
       "kr_sha256": "58f10db0b46a35e36e14a5dca694997441c24401a09b8c97496f0409e09c0302",
       "en_sha256": "e6143927c1007b69148e308e30488eee233c93e8b39f18a1e38b5bd175a47224",
       "origin": "ai"
     },
     "dataList[id=1030101].options[#0].result[#1]": {
-      "pl": "Maszyna w końcu zatrzymała się.\\n\\n\"Co- co się dzieje?!\"\\n\\nJakby w zastępstwie jej ruchu, cały pokój zaczyna trząść się i trzeszczeć.\\nChwilę później sufit rozszczepia się, a tysiące gwoździ spada w dół.\\n\\n\"Na zewnątrz, szybko!\"\\n\\n\"Cholera, mówiłem, żeby się w to nie bawić!\"\\n\\nGrzesznicy i ja prędko ewakuowaliśmy pokój, lecz nie bez szkód.",
+      "pl": "Maszyna w końcu zatrzymała się.\n\n\"Co- co się dzieje?!\"\n\nJakby w zastępstwie jej ruchu, cały pokój zaczyna trząść się i trzeszczeć.\nChwilę później sufit rozszczepia się, a tysiące gwoździ spada w dół.\n\n\"Na zewnątrz, szybko!\"\n\n\"Cholera, mówiłem, żeby się w to nie bawić!\"\n\nGrzesznicy i ja prędko ewakuowaliśmy pokój, lecz nie bez szkód.",
       "kr_sha256": "c80adaad386430cdcfef030a117f8652f16fe2b0106f771c6886b97be76ea075",
       "en_sha256": "8501297b9fd2cf2373a09cf368d93a81e40002e3815833c445b0fb5d748d9b22",
       "origin": "ai"
     },
     "dataList[id=10301].desc": {
-      "pl": "W tym opuszczonym pokoju stoi maszyna.\\nW samym środku urządzenia obleczonego sprężynami wielkimi i małymi umieszczona jest wielka, długa dźwignia.\\n\\nPokusa... pociągnięcia... za nią... rośnie... coraz silniejsza.\\n\\nCo robimy.",
+      "pl": "W tym opuszczonym pokoju stoi maszyna.\nW samym środku urządzenia obleczonego sprężynami wielkimi i małymi umieszczona jest wielka, długa dźwignia.\n\nPokusa... pociągnięcia... za nią... rośnie... coraz silniejsza.\n\nCo robimy.",
       "kr_sha256": "88a192a2a90780350b0582b910f773b2cbdd4b76ff6e6d6a57c867bf11e07ee1",
       "en_sha256": "42d67a57a785c1034ce8f5464a3d4ae0ba8ed48a8590e73f29962474d40666c4",
       "origin": "ai"
@@ -637,13 +637,13 @@
       "origin": "ai"
     },
     "dataList[id=10301].options[#1].result[#0]": {
-      "pl": "Nie jesteś już dzieckiem. Potrafisz oprzeć się takim impulsom.\\nUleganie pokusie bez zastanowienia to nigdy dobry pomysł.\\n\\n\"Tak, dobrze pomyślane.\"\\n\\nGrzesznicy i ja opuściliśmy pokój.",
+      "pl": "Nie jesteś już dzieckiem. Potrafisz oprzeć się takim impulsom.\nUleganie pokusie bez zastanowienia to nigdy dobry pomysł.\n\n\"Tak, dobrze pomyślane.\"\n\nGrzesznicy i ja opuściliśmy pokój.",
       "kr_sha256": "44ea422e7143cd5999a3944829831bd0afa989756ddd6254e6ae67f4e09f042b",
       "en_sha256": "4abe9afe600e42e0e0af694b90fb5a83c1bd7acbf21ffd7e23189b7b9a20302b",
       "origin": "ai"
     },
     "dataList[id=10302].desc": {
-      "pl": "Po jednej stronie pokoju stoi stalowe drzwi.\\nWygląda zbyt grubo, by łatwo je przebić siłą.\\n\\n\"Skoro tak szczelnie strzeżona, to za nią pewnie coś bezcennego~!\"\\n\\nGrzesznik może mieć rację — za drzwiami może czekać skarb.\\nCo robimy?",
+      "pl": "Po jednej stronie pokoju stoi stalowe drzwi.\nWygląda zbyt grubo, by łatwo je przebić siłą.\n\n\"Skoro tak szczelnie strzeżona, to za nią pewnie coś bezcennego~!\"\n\nGrzesznik może mieć rację — za drzwiami może czekać skarb.\nCo robimy?",
       "kr_sha256": "1b1c73123ed43c9dd4a0d318c1e17bfdfaf3cf977c93d7a77d028ec94c0553f1",
       "en_sha256": "6c05f2cd4907e651cedb5ee7385f2a2d2fa495fc9d5733ef82aec8978b731c1f",
       "origin": "ai"
@@ -685,13 +685,13 @@
       "origin": "ai"
     },
     "dataList[id=10302].options[#2].result[#0]": {
-      "pl": "Bezpieczniej trzymać się znanej drogi, niż narażać się niepotrzebnie.\\n\\n\"Aww~ Przecież na pewno tam coś jest!!\"\\n\\nChoć kilku Grzeszników pomarudziło, namówiliśmy ich do rezygnacji.",
+      "pl": "Bezpieczniej trzymać się znanej drogi, niż narażać się niepotrzebnie.\n\n\"Aww~ Przecież na pewno tam coś jest!!\"\n\nChoć kilku Grzeszników pomarudziło, namówiliśmy ich do rezygnacji.",
       "kr_sha256": "bdd7f1dcc458b2606098835fc2b1b83c01d6f7ec429ae136df82325bf81a46b4",
       "en_sha256": "20a6f28bf3e7e5e1f6eccfefeb1e346dc4e0805ea6758ee348925f0a28d8989e",
       "origin": "ai"
     },
     "dataList[id=10303].desc": {
-      "pl": "W dali dostrzegamy wielką bramę.\\nOstra kolczasta krata i kamienne mury wzbudzają dziwaczny nastrój.\\n\\nWygląda na jedyną drogę przez ten rejon, lecz strzeże jej mnóstwo Inkwizytorów.\\nCzy jest coś, co możemy z nimi zrobić?",
+      "pl": "W dali dostrzegamy wielką bramę.\nOstra kolczasta krata i kamienne mury wzbudzają dziwaczny nastrój.\n\nWygląda na jedyną drogę przez ten rejon, lecz strzeże jej mnóstwo Inkwizytorów.\nCzy jest coś, co możemy z nimi zrobić?",
       "kr_sha256": "6cb5e89d79a542934d75410457a90ea48044a5507d7a3510233fba8b92c71f10",
       "en_sha256": "57f4253d2633913b70e4326a6040932ccfbe266b6fa0d8aaff55ada930e25ddf",
       "origin": "ai"
@@ -739,13 +739,13 @@
       "origin": "ai"
     },
     "dataList[id=10303].options[#2].result[#0]": {
-      "pl": "Czasem najprostsze rozwiązanie jest najlepsze.\\nOdsyłanie Grzesznika na jakieś głupie sztuczki może skończyć się dla nas gorszą pozycją.\\n\\nRozbijamy ich na wprost.",
+      "pl": "Czasem najprostsze rozwiązanie jest najlepsze.\nOdsyłanie Grzesznika na jakieś głupie sztuczki może skończyć się dla nas gorszą pozycją.\n\nRozbijamy ich na wprost.",
       "kr_sha256": "fc9ca2896aaddbe3705ad22db6d3cd4584caa5b340b6249df25a91b27fd36390",
       "en_sha256": "fd8157b1f77fa6683231f78ccbb292fd77d7aea9524f42618621d681c92310ab",
       "origin": "ai"
     },
     "dataList[id=10304].desc": {
-      "pl": "Dziesiątki starych, połamanych skrzynek zaśmiecały podłogę.\\n\\n\"Eyuck, pajęczyny…\"\\n\\nOczyszczywszy okolicę, znalazłeś pod nimi trzy szczególnie duże skrzynie.\\n\\n\"Te wszystkie są zablokowane.\"\\n\\n\"Wygląda na to, że dziurki od klucza mają ten sam kształt!\"\\n\\n\"... Niestety, klucz jest z miękkiego materiału. Nie da się użyć go ponownie po włożeniu do zamka.\"\\n\\nWygląda na to, że masz tylko jedną próbę.\\nKtórą otworzyć?",
+      "pl": "Dziesiątki starych, połamanych skrzynek zaśmiecały podłogę.\n\n\"Eyuck, pajęczyny…\"\n\nOczyszczywszy okolicę, znalazłeś pod nimi trzy szczególnie duże skrzynie.\n\n\"Te wszystkie są zablokowane.\"\n\n\"Wygląda na to, że dziurki od klucza mają ten sam kształt!\"\n\n\"... Niestety, klucz jest z miękkiego materiału. Nie da się użyć go ponownie po włożeniu do zamka.\"\n\nWygląda na to, że masz tylko jedną próbę.\nKtórą otworzyć?",
       "kr_sha256": "ce7be14605fdd6714d6aa43803b6973d39030d8419d20fe768e9544bbca93f95",
       "en_sha256": "907a5ed4b771c6995f11ec96ff08b86250d8e66e51712879749dfb440e953431",
       "origin": "ai"
@@ -769,7 +769,7 @@
       "origin": "ai"
     },
     "dataList[id=10304].options[#0].result[#0]": {
-      "pl": "\"To…\"\\n\\nW skrzyni był stary hełm.\\n\\n\"Oho?! To przecież właściwe wyposażenie rycerza, prawda?!\"\\n\\nJeden Grzesznik z wzruszeniem wyciera hełm.\\nNiezły łup, wszystko rozważając.\\nZabraliśmy hełm (i Grzesznika zakochanego w nim) i opuściliśmy pokój.",
+      "pl": "\"To…\"\n\nW skrzyni był stary hełm.\n\n\"Oho?! To przecież właściwe wyposażenie rycerza, prawda?!\"\n\nJeden Grzesznik z wzruszeniem wyciera hełm.\nNiezły łup, wszystko rozważając.\nZabraliśmy hełm (i Grzesznika zakochanego w nim) i opuściliśmy pokój.",
       "kr_sha256": "52862132e4cdab44fbc2d13cfa541d058d7528daff3353c1f9feebb1e7fc1340",
       "en_sha256": "a0f1fd86cd116ab69b0cd97176e4b9e6eed7dcd104ef6cef6e789252a247aab9",
       "origin": "ai"
@@ -787,13 +787,13 @@
       "origin": "ai"
     },
     "dataList[id=10304].options[#1].result[#0]": {
-      "pl": "\"To…\"\\n\\nW skrzyni był stary młot.\\nPęknięcia na trzonku dodatkowo podważają jego użyteczność.\\n\\n\"Do czego to niby użyć!\"\\n\\nGrzesznicy westychali, że powinni byli wybrać coś innego.\\nLecz, trudno to wyrazić słowami.\\nMłot zdaje się mówić: weź mnie.\\n\\n\"Co, weźmiesz to ze sobą?\"\\n\\nChoć Grzesznicy widzieli w tym śmieci,\\nwydawało się dobrze zabrać młot ze sobą.",
+      "pl": "\"To…\"\n\nW skrzyni był stary młot.\nPęknięcia na trzonku dodatkowo podważają jego użyteczność.\n\n\"Do czego to niby użyć!\"\n\nGrzesznicy westychali, że powinni byli wybrać coś innego.\nLecz, trudno to wyrazić słowami.\nMłot zdaje się mówić: weź mnie.\n\n\"Co, weźmiesz to ze sobą?\"\n\nChoć Grzesznicy widzieli w tym śmieci,\nwydawało się dobrze zabrać młot ze sobą.",
       "kr_sha256": "46c64673785c56825d85fca95ec8a6582293523dd6da656a32d46f848e8dae8c",
       "en_sha256": "6cbfe374c77ac49413ae41a0223e44908741bdbec08a3aa876bd7e1580fc9c19",
       "origin": "ai"
     },
     "dataList[id=10304].options[#1].result[#1]": {
-      "pl": "\"… Pusta?\"\\n\\nW skrzyni nie było nic.\\nTylko kilka drobin kurzu i brudu radośnie toczących się po zetknięciu ze świeżym powietrzem.\\n\\n\"To mówiłem, że trzeba było wybrać tamten~\"\\n\\n\"Nie, i tamten byłby najwyżej pusty.\"\\n\\nWyszliśmy z pokoju, usiłując ignorować marudzenia Grzeszników.",
+      "pl": "\"… Pusta?\"\n\nW skrzyni nie było nic.\nTylko kilka drobin kurzu i brudu radośnie toczących się po zetknięciu ze świeżym powietrzem.\n\n\"To mówiłem, że trzeba było wybrać tamten~\"\n\n\"Nie, i tamten byłby najwyżej pusty.\"\n\nWyszliśmy z pokoju, usiłując ignorować marudzenia Grzeszników.",
       "kr_sha256": "55140a9b0ac7771f81429affc3fdd3a483bea53e678c588f7b80372acc836af4",
       "en_sha256": "cffd6e5c4ab12fc7afa50585df8fba262715165f6be6a07d4aa1cbf3a1da6a46",
       "origin": "ai"
@@ -811,19 +811,19 @@
       "origin": "ai"
     },
     "dataList[id=10304].options[#2].result[#0]": {
-      "pl": "\"To…\"\\n\\nW skrzyni był zardzewiały gwóźdź.\\nTo nie wiązka gwoździ; leży tylko jeden, nieco większy, pokryty rdzą i kurzem.\\n\\n\"Co za…\"\\n\\nGrzesznicy z przerażeniem stwierdzili, że klucz zmarnowany na to.\\n\\n\"Lecz szkoda wyrzucać łup. Jeśli nie zamierzasz tego użyć, oddaj mi.\"\\n\\nLecz jeden z Grzeszników okazał zainteresowanie, więc przekazałeś mu gwóźdź i ruszyłeś dalej.",
+      "pl": "\"To…\"\n\nW skrzyni był zardzewiały gwóźdź.\nTo nie wiązka gwoździ; leży tylko jeden, nieco większy, pokryty rdzą i kurzem.\n\n\"Co za…\"\n\nGrzesznicy z przerażeniem stwierdzili, że klucz zmarnowany na to.\n\n\"Lecz szkoda wyrzucać łup. Jeśli nie zamierzasz tego użyć, oddaj mi.\"\n\nLecz jeden z Grzeszników okazał zainteresowanie, więc przekazałeś mu gwóźdź i ruszyłeś dalej.",
       "kr_sha256": "90581bfec6ab59e73a3fb9cf30eac58ae15e53bc7879d77c9a7c3ed077f1855e",
       "en_sha256": "1e4b0bf1d6008546966bad07b737928856837bdd61f34c296249a691814359f3",
       "origin": "ai"
     },
     "dataList[id=10304].options[#2].result[#1]": {
-      "pl": "\"… Pusta?\"\\n\\nW skrzyni nie było nic.\\nTylko kilka drobin kurzu i brudu radośnie toczących się po zetknięciu ze świeżym powietrzem.\\n\\n\"To mówiłem, że trzeba było wybrać tamten~\"\\n\\n\"Nie, i tamten byłby najwyżej pusty.\"\\n\\nWyszliśmy z pokoju, usiłując ignorować marudzenia Grzeszników.",
+      "pl": "\"… Pusta?\"\n\nW skrzyni nie było nic.\nTylko kilka drobin kurzu i brudu radośnie toczących się po zetknięciu ze świeżym powietrzem.\n\n\"To mówiłem, że trzeba było wybrać tamten~\"\n\n\"Nie, i tamten byłby najwyżej pusty.\"\n\nWyszliśmy z pokoju, usiłując ignorować marudzenia Grzeszników.",
       "kr_sha256": "d57c5e243a06f9a11b42b15f84b2e7b3e7727ec420ed265bfccb78213b920b34",
       "en_sha256": "cffd6e5c4ab12fc7afa50585df8fba262715165f6be6a07d4aa1cbf3a1da6a46",
       "origin": "ai"
     },
     "dataList[id=10305].desc": {
-      "pl": "Inkwizytorzy N Corp. byli zajęci katowaniem kogoś.\\n\\n\"KRAAAAC!\"\\n\\nPrzefiltrowany krzyk wypełnia ciasny pokój.\\nIch ofiary to ludzie z protezami.\\n\\n\"…….\"\\n\\nSinclair nie wydł słowa, lecz jego oczy pełne gniewu i strachu utkwione były w katownikach.\\nOddychał ciężko w nierównych odstępach, ciało mu się trzęsło; wygląda, jakby mógł rzucić się na nich w każdej sekundzie.\\n\\nZatrzymać go?\\nA może…",
+      "pl": "Inkwizytorzy N Corp. byli zajęci katowaniem kogoś.\n\n\"KRAAAAC!\"\n\nPrzefiltrowany krzyk wypełnia ciasny pokój.\nIch ofiary to ludzie z protezami.\n\n\"…….\"\n\nSinclair nie wydł słowa, lecz jego oczy pełne gniewu i strachu utkwione były w katownikach.\nOddychał ciężko w nierównych odstępach, ciało mu się trzęsło; wygląda, jakby mógł rzucić się na nich w każdej sekundzie.\n\nZatrzymać go?\nA może…",
       "kr_sha256": "1660c95fef05748f097fafa0cfaf52c61f1d931d2bea3480aa64e2ce4d1f58ba",
       "en_sha256": "9a3f7d28e90f617070c8af653da261f6a228ef9c4e96c5a8346f262a4bf56ba7",
       "origin": "ai"
@@ -847,7 +847,7 @@
       "origin": "ai"
     },
     "dataList[id=10305].options[#0].result[#0]": {
-      "pl": "Choć scena jest przerażająca, nie jesteśmy dzielnymi rycerzami.\\nRozsądny kierownik nie narażałby wszystkich Grzeszników przez jakiś młodzieńczy impuls.\\nW takim razie…\\n\\n\"… Rozumiem.\"\\n\\nSinclair spojrzał krzywdząco na kładącego mu rękę na ramieniu, lecz wkrótce skłonił głowę i przytaknął.\\n\\n… Chyba postąpiłem dobrze.\\nNa razie trzeba poczekać, aż tortury się skończą.",
+      "pl": "Choć scena jest przerażająca, nie jesteśmy dzielnymi rycerzami.\nRozsądny kierownik nie narażałby wszystkich Grzeszników przez jakiś młodzieńczy impuls.\nW takim razie…\n\n\"… Rozumiem.\"\n\nSinclair spojrzał krzywdząco na kładącego mu rękę na ramieniu, lecz wkrótce skłonił głowę i przytaknął.\n\n… Chyba postąpiłem dobrze.\nNa razie trzeba poczekać, aż tortury się skończą.",
       "kr_sha256": "0cea43d009d601ec8203735214c0108e340deeb0231950bb5e588e0b16821db2",
       "en_sha256": "2523679da494ffd80a7844516c18d95f6bd119cb9de3e77504ea7b1cdda31940",
       "origin": "ai"
@@ -865,13 +865,13 @@
       "origin": "ai"
     },
     "dataList[id=10305].options[#1].result[#0]": {
-      "pl": "Może nie jesteśmy dzielnymi rycerzami.\\nLecz nawet odłożywszy moralność na bok, by iść dalej, i tak trzeba będzie z nimi walczyć.\\n\\n\"… Naprawdę?\"\\n\\nGdy tłumaczysz Sinclairowi plan, patrzy na ciebie ze zdumieniem.\\n\\n\"Myślałem, że mnie zatrzymasz…\"\\n\\nMówi niepewnie, lecz z miejsca zdaje się zadowolony z decyzji.\\n\\n\"Rozumiem. Dam radę.\"\\n\\nSinclair, razem z innymi Grzesznikami, rzuca się biegiem ku miejscu, gdzie są Inkwizytorzy.",
+      "pl": "Może nie jesteśmy dzielnymi rycerzami.\nLecz nawet odłożywszy moralność na bok, by iść dalej, i tak trzeba będzie z nimi walczyć.\n\n\"… Naprawdę?\"\n\nGdy tłumaczysz Sinclairowi plan, patrzy na ciebie ze zdumieniem.\n\n\"Myślałem, że mnie zatrzymasz…\"\n\nMówi niepewnie, lecz z miejsca zdaje się zadowolony z decyzji.\n\n\"Rozumiem. Dam radę.\"\n\nSinclair, razem z innymi Grzesznikami, rzuca się biegiem ku miejscu, gdzie są Inkwizytorzy.",
       "kr_sha256": "7dc0e0f5bbb6b923407fb4d5a2f554566b95ff097080dc61035f1883a579e614",
       "en_sha256": "7a58a9c154d1e4c865d713d2858f06f248bdc86b434c9a6cf2919b54862042db",
       "origin": "ai"
     },
     "dataList[id=10306].desc": {
-      "pl": "\"Gehk, co to za odór…\"\\n\\nGrzesznicy kręcą miny od nalotu zapachowego.\\nPatrząc w stronę ich spojrzeń, znajdujesz poległego Inkwizytora.\\n\\n\"Na pewno martwy…\"\\n\\nZapach musiał dochodzić z gnijącego zwłok.\\nPodczas gdy wszyscy wahają się zbliżyć, dostrzegasz coś błyszczącego.\\n\\nCoś zdaje się być pośród wijących się grzyw…\\nCo robimy?",
+      "pl": "\"Gehk, co to za odór…\"\n\nGrzesznicy kręcą miny od nalotu zapachowego.\nPatrząc w stronę ich spojrzeń, znajdujesz poległego Inkwizytora.\n\n\"Na pewno martwy…\"\n\nZapach musiał dochodzić z gnijącego zwłok.\nPodczas gdy wszyscy wahają się zbliżyć, dostrzegasz coś błyszczącego.\n\nCoś zdaje się być pośród wijących się grzyw…\nCo robimy?",
       "kr_sha256": "3df92a57f15650c259aacd7a311894b062139860a57e7c20c0c4fd9142c5baba",
       "en_sha256": "85dfbb862c14138db1b94ba79b64ad70521ed68eba7b953f6ea714e9ace50957",
       "origin": "ai"
@@ -901,13 +901,13 @@
       "origin": "ai"
     },
     "dataList[id=10306].options[#1].result[#0]": {
-      "pl": "Na pewno to nic.\\nGdybyśmy naprawdę potrzebowali, zawsze można wrócić i zabrać.\\n\\nNie chcesz naruszać psychik swoich Grzeszników dla czegoś tak niepewnego.",
+      "pl": "Na pewno to nic.\nGdybyśmy naprawdę potrzebowali, zawsze można wrócić i zabrać.\n\nNie chcesz naruszać psychik swoich Grzeszników dla czegoś tak niepewnego.",
       "kr_sha256": "a7710d016a9fc1969e10b142389bd2c7f6d5c1f2feaa74880baa94e7610e0eab",
       "en_sha256": "629c8f336202cc577edc8410fa345f6034c3919f0aba982a717efc339310b1ee",
       "origin": "ai"
     },
     "dataList[id=10307].desc": {
-      "pl": "Za zamkniętymi drzwiami dobiegają urywane odgłosy maszyn.\\n\\n\"Brzmi jak prośba o pomoc…\"\\n\\nGdy skupiasz uwagę, zaczynasz słyszeć kroki.\\n\\n\"Stal… To brzęk stali…\"\\n\\nSinclair zamarł.\\nWygląda na to, że nadchodzi Inkwizytor.\\nCo robimy?",
+      "pl": "Za zamkniętymi drzwiami dobiegają urywane odgłosy maszyn.\n\n\"Brzmi jak prośba o pomoc…\"\n\nGdy skupiasz uwagę, zaczynasz słyszeć kroki.\n\n\"Stal… To brzęk stali…\"\n\nSinclair zamarł.\nWygląda na to, że nadchodzi Inkwizytor.\nCo robimy?",
       "kr_sha256": "5a73cb737d836e9d5ed334af1b06ad72caf2e940edd148ddf70ea693709fd3bd",
       "en_sha256": "471dbf3e5f3b8090b1eba56a80e1adf6863a3cf44d8fef3c4b760528e715383a",
       "origin": "ai"
@@ -931,13 +931,13 @@
       "origin": "ai"
     },
     "dataList[id=10307].options[#0].result[#0]": {
-      "pl": "\"… I tak, wierzyłem w ciebie.\"\\n\\nSinclair skoczył do środka, nim skończyłeś mówić.\\nJak się spodziewałeś, spora liczba ludzi z protezami była związana linami.\\n\\n\"Szybko, uciekajcie!\"\\n\\nSkoro tylko przeciął liny, rzucili się do ucieczki, niczego się nie oglądając.\\n\\n\"Ck… Heretycy!\"\\n\\nOdrobinę spóźnieni, Inkwizytorzy weszli do pokoju krzycząc.\\nWygląda na to, że konflikt jest nieunikniony.",
+      "pl": "\"… I tak, wierzyłem w ciebie.\"\n\nSinclair skoczył do środka, nim skończyłeś mówić.\nJak się spodziewałeś, spora liczba ludzi z protezami była związana linami.\n\n\"Szybko, uciekajcie!\"\n\nSkoro tylko przeciął liny, rzucili się do ucieczki, niczego się nie oglądając.\n\n\"Ck… Heretycy!\"\n\nOdrobinę spóźnieni, Inkwizytorzy weszli do pokoju krzycząc.\nWygląda na to, że konflikt jest nieunikniony.",
       "kr_sha256": "6da7f37006d9951dcfd306ee566f22116531814b77680da77aa0ae630dcfe815",
       "en_sha256": "f6922c8798d8b9f9ad854cba6ceac1b54664186be66e6a42b001a65ba6507dba",
       "origin": "ai"
     },
     "dataList[id=10307].options[#0].result[#1]": {
-      "pl": "\"… I tak, wierzyłem w ciebie.\"\\n\\nSinclair skoczył do środka, nim skończyłeś mówić.\\nJak się spodziewałeś, spora liczba ludzi z protezami była związana linami.\\n\\n\"Szybko, uciekajcie!\"\\n\\nSkoro tylko przeciął liny, rzucili się do ucieczki, niczego się nie oglądając.\\n\\n\"Bastardy, nawet zwykłego dziękuję.\"\\n\\nKilku Grzeszników pomarudziło,\\nlecz Sinclair wyglądał na zadowolonego z czynu.\\n\\nUspokoiwszy nastroje, opuściliśmy pokój.",
+      "pl": "\"… I tak, wierzyłem w ciebie.\"\n\nSinclair skoczył do środka, nim skończyłeś mówić.\nJak się spodziewałeś, spora liczba ludzi z protezami była związana linami.\n\n\"Szybko, uciekajcie!\"\n\nSkoro tylko przeciął liny, rzucili się do ucieczki, niczego się nie oglądając.\n\n\"Bastardy, nawet zwykłego dziękuję.\"\n\nKilku Grzeszników pomarudziło,\nlecz Sinclair wyglądał na zadowolonego z czynu.\n\nUspokoiwszy nastroje, opuściliśmy pokój.",
       "kr_sha256": "6a3900a805a885e3471dd2ed3a6b1680c3653b54d902412a8809c250232152c3",
       "en_sha256": "bf90826a0d69b0267aaf86687b2ef16a2b755bdfc4b6b542dbef0d5dc2832fb3",
       "origin": "ai"
@@ -955,13 +955,13 @@
       "origin": "ai"
     },
     "dataList[id=10307].options[#1].result[#0]": {
-      "pl": "\"N—Nie… Jak mogłeś…\"\\n\\nSinclair wydaje się wstrząśnięty twoją odpowiedzią.\\nChoć to nieszczęśliwe, utrata sił przy próbie ratowania tych ludzi byłaby śmiertelna dla nadchodzących potyczek.\\n\\n[R. Ra. Ratun. R. Ra…]\\n\\nOpuściliśmy w pośpiechu, zostawiając za sobą ich żałosne krzyki.",
+      "pl": "\"N—Nie… Jak mogłeś…\"\n\nSinclair wydaje się wstrząśnięty twoją odpowiedzią.\nChoć to nieszczęśliwe, utrata sił przy próbie ratowania tych ludzi byłaby śmiertelna dla nadchodzących potyczek.\n\n[R. Ra. Ratun. R. Ra…]\n\nOpuściliśmy w pośpiechu, zostawiając za sobą ich żałosne krzyki.",
       "kr_sha256": "dcb2c7f307ab166dc77b8e8c72ace3575e0ae3340518b0ca67a9b5746191d057",
       "en_sha256": "2771a2eed85ce45a340a3e1d015bfa869b76e86b66aeffc343baf060bd286ae2",
       "origin": "ai"
     },
     "dataList[id=10308].desc": {
-      "pl": "Droga była rozżarzona na czerwono.\\n\\n\"Uch, to roztopi mi buty!\"\\n\\nGrzesznicy ostrożnie podeszli do drogi, by tylko cofnąć się przed przytłaczającym żarem.\\nNa znaku przed przejściem coś było napisane:\\n\\nDowiecz człowieczeństwa\\nPrzez słabość i wrzody\\nWypalaj ścieżkę mobilizacją\\n\\nNie trzeba było długo zastanawiać się nad znaczeniem.\\n… Co robimy?",
+      "pl": "Droga była rozżarzona na czerwono.\n\n\"Uch, to roztopi mi buty!\"\n\nGrzesznicy ostrożnie podeszli do drogi, by tylko cofnąć się przed przytłaczającym żarem.\nNa znaku przed przejściem coś było napisane:\n\nDowiecz człowieczeństwa\nPrzez słabość i wrzody\nWypalaj ścieżkę mobilizacją\n\nNie trzeba było długo zastanawiać się nad znaczeniem.\n… Co robimy?",
       "kr_sha256": "c049bc7869e1729e36bbf1be8d8ba9a7e4fb5315f797b6619185493f72aadc2f",
       "en_sha256": "dfc2264ff9699c6afd21d95778193fea3b8a6043847f632a01d7c44764afcfe9",
       "origin": "ai"
@@ -985,7 +985,7 @@
       "origin": "ai"
     },
     "dataList[id=10308].options[#0].result[#0]": {
-      "pl": "\"Już przecież dowiedliśmy, nieprawdaż?\"\\n\\nJeden Grzesznik rzucił takie słowa.\\nPrzypomniało ci to, że nosisz dowód.\\n\\n\"O… Pieczęć!\"\\n\\nPrzyłożenie pieczęci do znaku sprawiło, że rozżarzona droga w mgnieniu oka wystygła.\\nPrzeszliśmy bez przeszkód.",
+      "pl": "\"Już przecież dowiedliśmy, nieprawdaż?\"\n\nJeden Grzesznik rzucił takie słowa.\nPrzypomniało ci to, że nosisz dowód.\n\n\"O… Pieczęć!\"\n\nPrzyłożenie pieczęci do znaku sprawiło, że rozżarzona droga w mgnieniu oka wystygła.\nPrzeszliśmy bez przeszkód.",
       "kr_sha256": "6a35a03d4bcac9f8b9ec111a3ae430cb848167e908af5b37dc541761a0cea8de",
       "en_sha256": "f51e7f64ec343f5c04d271ae41937e2c8daa4afb224f3d65a8cd704c48ef4f38",
       "origin": "ai"
@@ -1015,19 +1015,19 @@
       "origin": "ai"
     },
     "dataList[id=10308].options[#2].result[#0]": {
-      "pl": "Zmuszanie Grzeszników do przejścia przez rozżarzoną drogę zdaje się zbyt ryzykowne.\\n\\nNawet gdyby ktoś przeszedł, nie wiadomo, czy istnieje coś ułatwiającego przejście reszcie.\\nUważasz, że można by iść inną drogą, byle nie zostać zauważonym.\\n\\nNiestety, grupa patrolujących Inkwizytorów cię zauważyła.",
+      "pl": "Zmuszanie Grzeszników do przejścia przez rozżarzoną drogę zdaje się zbyt ryzykowne.\n\nNawet gdyby ktoś przeszedł, nie wiadomo, czy istnieje coś ułatwiającego przejście reszcie.\nUważasz, że można by iść inną drogą, byle nie zostać zauważonym.\n\nNiestety, grupa patrolujących Inkwizytorów cię zauważyła.",
       "kr_sha256": "e2fc942a22921ea4479ae6f05122d076f9e30fb23ff15b7091f0225ed84986c0",
       "en_sha256": "18bed6a00b947e5cf828791a207b193c3f24e68eb041c97c0ae67816a655aea7",
       "origin": "ai"
     },
     "dataList[id=10308].options[#2].result[#1]": {
-      "pl": "Zmuszanie Grzeszników do przejścia przez rozżarzoną drogę zdaje się zbyt ryzykowne.\\n\\nNawet gdyby ktoś przeszedł, nie wiadomo, czy istnieje coś ułatwiającego przejście reszcie.\\nUważasz, że można by iść inną drogą, byle nie zostać zauważonym.\\n\\nNa szczęście zdołaliśmy przejść, niezauważeni.",
+      "pl": "Zmuszanie Grzeszników do przejścia przez rozżarzoną drogę zdaje się zbyt ryzykowne.\n\nNawet gdyby ktoś przeszedł, nie wiadomo, czy istnieje coś ułatwiającego przejście reszcie.\nUważasz, że można by iść inną drogą, byle nie zostać zauważonym.\n\nNa szczęście zdołaliśmy przejść, niezauważeni.",
       "kr_sha256": "c4ae41a43f55e1ff4171cd74974b6e1f2c1064aacb0101280430e94a5df7338d",
       "en_sha256": "afcbc971417c4c18215d782dd523b0eec8bdfcb39f95d98b540a0a25cb2ccebf",
       "origin": "ai"
     },
     "dataList[id=10309].desc": {
-      "pl": "Widzisz podest zdobiony grawerunkiem gwoździa i młota.\\n\\n\"Chyba ma to coś wspólnego z N Corp.\"\\n\\nGrzesznik bełkota, a ty się zgadzasz.\\nCzy spróbujemy zdobyć więcej informacji o N Corp? A może…",
+      "pl": "Widzisz podest zdobiony grawerunkiem gwoździa i młota.\n\n\"Chyba ma to coś wspólnego z N Corp.\"\n\nGrzesznik bełkota, a ty się zgadzasz.\nCzy spróbujemy zdobyć więcej informacji o N Corp? A może…",
       "kr_sha256": "733f5498c8f5d76a31ec6a6a18df55339a34292052c36e93b59938dc0750cb0a",
       "en_sha256": "9ff38cbb00660c8db6cf7631c98f63b9ad63dddab725d147b97d5e56b6511356",
       "origin": "ai"
@@ -1051,7 +1051,7 @@
       "origin": "ai"
     },
     "dataList[id=10309].options[#0].result[#0]": {
-      "pl": "Na podestach była księga, którą Inkwizytorzy N Corp. często nosili przy sobie.\\nNie było jeszcze okazji, by przeczytać ją samodzielnie, więc przejrzeliśmy kilka stron…\\n\\n\"Ugh…\"\\n\\nNiezrozumiała treść sprawiała tylko ból głowy.\\nZabieramy ją na razie i odraczamy czytanie na później.",
+      "pl": "Na podestach była księga, którą Inkwizytorzy N Corp. często nosili przy sobie.\nNie było jeszcze okazji, by przeczytać ją samodzielnie, więc przejrzeliśmy kilka stron…\n\n\"Ugh…\"\n\nNiezrozumiała treść sprawiała tylko ból głowy.\nZabieramy ją na razie i odraczamy czytanie na później.",
       "kr_sha256": "b4cafffdc3884eb67ab42fb13f5cdebf4970745b70ebc5dca6a4f3247efe5f1e",
       "en_sha256": "33c03dbbcdc3d6e29b3c318fb3c6c262d868c50157038dfd648b56e8b367d7b4",
       "origin": "ai"
@@ -1063,13 +1063,13 @@
       "origin": "ai"
     },
     "dataList[id=10309].options[#1].result[#0]": {
-      "pl": "Informacji mamy już dość.\\nLepiej nie zwiedzać podejrzanych miejsc bez potrzeby.",
+      "pl": "Informacji mamy już dość.\nLepiej nie zwiedzać podejrzanych miejsc bez potrzeby.",
       "kr_sha256": "061b58ca78a31db9d80a642fb5d3694872b01fb025dccca7dac6f2982b77667b",
       "en_sha256": "39b26c9a87a735c6d3ffce2909ed904b7f4cb34816cc8c1b2de1b21cbb6840b2",
       "origin": "ai"
     },
     "dataList[id=10310].desc": {
-      "pl": "Nad mocno zamkniętą bramą widnieje taki napis:\\n\\nDowiecz przerażenia i strachów\\nNapełnij to naczynie łzami\\n\\nRozejrzawszy się, znajdujesz podobno naczynie obok brzydko wyglądającego krzesła.\\nCo robimy?",
+      "pl": "Nad mocno zamkniętą bramą widnieje taki napis:\n\nDowiecz przerażenia i strachów\nNapełnij to naczynie łzami\n\nRozejrzawszy się, znajdujesz podobno naczynie obok brzydko wyglądającego krzesła.\nCo robimy?",
       "kr_sha256": "0fb5b7c8846a604073350ad6a144352c0afdfec258c2604cf168137327c84964",
       "en_sha256": "e0565ceb51e402ea0314246b74c647775f0ca4ec44c80833b07b801e21af3637",
       "origin": "ai"
@@ -1099,13 +1099,13 @@
       "origin": "ai"
     },
     "dataList[id=10310].options[#1].result[#0]": {
-      "pl": "Zbyt ryzykowne jest podejmowanie próby obrzędu, gdy nie ma nawet pojęcia, jak przebiega.\\nOpuszczamy pokój.",
+      "pl": "Zbyt ryzykowne jest podejmowanie próby obrzędu, gdy nie ma nawet pojęcia, jak przebiega.\nOpuszczamy pokój.",
       "kr_sha256": "535bc561e15472d61e0db35805765128fb74abe00c7908dc1fee200c8ea33170",
       "en_sha256": "b97f8137aea3a642b7b6fdd2c796d03f75752ff3b14dd6dcf1ba08de47f29777",
       "origin": "ai"
     },
     "dataList[id=10311].desc": {
-      "pl": "W rogu głównego rejonu odkryliśmy rząd szklanych pojemników.\\nWewnątrz nich unosiły się wysuszone organy i kawałki życia, wciąż ożywienie się poruszające.\\n\\n\"Żałosna ekspozycja…\"\\n\\nPojemniki łatwo można otworzyć. Jeśli chcesz, zdołasz zabrać jeden z kawałków.\\nCo tym razem zrobimy?",
+      "pl": "W rogu głównego rejonu odkryliśmy rząd szklanych pojemników.\nWewnątrz nich unosiły się wysuszone organy i kawałki życia, wciąż ożywienie się poruszające.\n\n\"Żałosna ekspozycja…\"\n\nPojemniki łatwo można otworzyć. Jeśli chcesz, zdołasz zabrać jeden z kawałków.\nCo tym razem zrobimy?",
       "kr_sha256": "bd79607a93ff7a4aec529f1200fb74678bc601708787d53263df28fd651ea386",
       "en_sha256": "43ce51a67c57bcc93e2a48c34635beaa3557f03a6af286b83fbef99444ca00f6",
       "origin": "ai"
@@ -1129,7 +1129,7 @@
       "origin": "ai"
     },
     "dataList[id=10311].options[#0].result[#0]": {
-      "pl": "Zabrano świecącą czaszkę.\\nMiękko promienieje, a czujesz z niej jakieś dziwne ciepło.\\n\\nInne pojemniki się nie otwierają. Wygląda na to, że można zabrać tylko jeden.\\nOpuściliśmy pojemniki z wybranym przedmiotem.",
+      "pl": "Zabrano świecącą czaszkę.\nMiękko promienieje, a czujesz z niej jakieś dziwne ciepło.\n\nInne pojemniki się nie otwierają. Wygląda na to, że można zabrać tylko jeden.\nOpuściliśmy pojemniki z wybranym przedmiotem.",
       "kr_sha256": "7bc1507217c9498a154d6600ea5ba22a0eef1cd7d19c2c2b914fc821e2b25762",
       "en_sha256": "f99b90168f49c33774e85839d07d4d78a2449a4a6a72648e3f3e35a392010a83",
       "origin": "ai"
@@ -1147,7 +1147,7 @@
       "origin": "ai"
     },
     "dataList[id=10311].options[#1].result[#0]": {
-      "pl": "Krwawiący palce przyciągnęły twoją uwagę.\\nGdy otwierasz pojemnik, by je chwycić, z przekroju wciąż kapie krew.\\nPodnosisz ją za wiecznie drgający palec.\\n\\nInne pojemniki się nie otwierają. Wygląda na to, że można zabrać tylko jeden.\\nOpuściliśmy pojemniki z wybranym przedmiotem.",
+      "pl": "Krwawiący palce przyciągnęły twoją uwagę.\nGdy otwierasz pojemnik, by je chwycić, z przekroju wciąż kapie krew.\nPodnosisz ją za wiecznie drgający palec.\n\nInne pojemniki się nie otwierają. Wygląda na to, że można zabrać tylko jeden.\nOpuściliśmy pojemniki z wybranym przedmiotem.",
       "kr_sha256": "1e01bb3855b81bb84e5d04963d3f3024e2443d3cad8ec3c3990f707c4079dd85",
       "en_sha256": "44b36ffc4ce2b4e6e9872f4da04de42ffbf6c2cb82b4f158a3f70ecbbb27f59f",
       "origin": "ai"
@@ -1165,7 +1165,7 @@
       "origin": "ai"
     },
     "dataList[id=10311].options[#2].result[#0]": {
-      "pl": "Wijący się język nieustannie kusi wzrok.\\nGdy otwierasz pojemnik i chwytasz go, chlupocze w twojej dłoni.\\n\\nCzujesz, jakby język cię wyśmiewał, więc próbujesz wybrać inny, lecz…\\n\\nInne pojemniki się nie otwierają. Wygląda na to, że można zabrać tylko jeden.\\nTrzeba opuścić pojemniki z wybranym przedmiotem.",
+      "pl": "Wijący się język nieustannie kusi wzrok.\nGdy otwierasz pojemnik i chwytasz go, chlupocze w twojej dłoni.\n\nCzujesz, jakby język cię wyśmiewał, więc próbujesz wybrać inny, lecz…\n\nInne pojemniki się nie otwierają. Wygląda na to, że można zabrać tylko jeden.\nTrzeba opuścić pojemniki z wybranym przedmiotem.",
       "kr_sha256": "3b9225464c5a5785d0ea2bc121a7aadc4d0ed545db5578d109eedb4ff76465ef",
       "en_sha256": "18513b454b156ba7fb467923c87eb181cf21d3da07601c02dac0c1f6b5553bdf",
       "origin": "ai"
@@ -1177,13 +1177,13 @@
       "origin": "ai"
     },
     "dataList[id=10311].options[#3].result[#0]": {
-      "pl": "Zdecydowaliśmy, że nic nie zabierzemy.\\n\\nLepiej nie dotykać obrzydliwych organów bez potrzeby.\\nOpuściliśmy pojemniki.",
+      "pl": "Zdecydowaliśmy, że nic nie zabierzemy.\n\nLepiej nie dotykać obrzydliwych organów bez potrzeby.\nOpuściliśmy pojemniki.",
       "kr_sha256": "c90ee037d2ea8e5fa63d7da5147ed99e8dc2306312212f134a4ccd888b09a7d7",
       "en_sha256": "e682bc3a67365e05b9909808bfa12c0dd063bffcf8eb83e872d3b0d6e9cd442b",
       "origin": "ai"
     },
     "dataList[id=10312].desc": {
-      "pl": "Nad wielką bramą widniał napis:\\n\\nTylko ci, którzy się skrzą, mogą znaleźć ruch\\nKłuj się cierniami, doznaj skruchy przez biczowanie\\n\\nWygląda na to, że chce od nas wpatyczania się w kolce.\\nCo robimy.",
+      "pl": "Nad wielką bramą widniał napis:\n\nTylko ci, którzy się skrzą, mogą znaleźć ruch\nKłuj się cierniami, doznaj skruchy przez biczowanie\n\nWygląda na to, że chce od nas wpatyczania się w kolce.\nCo robimy.",
       "kr_sha256": "e7a83cbe9dd985522a947b6456d46f957c1f69f129295c5de4d5940c443b21e7",
       "en_sha256": "41bbd4fc8bea387f649827efe97edc49822ff1062df190f4cb9ddc93aa6d1883",
       "origin": "ai"
@@ -1213,13 +1213,13 @@
       "origin": "ai"
     },
     "dataList[id=10312].options[#1].result[#0]": {
-      "pl": "Po prostu zbyt wiele ryzyka.\\nNie chce się wydawać rozkazu rzucania kogokolwiek na kolce bez powodu.\\n\\nOpuszczamy pokój.",
+      "pl": "Po prostu zbyt wiele ryzyka.\nNie chce się wydawać rozkazu rzucania kogokolwiek na kolce bez powodu.\n\nOpuszczamy pokój.",
       "kr_sha256": "825c1fa70272416e8788d7274e6a5bdae026141d957fa20f83d64a9d628bd474",
       "en_sha256": "7f059def660d9abe53917b985da95fb0f9fdaca74dbe81c909c6157218e40bf0",
       "origin": "ai"
     },
     "dataList[id=10314].desc": {
-      "pl": "Ohydnie zmutowani Inkwizytorzy N Corp. strzegli bramy.\\nMieliśmy atakować, lecz nie sprawiali wrażenia wrogich w żadnej mierze.\\n\\n\"Tylko. Wyjątkowi… ludzie. Są dopuszczeni. Do, tego, miejsca.\"\\n\\n\"By… przejść. Ty, musisz. Dowiedść. Wartości.\"\\n\\nNie wiadomo dokładnie, co oznaczają słowa \"dowiedzeniu wartości\".\\nCo byłoby najlepiej zrobić?",
+      "pl": "Ohydnie zmutowani Inkwizytorzy N Corp. strzegli bramy.\nMieliśmy atakować, lecz nie sprawiali wrażenia wrogich w żadnej mierze.\n\n\"Tylko. Wyjątkowi… ludzie. Są dopuszczeni. Do, tego, miejsca.\"\n\n\"By… przejść. Ty, musisz. Dowiedść. Wartości.\"\n\nNie wiadomo dokładnie, co oznaczają słowa \"dowiedzeniu wartości\".\nCo byłoby najlepiej zrobić?",
       "kr_sha256": "4a3658570f04a50b3104fd1f23242def1b59b27a9a57d0b15f155c024c7f7d51",
       "en_sha256": "79a389ac821a90b494b3b76f5ee95478a99e000d75221eefea60ea643305323a",
       "origin": "ai"
@@ -1243,7 +1243,7 @@
       "origin": "ai"
     },
     "dataList[id=10314].options[#0].result[#0]": {
-      "pl": "Przypomnieliśmy sobie, co dotąd zbieraliśmy.\\nJeśli to, przez co przeszła nasza grupa, były \"testami\", to to, co otrzymaliśmy, musi być dowodem naszej \"wartości\".\\n\\n\"… Możecie, przejść.\"\\n\\nInkwizytorzy otworzyli bramę, zawodząc dziwacznymi głosami.\\n\\n\"Weź, to. Ze… sobą.\"\\n\\nPrzyjęwszy wręczany przedmiot, przeszliśmy przez drzwi.",
+      "pl": "Przypomnieliśmy sobie, co dotąd zbieraliśmy.\nJeśli to, przez co przeszła nasza grupa, były \"testami\", to to, co otrzymaliśmy, musi być dowodem naszej \"wartości\".\n\n\"… Możecie, przejść.\"\n\nInkwizytorzy otworzyli bramę, zawodząc dziwacznymi głosami.\n\n\"Weź, to. Ze… sobą.\"\n\nPrzyjęwszy wręczany przedmiot, przeszliśmy przez drzwi.",
       "kr_sha256": "4b0c08a2319e02cbf5a7201b26604df815fdb093b013b72b4a5e554c34fee2e0",
       "en_sha256": "e9077224c1d73e7753b0d38fa0aa1e482e0f8f6a0098fa4b690fc4927dcd698a",
       "origin": "ai"
@@ -1273,7 +1273,7 @@
       "origin": "ai"
     },
     "dataList[id=10314].options[#2].result[#0]": {
-      "pl": "Wygląda na to, że przemoc będzie naszym najbardziej oczywistym rozwiązaniem.\\n\\n\"… He-etyk.\"\\n\\nGłos sączący się z drżącego żuchwa musi być czystą wrogością.\\n\\n\"Zezwól, bym pomógł... Kierowniku.\"\\n\\nSinclair zaciągnął chwyt na broni, determinacja cicho płonąca w jego oczach.",
+      "pl": "Wygląda na to, że przemoc będzie naszym najbardziej oczywistym rozwiązaniem.\n\n\"… He-etyk.\"\n\nGłos sączący się z drżącego żuchwa musi być czystą wrogością.\n\n\"Zezwól, bym pomógł... Kierowniku.\"\n\nSinclair zaciągnął chwyt na broni, determinacja cicho płonąca w jego oczach.",
       "kr_sha256": "6f23b5ef07d84c4fef3f1881efb1f7bb4dc0b7dbe5e2c6a54ca629583e00270d",
       "en_sha256": "2a0eeb97233af7f50e6db5d70f90133e511f70d3d748b97f665fa4d407ccb620",
       "origin": "ai"
@@ -1309,13 +1309,13 @@
       "origin": "ai"
     },
     "dataList[id=1040102].options[#1].result[#0]": {
-      "pl": "Nie ma potrzeby ryzykować kolejnej kontuzji.\\nOpuszczamy pokój z małym pomrukiem.",
+      "pl": "Nie ma potrzeby ryzykować kolejnej kontuzji.\nOpuszczamy pokój z małym pomrukiem.",
       "kr_sha256": "30173d257ae4e63e618adf387e4f32671dbcaf5c13fd8344733b329ef6257c5f",
       "en_sha256": "5c02ada270e2c60819b11004798131a62aac20188230c2eb96d126253b21b314",
       "origin": "ai"
     },
     "dataList[id=10401].desc": {
-      "pl": "Zepsuty dron K Corp. toczy się po podłodze.\\nDopóki nie ujrzę kolejnej gwiazdy, nie mogę wskrzesić Grzeszników, więc...\\nGdyby to dobrze przeszukać, zdołalibyśmy znaleźć użyteczną ampułkę.",
+      "pl": "Zepsuty dron K Corp. toczy się po podłodze.\nDopóki nie ujrzę kolejnej gwiazdy, nie mogę wskrzesić Grzeszników, więc...\nGdyby to dobrze przeszukać, zdołalibyśmy znaleźć użyteczną ampułkę.",
       "kr_sha256": "f4f70f45f40b38ec09af78d174a71630eee53beb985f0a8f313a6c0564a0a51f",
       "en_sha256": "27e3a83e880d6827d8d8b2a0f00f85cbe94edd92514773c8742026f1d3754ff3",
       "origin": "ai"
@@ -1345,13 +1345,13 @@
       "origin": "ai"
     },
     "dataList[id=10401].options[#1].result[#0]": {
-      "pl": "\"Czego tu szukasz? Widać gołym okiem, że nic tu nie ma.\"\\n... Dokładniejsze obejrzenie może coś znaleźć, lecz ostre kawałki i szczątki wyglądają na zdolne wywołać kontuzję, której można było uniknąć.\\nCicho opuściliśmy pokój.",
+      "pl": "\"Czego tu szukasz? Widać gołym okiem, że nic tu nie ma.\"\n... Dokładniejsze obejrzenie może coś znaleźć, lecz ostre kawałki i szczątki wyglądają na zdolne wywołać kontuzję, której można było uniknąć.\nCicho opuściliśmy pokój.",
       "kr_sha256": "d87039c256adf0af28d1fb9042c01cf89fb3897c767de7232c0b45cb2db9d25b",
       "en_sha256": "bdb5aec55ecf4988db4bca1cf933a5f76809592d2de6678d880f6d3f0e5be922",
       "origin": "ai"
     },
     "dataList[id=1040201].desc": {
-      "pl": "\"Ostrzeżenia są wypisane na ampułkach!\"\\nPrzeglądając szklane butelki, dostrzegłem przymocowane do nich drobniutkie notatki.\\nJednak tekst był zbyt gęsty, by odczytać go poprawnie.\\n\"Brakujące części... niewystarczająco... stop? Nie pojmuję, co tu jest napisane.\"\\n\"Managerze Esquire! Wygląda na to, że to urządzenie ma dwa tryby: pojedynczy i grupowy!\"\\nZ pewnością wygląda na to, że wybór należy do mnie.\\nCo robimy?",
+      "pl": "\"Ostrzeżenia są wypisane na ampułkach!\"\nPrzeglądając szklane butelki, dostrzegłem przymocowane do nich drobniutkie notatki.\nJednak tekst był zbyt gęsty, by odczytać go poprawnie.\n\"Brakujące części... niewystarczająco... stop? Nie pojmuję, co tu jest napisane.\"\n\"Managerze Esquire! Wygląda na to, że to urządzenie ma dwa tryby: pojedynczy i grupowy!\"\nZ pewnością wygląda na to, że wybór należy do mnie.\nCo robimy?",
       "kr_sha256": "9bda3428f0d61042b52e793ba66f95c2a56a19c71c09b58eda9b89ace2c0d4bf",
       "en_sha256": "9667a724315b212ebb91c033f943bf28a0a9300ebe7a097fa7b462afd4d79da9",
       "origin": "ai"
@@ -1369,13 +1369,13 @@
       "origin": "ai"
     },
     "dataList[id=1040201].options[#0].messageDesc": {
-      "pl": "Wszyscy sojusznicy, którzy stracili PŻ, całkowicie się leczą.\\nSojusznicy z pełnym PŻ tracą PŻ i Poczytalność.",
+      "pl": "Wszyscy sojusznicy, którzy stracili PŻ, całkowicie się leczą.\nSojusznicy z pełnym PŻ tracą PŻ i Poczytalność.",
       "kr_sha256": "bdd03116abf9ea30168534f7e0be6c84fb530a690bdfefa0ea719b19621d0c8a",
       "en_sha256": "e50e27fc3bb8fa9f9326c7b322f5fa28f6c7b01ed4082c0a3e0a87b0e52db9a5",
       "origin": "ai"
     },
     "dataList[id=1040201].options[#0].result[#0]": {
-      "pl": "Szkodzić nie będzie, jeśli wszyscy Grzesznicy odniosą korzyść.\\nNacisnąłem przycisk \"grupowy\".\\n\"Ngh!\"\\n\"Dziwnie... nagle czuję się źle.\"\\nKilku Grzeszników jęczało z bólu.\\nGdy pomyślałem, co mieli wspólnego... zdałem sobie sprawę, że wszyscy byli bez kontuzji.\\n\"To pewnie nie jest coś, co wolno podawać zdrowym osobom.\"\\n... Następnym razem bądźmy ostrożni.",
+      "pl": "Szkodzić nie będzie, jeśli wszyscy Grzesznicy odniosą korzyść.\nNacisnąłem przycisk \"grupowy\".\n\"Ngh!\"\n\"Dziwnie... nagle czuję się źle.\"\nKilku Grzeszników jęczało z bólu.\nGdy pomyślałem, co mieli wspólnego... zdałem sobie sprawę, że wszyscy byli bez kontuzji.\n\"To pewnie nie jest coś, co wolno podawać zdrowym osobom.\"\n... Następnym razem bądźmy ostrożni.",
       "kr_sha256": "351ca4ce3f78fa89a946c2d0702a812eaae601dd26d4ec5fe44ad5f8d0060c7f",
       "en_sha256": "c0f5d34da268cf5feaeb0542bc04102340965119f242b56e8ceea3e7df47b5eb",
       "origin": "ai"
@@ -1393,13 +1393,13 @@
       "origin": "ai"
     },
     "dataList[id=1040201].options[#1].result[#0]": {
-      "pl": "{affectedTarget} wyglądał na Grzesznika w najbardziej żałosnym stanie, więc postawiliśmy go przy wstrzykiwaczu i nacisnęliśmy przycisk \"pojedynczy\".\\n... Grzesznik wydaje się czuć się znacznie lepiej!",
+      "pl": "{affectedTarget} wyglądał na Grzesznika w najbardziej żałosnym stanie, więc postawiliśmy go przy wstrzykiwaczu i nacisnęliśmy przycisk \"pojedynczy\".\n... Grzesznik wydaje się czuć się znacznie lepiej!",
       "kr_sha256": "b09ffded4a645959d2c5f413ab8a2fc643a9acace1f1e9dc48e268b794ed1901",
       "en_sha256": "9734aec6e7554cc65c83ee417dab661e0e8c69675c0604fe63da3cd91a6c5f3f",
       "origin": "ai"
     },
     "dataList[id=10402].desc": {
-      "pl": "Jest zapełniony ampułkami K Corp.\\n\"Eee~ Nieźle! Hej Dante, nie można by zabrać chociaż jednej z nich?\"\\n\"Negatywnie. Wstrzykiwacz ampułek jest tylko w tym pokoju, więc użycie ich poza tym miejscem nie będzie możliwe.\"\\n... Co robimy?",
+      "pl": "Jest zapełniony ampułkami K Corp.\n\"Eee~ Nieźle! Hej Dante, nie można by zabrać chociaż jednej z nich?\"\n\"Negatywnie. Wstrzykiwacz ampułek jest tylko w tym pokoju, więc użycie ich poza tym miejscem nie będzie możliwe.\"\n... Co robimy?",
       "kr_sha256": "58a4b63ed176d06e7d930208d6b857b5e0f53bc39ceb9317f6c63aa3fd0aab8a",
       "en_sha256": "3726eabd498a5111dee85eaf2cdc521289abd73e7764bbb4659cd3975be4f6bf",
       "origin": "ai"
@@ -1429,13 +1429,13 @@
       "origin": "ai"
     },
     "dataList[id=10402].options[#1].result[#0]": {
-      "pl": "Nie jestem pewien, czy dobrze jest testować na Grzesznikach te rzeczy, których sam nie znam zbyt dobrze.\\nPo prostu postanowiliśmy opuścić pokój.",
+      "pl": "Nie jestem pewien, czy dobrze jest testować na Grzesznikach te rzeczy, których sam nie znam zbyt dobrze.\nPo prostu postanowiliśmy opuścić pokój.",
       "kr_sha256": "0edf51f7c942de8053c484a5f5733058eef4d5031a2761baa3344ecdd1e5ff28",
       "en_sha256": "f74076682ee584c2d3d1b454c39a9f6dc23c6f77ba4c15a81f3e88dc7c345ce6",
       "origin": "ai"
     },
     "dataList[id=10403].desc": {
-      "pl": "\"To są... jaja?\"\\n\"Proszę być ostrożnym. To może być Anomalia.\"\\nZastanowiwszy się, chyba słyszałem, że podziemne laboratorium K Corp. zarządzało też jajami z filii L Corp.\\n\"He, stawcie... Czy to coś drga?\"\\nZgodnie z tym, co powiedział Grzesznik, jajko zaczyna się ruszać.\\nCo robimy?",
+      "pl": "\"To są... jaja?\"\n\"Proszę być ostrożnym. To może być Anomalia.\"\nZastanowiwszy się, chyba słyszałem, że podziemne laboratorium K Corp. zarządzało też jajami z filii L Corp.\n\"He, stawcie... Czy to coś drga?\"\nZgodnie z tym, co powiedział Grzesznik, jajko zaczyna się ruszać.\nCo robimy?",
       "kr_sha256": "01d532656458bf25e852666412ca4dea49d0685428830867d2c3382a417632f2",
       "en_sha256": "2d01e71a46b8d0f05389b52a249c2170621d1e8bed1688a697f8e977c015fd98",
       "origin": "ai"
@@ -1465,13 +1465,13 @@
       "origin": "ai"
     },
     "dataList[id=10403].options[#1].result[#0]": {
-      "pl": "\"A co innego? Bierzemy nogi za pas!\"\\nNikt by nie powiedział lepiej. Prędko uciekliśmy z pokoju.",
+      "pl": "\"A co innego? Bierzemy nogi za pas!\"\nNikt by nie powiedział lepiej. Prędko uciekliśmy z pokoju.",
       "kr_sha256": "709a3d31ce59e1d3149382abefed29b7489c691faa356df23138531d04d5bb62",
       "en_sha256": "30f6ee7881ff27696d04be399d98fe56bab98c336641586ed9248d6faf046336",
       "origin": "ai"
     },
     "dataList[id=1040402].desc": {
-      "pl": "W ukrytej skrytce ukazało się wiele przedmiotów.\\nJeśli je zabierzemy, mogą pomóc w nadchodzących potyczkach.\\nCo powinniśmy zabrać?",
+      "pl": "W ukrytej skrytce ukazało się wiele przedmiotów.\nJeśli je zabierzemy, mogą pomóc w nadchodzących potyczkach.\nCo powinniśmy zabrać?",
       "kr_sha256": "affb791288d4b18d44ac1dc28a80639396d2b3e046a62becdf0e0ad5449e8d5c",
       "en_sha256": "2cac22b6ea59173d45ece516a46d88340e2900fdd2a19a58b0c08260eb140863",
       "origin": "ai"
@@ -1495,7 +1495,7 @@
       "origin": "ai"
     },
     "dataList[id=1040402].options[#0].result[#0]": {
-      "pl": "Wyjęto przedmiot ze szuflady w drugim rzędzie, piątej kolumnie.\\nTo tajemnicza zielona masa.\\nGdy się jej przyjrzeć, zdaje się przypominać maskę.\\nWkrótce przestrzeń zaczęła się rozmazywać, a szafa zniknęła.",
+      "pl": "Wyjęto przedmiot ze szuflady w drugim rzędzie, piątej kolumnie.\nTo tajemnicza zielona masa.\nGdy się jej przyjrzeć, zdaje się przypominać maskę.\nWkrótce przestrzeń zaczęła się rozmazywać, a szafa zniknęła.",
       "kr_sha256": "152b498a7f3f4e2fedfc9481576836c13a8daf04dfdddeb3a7d016d558876398",
       "en_sha256": "be2815b86c15b1c703921856eb43532f7425ef3ca62baaf16b7650fd8ed9ec06",
       "origin": "ai"
@@ -1513,7 +1513,7 @@
       "origin": "ai"
     },
     "dataList[id=1040402].options[#1].result[#0]": {
-      "pl": "Wyjęto przedmiot ze szuflady w piątym rzędzie, ósmej kolumnie.\\nTo tajemnicza niebieska masa.\\nGdy się jej przyjrzeć, zdaje się przypominać nóż.\\nWkrótce przestrzeń zaczęła się rozmazywać, a szafa zniknęła.",
+      "pl": "Wyjęto przedmiot ze szuflady w piątym rzędzie, ósmej kolumnie.\nTo tajemnicza niebieska masa.\nGdy się jej przyjrzeć, zdaje się przypominać nóż.\nWkrótce przestrzeń zaczęła się rozmazywać, a szafa zniknęła.",
       "kr_sha256": "15be063b9a94f54e87574ee300b60ecf65a8420d4532cbcbabbb976c96307a72",
       "en_sha256": "d7cf19e8771e50f088f81c97c0f1897fdf4de4e8c2d9102693cd9000be43c80d",
       "origin": "ai"
@@ -1531,13 +1531,13 @@
       "origin": "ai"
     },
     "dataList[id=1040402].options[#2].result[#0]": {
-      "pl": "Wyjęto przedmiot ze szuflady w szóstym rzędzie, pierwszej kolumnie.\\nTo tajemnicza żółta masa.\\nGdy się jej przyjrzeć, zdaje się przypominać kwiat.\\nWkrótce przestrzeń zaczęła się rozmazywać, a szafa zniknęła.",
+      "pl": "Wyjęto przedmiot ze szuflady w szóstym rzędzie, pierwszej kolumnie.\nTo tajemnicza żółta masa.\nGdy się jej przyjrzeć, zdaje się przypominać kwiat.\nWkrótce przestrzeń zaczęła się rozmazywać, a szafa zniknęła.",
       "kr_sha256": "3b9395d8790bd635973ca46474d8dafee50b5695b12c94c3aeafb455499c11f3",
       "en_sha256": "cba5519641329c03f424ecd241111601b56ef8395794b3157f98d4b470425e2f",
       "origin": "ai"
     },
     "dataList[id=10404].desc": {
-      "pl": "Przestrzeń poskręcała się, a z niej ukazała się szafa.\\nWidzisz w jej szufladach jakieś przedmioty.",
+      "pl": "Przestrzeń poskręcała się, a z niej ukazała się szafa.\nWidzisz w jej szufladach jakieś przedmioty.",
       "kr_sha256": "e023b96f6bda56bfea5dc705fe0ecaadc0874956d11ea971990c76fc649a6818",
       "en_sha256": "fae815f8d2b316a0c650fb53529585832c2c2d1c3fd76d24ef380c869232a44c",
       "origin": "ai"
@@ -1555,7 +1555,7 @@
       "origin": "ai"
     },
     "dataList[id=10405].desc": {
-      "pl": "\"Czy to tam... gwiazdy?\"\\nPatrząc w górę, dostrzegliśmy przez pęknięcie scenę wyglądającą jak nocne niebo.\\n\"O, spadająca gwiazda!!\"\\nSłyszałem, że spełnianie życzenia, gdy spada gwiazda, może je spełnić.\\nMoże i my spróbujemy?",
+      "pl": "\"Czy to tam... gwiazdy?\"\nPatrząc w górę, dostrzegliśmy przez pęknięcie scenę wyglądającą jak nocne niebo.\n\"O, spadająca gwiazda!!\"\nSłyszałem, że spełnianie życzenia, gdy spada gwiazda, może je spełnić.\nMoże i my spróbujemy?",
       "kr_sha256": "687392232d2e2aa0f5e7fc342631893e5ec6ab1572cc7112c5f6570158872d64",
       "en_sha256": "027e35cf2f3ac2b4d2f437faab6e56196c959dfdd610e6a3efd0968be5b7bf73",
       "origin": "ai"
@@ -1579,13 +1579,13 @@
       "origin": "ai"
     },
     "dataList[id=10405].options[#0].result[#0]": {
-      "pl": "\"Romantycznie.\"\\nWszyscy cicho spełnili życzenie z zamkniętymi oczami.\\nCzyżby to wywołało odpowiedź?\\nGdy oczy się otworzyły, na ziemi leżał błyszczący odłamek.\\n\"Hm, ciekawe, kto o to poprosił?\"\\nGrzesznicy komentowali, ale to chyba nie było związane z życzeniami.\\nZabraliśmy odłamek i opuściliśmy to miejsce.",
+      "pl": "\"Romantycznie.\"\nWszyscy cicho spełnili życzenie z zamkniętymi oczami.\nCzyżby to wywołało odpowiedź?\nGdy oczy się otworzyły, na ziemi leżał błyszczący odłamek.\n\"Hm, ciekawe, kto o to poprosił?\"\nGrzesznicy komentowali, ale to chyba nie było związane z życzeniami.\nZabraliśmy odłamek i opuściliśmy to miejsce.",
       "kr_sha256": "b32d0127fd4d2b4601ac4447103b34958ab948314c6042f1a04217e35fa40b49",
       "en_sha256": "de58aac0eb7caa68c3b154837c5698fe830410db631a2fec9486d9ee120cbad5",
       "origin": "ai"
     },
     "dataList[id=10405].options[#0].result[#1]": {
-      "pl": "\"Romantycznie.\"\\nWszyscy cicho spełnili życzenie z zamkniętymi oczami.\\n... Jednak nic się nie stało.\\n\"Kto to był! Ktoś na pewno otworzył oczy w trakcie!\"\\nAgując jednego wściekłego Grzesznika, opuściliśmy pokój.",
+      "pl": "\"Romantycznie.\"\nWszyscy cicho spełnili życzenie z zamkniętymi oczami.\n... Jednak nic się nie stało.\n\"Kto to był! Ktoś na pewno otworzył oczy w trakcie!\"\nAgując jednego wściekłego Grzesznika, opuściliśmy pokój.",
       "kr_sha256": "a117edd7c293f280d45524a244d41388157a0d6b1b010a2900e25ecb3bcf1f6e",
       "en_sha256": "5b55dc72679c1ce9a43650905da364f94ac8820974785bcaf2ca7f47ed3c3433",
       "origin": "ai"
@@ -1603,13 +1603,13 @@
       "origin": "ai"
     },
     "dataList[id=10405].options[#1].result[#0]": {
-      "pl": "Gdyby ta przesądna bajka była naprawdę prawdziwa, dawno odzyskałbym swoją prawdziwą głowę.\\nOpuściliśmy pokój, wierząc, że ten wybór jest lepszy niż trwonienie czasu.",
+      "pl": "Gdyby ta przesądna bajka była naprawdę prawdziwa, dawno odzyskałbym swoją prawdziwą głowę.\nOpuściliśmy pokój, wierząc, że ten wybór jest lepszy niż trwonienie czasu.",
       "kr_sha256": "a7b522dfd5f9635fbd716c7eb4d32209aca59b83e4416b64bd1c089315b5e904",
       "en_sha256": "00c9db7f59e22d7d3056dfe2da8d2d3344232f84d8bfa45bd9dfa6a1cdf5f4ea",
       "origin": "ai"
     },
     "dataList[id=10406].desc": {
-      "pl": "<i>DrzewoKwitnącestoi naśrodkuRówniny.\\nŻadneInneDrzewoKwitnącieniejestwPobliżu(近處).\\nDrzewoKwitnącestało\\nZKwiatamirozwitłymi wGorliwości(熱心)\\nPodobniejakmyśliODrzewachKwitnących wSwoichMyślach wGorliwości.</i>\\n\\nCo robimy?",
+      "pl": "<i>DrzewoKwitnącestoi naśrodkuRówniny.\nŻadneInneDrzewoKwitnącieniejestwPobliżu(近處).\nDrzewoKwitnącestało\nZKwiatamirozwitłymi wGorliwości(熱心)\nPodobniejakmyśliODrzewachKwitnących wSwoichMyślach wGorliwości.</i>\n\nCo robimy?",
       "kr_sha256": "0eaf9537af54b7be05ef3389f2752d86e60f0c5d26377906f06b8cdd5ca24f40",
       "en_sha256": "54ff15857168ebc2ecc30237417a9adeafbd57774233963f03ac069f0d3b9e73",
       "origin": "ai"
@@ -1627,7 +1627,7 @@
       "origin": "ai"
     },
     "dataList[id=10406].options[#0].result[#0]": {
-      "pl": "<i>DrzewoKwitnąceniemożedojechaćdoDrzewaKwitnącegowSwoichMyślach.</i>\\n\\nSilna fala odrzuciła wszystkich, nie pozwalając nam się zbliżyć.",
+      "pl": "<i>DrzewoKwitnąceniemożedojechaćdoDrzewaKwitnącegowSwoichMyślach.</i>\n\nSilna fala odrzuciła wszystkich, nie pozwalając nam się zbliżyć.",
       "kr_sha256": "9160261c7202c9b5ad14ba02a89c52d72ca08a0573c52ac2f9b4644effb443d1",
       "en_sha256": "29e4ba3edd41493e07a4899a56dcf129773e340d3412587732393e92e963a5ea",
       "origin": "ai"
@@ -1639,13 +1639,13 @@
       "origin": "ai"
     },
     "dataList[id=10406].options[#1].result[#0]": {
-      "pl": "<i>DrzewoKwitnąceniemożedojechaćdoDrzewaKwitnącegowSwoichMyślach.\\nRozszalałemsię.\\nJakbyrobiłotodla(爲)jednegoDrzewaKwitnącego,odwzorowałemtakąDziwacznaNaśladowczość.</i>\\n\\nW chwili, gdy mieliśmy odchodzić, drzewo rozsypało się i zniknęło.\\nZabrano gałąź pozostawioną na jego miejscu.",
+      "pl": "<i>DrzewoKwitnąceniemożedojechaćdoDrzewaKwitnącegowSwoichMyślach.\nRozszalałemsię.\nJakbyrobiłotodla(爲)jednegoDrzewaKwitnącego,odwzorowałemtakąDziwacznaNaśladowczość.</i>\n\nW chwili, gdy mieliśmy odchodzić, drzewo rozsypało się i zniknęło.\nZabrano gałąź pozostawioną na jego miejscu.",
       "kr_sha256": "46029c1eaab07fcc46f51e02adcc81e1e37dba7b38456dc38be83c4dab7f0fc7",
       "en_sha256": "8c0853596eabda7f350c070ba7fe020b5b3ca313e6b60fe7ad5377ead8c72993",
       "origin": "ai"
     },
     "dataList[id=1040701].desc": {
-      "pl": "Pędzimy dalej w ślepą uliczkę.\\n\"W- W ten sposób w końcu dostaniemy wypłatą!\"\\n\"Ten byk będzie tylko przyspieszał, im dłużej pogoni…\"\\nNie sposób ukryć niepokoju.\\nCo robimy?",
+      "pl": "Pędzimy dalej w ślepą uliczkę.\n\"W- W ten sposób w końcu dostaniemy wypłatą!\"\n\"Ten byk będzie tylko przyspieszał, im dłużej pogoni…\"\nNie sposób ukryć niepokoju.\nCo robimy?",
       "kr_sha256": "140b41b8ead2b98b89bd8d5bf703517b879743e90ffcabb7c154d01beb58afef",
       "en_sha256": "02d9ad000a526981339476fa06e2bd4ef3df5fb2d1283d57c6ce76ec5ef0ba83",
       "origin": "ai"
@@ -1675,13 +1675,13 @@
       "origin": "ai"
     },
     "dataList[id=1040701].options[#1].result[#0]": {
-      "pl": "Nie ma innego wyjścia.\\nRaczej przestaniemy biec i zaoszczędzimy choć trochę energii na nieuchronną walkę...\\n\"Kgh!\"\\nAnomalia taranowała Grzeszników.\\n\"Ty uparty byku...\"\\nNie mamy wyboru. Trzeba go znowu zamienić w jajo.",
+      "pl": "Nie ma innego wyjścia.\nRaczej przestaniemy biec i zaoszczędzimy choć trochę energii na nieuchronną walkę...\n\"Kgh!\"\nAnomalia taranowała Grzeszników.\n\"Ty uparty byku...\"\nNie mamy wyboru. Trzeba go znowu zamienić w jajo.",
       "kr_sha256": "7b25fb9020ac9630ddc8646116958d1d9f3ae753ca4566a825fe96a253592506",
       "en_sha256": "12524d0f0043d8597d7133ae0d8957c298df1522262db572f70b682deb8ddd62",
       "origin": "ai"
     },
     "dataList[id=1040702].desc": {
-      "pl": "I tak pędzimy dalej.\\n\"Lepiej, by nie było innych okoliczności.\"\\nJeden Grzesznik nagle wypowiedział trudne do zrozumienia zdanie.\\n\"E?!\"\\nWtem ściana przed nami zmieniła się w szeroką przestrzeń.\\nCo teraz robimy?",
+      "pl": "I tak pędzimy dalej.\n\"Lepiej, by nie było innych okoliczności.\"\nJeden Grzesznik nagle wypowiedział trudne do zrozumienia zdanie.\n\"E?!\"\nWtem ściana przed nami zmieniła się w szeroką przestrzeń.\nCo teraz robimy?",
       "kr_sha256": "079cd987daea223d705b2675859ab4413fae8b39d1033eb9aa39a9b2661c61be",
       "en_sha256": "46b5490e7d776a0f2d7542814ab0fad70a629c378d794b306950db2b2f886b8f",
       "origin": "ai"
@@ -1705,7 +1705,7 @@
       "origin": "ai"
     },
     "dataList[id=1040702].options[#0].result[#0]": {
-      "pl": "Dalej pędziliśmy przez przejście.\\nChoć zupełnie nie wiedzieliśmy, dokąd może prowadzić...\\n\"Co?\"\\nJak długo biegliśmy?\\nSkończyliśmy na arenie idealnej do walki z Anomalią.\\n\"Ty uparty byku...\"\\nNie mamy wyboru. Trzeba go znowu zamienić w jajo.",
+      "pl": "Dalej pędziliśmy przez przejście.\nChoć zupełnie nie wiedzieliśmy, dokąd może prowadzić...\n\"Co?\"\nJak długo biegliśmy?\nSkończyliśmy na arenie idealnej do walki z Anomalią.\n\"Ty uparty byku...\"\nNie mamy wyboru. Trzeba go znowu zamienić w jajo.",
       "kr_sha256": "263e44e5d3efff2ed745e0cf94638446f84b987c759b98621d0c7079931b4a43",
       "en_sha256": "199ff1a47ef2fe22116aebbd7dee523110e02dc38ae2543a360c874cd8d3054d",
       "origin": "ai"
@@ -1723,13 +1723,13 @@
       "origin": "ai"
     },
     "dataList[id=1040702].options[#1].result[#0]": {
-      "pl": "Tu się kończy ucieczka.\\nTa straszna rzecz na nas rzuci się, i wiemy, że tak zrobi, co czyni to podwójnie strasznym.\\nLecz mimo to, jakimś cudem miałem uczucie, że będzie dobrze.\\n\"Ah...\"\\nAnomalia przepłynęła przez nas i zniknęła w nieznanym.\\nPo jej śladzie znaleźliśmy niebieski płyn.",
+      "pl": "Tu się kończy ucieczka.\nTa straszna rzecz na nas rzuci się, i wiemy, że tak zrobi, co czyni to podwójnie strasznym.\nLecz mimo to, jakimś cudem miałem uczucie, że będzie dobrze.\n\"Ah...\"\nAnomalia przepłynęła przez nas i zniknęła w nieznanym.\nPo jej śladzie znaleźliśmy niebieski płyn.",
       "kr_sha256": "3c5367148deaa08ca468f44ddcbcc5d5d43fdcc8bae462e4446a371542d615d0",
       "en_sha256": "6eafd0c7af72df5ea3eb195babce33af7ed478a7d80a9400c76d82f5638a846f",
       "origin": "ai"
     },
     "dataList[id=10407].desc": {
-      "pl": "Przestrzeń się skręca.\\nJednocześnie zza pleców dobiega znajomy krzyk.\\nJakimś cudem przypomina krzyk Anomalii, którą wcześniej zamieniliśmy w jajo.\\n\"Biec!!\"\\nTrzynastu Grzeszników na ślepo rzuciło się w dół ścieżki.\\n\"Do tamtego!\"\\n\"T-To wygląda na ślepą uliczkę...\"\\nGrzesznicy zdają się bać... Mimo wszystko wejdziemy tam?",
+      "pl": "Przestrzeń się skręca.\nJednocześnie zza pleców dobiega znajomy krzyk.\nJakimś cudem przypomina krzyk Anomalii, którą wcześniej zamieniliśmy w jajo.\n\"Biec!!\"\nTrzynastu Grzeszników na ślepo rzuciło się w dół ścieżki.\n\"Do tamtego!\"\n\"T-To wygląda na ślepą uliczkę...\"\nGrzesznicy zdają się bać... Mimo wszystko wejdziemy tam?",
       "kr_sha256": "09e5faebadede8f6ad665e928c2bbbdfbd037b4a716da2331a4f23fc269dc75a",
       "en_sha256": "73e116cf94b0113aa428a0b9e2b4975531f48a1395faedf0d4712104efb46968",
       "origin": "ai"
@@ -1759,13 +1759,13 @@
       "origin": "ai"
     },
     "dataList[id=10407].options[#1].result[#0]": {
-      "pl": "Wpadek w ślepą uliczkę może skończyć się tylko jednym.\\n\"Kgh!\"\\nAnomalia taranowała Grzeszników.\\n\"Ty uparty byku...\"\\nNie mamy wyboru. Trzeba go znowu zamienić w jajo.",
+      "pl": "Wpadek w ślepą uliczkę może skończyć się tylko jednym.\n\"Kgh!\"\nAnomalia taranowała Grzeszników.\n\"Ty uparty byku...\"\nNie mamy wyboru. Trzeba go znowu zamienić w jajo.",
       "kr_sha256": "b88a1b86fbbc576cc7a5a3137763a286f99942b2f15746b8d831e60edd6346eb",
       "en_sha256": "a59942d6a0e0b04eebad1da0c2e78b8b8a0d98f416e5eb1f78a24f1c47fb20c2",
       "origin": "ai"
     },
     "dataList[id=10408].desc": {
-      "pl": "W oknie migają tajemnicze postacie.\\nCzy zrobimy coś?",
+      "pl": "W oknie migają tajemnicze postacie.\nCzy zrobimy coś?",
       "kr_sha256": "ab3ae38df81ac945bb387882ee126f8663525c5dc4408b6f40ddd8d07d726481",
       "en_sha256": "bc0b2b71ffca3d8ee04b8d90facfbea198dc8a7f431a28177f37cbbf2bf53c11",
       "origin": "ai"
@@ -1789,13 +1789,13 @@
       "origin": "ai"
     },
     "dataList[id=10408].options[#1].result[#0]": {
-      "pl": "Chciałbym, by ciszę skarczono.\\nZdjęłobytochociażhałas,gdybyśrozerwałaciałoniebieskie.\\nNagle okno pękło, a jego odłamki posypały się na Grzeszników.\\nWszyscy Grzesznicy zostali ranni.\\n\"... Fizycznie bolało.\"\\nOpuściliśmy pokój, część odłamków wciąż wpięta w nasze ciała.",
+      "pl": "Chciałbym, by ciszę skarczono.\nZdjęłobytochociażhałas,gdybyśrozerwałaciałoniebieskie.\nNagle okno pękło, a jego odłamki posypały się na Grzeszników.\nWszyscy Grzesznicy zostali ranni.\n\"... Fizycznie bolało.\"\nOpuściliśmy pokój, część odłamków wciąż wpięta w nasze ciała.",
       "kr_sha256": "78d1eb353a6f4c220fc0082852a2c26e1f5c265d6f50139640966cd9a62594b2",
       "en_sha256": "c78da63394d6cfc218115a59e4543bb634ffc33d745c43aad583c71752113664",
       "origin": "ai"
     },
     "dataList[id=201001].desc": {
-      "pl": "W akurat naprzód jest czyste pustkowie, gdzie Grzesznicy mogliby odpocząć.\\n\\nTam, przy automacie, widzisz szereg rozmaitych przycisków.\\nWidzisz też napoje, lecz wszystkie to tylko obrazki, których nie da się rozpoznać.\\nCo robimy?",
+      "pl": "W akurat naprzód jest czyste pustkowie, gdzie Grzesznicy mogliby odpocząć.\n\nTam, przy automacie, widzisz szereg rozmaitych przycisków.\nWidzisz też napoje, lecz wszystkie to tylko obrazki, których nie da się rozpoznać.\nCo robimy?",
       "kr_sha256": "8765d8537161440b002e1fbf344cd7765d51ad96f81c40558eb91d7d15f70052",
       "en_sha256": "a10005f8da7592468af77980fe4fcbbdb49e64879140ec5af26fc66fce21e9e6",
       "origin": "ai"
@@ -1813,7 +1813,7 @@
       "origin": "ai"
     },
     "dataList[id=201001].options[#0].result[#0]": {
-      "pl": "Przepłynęła odpowiednia chwila.\\n\\nChyba dzięki odpoczynkowi wszyscy wyglądają na odprężonych.",
+      "pl": "Przepłynęła odpowiednia chwila.\n\nChyba dzięki odpoczynkowi wszyscy wyglądają na odprężonych.",
       "kr_sha256": "12b40feb776971aef52845242800f13fd855177bde92ccda80c454dcf233370e",
       "en_sha256": "8c5fa5562780fa7de4ca47089b243c01300c82cf9e266af6c968282743d3cdba",
       "origin": "ai"
@@ -1825,7 +1825,7 @@
       "origin": "ai"
     },
     "dataList[id=201001].options[#1].result[#0]": {
-      "pl": "Przy jednym przyciśnięciu,\\nmaszyna wystrzeliwała jedną puszkę po drugiej.\\n\\nWszystkie puszki są fioletowe.\\n\\nNie można pojąć znaczenia naszkicowanych na nich statków i winogron,\\nlecz jakimś cudem wydają się znajome i... wesołe.\\n\\nPowinno być w porządku, by je wypić.\\n\\nRozdano puszki Grzesznikom.",
+      "pl": "Przy jednym przyciśnięciu,\nmaszyna wystrzeliwała jedną puszkę po drugiej.\n\nWszystkie puszki są fioletowe.\n\nNie można pojąć znaczenia naszkicowanych na nich statków i winogron,\nlecz jakimś cudem wydają się znajome i... wesołe.\n\nPowinno być w porządku, by je wypić.\n\nRozdano puszki Grzesznikom.",
       "kr_sha256": "71ea03ece89b92927f1d8f1fbdd93e79828a929f328076ca705672b0909cefbf",
       "en_sha256": "3d148f5fb3ef4ea522ad832ea5bb97f058f1d1fb8426c45fbee90415999e5390",
       "origin": "ai"
@@ -1837,7 +1837,7 @@
       "origin": "ai"
     },
     "dataList[id=800201].desc": {
-      "pl": "Jest wiele sposobów, by kogoś uspokoić,\\nale ta Anomalia zdaje się najbardziej lubić podarunki.\\nŚwieża porcja krwi być może zdoła ją uciszyć.",
+      "pl": "Jest wiele sposobów, by kogoś uspokoić,\nale ta Anomalia zdaje się najbardziej lubić podarunki.\nŚwieża porcja krwi być może zdoła ją uciszyć.",
       "kr_sha256": "fcdf75c2fff714f70ee6e8c181c67ef2a121647e1e327730d2313e6af504ed01",
       "en_sha256": "62ce0c7256b173c4a66c961bd76a250edd15a805a5ff3d988657f842f156876e",
       "origin": "ai"
@@ -1849,7 +1849,7 @@
       "origin": "ai"
     },
     "dataList[id=800201].options[#0].result[#0]": {
-      "pl": "Żywa gliniana laleczka została wręczona Anomalii jako podarunek.\\nZadowolona, Anomalia na chwilę ucichnęła.",
+      "pl": "Żywa gliniana laleczka została wręczona Anomalii jako podarunek.\nZadowolona, Anomalia na chwilę ucichnęła.",
       "kr_sha256": "ffeb4aa9182f5c3b459ae90d0e171ec9b1ed6815f7f94a1823ecda9b0aa3bc60",
       "en_sha256": "e1ba56b4e728b4beb48eb98d66a5ba00de9efc587c4dbf7c23b8cb4115baafea",
       "origin": "ai"
@@ -1861,7 +1861,7 @@
       "origin": "ai"
     },
     "dataList[id=800203].desc": {
-      "pl": "By osłabić płomień, potrzeba zimnej wody.\\nNie mamy przy sobie wiader, więc wręczmy w podarku kogoś zimnego.",
+      "pl": "By osłabić płomień, potrzeba zimnej wody.\nNie mamy przy sobie wiader, więc wręczmy w podarku kogoś zimnego.",
       "kr_sha256": "af1f63e98441efe0c261254c761792b86ca32a55c1e169dcd299b9787e32a55d",
       "en_sha256": "47a0b5c715ea4bc870a0dab5411b23184b2352f05f889a22b384181ad97986a0",
       "origin": "ai"
@@ -1873,7 +1873,7 @@
       "origin": "ai"
     },
     "dataList[id=800203].options[#0].result[#0]": {
-      "pl": "Żywa gliniana laleczka została wręczona Anomalii jako podarunek.\\nPłomień skurczył się do drobnego migocania.",
+      "pl": "Żywa gliniana laleczka została wręczona Anomalii jako podarunek.\nPłomień skurczył się do drobnego migocania.",
       "kr_sha256": "4e3c0aa7a68bef0252d62f76a0248ca934fa9a08b03ce707c86482b42475f4cd",
       "en_sha256": "35c524dbf7efb8753582a6118667850918f8d1010ce8febb547de230a30a8001",
       "origin": "ai"
@@ -1885,7 +1885,7 @@
       "origin": "ai"
     },
     "dataList[id=800205].desc": {
-      "pl": "Gwiazdy migoczą.\\nGdy zaiskrzą, odbiorą nam wszystkim wzrok.\\nJaki podarunek lubią gwiazdy?",
+      "pl": "Gwiazdy migoczą.\nGdy zaiskrzą, odbiorą nam wszystkim wzrok.\nJaki podarunek lubią gwiazdy?",
       "kr_sha256": "8e52e4bada0fa7f6aeec04a48e48536472a76490598f6afb041d33991a6c79e7",
       "en_sha256": "651a2885a94e94fa76323cf09fdd5b2b58f4a0c90f6ebb714a30b5797689499b",
       "origin": "ai"
@@ -1897,7 +1897,7 @@
       "origin": "ai"
     },
     "dataList[id=801201].desc": {
-      "pl": "Czemu ci cyborgi wciąż odradzają się?\\nGrzesznicy szepczeli.\\n\\n\"Możliwość, że te istoty wcale nie żyją.\\nWtedy nie mogłyby też umierać.\"\\n\\n\"Nie, nie robiemy tu z tego filozofii.\"\\n\\n\"Hmm~ Według mnie, to jak odbudowywanie muru z cegieł.\"\\n\\n\"... Chyba słyszę coś z tej fabryki z tyłu.\"\\n\\nGrupa skierowała wzrok ku fabryce za cyborgami.\\nZ miejsca, które do tej pory było ciche, dobiegał brzęk metalu.\\n\\nZbadamy tę podejrzaną fabrykę?",
+      "pl": "Czemu ci cyborgi wciąż odradzają się?\nGrzesznicy szepczeli.\n\n\"Możliwość, że te istoty wcale nie żyją.\nWtedy nie mogłyby też umierać.\"\n\n\"Nie, nie robiemy tu z tego filozofii.\"\n\n\"Hmm~ Według mnie, to jak odbudowywanie muru z cegieł.\"\n\n\"... Chyba słyszę coś z tej fabryki z tyłu.\"\n\nGrupa skierowała wzrok ku fabryce za cyborgami.\nZ miejsca, które do tej pory było ciche, dobiegał brzęk metalu.\n\nZbadamy tę podejrzaną fabrykę?",
       "kr_sha256": "15fff5185d7f2089e1f655adba09a8752b6236e2cf5dcf20b273cc3aa7c3ec4a",
       "en_sha256": "c78b7b42e13b9be61b7ef968a3e6507023cbf4a011f0113fe5d1df4471c68921",
       "origin": "ai"
@@ -1909,7 +1909,7 @@
       "origin": "ai"
     },
     "dataList[id=801201].options[#0].result[#0]": {
-      "pl": "Zdecydowano sprawdzić fabrykę.\\nLecz, dla bezpieczeństwa, najpierw trzeba coś zrobić z cyborgami.\\n\\nChyba zdołamy zyskać czas, by przejść, unieszkodliwiając największego?",
+      "pl": "Zdecydowano sprawdzić fabrykę.\nLecz, dla bezpieczeństwa, najpierw trzeba coś zrobić z cyborgami.\n\nChyba zdołamy zyskać czas, by przejść, unieszkodliwiając największego?",
       "kr_sha256": "5d05a2bc7dc9482497219521e5f09d8b3fd496c94c0ccb62c78d50924c50df77",
       "en_sha256": "e8adb26cef99ff99a197b566d7e4bda4d6cc1552f905cb9a78ed8bdc4c948ad3",
       "origin": "ai"
@@ -1921,13 +1921,13 @@
       "origin": "ai"
     },
     "dataList[id=801201].options[#1].result[#0]": {
-      "pl": "\"Czy naprawdę trzeba wciskać się w takie miejsce?\"\\n\\nJeden z Grzeszników powiedział prosto.\\nMa rację. Nie ma potrzeby ryzykować.\\n\\nJeśli będą się odradzać, po prostu będziemy ich pobijać, aż przestaną.",
+      "pl": "\"Czy naprawdę trzeba wciskać się w takie miejsce?\"\n\nJeden z Grzeszników powiedział prosto.\nMa rację. Nie ma potrzeby ryzykować.\n\nJeśli będą się odradzać, po prostu będziemy ich pobijać, aż przestaną.",
       "kr_sha256": "138a86c1e614680266905b97c24e1b0302e185685caa07891c346aeec2f0ea44",
       "en_sha256": "62d0cb513a766575a963c3be71e5913721eb8029136e22064f2e313c34dc0363",
       "origin": "ai"
     },
     "dataList[id=801202].desc": {
-      "pl": "Zgodnie z planem, unieszkodliwiwszy największego cyborga, zdążyliśmy do fabryki.\\n\\n\"Hę, to...\"\\n\\n\"Wygląda na jakąś fabrykę zabawek.\"\\n\\nGrzesznicy komentują ogromny mechanizm.\\n\\n\"Ah! Spójrzcie na tę osobliwość!\"\\n\\nGrzesznik wskazał panel sterowania z kilkoma przyciskami.\\n\\n<CZY KOCHASZ MIASTO, W KTÓRYM ŻYJESZ?>\\n\\nCo przycisnąć?",
+      "pl": "Zgodnie z planem, unieszkodliwiwszy największego cyborga, zdążyliśmy do fabryki.\n\n\"Hę, to...\"\n\n\"Wygląda na jakąś fabrykę zabawek.\"\n\nGrzesznicy komentują ogromny mechanizm.\n\n\"Ah! Spójrzcie na tę osobliwość!\"\n\nGrzesznik wskazał panel sterowania z kilkoma przyciskami.\n\n<CZY KOCHASZ MIASTO, W KTÓRYM ŻYJESZ?>\n\nCo przycisnąć?",
       "kr_sha256": "72c45ca9cd6c47b16e1ff4b1a98ab51fa604efd1ff7508b61caa6b5a8b2ffb49",
       "en_sha256": "0bd706c733b93e2080f6bf155eae6420b5955cf9cc8b7d78281951d3d0564ccc",
       "origin": "ai"
@@ -1945,7 +1945,7 @@
       "origin": "ai"
     },
     "dataList[id=801202].options[#0].result[#1]": {
-      "pl": "Nieprawidłowe wejście.\\n\\n\"Hę? Teraz nie mogę przycisnąć żadnego…\"\\n\\nRozpoczynamy zatapianie obiektu. 3, 2…\\n\\n\"Uciekamy!!\"\\n\\nPo krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.\\nZdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.\\n\\nWygląda na to, że najpierw trzeba stąd wydostać się, prawda?",
+      "pl": "Nieprawidłowe wejście.\n\n\"Hę? Teraz nie mogę przycisnąć żadnego…\"\n\nRozpoczynamy zatapianie obiektu. 3, 2…\n\n\"Uciekamy!!\"\n\nPo krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.\nZdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.\n\nWygląda na to, że najpierw trzeba stąd wydostać się, prawda?",
       "kr_sha256": "2820f4e523a15d9a896dded095f385b57172fb2801937757968f50eb0f46d76e",
       "en_sha256": "64e1536447b7dc1ee91df4e50db9a964bd70d0b6f9135dd67baca6d3028ef9f9",
       "origin": "ai"
@@ -1963,19 +1963,19 @@
       "origin": "ai"
     },
     "dataList[id=801202].options[#1].result[#1]": {
-      "pl": "Nieprawidłowe wejście.\\n\\n\"Hę? Teraz nie mogę przycisnąć żadnego…\"\\n\\nRozpoczynamy zatapianie obiektu. 3, 2…\\n\\n\"Uciekamy!!\"\\n\\nPo krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.\\nZdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.\\n\\nWygląda na to, że najpierw trzeba stąd wydostać się, prawda?",
+      "pl": "Nieprawidłowe wejście.\n\n\"Hę? Teraz nie mogę przycisnąć żadnego…\"\n\nRozpoczynamy zatapianie obiektu. 3, 2…\n\n\"Uciekamy!!\"\n\nPo krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.\nZdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.\n\nWygląda na to, że najpierw trzeba stąd wydostać się, prawda?",
       "kr_sha256": "2820f4e523a15d9a896dded095f385b57172fb2801937757968f50eb0f46d76e",
       "en_sha256": "64e1536447b7dc1ee91df4e50db9a964bd70d0b6f9135dd67baca6d3028ef9f9",
       "origin": "ai"
     },
     "dataList[id=801202].options[#1].result[#2]": {
-      "pl": "Wykryto trzy wprowadzenia.\\nProtokół Awaryjny nr 3: Wyłączenie Obiektu.\\n\\n\"Wygląda na to, że się zatrzymał.\"\\n\\nMaszyny przez chwilę wyły, po czym zamarły.\\nOd teraz cyborgi już się nie odradzą.\\n\\nWyjdźmy znowu z fabryki?",
+      "pl": "Wykryto trzy wprowadzenia.\nProtokół Awaryjny nr 3: Wyłączenie Obiektu.\n\n\"Wygląda na to, że się zatrzymał.\"\n\nMaszyny przez chwilę wyły, po czym zamarły.\nOd teraz cyborgi już się nie odradzą.\n\nWyjdźmy znowu z fabryki?",
       "kr_sha256": "4879fdbbca40bb92f02f68a456ea21a13aaafdc1e271351b9cbc88171f4ca1a7",
       "en_sha256": "b78ea9f23d7234875e81e5025ae8d56be30376ad0dc466c0a0dd717347f40d6d",
       "origin": "ai"
     },
     "dataList[id=801203].desc": {
-      "pl": "Kontynuowanie wzmocnień.\\n\\nTy\\nmusisz\\nstać się\\nsilny.\\n\\nProszę kontynuować wprowadzanie.\\n\\n<CZY KOCHASZ MIASTO, W KTÓRYM ŻYJESZ?>\\n\\nCo przycisnąć?",
+      "pl": "Kontynuowanie wzmocnień.\n\nTy\nmusisz\nstać się\nsilny.\n\nProszę kontynuować wprowadzanie.\n\n<CZY KOCHASZ MIASTO, W KTÓRYM ŻYJESZ?>\n\nCo przycisnąć?",
       "kr_sha256": "2ebf0c0cfe0730dd502f51d99a5bf4fa7c2bcb6c7a2e0aa25c419c49084c12a0",
       "en_sha256": "d539cc0c87c7d79f0a61e3513dd723ea9fae26e1a93264eaf5755793de2f5fc5",
       "origin": "ai"
@@ -1993,7 +1993,7 @@
       "origin": "ai"
     },
     "dataList[id=801203].options[#0].result[#1]": {
-      "pl": "Nieprawidłowe wejście.\\n\\n\"Hę? Teraz nie mogę przycisnąć żadnego…\"\\n\\nRozpoczynamy zatapianie obiektu. 3, 2…\\n\\n\"Uciekamy!!\"\\n\\nPo krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.\\nZdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.\\n\\nWygląda na to, że najpierw trzeba stąd wydostać się, prawda?",
+      "pl": "Nieprawidłowe wejście.\n\n\"Hę? Teraz nie mogę przycisnąć żadnego…\"\n\nRozpoczynamy zatapianie obiektu. 3, 2…\n\n\"Uciekamy!!\"\n\nPo krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.\nZdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.\n\nWygląda na to, że najpierw trzeba stąd wydostać się, prawda?",
       "kr_sha256": "2820f4e523a15d9a896dded095f385b57172fb2801937757968f50eb0f46d76e",
       "en_sha256": "64e1536447b7dc1ee91df4e50db9a964bd70d0b6f9135dd67baca6d3028ef9f9",
       "origin": "ai"
@@ -2011,19 +2011,19 @@
       "origin": "ai"
     },
     "dataList[id=801203].options[#1].result[#1]": {
-      "pl": "Nieprawidłowe wejście.\\n\\n\"Hę? Teraz nie mogę przycisnąć żadnego…\"\\n\\nRozpoczynamy zatapianie obiektu. 3, 2…\\n\\n\"Uciekamy!!\"\\n\\nPo krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.\\nZdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.\\n\\nWygląda na to, że najpierw trzeba stąd wydostać się, prawda?",
+      "pl": "Nieprawidłowe wejście.\n\n\"Hę? Teraz nie mogę przycisnąć żadnego…\"\n\nRozpoczynamy zatapianie obiektu. 3, 2…\n\n\"Uciekamy!!\"\n\nPo krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.\nZdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.\n\nWygląda na to, że najpierw trzeba stąd wydostać się, prawda?",
       "kr_sha256": "2820f4e523a15d9a896dded095f385b57172fb2801937757968f50eb0f46d76e",
       "en_sha256": "64e1536447b7dc1ee91df4e50db9a964bd70d0b6f9135dd67baca6d3028ef9f9",
       "origin": "ai"
     },
     "dataList[id=801203].options[#1].result[#2]": {
-      "pl": "Wykryto trzy wprowadzenia.\\nProtokół Awaryjny nr 3: Wyłączenie Obiektu.\\n\\n\"Wygląda na to, że się zatrzymał.\"\\n\\nMaszyny przez chwilę wyły, po czym zamarły.\\nOd teraz cyborgi już się nie odradzą.\\n\\nWyjdźmy znowu z fabryki?",
+      "pl": "Wykryto trzy wprowadzenia.\nProtokół Awaryjny nr 3: Wyłączenie Obiektu.\n\n\"Wygląda na to, że się zatrzymał.\"\n\nMaszyny przez chwilę wyły, po czym zamarły.\nOd teraz cyborgi już się nie odradzą.\n\nWyjdźmy znowu z fabryki?",
       "kr_sha256": "4879fdbbca40bb92f02f68a456ea21a13aaafdc1e271351b9cbc88171f4ca1a7",
       "en_sha256": "b78ea9f23d7234875e81e5025ae8d56be30376ad0dc466c0a0dd717347f40d6d",
       "origin": "ai"
     },
     "dataList[id=801204].desc": {
-      "pl": "Nieprawidłowe wejście.\\n\\nTy\\nmusisz\\nstać się\\nsilny.\\n\\nProszę wprowadzić odpowiedź ponownie.\\n\\nUWAGA: Przyciśnięcie przycisku trzykrotnie spowoduje wyłączenie obiektu.\\n\\n<CZY KOCHASZ MIASTO, W KTÓRYM ŻYJESZ?>\\n\\nCo przycisnąć?",
+      "pl": "Nieprawidłowe wejście.\n\nTy\nmusisz\nstać się\nsilny.\n\nProszę wprowadzić odpowiedź ponownie.\n\nUWAGA: Przyciśnięcie przycisku trzykrotnie spowoduje wyłączenie obiektu.\n\n<CZY KOCHASZ MIASTO, W KTÓRYM ŻYJESZ?>\n\nCo przycisnąć?",
       "kr_sha256": "a0ed2a073d6e319546d6b688ca447b40ebb737239b8be3ef404f9400f2b80da1",
       "en_sha256": "45d06c0611d92ed93f9c7acad6581d5e74f18030ed3aa2b0c0f4d4e3505c5cf9",
       "origin": "ai"
@@ -2041,7 +2041,7 @@
       "origin": "ai"
     },
     "dataList[id=801204].options[#0].result[#1]": {
-      "pl": "Nieprawidłowe wejście.\\n\\n\"Hę? Teraz nie mogę przycisnąć żadnego…\"\\n\\nRozpoczynamy zatapianie obiektu. 3, 2…\\n\\n\"Uciekamy!!\"\\n\\nPo krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.\\nZdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.\\n\\nWygląda na to, że najpierw trzeba stąd wydostać się, prawda?",
+      "pl": "Nieprawidłowe wejście.\n\n\"Hę? Teraz nie mogę przycisnąć żadnego…\"\n\nRozpoczynamy zatapianie obiektu. 3, 2…\n\n\"Uciekamy!!\"\n\nPo krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.\nZdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.\n\nWygląda na to, że najpierw trzeba stąd wydostać się, prawda?",
       "kr_sha256": "2820f4e523a15d9a896dded095f385b57172fb2801937757968f50eb0f46d76e",
       "en_sha256": "64e1536447b7dc1ee91df4e50db9a964bd70d0b6f9135dd67baca6d3028ef9f9",
       "origin": "ai"
@@ -2059,19 +2059,19 @@
       "origin": "ai"
     },
     "dataList[id=801204].options[#1].result[#1]": {
-      "pl": "Nieprawidłowe wejście.\\n\\n\"Hę? Teraz nie mogę przycisnąć żadnego…\"\\n\\nRozpoczynamy zatapianie obiektu. 3, 2…\\n\\n\"Uciekamy!!\"\\n\\nPo krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.\\nZdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.\\n\\nWygląda na to, że najpierw trzeba stąd wydostać się, prawda?",
+      "pl": "Nieprawidłowe wejście.\n\n\"Hę? Teraz nie mogę przycisnąć żadnego…\"\n\nRozpoczynamy zatapianie obiektu. 3, 2…\n\n\"Uciekamy!!\"\n\nPo krótkim ostrzeżeniu fabryka eksplodowała z ogromnym hukiem.\nZdołano zatrzymać urządzenie, lecz Grzeszników też pochłonęła eksplozja.\n\nWygląda na to, że najpierw trzeba stąd wydostać się, prawda?",
       "kr_sha256": "9160469e1bb2899ed0e53c5edb21b8d6ad57a3a303094ebcc0088e556d14b50e",
       "en_sha256": "64e1536447b7dc1ee91df4e50db9a964bd70d0b6f9135dd67baca6d3028ef9f9",
       "origin": "ai"
     },
     "dataList[id=801204].options[#1].result[#2]": {
-      "pl": "Wykryto trzy wprowadzenia.\\nProtokół Awaryjny nr 3: Wyłączenie Obiektu.\\n\\n\"Wygląda na to, że się zatrzymał.\"\\n\\nMaszyny przez chwilę wyły, po czym zamarły.\\nOd teraz cyborgi już się nie odradzą.\\n\\nWyjdźmy znowu z fabryki?",
+      "pl": "Wykryto trzy wprowadzenia.\nProtokół Awaryjny nr 3: Wyłączenie Obiektu.\n\n\"Wygląda na to, że się zatrzymał.\"\n\nMaszyny przez chwilę wyły, po czym zamarły.\nOd teraz cyborgi już się nie odradzą.\n\nWyjdźmy znowu z fabryki?",
       "kr_sha256": "8361719a78ca7a21d43554ed8cff21f49a4071cfb833e87b18c0c2b40e6fdbfc",
       "en_sha256": "b78ea9f23d7234875e81e5025ae8d56be30376ad0dc466c0a0dd717347f40d6d",
       "origin": "ai"
     },
     "dataList[id=801501].desc": {
-      "pl": "Pośród trzepoczących wstążek przemyka głos.\\n\\n\"Czego pragniesz?\"\\n\\n\"Załóż mnie.\"\\n\\n\"Zaniosę cię, dokąkolwiek zechcesz.\"\\n\\nSugestie są niesamowicie podejrzane, lecz z jakiegoś powodu Grzesznicy trudzą się z decyzją.\\n\\nCo odpowiemy?",
+      "pl": "Pośród trzepoczących wstążek przemyka głos.\n\n\"Czego pragniesz?\"\n\n\"Załóż mnie.\"\n\n\"Zaniosę cię, dokąkolwiek zechcesz.\"\n\nSugestie są niesamowicie podejrzane, lecz z jakiegoś powodu Grzesznicy trudzą się z decyzją.\n\nCo odpowiemy?",
       "kr_sha256": "f2311dbffc2a8d13e2cc3cd6bdeb159b3a7a086868be0154c3bb0072b2830f1e",
       "en_sha256": "a2db710df657b26a2d72a4acd4893bfc6b678117a80e2b9e9bed60630abe5ab3",
       "origin": "ai"
@@ -2083,7 +2083,7 @@
       "origin": "ai"
     },
     "dataList[id=801501].options[#0].result[#0]": {
-      "pl": "\"Ah... Nieźle.\"\\n\\n\"Dotyk jest gładziutki.\"\\n\\nGrzesznicy wypowiadali słowa zachwytu.\\nTe wstążki przemieniły się w błyszczące pary różowych pantofli.\\n\\nTeraz każdy zdoła pójść, dokąd zechce.\\n\\nChyba.",
+      "pl": "\"Ah... Nieźle.\"\n\n\"Dotyk jest gładziutki.\"\n\nGrzesznicy wypowiadali słowa zachwytu.\nTe wstążki przemieniły się w błyszczące pary różowych pantofli.\n\nTeraz każdy zdoła pójść, dokąd zechce.\n\nChyba.",
       "kr_sha256": "7a363c895aff8fffee578eade9ed7b528f07f970cac6c8357502e9e2f61754ed",
       "en_sha256": "3261e6af1f6883569b83ef21f3e5a2597cef8c61be125fb38bc30b10b43454c4",
       "origin": "ai"
@@ -2095,7 +2095,7 @@
       "origin": "ai"
     },
     "dataList[id=805001].desc": {
-      "pl": "Dongrang nie czuje już litości dla obiekty testów.\\n\\nNawet gdyby jego technika nie została uznana...\\nNawet gdyby myślał o żółtawym cielaku w rodzinnej wsi...\\nNie jest już smutny.\\n\\n\"Przeszłość jest zupełnie bezużyteczna. Spalę ją całą.\"\\n\\n\"A Yi Sangu, chciałbym, byś i ty zniknął.\"\\n\\nDongrang zaczyna natarcie na Yi Sanga.",
+      "pl": "Dongrang nie czuje już litości dla obiekty testów.\n\nNawet gdyby jego technika nie została uznana...\nNawet gdyby myślał o żółtawym cielaku w rodzinnej wsi...\nNie jest już smutny.\n\n\"Przeszłość jest zupełnie bezużyteczna. Spalę ją całą.\"\n\n\"A Yi Sangu, chciałbym, byś i ty zniknął.\"\n\nDongrang zaczyna natarcie na Yi Sanga.",
       "kr_sha256": "dbb66f38321644ae7c36d0913c2ff915a1012d6e0454960e20172aecd8bf4eaf",
       "en_sha256": "ca933b3960d18729fd0e7434c3284f7bf1cb07ee1771a64f5da5449e1b6874ab",
       "origin": "ai"
@@ -2113,7 +2113,7 @@
       "origin": "ai"
     },
     "dataList[id=805003].desc": {
-      "pl": "\"Postanowiłem... wymazać całą przeszłość.\"\\n\\n\"Innymi słowy, gdy tylko Yi Sang zniknie, nie będę już mieć z wami żadnych spraw.\"\\n\\nDongrang pociemniał twarzą, wydając się dość niezadowolony.\\n\\n\"Lecz... dlaczego ciągle przeszkadzacie?\"\\n\\nDongrang zdaje się szykować potężne uderzenie. Może tę lukę zdołamy dobrze wykorzystać.",
+      "pl": "\"Postanowiłem... wymazać całą przeszłość.\"\n\n\"Innymi słowy, gdy tylko Yi Sang zniknie, nie będę już mieć z wami żadnych spraw.\"\n\nDongrang pociemniał twarzą, wydając się dość niezadowolony.\n\n\"Lecz... dlaczego ciągle przeszkadzacie?\"\n\nDongrang zdaje się szykować potężne uderzenie. Może tę lukę zdołamy dobrze wykorzystać.",
       "kr_sha256": "b01b53aeca81469a1a7b858b55d3bb9d3c2890a669ef0bc9da4429c2a33b8c33",
       "en_sha256": "029ebc5ba1f3665d1f9048610f83147dca753d97b5fead301cb6cf53f65f9da1",
       "origin": "ai"
@@ -2131,7 +2131,7 @@
       "origin": "ai"
     },
     "dataList[id=805005].desc": {
-      "pl": "\"Naprawdę nie powinienem marnować czasu w taki sposób.\"\\n\\nDongrang nagle jakby doszedł do wniosku, stając sztywno w miejscu.\\nA następnie spojrzał na sufit, jakby patrzył w gwiazdy na niebie.\\n\\n\"W tej właśnie chwili... tracę na tym przez każdą sekundę, w której nie kwili.\"\\n\\n\"Okazje i czas, by zmienić świat... się rozsypują.\"\\n\\nDongrang spojrzał wyszulonymi od krwi oczami.\\n\\n\"Yi Sangu... Tylko ty, wystarczy, że tylko ty znikniesz, by to się skończyło!\"",
+      "pl": "\"Naprawdę nie powinienem marnować czasu w taki sposób.\"\n\nDongrang nagle jakby doszedł do wniosku, stając sztywno w miejscu.\nA następnie spojrzał na sufit, jakby patrzył w gwiazdy na niebie.\n\n\"W tej właśnie chwili... tracę na tym przez każdą sekundę, w której nie kwili.\"\n\n\"Okazje i czas, by zmienić świat... się rozsypują.\"\n\nDongrang spojrzał wyszulonymi od krwi oczami.\n\n\"Yi Sangu... Tylko ty, wystarczy, że tylko ty znikniesz, by to się skończyło!\"",
       "kr_sha256": "4e5dc01738b1f497eb5e16fca113850c1e7a248a4e270206d4fe15f69e1d3411",
       "en_sha256": "ee4de147c1115ca14bf86dd578a014decd961271c266494f6ab54407e7964e74",
       "origin": "ai"
@@ -2149,7 +2149,7 @@
       "origin": "ai"
     },
     "dataList[id=910301].desc": {
-      "pl": "Dostrzegamy tych, którzy zagradzają drogę.\\nSiedzą przy stole, wrzeszcząc na siebie.\\n\"Spójrz na ten soczysty kawałek! Gęsty sok ściekający po włóknach wybornego mięsa... To jest to, czym jest kurczak!\"\\n\"Nie. Ten kawałek ma czysty smak, bez ani grama tłuszczu brudzącego język. To jest ten prawdziwy.\"\\nObie osoby odwracają się naraz ku tobie.\\n\"Ty tam! Powiedz nam, który jest lepszy!\"",
+      "pl": "Dostrzegamy tych, którzy zagradzają drogę.\nSiedzą przy stole, wrzeszcząc na siebie.\n\"Spójrz na ten soczysty kawałek! Gęsty sok ściekający po włóknach wybornego mięsa... To jest to, czym jest kurczak!\"\n\"Nie. Ten kawałek ma czysty smak, bez ani grama tłuszczu brudzącego język. To jest ten prawdziwy.\"\nObie osoby odwracają się naraz ku tobie.\n\"Ty tam! Powiedz nam, który jest lepszy!\"",
       "kr_sha256": "6e4362b68fdd3b78d3d78778dd90569c7bfb2f337b1278ae918ff4bcf9f55847",
       "en_sha256": "ec1f85c9277825ff7490b1a411b40af3f612437e843371ee65fc24ee4795ef69",
       "origin": "ai"
@@ -2173,7 +2173,7 @@
       "origin": "ai"
     },
     "dataList[id=910301].options[#0].result[#0]": {
-      "pl": "\"To jest... prawda.\"\\n\"Niezaprzeczalny argument.\"\\nOpuscili wskazujące dłonie i uspokoili się.\\n\"Głupio było o to walczyć, co.\"\\n\"Prawda... Jedną prawdą jest to, że kurczak zawsze ma rację.\"\\nPo gorącym uścisku dłoni oboje wręczyli wam kubeł kurczaka.\\n\"Mądry smakosz taki jak ty zasługuje na oba kawałki. Prosimy, weź to, nalegamy.\"",
+      "pl": "\"To jest... prawda.\"\n\"Niezaprzeczalny argument.\"\nOpuscili wskazujące dłonie i uspokoili się.\n\"Głupio było o to walczyć, co.\"\n\"Prawda... Jedną prawdą jest to, że kurczak zawsze ma rację.\"\nPo gorącym uścisku dłoni oboje wręczyli wam kubeł kurczaka.\n\"Mądry smakosz taki jak ty zasługuje na oba kawałki. Prosimy, weź to, nalegamy.\"",
       "kr_sha256": "ed598dc264f53418ffe2800cec11e54b867eb2221bd1c8f95ed07c6d2fa003ec",
       "en_sha256": "28a00fa0d6db184fa0c163c45d6b324c9d963ccae688db38cf3ad98bbbb0e1c6",
       "origin": "ai"
@@ -2191,7 +2191,7 @@
       "origin": "ai"
     },
     "dataList[id=910301].options[#1].result[#0]": {
-      "pl": "\"No proszę! Udko jest lepsze!\"\\n\"Nie znasz się na dobrym smaku.\"\\nTrzymający pierś kurczaka westchnął z niedowierzaniem.\\n\"Ey! Oto nagroda. Zasługujesz na własne udko.\"\\nZadowolony, ten z udkiem wręczył ci inne z kubełka.\\n\"Liczę na ciebie, że utrzymasz tę nogę w górze!\"\\nNie wiedząc, co to za zlecenie, opuściłeś stół z udkiem.",
+      "pl": "\"No proszę! Udko jest lepsze!\"\n\"Nie znasz się na dobrym smaku.\"\nTrzymający pierś kurczaka westchnął z niedowierzaniem.\n\"Ey! Oto nagroda. Zasługujesz na własne udko.\"\nZadowolony, ten z udkiem wręczył ci inne z kubełka.\n\"Liczę na ciebie, że utrzymasz tę nogę w górze!\"\nNie wiedząc, co to za zlecenie, opuściłeś stół z udkiem.",
       "kr_sha256": "d707d0ba39b5ae1ae954f64f6c9fd7cd865cf3c416a959f9e193c0f95fad6e37",
       "en_sha256": "c6a8194769ee2f305a04082b0d8d75934037567c3109270d3a1be51a8c283256",
       "origin": "ai"
@@ -2209,13 +2209,13 @@
       "origin": "ai"
     },
     "dataList[id=910301].options[#2].result[#0]": {
-      "pl": "\"Nie ma mowy! Zrezygnujesz z tej uczty soczystości...?\"\\n\"To nie sok, to tłuszcz. Pierś jest zdrowa, lekka, przychodzi w obfitych porcjach i łatwo się ją je — to oczywisty, rozsądny wybór.\"\\nTrzymający kawałek piersi kurczaka przyjemnie skwitował.\\n\"Proszę, nagroda dla ciebie. Weź tę pierś.\"\\nZ kubełka wyjęto niemały kawałek.\\n\"Powodzenia z przyrostami. Trzymam kciuki za zdrowie.\"\\nNie wiedząc, co masz przyrastać, opuściłeś stół z piersią kurczaka.",
+      "pl": "\"Nie ma mowy! Zrezygnujesz z tej uczty soczystości...?\"\n\"To nie sok, to tłuszcz. Pierś jest zdrowa, lekka, przychodzi w obfitych porcjach i łatwo się ją je — to oczywisty, rozsądny wybór.\"\nTrzymający kawałek piersi kurczaka przyjemnie skwitował.\n\"Proszę, nagroda dla ciebie. Weź tę pierś.\"\nZ kubełka wyjęto niemały kawałek.\n\"Powodzenia z przyrostami. Trzymam kciuki za zdrowie.\"\nNie wiedząc, co masz przyrastać, opuściłeś stół z piersią kurczaka.",
       "kr_sha256": "c28efb9b8609183c0cc5699ff9fab402432981d397b7a52eaa25bb0403211174",
       "en_sha256": "e607ca8dbc23104a412c4a1abe86c5573a4a64b88695cac3bec69c59b7412881",
       "origin": "ai"
     },
     "dataList[id=910302].desc": {
-      "pl": "Jaśniejący reflektor oświetla część gwarliwego rejonu.\\nWygląda na to, że kurczaki uczestniczą w... balu.\\n\"To tango.\"\\nWpatrując się w ich ruchy — czy to taniec, czy zapas — dostrzegasz, jak z jednego z nich wycieka sos.\\nSam chyba się o tym nie dowiaduje...",
+      "pl": "Jaśniejący reflektor oświetla część gwarliwego rejonu.\nWygląda na to, że kurczaki uczestniczą w... balu.\n\"To tango.\"\nWpatrując się w ich ruchy — czy to taniec, czy zapas — dostrzegasz, jak z jednego z nich wycieka sos.\nSam chyba się o tym nie dowiaduje...",
       "kr_sha256": "1c2a006e330e909b17eebbcd3947fca414c7ff47514ed584dba61b7ce9a876e6",
       "en_sha256": "473f26b2fe49dc335d06f1ef44429e6cc4f63bd0547ebbfc28ee3c56dc637c3d",
       "origin": "ai"
@@ -2239,7 +2239,7 @@
       "origin": "ai"
     },
     "dataList[id=910302].options[#0].result[#0]": {
-      "pl": "\"Baczcie!!!!! Z twego ciała wycieka sos!!!!!!\"\\n\"Nie krzycz tak głośno, głupku...\"\\nPowiadomiony o wycieku kurczak prędko przemaszerował skrzydłami po swoim grzbiecie — raczej po tym, co uchodzi za jego grzbiet.\\nNiestety, węzeł na jego szwach poluzował się.\\n\"Kieegh, kiiierg…\"\\nCzy chodzi o to, że sam nie zdoła? Zbliżając się ze smugą kapającego sosu, trzymał w dłoniach — raczej skrzydłach — nić i igłę.\\nChce, byśmy zaszyły jego grzbiet?",
+      "pl": "\"Baczcie!!!!! Z twego ciała wycieka sos!!!!!!\"\n\"Nie krzycz tak głośno, głupku...\"\nPowiadomiony o wycieku kurczak prędko przemaszerował skrzydłami po swoim grzbiecie — raczej po tym, co uchodzi za jego grzbiet.\nNiestety, węzeł na jego szwach poluzował się.\n\"Kieegh, kiiierg…\"\nCzy chodzi o to, że sam nie zdoła? Zbliżając się ze smugą kapającego sosu, trzymał w dłoniach — raczej skrzydłach — nić i igłę.\nChce, byśmy zaszyły jego grzbiet?",
       "kr_sha256": "e96d9507972c6f375278e128a413abb0b070f1c833e12cf2386b097e883f21d8",
       "en_sha256": "65ab42964056028f10db7e0efaefe6ef24f3006b9bc40cea9f4524bdd5cd205f",
       "origin": "ai"
@@ -2257,7 +2257,7 @@
       "origin": "ai"
     },
     "dataList[id=910302].options[#1].result[#0]": {
-      "pl": "\"Nie powiedzieć mu?\"\\n\"Yeah, lecz~ Wygląda całkiem szczęśliwie teraz, nie? Co tam szkodzi posiedzieć i popatrzeć jeszcze chwilę, co?\"\\n\"Co będzie, gdy straci cały sos?\"\\n\"Może stanie po prostu słabo doprawionym kurczakiem.\"\\nZ czasem wyciek ustał.\\n\"Kiehg!\"\\nChyba zauważył, że stał się lżejszy? Nagle zaprezentował skomplikowany ruch techniczny.\\n\"Zdumiewające.\"\\nKurczaki wokół przerwały swoje tańce i zapatrzyły się na jego występ. Wkrótce podszedł do wykonawcy, wydając głosy przypominające wiwaty.\\nWyszły z reflektora, podrzucając tego wybitnego w górę i w dół w celebracji.\\nTo, co zostało... to tylko rozlany sos.",
+      "pl": "\"Nie powiedzieć mu?\"\n\"Yeah, lecz~ Wygląda całkiem szczęśliwie teraz, nie? Co tam szkodzi posiedzieć i popatrzeć jeszcze chwilę, co?\"\n\"Co będzie, gdy straci cały sos?\"\n\"Może stanie po prostu słabo doprawionym kurczakiem.\"\nZ czasem wyciek ustał.\n\"Kiehg!\"\nChyba zauważył, że stał się lżejszy? Nagle zaprezentował skomplikowany ruch techniczny.\n\"Zdumiewające.\"\nKurczaki wokół przerwały swoje tańce i zapatrzyły się na jego występ. Wkrótce podszedł do wykonawcy, wydając głosy przypominające wiwaty.\nWyszły z reflektora, podrzucając tego wybitnego w górę i w dół w celebracji.\nTo, co zostało... to tylko rozlany sos.",
       "kr_sha256": "0cb8743203966244fce8bc5b95f3056570656056bbf571b772a059d6bfd9bea4",
       "en_sha256": "af4d00c27f54142f67c7b48b65e615371b7cda9bf80336bae523fff789688136",
       "origin": "ai"
@@ -2275,13 +2275,13 @@
       "origin": "ai"
     },
     "dataList[id=910302].options[#2].result[#0]": {
-      "pl": "\"Mm-mmm~ Ale czuję coś pysznego! Ciekawe, skąd ten zapach się ta~czy?!\"\\n\"... Widocznie głupotą byłoby oczekiwać bardziej wiarygodnej gry aktorskiej.\"\\nGłos Grzesznika sprawił, że kurczaki natychmiast przerwały swój żarliwy taniec.\\nObmacykując sobie nawzajem grzbiety, wkrótce znalazły epicentrum wycieku.\\n\"Kieh, kierg.\"\\n\"Giiegh.\"\\nBez paniki przyniosły nić i igłę, by zaszyć jego grzbiet — raczej to, co uchodzi za grzbiet.\\nIch biegłość była nieskalana.\\nGdy szycie się skończyło, zniknęły w mroku.\\nTo, co zostało, to tylko nić i igła, których użyły.",
+      "pl": "\"Mm-mmm~ Ale czuję coś pysznego! Ciekawe, skąd ten zapach się ta~czy?!\"\n\"... Widocznie głupotą byłoby oczekiwać bardziej wiarygodnej gry aktorskiej.\"\nGłos Grzesznika sprawił, że kurczaki natychmiast przerwały swój żarliwy taniec.\nObmacykując sobie nawzajem grzbiety, wkrótce znalazły epicentrum wycieku.\n\"Kieh, kierg.\"\n\"Giiegh.\"\nBez paniki przyniosły nić i igłę, by zaszyć jego grzbiet — raczej to, co uchodzi za grzbiet.\nIch biegłość była nieskalana.\nGdy szycie się skończyło, zniknęły w mroku.\nTo, co zostało, to tylko nić i igła, których użyły.",
       "kr_sha256": "e8d00af0b4fc7c59bd2e74f87b0b9b4da12cdb0a18c9c77069afec72916a5821",
       "en_sha256": "ece6f9d834099fbe0ad25fc52e5ba59b5aae42916cb18bf4f56635caa8770031",
       "origin": "ai"
     },
     "dataList[id=910303].desc": {
-      "pl": "Stoimy na wejściu do Dungeonu Głębin.\\n\\nW pustej przestrzeni znajdujemy samotny automat.\\n\\nSkąd on ma prąd...?\\n\\nA poza tym, czemu to dziwne poczucie déjà vu...?\\n\\nStojąc przed automatem, widzimy rzędy przycisków.",
+      "pl": "Stoimy na wejściu do Dungeonu Głębin.\n\nW pustej przestrzeni znajdujemy samotny automat.\n\nSkąd on ma prąd...?\n\nA poza tym, czemu to dziwne poczucie déjà vu...?\n\nStojąc przed automatem, widzimy rzędy przycisków.",
       "kr_sha256": "a1fa2dd2ae0014548fc73b4dc371a1ee047f914e436eb8dbdafb8576a8fcbb33",
       "en_sha256": "6e159f81f85cb33bb4aff5f606eeb8497bda3395b408cc68cae6ca7f4db1da20",
       "origin": "ai"
@@ -2305,7 +2305,7 @@
       "origin": "ai"
     },
     "dataList[id=910303].options[#0].result[#0]": {
-      "pl": "Z automatem, z trzaskiem, wypada podarunek E.G.O.\\n\\nNa wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.\\n\\nWciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.",
+      "pl": "Z automatem, z trzaskiem, wypada podarunek E.G.O.\n\nNa wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.\n\nWciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.",
       "kr_sha256": "9749130725b06c3ec3ca328795ab5f0bb3e549ed1e74448cc0c7c57c9f19f94d",
       "en_sha256": "1befbcc9427ad0408a0d3d80e84520b90ded694a011917adecef93e382f514af",
       "origin": "ai"
@@ -2323,7 +2323,7 @@
       "origin": "ai"
     },
     "dataList[id=910303].options[#1].result[#0]": {
-      "pl": "Z automatem, z trzaskiem, wypada podarunek E.G.O.\\n\\nNa wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.\\n\\nWciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.",
+      "pl": "Z automatem, z trzaskiem, wypada podarunek E.G.O.\n\nNa wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.\n\nWciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.",
       "kr_sha256": "9749130725b06c3ec3ca328795ab5f0bb3e549ed1e74448cc0c7c57c9f19f94d",
       "en_sha256": "1befbcc9427ad0408a0d3d80e84520b90ded694a011917adecef93e382f514af",
       "origin": "ai"
@@ -2341,7 +2341,7 @@
       "origin": "ai"
     },
     "dataList[id=910303].options[#2].result[#0]": {
-      "pl": "Z automatem, z trzaskiem, wypada podarunek E.G.O.\\n\\nNa wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.\\n\\nWciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.",
+      "pl": "Z automatem, z trzaskiem, wypada podarunek E.G.O.\n\nNa wszelki wypadek przyciskamy też inne przyciski, lecz maszyna już nie odpowiada.\n\nWciąż zanurzeni w ostatkach déjà vu, ruszamy dalej.",
       "kr_sha256": "9749130725b06c3ec3ca328795ab5f0bb3e549ed1e74448cc0c7c57c9f19f94d",
       "en_sha256": "1befbcc9427ad0408a0d3d80e84520b90ded694a011917adecef93e382f514af",
       "origin": "ai"

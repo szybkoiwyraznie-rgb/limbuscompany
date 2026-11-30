@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_danger_20_1].dlg": {
-      "pl": "Nie mamy wiele czasu, by ukończyć ten kontrakt. Chyba nie zdążymy na deadline, jeśli pokręcimy się tu dłużej, niż trzeba.\\n... Ostrzegałem przecież, że powinniśmy wziąć inny kontrakt.",
+      "pl": "Nie mamy wiele czasu, by ukończyć ten kontrakt. Chyba nie zdążymy na deadline, jeśli pokręcimy się tu dłużej, niż trzeba.\n... Ostrzegałem przecież, że powinniśmy wziąć inny kontrakt.",
       "kr_sha256": "3bce087bd472dcaab84a531940012612409879f07f95d0e820a98e97a982dbf5",
       "en_sha256": "79b6d1cc76777473106bde376fc0939782ab3cef69b940d66ddecce3d4b425d3",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialdebuff_20_1].dlg": {
-      "pl": "... Zdaje się, że wasz śmieszny sposób mówienia ma swoje zalety, Ojcze.\\nWróg wygląda wściekły do utraty zmysłów.",
+      "pl": "... Zdaje się, że wasz śmieszny sposób mówienia ma swoje zalety, Ojcze.\nWróg wygląda wściekły do utraty zmysłów.",
       "kr_sha256": "dce17b5d0c700dbdc1f087885248916cc3ac5dc607737d0895e0495343299608",
       "en_sha256": "d6a8e0d6378e8921c8ca829abe953da1e6590931c4eaefd3541c0a4299b36139",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_round_givebigdmg_20_2].dlg": {
-      "pl": "Chyba znów będzie odurczał uszy tawernianych gości swoimi opowieściami o bohaterstwie...\\nMm. To mogła być kolejna opowieść godna podzielenia się z Bari.",
+      "pl": "Chyba znów będzie odurczał uszy tawernianych gości swoimi opowieściami o bohaterstwie...\nMm. To mogła być kolejna opowieść godna podzielenia się z Bari.",
       "kr_sha256": "397538e0371d16c6d5c52c82c26ff613741b339b14ae87218c48cbe1f59acc4e",
       "en_sha256": "c244470df070c4a46ae5a0087c6427099ee0f1f2f6b5b62be48ec8f4865a31eb",
       "origin": "ai"

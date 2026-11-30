@@ -7,13 +7,13 @@
       "origin": "ai"
     },
     "dataList[id=97110401].failureDesc[#0]": {
-      "pl": "{0} sięga w górę sterty i chwyta coś zbudowanego z kości i mięśni.\\n\\n<Ah... O-ostrożnie!>\\n\\n{0} błyskawicznie odrywa rękę i cofa się na bezpieczną odległość.\\n\\n...O mało nie — kawałki ułożone wyżej na moment zagroziły zawaleniem i zasypaniem Grzeszników.\\n\\nTrudno uznać za warte ryzyka obrażeń, by zabrać coś, czego przydatności wcale nie znamy.",
+      "pl": "{0} sięga w górę sterty i chwyta coś zbudowanego z kości i mięśni.\n\n<Ah... O-ostrożnie!>\n\n{0} błyskawicznie odrywa rękę i cofa się na bezpieczną odległość.\n\n...O mało nie — kawałki ułożone wyżej na moment zagroziły zawaleniem i zasypaniem Grzeszników.\n\nTrudno uznać za warte ryzyka obrażeń, by zabrać coś, czego przydatności wcale nie znamy.",
       "kr_sha256": "4ef5793beabf7165df3d53f3098ee68c5a5b95900f69a8af6b7f8bff1985132e",
       "en_sha256": "888ad4b80e725e2b6d6d9c1563f9ae96c0d1e52fd264b66a587517c1f6a3aa0e",
       "origin": "ai"
     },
     "dataList[id=97110401].successDesc[#0]": {
-      "pl": "{0} sięga w górę sterty i wyciąga coś zbudowanego z kości i mięśni.\\n\\n<To jest...>\\n\\nZ wyglądu porozbijane dzieło sztuki — zapewne praca Korporystów.\\n\\nMoże postawienie dzieła na cokole przywróci mu dawną wartość.",
+      "pl": "{0} sięga w górę sterty i wyciąga coś zbudowanego z kości i mięśni.\n\n<To jest...>\n\nZ wyglądu porozbijane dzieło sztuki — zapewne praca Korporystów.\n\nMoże postawienie dzieła na cokole przywróci mu dawną wartość.",
       "kr_sha256": "4cf236c1d3bec63740afb8f0e0a7848a54648afd22d4d03813f50f20b4608111",
       "en_sha256": "a534490bf31d8efc40b6d7f8f590787adfde57144c1d7752e12fa71c121bf80d",
       "origin": "ai"
@@ -31,13 +31,13 @@
       "origin": "ai"
     },
     "dataList[id=97110402].failureDesc[#0]": {
-      "pl": "{0} sięga w górę sterty i chwyta coś zbudowanego ze skóry i kłów.\\n\\n<Ah... O-ostrożnie!>\\n\\n{0} błyskawicznie odrywa rękę i cofa się na bezpieczną odległość.\\n\\n...O mało nie — kawałki ułożone wyżej na moment zagroziły zawaleniem i zasypaniem Grzeszników.\\n\\nTrudno uznać za warte ryzyka obrażeń, by zabrać coś, czego przydatności wcale nie znamy.",
+      "pl": "{0} sięga w górę sterty i chwyta coś zbudowanego ze skóry i kłów.\n\n<Ah... O-ostrożnie!>\n\n{0} błyskawicznie odrywa rękę i cofa się na bezpieczną odległość.\n\n...O mało nie — kawałki ułożone wyżej na moment zagroziły zawaleniem i zasypaniem Grzeszników.\n\nTrudno uznać za warte ryzyka obrażeń, by zabrać coś, czego przydatności wcale nie znamy.",
       "kr_sha256": "a388c61247fbc23704e5af738e581117c2b675bea4eeb153e76b37f1cc6a6e6e",
       "en_sha256": "57101eb4f98c978c481e25f49cc69093bc070f3c2ec91f0a3966a8bf2f6f6d9f",
       "origin": "ai"
     },
     "dataList[id=97110402].successDesc[#0]": {
-      "pl": "{0} sięga w górę sterty i wyciąga coś zbudowanego ze skóry i kłów.\\n\\n<To jest...>\\n\\nZ wyglądu porozbijane dzieło sztuki — zapewne praca Fauwistów.\\n\\nMoże postawienie dzieła na cokole przywróci mu dawną wartość.",
+      "pl": "{0} sięga w górę sterty i wyciąga coś zbudowanego ze skóry i kłów.\n\n<To jest...>\n\nZ wyglądu porozbijane dzieło sztuki — zapewne praca Fauwistów.\n\nMoże postawienie dzieła na cokole przywróci mu dawną wartość.",
       "kr_sha256": "12f0d140663200c65b4466140f849ac8324caaff918c63a1afb1c6de311445a5",
       "en_sha256": "c3538a846853e2a481e5ce805ae3e703b323a69ce8a76d1fd400b160b2f192ba",
       "origin": "ai"
@@ -55,13 +55,13 @@
       "origin": "ai"
     },
     "dataList[id=97110501].failureDesc[#0]": {
-      "pl": "\"Ta galeria nie jest jeszcze otwarta. Co tu robicie?!\"\\n\\nDzwonliwy krzyk rozcina spokojną muzykę, zalewając salę echem.\\n\\n...Wygląda na to, że nie zostaje nam nic innego, jak walczyć.",
+      "pl": "\"Ta galeria nie jest jeszcze otwarta. Co tu robicie?!\"\n\nDzwonliwy krzyk rozcina spokojną muzykę, zalewając salę echem.\n\n...Wygląda na to, że nie zostaje nam nic innego, jak walczyć.",
       "kr_sha256": "bd60a0c4b9a3eaa28063aeeedf0bb9dcfcd94abd938f5aa9aaab307a7a127cf3",
       "en_sha256": "23cf79524d154e7a7cc15ba9bac917fd446ac5c4e5e2628702cf754838abca56",
       "origin": "ai"
     },
     "dataList[id=97110501].successDesc[#0]": {
-      "pl": "{0} zabiera cokół.\\n\\nGaleria pozostaje pogodna; jej ciszę przerywa jedynie kojąca, spokojna muzyka.",
+      "pl": "{0} zabiera cokół.\n\nGaleria pozostaje pogodna; jej ciszę przerywa jedynie kojąca, spokojna muzyka.",
       "kr_sha256": "82b2ba280a16ffdccbb3b64364eaed6a44c5a08b5150f6cf5b1ee427bd90e8fa",
       "en_sha256": "7aada73c736b3bd081fa0e23d1bc4cc1134981c6930fabcc1c0dd201542a623f",
       "origin": "ai"
@@ -79,13 +79,13 @@
       "origin": "ai"
     },
     "dataList[id=97110601].failureDesc[#0]": {
-      "pl": "{0} wyciąga rękę, by zabrać kastr.\\n\\nAle gdy {0} próbuje rozprostować palce jeden po drugim, gabloty zaczynają trząść się i dzwonić.\\n\\n\"Co...?! Uwaga...!\"\\n\\nZanim ostrzeżenie innego Grzesznika zdążyło się urwać, gabloty runęły i przygniotły {0}.\\n\\n...Widocznie kastr był spięty z pułapką: gabloty zawalają się, jeśli palców nie rozprostuje się we właściwej kolejności.\\n\\nKastr spoczywa teraz pod gruzem, pogrzebany zbyt głęboko, by dało się go odzyskać.",
+      "pl": "{0} wyciąga rękę, by zabrać kastr.\n\nAle gdy {0} próbuje rozprostować palce jeden po drugim, gabloty zaczynają trząść się i dzwonić.\n\n\"Co...?! Uwaga...!\"\n\nZanim ostrzeżenie innego Grzesznika zdążyło się urwać, gabloty runęły i przygniotły {0}.\n\n...Widocznie kastr był spięty z pułapką: gabloty zawalają się, jeśli palców nie rozprostuje się we właściwej kolejności.\n\nKastr spoczywa teraz pod gruzem, pogrzebany zbyt głęboko, by dało się go odzyskać.",
       "kr_sha256": "ed52342e7dd059b7c379614d22143b365bb363bbdf58148d853b0c1d5d84a2e5",
       "en_sha256": "4d3814674c99a8c3bc508b2ceb927f7679209a33a6679b39a2c58079851501a3",
       "origin": "ai"
     },
     "dataList[id=97110601].successDesc[#0]": {
-      "pl": "{0} wyciąga rękę, by zabrać kastr.\\n\\nPo mozolnym rozprostowywaniu palców jeden po drugim {0} w końcu zdołał wyciągnąć kastr ozdobiony symbolem Middle.",
+      "pl": "{0} wyciąga rękę, by zabrać kastr.\n\nPo mozolnym rozprostowywaniu palców jeden po drugim {0} w końcu zdołał wyciągnąć kastr ozdobiony symbolem Middle.",
       "kr_sha256": "f8d21c5bbe505060b41bc6ce93c89df55f291b376e0edfd9e2772bde187b3e07",
       "en_sha256": "53e15318a79b6c8daf621e2911760e1598c48f3192901efae83019a9d172b801",
       "origin": "ai"
@@ -103,13 +103,13 @@
       "origin": "ai"
     },
     "dataList[id=97110701].failureDesc[#0]": {
-      "pl": "\"Hej tam! Co wy robicie w naszej galerii?!\"\\n\\nDzwonliwy krzyk rozcina spokojną muzykę, zalewając salę echem.\\n\\n...Wygląda na to, że nie zostaje nam nic innego, jak walczyć.",
+      "pl": "\"Hej tam! Co wy robicie w naszej galerii?!\"\n\nDzwonliwy krzyk rozcina spokojną muzykę, zalewając salę echem.\n\n...Wygląda na to, że nie zostaje nam nic innego, jak walczyć.",
       "kr_sha256": "c67a9d8e4e6010ad8418bab3bbcdd6e2081c4b7d17b5c32050746b4b2f0a1253",
       "en_sha256": "d494b0abbed3fdbaf34b35240dadd1c98007076afe0aca43b5b6505340f38c36",
       "origin": "ai"
     },
     "dataList[id=97110701].successDesc[#0]": {
-      "pl": "{0} zabiera cokół.\\n\\nGaleria pozostaje pogodna; jej ciszę przerywa jedynie kojąca, spokojna muzyka.",
+      "pl": "{0} zabiera cokół.\n\nGaleria pozostaje pogodna; jej ciszę przerywa jedynie kojąca, spokojna muzyka.",
       "kr_sha256": "82b2ba280a16ffdccbb3b64364eaed6a44c5a08b5150f6cf5b1ee427bd90e8fa",
       "en_sha256": "7aada73c736b3bd081fa0e23d1bc4cc1134981c6930fabcc1c0dd201542a623f",
       "origin": "ai"

@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_adv_41_1].dlg": {
-      "pl": "Były takie dni. Dni, gdy mamusia wracała do domu przede mną.\\nZawsze czułam trzepotanie w brzuchu... kiedy dobiegało echo jej kroków zza drzwi.",
+      "pl": "Były takie dni. Dni, gdy mamusia wracała do domu przede mną.\nZawsze czułam trzepotanie w brzuchu... kiedy dobiegało echo jej kroków zza drzwi.",
       "kr_sha256": "d57fe609c0c6c2959912ac8d4c9ea76c053a1a731a1b8b9ee0f63146095416b1",
       "en_sha256": "78a96ea1e42e305358987de124b5273dedfa924124a2ac5c6836b032555ecf6f",
       "origin": "ai"
@@ -55,13 +55,13 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_specialbuff_41_1].dlg": {
-      "pl": "Nawet niechciane prezenty mogą być pomocne.\\nJak te sztuczne oczy, które mi narzucono... czerwone, dokładnie jak mamusi.",
+      "pl": "Nawet niechciane prezenty mogą być pomocne.\nJak te sztuczne oczy, które mi narzucono... czerwone, dokładnie jak mamusi.",
       "kr_sha256": "b4f27870cffba8587daaa0f29cb978c8caa96188ee94dd723be65a1014b09140",
       "en_sha256": "037379079c7330c081cd6343ef0cd8f99056d9ebf0afe63cbb2274c4653959f2",
       "origin": "ai"
     },
     "dataList[id=announcer_ally_specialbuff_41_2].dlg": {
-      "pl": "Nadzieje, które nie mogły się spełnić, nadzieje rzucone ku ziemi bez śladu — w końcu, zawsze były moje...\\nWięc także pomoc od wroga wypada nazywać pomocą.",
+      "pl": "Nadzieje, które nie mogły się spełnić, nadzieje rzucone ku ziemi bez śladu — w końcu, zawsze były moje...\nWięc także pomoc od wroga wypada nazywać pomocą.",
       "kr_sha256": "334b70c83b6009c26e7ac68b716ee40a5f3d261c49f47b2d71f3a5186be9fbbd",
       "en_sha256": "3c4155fd2cc9ab206f46cf43cf7e1fed942f0a884fe34e89e88b0d7163be5ab4",
       "origin": "ai"
@@ -79,31 +79,31 @@
       "origin": "ai"
     },
     "dataList[id=announcer_battle_defeat_41_2].dlg": {
-      "pl": "Myślicie, że ta drobna porażka zakończyła waszą drogę?\\nNie. Wasz nurt, nić, która przetyka was wszystkich... będzie o wiele bardziej wytrzymała, niż kiedykolwiek mogliście o niej marzyć.",
+      "pl": "Myślicie, że ta drobna porażka zakończyła waszą drogę?\nNie. Wasz nurt, nić, która przetyka was wszystkich... będzie o wiele bardziej wytrzymała, niż kiedykolwiek mogliście o niej marzyć.",
       "kr_sha256": "2e26effce04e258525d995bc7cca42325c8ee3898e12d2b1b15b4f849a2418e3",
       "en_sha256": "4cf2fbfd2ca693372408f78dc991a060660a4f54df8b1584d2dcf00e8eb35674",
       "origin": "ai"
     },
     "dataList[id=announcer_battle_win_41_1].dlg": {
-      "pl": "Chodźcie dalej z mamusią do różnych miejsc, twórzcie mnóstwo i mnóstwo nowych wspomnień.\\nKiedyś... zabierze mnie w najwspanialsze miejsce ze wszystkich.",
+      "pl": "Chodźcie dalej z mamusią do różnych miejsc, twórzcie mnóstwo i mnóstwo nowych wspomnień.\nKiedyś... zabierze mnie w najwspanialsze miejsce ze wszystkich.",
       "kr_sha256": "0bccc703abc03b8740bcb52cae2fdb11a61c7ac645dfeda1bd9c32113921f59b",
       "en_sha256": "9e31384404bb553b206a05d523941741d5e1c97b54dfef10bc139eb60270e9f8",
       "origin": "ai"
     },
     "dataList[id=announcer_cheer_41_1].dlg": {
-      "pl": "Czego naprawdę się bałam, gdy mamusia wychodziła do pracy z tym mieczem, to... możliwości, że może już nie wrócić.\\nJak jest z wami? Czy wrócicie bezpiecznie, czy... czy też wszyscy jesteście kłamcami, jak mamusia?",
+      "pl": "Czego naprawdę się bałam, gdy mamusia wychodziła do pracy z tym mieczem, to... możliwości, że może już nie wrócić.\nJak jest z wami? Czy wrócicie bezpiecznie, czy... czy też wszyscy jesteście kłamcami, jak mamusia?",
       "kr_sha256": "be31556c66ae5dea333a97a1048f0a6fb6ab335dc0c4b90644870419d5f5b02d",
       "en_sha256": "1bc7f757d880212a17751106cc25ef5da5b2ea56b2bd89d010e860c4e44b36e7",
       "origin": "ai"
     },
     "dataList[id=announcer_cheer_41_2].dlg": {
-      "pl": "Shūczerze mówiąc, miło mi cię poznać!\\nMamusia nie lubiła «Pa, TTYL», więc wymyśliłam ten. Kapujesz? «Jest Ryōshū — Ryo<i>shū-czerze</i> mówiąc, miło mi cię poznać!»",
+      "pl": "Shūczerze mówiąc, miło mi cię poznać!\nMamusia nie lubiła «Pa, TTYL», więc wymyśliłam ten. Kapujesz? «Jest Ryōshū — Ryo<i>shū-czerze</i> mówiąc, miło mi cię poznać!»",
       "kr_sha256": "ecee62d18bb5c37687e0cf531ecb38e24ccb8a02e01c6219435ca122c09b4685",
       "en_sha256": "46632a83125e768538d1effeee0962a1073b8e6dcc874659ea02968e3f561958",
       "origin": "ai"
     },
     "dataList[id=announcer_danger_41_1].dlg": {
-      "pl": "Jesteście pewni, że tego chcecie? Czy znowu o czymś zapomnieliście?\\n... Chyba że chcecie zostać tu na zawsze, w takim razie skończcie robotę porządnie. Bez miejsca na choćby najmniejszy żal.",
+      "pl": "Jesteście pewni, że tego chcecie? Czy znowu o czymś zapomnieliście?\n... Chyba że chcecie zostać tu na zawsze, w takim razie skończcie robotę porządnie. Bez miejsca na choćby najmniejszy żal.",
       "kr_sha256": "e91395d8d17826459a63d013da68ee9dfa17c88e888205b33ab85c6aabf731d3",
       "en_sha256": "3d584f26733d3b286002343e0249420167cba7700c7cca1732be53b3a795fd3b",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_break_41_1].dlg": {
-      "pl": "Półserdeczna litość to, co rodzi takie niepotrzebne cierpienie.\\nJeśli zamierzaliście ich zabić, powinniście decydować się na dekapitację.",
+      "pl": "Półserdeczna litość to, co rodzi takie niepotrzebne cierpienie.\nJeśli zamierzaliście ich zabić, powinniście decydować się na dekapitację.",
       "kr_sha256": "fab8f1cb5f47e1598beb76b0e14ae2767ee709bd218221dcb577bc2ca741c7d9",
       "en_sha256": "b923c5aedfbdc66e1f2f2c10296aaf1086c499ad5d5ca188763f688ef6a2f112",
       "origin": "ai"
@@ -151,13 +151,13 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_destroy_41_2].dlg": {
-      "pl": "Myślałam, że jestem dla niej tylko jedną z tych zapominialnych wspomnień, wyciętą tak łatwo, jak wy wycięliście tę część.\\n... Gdybym wiedziała, że ostrze najpierw odcina jej najdroższe wspomnienia, może ja... Może nie czułabym tyle urazy.",
+      "pl": "Myślałam, że jestem dla niej tylko jedną z tych zapominialnych wspomnień, wyciętą tak łatwo, jak wy wycięliście tę część.\n... Gdybym wiedziała, że ostrze najpierw odcina jej najdroższe wspomnienia, może ja... Może nie czułabym tyle urazy.",
       "kr_sha256": "1edfacd50fd658e05a0dc923e518bb7e7692bf9c2064006cd8758cb40cc3a83f",
       "en_sha256": "d8325d4b0edb2b1dde4380805e4b69135d78123c2f5c2566fe90766435720670",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialbuff_41_1].dlg": {
-      "pl": "Ktoś się gniewa? Wtedy trzeba się schować tak jak to! Nie wydychać nawet!\\nHuppp...",
+      "pl": "Ktoś się gniewa? Wtedy trzeba się schować tak jak to! Nie wydychać nawet!\nHuppp...",
       "kr_sha256": "4b3565bc71cba5138a3c8506d470476ac50c1ebeac1c51494b9ec4de3ecb8749",
       "en_sha256": "c9576e5c0d8387e9c4c304852125730fbb3d276c94163d44995a1ce03e5c54e0",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialgimmick_41_1].dlg": {
-      "pl": "Splątanie, które ma być rozplecione, wymaga odnalezienia początku i końca.\\nJeśli takie przedsięwzięcie was przerasta, po prostu tnij przez węzeł, aż nic z niego nie zostanie.",
+      "pl": "Splątanie, które ma być rozplecione, wymaga odnalezienia początku i końca.\nJeśli takie przedsięwzięcie was przerasta, po prostu tnij przez węzeł, aż nic z niego nie zostanie.",
       "kr_sha256": "18a1131e9f52d53726fa316a7706576882e5236a9e91b06af9acfe766ac68d32",
       "en_sha256": "651244407b854ca0eb7ce943a3944252d8cff4425414c8f24989ddeec75b7e4e",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_equip_41_1].dlg": {
-      "pl": "Tykający zegar... warczący bus... i cała hała fajnych, fajnych przyjaciół!\\nHihi, to dobrze. Mamusia nie będzie sama, nawet gdy mnie już tu nie będzie.",
+      "pl": "Tykający zegar... warczący bus... i cała hała fajnych, fajnych przyjaciół!\nHihi, to dobrze. Mamusia nie będzie sama, nawet gdy mnie już tu nie będzie.",
       "kr_sha256": "8dbad6dbab77ecd8a7a45c23f9cb75694216b8f97cbd21aaa47551ce0a00d3e4",
       "en_sha256": "9df7b439bad7df26890a6b99c578a9f0c05a99bad569d67e5ce9807805526da5",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_round_givebigdmg_41_2].dlg": {
-      "pl": "Kiedy byłam młodsza, nie pojmowałam, czemu mamusia nie pozwalała mi nawet z nimi rozmawiać... z tymi «wujkami».\\nTamci tutorzy musieli być... najlepszymi z najlepszych, nawet wśród Fingers. Uczyli jej umiejętności imponujących tak samo jak — albo jeszcze bardziej imponujących niż — wasze techniki.",
+      "pl": "Kiedy byłam młodsza, nie pojmowałam, czemu mamusia nie pozwalała mi nawet z nimi rozmawiać... z tymi «wujkami».\nTamci tutorzy musieli być... najlepszymi z najlepszych, nawet wśród Fingers. Uczyli jej umiejętności imponujących tak samo jak — albo jeszcze bardziej imponujących niż — wasze techniki.",
       "kr_sha256": "d8015adb4bca8547a7184cf168187134b95fb66c83239f33f8772f2bef5d4849",
       "en_sha256": "7b17685f43f5cb5ab7ec543f2db5838fa6b20862a16463ea5e07075d0f95a76c",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_specialcheer_41_2].dlg": {
-      "pl": "Naprawdę to wszystko, co macie?\\nJeśli te uchylone uczucia w waszych odciętych i obciętych wspomnieniach są prawdziwe, to nie wolno wam dać się zabić w miejscu takim jak to.",
+      "pl": "Naprawdę to wszystko, co macie?\nJeśli te uchylone uczucia w waszych odciętych i obciętych wspomnieniach są prawdziwe, to nie wolno wam dać się zabić w miejscu takim jak to.",
       "kr_sha256": "2077b058fdff4abad87d62465263ab89e1d82bde003d72779eb7a70e2bbe4a8a",
       "en_sha256": "ecaa6b5fe97b249bc8c038221d3b1b36c63d4156416f7111920b9cc0c18da6b5",
       "origin": "ai"

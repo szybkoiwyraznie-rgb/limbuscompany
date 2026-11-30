@@ -2209,7 +2209,7 @@
       "origin": "ai"
     },
     "dataList[key=D40311B].texts[#9].text": {
-      "pl": "Jeśli nie zrobicie tego, to my...\\nJeśli nie zrobicie tego, to my...",
+      "pl": "Jeśli nie zrobicie tego, to my...\nJeśli nie zrobicie tego, to my...",
       "kr_sha256": "c345b9458ef8b8a755c827847366a2be710470ca3c876224dd00707c065945c2",
       "en_sha256": "008b7220f378818fc1c88c6de53490d19edd34876b8b3e29e4ef5275fa35a6bd",
       "origin": "ai"
@@ -2359,7 +2359,7 @@
       "origin": "ai"
     },
     "dataList[key=D40311].texts[#11].text": {
-      "pl": "Mogę skrzypieć odrobinę—ostatni klient, który mnie oglądał, niestety był szorstki rękami. Lecz nie martwcie się. Moje funkcje nie są ani odrobinę naruszone. ",
+      "pl": "Mogę skrzypieć odrobinę—ostatni klient, który mnie oglądał, niestety był szorstki rękami. Lecz nie martwcie się. Moje funkcje nie są ani odrobinę naruszone.",
       "kr_sha256": "37a6765e3fcf0dc59dba88675622f9662f2f0c1f2f50ef370b3d889a3e1d85f7",
       "en_sha256": "0533300413dbfdb539e1c86e74b153e29298e38f39b264c72ebfd2be5808996f",
       "origin": "ai"
@@ -4141,7 +4141,7 @@
       "origin": "ai"
     },
     "dataList[key=D40715].texts[#0].text": {
-      "pl": "Mnie tę!\\nTę!",
+      "pl": "Mnie tę!\nTę!",
       "kr_sha256": "51dcf6df01ee7f5cde037bae0e2abbf4bd2ee6d1a7e60a96cabed5a09f3ae32b",
       "en_sha256": "62446741a46dc8ac665760b6404d0132dac7f07ff4803d326d1636d623a74b78",
       "origin": "ai"
@@ -4165,7 +4165,7 @@
       "origin": "ai"
     },
     "dataList[key=D40715].texts[#11].text": {
-      "pl": "Co za próżniak!\\nCo za próżniak!",
+      "pl": "Co za próżniak!\nCo za próżniak!",
       "kr_sha256": "2577a976a8093bdd5369b94bee36cf8e3f9b428ea03038aedfa19d1e5a8b3420",
       "en_sha256": "ad927c3a99059f9feae3aea2dfda5473c4b6324be18a661659dee6ab5180d272",
       "origin": "ai"
@@ -4249,7 +4249,7 @@
       "origin": "ai"
     },
     "dataList[key=D40715].texts[#2].text": {
-      "pl": "Wow!\\nWow!",
+      "pl": "Wow!\nWow!",
       "kr_sha256": "96677c6aeb1ec3aea8b737682dda120340891173e7f2189442d1c2e5b4d571e4",
       "en_sha256": "9396b170d823cac746b1edceceafa15cbd968d4ca0c2522a5127b7aa10f4aa68",
       "origin": "ai"
@@ -4261,7 +4261,7 @@
       "origin": "ai"
     },
     "dataList[key=D40715].texts[#3].text": {
-      "pl": "Dziękies!\\nDziękies!",
+      "pl": "Dziękies!\nDziękies!",
       "kr_sha256": "b02a721e4c7e936ea96979445b9cc8278c7b2939a9a16e26f44f080f93950c6c",
       "en_sha256": "b4d849c5a37aca717ee11faa4e3fe94b261928215105a0148af0b8d8db8c0a76",
       "origin": "ai"
@@ -4285,7 +4285,7 @@
       "origin": "ai"
     },
     "dataList[key=D40715].texts[#5].text": {
-      "pl": "Kupisz mnie?\\nKup mnie!",
+      "pl": "Kupisz mnie?\nKup mnie!",
       "kr_sha256": "b77a57e9db03fc207b29d26043e6cac344a21fe56dc0ebd6e697c40b94b9c0fe",
       "en_sha256": "80ef393e523762ce78a8e32a3676796e47dc75d5d360c045320ea98e52916b1f",
       "origin": "ai"
@@ -4297,7 +4297,7 @@
       "origin": "ai"
     },
     "dataList[key=D40715].texts[#6].text": {
-      "pl": "9 900 gałek ocznych! Okazja!\\nOkazja!",
+      "pl": "9 900 gałek ocznych! Okazja!\nOkazja!",
       "kr_sha256": "72ad9a9f03c0fef5af80ae0205d6faacfc817229f22ea7d0e8a20f8a7de149ac",
       "en_sha256": "6a205c1dea95504a12d177a98db3021a2d69d6941c595f2cd3f9f669d4b70f7a",
       "origin": "ai"
@@ -4321,7 +4321,7 @@
       "origin": "ai"
     },
     "dataList[key=D40715].texts[#8].text": {
-      "pl": "Jup, jup!\\nJup, jup!",
+      "pl": "Jup, jup!\nJup, jup!",
       "kr_sha256": "ec661264e0886638e6a851796d6aec5e1fbb0cefb2031e49f0616ae0564fb8ab",
       "en_sha256": "5271ff64f7b37d6ce33881124d5fbe7d0e2cc52b0f7ce2e27a1235b36caf3ae9",
       "origin": "ai"
@@ -4333,7 +4333,7 @@
       "origin": "ai"
     },
     "dataList[key=D40715].texts[#9].text": {
-      "pl": "Bo jestem super!\\nJestem super!",
+      "pl": "Bo jestem super!\nJestem super!",
       "kr_sha256": "c69c80ac0093447300b76f22bd775f2ba6c012983b0043814925a4aec105edb5",
       "en_sha256": "4d38917b363e20716646a5db2208903b8e041e2fafbb7dd3aecc6b610de903ca",
       "origin": "ai"
@@ -4711,7 +4711,7 @@
       "origin": "ai"
     },
     "dataList[key=D40811].texts[#7].text": {
-      "pl": "Chcę wszystko!\\nWszystko!",
+      "pl": "Chcę wszystko!\nWszystko!",
       "kr_sha256": "a90f312d91b698e0ebbdfd0605205b81d9eed58844e7a106238238780d28e253",
       "en_sha256": "a35a70ed39f2a2c3966406ad88406ed61cb82b05f78194227530b7d757d7d304",
       "origin": "ai"
@@ -4807,7 +4807,7 @@
       "origin": "ai"
     },
     "dataList[key=D40812].texts[#14].text": {
-      "pl": "C-cóż zdaje się być problemem, młody Pwie? ",
+      "pl": "C-cóż zdaje się być problemem, młody Pwie?",
       "kr_sha256": "de19d962ba37dc5d6b2bcc7cd79eaf24b2a4ed089e46e2ace05e9472da358092",
       "en_sha256": "f790df424676e8b9bf6f6e167f9d50e3599817827aaf6d9c54ce5aaa486e46ab",
       "origin": "ai"
@@ -5221,7 +5221,7 @@
       "origin": "ai"
     },
     "dataList[key=D40814].texts[#7].text": {
-      "pl": "Zostawcie brwi!\\nZostawcie brwi!",
+      "pl": "Zostawcie brwi!\nZostawcie brwi!",
       "kr_sha256": "71a75cbc39902feebc4c62d596bd3ea00deadab669e4091b800c302b769179b8",
       "en_sha256": "8c041648aac9d4f7a6784b751269a14e126fe14b6cd55d65a2be48d303b6ef27",
       "origin": "ai"
@@ -10795,7 +10795,7 @@
       "origin": "ai"
     },
     "dataList[key=D4974].texts[#0].text": {
-      "pl": "Auć!\\nAuć!",
+      "pl": "Auć!\nAuć!",
       "kr_sha256": "366259af8bacff91e318ae4e018431f04f2d95c4589ff027b7b36be7dd4e6ee6",
       "en_sha256": "682579818cad45292c159d65e1a7adb0fa3993ea79ddb69d78124f09f91af251",
       "origin": "ai"
@@ -10807,7 +10807,7 @@
       "origin": "ai"
     },
     "dataList[key=D4975].texts[#0].text": {
-      "pl": "Boli!\\nBoli!",
+      "pl": "Boli!\nBoli!",
       "kr_sha256": "74b56a0d128f4e921ad1b553ef27c32e6ed31d7d4ddda916d457f7f193a968a9",
       "en_sha256": "276b020c812ee60ac35dbe33ab9d1b2ecf468906cc484ffd6ddb9768f39c4cb5",
       "origin": "ai"

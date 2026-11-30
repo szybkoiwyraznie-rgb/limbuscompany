@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=971104].desc": {
-      "pl": "Badacze LCE busy w ruchu, każdy z rozmaitymi rzeczami odzyskanymi z Domu Pajęczyn w dłoniach.\\n\\nRozpoznawszy coś z tej góry, stanęliśmy osłupiali nad przedmiotem—aż w końcu jeden z badaczy postanowił do nas zagadać.\\n\\n„Oh, to próbki wzięte z Korytarza, który wyglądał jak galeria Ringu. Skończyliśmy z analizą składników, więc śmiało je weźcie, jeżeli potrzebujecie.”\\n\\nCo robimy?",
+      "pl": "Badacze LCE busy w ruchu, każdy z rozmaitymi rzeczami odzyskanymi z Domu Pajęczyn w dłoniach.\n\nRozpoznawszy coś z tej góry, stanęliśmy osłupiali nad przedmiotem—aż w końcu jeden z badaczy postanowił do nas zagadać.\n\n„Oh, to próbki wzięte z Korytarza, który wyglądał jak galeria Ringu. Skończyliśmy z analizą składników, więc śmiało je weźcie, jeżeli potrzebujecie.”\n\nCo robimy?",
       "kr_sha256": "6f9b453c94e380204866cd5ebf85fd7a0a7ac2ba65403e74faaac2fc63f59885",
       "en_sha256": "884e3b2e0cb137804929072660f7ea1d8934ed09d3762cc028af56ac9e5f2bd3",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=971105].desc": {
-      "pl": "Łagodna, uspokajająca muzyka grająca z nieznanego źródła łaskocze nasze uszy.\\n\\nPodążywszy za dźwiękiem, natrafiliśmy na przestrzeń zawierającą wiele dzieł sztuki.\\n\\nZaczęliśmy ostrożnie się rozglądać, uświadamiając sobie, że pewnie wkroczyliśmy do jednej z galerii Ringu... i natrafiliśmy na podest dla dzieła—z tym że nie było na nim żadnej sztuki.\\n\\nBył na tyle mały, by unieść go jedną ręką, więc nie byłoby zbyt wielkiego kłopotu zabrać go ze sobą.\\n\\nBierzemy?",
+      "pl": "Łagodna, uspokajająca muzyka grająca z nieznanego źródła łaskocze nasze uszy.\n\nPodążywszy za dźwiękiem, natrafiliśmy na przestrzeń zawierającą wiele dzieł sztuki.\n\nZaczęliśmy ostrożnie się rozglądać, uświadamiając sobie, że pewnie wkroczyliśmy do jednej z galerii Ringu... i natrafiliśmy na podest dla dzieła—z tym że nie było na nim żadnej sztuki.\n\nBył na tyle mały, by unieść go jedną ręką, więc nie byłoby zbyt wielkiego kłopotu zabrać go ze sobą.\n\nBierzemy?",
       "kr_sha256": "4c46fde9d64ffa733f8426d2de956401b475001d24db2288dee2e77282a56fae",
       "en_sha256": "31e89ea47edf9f230a6cf206a3d42891cb667bae940f5c8501143c0ebd7b7b37",
       "origin": "ai"
@@ -91,13 +91,13 @@
       "origin": "ai"
     },
     "dataList[id=971105].options[#1].result[#0]": {
-      "pl": "Zdaje się, że nie ma dla niego żadnego natychmiastowego użytku. Nie ma potrzeby zwalniać się tym dociskaczem do papieru.\\n\\nPostanowiliśmy zostawić podest za sobą.",
+      "pl": "Zdaje się, że nie ma dla niego żadnego natychmiastowego użytku. Nie ma potrzeby zwalniać się tym dociskaczem do papieru.\n\nPostanowiliśmy zostawić podest za sobą.",
       "kr_sha256": "85472bef03b4cff2f5a50b10188e9b22adcc8794f705879b4abe5db463c451af",
       "en_sha256": "526fb27b0b48f341e1092258f6c177379c5f3dd4d414010815265b0e1e56edaa",
       "origin": "ai"
     },
     "dataList[id=971106].desc": {
-      "pl": "Eksplorujemy halę wypełnioną bezkończeniami ciągnącymi się gablotami. Sufit jest tak wysoki, że nie możemy nawet zobaczyć, gdzie się kończy.\\n\\nNajpierw próbowałem liczyć, ile pudełek z zabawkami minęliśmy, ale rychło zgubiłem rachubę...\\n\\n„Co to jest?”\\n\\n... i natrafiliśmy na model stawowej dłoni, stojącej dumnie w samotnej chwale.\\n\\nPalce są zgięte w pięść, jakby chciały coś uchwycić między nimi—pięściak.\\n\\nMoże zdołamy znaleźć dla tego użytek, jeżeli zdołamy uwolnić go z pięści?",
+      "pl": "Eksplorujemy halę wypełnioną bezkończeniami ciągnącymi się gablotami. Sufit jest tak wysoki, że nie możemy nawet zobaczyć, gdzie się kończy.\n\nNajpierw próbowałem liczyć, ile pudełek z zabawkami minęliśmy, ale rychło zgubiłem rachubę...\n\n„Co to jest?”\n\n... i natrafiliśmy na model stawowej dłoni, stojącej dumnie w samotnej chwale.\n\nPalce są zgięte w pięść, jakby chciały coś uchwycić między nimi—pięściak.\n\nMoże zdołamy znaleźć dla tego użytek, jeżeli zdołamy uwolnić go z pięści?",
       "kr_sha256": "8a991abacf9dc63d9aa7a2f4b782518552f81f5dbfaeaa8cbcd97c0e265d0f7d",
       "en_sha256": "cd655c2e0819166c9432bcfa4b2a5b6b14b5734f26d0037cd3b1d415acefd028",
       "origin": "ai"
@@ -133,13 +133,13 @@
       "origin": "ai"
     },
     "dataList[id=971106].options[#1].result[#0]": {
-      "pl": "Niepewni, do czego moglibyśmy użyć tego, wszakże...\\n\\nCoś w tym, jak samotnie siedział poza pudełkami z zabawkami, też wydało mi się dość podejrzane. Postanowiliśmy zostawić go tam.",
+      "pl": "Niepewni, do czego moglibyśmy użyć tego, wszakże...\n\nCoś w tym, jak samotnie siedział poza pudełkami z zabawkami, też wydało mi się dość podejrzane. Postanowiliśmy zostawić go tam.",
       "kr_sha256": "34f4396d441d659a0a03e35e361e3bc62503f66942201358b5ffb2292a8598f7",
       "en_sha256": "6293a451bfaa020b877b109abebf994ffe08c179e7597601171b3369899812ed",
       "origin": "ai"
     },
     "dataList[id=971107].desc": {
-      "pl": "Łagodna, uspokajająca muzyka grająca z nieznanego źródła łaskocze nasze uszy.\\n\\nPodążywszy za dźwiękiem, natrafiliśmy na przestrzeń zawierającą wiele dzieł sztuki.\\n\\nZaczęliśmy ostrożnie się rozglądać, uświadamiając sobie, że pewnie wkroczyliśmy do jednej z galerii Ringu... i natrafiliśmy na podest dla dzieła—z tym że nie było na nim żadnej sztuki.\\n\\nBył na tyle mały, by unieść go jedną ręką, więc nie byłoby zbyt wielkiego kłopotu zabrać go ze sobą.\\n\\nBierzemy?",
+      "pl": "Łagodna, uspokajająca muzyka grająca z nieznanego źródła łaskocze nasze uszy.\n\nPodążywszy za dźwiękiem, natrafiliśmy na przestrzeń zawierającą wiele dzieł sztuki.\n\nZaczęliśmy ostrożnie się rozglądać, uświadamiając sobie, że pewnie wkroczyliśmy do jednej z galerii Ringu... i natrafiliśmy na podest dla dzieła—z tym że nie było na nim żadnej sztuki.\n\nBył na tyle mały, by unieść go jedną ręką, więc nie byłoby zbyt wielkiego kłopotu zabrać go ze sobą.\n\nBierzemy?",
       "kr_sha256": "4c46fde9d64ffa733f8426d2de956401b475001d24db2288dee2e77282a56fae",
       "en_sha256": "31e89ea47edf9f230a6cf206a3d42891cb667bae940f5c8501143c0ebd7b7b37",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=971107].options[#1].result[#0]": {
-      "pl": "Zdaje się, że nie ma dla niego żadnego natychmiastowego użytku. Nie ma potrzeby zwalniać się tym dociskaczem do papieru.\\n\\nPostanowiliśmy zostawić podest za sobą.",
+      "pl": "Zdaje się, że nie ma dla niego żadnego natychmiastowego użytku. Nie ma potrzeby zwalniać się tym dociskaczem do papieru.\n\nPostanowiliśmy zostawić podest za sobą.",
       "kr_sha256": "85472bef03b4cff2f5a50b10188e9b22adcc8794f705879b4abe5db463c451af",
       "en_sha256": "526fb27b0b48f341e1092258f6c177379c5f3dd4d414010815265b0e1e56edaa",
       "origin": "ai"

@@ -7,13 +7,13 @@
       "origin": "ai"
     },
     "dataList[id=97108101].failureDesc[#0]": {
-      "pl": "{0} skaleczył rękę, usiłując odrwać sprzęt od trupich szlamów.\\n\\n\"...Może uda się go uruchomić, jeśli znajdziemy obwód 7B.\"\\n\\nJeden z Grzeszników rzuca propozycję. Robiąc to, można jednak jeszcze bardziej obciążyć poszkodowaną dłoń {0}.\\n\\nCzy warto włożyć w to trud?",
+      "pl": "{0} skaleczył rękę, usiłując odrwać sprzęt od trupich szlamów.\n\n\"...Może uda się go uruchomić, jeśli znajdziemy obwód 7B.\"\n\nJeden z Grzeszników rzuca propozycję. Robiąc to, można jednak jeszcze bardziej obciążyć poszkodowaną dłoń {0}.\n\nCzy warto włożyć w to trud?",
       "kr_sha256": "a07f5351e3de6496da35d1d806a5429f7f680591668691267bc8e89941e8d20d",
       "en_sha256": "908eb256bb385195eb3e7bd53b06a4c2f7938bba7e4b7281a1828681ffa16cd5",
       "origin": "ai"
     },
     "dataList[id=97108101].successDesc[#0]": {
-      "pl": "{0} zdołał idealnie odrwać sprzęt od krwi i szlamów.\\n\\n\"Ah...\"\\n\\nLecz coś chyba się popsowało przy tym, bo rękawica nie działa.",
+      "pl": "{0} zdołał idealnie odrwać sprzęt od krwi i szlamów.\n\n\"Ah...\"\n\nLecz coś chyba się popsowało przy tym, bo rękawica nie działa.",
       "kr_sha256": "d762dd350f848d49beab86db6707b57c39aa4cd79c3cd136e932a5d2ae52b516",
       "en_sha256": "40db5a5954175645419d1f7a6b2dbf0cd54b4785bc0db1163d23d904d8ebcf17",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=97108201].failureDesc[#0]": {
-      "pl": "\"Jeszcze tylko trochę...\"\\n\\nWłaśnie gdy wydawało się, że to się kończy...\\n\\n\"...! Atak wroga, Wykonawczy Kierowniku!\"\\n\\nZa długo się zwlekali, i Bloodbagi zawężają na nas krąg.",
+      "pl": "\"Jeszcze tylko trochę...\"\n\nWłaśnie gdy wydawało się, że to się kończy...\n\n\"...! Atak wroga, Wykonawczy Kierowniku!\"\n\nZa długo się zwlekali, i Bloodbagi zawężają na nas krąg.",
       "kr_sha256": "7aa55bf042b23a2acc45e6b1914507919a755fb6ec345b430c6f4578398cbbe1",
       "en_sha256": "9725d7f4f0b6859e09caf8db5ef8c11cf1889eaea55d5cd848561212ceef1513",
       "origin": "ai"
@@ -55,13 +55,13 @@
       "origin": "ai"
     },
     "dataList[id=97108402].failureDesc[#0]": {
-      "pl": "Gdy między Bloodbagami powstała szpara, wysłano {0} na pomoc.\\n\\n\"Chyba za dużo na jedną osobę...\"\\n\\nNawet po oczyszczeniu Bloodbagów, które cisnęły się na nas, bitwa agenta i {0} nie wykazywała oznak końca...\\n\\nNa szczęście nasza niezwłoczna pomoc dla {0} pozwoliła ocalić agenta W Corp.\\n\\n\"Ja się wycofuję. Weźcie to — to niewiele, ale mam nadzieję, że pomoże.\"",
+      "pl": "Gdy między Bloodbagami powstała szpara, wysłano {0} na pomoc.\n\n\"Chyba za dużo na jedną osobę...\"\n\nNawet po oczyszczeniu Bloodbagów, które cisnęły się na nas, bitwa agenta i {0} nie wykazywała oznak końca...\n\nNa szczęście nasza niezwłoczna pomoc dla {0} pozwoliła ocalić agenta W Corp.\n\n\"Ja się wycofuję. Weźcie to — to niewiele, ale mam nadzieję, że pomoże.\"",
       "kr_sha256": "aa9c8bfecacc47ae268724ec2a6952b81272e7ea1d51e23b117c4f0757a3eedf",
       "en_sha256": "2248df0cca56c45529dce64bc39b799c356fac5fb5abab67e1200add8ec13c4a",
       "origin": "ai"
     },
     "dataList[id=97108402].successDesc[#0]": {
-      "pl": "{0} wysłano na pomoc, gdy tylko Bloodbagi odsłoniły szparę w swoim szyku.\\n\\n...Na szczęście i u nas, i u agenta sprzątanie zakończyło się bez problemu.\\n\\n\"Dziękuję, że wkroczyliście! Jeszcze chwila i ja też zamieniłbym się w takiego potwo—\"\\n\\nPrzerażony tym wyobrażeniem agent urywa w połowie i zmienia temat.\\n\\n\"Ja się wycofuję. Weźcie to — to niewiele, ale mam nadzieję, że pomoże.\"",
+      "pl": "{0} wysłano na pomoc, gdy tylko Bloodbagi odsłoniły szparę w swoim szyku.\n\n...Na szczęście i u nas, i u agenta sprzątanie zakończyło się bez problemu.\n\n\"Dziękuję, że wkroczyliście! Jeszcze chwila i ja też zamieniłbym się w takiego potwo—\"\n\nPrzerażony tym wyobrażeniem agent urywa w połowie i zmienia temat.\n\n\"Ja się wycofuję. Weźcie to — to niewiele, ale mam nadzieję, że pomoże.\"",
       "kr_sha256": "64d7e93c459aa7168c940bcac95fdcb28267840416784d7b102aabac8cff8517",
       "en_sha256": "f8e188565136c08bdf9797d2dfe1ac604b6cd19eb762626f65932982007ec83a",
       "origin": "ai"

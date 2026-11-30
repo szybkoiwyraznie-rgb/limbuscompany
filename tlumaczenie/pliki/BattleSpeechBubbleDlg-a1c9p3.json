@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=9SV-BAT10-08].dlg": {
-      "pl": "Postawię swoje życie.\\nBy móc wyryć to wszystko w tych oczach...\\ni nie dać się temu związać...",
+      "pl": "Postawię swoje życie.\nBy móc wyryć to wszystko w tych oczach...\ni nie dać się temu związać...",
       "kr_sha256": "9fbe5258cd9926ed1e21a2d926588d06ba3c49cb26b883ce06d80769788bde89",
       "en_sha256": "973bd9e1a45662ca2f0643bb29eccbef3337df5a4249a56a03c84b0fcfe24957",
       "origin": "ai"
@@ -967,13 +967,13 @@
       "origin": "ai"
     },
     "dataList[id=9SV-BAT17-35-01].dlg": {
-      "pl": "Nie przecinasz tej więzi, skarbie.\\n... To nie jest coś, co łatwo uciąć.",
+      "pl": "Nie przecinasz tej więzi, skarbie.\n... To nie jest coś, co łatwo uciąć.",
       "kr_sha256": "1e391e37e4752e4001a70e141e8ac087faf90570a3d1dc312c34f55c667e5cd0",
       "en_sha256": "b28e226fe0a5b3fec9a10b54d9f4f73dd0165de5c7e7a704e14b8cdd943be42d",
       "origin": "ai"
     },
     "dataList[id=9SV-BAT17-35].dlg": {
-      "pl": "Nie przecinasz tej więzi, skarbie.\\n... To nie jest coś, co łatwo uciąć.",
+      "pl": "Nie przecinasz tej więzi, skarbie.\n... To nie jest coś, co łatwo uciąć.",
       "kr_sha256": "1e391e37e4752e4001a70e141e8ac087faf90570a3d1dc312c34f55c667e5cd0",
       "en_sha256": "b28e226fe0a5b3fec9a10b54d9f4f73dd0165de5c7e7a704e14b8cdd943be42d",
       "origin": "ai"
@@ -1801,7 +1801,7 @@
       "origin": "ai"
     },
     "dataList[id=9SV-BAT99-03].dlg": {
-      "pl": "OSHARE\\n(Pokonaj Piekłognący Żar dla Arayi, ku Wytępieniu Rzeczywistości)",
+      "pl": "OSHARE\n(Pokonaj Piekłognący Żar dla Arayi, ku Wytępieniu Rzeczywistości)",
       "kr_sha256": "9e3ddee4c6270856268b4f3734372521c9c4e3a3d5429792418b0d99894f9b23",
       "en_sha256": "df9df497b0d4aa678a54b80e54370323a789916c55d4885b51e70d07bcca80ac",
       "origin": "ai"

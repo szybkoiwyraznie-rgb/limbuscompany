@@ -7,13 +7,13 @@
       "origin": "ai"
     },
     "dataList[id=853901].eventDesc": {
-      "pl": "Wokół Wędrownego Lisa ustawione były stare parasole.\\n\\nStare, znoszone, dziurawe parasole.\\n\\nWygląda na to, że stały tam od czasów, których żadne Skrzydło nie pamięta, próbując chronić lisa, lecz zdecydowanie nie wyglądają na dobrze wywiązujące się z tego zadania.\\n\\n\"…….\"\\n\\nWtem jeden z Grzeszników powoli ruszył ku niemu.\\n\\nLis spostrzegł zbliżającego się Grzesznika, lecz nie warknął, ani też nie rozluźnił się z ochotą.\\n\\nStał nieruchomo, strzegąc swojego niezmiennego miejsca.",
+      "pl": "Wokół Wędrownego Lisa ustawione były stare parasole.\n\nStare, znoszone, dziurawe parasole.\n\nWygląda na to, że stały tam od czasów, których żadne Skrzydło nie pamięta, próbując chronić lisa, lecz zdecydowanie nie wyglądają na dobrze wywiązujące się z tego zadania.\n\n\"…….\"\n\nWtem jeden z Grzeszników powoli ruszył ku niemu.\n\nLis spostrzegł zbliżającego się Grzesznika, lecz nie warknął, ani też nie rozluźnił się z ochotą.\n\nStał nieruchomo, strzegąc swojego niezmiennego miejsca.",
       "kr_sha256": "c490a97129ddada467361e5b50e95424398d25faed4abfaef9c258dfe66098bc",
       "en_sha256": "ac01fcfc29f14a71b8e14e076eed6d2aa37d067c43635d3ceae6e415aedde518",
       "origin": "ai"
     },
     "dataList[id=853901].failureDesc[#0]": {
-      "pl": "[{0}] szedł ku lisowi, po czym zatrzymał się pod zniszczonym parasolem.\\n\\nMimo że to parasol, przez jego płótno przesiąkały liczne krople deszczu.\\n\\nChłodne wiatry i wilgotne powietrze ocierały się o Grzesznika pod parasolem.\\n\\n\"...Haah.\"\\n\\n[{0}] przygniótł się z wielkim wzduchem.\\n\\nZ daleka może trudno to dostrzec,\\n\\nlecz musiała to być kumulacja ponurości i przygnębienia, jaką czuła osoba pod parasolem.",
+      "pl": "[{0}] szedł ku lisowi, po czym zatrzymał się pod zniszczonym parasolem.\n\nMimo że to parasol, przez jego płótno przesiąkały liczne krople deszczu.\n\nChłodne wiatry i wilgotne powietrze ocierały się o Grzesznika pod parasolem.\n\n\"...Haah.\"\n\n[{0}] przygniótł się z wielkim wzduchem.\n\nZ daleka może trudno to dostrzec,\n\nlecz musiała to być kumulacja ponurości i przygnębienia, jaką czuła osoba pod parasolem.",
       "kr_sha256": "24a6a72d65d69b786f06ed6dd5be43e701a5036917c646dfedd6119f5b9172a3",
       "en_sha256": "eb0a88f501b18909255591693815d43a456b544aef1e1df576eba6d10a032018",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=853901].successDesc[#0]": {
-      "pl": "[{0}] szedł ku lisowi, po czym zatrzymał się pod zniszczonym parasolem.\\n\\nMimo że to parasol, przez jego płótno przesiąkały liczne krople deszczu.\\n\\nChłodne wiatry i wilgotne powietrze ocierały się o Grzesznika pod parasolem.\\n\\n\"…….\"\\n\\nLecz [{0}] uniół głowę ku niebu, kreśląc głęboki uśmiech.\\n\\nJakby Grzesznik wiedział, że ten deszcz też kiedyś usta.",
+      "pl": "[{0}] szedł ku lisowi, po czym zatrzymał się pod zniszczonym parasolem.\n\nMimo że to parasol, przez jego płótno przesiąkały liczne krople deszczu.\n\nChłodne wiatry i wilgotne powietrze ocierały się o Grzesznika pod parasolem.\n\n\"…….\"\n\nLecz [{0}] uniół głowę ku niebu, kreśląc głęboki uśmiech.\n\nJakby Grzesznik wiedział, że ten deszcz też kiedyś usta.",
       "kr_sha256": "ee9d5550d4a044551dfabd8d2ca49baa0f0f4052ec4180338cad53cc2081b8b3",
       "en_sha256": "2380774fa98de9efcf5af9499cbbd0cc60a977c65bfb9b6709228284c1acc39d",
       "origin": "ai"
@@ -43,13 +43,13 @@
       "origin": "ai"
     },
     "dataList[id=854101].eventDesc": {
-      "pl": "Ciało Stonogi Szoku zaczyna zwijać się w jedno miejsce.\\n\"Wydaje się, że elektryczność się gromadzi.\"\\nJak wskazał Grzesznik, z centrum jej zwiniętego ciała sypią się iskry.\\nMoże dobrze byłoby to przerwać.",
+      "pl": "Ciało Stonogi Szoku zaczyna zwijać się w jedno miejsce.\n\"Wydaje się, że elektryczność się gromadzi.\"\nJak wskazał Grzesznik, z centrum jej zwiniętego ciała sypią się iskry.\nMoże dobrze byłoby to przerwać.",
       "kr_sha256": "b5cdbd1d3ed79a6b9b641b9dc5765240618b6175760aca4d48bae994da53660d",
       "en_sha256": "dec23851fe00d2ef588e577e833844081f8842337c685f4ebd0023adae702e4c",
       "origin": "ai"
     },
     "dataList[id=854101].failureDesc[#0]": {
-      "pl": "[{0}] uderzył w pancerz Stonogi Szoku.\\n\\nA jednak...\\n\\nCzy nagromadzona moc wybuchała na zewnątrz?\\n\\nZe środka Stonogi trysnęły potężne kepki iskier wraz z gromowym łoskotem.\\n\\nNaturalnie [{0}] został odrzucony przez falę uderzeniową.\\n\\nNa szczęście rzecz tylko odepchnęła Grzesznika i nie wyrządziła wielkiej szkody...\\n\\nLecz Stonoga zdaje się całkiem wściekła.\\n\\nDobrze byłoby się przygotować, co?",
+      "pl": "[{0}] uderzył w pancerz Stonogi Szoku.\n\nA jednak...\n\nCzy nagromadzona moc wybuchała na zewnątrz?\n\nZe środka Stonogi trysnęły potężne kepki iskier wraz z gromowym łoskotem.\n\nNaturalnie [{0}] został odrzucony przez falę uderzeniową.\n\nNa szczęście rzecz tylko odepchnęła Grzesznika i nie wyrządziła wielkiej szkody...\n\nLecz Stonoga zdaje się całkiem wściekła.\n\nDobrze byłoby się przygotować, co?",
       "kr_sha256": "db4f878eb30bd656660b0843dc4d1e634d1b5f970e253b6952d4f6f7d05fb363",
       "en_sha256": "2fbf0fa1e295e5d6f5f22d949a1aeaa563fb0c320bc596745a6c3bdc0176561e",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=854101].successDesc[#0]": {
-      "pl": "[{0}] uderzył w pancerz Stonogi Szoku.\\n\\n\"Ohh...!\"\\n\\nW jego twardym pancerzu otworzyło się wielkie pęknięcie.\\n\\nCzy naprawdę zdołano zatrzymać stonogę?\\n\\nTo chyba rzadka sposobność.",
+      "pl": "[{0}] uderzył w pancerz Stonogi Szoku.\n\n\"Ohh...!\"\n\nW jego twardym pancerzu otworzyło się wielkie pęknięcie.\n\nCzy naprawdę zdołano zatrzymać stonogę?\n\nTo chyba rzadka sposobność.",
       "kr_sha256": "65ce06ddefbd05b4d9bf6926acf08f3c8d921c086f11bc1f1667ab316eb61348",
       "en_sha256": "695ed5dd3ba42a719ec8af573794d86c483edbed5e3e985f854fe2c62d672e60",
       "origin": "ai"
@@ -79,13 +79,13 @@
       "origin": "ai"
     },
     "dataList[id=854201].eventDesc": {
-      "pl": "Dżentelmen-Wróżek odezwał się z radosnym śmiechem.\\n\\n\"Huhu... Nie spodziewałem się, że aż tyle wypije.\"\\n\\nDoszło też krótkie czknięcie.\\n\\n\"Przyznaję, zaskoczyło mnie to odrobinę... Tylko odrobinę.\"\\n\\nWróżek wtedy przystawia trzymany w dłoni kubek do ust.\\n\\n\"Hej! Czy ta rzecz próbuje się trzeźwieć?\"\\n\\n\"Musimy utrzymać łotra w oszołomstwie!\"\\n\\n...Zdaje się, że trzeba powstrzymać wróżka od picia z kubka.",
+      "pl": "Dżentelmen-Wróżek odezwał się z radosnym śmiechem.\n\n\"Huhu... Nie spodziewałem się, że aż tyle wypije.\"\n\nDoszło też krótkie czknięcie.\n\n\"Przyznaję, zaskoczyło mnie to odrobinę... Tylko odrobinę.\"\n\nWróżek wtedy przystawia trzymany w dłoni kubek do ust.\n\n\"Hej! Czy ta rzecz próbuje się trzeźwieć?\"\n\n\"Musimy utrzymać łotra w oszołomstwie!\"\n\n...Zdaje się, że trzeba powstrzymać wróżka od picia z kubka.",
       "kr_sha256": "bf8aa0807706700b65d7f9dd6b9c5d890fd6b105cdf9941626ad0012392deef5",
       "en_sha256": "fc86a0fc4423c5c5dc8a874af7217a4af78d860d5b0c92c6e6f5d0b791b3ec7a",
       "origin": "ai"
     },
     "dataList[id=854201].failureDesc[#0]": {
-      "pl": "[{0}] stanął przed górą brzucha dżentelmena.\\n\\n\"Ah, nie mogę się tym z tobą podzielić, choćbyś był uprzywilejowanym gościem.\"\\n\\nZamiast się upominać, [{0}] po prostu wpatruje się w wróżka.\\n\\n\"...Achum.\"\\n\\nZupełnie nieruchomo, bez poruszenia mięśni.\\n\\n\"...Stanie w ten sposób nie zmieni mojej odpowiedzi, wiesz?\"\\n\\nPo radosnym śmiechu wróżek wypija całą zawartość kubka prosto do brzucha.\\n\\n\"Choć mi na tobie zależy, nie mogę oddać ci wszystkiego, co mam, prawda? Haha.\"\\n\\nPokonany [{0}] wrócił.",
+      "pl": "[{0}] stanął przed górą brzucha dżentelmena.\n\n\"Ah, nie mogę się tym z tobą podzielić, choćbyś był uprzywilejowanym gościem.\"\n\nZamiast się upominać, [{0}] po prostu wpatruje się w wróżka.\n\n\"...Achum.\"\n\nZupełnie nieruchomo, bez poruszenia mięśni.\n\n\"...Stanie w ten sposób nie zmieni mojej odpowiedzi, wiesz?\"\n\nPo radosnym śmiechu wróżek wypija całą zawartość kubka prosto do brzucha.\n\n\"Choć mi na tobie zależy, nie mogę oddać ci wszystkiego, co mam, prawda? Haha.\"\n\nPokonany [{0}] wrócił.",
       "kr_sha256": "41f8c4cf0e66d8dedac5e8e7f928b9f4e2299cf2ae27c406f3515dab51748d70",
       "en_sha256": "343a9c7657c6130ab39d53ea774192754082aa5e9f455978fba57603e87a814e",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=854201].successDesc[#0]": {
-      "pl": "[{0}] stanął przed górą brzucha dżentelmena.\\n\\n\"Ah, nie mogę się tym z tobą podzielić, choćbyś był uprzywilejowanym gościem.\"\\n\\nZamiast się upominać, [{0}] po prostu wpatruje się w wróżka.\\n\\n\"...Achum.\"\\n\\nZupełnie nieruchomo, bez poruszenia mięśni.\\n\\n\"...D-dobrze, dobrze! Mogę oddać ci... odrobinę.\"\\n\\n[{0}] pokręcił głową.\\n\\n\"Chcesz... powiedzieć, bym oddał ci wszystko?\"\\n\\nGrzesznik skinął głową.\\n\\n\"Ty...\"\\n\\n\"Fuu, haha. Dobrze, przegrałem. Weź to.\"\\n\\n[{0}] dopiero teraz uśmiechnął się lekko, zabierając kubek.",
+      "pl": "[{0}] stanął przed górą brzucha dżentelmena.\n\n\"Ah, nie mogę się tym z tobą podzielić, choćbyś był uprzywilejowanym gościem.\"\n\nZamiast się upominać, [{0}] po prostu wpatruje się w wróżka.\n\n\"...Achum.\"\n\nZupełnie nieruchomo, bez poruszenia mięśni.\n\n\"...D-dobrze, dobrze! Mogę oddać ci... odrobinę.\"\n\n[{0}] pokręcił głową.\n\n\"Chcesz... powiedzieć, bym oddał ci wszystko?\"\n\nGrzesznik skinął głową.\n\n\"Ty...\"\n\n\"Fuu, haha. Dobrze, przegrałem. Weź to.\"\n\n[{0}] dopiero teraz uśmiechnął się lekko, zabierając kubek.",
       "kr_sha256": "7aeb81a736aebb337db7db7897b3a97cf868260e7c3a61231a7f8cc25b95473c",
       "en_sha256": "f10775f2f8c816d2a550d6ba6ff9cb685655d96e8cc968ffbf2ab8826a393fc5",
       "origin": "ai"
@@ -115,25 +115,25 @@
       "origin": "ai"
     },
     "dataList[id=854401].eventDesc": {
-      "pl": "Drewniana lalka zatrzymała się w miejscu, jakby nic się nie działo.\\n\\nGłowa lekko pochylona, jakby przyglądała się swoim talizmanom...\\n\\nAlbo może przyglądała się talizmanom Grzeszników.\\n\\n\"…….\"\\n\\nJakby opętani, Grzesznicy zaczęli powoli podchodzić do zamarłej drewnianej lalki.\\n\\nJakby zapomnieli, że jeszcze przed chwilą walczyli.\\n\\nI zaczęli odrywać talizmany owinięte na swoich ciałach.\\n\\nCo właściwie się dzieje?",
+      "pl": "Drewniana lalka zatrzymała się w miejscu, jakby nic się nie działo.\n\nGłowa lekko pochylona, jakby przyglądała się swoim talizmanom...\n\nAlbo może przyglądała się talizmanom Grzeszników.\n\n\"…….\"\n\nJakby opętani, Grzesznicy zaczęli powoli podchodzić do zamarłej drewnianej lalki.\n\nJakby zapomnieli, że jeszcze przed chwilą walczyli.\n\nI zaczęli odrywać talizmany owinięte na swoich ciałach.\n\nCo właściwie się dzieje?",
       "kr_sha256": "c11dcd42e12a928b2260809cbda5274e8700f70d1489ae4c5fb078b8f6786294",
       "en_sha256": "47463f1a4e5dd5fc8d3ee3a999c7dec817f7e8074282904f4e99f6228dead346",
       "origin": "ai"
     },
     "dataList[id=854401].failureDesc[#0]": {
-      "pl": "[{0}] zebrał oderwane talizmany i stanął przed drewnianą lalką.\\n\\n\"…….\"\\n\\nTa trochę zaskrzypiała, po czym wyciągnęła dłoń ku [{0}].\\n\\n[{0}], myśląc, że chce odebrać talizmany, wyciągnął stos, lecz\\n\\n\"Ah!\"\\n\\nDrewniana dłoń zmieniła trajektorię i dotknęła ciała Grzesznika.\\n\\nW tej chwili wszystkie talizmany na ciele [{0}] wykręciły się i rozpłynęły w lepką krew.\\n\\n...To nie zapowiada nic dobrego, prawda?",
+      "pl": "[{0}] zebrał oderwane talizmany i stanął przed drewnianą lalką.\n\n\"…….\"\n\nTa trochę zaskrzypiała, po czym wyciągnęła dłoń ku [{0}].\n\n[{0}], myśląc, że chce odebrać talizmany, wyciągnął stos, lecz\n\n\"Ah!\"\n\nDrewniana dłoń zmieniła trajektorię i dotknęła ciała Grzesznika.\n\nW tej chwili wszystkie talizmany na ciele [{0}] wykręciły się i rozpłynęły w lepką krew.\n\n...To nie zapowiada nic dobrego, prawda?",
       "kr_sha256": "eedfa9f4b3b613b8a82fce78c55c43f53717dcca290dd62f2e0b137988e047e9",
       "en_sha256": "ea65f04fed38c29bce0b82e1bff59b532b26f44cfdba0236e1643a430c0fc81b",
       "origin": "ai"
     },
     "dataList[id=854401].prevDesc": {
-      "pl": "Przeklęty drewniany ludzik przestał się ruszać.\\nCo się dzieje?",
+      "pl": "Przeklęty drewniany ludzik przestał się ruszać.\nCo się dzieje?",
       "kr_sha256": "e6b54a30980c1dde7661f8f54e4935e21d71d8f38f81c1fa521f77ae3d881628",
       "en_sha256": "f21fce2e9887078f1c5ed3fb8fd135841301e5fcf1cd98cb677a4ff77b848976",
       "origin": "ai"
     },
     "dataList[id=854401].successDesc[#0]": {
-      "pl": "[{0}] zebrał oderwane talizmany i stanął przed drewnianą lalką.\\n\\nZdaje się, że po prostu milcząco się przygląda.\\n\\nAlbo, może to tylko złudzenie, a poruszyło się sumienie Grzesznika.\\n\\nPragnienie, by zwrócić talizmany tam, gdzie były.\\n\\n[{0}] wyciągnął ramię i podał stos talizmanów...\\n\\nJakby przyciągnięte magnesem, talizmany pofrunęły ku lalce.\\n\\n\"Aby nikt nie płakał...\"\\n\\n[{0}] mruknął te słowa i wrócił na swoje miejsce.",
+      "pl": "[{0}] zebrał oderwane talizmany i stanął przed drewnianą lalką.\n\nZdaje się, że po prostu milcząco się przygląda.\n\nAlbo, może to tylko złudzenie, a poruszyło się sumienie Grzesznika.\n\nPragnienie, by zwrócić talizmany tam, gdzie były.\n\n[{0}] wyciągnął ramię i podał stos talizmanów...\n\nJakby przyciągnięte magnesem, talizmany pofrunęły ku lalce.\n\n\"Aby nikt nie płakał...\"\n\n[{0}] mruknął te słowa i wrócił na swoje miejsce.",
       "kr_sha256": "ab37c3b0121fdeb52fc52e53240ba04abda6b3d0cc66d1fc5185ec64f3ccf7eb",
       "en_sha256": "c756a8d369161dccb699ffac28c701c329d1b473940bd20f11b960a9bab7eca8",
       "origin": "ai"
@@ -151,13 +151,13 @@
       "origin": "ai"
     },
     "dataList[id=854501].eventDesc": {
-      "pl": "Ogromna roślina, którą wyhodowała Wróżka, była tak gruba, jak wysoka.\\n\\nTo miało swoje zalety.\\n\\nJak zasłonięcie się kolumną budynku, jeden Grzesznik zdołał umknąć wzrokowi Wróżki.\\n\\nGrzesznik ostrożnie uderzył w łodygę.",
+      "pl": "Ogromna roślina, którą wyhodowała Wróżka, była tak gruba, jak wysoka.\n\nTo miało swoje zalety.\n\nJak zasłonięcie się kolumną budynku, jeden Grzesznik zdołał umknąć wzrokowi Wróżki.\n\nGrzesznik ostrożnie uderzył w łodygę.",
       "kr_sha256": "d27cdebe134de11a9538bd01dd0a836b40aafa73369c8e1efcab30049f7ad28f",
       "en_sha256": "b769ed84244912312aa771ed18c3cd32ac8412b0b57834b93e8739376110a4b9",
       "origin": "ai"
     },
     "dataList[id=854501].failureDesc[#0]": {
-      "pl": "Uderzając w łodygę, [{0}] wspinał się po roślinie, ręka nad nogą, ręka nad nogą.\\n\\nGrzesznik wspiął się tak wysoko, że pozostali i Wróżka wyglądali jak ziarnka ryżu.\\n\\nRoślina wydawała się niezmierzona, lecz miała swój kres.\\n\\nWreszcie [{0}] wszedł na wielki liść na szczycie.\\n\\nChyba nie przeliczył ilości wody, która na nim stała…\\n\\nLedwie [{0}] stanął na liściu, pośliznął się i runął prosto na ziemię.\\n\\n…Jeśli szczęściem jest to, że Grzesznik nie zginął, to szczęściem.",
+      "pl": "Uderzając w łodygę, [{0}] wspinał się po roślinie, ręka nad nogą, ręka nad nogą.\n\nGrzesznik wspiął się tak wysoko, że pozostali i Wróżka wyglądali jak ziarnka ryżu.\n\nRoślina wydawała się niezmierzona, lecz miała swój kres.\n\nWreszcie [{0}] wszedł na wielki liść na szczycie.\n\nChyba nie przeliczył ilości wody, która na nim stała…\n\nLedwie [{0}] stanął na liściu, pośliznął się i runął prosto na ziemię.\n\n…Jeśli szczęściem jest to, że Grzesznik nie zginął, to szczęściem.",
       "kr_sha256": "c65f98987eb5e60c3749e49b829a139fa44218772308b6c3ed1e8f87d194e5ae",
       "en_sha256": "1f819ada717e09d5c1ab44863838b82377c94f92953a17c287a9cdb2f37ff141",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=854501].successDesc[#0]": {
-      "pl": "Uderzając w łodygę, [{0}] wspinał się po roślinie, ręka nad nogą, ręka nad nogą.\\n\\nGrzesznik wspiął się tak wysoko, że pozostali i Wróżka wyglądali jak ziarnka ryżu.\\n\\nRoślina wydawała się niezmierzona, lecz miała swój kres.\\n\\nWreszcie [{0}] wszedł na wielki liść na szczycie.\\n\\nPotem ostrożnie podszedł do krawędzi...\\n\\nI zrobił dziurę w liściu, przez co cała stojąca nad Wróżką woda wylała się jej na głowę.\\n\\nWróżka, wyraźnie zaskoczona, huczy ze wzruszeniem.",
+      "pl": "Uderzając w łodygę, [{0}] wspinał się po roślinie, ręka nad nogą, ręka nad nogą.\n\nGrzesznik wspiął się tak wysoko, że pozostali i Wróżka wyglądali jak ziarnka ryżu.\n\nRoślina wydawała się niezmierzona, lecz miała swój kres.\n\nWreszcie [{0}] wszedł na wielki liść na szczycie.\n\nPotem ostrożnie podszedł do krawędzi...\n\nI zrobił dziurę w liściu, przez co cała stojąca nad Wróżką woda wylała się jej na głowę.\n\nWróżka, wyraźnie zaskoczona, huczy ze wzruszeniem.",
       "kr_sha256": "91a09635b8b47b5e189a4e26a8fd121153bba4722dc1c440cc1703a3bf289163",
       "en_sha256": "817abdbb23585d2909b3e1f9212fee8b91a40f3d5e361fa06b31ea2009835b4d",
       "origin": "ai"
@@ -187,13 +187,13 @@
       "origin": "ai"
     },
     "dataList[id=854901].eventDesc": {
-      "pl": "Ponowny atak na wróżka obnaży jego prawdziwą postać.\\n\\nTo nie jest wasze pierwsze starcie z tą istotą. Nie będzie tak trudno jak za pierwszym razem.\\n\\nGrzesznicy zdają się zgadzać.\\n\\nWróżek po prostu siedzi niemal w zupełnym bezruchu, przerywanym jedynie okresowo drgającymi skrzydłami. Jakby wiedział, że nadejdziecie.",
+      "pl": "Ponowny atak na wróżka obnaży jego prawdziwą postać.\n\nTo nie jest wasze pierwsze starcie z tą istotą. Nie będzie tak trudno jak za pierwszym razem.\n\nGrzesznicy zdają się zgadzać.\n\nWróżek po prostu siedzi niemal w zupełnym bezruchu, przerywanym jedynie okresowo drgającymi skrzydłami. Jakby wiedział, że nadejdziecie.",
       "kr_sha256": "2cad848fd9d7d9c97c169bf921e3f5c2143cbbf3a5dc9fd6fd18c27e95bd4244",
       "en_sha256": "f98e47bb2aaf0639999a8b7987e03ba6d08e92130a9488228a17347e50cc5036",
       "origin": "ai"
     },
     "dataList[id=854901].failureDesc[#0]": {
-      "pl": "[{0}] rzucił się w stronę wróżki.\\n\\nLekko odbiwszy się w górę, Grzesznik wymachnął bronią ku wróżce.\\n\\nAle…\\n\\n\"Że co... ona unika...?!\"\\n\\nNo jasne, że nie miało być tak łatwo. Zakładać, że przynęta stoi w miejscu, to myślenie zbyt wygodne.\\n\\nWróżka też lekko wzbiła się w powietrze i wpatruje się w Grzesznika, który śmiał ją zaatakować.\\n\\n\"W-wycofaj się! Znowu się rusza!\"\\n\\n[{0}] próbował uciec, lecz jej właściwe ciało już oplatało mu nogi.\\n\\nI... co dalej?",
+      "pl": "[{0}] rzucił się w stronę wróżki.\n\nLekko odbiwszy się w górę, Grzesznik wymachnął bronią ku wróżce.\n\nAle…\n\n\"Że co... ona unika...?!\"\n\nNo jasne, że nie miało być tak łatwo. Zakładać, że przynęta stoi w miejscu, to myślenie zbyt wygodne.\n\nWróżka też lekko wzbiła się w powietrze i wpatruje się w Grzesznika, który śmiał ją zaatakować.\n\n\"W-wycofaj się! Znowu się rusza!\"\n\n[{0}] próbował uciec, lecz jej właściwe ciało już oplatało mu nogi.\n\nI... co dalej?",
       "kr_sha256": "21b06107ddea262841cf4a94cd12f0f405c6e11e08ae6b38d7c4c26b0fc52c12",
       "en_sha256": "52fef094a76f062594e4beb4222a2703514cab9814e7d1d8e35fa1e36cecc839",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=854901].successDesc[#0]": {
-      "pl": "[{0}] rzucił się w stronę wróżki.\\n\\nLekko odbiwszy się w górę, Grzesznik wymachnął bronią ku wróżce.\\n\\n\"!!!\"\\n\\nWróżka jakby krzyczała, lecz z jej ust nie dobiegał żaden dźwięk.\\n\\nMoże wcale nie krzyczała. Może to tylko kołysały się gałęzie.\\n\\n\"Oczy się wyłaniają...\"\\n\\n\"Uciekaj stamtąd! No, zaczyna się od nowa.\"\\n\\nZ mroku jedno za drugim otwierają się liczne oczy, lśniące.\\n\\nDrgają, jakby miały na nas wyskoczyć lada moment.\\n\\nI... co dalej?",
+      "pl": "[{0}] rzucił się w stronę wróżki.\n\nLekko odbiwszy się w górę, Grzesznik wymachnął bronią ku wróżce.\n\n\"!!!\"\n\nWróżka jakby krzyczała, lecz z jej ust nie dobiegał żaden dźwięk.\n\nMoże wcale nie krzyczała. Może to tylko kołysały się gałęzie.\n\n\"Oczy się wyłaniają...\"\n\n\"Uciekaj stamtąd! No, zaczyna się od nowa.\"\n\nZ mroku jedno za drugim otwierają się liczne oczy, lśniące.\n\nDrgają, jakby miały na nas wyskoczyć lada moment.\n\nI... co dalej?",
       "kr_sha256": "0667a365196ee817d5fa3912b44296cc5d41230672aac0f2b0c1eea4796a91d1",
       "en_sha256": "8f89db814e8995ea966458eff6e50aeba197c95ab01e65b1fe4639a02618ac01",
       "origin": "ai"
@@ -223,13 +223,13 @@
       "origin": "ai"
     },
     "dataList[id=855001].eventDesc": {
-      "pl": "Sądząc po tym, jak potoczyła się ta walka, lada chwila wynurzy się z jednej ze szczelin wymiarów.\\n\\nGdybyśmy wyczuli, gdzie wyjdzie następny raz, może zdołalibyśmy zadać mu śmiertelny cios, zanim w pełni wydostanie się ze szczeliny.",
+      "pl": "Sądząc po tym, jak potoczyła się ta walka, lada chwila wynurzy się z jednej ze szczelin wymiarów.\n\nGdybyśmy wyczuli, gdzie wyjdzie następny raz, może zdołalibyśmy zadać mu śmiertelny cios, zanim w pełni wydostanie się ze szczeliny.",
       "kr_sha256": "c94b3f1bf4bf515dd706c2a726a096e5e23c353205f3313726097815fd9f7863",
       "en_sha256": "dbb858ea7cf039934d729635ca69be7d3e324e36752a3966cc41e9b2d4dd2104",
       "origin": "ai"
     },
     "dataList[id=855001].failureDesc[#0]": {
-      "pl": "Wnet istota zaczęła wynurzać się ze szczeliny wymiarów.\\n\\n… Niestety, ze szczeliny naprzeciwko tej, którą wybrał [{0}].\\n\\n[{0}] błyskawicznie się odwrócił, dobywając broń... lecz istota była szybsza.\\n\\nNie trzeba mówić, że potężny atak wnet dosięgnął Grzesznika.",
+      "pl": "Wnet istota zaczęła wynurzać się ze szczeliny wymiarów.\n\n… Niestety, ze szczeliny naprzeciwko tej, którą wybrał [{0}].\n\n[{0}] błyskawicznie się odwrócił, dobywając broń... lecz istota była szybsza.\n\nNie trzeba mówić, że potężny atak wnet dosięgnął Grzesznika.",
       "kr_sha256": "6ff5d5c1d4dce7f62e49baa671fe673cc92d0135cf1cc5c148ebe1c993135577",
       "en_sha256": "e425c57062762085df16e68eefe97d7ac63a125d4cc597aa90157a9587b8aa99",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=855001].successDesc[#0]": {
-      "pl": "Wnet istota zaczęła wynurzać się ze szczeliny wymiarów wybranej przez [{0}].\\n\\n\"!\"\\n\\nChoć wyczuła obecność Grzesznika, zanim się wynurzyła,\\n\\nnie zdążyła zareagować, [{0}] już posłał w nią swą broń.\\n\\nIstota pośpiesznie zamknęła szczelinę wymiarów, uciekając w swoje bezpieczne schronienie. Szczelina zdaje się przez to niestabilna.\\n\\nSposobność.",
+      "pl": "Wnet istota zaczęła wynurzać się ze szczeliny wymiarów wybranej przez [{0}].\n\n\"!\"\n\nChoć wyczuła obecność Grzesznika, zanim się wynurzyła,\n\nnie zdążyła zareagować, [{0}] już posłał w nią swą broń.\n\nIstota pośpiesznie zamknęła szczelinę wymiarów, uciekając w swoje bezpieczne schronienie. Szczelina zdaje się przez to niestabilna.\n\nSposobność.",
       "kr_sha256": "688577dd13bc12d1137996d74765c1d2ea20b1e78cc45c9da600049aabe0109f",
       "en_sha256": "4a8cd216b71c1a23bbec6ff349ecb97e2b186ed95e3cab1918e2698c5067419b",
       "origin": "ai"
@@ -259,13 +259,13 @@
       "origin": "ai"
     },
     "dataList[id=855501].eventDesc": {
-      "pl": "Lampy próżniowe w centrum korpusu Parowej Maszyny Transportowej wciąż świecą.\\n\\nPowoli, albo szybko. Liczby na tych lampach schodzą coraz niżej...\\n\\nA połamany, skorodowany korpus zaczął odtwarzać się na nowo.\\n\\nCzy Parowa Maszyna Transportowa wróciła do czasów, gdy została wyprodukowana?\\n\\nPorzucając wszystko, co przeszła.\\n\\nIm starsza maszyna, tym więcej części będzie musiała odtworzyć.\\n\\nMoże da się zatrzymać Parową Maszynę Transportową... gdyby ktoś wsunął rękę w jej lampy próżniowe?",
+      "pl": "Lampy próżniowe w centrum korpusu Parowej Maszyny Transportowej wciąż świecą.\n\nPowoli, albo szybko. Liczby na tych lampach schodzą coraz niżej...\n\nA połamany, skorodowany korpus zaczął odtwarzać się na nowo.\n\nCzy Parowa Maszyna Transportowa wróciła do czasów, gdy została wyprodukowana?\n\nPorzucając wszystko, co przeszła.\n\nIm starsza maszyna, tym więcej części będzie musiała odtworzyć.\n\nMoże da się zatrzymać Parową Maszynę Transportową... gdyby ktoś wsunął rękę w jej lampy próżniowe?",
       "kr_sha256": "535774c34dae3f8b2d96b2882dac647d73721f983dc1bce3b6e487359e6f8162",
       "en_sha256": "6d3fe36deda4f25d79926910b4d1038bdfd2b244fe84e08330f011622ba2abb2",
       "origin": "ai"
     },
     "dataList[id=855501].failureDesc[#0]": {
-      "pl": "[{0}] kroczył pewnym krokiem ku Parowej Maszynie Transportowej.\\n\\nZdawało się, że Parowa Maszyna Transportowa jest pogrążona w skupieniu. Maszyna stała zupełnie nieruchomo, nieważ jak blisko podszedł Grzesznik.\\n\\n[{0}] bez zwłoki wyciągnął rękę ku lampom próżniowym.\\n\\n\"Stój, uważaj—!\"\\n\\nMoże Parowa Maszyna Transportowa nas przechytrzyła. Może zdążyła odtworzyć się w samą porę.\\n\\nJakiekolwiek było prawda, maszyna chwyciła nadgarstek [{0}]...\\n\\ni oblała go parzącą parą.\\n\\n...Zajmie chwilę, nim [{0}] dojdzie do siebie.",
+      "pl": "[{0}] kroczył pewnym krokiem ku Parowej Maszynie Transportowej.\n\nZdawało się, że Parowa Maszyna Transportowa jest pogrążona w skupieniu. Maszyna stała zupełnie nieruchomo, nieważ jak blisko podszedł Grzesznik.\n\n[{0}] bez zwłoki wyciągnął rękę ku lampom próżniowym.\n\n\"Stój, uważaj—!\"\n\nMoże Parowa Maszyna Transportowa nas przechytrzyła. Może zdążyła odtworzyć się w samą porę.\n\nJakiekolwiek było prawda, maszyna chwyciła nadgarstek [{0}]...\n\ni oblała go parzącą parą.\n\n...Zajmie chwilę, nim [{0}] dojdzie do siebie.",
       "kr_sha256": "70ef7978bc7b2a3ad71639751a3662cfcac919fc20bfecefcce5e9adadb48f6c",
       "en_sha256": "d44ef5e2a0edaa8b51bb1ad1f3840a1116619c140466cb4e07060ea482c61783",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=855501].successDesc[#0]": {
-      "pl": "[{0}] kroczył pewnym krokiem ku Parowej Maszynie Transportowej.\\n\\nZdawało się, że Parowa Maszyna Transportowa jest pogrążona w skupieniu. Maszyna stała zupełnie nieruchomo, nieważ jak blisko podszedł Grzesznik.\\n\\n[{0}] bez zwłoki wyciągnął rękę ku lampom próżniowym.\\n\\n\"Ooh!!\"\\n\\n\"Liczby...\"\\n\\n[{0}] rozwinął pomysłowość i wymienił jedną z elektrod podłączonych do lamp próżniowych.\\n\\nZdawało się, że to poskutkowało; liczby przestały spadać.\\n\\nParowa Maszyna Transportowa zaskrzypiała i ruszyła ponownie, jakby dopiero teraz pojęła, co się stało, lecz sprawca był już daleko.",
+      "pl": "[{0}] kroczył pewnym krokiem ku Parowej Maszynie Transportowej.\n\nZdawało się, że Parowa Maszyna Transportowa jest pogrążona w skupieniu. Maszyna stała zupełnie nieruchomo, nieważ jak blisko podszedł Grzesznik.\n\n[{0}] bez zwłoki wyciągnął rękę ku lampom próżniowym.\n\n\"Ooh!!\"\n\n\"Liczby...\"\n\n[{0}] rozwinął pomysłowość i wymienił jedną z elektrod podłączonych do lamp próżniowych.\n\nZdawało się, że to poskutkowało; liczby przestały spadać.\n\nParowa Maszyna Transportowa zaskrzypiała i ruszyła ponownie, jakby dopiero teraz pojęła, co się stało, lecz sprawca był już daleko.",
       "kr_sha256": "b62ffd6657ce98426537b0b879d804ba96f0925f5010d7ee1b2bc6fc8be48d82",
       "en_sha256": "f9cd5ed80ad6505c4eea8890ddbf88d17a247a845029a4137b692fa2d0e22089",
       "origin": "ai"
@@ -295,13 +295,13 @@
       "origin": "ai"
     },
     "dataList[id=85560101].failureDesc[#0]": {
-      "pl": "\"Mm, wciąż zbyt blade.\"\\n\\n\"Nie potrzebujemy wyblakłych kwiatów takich jak twój.\"\\n\\n\"Jakie rozczarowanie~\"\\n\\nPo tym zamilkły.\\n\\nNajwyraźniej bardzo im się nie spodobało.",
+      "pl": "\"Mm, wciąż zbyt blade.\"\n\n\"Nie potrzebujemy wyblakłych kwiatów takich jak twój.\"\n\n\"Jakie rozczarowanie~\"\n\nPo tym zamilkły.\n\nNajwyraźniej bardzo im się nie spodobało.",
       "kr_sha256": "f50182a94128c76725c2245debf78816d873fc4ff19a69b013a75013cb96b639",
       "en_sha256": "673cfad4c7033c4ff0b1e48b203da63c4b67e4f497d44dfe81e079c9fc4c2d96",
       "origin": "ai"
     },
     "dataList[id=85560101].successDesc[#0]": {
-      "pl": "\"Ah, jak ładnie.\"\\n\\n\"I tak żywe!\"\\n\\n\"Twój grzech miał tak piękny odcień {0}.\"\\n\\n\"Dzięki tobie ogród wzbogacił się o cenną ozdobę.\"\\n\\n\"Kolor {0}?! Posadzę cię zaraz obok siebie.\"\\n\\n\"No cóż... Zabawimy się dalej.\"\\n\\n\"Ten ogród stanie się przerażająco piękny, im więcej grzesznych kwiatów zakwitnie!\"",
+      "pl": "\"Ah, jak ładnie.\"\n\n\"I tak żywe!\"\n\n\"Twój grzech miał tak piękny odcień {0}.\"\n\n\"Dzięki tobie ogród wzbogacił się o cenną ozdobę.\"\n\n\"Kolor {0}?! Posadzę cię zaraz obok siebie.\"\n\n\"No cóż... Zabawimy się dalej.\"\n\n\"Ten ogród stanie się przerażająco piękny, im więcej grzesznych kwiatów zakwitnie!\"",
       "kr_sha256": "e6690034eb4f412d9787231c19d2c2d318c1ac1e44ff153f2feaca869363242e",
       "en_sha256": "1de20e451480c9427cbcf67543a819eb791191f676efcf1e948c52eaee36763c",
       "origin": "ai"

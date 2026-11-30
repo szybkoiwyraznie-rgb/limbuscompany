@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_dead_56_1].dlg": {
-      "pl": "Nie rob takiej miny, ma puce. Gdyby ktoś zobaczył, pomyślałby, że ktoś właśnie umarł.\\nTo przecież... tylko drobne zamieszanie w Cienistym, nieprawdaż?",
+      "pl": "Nie rob takiej miny, ma puce. Gdyby ktoś zobaczył, pomyślałby, że ktoś właśnie umarł.\nTo przecież... tylko drobne zamieszanie w Cienistym, nieprawdaż?",
       "kr_sha256": "296bc4bc727788dc84dbca2021dddf1a66a6d071ec04b698278cf3963a88de5d",
       "en_sha256": "5560567cdbcc377bbbb4b269f69f86eaf2f815c8baa9cded5fa43f2233e43ace",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_danger_56_1].dlg": {
-      "pl": "Pewnie zdążyliście na mnie spojrzeć, lecz nikt nigdy nie może na mnie spojrzeć — a mimo to co jakiś czas czujecie, żeście spojrzeli. Wiedziecie, jak ludzie nazywają ten przypadkowy i nieodwracalny zmysł?\\nNazywają mnie „Nie ma czasu”.",
+      "pl": "Pewnie zdążyliście na mnie spojrzeć, lecz nikt nigdy nie może na mnie spojrzeć — a mimo to co jakiś czas czujecie, żeście spojrzeli. Wiedziecie, jak ludzie nazywają ten przypadkowy i nieodwracalny zmysł?\nNazywają mnie „Nie ma czasu”.",
       "kr_sha256": "c15b58cf81249824344dd9939d612c3eab3d0b9f38fd1bc7bc4619bb34ad8776",
       "en_sha256": "10bc46b3bdbafef7084a6b25b4fa006ae9156af75faf07d9eb444794f28f34a2",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialgimmick_56_1].dlg": {
-      "pl": "Porzuć te bezużyteczne pytania, które zaczynają się od „dlaczego”.\\nJedynie rozczarujesz samego siebie, oczekując, że wszystko ma swoje miodne uzasadnienie.",
+      "pl": "Porzuć te bezużyteczne pytania, które zaczynają się od „dlaczego”.\nJedynie rozczarujesz samego siebie, oczekując, że wszystko ma swoje miodne uzasadnienie.",
       "kr_sha256": "97e9b23ae6a5b9108760cd54e46305615fb9a42cf8ba03e3c28414bc1d147ec3",
       "en_sha256": "7833341b04b05db1aff8546992fecd327f5b9f9ca2bdcdb776021b979bfd8f8e",
       "origin": "ai"

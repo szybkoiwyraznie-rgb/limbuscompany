@@ -7,19 +7,19 @@
       "origin": "ai"
     },
     "dataList[id=863001].eventDesc": {
-      "pl": "'Stop.'\\n\\n'Ja już nawet nie pamiętam. Nie potrafię nawet sobie przypomnieć, czy w ogóle istnieli.'\\n\\n'Lecz wy... wy wciąż pamiętacie swoich bliskich.'\\n\\n'Rozsadzę wam czaszki. Każdego z was, bez wyjątku.'\\n\\nNa szyi strzelca wisi stary wisiorek.\\n\\nByć może to on stanie się kluczem do rozwiązania tej bitwy.",
+      "pl": "'Stop.'\n\n'Ja już nawet nie pamiętam. Nie potrafię nawet sobie przypomnieć, czy w ogóle istnieli.'\n\n'Lecz wy... wy wciąż pamiętacie swoich bliskich.'\n\n'Rozsadzę wam czaszki. Każdego z was, bez wyjątku.'\n\nNa szyi strzelca wisi stary wisiorek.\n\nByć może to on stanie się kluczem do rozwiązania tej bitwy.",
       "kr_sha256": "34b15f66b8c057fa1c21a26cfa291cf2259e27635458654cab0fc66ea8c58031",
       "en_sha256": "8a4b30f77bc307402f856331315a1147be4e78204bfa4932f12eabdf7883f9d3",
       "origin": "ai"
     },
     "dataList[id=863001].failureDesc[#0]": {
-      "pl": "{0} mówi strzelcowi, by otworzył wisiorek wiszący na jego szyi.\\n\\nZamiast posłuchać, strzelec chwyta wisiorek i chowa go w pięści, uśmiechając się i celując w nas lufą karabinu.\\n\\n'…….'\\n\\nOdrzut trząsie wisiorkiem.\\n\\nLecz strzelec wciąż naciska spust. Nic się nie zmieniło.",
+      "pl": "{0} mówi strzelcowi, by otworzył wisiorek wiszący na jego szyi.\n\nZamiast posłuchać, strzelec chwyta wisiorek i chowa go w pięści, uśmiechając się i celując w nas lufą karabinu.\n\n'…….'\n\nOdrzut trząsie wisiorkiem.\n\nLecz strzelec wciąż naciska spust. Nic się nie zmieniło.",
       "kr_sha256": "3abaa931cc34abb7a477a90e7a98785b5f373afc4aa3f28c810d6ce6ca07da80",
       "en_sha256": "b9db4c1094928a7d01b1eb463e99bc0a6c6c1d8d5347bedc9af0488ac119aece",
       "origin": "ai"
     },
     "dataList[id=863001].successDesc[#0]": {
-      "pl": "{0} mówi strzelcowi, by otworzył wisiorek wiszący na jego szyi.\\n\\nStrzelec chwyta wisiorek i otwiera go, jakby pociągnęła go jakaś niewidzialna siła... po czym ryka, zaciskając mocno na broni.\\n\\n'Nie...! Nie chcę ich pamiętać! Ja... nie chcę pamiętać tych, których kochałem!'\\n\\n'Oh... proszę... przestań się uśmiechać. Mówiłem, przestań się uśmiechać!'\\n\\n'Odejdź mi od uszu! Zamilcz!'\\n\\nStrzelec naciska spust, jego głos nasycony udręką...\\n\\nLecz siła skryta w pociskach w międzyczasie mocno osłabła.",
+      "pl": "{0} mówi strzelcowi, by otworzył wisiorek wiszący na jego szyi.\n\nStrzelec chwyta wisiorek i otwiera go, jakby pociągnęła go jakaś niewidzialna siła... po czym ryka, zaciskając mocno na broni.\n\n'Nie...! Nie chcę ich pamiętać! Ja... nie chcę pamiętać tych, których kochałem!'\n\n'Oh... proszę... przestań się uśmiechać. Mówiłem, przestań się uśmiechać!'\n\n'Odejdź mi od uszu! Zamilcz!'\n\nStrzelec naciska spust, jego głos nasycony udręką...\n\nLecz siła skryta w pociskach w międzyczasie mocno osłabła.",
       "kr_sha256": "c080be2bb22b77fb8f9f44869eb6a41b2ae62bc32cfb9bba8a4cfa0d169783c3",
       "en_sha256": "f7b39eec303b28fb49217422ed849454dfdde887132643f83675d5ec6f1a982c",
       "origin": "ai"

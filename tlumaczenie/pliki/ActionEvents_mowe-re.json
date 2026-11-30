@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=971080].desc": {
-      "pl": "Pośrodku walki z niegasnącą hordą Bloodbagów...\\n\\n<Hm...?>\\n\\n... natrafiliśmy na złowieszczą rzecz leżącą na ziemi.\\n\\nChoć nieco przypominała broń Bloodbagów, dość było w niej różnic, by odróżnić ją od nich.\\n\\n„Wygląda na potężną broń, co?”\\n\\n„Wygląda na dość niebezpieczną broń.”\\n\\n„Prawdziwie, to rzecz najbardziej zagadkowa!”\\n\\nWidać, że Grzesznicy ciężko dochodzą do konsensusu.\\n\\n... Wygląda na to, że ode mnie zależy, czy podnosimy tę rzecz, czy nie.",
+      "pl": "Pośrodku walki z niegasnącą hordą Bloodbagów...\n\n<Hm...?>\n\n... natrafiliśmy na złowieszczą rzecz leżącą na ziemi.\n\nChoć nieco przypominała broń Bloodbagów, dość było w niej różnic, by odróżnić ją od nich.\n\n„Wygląda na potężną broń, co?”\n\n„Wygląda na dość niebezpieczną broń.”\n\n„Prawdziwie, to rzecz najbardziej zagadkowa!”\n\nWidać, że Grzesznicy ciężko dochodzą do konsensusu.\n\n... Wygląda na to, że ode mnie zależy, czy podnosimy tę rzecz, czy nie.",
       "kr_sha256": "217db5fc809a651b689765ccf4d99d6f672fbc846103ca68c9ae7aa642cd8c26",
       "en_sha256": "03b3692a616a4d624c7b8c9f5637defaca5cdb4d5f616a58853777f8f75a892a",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=971080].options[#0].result[#0]": {
-      "pl": "Pewnie przyda się w którąkolwiek formę się przemieni.\\n\\nPo krótkim odpoczynku Grzesznicy znowu ruszyli ku celowi.\\n\\n... Ale nikt z nas nie spostrzegł, jak Grzesznik, który dzierżył broń, jakby nie mógł oderwać oczu od plam krwi.",
+      "pl": "Pewnie przyda się w którąkolwiek formę się przemieni.\n\nPo krótkim odpoczynku Grzesznicy znowu ruszyli ku celowi.\n\n... Ale nikt z nas nie spostrzegł, jak Grzesznik, który dzierżył broń, jakby nie mógł oderwać oczu od plam krwi.",
       "kr_sha256": "9c84bc30a75e94759a3e2cc8c8ae37d0550b2946af0ec3da0e516b2dae0effb2",
       "en_sha256": "a644438b42d48bf60ec0d8beedb68fdc544d2651c0d52f2c30e01d52c3597ef3",
       "origin": "ai"
@@ -43,13 +43,13 @@
       "origin": "ai"
     },
     "dataList[id=971080].options[#1].result[#0]": {
-      "pl": "Nie chciałem nosić przy sobie tajemniczego artefaktu takiego jak ten.\\n\\nGrzesznicy ruszyli ku następnemu celowi, mimo ich lekkiego rozczarowania.",
+      "pl": "Nie chciałem nosić przy sobie tajemniczego artefaktu takiego jak ten.\n\nGrzesznicy ruszyli ku następnemu celowi, mimo ich lekkiego rozczarowania.",
       "kr_sha256": "4f4bc68d433a619bce47adaed7bc071f74bbdd2fe584b3781090e1cbe1fa4835",
       "en_sha256": "2f8f1105da8155200944d4c9bf6aa1318871f206fc1aac62dcb9156244d2a7d5",
       "origin": "ai"
     },
     "dataList[id=971081].desc": {
-      "pl": "Agenci W Corp., którzy przemienili się w Bloodbagi, okazały się przeciwnikami wyższej trudności niż pozostałe Bloodbagi na pokładzie pociągu.\\n\\nGdy ich pokonano, znaleźliśmy dziwacznie wyglądające wyposażenie po bitwie.\\n\\nWidziałem wcześniej tożsamość W Corp. z taką rękawicą.\\n\\n„To wyposażenie obłożyło się szlamem mięsnym; trudno będzie używać go w takim stanie.”\\n\\nWygląda na to, że trzeba będzie włożyć niemało trudu, by przywrócić go do porządku...",
+      "pl": "Agenci W Corp., którzy przemienili się w Bloodbagi, okazały się przeciwnikami wyższej trudności niż pozostałe Bloodbagi na pokładzie pociągu.\n\nGdy ich pokonano, znaleźliśmy dziwacznie wyglądające wyposażenie po bitwie.\n\nWidziałem wcześniej tożsamość W Corp. z taką rękawicą.\n\n„To wyposażenie obłożyło się szlamem mięsnym; trudno będzie używać go w takim stanie.”\n\nWygląda na to, że trzeba będzie włożyć niemało trudu, by przywrócić go do porządku...",
       "kr_sha256": "bf250065af3dc7f615991cc4dd0053b65c323aa28781bca0b97d2640e36741e6",
       "en_sha256": "28f97c6e151ddcd2d8be7697045855fa9094e862734c493c9b87b312deba0e42",
       "origin": "ai"
@@ -85,13 +85,13 @@
       "origin": "ai"
     },
     "dataList[id=971081].options[#1].result[#0]": {
-      "pl": "Nie mamy luksusu marnowania czasu na coś takiego.\\n\\nZostawiwszy rękawicę za sobą, ruszyliśmy naprzód.",
+      "pl": "Nie mamy luksusu marnowania czasu na coś takiego.\n\nZostawiwszy rękawicę za sobą, ruszyliśmy naprzód.",
       "kr_sha256": "33ae21fe0c2c09106a68e7d3e3ad078c23744302a06639c994fd2267da1b6391",
       "en_sha256": "47f903772644e874cc89831840c23c4ef99f6584d92f303444f1a7807adcf7f2",
       "origin": "ai"
     },
     "dataList[id=971082].desc": {
-      "pl": "Wygląda na to, że naprawa jest prawie skończona.\\n\\nLecz może narażanie Grzesznika na kontuzję nie jest warte wysiłku.",
+      "pl": "Wygląda na to, że naprawa jest prawie skończona.\n\nLecz może narażanie Grzesznika na kontuzję nie jest warte wysiłku.",
       "kr_sha256": "442605a30051d6f9a592e36a014953a5a239903921ea836cafbe97aa1a830531",
       "en_sha256": "dddf108efe14a9eef0c0f4fb7371a15f1f117084968451ec10be6b10bdb0e3f2",
       "origin": "ai"
@@ -127,13 +127,13 @@
       "origin": "ai"
     },
     "dataList[id=971082].options[#1].result[#0]": {
-      "pl": "Nie mamy luksusu marnowania czasu na coś takiego.\\n\\nZostawiwszy za sobą rękawicę obłożoną szlamem mięsnym, ruszyliśmy naprzód.",
+      "pl": "Nie mamy luksusu marnowania czasu na coś takiego.\n\nZostawiwszy za sobą rękawicę obłożoną szlamem mięsnym, ruszyliśmy naprzód.",
       "kr_sha256": "4a96acc16964879b1a0e2c88b86fd6fd6549eb5502dc7e3bbf1be7848e78687d",
       "en_sha256": "c3d6e3fdad686e3f4e18e468baa2b82d71bc96477866884d783a25aced422594",
       "origin": "ai"
     },
     "dataList[id=971083].desc": {
-      "pl": "Ta sekcja zdaje się być dość zatłoczona pasażerami.\\n\\nPośród nich spostrzegamy zaskakująco spokojnego i opanowanego pasażera.\\n\\n„Podejdźcie bliżej, czy nie...?”\\n\\nW jego wyciągniętych dłoniach była butelka pełna podejrzanie wyglądających pigułek.\\n\\nPasażer tłumaczy, że jego obecna poczytalność zawdzięczana jest posiadanej przez niego pigułce.\\n\\n„Może zechcielibyście wypróbować sami?”",
+      "pl": "Ta sekcja zdaje się być dość zatłoczona pasażerami.\n\nPośród nich spostrzegamy zaskakująco spokojnego i opanowanego pasażera.\n\n„Podejdźcie bliżej, czy nie...?”\n\nW jego wyciągniętych dłoniach była butelka pełna podejrzanie wyglądających pigułek.\n\nPasażer tłumaczy, że jego obecna poczytalność zawdzięczana jest posiadanej przez niego pigułce.\n\n„Może zechcielibyście wypróbować sami?”",
       "kr_sha256": "08168117d30f977776ae60ec01a9039e4fc033676dc3b4b7f600db6840cc9315",
       "en_sha256": "56f0f685a910d25b69631fdc227686414d1981c3fec71b33987aaa19ed886f7c",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=971083].options[#0].result[#0]": {
-      "pl": "Zapłaciłem cenę i rozdzieliłem pigułkę między Grzeszników.\\n\\n„Ooo... to całkiem niezłe.”\\n\\nEfekty były całkiem widoczne; pigułki zdają się uzdrowić wszystkich, i ciało, i ducha.\\n\\n„Prosimy, odwiedźcie nas ponownie...”\\n\\nPasażerowie pożegnali się z nami, więc po odwdzięczeniu się ruszyliśmy dalej.",
+      "pl": "Zapłaciłem cenę i rozdzieliłem pigułkę między Grzeszników.\n\n„Ooo... to całkiem niezłe.”\n\nEfekty były całkiem widoczne; pigułki zdają się uzdrowić wszystkich, i ciało, i ducha.\n\n„Prosimy, odwiedźcie nas ponownie...”\n\nPasażerowie pożegnali się z nami, więc po odwdzięczeniu się ruszyliśmy dalej.",
       "kr_sha256": "2de51154df589fe51d08b11e0d39caf820b393f51aed1ce152581a3c10ae5a81",
       "en_sha256": "a7284a57fd29c637b7793bbdf068ed88ea3a03c2ea9533f097ba809170380231",
       "origin": "ai"
@@ -175,13 +175,13 @@
       "origin": "ai"
     },
     "dataList[id=971083].options[#1].result[#0]": {
-      "pl": "Nie ma potrzeby płacić z własnej kieszeni za coś tak podejrzanego.\\n\\nRuszyliśmy dalej.",
+      "pl": "Nie ma potrzeby płacić z własnej kieszeni za coś tak podejrzanego.\n\nRuszyliśmy dalej.",
       "kr_sha256": "010a0d631f656c98aae950bd39b9f6fbeb51e7fbc1c34bf6d995aaa179fa0fa8",
       "en_sha256": "b3dce99b0ed95bf6428d03b9b3e83fd4fad85599913754f174a692ef791f17a3",
       "origin": "ai"
     },
     "dataList[id=971084].desc": {
-      "pl": "„Patrzcie! Samotny wojownik walczy z hordą Bloodbagów!”\\n\\nGrzesznicy przypatrywali się komuś w mundurze W Corp.\\n\\nWydawał się całkiem zdolny, lecz sama liczba Bloodbagów miała go zaraz przytłoczyć.\\n\\n<Musimy pomóc—>\\n\\nLecz przerwano mi przez inną hordę Bloodbagów, która wylała się do tego wagonu, otaczając nas.\\n\\n„Szlag... gotowi do walki!”\\n\\n„A-a ale co z tamtym wojownikiem?!”\\n\\n„Cóż—”",
+      "pl": "„Patrzcie! Samotny wojownik walczy z hordą Bloodbagów!”\n\nGrzesznicy przypatrywali się komuś w mundurze W Corp.\n\nWydawał się całkiem zdolny, lecz sama liczba Bloodbagów miała go zaraz przytłoczyć.\n\n<Musimy pomóc—>\n\nLecz przerwano mi przez inną hordę Bloodbagów, która wylała się do tego wagonu, otaczając nas.\n\n„Szlag... gotowi do walki!”\n\n„A-a ale co z tamtym wojownikiem?!”\n\n„Cóż—”",
       "kr_sha256": "5b7279ba0417dc42bdeb213b6bf8847b9cd06e819c1e041cbd07804a05edb455",
       "en_sha256": "4ea1b897e1f722607118a68702e017219184a5de146dbe3b9a5361a2a957e5fb",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=971084].options[#0].result[#0]": {
-      "pl": "„Chociażby to pomoże...!”\\n\\nRzuciliśmy sztylet w stronę agenta W Corp...\\n\\n... i trafił Bloodbaga prosto w tył głowy, tuż gdy miał zagłębić w niego zęby. Szybko wyciągnął sztylet i zaczął nim się bronić.\\n\\nGdy skończyliśmy porządki, podziękował nam i oddał sztylet.\\n\\n„Dziękuję za interwencję! Jeszcze sekunda i ja też przemieniłbym się w jednego z tych potwo—”\\n\\nPrzerażony agent uciął sobie słowa i odwrócił się od mrocznej myśli.\\n\\n„Wycofuję się. Weźcie to—nie wiele, ale mam nadzieję, że pomoże.”",
+      "pl": "„Chociażby to pomoże...!”\n\nRzuciliśmy sztylet w stronę agenta W Corp...\n\n... i trafił Bloodbaga prosto w tył głowy, tuż gdy miał zagłębić w niego zęby. Szybko wyciągnął sztylet i zaczął nim się bronić.\n\nGdy skończyliśmy porządki, podziękował nam i oddał sztylet.\n\n„Dziękuję za interwencję! Jeszcze sekunda i ja też przemieniłbym się w jednego z tych potwo—”\n\nPrzerażony agent uciął sobie słowa i odwrócił się od mrocznej myśli.\n\n„Wycofuję się. Weźcie to—nie wiele, ale mam nadzieję, że pomoże.”",
       "kr_sha256": "83be09ab3d998c5a4feaed14271ba05bb840d23aa1e5b1f77d5039dbeb084e09",
       "en_sha256": "fe308a25b04284bc89a31d5a3875c7410b0f4ff23fc3f21f45e83165f814d187",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=971084].options[#2].result[#0]": {
-      "pl": "Mając własną porcję Bloodbagów do załatwienia, postanowiliśmy najpierw ratować samych siebie.\\n\\nSzybko agent W Corp. został pochłonięty przez bezlitosną plagę Bloodbagów.\\n\\nSłyszeliśmy jego rozdzierające krzyki przez tę trąbę, błagające kogokolwiek o ratunek, lecz... było za późno, byśmy mogli cokolwiek zrobić.",
+      "pl": "Mając własną porcję Bloodbagów do załatwienia, postanowiliśmy najpierw ratować samych siebie.\n\nSzybko agent W Corp. został pochłonięty przez bezlitosną plagę Bloodbagów.\n\nSłyszeliśmy jego rozdzierające krzyki przez tę trąbę, błagające kogokolwiek o ratunek, lecz... było za późno, byśmy mogli cokolwiek zrobić.",
       "kr_sha256": "83af279475782ffe1009a566ed84fdc84f0717e004ef4b79d19d82ec291f189d",
       "en_sha256": "102329a088edfcb79eb725cd157e5982ca4923ec1097ca70a15919e91bdd37ad",
       "origin": "ai"

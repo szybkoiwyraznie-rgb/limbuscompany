@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=862901].desc": {
-      "pl": "Pusta sala bankietowa, owinięta w otoczkę szkarłatnego światła.\\n\\nSamotny król, skowany do tronu, podnosi ramię w niespiesznym geście.\\n\\nStopy toną w zimnej mgle mglistej melodii.\\n\\nTen samotny król uprzejmym gestem wskazuje na podest nieopodal was, jakby zapraszał.\\n\\nNa nim leżą maski, każda odmalowująca inny wachlarz emocji.\\n\\nJest maska radości. Maska smutku. Maska gniewu.\\n\\nJaką twarz przyoblec na tę audiencję u króla?",
+      "pl": "Pusta sala bankietowa, owinięta w otoczkę szkarłatnego światła.\n\nSamotny król, skowany do tronu, podnosi ramię w niespiesznym geście.\n\nStopy toną w zimnej mgle mglistej melodii.\n\nTen samotny król uprzejmym gestem wskazuje na podest nieopodal was, jakby zapraszał.\n\nNa nim leżą maski, każda odmalowująca inny wachlarz emocji.\n\nJest maska radości. Maska smutku. Maska gniewu.\n\nJaką twarz przyoblec na tę audiencję u króla?",
       "kr_sha256": "23f5f427e015a1af7405be781d970d39ecdc8dc8fdf26c0889b063db7f2d0c6e",
       "en_sha256": "15c53a92bbb0908c5d96af0cdab9a7f7cbb2218e04910a923a10a91534d399d2",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=862901].options[#0].result[#0]": {
-      "pl": "Przykładasz maskę radości do twarzy.\\n\\nPewność siebie, że zdołasz dokonać wszystkiego, owija cię od stóp do głów.\\n\\nGrzesznicy wkraczają dumnie do sali bankietowej krokiem przesyconym pewnością siebie.\\n\\nDo tronu, który nigdy nie mógł być schronieniem.\\n\\nNiech ta walka przyniesie ulotną chwilę radości samotnemu królowi, który panować będzie wiecznie, panować bez towarzystwa.\\n\\nTak Grzesznicy, w wyrazach nieskończonej radości, otwierają wstęp do tego wspaniałego bankietu.",
+      "pl": "Przykładasz maskę radości do twarzy.\n\nPewność siebie, że zdołasz dokonać wszystkiego, owija cię od stóp do głów.\n\nGrzesznicy wkraczają dumnie do sali bankietowej krokiem przesyconym pewnością siebie.\n\nDo tronu, który nigdy nie mógł być schronieniem.\n\nNiech ta walka przyniesie ulotną chwilę radości samotnemu królowi, który panować będzie wiecznie, panować bez towarzystwa.\n\nTak Grzesznicy, w wyrazach nieskończonej radości, otwierają wstęp do tego wspaniałego bankietu.",
       "kr_sha256": "c90797792b792f0ba79e4575eda5317a1402b4cc1425ccb9c13c8f9931266d1e",
       "en_sha256": "ba5de6ae374c19fdbc2a87ed223f5512a836d5d84443dfd098483a5297a3577c",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=862901].options[#1].result[#0]": {
-      "pl": "Przykładasz maskę smutku do twarzy.\\n\\nPresja, opasująca wszystko dokoła, stopniowo cichnie.\\n\\nGrzesznicy cicho wkraczają do sali bankietowej spokojnym krokiem.\\n\\nDo tronu, który nigdy nie mógł być schronieniem.\\n\\nNiech ta walka przyniesie ulotną chwilę pociechy samotnemu królowi, który panować będzie wiecznie, panować bez towarzystwa.\\n\\nTak Grzesznicy, w wyrazach uroczystego smutku, otwierają wstęp do tego wspaniałego bankietu.",
+      "pl": "Przykładasz maskę smutku do twarzy.\n\nPresja, opasująca wszystko dokoła, stopniowo cichnie.\n\nGrzesznicy cicho wkraczają do sali bankietowej spokojnym krokiem.\n\nDo tronu, który nigdy nie mógł być schronieniem.\n\nNiech ta walka przyniesie ulotną chwilę pociechy samotnemu królowi, który panować będzie wiecznie, panować bez towarzystwa.\n\nTak Grzesznicy, w wyrazach uroczystego smutku, otwierają wstęp do tego wspaniałego bankietu.",
       "kr_sha256": "9c72b87fc53b9b9102613db9e034f71fe8064a81c758af7b3237b9398e2f739c",
       "en_sha256": "a5b612ccaf4c29d1b370fdffdd5a7f0f9ba2c35006ee997936e56f5df1aa13ac",
       "origin": "ai"
@@ -55,13 +55,13 @@
       "origin": "ai"
     },
     "dataList[id=862901].options[#2].result[#0]": {
-      "pl": "Przykładasz maskę gniewu do twarzy.\\n\\nCiało lżejsze niż zwykle, a pięści zaciskają się z większą niż zwykle mocą.\\n\\nGrzesznicy sprintem rwą się ku tronowi.\\n\\nDo tronu, który nigdy nie mógł być schronieniem.\\n\\nNiech ta walka rozpali płomienie radości boju dla samotnego króla, który panować będzie wiecznie, panować bez towarzystwa.\\n\\nTak Grzesznicy, w wyrazach bitwy, otwierają wstęp do tego wspaniałego bankietu.",
+      "pl": "Przykładasz maskę gniewu do twarzy.\n\nCiało lżejsze niż zwykle, a pięści zaciskają się z większą niż zwykle mocą.\n\nGrzesznicy sprintem rwą się ku tronowi.\n\nDo tronu, który nigdy nie mógł być schronieniem.\n\nNiech ta walka rozpali płomienie radości boju dla samotnego króla, który panować będzie wiecznie, panować bez towarzystwa.\n\nTak Grzesznicy, w wyrazach bitwy, otwierają wstęp do tego wspaniałego bankietu.",
       "kr_sha256": "1662cfdd642f4ed74bfb2a9dd4f146e3a93cecdcb078aab73280e8cd30f51655",
       "en_sha256": "753e0c3e42b28f0898817f4ab7a9b779400db52a96646a94e4046471513ef342",
       "origin": "ai"
     },
     "dataList[id=862902].desc": {
-      "pl": "Gdy nastroje bankietu dojrzewają.\\n\\nKról Skuty Więzami daje znak, by walka na chwilę uległa pauzie.\\n\\nTa ilość luzu wystarczy, by zdjąć maski rozbite albo uszkodzone i wrócić w nowych.\\n\\nJaką nową twarz przyobleczemy na audiencję u króla?",
+      "pl": "Gdy nastroje bankietu dojrzewają.\n\nKról Skuty Więzami daje znak, by walka na chwilę uległa pauzie.\n\nTa ilość luzu wystarczy, by zdjąć maski rozbite albo uszkodzone i wrócić w nowych.\n\nJaką nową twarz przyobleczemy na audiencję u króla?",
       "kr_sha256": "304701389f8e35444d67ff043ed7dcaafc5175cf4151faa1fe68a00a5cecdab8",
       "en_sha256": "7cc626cae29536ae29886a59e60e114ff31de20bee66a1836734f820c40552d7",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=862902].options[#0].result[#0]": {
-      "pl": "Nosisz maskę radości na twarzy.\\n\\nTwoje myśli stają się orzeźwiającym klarowne.",
+      "pl": "Nosisz maskę radości na twarzy.\n\nTwoje myśli stają się orzeźwiającym klarowne.",
       "kr_sha256": "e122a9ec435f2be986caedf87972f31a44220d8dc668e9741b805fa1fbca6587",
       "en_sha256": "15e72e17990405e4851caef8b8713c7acee86812d3e9a0f0bc6f3b072ac0da65",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=862902].options[#1].result[#0]": {
-      "pl": "Nosisz maskę smutku na twarzy.\\n\\nSerca Grzeszników wchłaniają jej siłę i determinację jak gąbki.",
+      "pl": "Nosisz maskę smutku na twarzy.\n\nSerca Grzeszników wchłaniają jej siłę i determinację jak gąbki.",
       "kr_sha256": "3101bd43acb859aae6acf2cd23101c15fd90e2712e6f8e2025fa66b5be1767a1",
       "en_sha256": "bdc0d7f168bda8c143952959af5c62c05530ef0ff95fedb7b310343dc9218bf9",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=862902].options[#2].result[#0]": {
-      "pl": "Nosisz maskę gniewu na twarzy.\\n\\nPasja przymusza dłonie Grzeszników, by gwałtownie zacisnęły swe bronie.",
+      "pl": "Nosisz maskę gniewu na twarzy.\n\nPasja przymusza dłonie Grzeszników, by gwałtownie zacisnęły swe bronie.",
       "kr_sha256": "543101536b9bde91ac3f2af85957da9d1a0a79fff0228217d29ce25dc8609ef8",
       "en_sha256": "d6b94173f20d1894aedeb6dc49dcfaacc8023672a372a894d7e00be56cb0e853",
       "origin": "ai"

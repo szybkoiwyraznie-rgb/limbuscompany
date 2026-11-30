@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[key=NAR_SISYP_HOKMA].texts[#0].text": {
-      "pl": "Powinno ci być wolno być tym, kim jesteś.\\nNiezwiązanym przez nikogo ani nic.",
+      "pl": "Powinno ci być wolno być tym, kim jesteś.\nNiezwiązanym przez nikogo ani nic.",
       "kr_sha256": "17a6ceee3fd4feb06b141fbda27b6254edc4ce2f90836be847d1c1d7322f4577",
       "en_sha256": "f6ac3cb428fdbc51f5218c1411049bd6b069077c1b48a06226e7d647f746302a",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[key=NAR_SISYP_HOKMA].texts[#2].text": {
-      "pl": "Jako istoty urodzone jako ludzie, nie zdołamy nie ulegać wpływowi snu ludzkości, który rzeka współdzieli.\\nNie będę temu zaprzeczać. To tylko część bycia człowiekiem.",
+      "pl": "Jako istoty urodzone jako ludzie, nie zdołamy nie ulegać wpływowi snu ludzkości, który rzeka współdzieli.\nNie będę temu zaprzeczać. To tylko część bycia człowiekiem.",
       "kr_sha256": "8792fc29a87799deb2432ae4c74e3c13d328327e9c8a8d2ea22522be979c334a",
       "en_sha256": "8f1fa366b27bec4ebcea027db354fdf71e647e2f2e7754c6e3c45945e997d666",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[key=NAR_SISYP_HOKMA].texts[#9].text": {
-      "pl": "„Ty” musi mieć wolno pozostać w pełni sobą.\\nNie skrępowane przez nic.",
+      "pl": "„Ty” musi mieć wolno pozostać w pełni sobą.\nNie skrępowane przez nic.",
       "kr_sha256": "0fe28d488aaadee1e2e985c3bffd613464dd8a33e4c6841247cf9b5fc507ef1f",
       "en_sha256": "536bc06539f21b7bdd632f09399d1b374b3f0f809e24e5bdcc7da3c35b1162ed",
       "origin": "ai"

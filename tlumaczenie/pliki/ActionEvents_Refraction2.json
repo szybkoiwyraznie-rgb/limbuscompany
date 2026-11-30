@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=855601].desc": {
-      "pl": "„Czego pragniesz?”\\n\\nZnak pyta Grzeszników.\\n\\n„Róża rozkwitnie tylko, gdy jasno czegoś zapragniesz.”\\n\\n„Im cięższe grzechy, tym głębsza barwa płatków.\\n\\n„Widzisz? Pragnij, pragnij tego. Wiedząc, że to grzech. Dopiero wtedy rozkwitniesz tak barwiste róże.”\\n\\n„Musisz rozkwitnąć róże. Chcesz przecież ujść z tego ogrodu, nieprawdaż?”\\n\\n„My... pozwól, że ci pomogę.”\\n\\n„Jedyne, czego pragniemy, to by nasz ogród rozkwitł pełen kwiatów.”\\n\\n„No cóż, co zrobisz?”",
+      "pl": "„Czego pragniesz?”\n\nZnak pyta Grzeszników.\n\n„Róża rozkwitnie tylko, gdy jasno czegoś zapragniesz.”\n\n„Im cięższe grzechy, tym głębsza barwa płatków.\n\n„Widzisz? Pragnij, pragnij tego. Wiedząc, że to grzech. Dopiero wtedy rozkwitniesz tak barwiste róże.”\n\n„Musisz rozkwitnąć róże. Chcesz przecież ujść z tego ogrodu, nieprawdaż?”\n\n„My... pozwól, że ci pomogę.”\n\n„Jedyne, czego pragniemy, to by nasz ogród rozkwitł pełen kwiatów.”\n\n„No cóż, co zrobisz?”",
       "kr_sha256": "67532d09aa2b43ea09609ff526c9ccb11f011729528c301c44bed0dbe77b051f",
       "en_sha256": "03b3c26c81d0eeafcef084096bea4ac87d22f18afbff251c4f3935d131b512cb",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=855601].options[#0].result[#0]": {
-      "pl": "„Głupota.”\\n\\n„Każdy ma pragnienia. Negować je to negować siebie.”\\n\\n„Widzę, jak… żywe są twe nasiona. Nie dać im rozkwitnąć nie jest uczciwe.”\\n\\n„Cóż... Szkoda.”\\n\\n„Jeśli nie masz pragnień, to zostaniesz tu na wieki.”\\n\\n„Aż pojmiesz, że bez akceptacji nie ruszysz dalej.”\\n\\n„Bądź z nami. Ze mną.”",
+      "pl": "„Głupota.”\n\n„Każdy ma pragnienia. Negować je to negować siebie.”\n\n„Widzę, jak… żywe są twe nasiona. Nie dać im rozkwitnąć nie jest uczciwe.”\n\n„Cóż... Szkoda.”\n\n„Jeśli nie masz pragnień, to zostaniesz tu na wieki.”\n\n„Aż pojmiesz, że bez akceptacji nie ruszysz dalej.”\n\n„Bądź z nami. Ze mną.”",
       "kr_sha256": "ff5c20c9902f1f40c2c0d73b15ba0ef5c1a9012b522f8b548590a4c21a438d42",
       "en_sha256": "ff7b885604d476ffecf81b56fbb01eb19a24ddbc2761babeab4bb65b554bfbfe",
       "origin": "ai"

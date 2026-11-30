@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=901054].desc": {
-      "pl": "Brzęk-klik. Brzęk-klik.\\n\\nRozbrzmiewa dźwięk lepkiego, natłuszczonego mechanizmu zegarowego.\\n\\nTo dźwięk zębatek zazębiających się zębatka po zębatce. To dźwięk płynących strug wody łączących się w jedną.\\n\\nZmęczona, przygnębiona kaczka stoi przed tobą.\\n\\nMechanizm brzęczy dzielnie, lecz królik wygląda na wyczerpanego.\\n\\n... Nie, być może to kaczka.\\n\\nKrólik pyta.\\n\\n„Czym jestem w twoich oczach?”",
+      "pl": "Brzęk-klik. Brzęk-klik.\n\nRozbrzmiewa dźwięk lepkiego, natłuszczonego mechanizmu zegarowego.\n\nTo dźwięk zębatek zazębiających się zębatka po zębatce. To dźwięk płynących strug wody łączących się w jedną.\n\nZmęczona, przygnębiona kaczka stoi przed tobą.\n\nMechanizm brzęczy dzielnie, lecz królik wygląda na wyczerpanego.\n\n... Nie, być może to kaczka.\n\nKrólik pyta.\n\n„Czym jestem w twoich oczach?”",
       "kr_sha256": "ab5a31ff80db3014734440cee679673c09514313c0844f9deb7fdf9c5a2f58d7",
       "en_sha256": "4232ff0f0e2f10d4a8e3277052a8ff68d4841e3bcb1c66258da6ddeecc9c9e86",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=901058].desc": {
-      "pl": "„A ty co sądzisz?”\\n\\nOdłamek, zawieszony w powietrzu, zagaduje.\\n\\n„Te rzeczy, które krążą po torach.”\\n\\n„Skrępowane są niewidzialną siłą, prawda?”\\n\\nOdłamek otoczony jest dwoma rodzajami torów. Jedne obracają się dziko, inne łagodnie.\\n\\n„Ale nie skuwam ich tu dlatego, że chcę.”\\n\\n„To one przywarły do mnie, widzisz.”\\n\\n„A ty co sądzisz?”",
+      "pl": "„A ty co sądzisz?”\n\nOdłamek, zawieszony w powietrzu, zagaduje.\n\n„Te rzeczy, które krążą po torach.”\n\n„Skrępowane są niewidzialną siłą, prawda?”\n\nOdłamek otoczony jest dwoma rodzajami torów. Jedne obracają się dziko, inne łagodnie.\n\n„Ale nie skuwam ich tu dlatego, że chcę.”\n\n„To one przywarły do mnie, widzisz.”\n\n„A ty co sądzisz?”",
       "kr_sha256": "393127ef602129a198d8bb22b5bb995d4befc2237fa21a7215a92d1e567e79e3",
       "en_sha256": "63a12833cea397508130937a931aa49c205a6f2a58cc948ddd276e7ed193a529",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=901061].desc": {
-      "pl": "To miejsce wygląda jak gigantyczne złomowisko.\\n\\nWszelkiego rodzaju śmieci trafiają tu, by zostać spalone.\\n\\nRóżnica jest taka, że to złomowisko gromadzi wyłącznie kości.\\n\\nKości ludzi, kości zwierząt i kości czegoś, co nie jest ani człowiekiem, ani zwierzęciem\\n\\nWszelkie kości trafiają tu.\\n\\nZ kup słychać słaby głos, lecz jest on zbyt mdły, by go rozróżnić",
+      "pl": "To miejsce wygląda jak gigantyczne złomowisko.\n\nWszelkiego rodzaju śmieci trafiają tu, by zostać spalone.\n\nRóżnica jest taka, że to złomowisko gromadzi wyłącznie kości.\n\nKości ludzi, kości zwierząt i kości czegoś, co nie jest ani człowiekiem, ani zwierzęciem\n\nWszelkie kości trafiają tu.\n\nZ kup słychać słaby głos, lecz jest on zbyt mdły, by go rozróżnić",
       "kr_sha256": "7a0572090478a81d3c69d667b3e1e4786dc7d9e25195d23c9f22cba843c6aa41",
       "en_sha256": "ed7bbd0f5a173b1650cd5eb39a8a8ca6eb33a0fdc026a1686a3ea7ab3fb7c442",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=901066].desc": {
-      "pl": "Szuuu-chk.\\n\\nSzuuu-chk.\\n\\nLeży szkielet, wydający złowieszcze, natrudzone dźwięki.\\n\\nW jego kręgosłupie widnieje cień kogoś.\\n\\nCzy ten cień oddycha, warto się zastanowić.",
+      "pl": "Szuuu-chk.\n\nSzuuu-chk.\n\nLeży szkielet, wydający złowieszcze, natrudzone dźwięki.\n\nW jego kręgosłupie widnieje cień kogoś.\n\nCzy ten cień oddycha, warto się zastanowić.",
       "kr_sha256": "0bf2b44740b8d9c3e227e9757e49e8d3abb3c88bc26b54c25b84e878f95bdc5b",
       "en_sha256": "366634e728f1c1f6879c07a13d9c3d7dad478ed7b2324bc41bc8009d3ee9240f",
       "origin": "ai"
@@ -103,13 +103,13 @@
       "origin": "ai"
     },
     "dataList[id=901066].options[#1].result[#0]": {
-      "pl": "Cień w czaszce był tylko uczuciem, które nie chciało odejść.\\n\\nUraza. Pokuta. Wszystko to na nic. Więc cichnie i znika.\\n\\nPozostaje tylko pusta czaszka.",
+      "pl": "Cień w czaszce był tylko uczuciem, które nie chciało odejść.\n\nUraza. Pokuta. Wszystko to na nic. Więc cichnie i znika.\n\nPozostaje tylko pusta czaszka.",
       "kr_sha256": "54efc9e1a1834d8cd992d463154837b42014a5db0d0b8bca55126e455f7a1f45",
       "en_sha256": "61586ee54a6c64cb1cd07e13e3b7848579a6d8bb362b9d649fdbb9812b830830",
       "origin": "ai"
     },
     "dataList[id=901068].desc": {
-      "pl": "Jest istota przywiązana do przepięknie zdobionego krzesła.\\n\\nWygląda, jakby strzelała w tę stronę surowym spojrzeniem.\\n\\nPróbuje coś powiedzieć... lecz jej usta są skrępowane.\\n\\nKról na tronie wije się i szarpie, próbując się zbliżyć... lecz skuwające go rzeczy wciągają go z powrotem.\\n\\nPiękne lecz okrutne karmazynowe pasy tkaniny. Ciągną bezlitośnie. To...",
+      "pl": "Jest istota przywiązana do przepięknie zdobionego krzesła.\n\nWygląda, jakby strzelała w tę stronę surowym spojrzeniem.\n\nPróbuje coś powiedzieć... lecz jej usta są skrępowane.\n\nKról na tronie wije się i szarpie, próbując się zbliżyć... lecz skuwające go rzeczy wciągają go z powrotem.\n\nPiękne lecz okrutne karmazynowe pasy tkaniny. Ciągną bezlitośnie. To...",
       "kr_sha256": "54f18ae322191fccc407641135614aee2fbb7e670d9329d118467f2fb9bfb90b",
       "en_sha256": "8bc49e593d97d406d0ad9f6867ce31df171147a1e4666b85d83cde576241856d",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=901069].desc": {
-      "pl": "Słychać szorowanie ciężkich kamieni o siebie.\\n\\nCo wyglądało jak dłonie, zbudowane jest z czarnych kamieni.\\n\\nNa czubkach palców przymocowanych do dłoni są mniejsze dłonie i mniejsze palce.\\n\\nWyciąga ku nam dłoń dłoni.",
+      "pl": "Słychać szorowanie ciężkich kamieni o siebie.\n\nCo wyglądało jak dłonie, zbudowane jest z czarnych kamieni.\n\nNa czubkach palców przymocowanych do dłoni są mniejsze dłonie i mniejsze palce.\n\nWyciąga ku nam dłoń dłoni.",
       "kr_sha256": "a5b37c6a88e89792c28c38f169693fb4fad9da422b24ba31ea1cd376f8ac6a30",
       "en_sha256": "87072f27017ce901fb311b23fa886fb081fc69b49e82c196e1ded32384eba68c",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=901073].desc": {
-      "pl": "Głos przemawia.\\n\\n„Tak. Głębiny morza to ciemne miejsce.”\\n\\n„Lecz na końcu tej ciemnej ścieżki jest światło.”\\n\\n„Bo są tam rzeczy, które świecą w ciemności.”\\n\\n„Idźmy tam.”\\n\\n„I będziemy świecić jaśniej niż cokolwiek w tym ciemnym miejscu.”\\n\\n„Wszyscy zostaliśmy porzuceni, tak. Ale wszyscy mieliśmy marzenia. Pamiętasz?”\\n\\n„No cóż, spełnijmy nasze marzenia. Zatonijmy razem w głębiny.”\\n\\nPrzybite do pleców istoty matowe świetlówki migoczą.",
+      "pl": "Głos przemawia.\n\n„Tak. Głębiny morza to ciemne miejsce.”\n\n„Lecz na końcu tej ciemnej ścieżki jest światło.”\n\n„Bo są tam rzeczy, które świecą w ciemności.”\n\n„Idźmy tam.”\n\n„I będziemy świecić jaśniej niż cokolwiek w tym ciemnym miejscu.”\n\n„Wszyscy zostaliśmy porzuceni, tak. Ale wszyscy mieliśmy marzenia. Pamiętasz?”\n\n„No cóż, spełnijmy nasze marzenia. Zatonijmy razem w głębiny.”\n\nPrzybite do pleców istoty matowe świetlówki migoczą.",
       "kr_sha256": "50bd3e8e32c7f3a1e3b686444e5da397432fa2d930e16ca32350f9d4170a4dee",
       "en_sha256": "f8afa42ce1a805f80bd2b3af7f031e10cd6e706800b989955be397c391c69a0d",
       "origin": "ai"
@@ -205,13 +205,13 @@
       "origin": "ai"
     },
     "dataList[id=901073].options[#2].result[#0]": {
-      "pl": "„Nie. Jeszcze nie dotarliśmy do celu.”\\n„Wciąż mogą migotać dalej.”\\n„Musi świecić i świecić aż do ostatniego drgnienia.”\\n„Oddaj to.”",
+      "pl": "„Nie. Jeszcze nie dotarliśmy do celu.”\n„Wciąż mogą migotać dalej.”\n„Musi świecić i świecić aż do ostatniego drgnienia.”\n„Oddaj to.”",
       "kr_sha256": "ee7ff191764df6a98dc7819b37c75fe266ed11cbbf1f0dda0c7c5c3ac85371a3",
       "en_sha256": "306cddeca50501defa5692bb2c643be51ed0161dfae907cc7ac8413c1fa63e2e",
       "origin": "ai"
     },
     "dataList[id=901074].desc": {
-      "pl": "To korytarz wielkiego, drewnianego dworku. Jego deski są starożytne.\\n\\nZ daleka dobiega skrzypienie desek. Ktoś idzie w tę stronę.\\n\\n„Mój pan miał bardzo nieszczęśliwe życie.”\\n\\n„Jestem lokajem tego domu.”\\n\\n„Działy się tu smutne, smutne rzeczy. Wiele smutnych rzeczy.”\\n\\n„Nadal noszę przy sobie portret mojego pana, bo nikt już go nie pamięta.”\\n\\n„No i jak? Dobrze widać?”",
+      "pl": "To korytarz wielkiego, drewnianego dworku. Jego deski są starożytne.\n\nZ daleka dobiega skrzypienie desek. Ktoś idzie w tę stronę.\n\n„Mój pan miał bardzo nieszczęśliwe życie.”\n\n„Jestem lokajem tego domu.”\n\n„Działy się tu smutne, smutne rzeczy. Wiele smutnych rzeczy.”\n\n„Nadal noszę przy sobie portret mojego pana, bo nikt już go nie pamięta.”\n\n„No i jak? Dobrze widać?”",
       "kr_sha256": "e50f8a92f7a64a361bfd3db1bdb326f3ca2b0d554e77e12930edbff993e6c07d",
       "en_sha256": "a22b0d081a0733d5490d7c7b1c6d65d53dbdfa3694f3eadbc8481c61ec452baa",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=901084].desc": {
-      "pl": "Tam stoi ogromny, skrzydlaty posąg z marmuru.\\n\\nJego ramiona i głowa jednak nie są z kamienia.\\n\\nZamiast tego migota tam przezroczyste, twarde światło.\\n\\nMigocząca, mirażowa głowa dmie w trąbę. Jedno z ramion trzyma klingę.\\n\\nKu czemu powstał ten posąg?",
+      "pl": "Tam stoi ogromny, skrzydlaty posąg z marmuru.\n\nJego ramiona i głowa jednak nie są z kamienia.\n\nZamiast tego migota tam przezroczyste, twarde światło.\n\nMigocząca, mirażowa głowa dmie w trąbę. Jedno z ramion trzyma klingę.\n\nKu czemu powstał ten posąg?",
       "kr_sha256": "c3a655c58bee959ad1eb1a328fdc5e9cd314dfee81970977a066d551fbf25547",
       "en_sha256": "ea731b03cd50ba3a82f1fa4be76866bd7e5c07971d4f3ebc1f07034fcc6db7b5",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=901085].desc": {
-      "pl": "Ktoś ciężko i gniewnie dyszy.\\n\\nWielka, górująca figura drży i trzęsie się. Jego oddech jest natrudzony.\\n\\nTrudno powiedzieć, czy z gniewu, czy ze smutku.\\n\\n„Ty! Kto tam?!”\\n\\nFigura odzywa się do ciebie.\\n\\n„Popatrz na to. Co do diabła tu jest napisane?”\\n\\nFigura, wciskając ci kawałek papieru, wygląda na ślepą. \\n\\nPapier mówi, że sekret dotyczący... czegoś... musi być strzeżony.\\n\\nTo zapis dotyczący pewnego pacjenta.\\n\\n„Powiedz. Co jest napisane na papierze?”",
+      "pl": "Ktoś ciężko i gniewnie dyszy.\n\nWielka, górująca figura drży i trzęsie się. Jego oddech jest natrudzony.\n\nTrudno powiedzieć, czy z gniewu, czy ze smutku.\n\n„Ty! Kto tam?!”\n\nFigura odzywa się do ciebie.\n\n„Popatrz na to. Co do diabła tu jest napisane?”\n\nFigura, wciskając ci kawałek papieru, wygląda na ślepą. \n\nPapier mówi, że sekret dotyczący... czegoś... musi być strzeżony.\n\nTo zapis dotyczący pewnego pacjenta.\n\n„Powiedz. Co jest napisane na papierze?”",
       "kr_sha256": "7dbfa029cbc35d6e53d8dad97d48e398eeff2cda4349c28230ef7869e41a9393",
       "en_sha256": "cf0f7bcf72628188fab7447e84f24b41a1583b11f01b722a0658fa2698762dbb",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=901091].desc": {
-      "pl": "Dzwon bije.\\n\\nKilka razy skrzypi...\\n\\nI bije znów.\\n\\nDzwon bije, by oznajmić czas. Odchyla się aż do końca, jakby zaraz miał się przewrócić... po czym odzyskuje równowagę.\\n\\nZa każdym razem, gdy odzyskuje równowagę, rozbrzmiewa dźwięk zepsutego dzwonu.\\n\\nDzwon niestabilnie odchyla się znowu.",
+      "pl": "Dzwon bije.\n\nKilka razy skrzypi...\n\nI bije znów.\n\nDzwon bije, by oznajmić czas. Odchyla się aż do końca, jakby zaraz miał się przewrócić... po czym odzyskuje równowagę.\n\nZa każdym razem, gdy odzyskuje równowagę, rozbrzmiewa dźwięk zepsutego dzwonu.\n\nDzwon niestabilnie odchyla się znowu.",
       "kr_sha256": "3a2b8ab08d11164c18aa4593f487ca1adb4b7f38bc00a459cc220a8f45cb54ef",
       "en_sha256": "cddf8ca24ec501f3e88256ca19165c298dd46d70039fcd9d6a707b8ff4f7101c",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=90109505].options[#0].result[#0]": {
-      "pl": "W chacie znajdujesz wrzący garnek.\\n\\nWielu musiało zginąć w zimnie, nie trafiwszy na tę chatę.",
+      "pl": "W chacie znajdujesz wrzący garnek.\n\nWielu musiało zginąć w zimnie, nie trafiwszy na tę chatę.",
       "kr_sha256": "092d0a9dfd839cc2b8589812c396c00c7741eb1da60a44db86921867cdd8c0bb",
       "en_sha256": "93a59c0d477ae9baeda6109f06d5c657fc390379f2a0bf9f7840142b5c83e8fd",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=90109505].options[#1].result[#0]": {
-      "pl": "Chata została całkowicie pogrzebana przez lawinę.\\n\\nChata, która była jedyną rozpoznawalną budowlą w tej wiosce, całkowicie znika z pola widzenia.",
+      "pl": "Chata została całkowicie pogrzebana przez lawinę.\n\nChata, która była jedyną rozpoznawalną budowlą w tej wiosce, całkowicie znika z pola widzenia.",
       "kr_sha256": "956d9f0d29859e31e7c4ee48eab5729e9d715e4fdaac1bd04a835e1f47d5c978",
       "en_sha256": "6ac682f01a34911a0f5c0d070abfec771edef25584b6b607b725180f8c9b9499",
       "origin": "ai"
@@ -391,7 +391,7 @@
       "origin": "ai"
     },
     "dataList[id=90109506].options[#0].result[#0]": {
-      "pl": "Leży tam kompas, który wciąż się kręci, niezdolny znaleźć kierunku.\\n\\nKrzyki cichną, gdy tylko podnosisz kompas.",
+      "pl": "Leży tam kompas, który wciąż się kręci, niezdolny znaleźć kierunku.\n\nKrzyki cichną, gdy tylko podnosisz kompas.",
       "kr_sha256": "2e58c02ee7140b22ca3ea393277531a26dca62da4049226220e76a0eb3f7a5d9",
       "en_sha256": "4da84ff12c8d3c14bf95cd0e219c7aa957545530158cd9dc40418066026ea085",
       "origin": "ai"
@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=90109506].options[#1].result[#0]": {
-      "pl": "Krzyki zagubionych dalej niesie echo.\\n\\nMożna by sądzić, że znają drogę... ale w tym bezkresnym polu śniegu kierunku nie ustalisz.",
+      "pl": "Krzyki zagubionych dalej niesie echo.\n\nMożna by sądzić, że znają drogę... ale w tym bezkresnym polu śniegu kierunku nie ustalisz.",
       "kr_sha256": "f596f34a4de76d2603b8be0f9586ad674064bf6090b8624fedc587f4b6b13316",
       "en_sha256": "1c08b301e0b68828d2ba8702d7b1171f0d4ed66fa36b329634f0be6e540e13d9",
       "origin": "ai"
@@ -421,7 +421,7 @@
       "origin": "ai"
     },
     "dataList[id=90109507].options[#0].result[#0]": {
-      "pl": "Po krótkim odpoczynku zauważasz, że mróz trochę zelżał.\\n\\nDroga naprzód niepewna... ale i tak ruszamy dalej.",
+      "pl": "Po krótkim odpoczynku zauważasz, że mróz trochę zelżał.\n\nDroga naprzód niepewna... ale i tak ruszamy dalej.",
       "kr_sha256": "1e64653bd5342bc7d037cdb688516c3ed545468584d4a299fe9180abb9389e07",
       "en_sha256": "1e77dc7fee2a89437f1de7fb96249aa7ccdc5887c4d01eaea6dd4c50468902c9",
       "origin": "ai"
@@ -433,13 +433,13 @@
       "origin": "ai"
     },
     "dataList[id=90109507].options[#1].result[#0]": {
-      "pl": "Droga przed nami to bezkresna zawieja.\\n\\nOdpoczynku takiego jak przed chwilą długo nie będzie łatwo znaleźć.",
+      "pl": "Droga przed nami to bezkresna zawieja.\n\nOdpoczynku takiego jak przed chwilą długo nie będzie łatwo znaleźć.",
       "kr_sha256": "dfd6ef56514a59a918dd8a12af6d5e7047fb613cd2b6d3e6b7e625f82012bb03",
       "en_sha256": "8ec7a80dcd9af36940aa1f3c7038fcf79006857d4818a84aa4da486658c602dc",
       "origin": "ai"
     },
     "dataList[id=901095].desc": {
-      "pl": "Na zaśnieżonej górze stoi samotny drogowskaz.\\n\\nZ bliska widać, że to wcale nie drogowskaz.\\n\\nA jednak pełni funkcję drogowskazu.\\n\\nSztywne trupy wskazują różne strony swymi zmarzniętymi ramionami.\\n\\nCo czeka na końcu ścieżek, które wskazują te palce?",
+      "pl": "Na zaśnieżonej górze stoi samotny drogowskaz.\n\nZ bliska widać, że to wcale nie drogowskaz.\n\nA jednak pełni funkcję drogowskazu.\n\nSztywne trupy wskazują różne strony swymi zmarzniętymi ramionami.\n\nCo czeka na końcu ścieżek, które wskazują te palce?",
       "kr_sha256": "1cac6b629613803505df484271ddb4ea3798416eb55e5989ece982d6495201fb",
       "en_sha256": "a282eda6b4c89044bd3d46c5caa6392083fa07d3853afdca8e394e74e9d90aac",
       "origin": "ai"
@@ -451,7 +451,7 @@
       "origin": "ai"
     },
     "dataList[id=901095].options[#0].result[#0]": {
-      "pl": "Na końcu ścieżki jest popielna wioska, spalona doszczętnie.\\n\\nWiększość budynków to ruiny, jakby ta wioska była niegdyś epicentrum wielkiej eksplozji.\\n\\nZamieśnia niosą ze sobą zapach spalenizny.\\n\\nNa tym popielnym gruzie, pogrzebanym pod popiołem i śniegiem, wyróżnia się chata.",
+      "pl": "Na końcu ścieżki jest popielna wioska, spalona doszczętnie.\n\nWiększość budynków to ruiny, jakby ta wioska była niegdyś epicentrum wielkiej eksplozji.\n\nZamieśnia niosą ze sobą zapach spalenizny.\n\nNa tym popielnym gruzie, pogrzebanym pod popiołem i śniegiem, wyróżnia się chata.",
       "kr_sha256": "85910a1a52c7b761c51b0938c5bdcb6ae47f9849e037a211a49a5f4a495688fe",
       "en_sha256": "8f201026153c7fa5fc0b6bd17cfd120e4c30d6326b2e1f10e4331c44059209bb",
       "origin": "ai"
@@ -469,7 +469,7 @@
       "origin": "ai"
     },
     "dataList[id=901095].options[#1].result[#0]": {
-      "pl": "Widnieje ciemna jaskinia.\\n\\nZ jaskini rozchodzą się przerażające wrzaski. Kakofonia strasznych krzyków.",
+      "pl": "Widnieje ciemna jaskinia.\n\nZ jaskini rozchodzą się przerażające wrzaski. Kakofonia strasznych krzyków.",
       "kr_sha256": "51a913bb5e5d3a6070c79da738b61766faa8ceba9cb5703425afcac2b907eb8c",
       "en_sha256": "e50ac725ed8be2cf0aabe2613f4c73ab9fd6adc26f76fdec8e35aa3301949361",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[id=901095].options[#2].result[#0]": {
-      "pl": "Za zamieśnią pojawia się grządka kwiatów. Wygląda raczej nie na miejscu.\\n\\nMoże to będzie miejsce odpoczynku.",
+      "pl": "Za zamieśnią pojawia się grządka kwiatów. Wygląda raczej nie na miejscu.\n\nMoże to będzie miejsce odpoczynku.",
       "kr_sha256": "a9ef8ffc5238183c211ecca91239ee2fd5e2bd65f008afff34889c200ea5a760",
       "en_sha256": "6334e029bd5b25693692590da3d29983e26ada8f10c4f2270de596d90de7f00d",
       "origin": "ai"
@@ -511,7 +511,7 @@
       "origin": "ai"
     },
     "dataList[id=90109903].options[#0].result[#0]": {
-      "pl": "„Róbcie, co chcecie.”\\n\\n„Czas nie leczy wszystkich ran. Zamienia je jedynie w blizny.”\\n\\n„Pewnego dnia zatęsknisz za nami. Zatęsknisz za naszym światem, gdzie nikt nie może ranić ani być rannym przez nikogo.”",
+      "pl": "„Róbcie, co chcecie.”\n\n„Czas nie leczy wszystkich ran. Zamienia je jedynie w blizny.”\n\n„Pewnego dnia zatęsknisz za nami. Zatęsknisz za naszym światem, gdzie nikt nie może ranić ani być rannym przez nikogo.”",
       "kr_sha256": "c80b22be0643d9098edb34ae979488ec58e84d595701ce5b005aa778a3ae170a",
       "en_sha256": "72751d5cdf4c1a4046e2fc062973f5ce983093d06acc85e5f648a4da0b464835",
       "origin": "ai"
@@ -523,7 +523,7 @@
       "origin": "ai"
     },
     "dataList[id=90109903].options[#1].result[#0]": {
-      "pl": "Miasto było nieskończenie rozległe, a nikt nawet nie ośmiela się oddychać, gdy idziemy.\\n\\nA jego obywatele są na zawsze w pokoju.",
+      "pl": "Miasto było nieskończenie rozległe, a nikt nawet nie ośmiela się oddychać, gdy idziemy.\n\nA jego obywatele są na zawsze w pokoju.",
       "kr_sha256": "9510c8dfa0fc0d16b5b9986ed640416165511d636054671c571dfaa7b48e7a85",
       "en_sha256": "70711b19c73bba700678d2f2389e7d1b1a91a5aa6d7348ba8560e4e35926b752",
       "origin": "ai"
@@ -547,7 +547,7 @@
       "origin": "ai"
     },
     "dataList[id=90109904].options[#0].result[#0]": {
-      "pl": "„NIE NIE NIE NIE NIE NIE!”\\n\\n„NIE MA TEGO, CO MOGŁOBY MNIE ZRANIĆ. NIE PATRZ NA MNIE. NIE PODAWAJ MI RĘKI. NIE RANI MNIE.”\\n\\nIstota krzyczy, znikając. Zostawia po sobie coś.",
+      "pl": "„NIE NIE NIE NIE NIE NIE!”\n\n„NIE MA TEGO, CO MOGŁOBY MNIE ZRANIĆ. NIE PATRZ NA MNIE. NIE PODAWAJ MI RĘKI. NIE RANI MNIE.”\n\nIstota krzyczy, znikając. Zostawia po sobie coś.",
       "kr_sha256": "3e31a186f1875e3a69f62ab688d21b46c2418c3b799c7a1cad44f0a086991c66",
       "en_sha256": "493d5bcdda46b852122b5e2c4f17063ba9704d906d23c76b93a89aefe9d61259",
       "origin": "ai"
@@ -559,13 +559,13 @@
       "origin": "ai"
     },
     "dataList[id=90109904].options[#1].result[#0]": {
-      "pl": "W ogóle nie miało dłoni, by uścisnąć naszą.\\n\\nOpuszczasz swoją zagubioną, zbłąkaną rękę.",
+      "pl": "W ogóle nie miało dłoni, by uścisnąć naszą.\n\nOpuszczasz swoją zagubioną, zbłąkaną rękę.",
       "kr_sha256": "ba4e0ae4c50fad1ffbf26064fc839b29d34ec35899a3f65e66f19015257094d7",
       "en_sha256": "80f382df7a3e7db5d4580921258bf57bff1b3a1521b2ba3575a3ed44a004d48e",
       "origin": "ai"
     },
     "dataList[id=901099].desc": {
-      "pl": "Witamy. To miasto pokoju, Metropolaris.\\n\\nW Metropolaris nikt nie może zostać rannym.\\n\\nIstota nazwała to miastem... lecz nie ma tu nic.\\n\\nJedyną rozpoznawalną istotą jest ta, która wita cię, nawet w twoją stronę nie patrząc.",
+      "pl": "Witamy. To miasto pokoju, Metropolaris.\n\nW Metropolaris nikt nie może zostać rannym.\n\nIstota nazwała to miastem... lecz nie ma tu nic.\n\nJedyną rozpoznawalną istotą jest ta, która wita cię, nawet w twoją stronę nie patrząc.",
       "kr_sha256": "00cf36a077b06b4950b88c13d4cbf54e186b0e5ace6b714413fdb8099864b892",
       "en_sha256": "62627474d94b7929b8b64720d3438a7592656cfc088b150e432ae87856640412",
       "origin": "ai"
@@ -577,7 +577,7 @@
       "origin": "ai"
     },
     "dataList[id=901099].options[#0].result[#0]": {
-      "pl": "„Są. Gdzieś.”\\n\\n„Ale nie da się ich spotkać.”\\n\\n„Obywatele tego miasta nigdy nie widzą się i nie dotykają. To nasza rewolucyjna polityka.”\\n\\n„Jeśli nikt nie może dotknąć innego...”\\n\\nDodaje istota, z nutą dumy w głosie.\\n\\n„... to nikt nie może nikogo zranić.”",
+      "pl": "„Są. Gdzieś.”\n\n„Ale nie da się ich spotkać.”\n\n„Obywatele tego miasta nigdy nie widzą się i nie dotykają. To nasza rewolucyjna polityka.”\n\n„Jeśli nikt nie może dotknąć innego...”\n\nDodaje istota, z nutą dumy w głosie.\n\n„... to nikt nie może nikogo zranić.”",
       "kr_sha256": "affa6bda18512aa3945e07d11be08c94748326e798f780d8b37475062277db25",
       "en_sha256": "7a764f5bb6f14cc3aa3d16aa544aec0536f2bc64395f6629a86ca704197e710e",
       "origin": "ai"
@@ -595,7 +595,7 @@
       "origin": "ai"
     },
     "dataList[id=901099].options[#1].result[#0]": {
-      "pl": "„Co pan robi?”\\n\\n„Wyciąganie rąk... dotyk to tabu.”\\n\\n„Jeśli nasze dłonie się dotkną, ja będę ranna. Ty też zostaniesz ranny.”\\n\\n„A pewnego dnia... wszyscy będą ranni.”",
+      "pl": "„Co pan robi?”\n\n„Wyciąganie rąk... dotyk to tabu.”\n\n„Jeśli nasze dłonie się dotkną, ja będę ranna. Ty też zostaniesz ranny.”\n\n„A pewnego dnia... wszyscy będą ranni.”",
       "kr_sha256": "1eac2257823297165bdc001a359c456627b5c29cacfad30de45febf8aa87db35",
       "en_sha256": "35d47fb387c21c2147a8b437db65b00834ff5121705bc1d3d26844bf2e98e5a6",
       "origin": "ai"

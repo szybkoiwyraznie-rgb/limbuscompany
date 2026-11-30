@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=10SV-113].dlg": {
-      "pl": "Strzeż reguły.\\nSpełnij swoją przysięgę.",
+      "pl": "Strzeż reguły.\nSpełnij swoją przysięgę.",
       "kr_sha256": "c97f9680ad4ed1bf93461f2b49a2310e077002e599d8629f7e663d351df1476e",
       "en_sha256": "0a2ed65a555efa1ee734f61fd390449bdab47ce9e11fd79689b2ca9f79cb6157",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=10SV-115].dlg": {
-      "pl": " Wolą Boga Obsydianu,\\nsparszę was Jego zemstą!",
+      "pl": "Wolą Boga Obsydianu,\nsparszę was Jego zemstą!",
       "kr_sha256": "2d44609f1717ad630881807908123b9b1dcddd6684a088a1d13b5edc9f94d864",
       "en_sha256": "a701098052c3ba985ea691e5abcbe7cf466d1ad9260b95feec5b032131475572",
       "origin": "ai"

@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=971085].desc": {
-      "pl": "Długie okapy dachówki z pływającą dachówką rzucają nieprzeniknąły mrok. Pod nim stoi figura, zanurzona w cieniu, oparta o ścianę.\\n\\nPrzez chwilę milcząco nas przypatruje, po czym nisko, przytłumionym głosem, zadaje pytanie.\\n\\n„Czy jesteście... gotowi oddać swe ciało, jeśli to znaczy rozciąć kości przeciwnika.”\\n„Jeśli wasza determinacja stoi, weźcie tę klingę.”\\n\\nChoć na pierwszy rzut oka, klinga w wyciągniętej dłoni figury bije czymś niepokojącym.",
+      "pl": "Długie okapy dachówki z pływającą dachówką rzucają nieprzeniknąły mrok. Pod nim stoi figura, zanurzona w cieniu, oparta o ścianę.\n\nPrzez chwilę milcząco nas przypatruje, po czym nisko, przytłumionym głosem, zadaje pytanie.\n\n„Czy jesteście... gotowi oddać swe ciało, jeśli to znaczy rozciąć kości przeciwnika.”\n„Jeśli wasza determinacja stoi, weźcie tę klingę.”\n\nChoć na pierwszy rzut oka, klinga w wyciągniętej dłoni figury bije czymś niepokojącym.",
       "kr_sha256": "e4f6ff63c74ec25322920d5af97da8d19f93b7883a63000af15552d14f5e8371",
       "en_sha256": "191909bedcd637091f3a13161fdb635932ed7496bc580b3e6e6944a33840a330",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=971085].options[#0].result[#0]": {
-      "pl": "„Oddaj ciało, by sięgnąć ich kości. Bądź gotów poświęcić śliwę, by ocalić brzoskwinię.” (肉斬骨斷, 李代桃僵)\\n„Gotowość na cięcie pozwala ciąć jeszcze głębiej.”\\n\\nW chwili przyjęcia klingi poczuliśmy, czym jest ta „gotowość na cięcie”.",
+      "pl": "„Oddaj ciało, by sięgnąć ich kości. Bądź gotów poświęcić śliwę, by ocalić brzoskwinię.” (肉斬骨斷, 李代桃僵)\n„Gotowość na cięcie pozwala ciąć jeszcze głębiej.”\n\nW chwili przyjęcia klingi poczuliśmy, czym jest ta „gotowość na cięcie”.",
       "kr_sha256": "7d3dedf0e233d11c899eb5448e94ec50060af58a35f63a1f54b340776423a4f4",
       "en_sha256": "7953be1d4cc6d476267c337a408ecab78c74bce28d16d704a7ebcdaa64b75bd8",
       "origin": "ai"
@@ -37,13 +37,13 @@
       "origin": "ai"
     },
     "dataList[id=971085].options[#1].result[#0]": {
-      "pl": "„Kto nie zamierza ciąć, nie ma po co bladej ani determinacji.”\\n\\nNa to figura wraca klingę do pasa i cicho odchodzi.",
+      "pl": "„Kto nie zamierza ciąć, nie ma po co bladej ani determinacji.”\n\nNa to figura wraca klingę do pasa i cicho odchodzi.",
       "kr_sha256": "1143f64df597bc613ac56b9d285fd2479357e8360a563055a44ff28f42bbb950",
       "en_sha256": "ddb588bb400bd8b14c5e219c3613b942e69d2c4303430bf4096ba2a1533e6214",
       "origin": "ai"
     },
     "dataList[id=971086].desc": {
-      "pl": "Za starym billboardem, który miał lepsze dni, stoi automat z napół wyblakłym logo T Corp.\\n\\nMaszyna jest wysoka, dziesiątki cienkich wskazówek zegarowych tikają i obracają się w dół jej walcowatego korpusu; pod nimi wypisane hasło reklamowe.\\n\\n„Przestań pożyczać czas!”\\n„Przedpłać zbędny czas, a kup czas bez zwłoki, gdy będzie pilnie potrzebny!”\\n\\nObok maszyny jest mała szczelina, do której użytkownicy wkładają dłonie.\\nPod szczeliną—ostrzeżenia wypisane pismem ledwo czytelnym.\\n\\n<Co tu w ogóle jest napisane?>\\n„Po użyciu tego urządzenia, pod warunkiem że użytkownik uiści opłatę w postaci pewnej sumy zasobu czasowego, na użytkownika zostanie nałożone tymczasowe niedostatki czasu <i>otwierający nawias</i> dla celów tej umowy wspomniany „tymczasowy niedostatek czasu” będzie oparty na Zmiennej Skali Czasu T Corp.; jednakże suma równa dniowi lub większa będzie mierzona według Standardowej Skali Czasu A Corp. <i>zamykający nawias</i>; otrzymana przedpłata czasu zostanie automatycznie zdeponowana i nagromadzona w pomocniczym urządzeniu akumulacyjnym wewnątrz maszyny i będzie przygotowana do wypłaty użytkownikowi w okolicznościach, w których złoży wniosek o wypłatę, dokonując szeregu procedur, lub gdy spełnione zostaną warunki zwrotu opisane w dołączonej instrukcji, przez zsumowanie całkowitej dziennej liczby godzin użytkownika i ekstrapolowanych dopłat stawki przyspieszenia obliczonych według odrębnej formuły; dokładny okres, kolejność i ograniczenia w odzwierciedlaniu tych zmian w saldzie konta użytkownika określają warunki świadczenia usług urządzenia, jak opisano—”\\n\\n„D-dobrze, dobrze. Całości tego wielomównego pisma nie trzeba recytować w całości.”\\n\\n„Stójcie, czy to nie ta rzecz, którą poborcy noszą na ramionach?”",
+      "pl": "Za starym billboardem, który miał lepsze dni, stoi automat z napół wyblakłym logo T Corp.\n\nMaszyna jest wysoka, dziesiątki cienkich wskazówek zegarowych tikają i obracają się w dół jej walcowatego korpusu; pod nimi wypisane hasło reklamowe.\n\n„Przestań pożyczać czas!”\n„Przedpłać zbędny czas, a kup czas bez zwłoki, gdy będzie pilnie potrzebny!”\n\nObok maszyny jest mała szczelina, do której użytkownicy wkładają dłonie.\nPod szczeliną—ostrzeżenia wypisane pismem ledwo czytelnym.\n\n<Co tu w ogóle jest napisane?>\n„Po użyciu tego urządzenia, pod warunkiem że użytkownik uiści opłatę w postaci pewnej sumy zasobu czasowego, na użytkownika zostanie nałożone tymczasowe niedostatki czasu <i>otwierający nawias</i> dla celów tej umowy wspomniany „tymczasowy niedostatek czasu” będzie oparty na Zmiennej Skali Czasu T Corp.; jednakże suma równa dniowi lub większa będzie mierzona według Standardowej Skali Czasu A Corp. <i>zamykający nawias</i>; otrzymana przedpłata czasu zostanie automatycznie zdeponowana i nagromadzona w pomocniczym urządzeniu akumulacyjnym wewnątrz maszyny i będzie przygotowana do wypłaty użytkownikowi w okolicznościach, w których złoży wniosek o wypłatę, dokonując szeregu procedur, lub gdy spełnione zostaną warunki zwrotu opisane w dołączonej instrukcji, przez zsumowanie całkowitej dziennej liczby godzin użytkownika i ekstrapolowanych dopłat stawki przyspieszenia obliczonych według odrębnej formuły; dokładny okres, kolejność i ograniczenia w odzwierciedlaniu tych zmian w saldzie konta użytkownika określają warunki świadczenia usług urządzenia, jak opisano—”\n\n„D-dobrze, dobrze. Całości tego wielomównego pisma nie trzeba recytować w całości.”\n\n„Stójcie, czy to nie ta rzecz, którą poborcy noszą na ramionach?”",
       "kr_sha256": "d46bd0044795a3150c6543bc8723cccba7dbae3275e5023269d42cbd64dcb1f2",
       "en_sha256": "1ad41741a22beb8b9a63cdbffe2fad1e86b97287b7e5036e4d0c1e253943cfa0",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=971086].options[#0].result[#0]": {
-      "pl": "Cóż, skorzystajmy, póki mamy czas do przepalenia.\\n\\n„Wygląda na to, że to urządzenie działa na mechanizmie podobnym do tych w rękawicach Poborców T Corp., Kierowniku Wykonawczy.”\\n\\n„Czy jesteś pewien, że zapłata przeszła? Czuję się tak samo.”\\n\\n<…….>\\n\\nProwadząc spowolnionych w mowie Grzeszników, ponaglam krok.",
+      "pl": "Cóż, skorzystajmy, póki mamy czas do przepalenia.\n\n„Wygląda na to, że to urządzenie działa na mechanizmie podobnym do tych w rękawicach Poborców T Corp., Kierowniku Wykonawczy.”\n\n„Czy jesteś pewien, że zapłata przeszła? Czuję się tak samo.”\n\n<…….>\n\nProwadząc spowolnionych w mowie Grzeszników, ponaglam krok.",
       "kr_sha256": "f0a98da254d46fadcfd93730232c83ae1cfd43659bdbbb8ab02422953ef050e4",
       "en_sha256": "4aa54235ca1060d89e140e77e409f0945b8b3a96217f66b745170b5686ab611d",
       "origin": "ai"
@@ -79,13 +79,13 @@
       "origin": "ai"
     },
     "dataList[id=971086].options[#1].result[#0]": {
-      "pl": "Nie mamy akurat czasu do przepalenia.\\n\\nPostanawiamy opuścić urządzenie bez użycia.",
+      "pl": "Nie mamy akurat czasu do przepalenia.\n\nPostanawiamy opuścić urządzenie bez użycia.",
       "kr_sha256": "9e0dedf19588920820088ea54f92ea441a974f07cc83a9ca5b06fdd0c6f167c6",
       "en_sha256": "f7cfd890eb2569e17e7294df6953d1ce8ad4a17c4e72a0c126ae7e60a76bf2e9",
       "origin": "ai"
     },
     "dataList[id=971087].desc": {
-      "pl": "Stary magnetofon z wyblakłą etykietą.\\n\\n<i><Lobotomy Corporation Oddział ■■ Zapisy Rozmów z Ocalonymi></i>\\n\\nPrzycisk „Odtwórz” jest wygładzony i starty od używania—jakby ktoś przycisnął go setki razy.",
+      "pl": "Stary magnetofon z wyblakłą etykietą.\n\n<i><Lobotomy Corporation Oddział ■■ Zapisy Rozmów z Ocalonymi></i>\n\nPrzycisk „Odtwórz” jest wygładzony i starty od używania—jakby ktoś przycisnął go setki razy.",
       "kr_sha256": "62f904806aecbbb801f5589eaea06f856f40c118ac7ccc7dfed72bc2f2bc5371",
       "en_sha256": "578a78c8ca519066509fceba8f25e75cd624cca02963b9ab933c7896db2b1982",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=971087].options[#0].result[#0]": {
-      "pl": "„Badaczu ■■■■■■■■■. Możemy zacząć rozmowę?”\\n\\n„Bezsensowne pytanie, skoro obaj wiemy, że to wy wybieracie moment rozpoczęcia.”\\n\\n„Haha... No cóż. Przejdźmy do rzeczy.”\\n\\n„Co do ■■■■■ ■■■■■■, incydentu ■■■■ ■■■■ w ■■■... jak wyglądała sytuacja?”\\n\\n„Cały obiekt zaczął się trząść i sypać. Potem nadały się komunikaty: Rozpoczęcie pogrzebania obiektu za 100 sekund.”\\n\\n„100 sekund... tak, brzmi dość krótko, ale mając na uwadze technologię wdrożoną w ■ Corp. i dostępność jednostek transportowych, powinno to wystarczyć na ewakuację.”\\n\\n„Jak zapewne wiesz, Oddział ■■■ był jednym z większych obiektów, goszczącym liczne Zniekształcenia wyższych Poziomów Ryzyka. Weźmy choćby ■■■ ■■■ czy ■■.”\\n\\n„I naturalnie, niektóre z tych istot potrafiły przejąć kontrolę nad obiektem.”\\n\\n„Większość wyjść padła, łącznie z windami. Mieliśmy tylko jedną kapsułę uciekową, która zdążała.”\\n\\n„Uznano mnie za osobę o najwyższej wartości zasobów ludzkich wśród obecnych—jedynego pracownika, dla którego powinny być zarezerwowane jakiekolwiek dostępne środki ucieczki.”\\n\\n„Inni, całkiem racjonalnie, zgodzili się, że to ja powinienem ewakuować się jako pierwszy.”\\n\\n„To wszystko.”\\n\\n„... Brzmi pan zdumiewająco spokojnie. Jakby opowiadał pan o czymś, co w ogóle pana nie spotkało.”\\n\\n„Zbędne dodatki nie zmienią sedna omawianego tematu, czyż nie?”\\n\\n„Nic nie byłoby bardziej nieefektywne niż dodawanie do słów daremnych uczuć.”\\n\\n„Czy nie żal mu ich? Choćby ślad skruchy?”\\n\\n„Żadnego.”\\n\\n„Warunkiem wstępnym uczucia skruchy jest istnienie tych, którzy mogliby ją przyjąć.”\\n\\n„Ten warunek nie dotyczy mnie. Ergo, nie mam potrzeby ulegać takim sentymentom.”\\n\\nW nagraniu badacz dalej odpowiadał na pytania z płaskim dystansem.\\n\\nNagranie urwało się w ostrym, szarpiącym szumie, zostawiając po sobie pustą ciszę.",
+      "pl": "„Badaczu ■■■■■■■■■. Możemy zacząć rozmowę?”\n\n„Bezsensowne pytanie, skoro obaj wiemy, że to wy wybieracie moment rozpoczęcia.”\n\n„Haha... No cóż. Przejdźmy do rzeczy.”\n\n„Co do ■■■■■ ■■■■■■, incydentu ■■■■ ■■■■ w ■■■... jak wyglądała sytuacja?”\n\n„Cały obiekt zaczął się trząść i sypać. Potem nadały się komunikaty: Rozpoczęcie pogrzebania obiektu za 100 sekund.”\n\n„100 sekund... tak, brzmi dość krótko, ale mając na uwadze technologię wdrożoną w ■ Corp. i dostępność jednostek transportowych, powinno to wystarczyć na ewakuację.”\n\n„Jak zapewne wiesz, Oddział ■■■ był jednym z większych obiektów, goszczącym liczne Zniekształcenia wyższych Poziomów Ryzyka. Weźmy choćby ■■■ ■■■ czy ■■.”\n\n„I naturalnie, niektóre z tych istot potrafiły przejąć kontrolę nad obiektem.”\n\n„Większość wyjść padła, łącznie z windami. Mieliśmy tylko jedną kapsułę uciekową, która zdążała.”\n\n„Uznano mnie za osobę o najwyższej wartości zasobów ludzkich wśród obecnych—jedynego pracownika, dla którego powinny być zarezerwowane jakiekolwiek dostępne środki ucieczki.”\n\n„Inni, całkiem racjonalnie, zgodzili się, że to ja powinienem ewakuować się jako pierwszy.”\n\n„To wszystko.”\n\n„... Brzmi pan zdumiewająco spokojnie. Jakby opowiadał pan o czymś, co w ogóle pana nie spotkało.”\n\n„Zbędne dodatki nie zmienią sedna omawianego tematu, czyż nie?”\n\n„Nic nie byłoby bardziej nieefektywne niż dodawanie do słów daremnych uczuć.”\n\n„Czy nie żal mu ich? Choćby ślad skruchy?”\n\n„Żadnego.”\n\n„Warunkiem wstępnym uczucia skruchy jest istnienie tych, którzy mogliby ją przyjąć.”\n\n„Ten warunek nie dotyczy mnie. Ergo, nie mam potrzeby ulegać takim sentymentom.”\n\nW nagraniu badacz dalej odpowiadał na pytania z płaskim dystansem.\n\nNagranie urwało się w ostrym, szarpiącym szumie, zostawiając po sobie pustą ciszę.",
       "kr_sha256": "1c57a69b2c40814b37479e234a8d36f5573a4d9943d407075cc06c18aab464bf",
       "en_sha256": "8a160f042c312fb43cc66a8236966eb5c664b731a8f41c1102d9b23594fdfbe9",
       "origin": "ai"
@@ -121,13 +121,13 @@
       "origin": "ai"
     },
     "dataList[id=971087].options[#1].result[#0]": {
-      "pl": "Czasem najlepszą opcją jest się wycofać.\\n\\nPostanawiamy ruszać dalej bez odtwarzania nagrania.",
+      "pl": "Czasem najlepszą opcją jest się wycofać.\n\nPostanawiamy ruszać dalej bez odtwarzania nagrania.",
       "kr_sha256": "60c33a98c5ac35f6874daf52d1ab4b2afd42841735c4d8ffed1422c46829757e",
       "en_sha256": "405d89557c4e71a655431e5a3d65fcbff18ad6c21cb14169058e15b1ad6f0b1f",
       "origin": "ai"
     },
     "dataList[id=97108801].desc": {
-      "pl": "„Jeszcze jeden obrót? Podwójna nagroda tym razem.”\\n„Wyjdź. Jeśli. Nie. Chcesz.”",
+      "pl": "„Jeszcze jeden obrót? Podwójna nagroda tym razem.”\n„Wyjdź. Jeśli. Nie. Chcesz.”",
       "kr_sha256": "447cced489b7a1287403cac20129a836afeb7a504c396fe51ed3b174a65e64f8",
       "en_sha256": "558123d9708673375259ace2717ba2e0f650a06e5fe529af57c30cf9fa99eefb",
       "origin": "ai"
@@ -151,13 +151,13 @@
       "origin": "ai"
     },
     "dataList[id=97108801].options[#0].result[#0]": {
-      "pl": "Nie możemy oderwać wzroku od kręcącej się ruletki.\\n\\nRuletka zatrzymuje się tuż przed przeskoczeniem żółtego pola.\\n\\n„Och, wygrana!”\\n„Ty. Szczęściarz.”",
+      "pl": "Nie możemy oderwać wzroku od kręcącej się ruletki.\n\nRuletka zatrzymuje się tuż przed przeskoczeniem żółtego pola.\n\n„Och, wygrana!”\n„Ty. Szczęściarz.”",
       "kr_sha256": "56029a8d18bbf63c67d42f38bc773f564fe1973b42f0552da710eb982f112486",
       "en_sha256": "dada755aa3a72526c5d66199116ba58284cae9c8994994c3422a6db7624db58c",
       "origin": "ai"
     },
     "dataList[id=97108801].options[#0].result[#1]": {
-      "pl": "Nie możemy oderwać wzroku od kręcącej się ruletki.\\n\\nRuletka zatrzymuje się tuż przed przeskoczeniem błękitnego pola.\\n\\n„Ty. Pudło. Wynoś się.”\\n„Szkoda, to pudło. Co oznacza brak nagrody.”\\n\\nWyrzucono nas z komnaty z pustymi rękami.",
+      "pl": "Nie możemy oderwać wzroku od kręcącej się ruletki.\n\nRuletka zatrzymuje się tuż przed przeskoczeniem błękitnego pola.\n\n„Ty. Pudło. Wynoś się.”\n„Szkoda, to pudło. Co oznacza brak nagrody.”\n\nWyrzucono nas z komnaty z pustymi rękami.",
       "kr_sha256": "bf3e3eca6de273437f5c4f3d81302a41adeb96ba6754ecdf32bc1338d4f7a0c7",
       "en_sha256": "5ddf344736fc532310a2e5c155045040a9bcb2016aad3b68870ce90d2edcff75",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=97108801].options[#1].result[#0]": {
-      "pl": "„Mądry wie, kiedy skończyć.”\\n„Mądry. W ogóle. Nie. Gra.”\\n\\nRuletka przestaje przyciągać mój wzrok magnetycznym urokiem.\\n\\nWychodzimy z pokoju z workiem gotówki w dłoni.",
+      "pl": "„Mądry wie, kiedy skończyć.”\n„Mądry. W ogóle. Nie. Gra.”\n\nRuletka przestaje przyciągać mój wzrok magnetycznym urokiem.\n\nWychodzimy z pokoju z workiem gotówki w dłoni.",
       "kr_sha256": "7596abb688fbdb993fbdb3527d5f88e729c398546c80fef5c789664fff4cc396",
       "en_sha256": "cb7e764f23c8d6bae83baa7a65a564ed1c0f25559115463a0eb2225086ee92b4",
       "origin": "ai"
@@ -193,13 +193,13 @@
       "origin": "ai"
     },
     "dataList[id=97108801].options[#2].result[#0]": {
-      "pl": "„Nie. Ma. Takich. Reguł.”\\n„To byłby dość interesujący wybór.”\\n\\nDziwaczne stwory przez chwilę brzęczały swymi puzzlami, po czym zniknęły wewnątrz ruletki.\\n\\nPodnosimy ruletkę i ruszamy w dalszą drogę.",
+      "pl": "„Nie. Ma. Takich. Reguł.”\n„To byłby dość interesujący wybór.”\n\nDziwaczne stwory przez chwilę brzęczały swymi puzzlami, po czym zniknęły wewnątrz ruletki.\n\nPodnosimy ruletkę i ruszamy w dalszą drogę.",
       "kr_sha256": "696fc609dd584a51a5b8a0103f073bc117be7a193805c341d03efe5b796939bd",
       "en_sha256": "0cde2dd2806c9c0b93c9adf6d12d81e197c0fa8568c3a1c0ffc0c768f706d4ae",
       "origin": "ai"
     },
     "dataList[id=97108802].desc": {
-      "pl": "„Może jeszcze jedna ostatnia partia?”\\n„Pamiętaj. Zawsze. Z umiarem.”",
+      "pl": "„Może jeszcze jedna ostatnia partia?”\n„Pamiętaj. Zawsze. Z umiarem.”",
       "kr_sha256": "9728374876ad6cdced96dffaa28a27b8d7fcc2d57e58bb9a359ab846ae628901",
       "en_sha256": "7db2864021511352de753da4291aa9f7153a6a2ae45ca4fdbabfc051b5c07b3f",
       "origin": "ai"
@@ -223,13 +223,13 @@
       "origin": "ai"
     },
     "dataList[id=97108802].options[#0].result[#0]": {
-      "pl": "Nie możemy oderwać wzroku od kręcącej się ruletki.\\n\\nRuletka zatrzymuje się tuż przed przeskoczeniem żółtego pola.\\n\\n„Czyste zwycięstwo!”\\n„Ostatni. Okruch. Szczęścia. Nie. Wracaj. Tu.”\\n\\nW chwili, gdy bierzemy ciężki worek gotówki, ruletka i dziwaczne stwory znikają.",
+      "pl": "Nie możemy oderwać wzroku od kręcącej się ruletki.\n\nRuletka zatrzymuje się tuż przed przeskoczeniem żółtego pola.\n\n„Czyste zwycięstwo!”\n„Ostatni. Okruch. Szczęścia. Nie. Wracaj. Tu.”\n\nW chwili, gdy bierzemy ciężki worek gotówki, ruletka i dziwaczne stwory znikają.",
       "kr_sha256": "1ba05d7e679d5b342bdb04549dc3caa47afd0cdf848883e5982feddc831f8d3d",
       "en_sha256": "a6a3d5d4e024dac42ecec88781e95905dd423ff78b6e944f602e6a49a87cbffd",
       "origin": "ai"
     },
     "dataList[id=97108802].options[#0].result[#1]": {
-      "pl": "Nie możemy oderwać wzroku od kręcącej się ruletki.\\n\\nRuletka zatrzymuje się tuż przed przeskoczeniem błękitnego pola.\\n\\n„Szkoda, to pudło. Co oznacza brak nagrody.”\\n„Miałem. Przeczuwanie. Nie. Wracaj. Tu.”\\n\\nWyproszono nas stamtąd z pustymi rękami.",
+      "pl": "Nie możemy oderwać wzroku od kręcącej się ruletki.\n\nRuletka zatrzymuje się tuż przed przeskoczeniem błękitnego pola.\n\n„Szkoda, to pudło. Co oznacza brak nagrody.”\n„Miałem. Przeczuwanie. Nie. Wracaj. Tu.”\n\nWyproszono nas stamtąd z pustymi rękami.",
       "kr_sha256": "64341a416f839e1431af33b02921dcfcfb862256fcbfd0f2fe7073dda0a7f38d",
       "en_sha256": "d63d6190bf1cdd85ec694b8e6155b89bf1c64ebc676420208839748f2f838617",
       "origin": "ai"
@@ -247,13 +247,13 @@
       "origin": "ai"
     },
     "dataList[id=97108802].options[#1].result[#0]": {
-      "pl": "„Mądry wie, kiedy skończyć.”\\n„Mądry. W ogóle. Nie. Gra.”\\n\\nRuletka przestaje przyciągać mój wzrok magnetycznym urokiem.\\n\\nWychodzimy z pokoju z workiem gotówki w dłoni.",
+      "pl": "„Mądry wie, kiedy skończyć.”\n„Mądry. W ogóle. Nie. Gra.”\n\nRuletka przestaje przyciągać mój wzrok magnetycznym urokiem.\n\nWychodzimy z pokoju z workiem gotówki w dłoni.",
       "kr_sha256": "7596abb688fbdb993fbdb3527d5f88e729c398546c80fef5c789664fff4cc396",
       "en_sha256": "cb7e764f23c8d6bae83baa7a65a564ed1c0f25559115463a0eb2225086ee92b4",
       "origin": "ai"
     },
     "dataList[id=971088].desc": {
-      "pl": "Natrafiamy na dwie dziwaczne istoty, stojące po dwóch stronach stołu ze starą ruletką.\\n\\n„Zachęcamy zagrać? Ci, którym sprzyja fortuna, mogą liczyć na nagrodę.”\\n„Przegrana. Bez nagrody. Wyjdź. Niechcesz.”\\n\\nStara ruletka, na którą wskazują, wygrawerowana jest dziwnymi symbolami.\\n\\nNie potrafimy pojąć symboli, ale coś w nich przyciąga wzrok.\\n\\nCo zrobimy?",
+      "pl": "Natrafiamy na dwie dziwaczne istoty, stojące po dwóch stronach stołu ze starą ruletką.\n\n„Zachęcamy zagrać? Ci, którym sprzyja fortuna, mogą liczyć na nagrodę.”\n„Przegrana. Bez nagrody. Wyjdź. Niechcesz.”\n\nStara ruletka, na którą wskazują, wygrawerowana jest dziwnymi symbolami.\n\nNie potrafimy pojąć symboli, ale coś w nich przyciąga wzrok.\n\nCo zrobimy?",
       "kr_sha256": "2f710ab2ffdadc79ad10cdb27a8f371af26c248051d84d8c7ab457e8f0b9b3c2",
       "en_sha256": "426f33e876b3e4431b62800a33e6a4b53f398baaf64f41f88ced6d6d035014b3",
       "origin": "ai"
@@ -277,13 +277,13 @@
       "origin": "ai"
     },
     "dataList[id=971088].options[#0].result[#0]": {
-      "pl": "Nie możemy oderwać wzroku od kręcącej się ruletki.\\n\\nRuletka zatrzymuje się tuż przed przeskoczeniem żółtego pola.\\n\\n„Och, wygrana!”\\n„Ty. Szczęściarz.”",
+      "pl": "Nie możemy oderwać wzroku od kręcącej się ruletki.\n\nRuletka zatrzymuje się tuż przed przeskoczeniem żółtego pola.\n\n„Och, wygrana!”\n„Ty. Szczęściarz.”",
       "kr_sha256": "56029a8d18bbf63c67d42f38bc773f564fe1973b42f0552da710eb982f112486",
       "en_sha256": "dada755aa3a72526c5d66199116ba58284cae9c8994994c3422a6db7624db58c",
       "origin": "ai"
     },
     "dataList[id=971088].options[#0].result[#1]": {
-      "pl": "Nie możemy oderwać wzroku od kręcącej się ruletki.\\n\\nRuletka zatrzymuje się tuż przed przeskoczeniem błękitnego pola.\\n\\n„Ty. Pudło. Wynoś się.”\\n„Szkoda, to pudło. Co oznacza brak nagrody.”\\n\\nWyrzucono nas z komnaty z pustymi rękami.",
+      "pl": "Nie możemy oderwać wzroku od kręcącej się ruletki.\n\nRuletka zatrzymuje się tuż przed przeskoczeniem błękitnego pola.\n\n„Ty. Pudło. Wynoś się.”\n„Szkoda, to pudło. Co oznacza brak nagrody.”\n\nWyrzucono nas z komnaty z pustymi rękami.",
       "kr_sha256": "bf3e3eca6de273437f5c4f3d81302a41adeb96ba6754ecdf32bc1338d4f7a0c7",
       "en_sha256": "5ddf344736fc532310a2e5c155045040a9bcb2016aad3b68870ce90d2edcff75",
       "origin": "ai"
@@ -295,13 +295,13 @@
       "origin": "ai"
     },
     "dataList[id=971088].options[#1].result[#0]": {
-      "pl": "„Mądre. Wybór.”\\n„A więc okazujesz się tchórzem.”\\n\\nUciekamy z komnaty.",
+      "pl": "„Mądre. Wybór.”\n„A więc okazujesz się tchórzem.”\n\nUciekamy z komnaty.",
       "kr_sha256": "a0d9850a12a8a0f90aebc69200fb35e019ec9d34e52a6c5b7588ebdf8983b3c8",
       "en_sha256": "0d58432b55f953a678c8d51d70209a4400746719c6b0a7a138cabe1e9e731d6f",
       "origin": "ai"
     },
     "dataList[id=971089].desc": {
-      "pl": "„Eunbong's Bar & Fryers!”\\n„Wybierz 555-0102-0386-2664! To 555-0102-Zero-EUN-BONG!”\\n\\nRuszyliśmy za dziwaczną, wciągającą melodią reklamową i znaleźliśmy się przed jakby znajomą maszyną.\\n\\n„Hej, to maszyna z chwytakiem. A w środku... Hę, to są...”\\n<... Czemu tu są maskotki Bongy?>\\n„Czy ten człowiek nie mówił, że ta, którą nam dał, jest bezcennym, jedynym w swoim rodzaju skarbem? Że nie ma nic podobnego?”\\n„... Takie przyrzeczenia mają bardzo małą wagę w Dungeonie Zwierciadlanym.”\\n„Mm. Może to jeszcze niezidentyfikowana osobliwość tego doświadczenia.”\\n„Stójcie, patrzcie na tamtą maskotkę—przez szwy przeświciło mi się złoto! W tych rzeczach na pewno są pieniądze!\\n\\nW maszynie z chwytakiem widać maskotki Bongy o różnych wzorach.\\nKtórą celować?",
+      "pl": "„Eunbong's Bar & Fryers!”\n„Wybierz 555-0102-0386-2664! To 555-0102-Zero-EUN-BONG!”\n\nRuszyliśmy za dziwaczną, wciągającą melodią reklamową i znaleźliśmy się przed jakby znajomą maszyną.\n\n„Hej, to maszyna z chwytakiem. A w środku... Hę, to są...”\n<... Czemu tu są maskotki Bongy?>\n„Czy ten człowiek nie mówił, że ta, którą nam dał, jest bezcennym, jedynym w swoim rodzaju skarbem? Że nie ma nic podobnego?”\n„... Takie przyrzeczenia mają bardzo małą wagę w Dungeonie Zwierciadlanym.”\n„Mm. Może to jeszcze niezidentyfikowana osobliwość tego doświadczenia.”\n„Stójcie, patrzcie na tamtą maskotkę—przez szwy przeświciło mi się złoto! W tych rzeczach na pewno są pieniądze!\n\nW maszynie z chwytakiem widać maskotki Bongy o różnych wzorach.\nKtórą celować?",
       "kr_sha256": "e5a51b4b9fd4f6754c90f553258dace80383e51086263bd6224c422c306de9f9",
       "en_sha256": "154d7c1f28551102d84addf0112e666e641dd2a4902efecec57936ee16326b64",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=971089].options[#0].result[#0]": {
-      "pl": "Mała maskotka Bongy powinna być łatwym łupem.\\n\\nOstrożnie prowadzę chwytak nad maskotkami i chwytam małą maskotkę z najwyższą pieczołowitością... i jakoś zdołała dotrzeć do zsypu, nie spadając po drodze. Głęboki, metaliczny <i>bęc</i> rozbrzmiewa z wyjścia.\\n\\n„Brzmi ciężko. Ciekawe, czy coś drogocennego jest w środku?”\\n„No jasne! Nie widziałeś złotego odblasku? Daj to, Dante!”\\n„Co ty wyprawiasz—”\\n„Wetnę jej brzuch!”\\n„Mały Pan Bongy!!!!!!”\\n\\nJeden z Grzeszników rozcina brzuch maskotki Bongy, i monety zaczynają się wysypywać.\\nDopóki liczyliśmy monety, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
+      "pl": "Mała maskotka Bongy powinna być łatwym łupem.\n\nOstrożnie prowadzę chwytak nad maskotkami i chwytam małą maskotkę z najwyższą pieczołowitością... i jakoś zdołała dotrzeć do zsypu, nie spadając po drodze. Głęboki, metaliczny <i>bęc</i> rozbrzmiewa z wyjścia.\n\n„Brzmi ciężko. Ciekawe, czy coś drogocennego jest w środku?”\n„No jasne! Nie widziałeś złotego odblasku? Daj to, Dante!”\n„Co ty wyprawiasz—”\n„Wetnę jej brzuch!”\n„Mały Pan Bongy!!!!!!”\n\nJeden z Grzeszników rozcina brzuch maskotki Bongy, i monety zaczynają się wysypywać.\nDopóki liczyliśmy monety, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
       "kr_sha256": "254c9ce8aba23a85904365f441cd634b65978233207ea613afb6c68b8897cd96",
       "en_sha256": "bab539bf9e0319eb69e1c11fae3977f58f9e79b485448d808cd839a2f308f180",
       "origin": "ai"
@@ -343,13 +343,13 @@
       "origin": "ai"
     },
     "dataList[id=971089].options[#1].result[#0]": {
-      "pl": "Dostrzegamy średniej wielkości maskotkę Bongy w dobrym miejscu do wybrania i postanawiamy spróbować szczęścia.\\n\\nOstrożnie prowadzę chwytak nad maskotkami i chwytam średnią maskotkę z najwyższą pieczołowitością... i jakoś zdołała dotrzeć do zsypu, nie spadając po drodze. Głęboki, metaliczny <i>bęc</i> rozbrzmiewa z wyjścia. <i>Podwójnie.</i>\\n\\n„Oho... Obok wybranej Bongy tkwi Bongy mniejszych gabarytów; rzeczywiście, przysłowie „dwie pieczenie na jednym ogniu” byłoby tu najstosowniejsze. Nie dość, że oba ptaki dały nam strawę, jeszcze i bogactwo.”\\n<Coś tam brzęczy. Może monety?>\\n„Myślisz? Daj to, Dante!”\\n„Co ty wyprawiasz—”\\n„Wetnę ich brzuchy!”\\n„Mały Pan Bongy! I Najmniejszy Pan Bongy!!!!!”\\n\\nJeden z Grzeszników rozcina brzuchy obu maskotek Bongy, i monety zaczynają się wysypywać.\\nDopóki liczyliśmy monety, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
+      "pl": "Dostrzegamy średniej wielkości maskotkę Bongy w dobrym miejscu do wybrania i postanawiamy spróbować szczęścia.\n\nOstrożnie prowadzę chwytak nad maskotkami i chwytam średnią maskotkę z najwyższą pieczołowitością... i jakoś zdołała dotrzeć do zsypu, nie spadając po drodze. Głęboki, metaliczny <i>bęc</i> rozbrzmiewa z wyjścia. <i>Podwójnie.</i>\n\n„Oho... Obok wybranej Bongy tkwi Bongy mniejszych gabarytów; rzeczywiście, przysłowie „dwie pieczenie na jednym ogniu” byłoby tu najstosowniejsze. Nie dość, że oba ptaki dały nam strawę, jeszcze i bogactwo.”\n<Coś tam brzęczy. Może monety?>\n„Myślisz? Daj to, Dante!”\n„Co ty wyprawiasz—”\n„Wetnę ich brzuchy!”\n„Mały Pan Bongy! I Najmniejszy Pan Bongy!!!!!”\n\nJeden z Grzeszników rozcina brzuchy obu maskotek Bongy, i monety zaczynają się wysypywać.\nDopóki liczyliśmy monety, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
       "kr_sha256": "85777b6b0a0003f54ad976b4370edac6fff102faed87d218e5568111f17aa199",
       "en_sha256": "e30e639d951514bda0ef60ae1d42126bcb13a33ab6d183d4d25caae225af84b9",
       "origin": "ai"
     },
     "dataList[id=971089].options[#1].result[#1]": {
-      "pl": "Ostrożnie prowadzę chwytak nad maskotkami i chwytam średnią maskotkę z najwyższą pieczołowitością... lecz jakoś zaklinowała się w zsypie.\\nNa szczęście mała maskotka tuż obok wypadła ze zsypu z głuchym stuknięciem.\\n\\n„Naderwana... Chyba zaklinowała się, zanim wypadła ze zsypu.”\\n„Hm? Ej, daj to, Dante!\\n„Co ty wyprawiasz—”\\n„Maskotka jest nabita monetami. Szczęście!”\\n\\nJeden z Grzeszników rozcina brzuch maskotki Bongy, i monety zaczynają się wysypywać.\\nDopóki liczyliśmy monety, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
+      "pl": "Ostrożnie prowadzę chwytak nad maskotkami i chwytam średnią maskotkę z najwyższą pieczołowitością... lecz jakoś zaklinowała się w zsypie.\nNa szczęście mała maskotka tuż obok wypadła ze zsypu z głuchym stuknięciem.\n\n„Naderwana... Chyba zaklinowała się, zanim wypadła ze zsypu.”\n„Hm? Ej, daj to, Dante!\n„Co ty wyprawiasz—”\n„Maskotka jest nabita monetami. Szczęście!”\n\nJeden z Grzeszników rozcina brzuch maskotki Bongy, i monety zaczynają się wysypywać.\nDopóki liczyliśmy monety, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
       "kr_sha256": "36890c2396c7cf32e36b162cfb5ce35e9341674cae7063ed880e52585200c13b",
       "en_sha256": "9a7d6f4e43d0d89869c66b2d1128fd61353034e2d598c5b8cdedcbf08def0b95",
       "origin": "ai"
@@ -367,19 +367,19 @@
       "origin": "ai"
     },
     "dataList[id=971089].options[#2].result[#0]": {
-      "pl": "Czy ten chuderlawy chwytak zdoła w ogóle unieść tę potężną maskotkę Bongy?\\n\\nNie miałem pewności, lecz ostrożnie prowadziłem chwytak i mimo wszystko spróbowałem pociągnąć.\\n\\nGłęboki metaliczny łomot rozbrzmiewa z zsypu nagród, gdy lalka wpadła do środka.\\n\\n„F-fie! Szwy Małego Pana Bongy całkowicie pękły!\\n„Nie zdołał znieść wstrząsu upadku.”\\n„Stójcie, popatrzcie! Coś wylewa się ze szwów~ Hej, to pieniądze!”\\n\\nZgarnęliśmy monety natłoczone wewnątrz lalki.\\nDopóki zajmowaliśmy się monetami, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
+      "pl": "Czy ten chuderlawy chwytak zdoła w ogóle unieść tę potężną maskotkę Bongy?\n\nNie miałem pewności, lecz ostrożnie prowadziłem chwytak i mimo wszystko spróbowałem pociągnąć.\n\nGłęboki metaliczny łomot rozbrzmiewa z zsypu nagród, gdy lalka wpadła do środka.\n\n„F-fie! Szwy Małego Pana Bongy całkowicie pękły!\n„Nie zdołał znieść wstrząsu upadku.”\n„Stójcie, popatrzcie! Coś wylewa się ze szwów~ Hej, to pieniądze!”\n\nZgarnęliśmy monety natłoczone wewnątrz lalki.\nDopóki zajmowaliśmy się monetami, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
       "kr_sha256": "2d523133d38be3babc06e4a2b1a555aaa7cbbcb65c4d38fb9b6332c80e5d2e4d",
       "en_sha256": "280f92fec6073ac8b6254ee61dba1f96d778d73eb37a8d6e82d7611be19c7df4",
       "origin": "ai"
     },
     "dataList[id=971089].options[#2].result[#1]": {
-      "pl": "Czy ten chuderlawy chwytak zdoła w ogóle unieść tę potężną maskotkę Bongy?\\n\\nNie miałem pewności, lecz ostrożnie prowadziłem chwytak i mimo wszystko spróbowałem pociągnąć.\\n\\nZe zsypu nagród dobiega brzęczący dźwięk, gdy lalka wpadła do środka.\\n\\n„Nie schodzi... Chyba jest zaklinowana.”\\n„Szwy musiały pójść na stronę—monety się sypią.”\\n<Podnieśmy je chociaż.>\\n\\nDopóki liczyliśmy monety, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
+      "pl": "Czy ten chuderlawy chwytak zdoła w ogóle unieść tę potężną maskotkę Bongy?\n\nNie miałem pewności, lecz ostrożnie prowadziłem chwytak i mimo wszystko spróbowałem pociągnąć.\n\nZe zsypu nagród dobiega brzęczący dźwięk, gdy lalka wpadła do środka.\n\n„Nie schodzi... Chyba jest zaklinowana.”\n„Szwy musiały pójść na stronę—monety się sypią.”\n<Podnieśmy je chociaż.>\n\nDopóki liczyliśmy monety, melodia powoli cichła, i wkrótce zniknęła razem z maszyną.",
       "kr_sha256": "a81b2fec97394872b9b685e287656f26be0ebd06f9da819af4744694774f59a5",
       "en_sha256": "51a95fc984713d9c2ca30687792c837185a5d23a81ce2e7a579df519d85a2592",
       "origin": "ai"
     },
     "dataList[id=971110].desc": {
-      "pl": "„Uhm, wybaczcie...”\\n\\nGdy leniwie rozglądaliśmy się po ulicach S Corp., młody człowiek, po chwili krępującej się i wahania, podszedł do nas i poprosił o pomoc.\\n\\nMłodzieniec wyjaśnił, że pragnąc podnieść własny stan, zdawał Egzamin Królewski—odpowiednik państwowej polityki zatrudnienia w S Corp.—i zdobył sobie wysoką ocenę.\\n\\nI tam zaczęły się jego kłopoty; o ile wiedział, ludzie, którzy zdali egzamin z rozmachem jak on, mieli pokryte koszty podróży do domu i mieli mieć przydzielonego przewodnika. Lecz chyba coś poszło nie tak, bo gdy opuszczał teren egzaminu, nikt nie był tam, by go odprowadzić.\\n\\nZdezorientowany nieoczekiwanym obrotem spraw, błądził od terenu egzaminu w poszukiwaniu przewodnika, stracił orientację i znalazł się w tych zaułkach.\\n\\nPyta, czy moglibyśmy pomóc mu z drogą... Co zrobimy?",
+      "pl": "„Uhm, wybaczcie...”\n\nGdy leniwie rozglądaliśmy się po ulicach S Corp., młody człowiek, po chwili krępującej się i wahania, podszedł do nas i poprosił o pomoc.\n\nMłodzieniec wyjaśnił, że pragnąc podnieść własny stan, zdawał Egzamin Królewski—odpowiednik państwowej polityki zatrudnienia w S Corp.—i zdobył sobie wysoką ocenę.\n\nI tam zaczęły się jego kłopoty; o ile wiedział, ludzie, którzy zdali egzamin z rozmachem jak on, mieli pokryte koszty podróży do domu i mieli mieć przydzielonego przewodnika. Lecz chyba coś poszło nie tak, bo gdy opuszczał teren egzaminu, nikt nie był tam, by go odprowadzić.\n\nZdezorientowany nieoczekiwanym obrotem spraw, błądził od terenu egzaminu w poszukiwaniu przewodnika, stracił orientację i znalazł się w tych zaułkach.\n\nPyta, czy moglibyśmy pomóc mu z drogą... Co zrobimy?",
       "kr_sha256": "908375d8b9c778c3b1d512d1f33e13d4cfe1c8fa130dfa96e8fc9898a221e07e",
       "en_sha256": "ef06fdd9fb743f681de1f8c24b2f01e3b443ec50dca422576ee3362a646351fa",
       "origin": "ai"
@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=971110].options[#0].result[#0]": {
-      "pl": "„Ach, wy również nie znacie tych ulic?”\\n\\nMłodzieniec odszedł, cmokając językiem z rozczarowania.\\n\\n„... Hmm.”\\n\\nLedwie młodzieniec zniknął nam z oczu, Bamboo-hatted Kim, który przemykał z tyłu grupy, nagle westchnął głęboko.\\n\\n„Maście coś do powiedzenia, Mentorze?”\\n„Uh, to... ja. To ja jestem tamtym młodzieńcem.”\\n\\n... To nagłe wyznanie na chwilę zbiło Grzeszników z tropu.\\n\\n„Byłem wtedy zarozumiałym głupcem, który z dumą wąchał własne gazy, nie wiedząc, jak absurdalnie wygląda.”\\n„Egzamin polegał na napisaniu rozprawy o pewnym człowieku, który dopuścił się zdrady wobec S Corp. Pełen jak zwykle głupiej pewności siebie, napisałem im długi paszkwil poniżający zdrajcę, by taka hańba już nigdy nie splamiła naszej historii...”\\n„... i dopiero po powrocie do domu pojąłem, kim on był. Któżby się spodziewał, że «zdrajca», którego okrutnie obnażyłem w egzaminie, to był mój własny przodek?”\\n\\n„T-to dlatego nie staraliście się o urząd, nawet po zdaniu egzaminu, bo...”\\n\\n„Jak miałem się odważyć, Aeng-du? Czemu myślisz, że żaden przewodnik nie ochoczył się prowadzić mojego głupiego dawnego ja?”\\n„Bo wszyscy w S Corp. poza mną już wiedzieli, co zrobiłem, kim jestem—łopatą, która sprzedała imię własnego przodka, by zdać egzamin.”\\n\\nKim szemrał spokojnie, jakby dzielił się lekko śmiesznym żartem, po czym szedł przed nami...\\n\\n„Lecz nie musieli mnie sromić do złamania pędzla, bo sam zrobiłem to wcześniej.”\\n\\n... szybko ukrywając drżącą dłoń pod drugą.",
+      "pl": "„Ach, wy również nie znacie tych ulic?”\n\nMłodzieniec odszedł, cmokając językiem z rozczarowania.\n\n„... Hmm.”\n\nLedwie młodzieniec zniknął nam z oczu, Bamboo-hatted Kim, który przemykał z tyłu grupy, nagle westchnął głęboko.\n\n„Maście coś do powiedzenia, Mentorze?”\n„Uh, to... ja. To ja jestem tamtym młodzieńcem.”\n\n... To nagłe wyznanie na chwilę zbiło Grzeszników z tropu.\n\n„Byłem wtedy zarozumiałym głupcem, który z dumą wąchał własne gazy, nie wiedząc, jak absurdalnie wygląda.”\n„Egzamin polegał na napisaniu rozprawy o pewnym człowieku, który dopuścił się zdrady wobec S Corp. Pełen jak zwykle głupiej pewności siebie, napisałem im długi paszkwil poniżający zdrajcę, by taka hańba już nigdy nie splamiła naszej historii...”\n„... i dopiero po powrocie do domu pojąłem, kim on był. Któżby się spodziewał, że «zdrajca», którego okrutnie obnażyłem w egzaminie, to był mój własny przodek?”\n\n„T-to dlatego nie staraliście się o urząd, nawet po zdaniu egzaminu, bo...”\n\n„Jak miałem się odważyć, Aeng-du? Czemu myślisz, że żaden przewodnik nie ochoczył się prowadzić mojego głupiego dawnego ja?”\n„Bo wszyscy w S Corp. poza mną już wiedzieli, co zrobiłem, kim jestem—łopatą, która sprzedała imię własnego przodka, by zdać egzamin.”\n\nKim szemrał spokojnie, jakby dzielił się lekko śmiesznym żartem, po czym szedł przed nami...\n\n„Lecz nie musieli mnie sromić do złamania pędzla, bo sam zrobiłem to wcześniej.”\n\n... szybko ukrywając drżącą dłoń pod drugą.",
       "kr_sha256": "2a21801b15673f90311109709837bb2bd6ff5d0d20c6abc01a6ad8aa453ad159",
       "en_sha256": "549e0a6caa320289212b12ca4ae7466e7cd2e9e034287fb3d2c6c921848960df",
       "origin": "ai"
@@ -421,7 +421,7 @@
       "origin": "ai"
     },
     "dataList[id=971111].desc": {
-      "pl": "Zmierzając ulicami S Corp., natrafiamy na młodego człowieka tulącego klingę, z pustym wzrokiem błądzącym po niebie.\\n\\n„... Ach.”\\n\\nNajwyraźniej nas wychwycił—odwrócił głowę w naszą stronę, przymierzył nas wzrokiem, po czym opadł z powrotem tam, gdzie siedział.\\n\\n„Przechodźcie obok. Nie zamierzam wam krzywdzić.”\\n\\nJego głos brzmi znajomo... lecz nie mogę przywołać, skąd go znam.\\n\\n„Nie szukaj objawienia w przepływających chmurach, bo nie mają odpowiedzi.”\\n\\nKim wystrzelił nieoczekiwanie, gdy mieliśmy mijać mężczyznę tulącego klingę.\\nA, więc tamten człowiek musi być...\\n\\n„... Czy mnie pan zna?”\\n„Czy trzeba cię znać, by dzielić się nieproszonymi radami? Ten nadgorliwy we mnie po prostu nie umie przejść obojętnie obok przegrywającej partii baduk.”\\n\\nMężczyzna rozszerzył oczy w krótkim zdziwieniu, po czym zaczął kontemplacyjnym głosem.\\n\\n„Jest pan graczem wyższego <i>danu</i> niż ja—to widać; więc jeśli pozwolicie, prosiłbym o radę.”\\n„Wstyd mi moich dawnych posunięć, bo były niehonorowe i zasługuje je wyśmianie; toteż zacząłem się zastanawiać, czy nie byłbym bardziej użyteczny jako klinga do wynajęcia...”\\n„Aż pewnego dnia człowiek o nieskalanej uczciwości, sprawiedliwa dusza, odnalazł mnie i poprosił, bym służył za jego klingę. Lecz obawiam się, że my brud może splamić i jego dłonie.”\\n„Co pan powie? Czy pan doradzi, bym skusił się na tę okazję i zagrał tę figurę? Albo...”",
+      "pl": "Zmierzając ulicami S Corp., natrafiamy na młodego człowieka tulącego klingę, z pustym wzrokiem błądzącym po niebie.\n\n„... Ach.”\n\nNajwyraźniej nas wychwycił—odwrócił głowę w naszą stronę, przymierzył nas wzrokiem, po czym opadł z powrotem tam, gdzie siedział.\n\n„Przechodźcie obok. Nie zamierzam wam krzywdzić.”\n\nJego głos brzmi znajomo... lecz nie mogę przywołać, skąd go znam.\n\n„Nie szukaj objawienia w przepływających chmurach, bo nie mają odpowiedzi.”\n\nKim wystrzelił nieoczekiwanie, gdy mieliśmy mijać mężczyznę tulącego klingę.\nA, więc tamten człowiek musi być...\n\n„... Czy mnie pan zna?”\n„Czy trzeba cię znać, by dzielić się nieproszonymi radami? Ten nadgorliwy we mnie po prostu nie umie przejść obojętnie obok przegrywającej partii baduk.”\n\nMężczyzna rozszerzył oczy w krótkim zdziwieniu, po czym zaczął kontemplacyjnym głosem.\n\n„Jest pan graczem wyższego <i>danu</i> niż ja—to widać; więc jeśli pozwolicie, prosiłbym o radę.”\n„Wstyd mi moich dawnych posunięć, bo były niehonorowe i zasługuje je wyśmianie; toteż zacząłem się zastanawiać, czy nie byłbym bardziej użyteczny jako klinga do wynajęcia...”\n„Aż pewnego dnia człowiek o nieskalanej uczciwości, sprawiedliwa dusza, odnalazł mnie i poprosił, bym służył za jego klingę. Lecz obawiam się, że my brud może splamić i jego dłonie.”\n„Co pan powie? Czy pan doradzi, bym skusił się na tę okazję i zagrał tę figurę? Albo...”",
       "kr_sha256": "20ee5f51120a2c8654edf9ead80ee8dca2aaa332006eb9e01e95779281c7ddc6",
       "en_sha256": "2edd6aaa8be98e7c3b42ec8d8a2f1ce36a70eda13b9abe60ff9f0c1ba0bcbb87",
       "origin": "ai"
@@ -445,7 +445,7 @@
       "origin": "ai"
     },
     "dataList[id=971111].options[#0].result[#0]": {
-      "pl": "„Wstyd ci może być dawnych posunięć, no i co z tego?”\\n\\n„Jaki masz wybór, jeśli nie dalej układać kamienie, skoro partia nie ma litości cofnąć posunięcia?”\\n\\n„A jeśli prowadzenie tej partii sprawi, że stracę wszystkie moje terytoria?”\\n\\n„To wycofaj się z gry.”\\n„Dałeś z siebie wszystko do końca, a jeśli i tak gorzko kończy, cóż poradzisz? Najmniej, co możesz, to grać, aż partia zostanie przerwana.”\\n„I tak grasz, płynąc z nurtem, prawda?”\\n\\n„…….”\\n„Choć dopiero się poznaliśmy, zdaje się, że twój wzrok wnika aż w moje kości, nieznajomy.”\\n„Przyjmij to na znak podziękowania za twoje «mieszać».”\\n\\nŻarówka jakby zaświeciła mu w głowie; światło błysnęło w oczach mężczyzny, czyli Bamboo-hatted Kim z przeszłości, i zerwał się na nogi i pędem ruszył, lecz nie wcześniej, nie wręczywszy nam czegoś.\\n\\n„... Nie tak, byś i tak mógł cokolwiek zmienić w biegu tej przegranej partii.”\\nChyba słyszałem, jak szemrał Kim.",
+      "pl": "„Wstyd ci może być dawnych posunięć, no i co z tego?”\n\n„Jaki masz wybór, jeśli nie dalej układać kamienie, skoro partia nie ma litości cofnąć posunięcia?”\n\n„A jeśli prowadzenie tej partii sprawi, że stracę wszystkie moje terytoria?”\n\n„To wycofaj się z gry.”\n„Dałeś z siebie wszystko do końca, a jeśli i tak gorzko kończy, cóż poradzisz? Najmniej, co możesz, to grać, aż partia zostanie przerwana.”\n„I tak grasz, płynąc z nurtem, prawda?”\n\n„…….”\n„Choć dopiero się poznaliśmy, zdaje się, że twój wzrok wnika aż w moje kości, nieznajomy.”\n„Przyjmij to na znak podziękowania za twoje «mieszać».”\n\nŻarówka jakby zaświeciła mu w głowie; światło błysnęło w oczach mężczyzny, czyli Bamboo-hatted Kim z przeszłości, i zerwał się na nogi i pędem ruszył, lecz nie wcześniej, nie wręczywszy nam czegoś.\n\n„... Nie tak, byś i tak mógł cokolwiek zmienić w biegu tej przegranej partii.”\nChyba słyszałem, jak szemrał Kim.",
       "kr_sha256": "d89f112fdb8bca5b265d4525e012232de8e3c7f3c7f9ae5da14e4bc2a3a372aa",
       "en_sha256": "3a914411e34c09687b1389258ab23e1f6cd337d61fa010ba09a09c1e43e0ba79",
       "origin": "ai"
@@ -487,7 +487,7 @@
       "origin": "ai"
     },
     "dataList[id=97111201].options[#0].result[#0]": {
-      "pl": "„... Nie jesteście?”\\n„W takim razie mogę... uznać was za nic innego jak szpiegów, którzy przeciekli do więzienia Królewskiego Dworu?”\\n\\nPędem zbywamy ucieczką, gdy kobieta, nie dawszy nam nawet sekundy na wyjaśnienie, rzuca się na nas z dobytą bronią.",
+      "pl": "„... Nie jesteście?”\n„W takim razie mogę... uznać was za nic innego jak szpiegów, którzy przeciekli do więzienia Królewskiego Dworu?”\n\nPędem zbywamy ucieczką, gdy kobieta, nie dawszy nam nawet sekundy na wyjaśnienie, rzuca się na nas z dobytą bronią.",
       "kr_sha256": "1b417ee9dbccef96b3898a356e1c5257c6c0300254118ef467f70d2a8696f60c",
       "en_sha256": "36e7c778c260356a4df71f67e4cc4c6db42ae85740e59c32d1ae928d1e1c8997",
       "origin": "ai"
@@ -505,7 +505,7 @@
       "origin": "ai"
     },
     "dataList[id=971112].desc": {
-      "pl": "Zauważam zarys figury, wpatrującej się bezmyślnie w ciemność nieoświetlonego więzienia.\\n\\n„Hah...”\\n\\nBamboo-hatted Kim wypuszcza westchnienie, lecz nim zdąży je w pełni wydychać...\\n\\n„Kto tam?!”\\n\\nOstry krzyk przecina stęchłe powietrze. Ktoś tu chyba nas wychwycił.\\n\\nCo zrobimy?",
+      "pl": "Zauważam zarys figury, wpatrującej się bezmyślnie w ciemność nieoświetlonego więzienia.\n\n„Hah...”\n\nBamboo-hatted Kim wypuszcza westchnienie, lecz nim zdąży je w pełni wydychać...\n\n„Kto tam?!”\n\nOstry krzyk przecina stęchłe powietrze. Ktoś tu chyba nas wychwycił.\n\nCo zrobimy?",
       "kr_sha256": "548968ceaa8787fabbce0dd1559fbb9a5e5fc5642a958034b1c77c4836176438",
       "en_sha256": "ad70cf4dde86b46c2084ba83dc088ca1bb537234134c87ebb15589826fd39b89",
       "origin": "ai"
@@ -529,7 +529,7 @@
       "origin": "ai"
     },
     "dataList[id=971112].options[#0].result[#0]": {
-      "pl": "„Chociaż trochę włożyć pracy w wasze kłamstwa, co?!”\\n\\nWidać, że udawanie więziennych strażników tak jak my było kłamstwem zbyt łatwym do obalenia...\\n\\nPędem zbywamy ucieczką, gdy kobieta czerwona z gniewu goni nas z dobraną klingą.",
+      "pl": "„Chociaż trochę włożyć pracy w wasze kłamstwa, co?!”\n\nWidać, że udawanie więziennych strażników tak jak my było kłamstwem zbyt łatwym do obalenia...\n\nPędem zbywamy ucieczką, gdy kobieta czerwona z gniewu goni nas z dobraną klingą.",
       "kr_sha256": "67f5e1bcb04ef4da66696ae4e62c468e1f1bdbe7094ea50223239f09b0ab1d52",
       "en_sha256": "468d4d2d1b2298ef2555fde05f62eab7a581cea20c5a6282525b4f0b303494c0",
       "origin": "ai"
@@ -547,7 +547,7 @@
       "origin": "ai"
     },
     "dataList[id=971112].options[#1].result[#0]": {
-      "pl": "„... Nie jesteście więziennymi strażnikami.”\\n\\nKobieta, która nas zawołała, stała chwilę, niedbalo próbując nas wymierzyć, choć staliśmy z dobytą bronią. Potem szła ku nam krokiem, którego nie można nazwać agresywnym.\\n\\nLecz zamiast z nami gadać, zawołała figurę siedzącą w więzieniu.\\n\\n„Radzisz wyjaśnić? Kim oni są? I... co się wydarzyło?”\\n\\nJednostronna rozmowa trwała chwilę, gdy próbowała różnych kolejów pytań, by zagadać figurę w celi, lecz nie przyniosło to nic.\\n\\n„... Hah. Jakby gadać ze zwłoką dawno umarłą.”\\n\\nWypuściła zirytowane westchnienie, po czym odwróciła się do nas.",
+      "pl": "„... Nie jesteście więziennymi strażnikami.”\n\nKobieta, która nas zawołała, stała chwilę, niedbalo próbując nas wymierzyć, choć staliśmy z dobytą bronią. Potem szła ku nam krokiem, którego nie można nazwać agresywnym.\n\nLecz zamiast z nami gadać, zawołała figurę siedzącą w więzieniu.\n\n„Radzisz wyjaśnić? Kim oni są? I... co się wydarzyło?”\n\nJednostronna rozmowa trwała chwilę, gdy próbowała różnych kolejów pytań, by zagadać figurę w celi, lecz nie przyniosło to nic.\n\n„... Hah. Jakby gadać ze zwłoką dawno umarłą.”\n\nWypuściła zirytowane westchnienie, po czym odwróciła się do nas.",
       "kr_sha256": "4f0d2ffa376ae9a551f426928c0a7f50042822aad26abc4af931cb38433c39f2",
       "en_sha256": "57e2bbcb4cabe0c7785b795233caef7b068280b21fe3ae0ec1451b54ae3fce39",
       "origin": "ai"

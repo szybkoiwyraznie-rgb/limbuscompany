@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=971038].desc": {
-      "pl": "Wśród tego miejsca wypełnionego błękitną aurą, mroczny byt zbliża się do nas i wyciąga rękę.\\n\\nNa dłoni bytu jest nabój. Pulsuje przeczuciem złowrogiej aury.\\n\\n'To magiczny nabój, który nigdy nie chybi — bez względu na wszystko.'\\n\\n'Lecz... ma jeden warunek. Ostatni nabój zawsze poleci ku temu, kogo kochasz najbardziej.'\\n\\n'Jeśli wciąż chcecie wystrzelić ten nabój, albo macie kogoś, w kogo chcielibyście strzelać... mogę wam to przyznać.",
+      "pl": "Wśród tego miejsca wypełnionego błękitną aurą, mroczny byt zbliża się do nas i wyciąga rękę.\n\nNa dłoni bytu jest nabój. Pulsuje przeczuciem złowrogiej aury.\n\n'To magiczny nabój, który nigdy nie chybi — bez względu na wszystko.'\n\n'Lecz... ma jeden warunek. Ostatni nabój zawsze poleci ku temu, kogo kochasz najbardziej.'\n\n'Jeśli wciąż chcecie wystrzelić ten nabój, albo macie kogoś, w kogo chcielibyście strzelać... mogę wam to przyznać.",
       "kr_sha256": "dd6f5b91c95e8d8548cf2aa6523843cbb3ac151462a5a8c58d9ed21ed94076c5",
       "en_sha256": "2b32119d9263f6754227c5e1205a29719d8c6ab266831e9513b03cfbe311d824",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=971039].desc": {
-      "pl": "Z bliska dobiega odgłos strzału.\\n\\nGdy poszukamy źródła dźwięku, zastajemy tylko krwawe pozostałości bitwy.\\n\\nWalczący musieli już opuścić miejsce; tu jest cicho.\\n\\nKilka kół zębatych, teraz martwych, leży porozrzucanych na zakrwawionej podłodze.\\n\\nWśród nich dostrzegamy jeden nietknięty fotel.\\n\\nNa fotelu obraca się wciąż jedno koło zębate.",
+      "pl": "Z bliska dobiega odgłos strzału.\n\nGdy poszukamy źródła dźwięku, zastajemy tylko krwawe pozostałości bitwy.\n\nWalczący musieli już opuścić miejsce; tu jest cicho.\n\nKilka kół zębatych, teraz martwych, leży porozrzucanych na zakrwawionej podłodze.\n\nWśród nich dostrzegamy jeden nietknięty fotel.\n\nNa fotelu obraca się wciąż jedno koło zębate.",
       "kr_sha256": "23c1d3fcdcb42651ea1eabfbfca46905e158391dc6ff99450e1e549ffa8444eb",
       "en_sha256": "4b2ae367204f5fe88fea3522443fb21584ca1cfe8e94000073a10d85df8cdd42",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=971040].desc": {
-      "pl": "Znaleźliśmy się w miejscu, które zdaje się być dość pustym budynkiem biurowym.\\n\\nWewnątrz widać Fixerów, dyskutujących o szczegółach nadchodzącego kontraktu.\\n\\n'Zrozumiano. Weźmiemy na ten kontrakt tylko dwie snajperki.'\\n\\n'Uważam, że na wszelki wypadek warto zabrać karabin szturmowy.'\\n\\n'No to bierzemy i to.'\\n\\nGdy tylko dyskusja się skończyła, Fixerzy chwycili swoje paki i opuścili pokój.",
+      "pl": "Znaleźliśmy się w miejscu, które zdaje się być dość pustym budynkiem biurowym.\n\nWewnątrz widać Fixerów, dyskutujących o szczegółach nadchodzącego kontraktu.\n\n'Zrozumiano. Weźmiemy na ten kontrakt tylko dwie snajperki.'\n\n'Uważam, że na wszelki wypadek warto zabrać karabin szturmowy.'\n\n'No to bierzemy i to.'\n\nGdy tylko dyskusja się skończyła, Fixerzy chwycili swoje paki i opuścili pokój.",
       "kr_sha256": "30694244bdcf739bd3a76ba5b73d51f241092472737cbadd9b8ce910f794b947",
       "en_sha256": "f86c109722645ce75e58895e3e49ada7dc5b2b22eb583d39e25549a3512fefb4",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=971041].desc": {
-      "pl": "Słyszę odgłosy składania broni i przewracania stron książek.\\n\\nTo miejsce zdaje się być jakimś obiekt edukacyjnym. Dość poważnym, dodajmy.\\n\\nMoże Grzesznicy mogą czegoś się nauczyć od jednego z instruktorów.",
+      "pl": "Słyszę odgłosy składania broni i przewracania stron książek.\n\nTo miejsce zdaje się być jakimś obiekt edukacyjnym. Dość poważnym, dodajmy.\n\nMoże Grzesznicy mogą czegoś się nauczyć od jednego z instruktorów.",
       "kr_sha256": "2a59df7f89dc03d0019cd2ef27d17e170ac5cfef545256b2cdbecfa6ffa91774",
       "en_sha256": "05c187768383b817a993371853e518c65056f381af4881aba5e4b341ea7a890d",
       "origin": "ai"

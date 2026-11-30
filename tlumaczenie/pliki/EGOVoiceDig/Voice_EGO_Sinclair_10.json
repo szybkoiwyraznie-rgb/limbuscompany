@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_21007_1].dlg": {
-      "pl": "Czemu więc nie spróbujesz nabijać się na nią sam.\\nPoczuj, jak to jest, gdy ktoś cię przeklina...",
+      "pl": "Czemu więc nie spróbujesz nabijać się na nią sam.\nPoczuj, jak to jest, gdy ktoś cię przeklina...",
       "kr_sha256": "86f4f8968cda2f7bb3c3d7b74d0b0e8a16f32e7f0e613428949242e1538605f8",
       "en_sha256": "072ca0d78d75edcba47f59f4627528557da1c710593e09f92ceb1b03ae426a2d",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_21009_1].dlg": {
-      "pl": "Wiem, że boli, ale proszę, przestań się szarpać...!\\nObiecuję — nic nie stworzy tak intrygującej muzyki, jak człowiek...\\nNic!",
+      "pl": "Wiem, że boli, ale proszę, przestań się szarpać...!\nObiecuję — nic nie stworzy tak intrygującej muzyki, jak człowiek...\nNic!",
       "kr_sha256": "14539ff76c7c122e02f0c7ff4b2df2ae6a4034db346aca3c5604cfd53047e1c8",
       "en_sha256": "c0ca5442ebbcbf32985b2638d4e792ea2ba0b8b77ceb46f8b2f63cf8f83c0a89",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_21009_3].dlg": {
-      "pl": "Obiecuję — nic nie stworzy tak intrygującej muzyki, jak człowiek...\\nNic!",
+      "pl": "Obiecuję — nic nie stworzy tak intrygującej muzyki, jak człowiek...\nNic!",
       "kr_sha256": "95fe9c40e67f658c6bf7dc6ed7958d67e5d5e7f3d75f329d64ce33c6c93cc1a4",
       "en_sha256": "8f0d46d6b02b199d5e7540db53f693b4a5a73765dfc381c9abb4d5527179357d",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_21008_1].dlg": {
-      "pl": "Ziemia nie zna kary za twe grzechy.\\nZamknij oczy, teraz. Przyjmij odwety niebios.",
+      "pl": "Ziemia nie zna kary za twe grzechy.\nZamknij oczy, teraz. Przyjmij odwety niebios.",
       "kr_sha256": "13154adea5f2a612c5112f8f08e6e015c148e8a3e020c799200af67ca5155288",
       "en_sha256": "a00e4306977a76e9a16083a2111fb2a8f2d8395908a6f78150720cd8a0e89b97",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_21009_1].dlg": {
-      "pl": "Tędy, jeszcze trochę bliżej... Hahah! Idealnie!\\nTen krzyk, wplatający się w akord nonowy! Taka cudowna... harmonia.",
+      "pl": "Tędy, jeszcze trochę bliżej... Hahah! Idealnie!\nTen krzyk, wplatający się w akord nonowy! Taka cudowna... harmonia.",
       "kr_sha256": "a318f00ad5fca7458941a408df9f1967c9c57153fe8dbcc6f348e96e069cc80d",
       "en_sha256": "bdc9d208aa71ddc87349145e3fcf0b6a6052d4f0e1f14377ae208025c8463523",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_21009_3].dlg": {
-      "pl": "Hahah! Idealnie!\\nTen krzyk, wplatający się w akord nonowy!",
+      "pl": "Hahah! Idealnie!\nTen krzyk, wplatający się w akord nonowy!",
       "kr_sha256": "fb2e1ba82bb0117477198bbc4012661882188a2a197e23588b2882545c645323",
       "en_sha256": "d99c0e6234d462fc56bd01898602e3ab32cda7007a0dbc82b4f9235d5fbcd649",
       "origin": "ai"

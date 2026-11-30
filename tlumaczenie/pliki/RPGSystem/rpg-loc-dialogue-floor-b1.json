@@ -805,7 +805,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#39].text": {
-      "pl": "Odcięcie ramienia Gregora? Czy to w ogóle możliwe tutaj...?\\n",
+      "pl": "Odcięcie ramienia Gregora? Czy to w ogóle możliwe tutaj...?\n",
       "kr_sha256": "461e0d1b368993de1a44b3ea6998afd41c45556c32a7c1718bc4de6a9fcc36b1",
       "en_sha256": "97c19c8b537c2668d82510260804c2d46cf5df4c0ff9dd3285722127ef824502",
       "origin": "ai"
@@ -3061,7 +3061,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1071].texts[#1].text": {
-      "pl": "Zapukano w drzwi.\\nPośpieszne kroki uciekają na dźwięk, a wtedy obecność znika.",
+      "pl": "Zapukano w drzwi.\nPośpieszne kroki uciekają na dźwięk, a wtedy obecność znika.",
       "kr_sha256": "3cc356c73254ce5d347c78e5b1466a3affe7739677f57ca3351849eb52ac3f6a",
       "en_sha256": "10da556b52ce89bd7f5039fefb5312569ef41bcad61cf32928d48216f2e73281",
       "origin": "ai"

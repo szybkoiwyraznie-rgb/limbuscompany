@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=971051].desc": {
-      "pl": "Noc pogłębia się.\\n\\nJadeitowe światło prześwituje przez okno pod dławiącym bezksiężycowym nocnym niebem.\\n\\nGdy rozmawiałem z Grzesznikiem, coś nagle zatarło światło.\\n\\nStojąc na czujność, ktoś wbiegł do pokoju i wymachnął ostrzowym narzędziem.\\n\\nNa szczęście Grzesznik, dobywszy broni, zablokował atak intruza.\\n\\nChyba uznali, że misja poniosła fiasko.\\n\\nPrzeciwnik patrzył na nas w ciszy przez chwilę, po czym zaczął umykać w ciemności.",
+      "pl": "Noc pogłębia się.\n\nJadeitowe światło prześwituje przez okno pod dławiącym bezksiężycowym nocnym niebem.\n\nGdy rozmawiałem z Grzesznikiem, coś nagle zatarło światło.\n\nStojąc na czujność, ktoś wbiegł do pokoju i wymachnął ostrzowym narzędziem.\n\nNa szczęście Grzesznik, dobywszy broni, zablokował atak intruza.\n\nChyba uznali, że misja poniosła fiasko.\n\nPrzeciwnik patrzył na nas w ciszy przez chwilę, po czym zaczął umykać w ciemności.",
       "kr_sha256": "10bc0b3965fbafedb4931923d280f30baf4a63e2d1e29f4ff24c007e8803a727",
       "en_sha256": "07fabea8e960ff4d86e9bf29d0c71551d261b3c630b85e704d305d3027f909ea",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=971052].desc": {
-      "pl": "Spostrzegamy zauszników Middle stojących w oddali, dyskutujących o czymś.\\n\\nPrawdopodobnie szukają celu, który zapisano w ich Księdze Zemsty.\\n\\nGdy się zbliżamy, zatrzymują nas na miejscu i pokazują nam zdjęcie.\\n\\n„Widzieliście kiedyś takiego gościa?”",
+      "pl": "Spostrzegamy zauszników Middle stojących w oddali, dyskutujących o czymś.\n\nPrawdopodobnie szukają celu, który zapisano w ich Księdze Zemsty.\n\nGdy się zbliżamy, zatrzymują nas na miejscu i pokazują nam zdjęcie.\n\n„Widzieliście kiedyś takiego gościa?”",
       "kr_sha256": "725121c40ffa46d04214d21b7f92b6b7421b43718b8fe910563a917795541d15",
       "en_sha256": "39ae884622d3d7b8fc9d26123b1545213a1406392f4c6922064099cef71ff132",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=971053].desc": {
-      "pl": "Zastajemy ciemne wnętrze.\\n\\nLudzie w ciemnych ubiorach stoją w grupie. Wszyscy noszą słomkowe kapelusze.\\n\\nZdaje się, że ta grupa oczekuje wrogów; zajętym tempem przygotowują coś.\\n\\n„Przechwyciliśmy wiedzę, że ktoś dzisiejszej nocy pójdzie za naszym panem.”\\n\\n„Zespół rezerwowy, zostańcie tu i czekajcie na następny rozkaz.”\\n\\n„Zespół operacyjny, udajcie się do punktów infiltracji wroga i przygotujcie ich przybycie.”\\n\\n„Wszyscy znacie swoje misje. Trzymajcie się ich.”",
+      "pl": "Zastajemy ciemne wnętrze.\n\nLudzie w ciemnych ubiorach stoją w grupie. Wszyscy noszą słomkowe kapelusze.\n\nZdaje się, że ta grupa oczekuje wrogów; zajętym tempem przygotowują coś.\n\n„Przechwyciliśmy wiedzę, że ktoś dzisiejszej nocy pójdzie za naszym panem.”\n\n„Zespół rezerwowy, zostańcie tu i czekajcie na następny rozkaz.”\n\n„Zespół operacyjny, udajcie się do punktów infiltracji wroga i przygotujcie ich przybycie.”\n\n„Wszyscy znacie swoje misje. Trzymajcie się ich.”",
       "kr_sha256": "7bf48e0dc1e42a949b89aab09d70123550868ac798268ff75cd720120cc34b1f",
       "en_sha256": "3ecab32acdf3fc89340abd7dd7029498ec0c64dbfd2afbad11cc11de4ed55208",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=971054].desc": {
-      "pl": "To ta godzina nocy, w której niemożliwe staje się zgadnięcie czasu.\\n\\nWysiedliśmy z autobusu na rekonesans, gdy czuję nagły, złowieszczy wstrząs.\\n\\nOdwracam wzrok ku źródłu wstrząsu, tylko by zobaczyć masową falę Sweeperów pędzącą ku nam, migając czerwonymi światłami.\\n\\nZmiotą wszystko na czysto, gdzie przejdą.\\n\\nIm dłużej się wahamy, tym bliżej są.",
+      "pl": "To ta godzina nocy, w której niemożliwe staje się zgadnięcie czasu.\n\nWysiedliśmy z autobusu na rekonesans, gdy czuję nagły, złowieszczy wstrząs.\n\nOdwracam wzrok ku źródłu wstrząsu, tylko by zobaczyć masową falę Sweeperów pędzącą ku nam, migając czerwonymi światłami.\n\nZmiotą wszystko na czysto, gdzie przejdą.\n\nIm dłużej się wahamy, tym bliżej są.",
       "kr_sha256": "4abb286712ae84ccd1c8c87812bac4f4ad9bd3b5104ee69c45b6c10ec761a1c8",
       "en_sha256": "7b75d79f186c11a67ab425842ed462227a1b4e9d8dc5ccbf4a4958d869fcee52",
       "origin": "ai"
@@ -115,13 +115,13 @@
       "origin": "ai"
     },
     "dataList[id=971054].options[#1].result[#0]": {
-      "pl": "Jedynie sprintem z powrotem do Mephistophelesa zdołaliśmy wejść wszyscy do środka.\\n\\nNieustępliwa fala Sweeperów mija nas chwilę po zamknięciu za nami drzwi.",
+      "pl": "Jedynie sprintem z powrotem do Mephistophelesa zdołaliśmy wejść wszyscy do środka.\n\nNieustępliwa fala Sweeperów mija nas chwilę po zamknięciu za nami drzwi.",
       "kr_sha256": "6807af1aab0b575c19dd32a2f912e378d80fa1d3d4bc93360764e21192f20c7b",
       "en_sha256": "824f7f064f927351280a715eb022d40805ba61fcb2dae88a68122b10320db666",
       "origin": "ai"
     },
     "dataList[id=971054].options[#1].result[#1]": {
-      "pl": "Sprintem wracamy do Mephistophelesa, lecz zdaje się, że byliśmy sekundę za późno.\\n\\nNie mamy nawet czasu się odwrócić, nim plaga nas przytłoczyła.",
+      "pl": "Sprintem wracamy do Mephistophelesa, lecz zdaje się, że byliśmy sekundę za późno.\n\nNie mamy nawet czasu się odwrócić, nim plaga nas przytłoczyła.",
       "kr_sha256": "9cf8a8b9d281b7e165a5d0511c0606c3bf0db8a2d47bbb22a0ec0a2361b98857",
       "en_sha256": "9001b2d1b5738cf2615da898e9fd09d0d6347dd0541d5516f5150417e4559067",
       "origin": "ai"

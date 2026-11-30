@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=128801].desc": {
-      "pl": "<i>Pewnego dnia zasiane przez niego ziarna pszenicy nie wykiełkowały.\\nPewnego dnia przestał czuć między oddechami woń życia.</i>\\n\\n<i>Toteż płynie pod prąd, polując na fale.\\nSzuka fal, karci je i ostatecznie doprowadza do ich zguby.</i>\\n\\nPo tym, jak przez głębie Amiyi przesmyknęły się słabe wspomnienia,\\nrycerz Seaborn wymierza wielką włócznię w wynurzone Sea Terrors.\\n\\nDrga, jakby czuł wstręt, lecz nie przestaje.\\n\\n\"Zagradzacie drogę i przykrywacie lądy.\"\\n\"Nie wolno tak.\"\\n\"To jest... ląd.\"\\n\\nRycerz i Sea Terrors nie zdają się być po tej samej stronie.\\nMoże da się z nim porozmawiać?",
+      "pl": "<i>Pewnego dnia zasiane przez niego ziarna pszenicy nie wykiełkowały.\nPewnego dnia przestał czuć między oddechami woń życia.</i>\n\n<i>Toteż płynie pod prąd, polując na fale.\nSzuka fal, karci je i ostatecznie doprowadza do ich zguby.</i>\n\nPo tym, jak przez głębie Amiyi przesmyknęły się słabe wspomnienia,\nrycerz Seaborn wymierza wielką włócznię w wynurzone Sea Terrors.\n\nDrga, jakby czuł wstręt, lecz nie przestaje.\n\n\"Zagradzacie drogę i przykrywacie lądy.\"\n\"Nie wolno tak.\"\n\"To jest... ląd.\"\n\nRycerz i Sea Terrors nie zdają się być po tej samej stronie.\nMoże da się z nim porozmawiać?",
       "kr_sha256": "c40788b9b4052013ca5dfd096da539646daf9a1e5ea3bd5733b06ea6c9ad77fe",
       "en_sha256": "b2efe292d35b9ddd46b9cea9fb983410a9a625f9cb4d8a52d5d4dfb250906f71",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=128801].options[#1].result[#0]": {
-      "pl": "<i>Morze odpowiada rycerzowi milczeniem.\\nI naszą odpowiedź przyjmie rycerz w milczeniu.</i>",
+      "pl": "<i>Morze odpowiada rycerzowi milczeniem.\nI naszą odpowiedź przyjmie rycerz w milczeniu.</i>",
       "kr_sha256": "928bb603c0f4e9b0e71617941dbac67c1962d29a0308969c329ee1f2523fb77e",
       "en_sha256": "5759db776f42907baa28c8cf09ef4417ea9e76c33ddb9c63d7a6d33b68215840",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=128802].desc": {
-      "pl": "Natarcie Grzeszników na rycerza słabnie.\\n\\nChoć nie łączy nas z rycerzem nic wspólnego...\\npod bladym światłem z jego rykiem rozlewa się lodowata samotność.\\n\\n<i>Czym jesteśmy w jego oczach — falą czy skałą?\\nMorze moczy nasze połki, nie dając czasu na odpowiedź.</i>",
+      "pl": "Natarcie Grzeszników na rycerza słabnie.\n\nChoć nie łączy nas z rycerzem nic wspólnego...\npod bladym światłem z jego rykiem rozlewa się lodowata samotność.\n\n<i>Czym jesteśmy w jego oczach — falą czy skałą?\nMorze moczy nasze połki, nie dając czasu na odpowiedź.</i>",
       "kr_sha256": "0f51b0860d668ec1e455bd0d144aa13ebabbac1408bd9c4d2111593c2786975e",
       "en_sha256": "e0437b9205cfe1ac22a78cfddda314990743daceea9116e716642edad2d1c5d4",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=128802].options[#1].result[#0]": {
-      "pl": "<i>Szarża rycerza przebija wichr jak niepowstrzymana fala.\\nSamotności nie można było podzielić.</i>",
+      "pl": "<i>Szarża rycerza przebija wichr jak niepowstrzymana fala.\nSamotności nie można było podzielić.</i>",
       "kr_sha256": "5dc4485006ef7076d51b1205c43a433e37cc2e0356e0145eecda881a02510fcf",
       "en_sha256": "a093aee78fbe7ebc5b8897b5ee3d0de188c5c02ec4eeb344cdda027f39af1756",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=128803].desc": {
-      "pl": "Rycerz dosiada dziko rżącego konia.\\nWłócznia wzniesiona, rycerz dzieli fale i pędzi przez morze.\\n\\n\"Tak nie będziemy w stanie...\"\\n\"Zatrzymajcie go, proszę... choć na sekundę.\"\\n\\nIrene wymierza działko ręczne w rycerza.\\nI cel, i wola falują w rytm fal.\\n\\n<i>Potrzebujemy tylko chwili.\\nPowalajcie fale.\\nCelujcie w nogi, nie we włócznię.</i>",
+      "pl": "Rycerz dosiada dziko rżącego konia.\nWłócznia wzniesiona, rycerz dzieli fale i pędzi przez morze.\n\n\"Tak nie będziemy w stanie...\"\n\"Zatrzymajcie go, proszę... choć na sekundę.\"\n\nIrene wymierza działko ręczne w rycerza.\nI cel, i wola falują w rytm fal.\n\n<i>Potrzebujemy tylko chwili.\nPowalajcie fale.\nCelujcie w nogi, nie we włócznię.</i>",
       "kr_sha256": "cb3ffaed9161d459209b0d8996a5292b32ef944cc8cdcb2fc65b4b70ef937434",
       "en_sha256": "4222acb5f1a55dea8f9d4238c982ddce32fd6a3a86e1ed1aa67d24959b8f274c",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=128803].options[#1].result[#0]": {
-      "pl": "Wysokie, potężne rżenie niesie się echem.\\nKoń rycerza przestrzega przed czymś.",
+      "pl": "Wysokie, potężne rżenie niesie się echem.\nKoń rycerza przestrzega przed czymś.",
       "kr_sha256": "00b8231c95f15fffa4dd122e066a65e4ebb2d993f5c266292f5d89a575933e9b",
       "en_sha256": "aa3e47f963d9dc066bb30437560e04eb7d762bf9bbbaa21e55db50f29afc34d6",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=129701].desc": {
-      "pl": "Rozpacz, której doświadczyła Mayors.\\n\\nObrzydzenie wobec złej woli ludzi.\\n\\nI nadzieja na światło odnalezione między nimi.\\n\\nNiezliczone emocje i wspomnienia wynurzają się na powierzchnię głębi Amiyi, po czym znikają pod nią.\\n\\nA te wszystkie myśli, które przywołała Amiya, sączą się też do mnie bez filtrów.\\n\\n\"... Grzechy, które ludzie popełnili, nie znikną.\"\\n\\n\"Zła wola, którą nosi ludzkość, też będzie się rozprzestrzeniać bez końca.\"\\n\\n\"Lecz fale, które pani Mayors chce przywołać, by je zgasić...\"\\n\\n\"... połkną ludzkość, cywilizację... i miasto, z którego pochodzicie.\"\\n\\n\"Uważam... że tak nie może być.\"\\n\\n\"Chyba że Dante i ludzie z Limbus Company tak sobie życzą.\"\\n\\nTo nie to samo, co wtedy, gdy wydobywałem E.G.O.\\n\\nZamiast światła przed nami zapada drobny cień mroku.",
+      "pl": "Rozpacz, której doświadczyła Mayors.\n\nObrzydzenie wobec złej woli ludzi.\n\nI nadzieja na światło odnalezione między nimi.\n\nNiezliczone emocje i wspomnienia wynurzają się na powierzchnię głębi Amiyi, po czym znikają pod nią.\n\nA te wszystkie myśli, które przywołała Amiya, sączą się też do mnie bez filtrów.\n\n\"... Grzechy, które ludzie popełnili, nie znikną.\"\n\n\"Zła wola, którą nosi ludzkość, też będzie się rozprzestrzeniać bez końca.\"\n\n\"Lecz fale, które pani Mayors chce przywołać, by je zgasić...\"\n\n\"... połkną ludzkość, cywilizację... i miasto, z którego pochodzicie.\"\n\n\"Uważam... że tak nie może być.\"\n\n\"Chyba że Dante i ludzie z Limbus Company tak sobie życzą.\"\n\nTo nie to samo, co wtedy, gdy wydobywałem E.G.O.\n\nZamiast światła przed nami zapada drobny cień mroku.",
       "kr_sha256": "284d89a5ec88bee12fedf45e92ac1771dde8fc74496ff55ca57420dfb3651bdc",
       "en_sha256": "38add6fba2669710622ac288251c8c1cfa36b7dce6c2654ca5981facb70b4dc1",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=129702].desc": {
-      "pl": "Fale porwały okna na przeszłość Mayors, rychło pożerając je z pola widzenia.\\n\\nWygląda to niemal tak, jakby Mayors i dungeon głębin — nie, ocean sam w sobie — zlewały się w jedno.\\n\\n\"Większość Zniekształconych, które spotkała drużyna autobusu, przybrała formę ogólnie pojętej 'istoty żywej'.\"\\n\\n\"Lecz nie ma nic, co powstrzymałoby formę Zniekształconego przed przełamaniem tej granicy — kształt może być dowolny, według pragnień jednostki.\"\\n\\n\"Jeśli jej Zniekształcenie będzie się dalej pogłębiać... może w końcu skorodować tę samą przestrzeń, w której stoimy.\"\\n\\nGdy łapaliśmy oddech, z drżącej głębi potoczyło się na ziemię kilka małych maszyn.\\n\\nChyba te tajemnicze maszyny z domu Mayors, które widzieliśmy, prześwitując jej wspomnienia.\\n\\nMaszyny wciąż głośno buczały, jakby fale je połamały...\\n\\nNa gniazdach po bokach maszyn widziały się rozmaite przyrządy.\\n\\n\"Choć wyglądają drogo... to w jakiej obfitości.\"\\n\\n\"No wiecie. Może jest jak ci Fixerzy, co to oszaleli na punkcie kupowania każdego nowego sprzętu prosto z Workshop.\"\\n\\n\"He, tu jest napisane... \"Little Handy\".\"\\n\\n\"Struktura dziwnie podobna do \"Hand of the Saint\", którą przyniósł Inkwizytor.\"\\n\\n\"O rety! Czyż ta cudowna, tajemnicza maszyna zdoła wesprzeć nas w bitwach?!\"\\n\\nRhodes Island, tamująca hordy Sea Terrors, na pierwszy rzut oka nie ma ani chwili wytchnienia.\\n\\nLepiej zabrać tylko jedną, a resztę pozostawić im.\\n\\nPo krótkiej naradzie z Grzesznikami postanowiliśmy zabrać zaledwie jedną maszynę.",
+      "pl": "Fale porwały okna na przeszłość Mayors, rychło pożerając je z pola widzenia.\n\nWygląda to niemal tak, jakby Mayors i dungeon głębin — nie, ocean sam w sobie — zlewały się w jedno.\n\n\"Większość Zniekształconych, które spotkała drużyna autobusu, przybrała formę ogólnie pojętej 'istoty żywej'.\"\n\n\"Lecz nie ma nic, co powstrzymałoby formę Zniekształconego przed przełamaniem tej granicy — kształt może być dowolny, według pragnień jednostki.\"\n\n\"Jeśli jej Zniekształcenie będzie się dalej pogłębiać... może w końcu skorodować tę samą przestrzeń, w której stoimy.\"\n\nGdy łapaliśmy oddech, z drżącej głębi potoczyło się na ziemię kilka małych maszyn.\n\nChyba te tajemnicze maszyny z domu Mayors, które widzieliśmy, prześwitując jej wspomnienia.\n\nMaszyny wciąż głośno buczały, jakby fale je połamały...\n\nNa gniazdach po bokach maszyn widziały się rozmaite przyrządy.\n\n\"Choć wyglądają drogo... to w jakiej obfitości.\"\n\n\"No wiecie. Może jest jak ci Fixerzy, co to oszaleli na punkcie kupowania każdego nowego sprzętu prosto z Workshop.\"\n\n\"He, tu jest napisane... \"Little Handy\".\"\n\n\"Struktura dziwnie podobna do \"Hand of the Saint\", którą przyniósł Inkwizytor.\"\n\n\"O rety! Czyż ta cudowna, tajemnicza maszyna zdoła wesprzeć nas w bitwach?!\"\n\nRhodes Island, tamująca hordy Sea Terrors, na pierwszy rzut oka nie ma ani chwili wytchnienia.\n\nLepiej zabrać tylko jedną, a resztę pozostawić im.\n\nPo krótkiej naradzie z Grzesznikami postanowiliśmy zabrać zaledwie jedną maszynę.",
       "kr_sha256": "8680c6fba2d35ba81325375a022849210b4fb37fb56ff34f3c02d94b0d5ed7d7",
       "en_sha256": "e849b908af65dfca8db7e07ad7dcfe6c8fb8115319310464a7704991e81fff3e",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=129702].options[#0].result[#0]": {
-      "pl": "\"Wykryto Wilderness Survival Module. Aktywuję rozkaz przetrwania.\"\\n\\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
+      "pl": "\"Wykryto Wilderness Survival Module. Aktywuję rozkaz przetrwania.\"\n\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
       "kr_sha256": "f6b2ce19a2bce1fa0b3619ca9e11620d01319681553469a9979b63b2f774145e",
       "en_sha256": "5508a7aeaf0c3421c5cb153d654f87902e1cf9931b25819b7a462742550ec253",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=129702].options[#1].result[#0]": {
-      "pl": "\"Wykryto Housekeeping Assistant Module. Przełączam Hand of the Saint w tryb patrolowania.\"\\n\\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
+      "pl": "\"Wykryto Housekeeping Assistant Module. Przełączam Hand of the Saint w tryb patrolowania.\"\n\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
       "kr_sha256": "2f2b17a0697b6722365401c811530fef6604539071ca9488ca83130104a4b6e0",
       "en_sha256": "eedd8d712d4ba968e866bad313e669832b5bfc0eb378218504182d02400856b4",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=129702].options[#2].result[#0]": {
-      "pl": "\"Wykryto Incremental Motion Firmware. Aktywuję rozkaz blokady.\"\\n\\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
+      "pl": "\"Wykryto Incremental Motion Firmware. Aktywuję rozkaz blokady.\"\n\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
       "kr_sha256": "02ef06cee31a06a976fc6030038c17197eaaa88223e29280890a564b5237ecdc",
       "en_sha256": "03091ca06d2dff7b58e62552ce76b61458d4c56274ad516ce5da292645c9939f",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=129702].options[#3].result[#0]": {
-      "pl": "\"Wykryto Mini Decontamination Kit. Neutralizuję toksyczność Nethersea Brand.\"\\n\\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
+      "pl": "\"Wykryto Mini Decontamination Kit. Neutralizuję toksyczność Nethersea Brand.\"\n\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
       "kr_sha256": "7ba6a480143326459dde97a8d71b648c9467fe5c0d817df76497ccf23628eb86",
       "en_sha256": "10205ac04611318ab5e8ce7fa9f7063bafec194d4b2140cf6ef6854992091e99",
       "origin": "ai"
@@ -217,13 +217,13 @@
       "origin": "ai"
     },
     "dataList[id=129702].options[#4].result[#0]": {
-      "pl": "\"Wykryto External Upgrade Module. Aktywuję rozkaz ataku.\"\\n\\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
+      "pl": "\"Wykryto External Upgrade Module. Aktywuję rozkaz ataku.\"\n\nNie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.",
       "kr_sha256": "7b565d5a26643069fe79b24bde372579db8214c43aa4917728a44beb917bdf88",
       "en_sha256": "d2183fe61411173f0039ac42cbff11aad22deb62b6170351c55492ebc8cdfe0c",
       "origin": "ai"
     },
     "dataList[id=97107401].desc": {
-      "pl": "\"Dziękuję.\"\\n\\n\"... Jak widzicie, pochodzę z Ægir.\"\\n\\n\"Od czasów Profound Silence poświęciłem się badaniom nad Seabornami i nethersea brand, by pomóc mieszkańcom lądu.\"\\n\\n\"Nie wiem, gdzie podziali moi współpracownicy, ale...\"\\n\\n\"Cóż to już dziś za różnica?\"\\n\\n\"Nie chcą mojej pomocy, to po co mi ją dawać?\\n\\nDoświadczenie z Iberii zdaje się go przygnębić.",
+      "pl": "\"Dziękuję.\"\n\n\"... Jak widzicie, pochodzę z Ægir.\"\n\n\"Od czasów Profound Silence poświęciłem się badaniom nad Seabornami i nethersea brand, by pomóc mieszkańcom lądu.\"\n\n\"Nie wiem, gdzie podziali moi współpracownicy, ale...\"\n\n\"Cóż to już dziś za różnica?\"\n\n\"Nie chcą mojej pomocy, to po co mi ją dawać?\n\nDoświadczenie z Iberii zdaje się go przygnębić.",
       "kr_sha256": "b6427e386ee54e2222ce7d023c7fb8ec2bba6a8134816e9e5fe6b52599bfa308",
       "en_sha256": "ede05a0bd807fa9eac1688de5f6ba7245ff6510e8a68a953cb8d077652476e77",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=97107401].options[#1].result[#0]": {
-      "pl": "\"Sytuacja w naszej ojczyźnie — to znaczy w Ægir — też nie wygląda najlepiej.\"\\n\\n\"Na razie jakoś ich powstrzymujemy, ale... wkrótce będziemy u kresu sił.\"\\n\\n\"Powinniśmy połączyć siły z mieszkańcami lądu... lecz przy tym stanie rzeczy to niczym marzenie.\"\\n\\nSpojrzał smutnym wzrokiem na swoje notatki badawcze.\\n\\n\"Chyba będę musiał... poszukać drogi powrotnej do Ægir.\"\\n\\n\"Choć to kruche, wciąż tęsknię za bezpiecznym domem w ojczyźnie.\"\\n\\nÆgirianin, tuląc notatki do piersi, odszedł gdzieś chwiejnym krokiem.",
+      "pl": "\"Sytuacja w naszej ojczyźnie — to znaczy w Ægir — też nie wygląda najlepiej.\"\n\n\"Na razie jakoś ich powstrzymujemy, ale... wkrótce będziemy u kresu sił.\"\n\n\"Powinniśmy połączyć siły z mieszkańcami lądu... lecz przy tym stanie rzeczy to niczym marzenie.\"\n\nSpojrzał smutnym wzrokiem na swoje notatki badawcze.\n\n\"Chyba będę musiał... poszukać drogi powrotnej do Ægir.\"\n\n\"Choć to kruche, wciąż tęsknię za bezpiecznym domem w ojczyźnie.\"\n\nÆgirianin, tuląc notatki do piersi, odszedł gdzieś chwiejnym krokiem.",
       "kr_sha256": "8f9d7dd99997ce4ce9a90ea47332dc4b66417e4acfb22dad3f4bf08eacb29722",
       "en_sha256": "17d8c0f5e3450cfe4db95589ec50a68a3dee1444b6b522c3c67525bae0d1a87c",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=971074].desc": {
-      "pl": "Na placu wsi huczy gwar.\\n\\nMieszkańcy, zgromadzeni wokół jednej osoby, wymierzają w nią groźby.\\n\\n\"Zły czarnoksiężnik zniknął, to czemu nieszczęście nie ustaje? Wyjaśnij!\"\\n\\n\"Mów prawdę! Nie mogłeś znieść blasku świetności Iberii, co?! Gdyby nie nieszczęście, które sprowadziliście, my...\"\\n\\n\"Ja... ja tylko... chciałem przekazać notatki badawcze...\"\\n\\n\"Co? Jak walczyć z morskimi potworami? A teraz chcecie nam pomagać? Wiadomość — jest za późno! Te skrawki papieru nic nam nie pomogą.\"\\n\\nMiejscowi są głęboko przekonani, że nieszczęście sprowadzili tu Ægirzy.",
+      "pl": "Na placu wsi huczy gwar.\n\nMieszkańcy, zgromadzeni wokół jednej osoby, wymierzają w nią groźby.\n\n\"Zły czarnoksiężnik zniknął, to czemu nieszczęście nie ustaje? Wyjaśnij!\"\n\n\"Mów prawdę! Nie mogłeś znieść blasku świetności Iberii, co?! Gdyby nie nieszczęście, które sprowadziliście, my...\"\n\n\"Ja... ja tylko... chciałem przekazać notatki badawcze...\"\n\n\"Co? Jak walczyć z morskimi potworami? A teraz chcecie nam pomagać? Wiadomość — jest za późno! Te skrawki papieru nic nam nie pomogą.\"\n\nMiejscowi są głęboko przekonani, że nieszczęście sprowadzili tu Ægirzy.",
       "kr_sha256": "7a5ea78edfd3c11bd48d1379d985a6a0604a7b3521dbd7f1e8c982a824dc693c",
       "en_sha256": "85f2fc84e6bf51edd6238b43824399ffa5c5f7bd56c9634c150ade97cb5f45fa",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=971074].options[#0].result[#0]": {
-      "pl": "Istnienie jako Ægir stało się już zbrodnią.\\n\\nJesteśmy obcy — nie nasza sprawa wtrącać się, nie znając tego, co się tu wydarzyło.\\n\\nZanim się zdecydowaliśmy, jednostronna przemoc zaległa na Ægirianinie.\\n\\nPobiegliśmy na pomoc, lecz jego serce, już starte na miazgę... wygląda na to, że — w przeciwieństwie do rozsypanych na ziemi notatek — nie da się go już podnieść.\\n\\nAż do naszego odejścia samotny Ægirianin gapił się pustym wzrokiem w nic.",
+      "pl": "Istnienie jako Ægir stało się już zbrodnią.\n\nJesteśmy obcy — nie nasza sprawa wtrącać się, nie znając tego, co się tu wydarzyło.\n\nZanim się zdecydowaliśmy, jednostronna przemoc zaległa na Ægirianinie.\n\nPobiegliśmy na pomoc, lecz jego serce, już starte na miazgę... wygląda na to, że — w przeciwieństwie do rozsypanych na ziemi notatek — nie da się go już podnieść.\n\nAż do naszego odejścia samotny Ægirianin gapił się pustym wzrokiem w nic.",
       "kr_sha256": "350063987e079c0c08c3a627029cf42d18b2f781fb3246856ab10cac900f62b3",
       "en_sha256": "1f8bce139ff5490354ef2ffc4f160516764fcd60f105092764a98a17d8728a06",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=971074].options[#1].result[#0]": {
-      "pl": "Czuję, że tłum zwraca się ku nam.\\n\\n\"Zły czarnoksiężnik wywołał Profound Silence.\"\\n\"Udawał, że pracuje dla nas, ale w istocie pałał zazdrością o wspaniałą świetność Iberii.\"\\n\"Nie próbujcie nas powstrzymywać, obcy.\"\\n\"Oni też przybyli stamtąd, z tego samego morza co ów czarnoksiężnik.\"\\n\\nW oczach protestujących Grzeszników widziały się wygłodzone, wytarte twarze mieszkańców.\\n\\nMieszkaniec, czule tulący puste zawiniątko z tkaniny.\\nMałe dziecko, w dłoniach trzymające laskę i kapelusz o rozmiarach zbyt wielkich na jego głowę.\\n\\n\"... Ci ludzie stracili coś drogocennego.\"\\n\\n\"A ci, którzy stracili coś drogocennego, nie widzą przed sobą nic.\"\\n\\n\"Nie podołaliby, gdyby nie musieli wylewać emocji.\"\\n\\nW ten sposób oczyszczali swój smutek.\\n\\nW tej wielkiej katastrofie, która pochłonęła Iberię... nie dało się odczytać żadnych emocji ani zamiaru.\\n\\nWięc ostrzą swoją zatratę w bezwładny gniew ku tym, którzy przyszli z tego samego morza.\\n\\n\"Dlatego... ktoś musi wyprostować kierunek, w który celują ich ostrza.\"\\n\\n<Irene?>\\n\\n\"Odstąpcie, obywatele.\"\\n\\n\"Nawet gdybyśmy uznali, że ów Ægir ma na sumieniu zbrodnie, wykonanie kary należy do jurysdykcji Inkwizycji.\"\\n\\n\"A jeśli Ægir jest niewinny... to zwroćcie uwagę, że wasze postępowanie jest nie do zaakceptowania.\"\\n\\nZdawało się, że Irene zdołała zasiać w tłumie zadumę — powoli oddalali się od Ægirianina...\\n\\nAż w końcu rozpłynęli się jak mgła.",
+      "pl": "Czuję, że tłum zwraca się ku nam.\n\n\"Zły czarnoksiężnik wywołał Profound Silence.\"\n\"Udawał, że pracuje dla nas, ale w istocie pałał zazdrością o wspaniałą świetność Iberii.\"\n\"Nie próbujcie nas powstrzymywać, obcy.\"\n\"Oni też przybyli stamtąd, z tego samego morza co ów czarnoksiężnik.\"\n\nW oczach protestujących Grzeszników widziały się wygłodzone, wytarte twarze mieszkańców.\n\nMieszkaniec, czule tulący puste zawiniątko z tkaniny.\nMałe dziecko, w dłoniach trzymające laskę i kapelusz o rozmiarach zbyt wielkich na jego głowę.\n\n\"... Ci ludzie stracili coś drogocennego.\"\n\n\"A ci, którzy stracili coś drogocennego, nie widzą przed sobą nic.\"\n\n\"Nie podołaliby, gdyby nie musieli wylewać emocji.\"\n\nW ten sposób oczyszczali swój smutek.\n\nW tej wielkiej katastrofie, która pochłonęła Iberię... nie dało się odczytać żadnych emocji ani zamiaru.\n\nWięc ostrzą swoją zatratę w bezwładny gniew ku tym, którzy przyszli z tego samego morza.\n\n\"Dlatego... ktoś musi wyprostować kierunek, w który celują ich ostrza.\"\n\n<Irene?>\n\n\"Odstąpcie, obywatele.\"\n\n\"Nawet gdybyśmy uznali, że ów Ægir ma na sumieniu zbrodnie, wykonanie kary należy do jurysdykcji Inkwizycji.\"\n\n\"A jeśli Ægir jest niewinny... to zwroćcie uwagę, że wasze postępowanie jest nie do zaakceptowania.\"\n\nZdawało się, że Irene zdołała zasiać w tłumie zadumę — powoli oddalali się od Ægirianina...\n\nAż w końcu rozpłynęli się jak mgła.",
       "kr_sha256": "9339bd5d6a9a04585e55cff69e031a17264ba47080b18be6e80a3c919cae9b0e",
       "en_sha256": "4d557720d52f309ebd205536a40f94f60e96b4da20df42a83546294d003d6759",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=971075].desc": {
-      "pl": "Napotykamy jaskinię, w której spoczywają wraki statków i złote skarby naniesione przez fale.\\n\\nRozmaite obce posągi i lśniące złote monety...\\n\\nPełno tu nagromadzonych kosztowności.\\n\\n\"Hej, zapiski mówią, że to statek żeglujący po całej Terra.\"\\n\\n\"Chyba okręt podboju zbudowany w złotym wieku Iberii.\"\\n\\n\"O, tu jest napisane, że to złoty puchar wykonany w Sargon.\"\\n\\n\"Flota ze strzelistymi żaglami, niezrównana technika... i chciwość króla — oto rezultat.\"\\n\\n\"Dziś to... chwała, którą ledwo zdołamy odzyskać.\"\\n\\nNa zewnątrz byłyby bezcenne, lecz nic z tego nie wygląda na użyteczne w obecnej sytuacji.\\n\\nCzy przyjrzeć się jeszcze raz, na wszelki wypadek?",
+      "pl": "Napotykamy jaskinię, w której spoczywają wraki statków i złote skarby naniesione przez fale.\n\nRozmaite obce posągi i lśniące złote monety...\n\nPełno tu nagromadzonych kosztowności.\n\n\"Hej, zapiski mówią, że to statek żeglujący po całej Terra.\"\n\n\"Chyba okręt podboju zbudowany w złotym wieku Iberii.\"\n\n\"O, tu jest napisane, że to złoty puchar wykonany w Sargon.\"\n\n\"Flota ze strzelistymi żaglami, niezrównana technika... i chciwość króla — oto rezultat.\"\n\n\"Dziś to... chwała, którą ledwo zdołamy odzyskać.\"\n\nNa zewnątrz byłyby bezcenne, lecz nic z tego nie wygląda na użyteczne w obecnej sytuacji.\n\nCzy przyjrzeć się jeszcze raz, na wszelki wypadek?",
       "kr_sha256": "baf237b03816415f95b0ea8914f2ccfa9ba5d11ebe40c3141ee1d307a91a32e1",
       "en_sha256": "033a30b47c43d8f73a216c08dd27aabe6264fac61afaf1e9c8670d57dbbb7fe7",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=97107601].desc": {
-      "pl": "W stronę, którą wskazuje starzec, nie widać żadnej latarni.\\n\\nJedynie wysokie fale co chwilę uderzają o klif.\\n\\n\"Bardzo tęsknię za tamtymi dniami, gdy jaśnieje oświetlałem ogromny ocean.\"\\n\\n\"Gdy Profound Silence przyszedł i minął, Iberia stała się zbyt... cicha, zbyt ciemna.\"\\n\\nStarzec maca klucz w dłoni, patrząc na morze pełne tęsknoty.",
+      "pl": "W stronę, którą wskazuje starzec, nie widać żadnej latarni.\n\nJedynie wysokie fale co chwilę uderzają o klif.\n\n\"Bardzo tęsknię za tamtymi dniami, gdy jaśnieje oświetlałem ogromny ocean.\"\n\n\"Gdy Profound Silence przyszedł i minął, Iberia stała się zbyt... cicha, zbyt ciemna.\"\n\nStarzec maca klucz w dłoni, patrząc na morze pełne tęsknoty.",
       "kr_sha256": "d8d142445d518e378908bafaf9e8736b97d16d92e54bcb89b9ebc9b5440c1284",
       "en_sha256": "fc86b7a8861741e723af1bb98e90bfbe270993f7254dfc63be7b7337df68337f",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "origin": "ai"
     },
     "dataList[id=97107601].options[#0].result[#0]": {
-      "pl": "\"He he he...\"\\n\\n\"Nie martw się tak. Latarnia wznosiła się jeszcze wyżej niż ten klif.\"\\n\\n\"Dla latarnika taka wysokość to nic.\"\\n\\n\"No ale... tak, tak. Dzień się robi ciemny; chyba czas wracać.\"\\n\\n\"Cudownej podróży, przyjaciele.\"\\n\\nGdy po pożegnaniu ze starcem schodziliśmy z klifu, zza pleców dobiegł nas szum fal.\\n\\nNa klifie nie było już śladu starca.",
+      "pl": "\"He he he...\"\n\n\"Nie martw się tak. Latarnia wznosiła się jeszcze wyżej niż ten klif.\"\n\n\"Dla latarnika taka wysokość to nic.\"\n\n\"No ale... tak, tak. Dzień się robi ciemny; chyba czas wracać.\"\n\n\"Cudownej podróży, przyjaciele.\"\n\nGdy po pożegnaniu ze starcem schodziliśmy z klifu, zza pleców dobiegł nas szum fal.\n\nNa klifie nie było już śladu starca.",
       "kr_sha256": "9905a94bcb87f03c7f65df33cac594a9704b9cfc2c4546ff4f3dea780d970b9f",
       "en_sha256": "794f0b8c50c761cd80e459e2f6ef0b90d8abe394e9bf54471e94c522e63248da",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=971076].desc": {
-      "pl": "Na stromym, nadmorskim klifie...\\n\\nStarzec wpatruje się w daleki ocean przez porywisty wiatr.",
+      "pl": "Na stromym, nadmorskim klifie...\n\nStarzec wpatruje się w daleki ocean przez porywisty wiatr.",
       "kr_sha256": "476a6dbf4d70482fccec12d3110e0b856f4498d65431aafee684f76883c2d6ef",
       "en_sha256": "499fdb710a26814f4304479e07670423faab5300ce62b6169a4e23f67cbb3251",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=971076].options[#0].result[#0]": {
-      "pl": "Zapytaliśmy starca, co tu robi; obrócił się i otworzył usta z radosnym śmiechem.\\n\\n\"Kiedyś byłem latarnikiem. Niosłem światło Oka Iberii na ciemne morze.\"\\n\\n\"Więc teraz przypatruję się morzu i latarni poza hukiem fal.\"",
+      "pl": "Zapytaliśmy starca, co tu robi; obrócił się i otworzył usta z radosnym śmiechem.\n\n\"Kiedyś byłem latarnikiem. Niosłem światło Oka Iberii na ciemne morze.\"\n\n\"Więc teraz przypatruję się morzu i latarni poza hukiem fal.\"",
       "kr_sha256": "92d8cd306a5f8fbcdbf33a03ad395527b82be749eda7631569103e4f88d9b754",
       "en_sha256": "661cd1bab235d20e9427dbb159543a3546a2c331f06403489fa27874b1131541",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=971076].options[#1].result[#0]": {
-      "pl": "Odeszliśmy, zostawiając starca.\\n\\nGdy się obejrzałem, na klifie nie było już śladu starca.",
+      "pl": "Odeszliśmy, zostawiając starca.\n\nGdy się obejrzałem, na klifie nie było już śladu starca.",
       "kr_sha256": "39db413755c830844c9a1df419e7c6e14ad1dc46ee70b27e3a91a0f2e15fbf63",
       "en_sha256": "e719d62730bdd9c613a830aec074b71b9ca417c8cd6e8a7ad28ec7e7b4ed833c",
       "origin": "ai"
@@ -445,7 +445,7 @@
       "origin": "ai"
     },
     "dataList[id=971077].desc": {
-      "pl": "Przed naprężonym budynkiem ustawia się długa kolej ludzi.\\n\\nW środku ludzie w kapturach wręczają przybywającym coś z sobie znanych rzeczy.\\n\\n\"To wszystko dzięki łasce oceanu.\"\\n\\n\"Nie, nie. Chcemy tylko pomóc zapełnić wasze puste brzuchy... hm?\"\\n\\n\"Nie widzieliśmy was tu wcześniej. Wyglądacie na przybyłych z daleka — proszę, wejdźcie.\"\\n\\n\"Jako nowym, prosimy wszystkich o wyrozumiałość.\"\\n\\nLudzie w kapturach wlekli nas do środka.\\n\\n\"Niewiele mamy, lecz... to powinno choć trochę zapełnić głód.\"\\n\\nSuszona ryba... Z ust Amiyi i Ireny — chyba to, co nazywają \"finbeasts\".",
+      "pl": "Przed naprężonym budynkiem ustawia się długa kolej ludzi.\n\nW środku ludzie w kapturach wręczają przybywającym coś z sobie znanych rzeczy.\n\n\"To wszystko dzięki łasce oceanu.\"\n\n\"Nie, nie. Chcemy tylko pomóc zapełnić wasze puste brzuchy... hm?\"\n\n\"Nie widzieliśmy was tu wcześniej. Wyglądacie na przybyłych z daleka — proszę, wejdźcie.\"\n\n\"Jako nowym, prosimy wszystkich o wyrozumiałość.\"\n\nLudzie w kapturach wlekli nas do środka.\n\n\"Niewiele mamy, lecz... to powinno choć trochę zapełnić głód.\"\n\nSuszona ryba... Z ust Amiyi i Ireny — chyba to, co nazywają \"finbeasts\".",
       "kr_sha256": "f5a0ebfe4980aa9e1a44e3e1935dc811ffaf087a934955deaf02b605cbde0ca9",
       "en_sha256": "0c802c779f0c851565fe29f2386c473a47a00eea28d0dc06b6a2ce95a00fd72a",
       "origin": "ai"
@@ -463,7 +463,7 @@
       "origin": "ai"
     },
     "dataList[id=971077].options[#0].result[#0]": {
-      "pl": "Z boków czuć głodne spojrzenia, więc cicho oddajemy jedzenie sąsiadującemu człowiekowi.\\n\\nNim chwilę minęła, zaczął rzucać w siebie suszone kawałki, jakby kilka dni nie jadł.\\n\\nBez zwolnienia tempa dostanie choroby żołądka...\\n\\nNie mamy powodu, by tu zostawać; wyszliśmy na zewnątrz.\\n\\nW tej chwili poczułem na karku spojrzenie — jakby ludzie w kapturach wpatrywali się w nas, gdy odchodziliśmy...\\n\\nale udało nam się przyspieszyć kroku i zniknąć.",
+      "pl": "Z boków czuć głodne spojrzenia, więc cicho oddajemy jedzenie sąsiadującemu człowiekowi.\n\nNim chwilę minęła, zaczął rzucać w siebie suszone kawałki, jakby kilka dni nie jadł.\n\nBez zwolnienia tempa dostanie choroby żołądka...\n\nNie mamy powodu, by tu zostawać; wyszliśmy na zewnątrz.\n\nW tej chwili poczułem na karku spojrzenie — jakby ludzie w kapturach wpatrywali się w nas, gdy odchodziliśmy...\n\nale udało nam się przyspieszyć kroku i zniknąć.",
       "kr_sha256": "5adfb5bc85620abb787b7fb227c982539c3f92bc9746b9be1a136bfb297f75f5",
       "en_sha256": "c260377ca5d94f2f95ed1ff50a2485f5ae26aec28e8d09a4d596e6eafd674358",
       "origin": "ai"
@@ -487,7 +487,7 @@
       "origin": "ai"
     },
     "dataList[id=971078].desc": {
-      "pl": "Wiatr morski wieje między śnieżnobiałymi budynkami.\\n\\nKtoś trzyma rozświetloną lampę i rozgląda się wokół, rozświetlając góry ciał morskich potworów.\\n\\nSądząc po niemal identycznym ubiorze co Irene... on też pewnie jest Inkwizytorem.\\n\\n\"Czemu cywile zostali na pierwszej linii?\"",
+      "pl": "Wiatr morski wieje między śnieżnobiałymi budynkami.\n\nKtoś trzyma rozświetloną lampę i rozgląda się wokół, rozświetlając góry ciał morskich potworów.\n\nSądząc po niemal identycznym ubiorze co Irene... on też pewnie jest Inkwizytorem.\n\n\"Czemu cywile zostali na pierwszej linii?\"",
       "kr_sha256": "cc400c92f53591941911caf0f3cfc78a8a83333ba2fc1216a16a4b68aba262d4",
       "en_sha256": "9f9f3e4f04634cf6ae7dae45cfa85bb6888575725824b8dc1a0bf5ac063c319a",
       "origin": "ai"
@@ -517,7 +517,7 @@
       "origin": "ai"
     },
     "dataList[id=971078].options[#1].result[#0]": {
-      "pl": "\"Doceniam intencję.\"\\n\\n\"Rolą cywila jest powrót w dobrym zdrowiu i przyczynienie się do odrodzenia Iberii.\"\\n\\n\"Nie musicie poświęcać się na pierwszej linii, by powstrzymać samo morze... bo to rola nas, Inkwizytorów.\\n\\nPowiedziawszy to, Inkwizytor błyskawicznie ewakuował nas stąd.",
+      "pl": "\"Doceniam intencję.\"\n\n\"Rolą cywila jest powrót w dobrym zdrowiu i przyczynienie się do odrodzenia Iberii.\"\n\n\"Nie musicie poświęcać się na pierwszej linii, by powstrzymać samo morze... bo to rola nas, Inkwizytorów.\n\nPowiedziawszy to, Inkwizytor błyskawicznie ewakuował nas stąd.",
       "kr_sha256": "3fd64017cb751ff37315bdcb5e2c00b95f20fe52fef2e17ab3f79b334ee3dfba",
       "en_sha256": "713e6f351068a5945987bf67c453d0b8cef56a90e3565c3b9a4ac7e5ad7e9718",
       "origin": "ai"
@@ -529,7 +529,7 @@
       "origin": "ai"
     },
     "dataList[id=971079].desc": {
-      "pl": "W centrum arki, która zdaje się uosabiać Miasto,\\n\\nw tym miejscu, gdzie wiruje olśniewające światło... pewnie znajduje się Mayors.\\n\\n\"Zróbmy tu krótką przerwę.\"\\n\\n\"Wszystko w porządku, Doktorze?\"\\n\\n\"Wystarczy, że odpocznę chwilę... i będzie dobrze...\"\\n\\n\"Fufu... Jeśli nie zadbasz o kondycję, pani Amiya będzie musiała nosić Pana na plecach.\"\\n\\n\"Tak dobrze... kiedy wrócimy, będę ćwiczył, jak radziła Kal'tsit.\"\\n\\n\"Hmph. Wykonawczy Kierowniku, gdyby do tego doszło, może Pan polegać na moich plecach.\"\\n\\n<Nie trzeba.>\\n\\nMoże bliskość wizji utopii Mayors i centrum światła coś zmieniła...\\n\\nSeaborni wokół nas jedynie rzucali nam spojrzenie, nie atakując, i przepływali obok.\\n\\nW ich spojrzeniu... coś jakby troska; Grzesznicy w większości odwracali wzrok z dziwnym poczuciem.\\n\\n\"Czuję... smutek, żal... może to zaprzeczenia całego czasu, jaki spędziła na rozdrapywaniu tego.\"\\n\\n\"Czy w ogóle zdołamy sprowadzić panią Mayors z powrotem?\"\\n\\n<Sprawimy, że wróci. Przecież po to tu weszliśmy.>\\n\\n<Odpocznijmy chwilę i ruszajmy.>",
+      "pl": "W centrum arki, która zdaje się uosabiać Miasto,\n\nw tym miejscu, gdzie wiruje olśniewające światło... pewnie znajduje się Mayors.\n\n\"Zróbmy tu krótką przerwę.\"\n\n\"Wszystko w porządku, Doktorze?\"\n\n\"Wystarczy, że odpocznę chwilę... i będzie dobrze...\"\n\n\"Fufu... Jeśli nie zadbasz o kondycję, pani Amiya będzie musiała nosić Pana na plecach.\"\n\n\"Tak dobrze... kiedy wrócimy, będę ćwiczył, jak radziła Kal'tsit.\"\n\n\"Hmph. Wykonawczy Kierowniku, gdyby do tego doszło, może Pan polegać na moich plecach.\"\n\n<Nie trzeba.>\n\nMoże bliskość wizji utopii Mayors i centrum światła coś zmieniła...\n\nSeaborni wokół nas jedynie rzucali nam spojrzenie, nie atakując, i przepływali obok.\n\nW ich spojrzeniu... coś jakby troska; Grzesznicy w większości odwracali wzrok z dziwnym poczuciem.\n\n\"Czuję... smutek, żal... może to zaprzeczenia całego czasu, jaki spędziła na rozdrapywaniu tego.\"\n\n\"Czy w ogóle zdołamy sprowadzić panią Mayors z powrotem?\"\n\n<Sprawimy, że wróci. Przecież po to tu weszliśmy.>\n\n<Odpocznijmy chwilę i ruszajmy.>",
       "kr_sha256": "4be7b96f320af40f4e8a5116235aa29f88c90cf5d85d816e2a472287a647672d",
       "en_sha256": "6c43b954ebc00d43075dbf8eb0237a1fabbba3a879edbdf89d752612dd2f7ed7",
       "origin": "ai"

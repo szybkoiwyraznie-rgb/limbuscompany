@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=971068].desc": {
-      "pl": "\"Hej, trafiliście idealnie w porę. Słuchajcie, potrzebuję waszej rady.\"\\n\\nWeszliśmy do pokoju, gdzie dwa Heishou gniotły się wzrokiem — wyłupiaste oczy obu były przekrwione i ewidentnie złe.\\n\\nWyjaśniono mi, że Heishou odgałęzienia You, w służbie Xichun, wdało się w utarczkę z innym Heishou.\\n\\n\"... I to niemal cała historia. Dobrze, że oboje pochodzą z moich odgałęzień. Inaczej prosta kara by nie wystarczyła.\"\\n\\nJak mówiła Xichun, postanowiono ukarać Heishou odgałęzienia You, które zaczęło bijatykę.\\n\\n\"Jak mam się do tego zabrać?\"",
+      "pl": "\"Hej, trafiliście idealnie w porę. Słuchajcie, potrzebuję waszej rady.\"\n\nWeszliśmy do pokoju, gdzie dwa Heishou gniotły się wzrokiem — wyłupiaste oczy obu były przekrwione i ewidentnie złe.\n\nWyjaśniono mi, że Heishou odgałęzienia You, w służbie Xichun, wdało się w utarczkę z innym Heishou.\n\n\"... I to niemal cała historia. Dobrze, że oboje pochodzą z moich odgałęzień. Inaczej prosta kara by nie wystarczyła.\"\n\nJak mówiła Xichun, postanowiono ukarać Heishou odgałęzienia You, które zaczęło bijatykę.\n\n\"Jak mam się do tego zabrać?\"",
       "kr_sha256": "3183101d1cd37d35bbc7f48101ad901a6b8a78be8efe565de717b11cf3bf08d1",
       "en_sha256": "4739862af48cbcf3258d76f56a27a7b283c6bfbc23d93acb96750b8ecae8993c",
       "origin": "ai"
@@ -31,13 +31,13 @@
       "origin": "ai"
     },
     "dataList[id=971068].options[#1].result[#0]": {
-      "pl": "\"... Hm, tak. O tym samym myślałem.\"\\n\\nXichun skazała Heishou na areszt.\\n\\n\"Wasza wola jest moim rozkazem. Taki incydent już się nie powtórzy, obiecuję.\\n\\nHeishou odgałęzienia You chętnie związało sobie ramiona.\\n\\n... Xichun chyba nie jest zadowolona z tego rozstrzygnięcia.",
+      "pl": "\"... Hm, tak. O tym samym myślałem.\"\n\nXichun skazała Heishou na areszt.\n\n\"Wasza wola jest moim rozkazem. Taki incydent już się nie powtórzy, obiecuję.\n\nHeishou odgałęzienia You chętnie związało sobie ramiona.\n\n... Xichun chyba nie jest zadowolona z tego rozstrzygnięcia.",
       "kr_sha256": "bb6a16097e715688171e9f359ed0546485d55bc511fd6934537dfa01e4da6dfe",
       "en_sha256": "611777af69d85cb91fa15348eb89f5a259551704862027b625679211c7e7959f",
       "origin": "ai"
     },
     "dataList[id=971069].desc": {
-      "pl": "Jedne popołudnie po lekcjach.\\n\\nXichun zaprosiła Grzeszników do swojego gabinetu.\\n\\nGdy jeden z Grzeszników dopytuje o leżący na podłodze kawał czerwonej tkaniny, Jia Xichun tylko ciekawsko kręci głową.\\n\\n\"To nie moje. Dziwne... Myślałem, że pozbyłam się wszystkich rzeczy dawnej Jia Mu...\"\\n\\nCzerwona tkanina była przesiąknięta złowrogą, splamioną krwią.",
+      "pl": "Jedne popołudnie po lekcjach.\n\nXichun zaprosiła Grzeszników do swojego gabinetu.\n\nGdy jeden z Grzeszników dopytuje o leżący na podłodze kawał czerwonej tkaniny, Jia Xichun tylko ciekawsko kręci głową.\n\n\"To nie moje. Dziwne... Myślałem, że pozbyłam się wszystkich rzeczy dawnej Jia Mu...\"\n\nCzerwona tkanina była przesiąknięta złowrogą, splamioną krwią.",
       "kr_sha256": "8e8aac6268df23dbfb10bb3d7ddbfc5b615a50d633000beafed9d74c722e4c27",
       "en_sha256": "4b7c2f68661973d4a95c54d57ddab25779a55e6e2503c7c409707d695c326ef9",
       "origin": "ai"
@@ -67,13 +67,13 @@
       "origin": "ai"
     },
     "dataList[id=971069].options[#1].result[#0]": {
-      "pl": "\"Jasne. W takim razie pozbądźmy się tej rzeczy.\"\\n\\nJia Xichun, zaniepokojona obecnością płótna, wzywa służącego, by zabrał czerwoną tkaninę i spalił ją.\\n\\nNa jej żądanie służący czyni dziwną minę... ale to chyba nie jest nic wielkiego.",
+      "pl": "\"Jasne. W takim razie pozbądźmy się tej rzeczy.\"\n\nJia Xichun, zaniepokojona obecnością płótna, wzywa służącego, by zabrał czerwoną tkaninę i spalił ją.\n\nNa jej żądanie służący czyni dziwną minę... ale to chyba nie jest nic wielkiego.",
       "kr_sha256": "27171cd90fc702eb9cc6bd020fa1593c8b90ee9c51cff03314624a0da181f0e6",
       "en_sha256": "129df1127aefde7290cfe8eb934c327e991ff9ad18bddaf06f20d20331108a9e",
       "origin": "ai"
     },
     "dataList[id=971070].desc": {
-      "pl": "To kolejny dzień lekcji Jia Xichun, która z całych sił stara się udowodnić swoje prawo do bycia głową rodziny.\\n\\nPo lekcjach...\\n\\n... Jia Xichun odwiedziła Grzeszników, którzy poprowadzili dzisiejsze zajęcia.\\n\\n\"Podrozajcie, czy to godziny konsultacji? Były rzeczy z dzisiejszej lekcji, których nie do końca zrozumiałam...\"\\n\\nGrzesznicy... a raczej nauczyciele, odwracają uwagę ku pytaniom Jia Xichun.",
+      "pl": "To kolejny dzień lekcji Jia Xichun, która z całych sił stara się udowodnić swoje prawo do bycia głową rodziny.\n\nPo lekcjach...\n\n... Jia Xichun odwiedziła Grzeszników, którzy poprowadzili dzisiejsze zajęcia.\n\n\"Podrozajcie, czy to godziny konsultacji? Były rzeczy z dzisiejszej lekcji, których nie do końca zrozumiałam...\"\n\nGrzesznicy... a raczej nauczyciele, odwracają uwagę ku pytaniom Jia Xichun.",
       "kr_sha256": "a58bfd4bba714f8d57debeb2d029033c43dfcd48837b08be6c9d4e6951ded46f",
       "en_sha256": "74709cfc986886b985ef0a04ccba0d8227460d8fcacaafc37a49c80e830816b3",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=971070].options[#0].result[#0]": {
-      "pl": "\"By pojąć, wedle jakich reguł i wyjątków poruszają się mobilne pokoje w Restructuring Days...\"\\n\\n\"Nie opierając się na widoku, lecz podążając sercem, aż ruch się wypowie...\"\\n\\n\"Toteż zamiast bólu cielesnego lepiej zadać wstrząs psychiczny...\"\\n\\nKilku Grzeszników specjalizujących się w \"Zhi\" wysuwa się naprzód, by odpowiedzieć na pytania Jia Xichun.\\n\\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\\n\\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
+      "pl": "\"By pojąć, wedle jakich reguł i wyjątków poruszają się mobilne pokoje w Restructuring Days...\"\n\n\"Nie opierając się na widoku, lecz podążając sercem, aż ruch się wypowie...\"\n\n\"Toteż zamiast bólu cielesnego lepiej zadać wstrząs psychiczny...\"\n\nKilku Grzeszników specjalizujących się w \"Zhi\" wysuwa się naprzód, by odpowiedzieć na pytania Jia Xichun.\n\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\n\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
       "kr_sha256": "179b426d6dc8613456483f6e2fdb7d96ae5905475243c7f1ca40c6efd4d70d80",
       "en_sha256": "37d8989eec0c3088234fc820bff28b9f265cec61dda5c05074ac2d0d00dd12e4",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=971070].options[#1].result[#0]": {
-      "pl": "\"Najpierw oddech i wytchnienie. Rozejrzyj się, pewno jest gdzieś wskazówka, po której dobre rzuty kością— Ach, to znaczy—\"\\n\\n\"Tutaj~ liczy się rozmach. Nawet z paskudną ręką na stole uśmiechaj się bezczelnie, a...\"\\n\\n\"No właśnie! Ważniejsze jest to, co siedzi w spojrzeniu...\"\\n\\nGrzesznicy specjalizujący się w \"Yong\" wysuwają się naprzód, by odpowiedzieć na pytania Jia Xichun.\\n\\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\\n\\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
+      "pl": "\"Najpierw oddech i wytchnienie. Rozejrzyj się, pewno jest gdzieś wskazówka, po której dobre rzuty kością— Ach, to znaczy—\"\n\n\"Tutaj~ liczy się rozmach. Nawet z paskudną ręką na stole uśmiechaj się bezczelnie, a...\"\n\n\"No właśnie! Ważniejsze jest to, co siedzi w spojrzeniu...\"\n\nGrzesznicy specjalizujący się w \"Yong\" wysuwają się naprzód, by odpowiedzieć na pytania Jia Xichun.\n\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\n\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
       "kr_sha256": "a617f65bd7202e68bbc5e647b8d8f786bfe7215321e6e0f34f072ffc20ec88e7",
       "en_sha256": "ddd7988fda0475c55ddb5d419541a6bd23abb7c73c546ae18ea779b0a4cb471e",
       "origin": "ai"
@@ -133,13 +133,13 @@
       "origin": "ai"
     },
     "dataList[id=971070].options[#2].result[#0]": {
-      "pl": "\"Leworęczne odbicie w lustrze to leworęczne odbicie, które nie umie przyjąć twego uścisku dłoni...\"\\n\\n\"Jeśli mam mówić o zacnym Fixerze Yue Fei, zaiste, říci zdołam, że łączyła go z towarzyszami więź najwierniejsza...\"\\n\\n\"Czyli trzeba patrzeć przez D.S., by R.D.\"\\n\\n\"... To znaczy, trzeba patrzeć oczami dziecka, by rozumieć dziecko, mówi.\"\\n\\nGrzesznicy specjalizujący się w \"Ren\" wysuwają się naprzód, by odpowiedzieć na pytania Jia Xichun.\\n\\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\\n\\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
+      "pl": "\"Leworęczne odbicie w lustrze to leworęczne odbicie, które nie umie przyjąć twego uścisku dłoni...\"\n\n\"Jeśli mam mówić o zacnym Fixerze Yue Fei, zaiste, říci zdołam, że łączyła go z towarzyszami więź najwierniejsza...\"\n\n\"Czyli trzeba patrzeć przez D.S., by R.D.\"\n\n\"... To znaczy, trzeba patrzeć oczami dziecka, by rozumieć dziecko, mówi.\"\n\nGrzesznicy specjalizujący się w \"Ren\" wysuwają się naprzód, by odpowiedzieć na pytania Jia Xichun.\n\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\n\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
       "kr_sha256": "198cd7ecbdaf1ab45c2716f78f5eba7e89a5055eaf39f3b51b8fe1f29847fadf",
       "en_sha256": "ea5bf3b6b16d4b3af8cd1b5d22af7559e2c71fe2d066083d2bbcb80f8bcf992c",
       "origin": "ai"
     },
     "dataList[id=971071].desc": {
-      "pl": "To kolejny dzień lekcji Jia Xichun, która z całych sił stara się udowodnić swoje prawo do bycia głową rodziny.\\n\\nPo lekcjach...\\n\\n... Jia Xichun odwiedziła Grzeszników, którzy poprowadzili dzisiejsze zajęcia.\\n\\n\"Podrozajcie, czy to godziny konsultacji? Były rzeczy z dzisiejszej lekcji, których nie do końca zrozumiałam...\"\\n\\nGrzesznicy... a raczej nauczyciele, odwracają uwagę ku pytaniom Jia Xichun.",
+      "pl": "To kolejny dzień lekcji Jia Xichun, która z całych sił stara się udowodnić swoje prawo do bycia głową rodziny.\n\nPo lekcjach...\n\n... Jia Xichun odwiedziła Grzeszników, którzy poprowadzili dzisiejsze zajęcia.\n\n\"Podrozajcie, czy to godziny konsultacji? Były rzeczy z dzisiejszej lekcji, których nie do końca zrozumiałam...\"\n\nGrzesznicy... a raczej nauczyciele, odwracają uwagę ku pytaniom Jia Xichun.",
       "kr_sha256": "a58bfd4bba714f8d57debeb2d029033c43dfcd48837b08be6c9d4e6951ded46f",
       "en_sha256": "74709cfc986886b985ef0a04ccba0d8227460d8fcacaafc37a49c80e830816b3",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=971071].options[#0].result[#0]": {
-      "pl": "\"By pojąć, wedle jakich reguł i wyjątków poruszają się mobilne pokoje w Restructuring Days...\"\\n\\n\"Nie opierając się na widoku, lecz podążając sercem, aż ruch się wypowie...\"\\n\\n\"Toteż zamiast bólu cielesnego lepiej zadać wstrząs psychiczny...\"\\n\\nKilku Grzeszników specjalizujących się w \"Zhi\" wysuwa się naprzód, by odpowiedzieć na pytania Jia Xichun.\\n\\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\\n\\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
+      "pl": "\"By pojąć, wedle jakich reguł i wyjątków poruszają się mobilne pokoje w Restructuring Days...\"\n\n\"Nie opierając się na widoku, lecz podążając sercem, aż ruch się wypowie...\"\n\n\"Toteż zamiast bólu cielesnego lepiej zadać wstrząs psychiczny...\"\n\nKilku Grzeszników specjalizujących się w \"Zhi\" wysuwa się naprzód, by odpowiedzieć na pytania Jia Xichun.\n\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\n\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
       "kr_sha256": "179b426d6dc8613456483f6e2fdb7d96ae5905475243c7f1ca40c6efd4d70d80",
       "en_sha256": "37d8989eec0c3088234fc820bff28b9f265cec61dda5c05074ac2d0d00dd12e4",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=971071].options[#1].result[#0]": {
-      "pl": "\"Najpierw oddech i wytchnienie. Rozejrzyj się, pewno jest gdzieś wskazówka, po której dobre rzuty kością— Ach, to znaczy—\"\\n\\n\"Tutaj~ liczy się rozmach. Nawet z paskudną ręką na stole uśmiechaj się bezczelnie, a...\"\\n\\n\"No właśnie! Ważniejsze jest to, co siedzi w spojrzeniu...\"\\n\\nGrzesznicy specjalizujący się w \"Yong\" wysuwają się naprzód, by odpowiedzieć na pytania Jia Xichun.\\n\\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\\n\\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
+      "pl": "\"Najpierw oddech i wytchnienie. Rozejrzyj się, pewno jest gdzieś wskazówka, po której dobre rzuty kością— Ach, to znaczy—\"\n\n\"Tutaj~ liczy się rozmach. Nawet z paskudną ręką na stole uśmiechaj się bezczelnie, a...\"\n\n\"No właśnie! Ważniejsze jest to, co siedzi w spojrzeniu...\"\n\nGrzesznicy specjalizujący się w \"Yong\" wysuwają się naprzód, by odpowiedzieć na pytania Jia Xichun.\n\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\n\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
       "kr_sha256": "a617f65bd7202e68bbc5e647b8d8f786bfe7215321e6e0f34f072ffc20ec88e7",
       "en_sha256": "ddd7988fda0475c55ddb5d419541a6bd23abb7c73c546ae18ea779b0a4cb471e",
       "origin": "ai"
@@ -199,13 +199,13 @@
       "origin": "ai"
     },
     "dataList[id=971071].options[#2].result[#0]": {
-      "pl": "\"Leworęczne odbicie w lustrze to leworęczne odbicie, które nie umie przyjąć twego uścisku dłoni...\"\\n\\n\"Jeśli mam mówić o zacnym Fixerze Yue Fei, zaiste, říci zdołam, że łączyła go z towarzyszami więź najwierniejsza...\"\\n\\n\"Czyli trzeba patrzeć przez D.S., by R.D.\"\\n\\n\"... To znaczy, trzeba patrzeć oczami dziecka, by rozumieć dziecko, mówi.\"\\n\\nGrzesznicy specjalizujący się w \"Ren\" wysuwają się naprzód, by odpowiedzieć na pytania Jia Xichun.\\n\\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\\n\\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
+      "pl": "\"Leworęczne odbicie w lustrze to leworęczne odbicie, które nie umie przyjąć twego uścisku dłoni...\"\n\n\"Jeśli mam mówić o zacnym Fixerze Yue Fei, zaiste, říci zdołam, że łączyła go z towarzyszami więź najwierniejsza...\"\n\n\"Czyli trzeba patrzeć przez D.S., by R.D.\"\n\n\"... To znaczy, trzeba patrzeć oczami dziecka, by rozumieć dziecko, mówi.\"\n\nGrzesznicy specjalizujący się w \"Ren\" wysuwają się naprzód, by odpowiedzieć na pytania Jia Xichun.\n\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\n\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
       "kr_sha256": "198cd7ecbdaf1ab45c2716f78f5eba7e89a5055eaf39f3b51b8fe1f29847fadf",
       "en_sha256": "ea5bf3b6b16d4b3af8cd1b5d22af7559e2c71fe2d066083d2bbcb80f8bcf992c",
       "origin": "ai"
     },
     "dataList[id=971072].desc": {
-      "pl": "To kolejny dzień lekcji Jia Xichun, która z całych sił stara się udowodnić swoje prawo do bycia głową rodziny.\\n\\nPo lekcjach...\\n\\n... Jia Xichun odwiedziła Grzeszników, którzy poprowadzili dzisiejsze zajęcia.\\n\\n\"Podrozajcie, czy to godziny konsultacji? Były rzeczy z dzisiejszej lekcji, których nie do końca zrozumiałam...\"\\n\\nGrzesznicy... a raczej nauczyciele, odwracają uwagę ku pytaniom Jia Xichun.",
+      "pl": "To kolejny dzień lekcji Jia Xichun, która z całych sił stara się udowodnić swoje prawo do bycia głową rodziny.\n\nPo lekcjach...\n\n... Jia Xichun odwiedziła Grzeszników, którzy poprowadzili dzisiejsze zajęcia.\n\n\"Podrozajcie, czy to godziny konsultacji? Były rzeczy z dzisiejszej lekcji, których nie do końca zrozumiałam...\"\n\nGrzesznicy... a raczej nauczyciele, odwracają uwagę ku pytaniom Jia Xichun.",
       "kr_sha256": "a58bfd4bba714f8d57debeb2d029033c43dfcd48837b08be6c9d4e6951ded46f",
       "en_sha256": "74709cfc986886b985ef0a04ccba0d8227460d8fcacaafc37a49c80e830816b3",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=971072].options[#0].result[#0]": {
-      "pl": "\"By pojąć, wedle jakich reguł i wyjątków poruszają się mobilne pokoje w Restructuring Days...\"\\n\\n\"Nie opierając się na widoku, lecz podążając sercem, aż ruch się wypowie...\"\\n\\n\"Toteż zamiast bólu cielesnego lepiej zadać wstrząs psychiczny...\"\\n\\nKilku Grzeszników specjalizujących się w \"Zhi\" wysuwa się naprzód, by odpowiedzieć na pytania Jia Xichun.\\n\\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\\n\\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
+      "pl": "\"By pojąć, wedle jakich reguł i wyjątków poruszają się mobilne pokoje w Restructuring Days...\"\n\n\"Nie opierając się na widoku, lecz podążając sercem, aż ruch się wypowie...\"\n\n\"Toteż zamiast bólu cielesnego lepiej zadać wstrząs psychiczny...\"\n\nKilku Grzeszników specjalizujących się w \"Zhi\" wysuwa się naprzód, by odpowiedzieć na pytania Jia Xichun.\n\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\n\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
       "kr_sha256": "179b426d6dc8613456483f6e2fdb7d96ae5905475243c7f1ca40c6efd4d70d80",
       "en_sha256": "37d8989eec0c3088234fc820bff28b9f265cec61dda5c05074ac2d0d00dd12e4",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=971072].options[#1].result[#0]": {
-      "pl": "\"Najpierw oddech i wytchnienie. Rozejrzyj się, pewno jest gdzieś wskazówka, po której dobre rzuty kością— Ach, to znaczy—\"\\n\\n\"Tutaj~ liczy się rozmach. Nawet z paskudną ręką na stole uśmiechaj się bezczelnie, a...\"\\n\\n\"No właśnie! Ważniejsze jest to, co siedzi w spojrzeniu...\"\\n\\nGrzesznicy specjalizujący się w \"Yong\" wysuwają się naprzód, by odpowiedzieć na pytania Jia Xichun.\\n\\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\\n\\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
+      "pl": "\"Najpierw oddech i wytchnienie. Rozejrzyj się, pewno jest gdzieś wskazówka, po której dobre rzuty kością— Ach, to znaczy—\"\n\n\"Tutaj~ liczy się rozmach. Nawet z paskudną ręką na stole uśmiechaj się bezczelnie, a...\"\n\n\"No właśnie! Ważniejsze jest to, co siedzi w spojrzeniu...\"\n\nGrzesznicy specjalizujący się w \"Yong\" wysuwają się naprzód, by odpowiedzieć na pytania Jia Xichun.\n\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\n\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
       "kr_sha256": "a617f65bd7202e68bbc5e647b8d8f786bfe7215321e6e0f34f072ffc20ec88e7",
       "en_sha256": "ddd7988fda0475c55ddb5d419541a6bd23abb7c73c546ae18ea779b0a4cb471e",
       "origin": "ai"
@@ -265,13 +265,13 @@
       "origin": "ai"
     },
     "dataList[id=971072].options[#2].result[#0]": {
-      "pl": "\"Leworęczne odbicie w lustrze to leworęczne odbicie, które nie umie przyjąć twego uścisku dłoni...\"\\n\\n\"Jeśli mam mówić o zacnym Fixerze Yue Fei, zaiste, říci zdołam, że łączyła go z towarzyszami więź najwierniejsza...\"\\n\\n\"Czyli trzeba patrzeć przez D.S., by R.D.\"\\n\\n\"... To znaczy, trzeba patrzeć oczami dziecka, by rozumieć dziecko, mówi.\"\\n\\nGrzesznicy specjalizujący się w \"Ren\" wysuwają się naprzód, by odpowiedzieć na pytania Jia Xichun.\\n\\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\\n\\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
+      "pl": "\"Leworęczne odbicie w lustrze to leworęczne odbicie, które nie umie przyjąć twego uścisku dłoni...\"\n\n\"Jeśli mam mówić o zacnym Fixerze Yue Fei, zaiste, říci zdołam, że łączyła go z towarzyszami więź najwierniejsza...\"\n\n\"Czyli trzeba patrzeć przez D.S., by R.D.\"\n\n\"... To znaczy, trzeba patrzeć oczami dziecka, by rozumieć dziecko, mówi.\"\n\nGrzesznicy specjalizujący się w \"Ren\" wysuwają się naprzód, by odpowiedzieć na pytania Jia Xichun.\n\nPo kilku wymianach zdań Xichun przytakuje z pewnością siebie.\n\n\"Dziękuję. Gdy znów coś mi umknie, jeszcze zapytam.",
       "kr_sha256": "198cd7ecbdaf1ab45c2716f78f5eba7e89a5055eaf39f3b51b8fe1f29847fadf",
       "en_sha256": "ea5bf3b6b16d4b3af8cd1b5d22af7559e2c71fe2d066083d2bbcb80f8bcf992c",
       "origin": "ai"
     },
     "dataList[id=971073].desc": {
-      "pl": "Czarny rynek Backstreets Dystryktu 8 pękał od ciekawych, lecz niebezpiecznych przedmiotów.\\n\\nBolusy dodające rozumu kosztem włosów.\\n\\nAnamnaworm kogoś, kto kosztował wszelakich wykwintnych kuchni.\\n\\nLecz naszą uwagę przykuło...\\n\\n\"...? Co to tam robi?\"\\n\\n\"Dante, to wygląda na paserstwo. Może zdołalibyśmy je... \"zwinąć\", jeśli wiecie, co mam na myśli?\"",
+      "pl": "Czarny rynek Backstreets Dystryktu 8 pękał od ciekawych, lecz niebezpiecznych przedmiotów.\n\nBolusy dodające rozumu kosztem włosów.\n\nAnamnaworm kogoś, kto kosztował wszelakich wykwintnych kuchni.\n\nLecz naszą uwagę przykuło...\n\n\"...? Co to tam robi?\"\n\n\"Dante, to wygląda na paserstwo. Może zdołalibyśmy je... \"zwinąć\", jeśli wiecie, co mam na myśli?\"",
       "kr_sha256": "a32b30d25fe72a9fb705418a4696084c8b0d43c3bb61fc20fbd9ea8d711f878b",
       "en_sha256": "56899e94241dd61b1182190ebebfb75c5de15ea3efc8fa96f0fe9ecc76397ed1",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=971073].options[#1].result[#0]": {
-      "pl": "Lepiej zapłacić po cichu, niż udowadniać, że to sprzęt z paserstwa.\\n\\n\"Wybór pański, goście.\"\\n\\nKupiec, zdając się chcieć jak najszybciej pozbyć problemu, sprzedał sprzęt za bezcen.\\n\\n\"Te... według potwierdzonych informacji przypominają sprzęt odgałęzienia \"Wu\".\"\\n\\nWygląda na to, że zabraliśmy zgubiony sprzęt Heishou Pack - Wu Branch.",
+      "pl": "Lepiej zapłacić po cichu, niż udowadniać, że to sprzęt z paserstwa.\n\n\"Wybór pański, goście.\"\n\nKupiec, zdając się chcieć jak najszybciej pozbyć problemu, sprzedał sprzęt za bezcen.\n\n\"Te... według potwierdzonych informacji przypominają sprzęt odgałęzienia \"Wu\".\"\n\nWygląda na to, że zabraliśmy zgubiony sprzęt Heishou Pack - Wu Branch.",
       "kr_sha256": "dbed13f74aea76537edecf1fb217bcba634e5c55e2b48c6b162c9c71b7fa80cd",
       "en_sha256": "06e2d9c663d4b85c3ee249906079fb6bd367ea120b8c80ee961b0725a07fc3d2",
       "origin": "ai"

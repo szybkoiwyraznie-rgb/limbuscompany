@@ -3109,7 +3109,7 @@
       "origin": "ai"
     },
     "dataList[key=D1029].texts[#0].text": {
-      "pl": "Dla Zgubionych Klientów:\\nProszę trzymać wzrok uniesiony w górę, by cieszyć się kolekcją Rouge. Proszę trzymać wzrok przyklejony do ziemi, by cieszyć się kolekcją Noir.",
+      "pl": "Dla Zgubionych Klientów:\nProszę trzymać wzrok uniesiony w górę, by cieszyć się kolekcją Rouge. Proszę trzymać wzrok przyklejony do ziemi, by cieszyć się kolekcją Noir.",
       "kr_sha256": "661eb260a72e436aa42090742206adf4761a2a319ac5b83aa9957dda9c4d6517",
       "en_sha256": "f57cfa335e35b56acb42d8902ddc487758d6915bf7106b1fa4930c0c884565ed",
       "origin": "ai"
@@ -3733,7 +3733,7 @@
       "origin": "ai"
     },
     "dataList[key=D10421].texts[#15].text": {
-      "pl": "<color=#7d7d7d>Nie zniesiesz tych, którzy skrobać będą Złoto.\\nOczyść naszą domenę z odstępstwa.</color>",
+      "pl": "<color=#7d7d7d>Nie zniesiesz tych, którzy skrobać będą Złoto.\nOczyść naszą domenę z odstępstwa.</color>",
       "kr_sha256": "e6e8e5d6cf07899e5ea1c96b84240eacf39dd8b6ba99e54402a1477deabd1128",
       "en_sha256": "7c510949c659e90c3432552b94918c448439ac39510c2cca884dca03b8481526",
       "origin": "ai"
@@ -3751,7 +3751,7 @@
       "origin": "ai"
     },
     "dataList[key=D10421].texts[#17].text": {
-      "pl": "<color=#7d7d7d>Wygnasz odstępców...\\nZachowasz złoty odcień...\\nJesteś uświęcony boskim obowiązkiem ocieniania profanującego światła, strażniku wiecznego spoczynku...</color>",
+      "pl": "<color=#7d7d7d>Wygnasz odstępców...\nZachowasz złoty odcień...\nJesteś uświęcony boskim obowiązkiem ocieniania profanującego światła, strażniku wiecznego spoczynku...</color>",
       "kr_sha256": "1ec289f0c6a5a65e6b64bced0a4143907a86b8c7c69a38fa983dbe843706104c",
       "en_sha256": "57edcaa1de7e670d2a7cd2c7708f72467eb0619042863c81ed3737ab391e6371",
       "origin": "ai"

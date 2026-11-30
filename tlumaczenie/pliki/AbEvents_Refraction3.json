@@ -7,13 +7,13 @@
       "origin": "ai"
     },
     "dataList[id=857701].eventDesc": {
-      "pl": "W środku płonącego motyla zalega ciemny cień.\\n\\nJego kształt był niewyraźny i zmienny, a jednak... jakoś wiadomo, że ów cień jest samym rdzeniem motyla.\\n\\nGdyby dało się go oddzielić od płomieni, może żar by na chwilę osłabł.",
+      "pl": "W środku płonącego motyla zalega ciemny cień.\n\nJego kształt był niewyraźny i zmienny, a jednak... jakoś wiadomo, że ów cień jest samym rdzeniem motyla.\n\nGdyby dało się go oddzielić od płomieni, może żar by na chwilę osłabł.",
       "kr_sha256": "fd87424303d915c2782bcf00bc5dd1f349bb580c2a7dd47223b37b262ef251e8",
       "en_sha256": "f588f8b38350645bb5f01c12838f1b0608d8b2c9e7a176586ec4315564120ea7",
       "origin": "ai"
     },
     "dataList[id=857701].failureDesc[#0]": {
-      "pl": "[{0}] sięga ku płomieniom, znosząc piekący żar.\\n\\nLecz ból skóry, która od żaru pęcherzy i parzy, przerasta jego wytrzymałość. [{0}] cofnął rękę, zanim dosięgnął cienia.\\n\\nCena za zmarnowaną sposobność okazała się dotkliwa.\\n\\nMotyl zaczął wibrować skrzydłami coraz szybciej i z niespodziewaną mocą; płomienie w odpowiedzi biły coraz wyżej.\\n\\nNie trzeba mówić, że wnet świat ognia spadł na Grzeszników.",
+      "pl": "[{0}] sięga ku płomieniom, znosząc piekący żar.\n\nLecz ból skóry, która od żaru pęcherzy i parzy, przerasta jego wytrzymałość. [{0}] cofnął rękę, zanim dosięgnął cienia.\n\nCena za zmarnowaną sposobność okazała się dotkliwa.\n\nMotyl zaczął wibrować skrzydłami coraz szybciej i z niespodziewaną mocą; płomienie w odpowiedzi biły coraz wyżej.\n\nNie trzeba mówić, że wnet świat ognia spadł na Grzeszników.",
       "kr_sha256": "f59fe0e043262a04659cb38feb89888b1b0fea192e987cfa009ac176b761490c",
       "en_sha256": "cbb3a465a28f7653ea699a046295ef6769725b31817e2e1f32d533570a7a11c3",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=857701].successDesc[#0]": {
-      "pl": "[{0}] sięga ku płomieniom, znosząc piekący żar.\\n\\nKoniuszki palców zaczynają się pęcherzyć, lecz może żar pasji [{0}] płonął goręcej od samych płomieni.\\n\\nZanim motyl zdążył cokolwiek zrobić, [{0}] wyrwał ciemną rzecz z ognia i cisnął ją od płomieni.\\n\\nOgień i żar na motylu i Grzesznikach natychmiast przygasły.\\n\\nJakby płomienie nigdy nie płonęły.",
+      "pl": "[{0}] sięga ku płomieniom, znosząc piekący żar.\n\nKoniuszki palców zaczynają się pęcherzyć, lecz może żar pasji [{0}] płonął goręcej od samych płomieni.\n\nZanim motyl zdążył cokolwiek zrobić, [{0}] wyrwał ciemną rzecz z ognia i cisnął ją od płomieni.\n\nOgień i żar na motylu i Grzesznikach natychmiast przygasły.\n\nJakby płomienie nigdy nie płonęły.",
       "kr_sha256": "5aab85bcdbafef057cc8ae3fa100858a7f0a1d58e065588b0b64e6f85e3333c3",
       "en_sha256": "7394277c1c846c50e879034cf8865a63549ea458a8ae506b9e515c30e65e4dae",
       "origin": "ai"
@@ -43,13 +43,13 @@
       "origin": "ai"
     },
     "dataList[id=857801].eventDesc": {
-      "pl": "Im dłużej ciągnęła się walka, tym więcej pnączy Gossypium przebijano w Grzeszników.\\n\\nPnącza wciąż wysysają z nich krew, a czerwona plama na białej części bawełny Gossypium rośnie.\\n\\nJak zdołać odłączyć te pnącza od Grzeszników?",
+      "pl": "Im dłużej ciągnęła się walka, tym więcej pnączy Gossypium przebijano w Grzeszników.\n\nPnącza wciąż wysysają z nich krew, a czerwona plama na białej części bawełny Gossypium rośnie.\n\nJak zdołać odłączyć te pnącza od Grzeszników?",
       "kr_sha256": "52bfcfd9ceb417919aa4e5fd6971bc551729d203f23dbba0108a4560b00b1a3b",
       "en_sha256": "18868e759c2ebe031542b5ac45e839419797aa7b378b6fa2ef707872bba3ab60",
       "origin": "ai"
     },
     "dataList[id=857801].failureDesc[#0]": {
-      "pl": "Tych pnączy nie da się podarć ani odciąć.\\n\\nCo można spróbować, choć będzie to bolesne... to, by ktoś inny wysunął się naprzód i wyrwał pnącza za innych.\\n\\nGdy Gossypium zajmuje się innymi Grzesznikami, [{0}] pędzi naprzód, by wyrwać pnącza.\\n\\n...jakby Gossypium dokładnie wiedziało, co zamierzają uczynić. Pnącza czepiają się ramienia [{0}] i natychmiast wgryzają się pod skórę.\\n\\nLepiej było może nie robić niczego wcale.",
+      "pl": "Tych pnączy nie da się podarć ani odciąć.\n\nCo można spróbować, choć będzie to bolesne... to, by ktoś inny wysunął się naprzód i wyrwał pnącza za innych.\n\nGdy Gossypium zajmuje się innymi Grzesznikami, [{0}] pędzi naprzód, by wyrwać pnącza.\n\n...jakby Gossypium dokładnie wiedziało, co zamierzają uczynić. Pnącza czepiają się ramienia [{0}] i natychmiast wgryzają się pod skórę.\n\nLepiej było może nie robić niczego wcale.",
       "kr_sha256": "c399f3d745df218851e33864c84f89752a662a093e811fb71908eac8185f7229",
       "en_sha256": "de256f369171136d4b32c5c814055b4e35d7139717fb17baed0efec6784293ca",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=857801].successDesc[#0]": {
-      "pl": "Tych pnączy nie da się podarć ani odciąć.\\n\\nCo można spróbować, choć będzie to bolesne... to, by ktoś inny wysunął się naprzód i wyrwał pnącza za innych.\\n\\nGdy Gossypium zajmuje się innymi Grzesznikami, [{0}] pędzi naprzód i zręcznie wyrywa pnącza.\\n\\nOczywiście, skóra i mięśnie zostały podarte i krwawiły...\\n\\n...ale przynajmniej ta krew nie trafi już do Gossypium.",
+      "pl": "Tych pnączy nie da się podarć ani odciąć.\n\nCo można spróbować, choć będzie to bolesne... to, by ktoś inny wysunął się naprzód i wyrwał pnącza za innych.\n\nGdy Gossypium zajmuje się innymi Grzesznikami, [{0}] pędzi naprzód i zręcznie wyrywa pnącza.\n\nOczywiście, skóra i mięśnie zostały podarte i krwawiły...\n\n...ale przynajmniej ta krew nie trafi już do Gossypium.",
       "kr_sha256": "df6f012add378b5e9a798255d17b27348a3974f439f95b7bebb7c3c6ce83c143",
       "en_sha256": "cb216f039b9dabc1305248f4045bcec625f2de3a2df2ad87a8c9f8a07778458f",
       "origin": "ai"

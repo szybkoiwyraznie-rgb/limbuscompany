@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20707_1].dlg": {
-      "pl": "Uciekaj, jeśli chcesz. Moje rozsypujące się kule...\\n...zamienią twój mózg w fajerwerki, gdziekolwiek biegasz.",
+      "pl": "Uciekaj, jeśli chcesz. Moje rozsypujące się kule...\n...zamienią twój mózg w fajerwerki, gdziekolwiek biegasz.",
       "kr_sha256": "03ad25df66898c86de2b31f63cafea26f5658ead51fc041379769dac2851c743",
       "en_sha256": "807562cf644240c3ec57d20cc8e9e741c84ed4bddb2a1e8b73c309835f571be9",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20709_1].dlg": {
-      "pl": "Spokojnie—stop. Zostawiłeś... pamiątkę z wycieczki, prawda?\\nStój dokładnie tak, jak stoisz... Włożę ci ją teraz!",
+      "pl": "Spokojnie—stop. Zostawiłeś... pamiątkę z wycieczki, prawda?\nStój dokładnie tak, jak stoisz... Włożę ci ją teraz!",
       "kr_sha256": "083b4fb18695757bc67e10f0bee213e22450e0e4ff156ae8982a0904d4432b4f",
       "en_sha256": "7653a23b57f9d28007e168f3e4da471632c7467114a11e5951ff2cae348d7ca9",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_20707_1].dlg": {
-      "pl": "Jedna kula to za mało...\\nAż echa strzałów i kłęby dymu pogrzebią wszystko, co kiedykolwiek pamiętałem...!",
+      "pl": "Jedna kula to za mało...\nAż echa strzałów i kłęby dymu pogrzebią wszystko, co kiedykolwiek pamiętałem...!",
       "kr_sha256": "9368769458d7f07c9939733844991357f7321b9d58880b2343695c500d2fb277",
       "en_sha256": "a412f66b600903707652269431bb38c48f3f928c043651ce2faaa3ed2843d892",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_20709_1].dlg": {
-      "pl": "Podobała ci się Wycieczka po Miasteczku, drogi goś—łobuzie?!\\nDo widzenia, żegnaj. Żegnaj,\\nŻegnajŻegnajŻegnajŻegnaj... Spadaj!!",
+      "pl": "Podobała ci się Wycieczka po Miasteczku, drogi goś—łobuzie?!\nDo widzenia, żegnaj. Żegnaj,\nŻegnajŻegnajŻegnajŻegnaj... Spadaj!!",
       "kr_sha256": "b9c137eb12e76ce8f09fe533829cb99da46752fc2e60a6938239b2de40f9d2f7",
       "en_sha256": "ff5b00f1cf29e72a1db50188ee1d617f742d06f8650cfe8b4d2caa06119e4c90",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_overdrive_20701_1-1].dlg": {
-      "pl": "Ty... i wszystko, co deptało mnie pod stopami,\\nwzniosło tę ścianę między mną a Cathy...",
+      "pl": "Ty... i wszystko, co deptało mnie pod stopami,\nwzniosło tę ścianę między mną a Cathy...",
       "kr_sha256": "bcf1b7f83c6cacae3c9a7a527bd5f39e7afc52ae51b8a45d0c0ee1b946649dae",
       "en_sha256": "ffddd608d5636c81a6cf3a3f1f669a90f754b414e6177c6fcd2616eaa66ea4ce",
       "origin": "ai"

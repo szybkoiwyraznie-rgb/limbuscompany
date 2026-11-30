@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20305_1].dlg": {
-      "pl": "Teraz, wypowiedzmy życzenia!\\nŻyczę, by ten kamień uderzył cię celnie i chętnie!",
+      "pl": "Teraz, wypowiedzmy życzenia!\nŻyczę, by ten kamień uderzył cię celnie i chętnie!",
       "kr_sha256": "97821b3af3e2bd971e15ae508f9a2b47663dce5e72a06efd8ad44e680549b6a4",
       "en_sha256": "a8f08affed9988804d8402421bd639102abf6c5602b517b5cf6f8a8935c33af5",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20307_1].dlg": {
-      "pl": "Nasiąknięty krwią wszystkich... tak...!\\nKwitnij w euforii, kwitnij! O, kwitnij!",
+      "pl": "Nasiąknięty krwią wszystkich... tak...!\nKwitnij w euforii, kwitnij! O, kwitnij!",
       "kr_sha256": "8a1cd7e3c3a8a742f37b4ecc735c86cca1c4354e7d954ad618133fd596491bde",
       "en_sha256": "0cfb20d576cd0db63e52366f28f403e4510067b282372612595ef718f839fdfb",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20309_6].dlg": {
-      "pl": "Niech twoja siła złączy się z moją,\\nbyśmy mogli ofiarować wszystkim potęgę miłości…",
+      "pl": "Niech twoja siła złączy się z moją,\nbyśmy mogli ofiarować wszystkim potęgę miłości…",
       "kr_sha256": "114b7fbcaacd269a95e80df578006dd7aa040c6b0beef2ee71bb4feea46d1c2d",
       "en_sha256": "f322c2ba1faf6ea0e1bce89d9e075aa42cd486bd56f8e25ee030fefc7b2270f3",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_20307_1].dlg": {
-      "pl": "Nie znacie naszego pragnienia! Wezmę waszą krew, jeśli muszę...\\ni... i rozkwitnie... jej szkarłat coraz głębszy!",
+      "pl": "Nie znacie naszego pragnienia! Wezmę waszą krew, jeśli muszę...\ni... i rozkwitnie... jej szkarłat coraz głębszy!",
       "kr_sha256": "5bef75947139d58bd22632b1cd59bb3f50246adb5d35500a23f277544581f727",
       "en_sha256": "b1cd09bafd55eecb53939df6243a9443f50778664ed3824b61f1e54c8a3abda9",
       "origin": "ai"
@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_20309_2].dlg": {
-      "pl": "Nngh... istoty, które nie są ani dobre, ani złe,\\nistoty, które zasługują na usunięcie...",
+      "pl": "Nngh... istoty, które nie są ani dobre, ani złe,\nistoty, które zasługują na usunięcie...",
       "kr_sha256": "fc9dbbcdd4f6f2571685ea9ce4d5e4bca2caa64b14fd6e57f3f0b71d352851b7",
       "en_sha256": "e673d5a87d4f6a8a1f8b8061990c64bf90e445f024a47d3cf6236a294333af82",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_20310_1].dlg": {
-      "pl": "Przyjaciel! Przyjaciel przyszedł!\\nPatrz, ja... ja pokażę nożyczki, a ty co wybierasz?",
+      "pl": "Przyjaciel! Przyjaciel przyszedł!\nPatrz, ja... ja pokażę nożyczki, a ty co wybierasz?",
       "kr_sha256": "77a8a26cafc7487016e98dbca1605af0405a3898dfa2ac0ce191f1568a2f6389",
       "en_sha256": "45fdaeaa651d0b46c2d9a1b90da7d0d4d180565a87ab4edb1194750f23aad663",
       "origin": "ai"

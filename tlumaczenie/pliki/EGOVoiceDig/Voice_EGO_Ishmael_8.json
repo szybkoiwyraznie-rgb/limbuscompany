@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20805_1].dlg": {
-      "pl": "Wszyscy na pokład, pełną naprzód, ku migającym światłom.\\nFale... zmiotą wszystko, co stanie nam na drodze.",
+      "pl": "Wszyscy na pokład, pełną naprzód, ku migającym światłom.\nFale... zmiotą wszystko, co stanie nam na drodze.",
       "kr_sha256": "1780fcb3c48a764c006474df592f2f921236a286ecf743a51cabf8a1e4f91c34",
       "en_sha256": "879bb126116c79803da0bc18592da17bc76b20551cabafb2f6e829884ad0b974",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20808_1].dlg": {
-      "pl": "Potwór? Co ty... Musisz mieć omamy czy coś.\\nHaah. ... Nikt tego nie widział, co?",
+      "pl": "Potwór? Co ty... Musisz mieć omamy czy coś.\nHaah. ... Nikt tego nie widział, co?",
       "kr_sha256": "14833fb1b64bc00dd5397424e5cfbe1bfb850cb1d86fdf260ca946183c3e92cc",
       "en_sha256": "3447801a3592576a9dc8a7dae806db444f5679437333225733ac4b200c4dc1a8",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20809_1].dlg": {
-      "pl": "Niezgłębiona Nieskończoność. Gdyby twoja wiara. Była umocniona.\\nNie powinieneś był nosić w sercu tych głupich wątpliwości!",
+      "pl": "Niezgłębiona Nieskończoność. Gdyby twoja wiara. Była umocniona.\nNie powinieneś był nosić w sercu tych głupich wątpliwości!",
       "kr_sha256": "4789108e0456d113f7aa85d178ffb15b903b633e68ac8a2170461541fb1ce3c5",
       "en_sha256": "9dcdb319217ea25464d429e18b2cb7f22d9b7bcc973f6b49453ac437e495246e",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_20806_1].dlg": {
-      "pl": "T-ty podejrzewałeś mnie, prawda...?\\nDrań z takimi plugawymi myślami w głowie musi...!",
+      "pl": "T-ty podejrzewałeś mnie, prawda...?\nDrań z takimi plugawymi myślami w głowie musi...!",
       "kr_sha256": "eb8a794ca502e24f7a22b65b5c8f5dd2288b2e9c1b9e21f9b55d8f89085df001",
       "en_sha256": "416bd5cba13e2d55b50e95990104afa96ea987ab984fc83f69819d9c864f3523",
       "origin": "ai"

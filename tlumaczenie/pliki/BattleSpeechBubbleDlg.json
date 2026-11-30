@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=6SV-001_3-03].dlg": {
-      "pl": "Oh!\\nZiomek, co ty...",
+      "pl": "Oh!\nZiomek, co ty...",
       "kr_sha256": "76937ac04aa88a685bd2ace0962a767279f377447cbd6f9188cf7f83e8b2b977",
       "en_sha256": "39913c0afb20dc49d27ca18d95e4638df8f95ec7e4bb1b99028b6b67f6e26d2b",
       "origin": "ai"
@@ -31,25 +31,25 @@
       "origin": "ai"
     },
     "dataList[id=6SV-003_1].dlg": {
-      "pl": "Nie da się ich uciąć...?\\nTy krwawy głupcze!\\nZostaliśmy oszukani!",
+      "pl": "Nie da się ich uciąć...?\nTy krwawy głupcze!\nZostaliśmy oszukani!",
       "kr_sha256": "771ab60e54467d2ae8b0a1acce01eb781a01d899c0225ff1fa677843670f5f04",
       "en_sha256": "d0ab87e0bcac229b44108d3c38d0434edbaabf0dcc0521528837b6a72d66285b",
       "origin": "ai"
     },
     "dataList[id=6SV-004_1].dlg": {
-      "pl": "Żniwujemy umierające godziny.\\nMasz ich pod dostatkiem! Oddaj!\\nUtnijmy 500... nie, 2000 godzin.\\nOgarnij się, baranie!",
+      "pl": "Żniwujemy umierające godziny.\nMasz ich pod dostatkiem! Oddaj!\nUtnijmy 500... nie, 2000 godzin.\nOgarnij się, baranie!",
       "kr_sha256": "0705b1ad56d9839561d2fb645b6927857802c1e339fb846577c7ad0c075cd39f",
       "en_sha256": "71153bf119cc7bdc9750d31ccdbaa59b01b8871c5d4dc01d99c06e09c7c398b7",
       "origin": "ai"
     },
     "dataList[id=6SV-005_1].dlg": {
-      "pl": "Cholera... skończmy to szybko.\\nZabierasz nam za dużo czasu...!\\nZyski przeważy nad kosztami. Spokojnie.",
+      "pl": "Cholera... skończmy to szybko.\nZabierasz nam za dużo czasu...!\nZyski przeważy nad kosztami. Spokojnie.",
       "kr_sha256": "01b04363f80116bc1021bf0176f778ca5c42d45799322b18268c5f14953a06d5",
       "en_sha256": "19799ba4e5481dc4b1355b9f461e7926d7efb9884a9ad504f52c3db300c42c8c",
       "origin": "ai"
     },
     "dataList[id=6SV-006_1].dlg": {
-      "pl": "Nie ma innego wyjścia.\\nRozliczcie się dokładnie. Równe godziny od każdego!",
+      "pl": "Nie ma innego wyjścia.\nRozliczcie się dokładnie. Równe godziny od każdego!",
       "kr_sha256": "9b35366220da020bdf3d30f7fb513c5864e3becd1e4ab7ae3633dd7513f75709",
       "en_sha256": "de61d9f13df0c42e0983430f67808f0d76946db9aa4dff4aee54e1363af2b7e0",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=6SV-025].dlg": {
-      "pl": "Naznaczcie nienawistne istoty, które stoją przed nami;\\nniech wasza siła połączy się z moją, \\nbyśmy mogli udzielić wszystkim mocy miłości!",
+      "pl": "Naznaczcie nienawistne istoty, które stoją przed nami;\nniech wasza siła połączy się z moją, \nbyśmy mogli udzielić wszystkim mocy miłości!",
       "kr_sha256": "49e7e39b21a29b60e445dee96aca7052a3083006372fc976c3525f3cd90eb327",
       "en_sha256": "902d1a70a97a30a94b716c665fad269945589466e001f2dd2dc91f1b5af97ed0",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=8SV-020].dlg": {
-      "pl": "To towarzysze przyduszają twój język?\\nW takim razie... być może trzeba ich wstrząsnąć, nim\\nwypowiesz swoją prawdę.",
+      "pl": "To towarzysze przyduszają twój język?\nW takim razie... być może trzeba ich wstrząsnąć, nim\nwypowiesz swoją prawdę.",
       "kr_sha256": "1da790f4f517dcbb9cd1ed5f0cb6fe2bb19409dfdffadc7ea21522c2309612ab",
       "en_sha256": "43a0581c85a3fe6216c8d7307b436dc76b2f6b43b678204c97d4a78f9d1fba75",
       "origin": "ai"
@@ -295,13 +295,13 @@
       "origin": "ai"
     },
     "dataList[id=8SV-025].dlg": {
-      "pl": "No no... Nieźle z was chałasy!\\nNiech tylko warte będą ceny moich kul!",
+      "pl": "No no... Nieźle z was chałasy!\nNiech tylko warte będą ceny moich kul!",
       "kr_sha256": "807542685175e0c4962ad79c8481b94f92d0dbae44b9e5ad6ee7ea3de16e7951",
       "en_sha256": "f82165c8bde1abdbc5d650727f7af37b43d8c3e072c662671c25facd53eee873",
       "origin": "ai"
     },
     "dataList[id=8SV-026].dlg": {
-      "pl": "Oczy tutaj, chłopaki!\\nNie wyskakujcie bez głów!",
+      "pl": "Oczy tutaj, chłopaki!\nNie wyskakujcie bez głów!",
       "kr_sha256": "d3dd854379d9966c83ed60ff5d4b3a754fb687ea2cb9bedd57782d31ffb3abd4",
       "en_sha256": "03d8e7ae54db851f2be09fa83c87f1e52b811b752fa0a203511bfd3ab33d4b1a",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=8SV-028].dlg": {
-      "pl": "Zaraz puszczę coś wielkiego!\\nTylko nie padajcie od razu — popsujecie zabawę!",
+      "pl": "Zaraz puszczę coś wielkiego!\nTylko nie padajcie od razu — popsujecie zabawę!",
       "kr_sha256": "7e8e52e198fe93bfef6ac43ab6445eb816dbb572b8a011d3c3e4b4be3dc530c7",
       "en_sha256": "c21ad1cad1d579f591e386782a0690fc2e66a0721a91190a0ceaa4deb79cde40",
       "origin": "ai"
@@ -331,25 +331,25 @@
       "origin": "ai"
     },
     "dataList[id=8SV-031].dlg": {
-      "pl": "Nie wyruszajcie na łowy tygrysa, nie przygotowawszy\\nsię na pożarcie w jego paszczach!",
+      "pl": "Nie wyruszajcie na łowy tygrysa, nie przygotowawszy\nsię na pożarcie w jego paszczach!",
       "kr_sha256": "aedf6e80daff9a4c88b62761a4ed359984b328e8735d529961b0d1601294b909",
       "en_sha256": "7b9598bf71139235feb865716f985c8fdf38bce9b06d7b44071c730d1c6bd7fc",
       "origin": "ai"
     },
     "dataList[id=8SV-032].dlg": {
-      "pl": "Nie porzuca się roztańczonej zabawy.\\nPrawda?",
+      "pl": "Nie porzuca się roztańczonej zabawy.\nPrawda?",
       "kr_sha256": "e3692b09436bdd2ee79d793c88284b6d4b104997fd9aa5c2508990ac857448bc",
       "en_sha256": "9b3dfa698776fc55e9b9732a6be8efbe1c69a53b4c5b211858005255d80d23d5",
       "origin": "ai"
     },
     "dataList[id=8SV-034].dlg": {
-      "pl": "Nie mogę marnować więcej czasu na te...\\n... obrzydliwe, wstrętnych robactwa.",
+      "pl": "Nie mogę marnować więcej czasu na te...\n... obrzydliwe, wstrętnych robactwa.",
       "kr_sha256": "df6917d6025a364bfcce91127005238b96c05db2192b89496acb8b9ada90c7ee",
       "en_sha256": "534a323078f2d4efaec089cc77d913b2d68bcb8bd5a433d782c34ee92c1fef34",
       "origin": "ai"
     },
     "dataList[id=8SV-035].dlg": {
-      "pl": "Nie udawaj, że się zmieniłeś.\\nWciąż jesteś tym samym śmietnikiem co wtedy... gnido!",
+      "pl": "Nie udawaj, że się zmieniłeś.\nWciąż jesteś tym samym śmietnikiem co wtedy... gnido!",
       "kr_sha256": "e3d39a648da95d260002784adb8d92dc3d79b8ef6e17fb8082907761738f9cbd",
       "en_sha256": "99fd6579d813259c93afcccc7f2b5186a07dc6e87b344a2ec0d292ec6170af60",
       "origin": "ai"
@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[id=8SV-037].dlg": {
-      "pl": "Patrzcie! Ta pogarda!\\nLeje się na plugawe gnidy!",
+      "pl": "Patrzcie! Ta pogarda!\nLeje się na plugawe gnidy!",
       "kr_sha256": "1dddad8eda014abb8582d3006c1d2a1e105924a43fff3fb8059952b64a498f6c",
       "en_sha256": "f40e76dc0d601dd5c519c41582298d61cab86f54c182881e45ecac1304c887ba",
       "origin": "ai"
@@ -373,13 +373,13 @@
       "origin": "ai"
     },
     "dataList[id=8SV-039].dlg": {
-      "pl": "Ukazałeś sobie wczorajszą wiosnę.\\nWspomnienie, rzadko dostępne nawet mnie.",
+      "pl": "Ukazałeś sobie wczorajszą wiosnę.\nWspomnienie, rzadko dostępne nawet mnie.",
       "kr_sha256": "6cf9f580504aaa8e00dd374a12b9686333be7299205c330207616aeca4228816",
       "en_sha256": "79fe396e06d82c3093a79312fe71a6642c9bc0af9b4ff2bf592910d3bd54ef71",
       "origin": "ai"
     },
     "dataList[id=8SV-040].dlg": {
-      "pl": "Nie pozwól, by dawne więzi zaciemniły twój osąd.\\nKuszą mnie, by wysadzić ich wszystkich.",
+      "pl": "Nie pozwól, by dawne więzi zaciemniły twój osąd.\nKuszą mnie, by wysadzić ich wszystkich.",
       "kr_sha256": "804f2b9fc303f28df22205b665e0fd77c292a44a5dbb7af6fcd104f3363545de",
       "en_sha256": "bea9457fed5bba5c79ac545865a3b4a6de2df55527459fa137959342982664ee",
       "origin": "ai"
@@ -409,19 +409,19 @@
       "origin": "ai"
     },
     "dataList[id=8SV-053].dlg": {
-      "pl": "O, czcigodni Xianreni! Shi Miyin przyniosła klejnot z powrotem!\\nŁadny klejnot, który uczyni Hongyuan znów piękny…!",
+      "pl": "O, czcigodni Xianreni! Shi Miyin przyniosła klejnot z powrotem!\nŁadny klejnot, który uczyni Hongyuan znów piękny…!",
       "kr_sha256": "1f338e1bc5f4cc9d1c426e259b505b0e5ff230541f0b622ae320ad531805eb01",
       "en_sha256": "b2b882bad0ddd841b2da709eb6658afcd8dde736ce19b5402cbfa192cf662d28",
       "origin": "ai"
     },
     "dataList[id=8SV-054].dlg": {
-      "pl": "Bluźniercze najeźdźcy!\\nObcy nie mają prawa pożądać skarbu Daguanyuan!",
+      "pl": "Bluźniercze najeźdźcy!\nObcy nie mają prawa pożądać skarbu Daguanyuan!",
       "kr_sha256": "9fc6162ed8d5a09888d382fe2ed5b0e63adddefdc58eb4611386461198e95c92",
       "en_sha256": "02f121a6e05fde90127a442b73022de289eb70c7dd33ba18e8bb749eefe81aa6",
       "origin": "ai"
     },
     "dataList[id=8SV-055].dlg": {
-      "pl": "Ulubieńcem jesteśmy, prawda?\\nWiedziałam, drogi Xianhuang Worm!",
+      "pl": "Ulubieńcem jesteśmy, prawda?\nWiedziałam, drogi Xianhuang Worm!",
       "kr_sha256": "f7ab4140707c62175eeca955c7ac6b8181ed6caf27f459678112ecb296124a0c",
       "en_sha256": "ab5e6cbbc4dd55df6c32d1a58b096e972e056d7c4e84cf2ba8dda11cb1f5d0f5",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=8SV-057].dlg": {
-      "pl": "Całą mądrość Hongyuan...\\nDaj mi ją, daj Miyin...!",
+      "pl": "Całą mądrość Hongyuan...\nDaj mi ją, daj Miyin...!",
       "kr_sha256": "9c59d7203fde83a9432dab8b8f8f915190ed2ef9a2edd72622093cd46bfed84f",
       "en_sha256": "e9eda9128a7121370d54eab4e91a1cfd38fc4fe558c415b9aac386d1c4d7c02d",
       "origin": "ai"
@@ -445,7 +445,7 @@
       "origin": "ai"
     },
     "dataList[id=8SV-059].dlg": {
-      "pl": "Wyzwoliliśmy się z jarzma życia i śmierci...\\nTakże Hongyuan będzie lśniło na wieczność!",
+      "pl": "Wyzwoliliśmy się z jarzma życia i śmierci...\nTakże Hongyuan będzie lśniło na wieczność!",
       "kr_sha256": "3bba0ed4d59494cffc1199fcf07ea2cd8a7c1d878ae0ea49d4851b193ebfbfd4",
       "en_sha256": "6a8c7c2cfb09b8e0c71a2bae9ffbbae191ef6c6e7b4ca1b5d089d6b76d798845",
       "origin": "ai"
@@ -463,7 +463,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_1137_FirstKill].dlg": {
-      "pl": "W tej\\nkluczowej walce proszę walczyć do śmierci, choćby te życia miały być odwracalne.",
+      "pl": "W tej\nkluczowej walce proszę walczyć do śmierci, choćby te życia miały być odwracalne.",
       "kr_sha256": "92cf1de3fd564198541c0a7393074d75200b0da94f9265cec31e7552bfe73292",
       "en_sha256": "bef9097378546fe0a7e1f6afa8b5c26719867654eade25c6127a3e715f40e614",
       "origin": "ai"
@@ -535,7 +535,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_eE_10415_16].dlg": {
-      "pl": "Przeciąć <i>umiem</i>.\\nZanim ciężar tych wikłających, duszących nitek zgniecie mnie na śmierć... Uniosę ten miecz... i utnę je wszystkie!",
+      "pl": "Przeciąć <i>umiem</i>.\nZanim ciężar tych wikłających, duszących nitek zgniecie mnie na śmierć... Uniosę ten miecz... i utnę je wszystkie!",
       "kr_sha256": "ff0fa76f225eea21816bc4bb1c06f9149794678d88b398b7e1437b4148ca829b",
       "en_sha256": "5f1eee9794d27030a75df3c8d9074729a0fdf0def09c7854cfc4846b88b0c5a1",
       "origin": "ai"
@@ -697,7 +697,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_react_10310_10].dlg": {
-      "pl": "... Porzuciłeś sen dla Rodziny? \\nTy, który kazano sen\\nz każdym tchnieniem...?",
+      "pl": "... Porzuciłeś sen dla Rodziny? \nTy, który kazano sen\nz każdym tchnieniem...?",
       "kr_sha256": "ac2a71651272d5ebe501f210989b59856d2e025b14efd73ec125dd7ed85ef50c",
       "en_sha256": "634429b9c9969756c2e934feecb655d587601146ba8f1114be56177f0345955e",
       "origin": "ai"
@@ -709,13 +709,13 @@
       "origin": "ai"
     },
     "dataList[id=battle_react_10310_12].dlg": {
-      "pl": "Podnosisz ostrze przeciwko wyższemu Kindredowi? \\nKara za brak synowskiej czci nadejdzie. \\n... I dla mnie również, przypuszczam...",
+      "pl": "Podnosisz ostrze przeciwko wyższemu Kindredowi? \nKara za brak synowskiej czci nadejdzie. \n... I dla mnie również, przypuszczam...",
       "kr_sha256": "2727559e054d844d4ec30d75c695374e03b17ef2cf8d4529bce6eea94f44c470",
       "en_sha256": "9a6647f58ad784a90bc223cb45303b2c9a02959fc1d6340288ac691ebd04b9c7",
       "origin": "ai"
     },
     "dataList[id=battle_react_10310_13].dlg": {
-      "pl": "Te rany... kapłan tego świata\\n tak samo nęka się winą.",
+      "pl": "Te rany... kapłan tego świata\n tak samo nęka się winą.",
       "kr_sha256": "386879799eba1054fdaf24493ccd6e412037e564814b71589f6ef5a0715ec057",
       "en_sha256": "e973f5baa6f1dce3077cdab3747df4b2b1c9ac604b96afbd613b866db80b5172",
       "origin": "ai"
@@ -853,7 +853,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_react_10613_9].dlg": {
-      "pl": "Fuh... dobrze, niech będzie. Więc...\\nJako Władca Hongyuan udzielam ci posłuchania.",
+      "pl": "Fuh... dobrze, niech będzie. Więc...\nJako Władca Hongyuan udzielam ci posłuchania.",
       "kr_sha256": "34eab3cf9b3c6ccebd91e07c8fa8155a982cebc02b19247b87b8d6668d02ee44",
       "en_sha256": "2c6e0c45601394bdf72434d0b73c00020190df040639d2b5b8ba9c998fa1f798",
       "origin": "ai"
@@ -865,37 +865,37 @@
       "origin": "ai"
     },
     "dataList[id=battle_react_10710_2].dlg": {
-      "pl": "... Wyłupię ci\\nte pogardliwe oczy.",
+      "pl": "... Wyłupię ci\nte pogardliwe oczy.",
       "kr_sha256": "2514f82aba0fe9a425fd316b9a248bf6390e0c761e99294192e41e7950336f4c",
       "en_sha256": "95c1c3474cd880b306440b9628d991254451516a69f8999aa69365e8719cf7fd",
       "origin": "ai"
     },
     "dataList[id=battle_react_10710_3].dlg": {
-      "pl": "Wciąż nie rozumiesz?\\nŻe ty... jesteś tylko zdobyczą!",
+      "pl": "Wciąż nie rozumiesz?\nŻe ty... jesteś tylko zdobyczą!",
       "kr_sha256": "d8d6bc9cb43915f326476c50b0a6d2fe0a6ef013f429b4f6fd4ba9b8eb57d9df",
       "en_sha256": "045eafc70a64423358a0e7c8d18bc231f46e40247ba47e6351bd1aec0c7831fa",
       "origin": "ai"
     },
     "dataList[id=battle_react_10710_4].dlg": {
-      "pl": "Zmoknięty piesek, prawda?\\nCzy to nie przypomina ci\\ndnia, gdy zabrałem twoje miejsce?! HAHAHAHA!",
+      "pl": "Zmoknięty piesek, prawda?\nCzy to nie przypomina ci\ndnia, gdy zabrałem twoje miejsce?! HAHAHAHA!",
       "kr_sha256": "ad1440bf40c6f51796496c583f2e15e422aa698d15c40aa89f71a71f767db11a",
       "en_sha256": "bd8bc54c0c17c3128889fb72c5286462609b9890a49986084525700ee19a94bc",
       "origin": "ai"
     },
     "dataList[id=battle_react_10710_5].dlg": {
-      "pl": "Hmph, jak ośmielają się wywyższone\\nzmywaki wymachiwać nożem przede mną?",
+      "pl": "Hmph, jak ośmielają się wywyższone\nzmywaki wymachiwać nożem przede mną?",
       "kr_sha256": "c4821fb78b58ff0302153bac810d79b1e8ef95989811d8cc6f9d58e41923148a",
       "en_sha256": "6fda280f5d219c32e3e8f542261daaa4cde8bfc0475e4c5f32d4f29578f6fb49",
       "origin": "ai"
     },
     "dataList[id=battle_react_10710_6].dlg": {
-      "pl": "Catherine...?! To ja, Heathcliff...!\\nProszę, przyjmij mnie ponownie!!!",
+      "pl": "Catherine...?! To ja, Heathcliff...!\nProszę, przyjmij mnie ponownie!!!",
       "kr_sha256": "66aa879427f370c94b8319df98e0829de78769695d2ee493ab46475c2cdd5fe2",
       "en_sha256": "cb84bb4bcb98c8e2866e2d8118825fc27daf7bec0ff68b895f3006fabe70eb6d",
       "origin": "ai"
     },
     "dataList[id=battle_react_10710_7].dlg": {
-      "pl": "Nie obchodzi, jakim Heathcliffem jesteś!\\nObjęć chcę każdą Catherine, która moja będzie!!!",
+      "pl": "Nie obchodzi, jakim Heathcliffem jesteś!\nObjęć chcę każdą Catherine, która moja będzie!!!",
       "kr_sha256": "0b43154ede895de16427e71df02f46310fc30814811b7a1643f9f7213c7403cc",
       "en_sha256": "312a4387b056c333ab02e96620731309dc7338790aedbcc488595f41b36cc05a",
       "origin": "ai"
@@ -2497,7 +2497,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_s3_10910_1_1-01].dlg": {
-      "pl": "Flu! Daj trochę mocy!\\n[POTWIERDZONO ŻĄDANIE ZWIĘKSZENIA MOCY.]",
+      "pl": "Flu! Daj trochę mocy!\n[POTWIERDZONO ŻĄDANIE ZWIĘKSZENIA MOCY.]",
       "kr_sha256": "f870be2bb56c77cfc50d336d085c9f8b3e4819e922836d63bc6685173a0b08da",
       "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
@@ -3151,7 +3151,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_select_30501_1].dlg": {
-      "pl": "Żadne słońce nie wzeszło bez cienia.\\nWięc i ten półcień chętnie przyjmę.",
+      "pl": "Żadne słońce nie wzeszło bez cienia.\nWięc i ten półcień chętnie przyjmę.",
       "kr_sha256": "613998550e1d6f92bdc96ffe1f9cf66d7d1cd5a20dc1ea7e4e6a69b813a26c26",
       "en_sha256": "2b51c5303f254936b3bd4d2d9b6a213d35abfc08848cf1e22963e6a654f8d38f",
       "origin": "ai"
@@ -3775,7 +3775,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_special_10415_10].dlg": {
-      "pl": "Dusznie wytrzymywałem.\\nNędznie pragnąłem.\\nNiezliczenie przeklinałem.",
+      "pl": "Dusznie wytrzymywałem.\nNędznie pragnąłem.\nNiezliczenie przeklinałem.",
       "kr_sha256": "15bad697a50301a0aa1614e6d7dbe78bf400301faadfb4abf467f38b2273b80f",
       "en_sha256": "5602f5dcec589a99c7e45991a5e974f4a21428fa1fdbb785cf1b7d4cf2c47e69",
       "origin": "ai"
@@ -4333,7 +4333,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_special_10811_1].dlg": {
-      "pl": "Rzućcie się w wir walki.\\nTyły mam przy mnie.",
+      "pl": "Rzućcie się w wir walki.\nTyły mam przy mnie.",
       "kr_sha256": "b956b0e48deb94885902cbe1726cc45e09d563837b782b129a297689d9639c1f",
       "en_sha256": "1a31c3d90f269e79b0a708540429483598f55cef0ad55fb8f27f6edae9939329",
       "origin": "ai"
@@ -5173,19 +5173,19 @@
       "origin": "ai"
     },
     "dataList[id=battle_speechbubble_10408_1].dlg": {
-      "pl": "S.A.D.\\nJesteś niespełnionym głównym kamerdynerem.",
+      "pl": "S.A.D.\nJesteś niespełnionym głównym kamerdynerem.",
       "kr_sha256": "09b614c0e26cf7c31044ceb3078055af0ba508fa58e361d2b434ecd45f5b5845",
       "en_sha256": "e9abd989f3a1de4db327ed707a144265cfac7b745d808017aa06e15cdf0ca15d",
       "origin": "ai"
     },
     "dataList[id=battle_speechbubble_10808_1].dlg": {
-      "pl": "Moja wina, mówisz...? Jaka wina?\\nŚmiem twierdzić, że to wszystko dzięki mnie.",
+      "pl": "Moja wina, mówisz...? Jaka wina?\nŚmiem twierdzić, że to wszystko dzięki mnie.",
       "kr_sha256": "7daf583a532158a705241cb31f51482ceb7541c4ad9a72a0e1f0770a2a39e68f",
       "en_sha256": "a6d265d3dbcf8e00c2f4bede3d8793f22e02f387f6230dc6b088f521946e0e44",
       "origin": "ai"
     },
     "dataList[id=battle_speechbubble_cromer_1].dlg": {
-      "pl": "Aah... Czy to... Ty jesteś...\\nMój Sinclair...?",
+      "pl": "Aah... Czy to... Ty jesteś...\nMój Sinclair...?",
       "kr_sha256": "2c1b324719bdd986d7d516b5c9be17616ce1a32066bbbfe9ee36c1c116572ed3",
       "en_sha256": "4d34d29bde7f2f0ca3f65642a7c143c495883d2f59a127617b3a4651f4c0a45a",
       "origin": "ai"

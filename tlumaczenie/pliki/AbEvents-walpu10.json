@@ -7,19 +7,19 @@
       "origin": "ai"
     },
     "dataList[id=97112101].eventDesc": {
-      "pl": "\"Ej, no patrzcie, co tu jest.\"\\n\"Punkt #3: Uniesiony kołnierz płaszcza wywiera zastraszające wrażenie na przeciwnika.\"\\n\\nFixer w nie na wymiar uszytym płaszczu tłumaczył, prześlizgując palcem po wywiadzie w magazynie.\\n\\n\"No więc posłuchałem... tak jak tu.\"\\n\\n\"No i jak? Czujecie grozę?\"\\n\\n... Gdzie tu zacząć. I kto mu to powie.",
+      "pl": "\"Ej, no patrzcie, co tu jest.\"\n\"Punkt #3: Uniesiony kołnierz płaszcza wywiera zastraszające wrażenie na przeciwnika.\"\n\nFixer w nie na wymiar uszytym płaszczu tłumaczył, prześlizgując palcem po wywiadzie w magazynie.\n\n\"No więc posłuchałem... tak jak tu.\"\n\n\"No i jak? Czujecie grozę?\"\n\n... Gdzie tu zacząć. I kto mu to powie.",
       "kr_sha256": "82d1a0f49b85a6dab35fbaf2b11ef1035995532e10f7968c338f197da60b1235",
       "en_sha256": "b52efb88ade3a30f59c6abcc242851da7412db2b61b8629ac8757c188013d3be",
       "origin": "ai"
     },
     "dataList[id=97112101].failureDesc[#0]": {
-      "pl": "{0} długo przyglądał się fotografii, po czym zaczął.\\n\\n\"Najpierw unieś jeszcze kołnierz...\"\\n\\n\"Tak?\"\\n\\n\"Coś mi nie gra. Może podwiń rękawy...\"\\n\\n\"Czy to dlatego? Patrz, broń trzyma w prawej dłoni.\"\\n\\n\"Ale ja jestem leworęczny.\"\\n\\n\"Hm! W takim razie to wspaniała okazja, by ćwiczyć umiejętność obsługi broni oburącz!\"\\n\\nGrzesznicy razem z Fixerem zasiedli na długą naradę, lecz od czego byśmy nie zaczęli, dyskusja wracała do punktu wyjścia.\\n\\n\"Hmm... rozmowa ciągle odjeżdża w las. Dziękuję za pomoc, ale spróbuję sam.\"\\n\\n\"I żeś jest uparty, kolego... A, przepraszam. Zająłem wasz cenny czas na próżno.\"\\n\\n... Fixer w nie na wymiar uszytym płaszczu odchodził, nie odrywając oczu od magazynu.",
+      "pl": "{0} długo przyglądał się fotografii, po czym zaczął.\n\n\"Najpierw unieś jeszcze kołnierz...\"\n\n\"Tak?\"\n\n\"Coś mi nie gra. Może podwiń rękawy...\"\n\n\"Czy to dlatego? Patrz, broń trzyma w prawej dłoni.\"\n\n\"Ale ja jestem leworęczny.\"\n\n\"Hm! W takim razie to wspaniała okazja, by ćwiczyć umiejętność obsługi broni oburącz!\"\n\nGrzesznicy razem z Fixerem zasiedli na długą naradę, lecz od czego byśmy nie zaczęli, dyskusja wracała do punktu wyjścia.\n\n\"Hmm... rozmowa ciągle odjeżdża w las. Dziękuję za pomoc, ale spróbuję sam.\"\n\n\"I żeś jest uparty, kolego... A, przepraszam. Zająłem wasz cenny czas na próżno.\"\n\n... Fixer w nie na wymiar uszytym płaszczu odchodził, nie odrywając oczu od magazynu.",
       "kr_sha256": "713b2eac3c31071f87f42e35d76adfe8b066954ac054b664d9db6d47b286dcfa",
       "en_sha256": "2cfae02a828b9f263627211e850757264bb9d677d1db84ae61c23420e58d596b",
       "origin": "ai"
     },
     "dataList[id=97112101].successDesc[#0]": {
-      "pl": "\"Yhh, a tu, u góry, piszą...\"\\n\\n{0} wskazał inny fragment wywiadu.\\n\\n\"Dwie zasady, które musi przestrzegać każdy wybitny Fixer:\"\\n\\n\"Po pierwsze, nigdy nie naśladuj nikogo.\"\\n\\n\"Po drugie, w każdej sytuacji przestrzegaj zasady pierwszej.\"\\n\\n\".......\"\\n\\n\"... No właśnie. Chodzi o to, być oryginalnym.\"\\n\\n\"To prawda... Chcę być <i>jak</i> on, nie nim samym...\"\\n\\nFixer w nie na wymiar uszytym płaszczu poważnie rozważał te dwie zasady przez chwilę, po czym podwinął rękawy przesadnie długiego płaszcza.\\n\\n\"Dziękuję. Najwyraźniej cały czas gubiłem to, co najważniejsze.\"\\n\\nObaj Fixerzy odeszli, uśmiechając się jakby zdjęto im z ramion ciężar.\\n\\n\"O, a magazyn zostaw—\"\\n\\nMagazyn był wytarty, pełen podkreślonych i zakreślonych fraz, ale dla młodego Fixera wydawał się już zbędny.",
+      "pl": "\"Yhh, a tu, u góry, piszą...\"\n\n{0} wskazał inny fragment wywiadu.\n\n\"Dwie zasady, które musi przestrzegać każdy wybitny Fixer:\"\n\n\"Po pierwsze, nigdy nie naśladuj nikogo.\"\n\n\"Po drugie, w każdej sytuacji przestrzegaj zasady pierwszej.\"\n\n\".......\"\n\n\"... No właśnie. Chodzi o to, być oryginalnym.\"\n\n\"To prawda... Chcę być <i>jak</i> on, nie nim samym...\"\n\nFixer w nie na wymiar uszytym płaszczu poważnie rozważał te dwie zasady przez chwilę, po czym podwinął rękawy przesadnie długiego płaszcza.\n\n\"Dziękuję. Najwyraźniej cały czas gubiłem to, co najważniejsze.\"\n\nObaj Fixerzy odeszli, uśmiechając się jakby zdjęto im z ramion ciężar.\n\n\"O, a magazyn zostaw—\"\n\nMagazyn był wytarty, pełen podkreślonych i zakreślonych fraz, ale dla młodego Fixera wydawał się już zbędny.",
       "kr_sha256": "90eba91df7788da0ff50adecbec94b0acd993bd8a131dcedde7efce6f1901ab9",
       "en_sha256": "3b268fe768616505969f25f2bcd9ac8657ca02b899b79737a2010960b32bef20",
       "origin": "ai"
@@ -37,19 +37,19 @@
       "origin": "ai"
     },
     "dataList[id=97112201].eventDesc": {
-      "pl": "Nikt z nas nie mógł wygodnie usiąść i pić herbaty, skoro wtargnęliśmy do czyjegoś biura bez zapowiedzi.\\nA i tak nie była to mała gromada...\\nOstrożnie zasugerowaliśmy, że sami zaparzymy herbatę.\\n\\n\"Sami chcecie zaparzyć?\"\\n\\nFixer w okularach spojrzał na czajnik, potem na nas i...\\n\\n\"Nie, że to trudne... ale... dobrowolnie. Spróbujcie.\"\\n\\n... odsunął się w bok, wskazując czajnik.",
+      "pl": "Nikt z nas nie mógł wygodnie usiąść i pić herbaty, skoro wtargnęliśmy do czyjegoś biura bez zapowiedzi.\nA i tak nie była to mała gromada...\nOstrożnie zasugerowaliśmy, że sami zaparzymy herbatę.\n\n\"Sami chcecie zaparzyć?\"\n\nFixer w okularach spojrzał na czajnik, potem na nas i...\n\n\"Nie, że to trudne... ale... dobrowolnie. Spróbujcie.\"\n\n... odsunął się w bok, wskazując czajnik.",
       "kr_sha256": "6d4c9ce04562c52b0df5754dae1fcf94aa0d96fb701506ff1e22204727865039",
       "en_sha256": "320d947a9f4bfae4716f3205e54c7dafebcdda3906f678e4b2016e0819b94b2d",
       "origin": "ai"
     },
     "dataList[id=97112201].failureDesc[#0]": {
-      "pl": "Odkryliśmy oczy ledwie na kilka sekund — a te wystarczyły, by z czajnika podniósł się gryzący zapach palonego.\\n\\n\"Ach, ogień natychmiast zmniejszajcie!\"\\n\\nChoć pędem skręciliśmy gaz na mały płomień, biuro już wypełnił nieprzyjemny zapach spalenizny.\\n\\n\"Uff, mam już tego ssanghwa dosyć— Co? Czy coś się tu paliło?\"\\n\\nWtedy do biura weszła Fixer z wielkim walizkiem na plecach i otworzyła okna, wywietrzając zapach.\\n\\n\"Hehehe. Nie rozdawajcie sobie więcej kłopotów. Usiądziecie, a poczęstujemy was jak gości.\"\\n\\nStarzec gestem zapraszał nas do siadania, jakby bagatelizował cały bałagan.\\nNie wiadomo tylko, czy naprawdę go bagatelizował...\\n\\nPo chwili przed nami stanęła świeża filiżanka. Starzec zaparzył ją osobiście.",
+      "pl": "Odkryliśmy oczy ledwie na kilka sekund — a te wystarczyły, by z czajnika podniósł się gryzący zapach palonego.\n\n\"Ach, ogień natychmiast zmniejszajcie!\"\n\nChoć pędem skręciliśmy gaz na mały płomień, biuro już wypełnił nieprzyjemny zapach spalenizny.\n\n\"Uff, mam już tego ssanghwa dosyć— Co? Czy coś się tu paliło?\"\n\nWtedy do biura weszła Fixer z wielkim walizkiem na plecach i otworzyła okna, wywietrzając zapach.\n\n\"Hehehe. Nie rozdawajcie sobie więcej kłopotów. Usiądziecie, a poczęstujemy was jak gości.\"\n\nStarzec gestem zapraszał nas do siadania, jakby bagatelizował cały bałagan.\nNie wiadomo tylko, czy naprawdę go bagatelizował...\n\nPo chwili przed nami stanęła świeża filiżanka. Starzec zaparzył ją osobiście.",
       "kr_sha256": "6732bce1f15bd539419c62890eeea039882bb2a40d7e1f6158c1b92feac70554",
       "en_sha256": "3134c313a70edb654936168b2013a031b98bdb489c04b66d6a7c905d2312fe4b",
       "origin": "ai"
     },
     "dataList[id=97112201].successDesc[#0]": {
-      "pl": "Wsypywaliśmy składniki w kolejności, którą podano nam.\\nGdy woda się zagotowała, skręciliśmy płomień i pozwoliliśmy składnikom się gotować powoli.\\nW trakcie Fixer w okularach kilka razy otworzył usta, jakby chciał się wtrącić, ale w końcu po cichu przyglądał się naszemu postępowaniu.\\n\\nNa koniec na dokończone ssanghwa-cha ostrożnie wyłożyliśmy jasnożółte żółtko.\\n\\n\"Ohoo... Wygląda całkiem jak trzeba.\"\\n\\nPo tej krótkiej pochale starzec sąknął nasze ssanghwa-cha... i skinął głową, z ustami rozłożonymi w łagodnym uśmiechu.\\n\\n\"Jesteś pewien, że to pierwszy zaparzony w życiu? Hehe.\"\\n\\nZdaje się, że twarz Fixera w okularach nieco się utwardziła.\\n\\n\"... Podzielimy się z tobą resztką składników. Zapiszę proporcje, spróbuj zaparzyć sam w domu.\"\\n\\nW starannie opakowanej torbie, obok w pełni przygotowanych składników, był też notatnik z precyzyjnymi wskazówkami każdej fazy parzenia, od proporcji i kontroli ognia, aż po sposób nalewania do filiżanki.",
+      "pl": "Wsypywaliśmy składniki w kolejności, którą podano nam.\nGdy woda się zagotowała, skręciliśmy płomień i pozwoliliśmy składnikom się gotować powoli.\nW trakcie Fixer w okularach kilka razy otworzył usta, jakby chciał się wtrącić, ale w końcu po cichu przyglądał się naszemu postępowaniu.\n\nNa koniec na dokończone ssanghwa-cha ostrożnie wyłożyliśmy jasnożółte żółtko.\n\n\"Ohoo... Wygląda całkiem jak trzeba.\"\n\nPo tej krótkiej pochale starzec sąknął nasze ssanghwa-cha... i skinął głową, z ustami rozłożonymi w łagodnym uśmiechu.\n\n\"Jesteś pewien, że to pierwszy zaparzony w życiu? Hehe.\"\n\nZdaje się, że twarz Fixera w okularach nieco się utwardziła.\n\n\"... Podzielimy się z tobą resztką składników. Zapiszę proporcje, spróbuj zaparzyć sam w domu.\"\n\nW starannie opakowanej torbie, obok w pełni przygotowanych składników, był też notatnik z precyzyjnymi wskazówkami każdej fazy parzenia, od proporcji i kontroli ognia, aż po sposób nalewania do filiżanki.",
       "kr_sha256": "99f8e407d0b115370e023e7b41f208b89be3f8e49fa62ba7a3d9385a1128ebb9",
       "en_sha256": "48b5f6a5625ab67f74036875a8c92883d46887dec79fdc1c013bd73cff6ef96e",
       "origin": "ai"
@@ -73,13 +73,13 @@
       "origin": "ai"
     },
     "dataList[id=97112301].failureDesc[#0]": {
-      "pl": "\"Gdyby tylko... nie zostawiono niczego...\"\\nKączący chłód pełznie po skórze {0}.\\nNiedługo potem staje się ciemnym smutkiem i pochłania jego serce.",
+      "pl": "\"Gdyby tylko... nie zostawiono niczego...\"\nKączący chłód pełznie po skórze {0}.\nNiedługo potem staje się ciemnym smutkiem i pochłania jego serce.",
       "kr_sha256": "8ba05140625faed597bfd9c2b3b17e15e0f50a5383e5fef717ea23eabe43e661",
       "en_sha256": "f42cb600f1cf42d8df33d1f9122b0960176ec660e0806eb4c4e444f18799e71f",
       "origin": "ai"
     },
     "dataList[id=97112301].successDesc[#0]": {
-      "pl": "Fala smutku powoli zalewa {0}.\\nTam, gdzie dotknęła go dłoń rycerza, zalega głęboki chłód.\\nCzy pozostanie po tym duma, czy rozpacz — jeszcze nie wiadomo.",
+      "pl": "Fala smutku powoli zalewa {0}.\nTam, gdzie dotknęła go dłoń rycerza, zalega głęboki chłód.\nCzy pozostanie po tym duma, czy rozpacz — jeszcze nie wiadomo.",
       "kr_sha256": "323c5254256a2c554867b69c92b168602ec9c3310901c47081cb3a7e9dcccd54",
       "en_sha256": "2c1e2404ff477350abb34266a3cbf8279179e012d1fe076e9301a31e9e05f791",
       "origin": "ai"

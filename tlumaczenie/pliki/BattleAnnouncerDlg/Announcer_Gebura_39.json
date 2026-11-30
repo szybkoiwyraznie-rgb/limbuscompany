@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_adv_39_1].dlg": {
-      "pl": "... Hod miała rację — postawa defensywna przynosi zdecydowanie mniejsze straty niż natarcie z otwartą przyłbicą.\\nLecz... czy nie jest to zbyt łaskawe wobec tych Anomalii?",
+      "pl": "... Hod miała rację — postawa defensywna przynosi zdecydowanie mniejsze straty niż natarcie z otwartą przyłbicą.\nLecz... czy nie jest to zbyt łaskawe wobec tych Anomalii?",
       "kr_sha256": "d22862efe8dd5f97f275ed39391c7705c24e2bdd49ffc8b86fcb49fd98b04b07",
       "en_sha256": "b82e255e31d0adc0672e45c91b1d257cfe8680d3777f96aca9963c6d312403e8",
       "origin": "ai"
@@ -31,13 +31,13 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_advex_39_2].dlg": {
-      "pl": "Widzę, że ten potwór szaleje mocniej niż zwykle. Lecz... dlaczego tak się stało — przyczyna nie jest ważna.\\nSytuacja zaistniała, toteż musimy ją rozwiązać.",
+      "pl": "Widzę, że ten potwór szaleje mocniej niż zwykle. Lecz... dlaczego tak się stało — przyczyna nie jest ważna.\nSytuacja zaistniała, toteż musimy ją rozwiązać.",
       "kr_sha256": "588a0d38710f6918de92831717ca94615b5fe4d66d7a4a045ebd7cb305244d8c",
       "en_sha256": "21e0d6c78069ac7fa421b9a3b12b8c8ca08a35641313f18dc7487dbfc1071184",
       "origin": "ai"
     },
     "dataList[id=announcer_ally_break_39_1].dlg": {
-      "pl": "Jeśli nie macie już sił walczyć, nie zawracajcie drogi — odstąpcie.\\nJeśli dalej tak postójcie... pocisk egzekucyjny poleci w waszą stronę.",
+      "pl": "Jeśli nie macie już sił walczyć, nie zawracajcie drogi — odstąpcie.\nJeśli dalej tak postójcie... pocisk egzekucyjny poleci w waszą stronę.",
       "kr_sha256": "bad86fc2cfbd60872806fe01abd6de36c00f400ed2201444fd0b2a281d299bdc",
       "en_sha256": "cb979f1c53da60109f19ec1d0acafd21232227681ac0a7f98929f435cc15d094",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_specialbuff_39_2].dlg": {
-      "pl": "... Dokładnie. Nosicie w sobie gniew, którego nie da się uśpić.\\nWygląda, że nie będę dziś musiała męczyć się mową.",
+      "pl": "... Dokładnie. Nosicie w sobie gniew, którego nie da się uśpić.\nWygląda, że nie będę dziś musiała męczyć się mową.",
       "kr_sha256": "fa27c5b631488bbd9086465505c9c9ef8e7175b241e97dee6efda5a21dbd6e06",
       "en_sha256": "b5e8504a005de8b425a35305d8113e4fcdf62fb37c4195b2a16ded0c0b0b0755",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_battle_win_39_1].dlg": {
-      "pl": "Jakiekolwiek siłyście włożyli w dźganie i miażdżenie, one prędzej czy później się zregenerują. Tak jak moje komponenty, rozłamane i pofragmentowane w bitwie... by je wkrótce wymienić i naprawić.\\n... Jakoż to doskonałe piekło, wyłącznie dla mnie.",
+      "pl": "Jakiekolwiek siłyście włożyli w dźganie i miażdżenie, one prędzej czy później się zregenerują. Tak jak moje komponenty, rozłamane i pofragmentowane w bitwie... by je wkrótce wymienić i naprawić.\n... Jakoż to doskonałe piekło, wyłącznie dla mnie.",
       "kr_sha256": "3a39fbb930da11ebefcc82c0fc823c9b12b0100eeec1bff61902a0cbefb064b8",
       "en_sha256": "f4b10340d6bfd63a9b44632f02492c5cb3050102d1ac9b3e9ccee97a41a62a72",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_cheer_39_2].dlg": {
-      "pl": "Anomalia uciekła. Te potwory nigdy nie umierają, lecz przynajmniej wydają się odczuwać ból.\\nLepiej, byście nie byli tchórzami. Nie potrzebujemy pracowników, którzy odmawiają zabijania i umierają w mgnieniu poślizgnięcia.",
+      "pl": "Anomalia uciekła. Te potwory nigdy nie umierają, lecz przynajmniej wydają się odczuwać ból.\nLepiej, byście nie byli tchórzami. Nie potrzebujemy pracowników, którzy odmawiają zabijania i umierają w mgnieniu poślizgnięcia.",
       "kr_sha256": "c5ffc14b59edc26129c2a9f76f140d95714230c3efbfa36a100469c6c7536640",
       "en_sha256": "d59d25d9a520a8f7d642a5f11038fd7e9c9367e715c8862a75ec107ef980730b",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_danger_39_1].dlg": {
-      "pl": "Nie ma już czasu. Niech cię nie powstrzymują ofiary, które widzisz.\\n... W chwili, gdy te potwory wydostaną się na zewnątrz, kto zginie, a kto nie, przestanie mieć znaczenie. Zróbcie, co trzeba, Kierowniku.",
+      "pl": "Nie ma już czasu. Niech cię nie powstrzymują ofiary, które widzisz.\n... W chwili, gdy te potwory wydostaną się na zewnątrz, kto zginie, a kto nie, przestanie mieć znaczenie. Zróbcie, co trzeba, Kierowniku.",
       "kr_sha256": "bc21b9d57065b3330ecb99a1094425a3f09c9b5b45f56781d67966d52468f6c5",
       "en_sha256": "72ec90e4f6e9556c66f9f0f0eb94239602e729d02dc4303a932bb6a3e5686704",
       "origin": "ai"
@@ -121,13 +121,13 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_adv_39_1].dlg": {
-      "pl": "W Zespole Dyscypliny nie ma miejsca dla słabeuszy ulękających się w takiej sytuacji.\\nZatem dawajcie z siebie wszystko, Kierowniku. Moje ciało może się złamać, moi pracownicy mogą zginąć... Ale przynajmniej niech te śmierci coś znaczą.",
+      "pl": "W Zespole Dyscypliny nie ma miejsca dla słabeuszy ulękających się w takiej sytuacji.\nZatem dawajcie z siebie wszystko, Kierowniku. Moje ciało może się złamać, moi pracownicy mogą zginąć... Ale przynajmniej niech te śmierci coś znaczą.",
       "kr_sha256": "ba6cb14ab7937133b1fb56673700d4ac63d74f411e004694a9650ddaf16b2c27",
       "en_sha256": "392c50a8f2cd9e081d16fc5a4e34e7e1177f5c1316ad78b3dc06baf3256b8314",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_break_39_1].dlg": {
-      "pl": "Anomalie można ranić, ale nigdy zniszczyć.\\nUczyńmy ich nieśmiertelne życie tak bolesnym, jak się da.",
+      "pl": "Anomalie można ranić, ale nigdy zniszczyć.\nUczyńmy ich nieśmiertelne życie tak bolesnym, jak się da.",
       "kr_sha256": "4cf8135dde6ff7d409251e4e0128c053f12c7382cf04cea30a40ec94dd15f1d1",
       "en_sha256": "a545a79818c8eb737d0a459b80d975e3cb3b1286f7793ba7b43d1781a3fb1050",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_destroy_39_3].dlg": {
-      "pl": "Nie wiem, co jeszcze zdołacie w tym stanie, ale... nie śmiecie przestać się miotać.\\nDawajcie — dajcie mi powód, by zadać wam więcej bólu.",
+      "pl": "Nie wiem, co jeszcze zdołacie w tym stanie, ale... nie śmiecie przestać się miotać.\nDawajcie — dajcie mi powód, by zadać wam więcej bólu.",
       "kr_sha256": "b062b65e595310b2ca06621019062f3a15f7d45d8162a36b5c73c21ae31c9bcb",
       "en_sha256": "f1a8d52ace20cfdf3426b1285449b576ef8ae1200188a1b0481f19ed3d7836c8",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_equip_39_1].dlg": {
-      "pl": "Skoro zdołaliście dotrzeć aż tutaj, chyba nie będziecie kompletnym balastem drżącym na widok krwi.\\nGebura z Zespołu Dyscypliny. Powinniśmy się dogadać... o ile nie należycie do tych ulęknionych uciążliwości.",
+      "pl": "Skoro zdołaliście dotrzeć aż tutaj, chyba nie będziecie kompletnym balastem drżącym na widok krwi.\nGebura z Zespołu Dyscypliny. Powinniśmy się dogadać... o ile nie należycie do tych ulęknionych uciążliwości.",
       "kr_sha256": "c52f881459cc2723461a787ad15884efd6d24826300ec289664d639b3c791e05",
       "en_sha256": "15ca9b149da8666da6e8abb1fcdda93f704d449db1989baaae2a09f501deedbd",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_killenemy_39_2].dlg": {
-      "pl": "Poszło wam odrobinę zbyt miękko... ale stłumienie było sukcesem.\\nCóż. To wcale nie było wielkie, co?",
+      "pl": "Poszło wam odrobinę zbyt miękko... ale stłumienie było sukcesem.\nCóż. To wcale nie było wielkie, co?",
       "kr_sha256": "9ea75ada9b5094e5822a88abf254b1e0580f29c89b2a885da1794528504a1493",
       "en_sha256": "2068cc08f9beb37804b228d3c489ecaf6e2a7dd7886eacb27b556903a42ae6fb",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_round_givebigdmg_39_3].dlg": {
-      "pl": "Gdy sytuacja będzie pod kontrolą, zapytajcie Tiphereth, czy to nagrano.\\nTo powinno wystarczyć jako dowód nawet dla Pani Angeli, że do tej roboty nie potrzebujemy współpracy Rabbitów.",
+      "pl": "Gdy sytuacja będzie pod kontrolą, zapytajcie Tiphereth, czy to nagrano.\nTo powinno wystarczyć jako dowód nawet dla Pani Angeli, że do tej roboty nie potrzebujemy współpracy Rabbitów.",
       "kr_sha256": "4bb504bfd88bb3ca2056e906865eff732734c130dbd6453767be160feb66e55d",
       "en_sha256": "39a2410131c35df7928c3ccf6e6aeb8b16020ec8ffc898b126d58c1f1814079f",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_round_takebigdmg_39_2].dlg": {
-      "pl": "Zamknijcie się! Powiedziałam, że mogę jeszcze walczyć!\\nCholera... czemu to przeklęte ciało nie rusza się tak, jak chcę... dlaczego!",
+      "pl": "Zamknijcie się! Powiedziałam, że mogę jeszcze walczyć!\nCholera... czemu to przeklęte ciało nie rusza się tak, jak chcę... dlaczego!",
       "kr_sha256": "4c3bc9575f71654c8d8b6b7f47b9815a40d671219626a045969705e474bf1146",
       "en_sha256": "dae14a64663f5356c5e477e15a8f06d1e2b9998158e546d1a99d23008a7460f2",
       "origin": "ai"
@@ -253,13 +253,13 @@
       "origin": "ai"
     },
     "dataList[id=announcer_specialcheer_39_2].dlg": {
-      "pl": "Żadnego tchórzowania. Anomalie mają tajemnicze moce, ale to samo dotyczy sprzętu E.G.O, wyciśniętego z nich.\\nHuśtajcie nimi bez żenady — aż usłyszycie zawodzenie i wrzaski tych potworów.",
+      "pl": "Żadnego tchórzowania. Anomalie mają tajemnicze moce, ale to samo dotyczy sprzętu E.G.O, wyciśniętego z nich.\nHuśtajcie nimi bez żenady — aż usłyszycie zawodzenie i wrzaski tych potworów.",
       "kr_sha256": "d203ae465d83379b5630198eec56ad1eb01474bc23d4bc250b8168e8ece742df",
       "en_sha256": "78a20bf1ff4457887e5b35ef7d8ec86ee9b93ede111c3abcd3a033137be1a66d",
       "origin": "ai"
     },
     "dataList[id=announcer_specialcheer_39_3].dlg": {
-      "pl": "Umrzesz tutaj, a wasze rzeczy — ostatnie słowa, testamenty, dorobek, wszystko — polecą prosto na hałdę śmieci. Choćby butelki z noszkiem czy kocyki...\\nWięc jeśli nie chcecie umrzeć, zabijcie tego potwora! Wbijcie w niego nóż na mak!",
+      "pl": "Umrzesz tutaj, a wasze rzeczy — ostatnie słowa, testamenty, dorobek, wszystko — polecą prosto na hałdę śmieci. Choćby butelki z noszkiem czy kocyki...\nWięc jeśli nie chcecie umrzeć, zabijcie tego potwora! Wbijcie w niego nóż na mak!",
       "kr_sha256": "efdc9acba86e05ec4a50b838f182817b5190f4b10231bc0457b526a9826a431b",
       "en_sha256": "0775370c6c33bfc6e0008847a9f8a47b3d7d8f2f3026eb053cfeba1a547f4e08",
       "origin": "ai"

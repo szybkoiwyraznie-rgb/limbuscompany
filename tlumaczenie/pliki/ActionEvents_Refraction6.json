@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=955101].desc": {
-      "pl": "Coś bijące żółtym blaskiem czeka na nas.\\n\\n„Cześć. Dawno nie widzieliśmy się.”\\n\\n„Ponadto tam czeka dziecko, pozostawione same sobie, niezdolne dotknąć końca opowieści.”\\n\\n„Czekam tutaj, by podać pomocną dłoń każdemu, kto pokaże dziecku, czym jest koniec.”\\n\\n„Powiedz mi, jakiej pomocy pragniesz?”<size=0%>",
+      "pl": "Coś bijące żółtym blaskiem czeka na nas.\n\n„Cześć. Dawno nie widzieliśmy się.”\n\n„Ponadto tam czeka dziecko, pozostawione same sobie, niezdolne dotknąć końca opowieści.”\n\n„Czekam tutaj, by podać pomocną dłoń każdemu, kto pokaże dziecku, czym jest koniec.”\n\n„Powiedz mi, jakiej pomocy pragniesz?”<size=0%>",
       "kr_sha256": "f10ed2d76048566eec67f2cf8a9ef446af5ceaa996e706162f25250065f248e3",
       "en_sha256": "18f401fa6353a026ff20b2d2388440c072d1ef26b7991251ba293f23e853cc4b",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=955601].desc": {
-      "pl": "Coś bijące żółtym blaskiem nagle zagradza nam drogę.\\n\\n„Czy zechciałbyś na chwilę przystanąć?”\\n\\n„Szczerze mówiąc... tam bawi się ze swoimi przyjaciółmi dziecko, wyjątkowo marudne.”\\n\\n„Utrzymanie dziecka w zabawie tak długo, jak ona chce, to trudna sztuka, więc czekałem tutaj, by podać pomocną dłoń.”\\n\\n„Powiedz mi, jakiej pomocy pragniesz?”<size=0%>",
+      "pl": "Coś bijące żółtym blaskiem nagle zagradza nam drogę.\n\n„Czy zechciałbyś na chwilę przystanąć?”\n\n„Szczerze mówiąc... tam bawi się ze swoimi przyjaciółmi dziecko, wyjątkowo marudne.”\n\n„Utrzymanie dziecka w zabawie tak długo, jak ona chce, to trudna sztuka, więc czekałem tutaj, by podać pomocną dłoń.”\n\n„Powiedz mi, jakiej pomocy pragniesz?”<size=0%>",
       "kr_sha256": "4113ab4c040e859dcc0dd1db9ed1ed4daa29e168c54a6e5d7eb9cf555aa7274b",
       "en_sha256": "bd1e0bb8670cede7ddcc2f9c11db4d8044ad51222a88ec6d4dd0687e633a9ae8",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=956401].desc": {
-      "pl": "Udało nam się zdjąć pasma czerwonej nici owinięte wokół Anomalii.\\n\\nCo robimy dalej?<size=0%>",
+      "pl": "Udało nam się zdjąć pasma czerwonej nici owinięte wokół Anomalii.\n\nCo robimy dalej?<size=0%>",
       "kr_sha256": "e07d906b0898ea08a41c109a8d6986d72be5c7ed7be5a443d833ab8f37bebcaa",
       "en_sha256": "35fb2cbb0aabe86bc122405ff1b553b55bd54316004feb8a6654bee44ef69bef",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=956401].options[#0].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywnego \"Past\":\\n\"Gdy zostaje trafiona przez Grzesznika, Butterfly of Entangled Lives nakłada na tego Grzesznika Poparzenie i Licznik Poparzenia\"",
+      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywnego \"Past\":\n\"Gdy zostaje trafiona przez Grzesznika, Butterfly of Entangled Lives nakłada na tego Grzesznika Poparzenie i Licznik Poparzenia\"",
       "kr_sha256": "de5a6976814a30289cfb0fb6e775ad2862a6c10c9464fb99d68d975bc91d4f85",
       "en_sha256": "469c3c8881dd35e7246d10cc3fc7e116956c29cbc1a46a733ec7289af4f96705",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=956401].options[#1].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywnego \"Past\":\\n\"Umiejętność 'Kalpāgni', ekskluzywna dla stanu 'In the Past' Butterfly of Entangled Lives, zyskuje Moc Końcową, a jej ostatnia Moneta zadaje obrażenia Poczytalności przy trafieniu\"",
+      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywnego \"Past\":\n\"Umiejętność 'Kalpāgni', ekskluzywna dla stanu 'In the Past' Butterfly of Entangled Lives, zyskuje Moc Końcową, a jej ostatnia Moneta zadaje obrażenia Poczytalności przy trafieniu\"",
       "kr_sha256": "37fe570987fdc4e0bca829707f13428e85ce6cb62a4f5b85d322291dcb78d8ea",
       "en_sha256": "7af72cfdf162b9efdb08d2e8664433dc5fdeb7acefff4ccb0d9cd3113350e8b6",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=956401].options[#2].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje trzeci efekt Pasywnego \"Past\":\\n\"Butterfly of Entangled Lives nakłada Spadek Wydajności Leczenia PŻ i Kruchość Gniewu na Grzeszników posiadających dostateczną ilość Poparzenia\"",
+      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje trzeci efekt Pasywnego \"Past\":\n\"Butterfly of Entangled Lives nakłada Spadek Wydajności Leczenia PŻ i Kruchość Gniewu na Grzeszników posiadających dostateczną ilość Poparzenia\"",
       "kr_sha256": "f931f6c3b51b78840af8d182ceb26ab7422c6c168c8aeac9826d625fd401d567",
       "en_sha256": "16f2721084e8a18133010dad9237e586a6e6d8e88a56c8a3c0f7cbb35fc9a5a0",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=956501].desc": {
-      "pl": "Udało nam się zdjąć pasma czerwonej nici owinięte wokół Anomalii.\\n\\nCo robimy dalej?<size=0%>",
+      "pl": "Udało nam się zdjąć pasma czerwonej nici owinięte wokół Anomalii.\n\nCo robimy dalej?<size=0%>",
       "kr_sha256": "e07d906b0898ea08a41c109a8d6986d72be5c7ed7be5a443d833ab8f37bebcaa",
       "en_sha256": "35fb2cbb0aabe86bc122405ff1b553b55bd54316004feb8a6654bee44ef69bef",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=956501].options[#0].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywnego \"Present\":\\n\"Gdy Butterfly of Entangled Lives trafia krytycznie, nie traci Licznika Oddechu; na początku tury zyskuje dużą ilość Mocy i Licznika Oddechu\"",
+      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywnego \"Present\":\n\"Gdy Butterfly of Entangled Lives trafia krytycznie, nie traci Licznika Oddechu; na początku tury zyskuje dużą ilość Mocy i Licznika Oddechu\"",
       "kr_sha256": "a934fc25f1ec47073221af36072af52fee8403cbf1e72b4155de15c561a38bcb",
       "en_sha256": "7b43d49fb7f5d2cbba35c89f6721402b44e389dd87c0f37c1d195b954874647a",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=956501].options[#1].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywnego \"Present\":\\n\"Umiejętność 'Smite the Wicked', ekskluzywna dla stanu 'In the Present' Butterfly of Entangled Lives, zyskuje Moc Końcową, a jej ostatnia Moneta podnosi próg Oszołomienia przy trafieniu\"",
+      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywnego \"Present\":\n\"Umiejętność 'Smite the Wicked', ekskluzywna dla stanu 'In the Present' Butterfly of Entangled Lives, zyskuje Moc Końcową, a jej ostatnia Moneta podnosi próg Oszołomienia przy trafieniu\"",
       "kr_sha256": "01b4c2bb52ff369368c840e48b58a297042673c94e658e85832ba86a5c147e58",
       "en_sha256": "4010d08fd2edaa4009f8371469379f309eb5a8cdddc66f851da54ccd74bdc37b",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=956501].options[#2].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje trzeci efekt Pasywnego \"Present\":\\n\"Butterfly of Entangled Lives zadaje większe obrażenia przy trafieniu krytycznym w zależności od swojej Mocy i Licznika Oddechu\"",
+      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje trzeci efekt Pasywnego \"Present\":\n\"Butterfly of Entangled Lives zadaje większe obrażenia przy trafieniu krytycznym w zależności od swojej Mocy i Licznika Oddechu\"",
       "kr_sha256": "988721d54a1a4a792ad550246cf4b04d08f8630bbb98e22925fb526874072172",
       "en_sha256": "59712913e85fd90255c880b14143df9b3ce8b7ca326450b688c2f727f5cbb6c7",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=956601].desc": {
-      "pl": "Udało nam się zdjąć pasma czerwonej nici owinięte wokół Anomalii.\\n\\nCo robimy dalej?<size=0%>",
+      "pl": "Udało nam się zdjąć pasma czerwonej nici owinięte wokół Anomalii.\n\nCo robimy dalej?<size=0%>",
       "kr_sha256": "e07d906b0898ea08a41c109a8d6986d72be5c7ed7be5a443d833ab8f37bebcaa",
       "en_sha256": "35fb2cbb0aabe86bc122405ff1b553b55bd54316004feb8a6654bee44ef69bef",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=956601].options[#0].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywnego \"Future\":\\n\"Początek tury: Grzesznicy zyskują Licznik Krwawienia\"",
+      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywnego \"Future\":\n\"Początek tury: Grzesznicy zyskują Licznik Krwawienia\"",
       "kr_sha256": "de630d013dab652332effb4667ce49a344a30ead08aad3cb2625b8a47bef479f",
       "en_sha256": "1ce2e223f58d7a07c3b13330224d784e4ab6a0740c713a4d44433297dc41b99c",
       "origin": "ai"
@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=956601].options[#1].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywnego \"Future\":\\n\"Umiejętność 'Bloodflower', ekskluzywna dla stanu 'In the Future' Butterfly of Entangled Lives, zyskuje Moc Końcową; przy trafieniu jej ostatnia Moneta przywraca jej PŻ\"",
+      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywnego \"Future\":\n\"Umiejętność 'Bloodflower', ekskluzywna dla stanu 'In the Future' Butterfly of Entangled Lives, zyskuje Moc Końcową; przy trafieniu jej ostatnia Moneta przywraca jej PŻ\"",
       "kr_sha256": "49f30a8bc37a8fa8302860b31f49bfc3420be48e92ec219a002e402ddcf55c3f",
       "en_sha256": "e22d1be3efc90293e54f5c994806f71b376c52449eda6119de2c436df57a66dc",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=956601].options[#2].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje trzeci efekt Pasywnego \"Future\":\\n\"Butterfly of Entangled Lives przywraca PŻ za każdym razem, gdy Krwawienie zostaje aktywowane na niej lub Grzesznikach\"",
+      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje trzeci efekt Pasywnego \"Future\":\n\"Butterfly of Entangled Lives przywraca PŻ za każdym razem, gdy Krwawienie zostaje aktywowane na niej lub Grzesznikach\"",
       "kr_sha256": "5746df171912ac992d258ffb154d138a5b1401898af29f0b71fbf3683907914b",
       "en_sha256": "10d3b6aeff249a9dd6b1492a89eb78a5967dcd135985a8738c05b21dd05d964a",
       "origin": "ai"
@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[id=956701].desc": {
-      "pl": "Stacja końcowa.\\n\\nPodróżnik przesiąknięty blaskiem zachodu słońca podchodzi do nas.\\n\\n„Zdaje się, że wiele słów nie jest potrzebnych!”\\n\\n„Poczytajcie sobie i odpocznijcie. Jeśli się spieszycie, możecie wyruszyć wcześniej.”<size=0%>",
+      "pl": "Stacja końcowa.\n\nPodróżnik przesiąknięty blaskiem zachodu słońca podchodzi do nas.\n\n„Zdaje się, że wiele słów nie jest potrzebnych!”\n\n„Poczytajcie sobie i odpocznijcie. Jeśli się spieszycie, możecie wyruszyć wcześniej.”<size=0%>",
       "kr_sha256": "86e2ca3e91762cf7315e90a20ec7aded6db438cb461e2c9eb56ca5d4cf89e49f",
       "en_sha256": "95529e3cc24fbc670a31325c37b9a186ef4c5650ac54fc0320a424af96ab615f",
       "origin": "ai"

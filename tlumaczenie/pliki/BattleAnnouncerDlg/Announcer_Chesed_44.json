@@ -13,13 +13,13 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_adv_44_1].dlg": {
-      "pl": "„To powinno wydłużyć życie naszych pracowników, choćby odrobinę.\\nNikt nie rzuci złośliwego słowa, nawet jeśli poprzestaniecie na tym, co jest teraz, Kierowniku.",
+      "pl": "„To powinno wydłużyć życie naszych pracowników, choćby odrobinę.\nNikt nie rzuci złośliwego słowa, nawet jeśli poprzestaniecie na tym, co jest teraz, Kierowniku.",
       "kr_sha256": "4fb2ba63e51ce318bc50ba5e9e5ecf27f74e6ae99f2f4a55ad55c5eaeaeac857",
       "en_sha256": "d97c944f1308eae037896b8cdf5a1bcbaddb552561fe67884b8129533a75636d",
       "origin": "ai"
     },
     "dataList[id=announcer_ally_advex_44_1].dlg": {
-      "pl": "„No cóż, wygląda na to, że nie było tak źle. Widać, że nie jesteście tak niezdolni, jak mówią.\\nOch, nie mam trudności ze zrozumieniem waszej determinacji, by dążyć do samego końca. Zastanawiam jedynie, jaki to wszystko ma sens — o ile w ogóle go ma.",
+      "pl": "„No cóż, wygląda na to, że nie było tak źle. Widać, że nie jesteście tak niezdolni, jak mówią.\nOch, nie mam trudności ze zrozumieniem waszej determinacji, by dążyć do samego końca. Zastanawiam jedynie, jaki to wszystko ma sens — o ile w ogóle go ma.",
       "kr_sha256": "2c9c097f554b86e153e55f32636878cd0710fff3ff6ce248b7a72252b0bbf3f6",
       "en_sha256": "5c1344eed8081dc142afbfcecbd49d2090fb2915dc6a01aedff7af8ba1f07027",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_dead_44_1].dlg": {
-      "pl": "„Jeden z pracowników zginął.\\n... Przydałby mi się kubek kawy.",
+      "pl": "„Jeden z pracowników zginął.\n... Przydałby mi się kubek kawy.",
       "kr_sha256": "b53f6cc88bfd1a7f4b8571468d0c78a6ab86b416aad493daef1684c2a50960de",
       "en_sha256": "db1148a7d37ecf691510884e1be49701879df24a223e17513636383a37762217",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_cheer_44_2].dlg": {
-      "pl": "„To kłopotliwe. Jestem pewien, że potrafię dogadać się z każdym, lecz wy, Kierowniku, jesteście wyjątkiem.\\nŻycie z wami beztrosko i wesoło to zbyt duże obciążenie, nawet dla mnie.",
+      "pl": "„To kłopotliwe. Jestem pewien, że potrafię dogadać się z każdym, lecz wy, Kierowniku, jesteście wyjątkiem.\nŻycie z wami beztrosko i wesoło to zbyt duże obciążenie, nawet dla mnie.",
       "kr_sha256": "b7a118f305f55295e35f5f569276989733ea4ba6fef95721493ed40e355a86c3",
       "en_sha256": "f3731bb9d4fa674e921e909705334b10137cff41a42724dec75a741a9173aedc",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialbuff_44_1].dlg": {
-      "pl": "„... Osłabiłem Tłumienie Qliphoth. Nic nie mogłem na to poradzić, Kierowniku. Tak rozkazała Pani Angela.\\nA ja... wolałbym nie wywoływać jej gniewu, o ile się da.",
+      "pl": "„... Osłabiłem Tłumienie Qliphoth. Nic nie mogłem na to poradzić, Kierowniku. Tak rozkazała Pani Angela.\nA ja... wolałbym nie wywoływać jej gniewu, o ile się da.",
       "kr_sha256": "0cb0280f77321564cc698c05fde16094999a0b812d0650c55e7d94ee8beb9949",
       "en_sha256": "3a66e4208b823c487e940728219751bab8652561c2b7b3df11673dd4ae83d511",
       "origin": "ai"
@@ -127,19 +127,19 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialgimmick_44_1].dlg": {
-      "pl": "„Czyż nie wygodnie, że każdy ma tak jasno przypisaną rolę?\\nOszczędza to głębszego myślenia — wystarczy skupić się na tym, co akurat do zrobienia.",
+      "pl": "„Czyż nie wygodnie, że każdy ma tak jasno przypisaną rolę?\nOszczędza to głębszego myślenia — wystarczy skupić się na tym, co akurat do zrobienia.",
       "kr_sha256": "81cd5f2946ed927a63b852e492aee9b164f7436487cfbda723fa9fd3b66bad77",
       "en_sha256": "7314d016a165ed3822e3543cedfdd17d30c98483af8e005705ce387d187578c7",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialskill_44_1].dlg": {
-      "pl": "„Poziom Tłumienia osłabł. Moce uśpionych źródeł wkrótce je przebudzą.\\nWygląda na to, trzeba się przygotować na to, kiedy los zdecyduje, co was spotka, Kierowniku.",
+      "pl": "„Poziom Tłumienia osłabł. Moce uśpionych źródeł wkrótce je przebudzą.\nWygląda na to, trzeba się przygotować na to, kiedy los zdecyduje, co was spotka, Kierowniku.",
       "kr_sha256": "735d7af3d1444b0618662722dfcaf1fcf51743f7bbdc51f2f86cd46e7c529335",
       "en_sha256": "f8d72eccb4f39afcd1175997fc5914fee121906b7a2c18788c712662d5b29e62",
       "origin": "ai"
     },
     "dataList[id=announcer_equip_44_1].dlg": {
-      "pl": "„Dziękuję, że zaczekaliście. Mam nadzieję, że nie uraza was mój sposób mówienia?\\nCześć. Jestem Chesed. Kieruję Zespołem Opieki. Pani Angela rozkazała, byśmy na razie współpracowali.",
+      "pl": "„Dziękuję, że zaczekaliście. Mam nadzieję, że nie uraza was mój sposób mówienia?\nCześć. Jestem Chesed. Kieruję Zespołem Opieki. Pani Angela rozkazała, byśmy na razie współpracowali.",
       "kr_sha256": "4e7ca4dc8eb8235e225dfa417357c6347ab013baa5f76fe023aebcea182c033b",
       "en_sha256": "da2fb9ac40d669d1de0dd5e22503b740620aff1fae7be7d1c917914c12d01b64",
       "origin": "ai"

@@ -7,13 +7,13 @@
       "origin": "ai"
     },
     "dataList[id=1071101].failureDesc[#0]": {
-      "pl": "W oka mgnieniu trzepot skrzydeł Ardor Blossom Moth pochłonął naukowców, nim {0} zdążył zareagować.\\n\\n...Po czym, powoli, Anomalia obróciła się ku nam.",
+      "pl": "W oka mgnieniu trzepot skrzydeł Ardor Blossom Moth pochłonął naukowców, nim {0} zdążył zareagować.\n\n...Po czym, powoli, Anomalia obróciła się ku nam.",
       "kr_sha256": "5636de9b41bde79c11d450b1f4fee15399af118a5530d19bf9ffaecfd436a028",
       "en_sha256": "0b9937d94824fa955c5d93b157c8799b3e14ee2bee801dff65f9b7b12df6a692",
       "origin": "ai"
     },
     "dataList[id=1071101].successDesc[#0]": {
-      "pl": "{0} dołączył do naukowców i zręcznie pomógł stłumić Ardor Blossom Moth.\\n\\n\"Dziękujemy. Prawda jest taka, że ten sprzęt E.G.O wciąż przechodzi kalibrację. Trudno się go używa do Tłumienia...\"\\n\\n\"Wielu z nas skończyłoby ciężko rannych, gdybyście nie wkroczyli. Jesteśmy wdzięczni za pomoc, naprawdę.\"\\n\\nNaukowcy przekazali nam sprzęt E.G.O, który wciąż był testowany, nazywając go \"małym znakiem wdzięczności\".\\n\\n\"Wierzcie mi, przyda się. Och, i będzie miło, jeśli przetestujecie sprzęt i dacie znać naszemu zespołowi badawczemu, jak sobie radzi na zewnątrz.\"",
+      "pl": "{0} dołączył do naukowców i zręcznie pomógł stłumić Ardor Blossom Moth.\n\n\"Dziękujemy. Prawda jest taka, że ten sprzęt E.G.O wciąż przechodzi kalibrację. Trudno się go używa do Tłumienia...\"\n\n\"Wielu z nas skończyłoby ciężko rannych, gdybyście nie wkroczyli. Jesteśmy wdzięczni za pomoc, naprawdę.\"\n\nNaukowcy przekazali nam sprzęt E.G.O, który wciąż był testowany, nazywając go \"małym znakiem wdzięczności\".\n\n\"Wierzcie mi, przyda się. Och, i będzie miło, jeśli przetestujecie sprzęt i dacie znać naszemu zespołowi badawczemu, jak sobie radzi na zewnątrz.\"",
       "kr_sha256": "2fd9546844356b6cb9489ed3dbe5fd4a2fcef60d6a429364d8f971741d58b9af",
       "en_sha256": "82c677d80846bded559eb1c44a362330ca95a7460bdc047126b31f27911bc3b4",
       "origin": "ai"
@@ -31,13 +31,13 @@
       "origin": "ai"
     },
     "dataList[id=1071201].failureDesc[#0]": {
-      "pl": "{0} próbował otrząsnąć naukowców, lecz czar był zbyt silny — nie chcieli dojść do siebie.\\n\\nMoże błądzenie korytarzami bez założenia odpowiedniego sprzętu E.G.O doprowadziło ich do tego nieszczęsnego losu...\\n\\nW końcu nie mogliśmy zrobić nic innego, niż patrzeć, jak Faelantern rzeźbi naukowców, zbyt zaczarowanych, by pomyśleć o ucieczce.\\n\\n...Przynajmniej osaczyliśmy Anomalię. Stłumienie jej będzie najmniejszym, co możemy uczynić ku ich pamięci.",
+      "pl": "{0} próbował otrząsnąć naukowców, lecz czar był zbyt silny — nie chcieli dojść do siebie.\n\nMoże błądzenie korytarzami bez założenia odpowiedniego sprzętu E.G.O doprowadziło ich do tego nieszczęsnego losu...\n\nW końcu nie mogliśmy zrobić nic innego, niż patrzeć, jak Faelantern rzeźbi naukowców, zbyt zaczarowanych, by pomyśleć o ucieczce.\n\n...Przynajmniej osaczyliśmy Anomalię. Stłumienie jej będzie najmniejszym, co możemy uczynić ku ich pamięci.",
       "kr_sha256": "510fe6cd3d43acb6c9eb05941776997d4c62c68cdb31fc91eeb577f14f581e5b",
       "en_sha256": "2ad03677b3de9fafbc475da662b4e598b85f7f291f52b82c8440c5ee5bd84b78",
       "origin": "ai"
     },
     "dataList[id=1071201].successDesc[#0]": {
-      "pl": "{0} powinien być bardziej niż zdolny przywrócić zaczarowanym zmysły i bezpiecznie wyśledzić uciekinierkę, by ją stłumić.\\n\\n\"*westchnienie* To nie pierwszy raz, gdy ta istota narusza izolację — mamy wszystkie dane, a jednak tu jesteśmy.\"\\n\\n\"Wielu z nas skończyłoby ciężko rannych, gdybyście nie wkroczyli. Jesteśmy wdzięczni za pomoc, naprawdę.\"\\n\\nNaukowcy przekazali nam sprzęt E.G.O, który wciąż był testowany, nazywając go \"małym znakiem wdzięczności\".\\n\\n\"Wierzcie mi, przyda się. Och, i będzie miło, jeśli przetestujecie sprzęt i dacie znać naszemu zespołowi badawczemu, jak sobie radzi na zewnątrz.\"",
+      "pl": "{0} powinien być bardziej niż zdolny przywrócić zaczarowanym zmysły i bezpiecznie wyśledzić uciekinierkę, by ją stłumić.\n\n\"*westchnienie* To nie pierwszy raz, gdy ta istota narusza izolację — mamy wszystkie dane, a jednak tu jesteśmy.\"\n\n\"Wielu z nas skończyłoby ciężko rannych, gdybyście nie wkroczyli. Jesteśmy wdzięczni za pomoc, naprawdę.\"\n\nNaukowcy przekazali nam sprzęt E.G.O, który wciąż był testowany, nazywając go \"małym znakiem wdzięczności\".\n\n\"Wierzcie mi, przyda się. Och, i będzie miło, jeśli przetestujecie sprzęt i dacie znać naszemu zespołowi badawczemu, jak sobie radzi na zewnątrz.\"",
       "kr_sha256": "dc42802e11d6024d198d223a14dba4ef4aa1d167b97e621dc36efee1859da42b",
       "en_sha256": "8e7884fb2cd5b520042f43daadd2b8c75aab17b566e2c16eac1a07582e699faf",
       "origin": "ai"
@@ -55,13 +55,13 @@
       "origin": "ai"
     },
     "dataList[id=1071402].failureDesc[#0]": {
-      "pl": "\"Myślałem, że się otworzy...\"\\n\\n{0} usiłował przez całkiem długo, lecz drzwi nie dawały oznak ruchu.\\n\\nW pewnym momencie pojąłem, że marnujemy zbyt wiele czasu, forsując drzwi, nawet nie wiedząc, co może czekać w środku.\\n\\n...W końcu poklepałem {0} po plecach dla otuchy i zdecydowałem, że ruszamy dalej.",
+      "pl": "\"Myślałem, że się otworzy...\"\n\n{0} usiłował przez całkiem długo, lecz drzwi nie dawały oznak ruchu.\n\nW pewnym momencie pojąłem, że marnujemy zbyt wiele czasu, forsując drzwi, nawet nie wiedząc, co może czekać w środku.\n\n...W końcu poklepałem {0} po plecach dla otuchy i zdecydowałem, że ruszamy dalej.",
       "kr_sha256": "9fddc0efaf3da91acb84fc5b644a937c3cf5040cb35b8d34c1d4f32c5adbbe03",
       "en_sha256": "19e92e6a36d4c69e11f53fe02625de7e3ae9b309402e956bd37de875035e44d1",
       "origin": "ai"
     },
     "dataList[id=1071402].successDesc[#0]": {
-      "pl": "Nie było to łatwe, lecz w końcu {0} zdołał rozchylić drzwi.\\n\\nA w środku rozsypane były zeschnięte ślady krwi i ślady rozpaczliwej walki.\\n\\n\"...To chyba identyfikator pracownika.\"\\n\\nPrzyjrzałem się małej plastikowej karcie, którą przyniósł Grzesznik.\\n\\nKrew zaschła na karcie tak grubymi warstwami, że nie dało się odczytać ani twarzy, ani imienia.\\n\\n...Chyba najlepiej będzie ją na razie zatrzymać.",
+      "pl": "Nie było to łatwe, lecz w końcu {0} zdołał rozchylić drzwi.\n\nA w środku rozsypane były zeschnięte ślady krwi i ślady rozpaczliwej walki.\n\n\"...To chyba identyfikator pracownika.\"\n\nPrzyjrzałem się małej plastikowej karcie, którą przyniósł Grzesznik.\n\nKrew zaschła na karcie tak grubymi warstwami, że nie dało się odczytać ani twarzy, ani imienia.\n\n...Chyba najlepiej będzie ją na razie zatrzymać.",
       "kr_sha256": "5f9cc06170c6576751ebcb7d79c9ab751b9e6a3f67588611c88c3696bbf3ca1b",
       "en_sha256": "d6e6a35186c19dda8d28c6b04e6ca8c64f7da68289e4abf6f5ff8efe751f3633",
       "origin": "ai"
@@ -79,13 +79,13 @@
       "origin": "ai"
     },
     "dataList[id=97110001].failureDesc[#0]": {
-      "pl": "W oka mgnieniu trzepot skrzydeł Ardor Blossom Moth pochłonął naukowców, nim {0} zdążył zareagować.\\n\\n...Po czym, powoli, Anomalia obróciła się ku nam.",
+      "pl": "W oka mgnieniu trzepot skrzydeł Ardor Blossom Moth pochłonął naukowców, nim {0} zdążył zareagować.\n\n...Po czym, powoli, Anomalia obróciła się ku nam.",
       "kr_sha256": "5636de9b41bde79c11d450b1f4fee15399af118a5530d19bf9ffaecfd436a028",
       "en_sha256": "0b9937d94824fa955c5d93b157c8799b3e14ee2bee801dff65f9b7b12df6a692",
       "origin": "ai"
     },
     "dataList[id=97110001].successDesc[#0]": {
-      "pl": "{0} dołączył do naukowców i zręcznie pomógł stłumić Ardor Blossom Moth.\\n\\n\"Dziękujemy. Prawda jest taka, że ten sprzęt E.G.O wciąż przechodzi kalibrację. Trudno się go używa do Tłumienia...\"\\n\\n\"Wielu z nas skończyłoby ciężko rannych, gdybyście nie wkroczyli. Jesteśmy wdzięczni za pomoc, naprawdę.\"\\n\\nNaukowcy przekazali nam sprzęt E.G.O, który wciąż był testowany, nazywając go \"małym znakiem wdzięczności\".\\n\\n\"Wierzcie mi, przyda się. Och, i będzie miło, jeśli przetestujecie sprzęt i dacie znać naszemu zespołowi badawczemu, jak sobie radzi na zewnątrz.\"",
+      "pl": "{0} dołączył do naukowców i zręcznie pomógł stłumić Ardor Blossom Moth.\n\n\"Dziękujemy. Prawda jest taka, że ten sprzęt E.G.O wciąż przechodzi kalibrację. Trudno się go używa do Tłumienia...\"\n\n\"Wielu z nas skończyłoby ciężko rannych, gdybyście nie wkroczyli. Jesteśmy wdzięczni za pomoc, naprawdę.\"\n\nNaukowcy przekazali nam sprzęt E.G.O, który wciąż był testowany, nazywając go \"małym znakiem wdzięczności\".\n\n\"Wierzcie mi, przyda się. Och, i będzie miło, jeśli przetestujecie sprzęt i dacie znać naszemu zespołowi badawczemu, jak sobie radzi na zewnątrz.\"",
       "kr_sha256": "2fd9546844356b6cb9489ed3dbe5fd4a2fcef60d6a429364d8f971741d58b9af",
       "en_sha256": "82c677d80846bded559eb1c44a362330ca95a7460bdc047126b31f27911bc3b4",
       "origin": "ai"
@@ -103,13 +103,13 @@
       "origin": "ai"
     },
     "dataList[id=97110101].failureDesc[#0]": {
-      "pl": "{0} próbował otrząsnąć naukowców, lecz czar był zbyt silny — nie chcieli dojść do siebie.\\n\\nMoże błądzenie korytarzami bez założenia odpowiedniego sprzętu E.G.O doprowadziło ich do tego nieszczęsnego losu...\\n\\nW końcu nie mogliśmy zrobić nic innego, niż patrzeć, jak Faelantern rzeźbi naukowców, zbyt zaczarowanych, by pomyśleć o ucieczce.\\n\\n...Przynajmniej osaczyliśmy Anomalię. Stłumienie jej będzie najmniejszym, co możemy uczynić ku ich pamięci.",
+      "pl": "{0} próbował otrząsnąć naukowców, lecz czar był zbyt silny — nie chcieli dojść do siebie.\n\nMoże błądzenie korytarzami bez założenia odpowiedniego sprzętu E.G.O doprowadziło ich do tego nieszczęsnego losu...\n\nW końcu nie mogliśmy zrobić nic innego, niż patrzeć, jak Faelantern rzeźbi naukowców, zbyt zaczarowanych, by pomyśleć o ucieczce.\n\n...Przynajmniej osaczyliśmy Anomalię. Stłumienie jej będzie najmniejszym, co możemy uczynić ku ich pamięci.",
       "kr_sha256": "510fe6cd3d43acb6c9eb05941776997d4c62c68cdb31fc91eeb577f14f581e5b",
       "en_sha256": "2ad03677b3de9fafbc475da662b4e598b85f7f291f52b82c8440c5ee5bd84b78",
       "origin": "ai"
     },
     "dataList[id=97110101].successDesc[#0]": {
-      "pl": "{0} powinien być bardziej niż zdolny przywrócić zaczarowanym zmysły i bezpiecznie wyśledzić uciekinierkę, by ją stłumić.\\n\\n\"*westchnienie* To nie pierwszy raz, gdy ta istota narusza izolację — mamy wszystkie dane, a jednak tu jesteśmy.\"\\n\\n\"Wielu z nas skończyłoby ciężko rannych, gdybyście nie wkroczyli. Jesteśmy wdzięczni za pomoc, naprawdę.\"\\n\\nNaukowcy przekazali nam sprzęt E.G.O, który wciąż był testowany, nazywając go \"małym znakiem wdzięczności\".\\n\\n\"Wierzcie mi, przyda się. Och, i będzie miło, jeśli przetestujecie sprzęt i dacie znać naszemu zespołowi badawczemu, jak sobie radzi na zewnątrz.\"",
+      "pl": "{0} powinien być bardziej niż zdolny przywrócić zaczarowanym zmysły i bezpiecznie wyśledzić uciekinierkę, by ją stłumić.\n\n\"*westchnienie* To nie pierwszy raz, gdy ta istota narusza izolację — mamy wszystkie dane, a jednak tu jesteśmy.\"\n\n\"Wielu z nas skończyłoby ciężko rannych, gdybyście nie wkroczyli. Jesteśmy wdzięczni za pomoc, naprawdę.\"\n\nNaukowcy przekazali nam sprzęt E.G.O, który wciąż był testowany, nazywając go \"małym znakiem wdzięczności\".\n\n\"Wierzcie mi, przyda się. Och, i będzie miło, jeśli przetestujecie sprzęt i dacie znać naszemu zespołowi badawczemu, jak sobie radzi na zewnątrz.\"",
       "kr_sha256": "dc42802e11d6024d198d223a14dba4ef4aa1d167b97e621dc36efee1859da42b",
       "en_sha256": "8e7884fb2cd5b520042f43daadd2b8c75aab17b566e2c16eac1a07582e699faf",
       "origin": "ai"
@@ -127,13 +127,13 @@
       "origin": "ai"
     },
     "dataList[id=97110302].failureDesc[#0]": {
-      "pl": "\"Myślałem, że się otworzy...\"\\n\\n{0} usiłował przez całkiem długo, lecz drzwi nie dawały oznak ruchu.\\n\\nW pewnym momencie pojąłem, że marnujemy zbyt wiele czasu, forsując drzwi, nawet nie wiedząc, co może czekać w środku.\\n\\n...W końcu poklepałem {0} po plecach dla otuchy i zdecydowałem, że ruszamy dalej.",
+      "pl": "\"Myślałem, że się otworzy...\"\n\n{0} usiłował przez całkiem długo, lecz drzwi nie dawały oznak ruchu.\n\nW pewnym momencie pojąłem, że marnujemy zbyt wiele czasu, forsując drzwi, nawet nie wiedząc, co może czekać w środku.\n\n...W końcu poklepałem {0} po plecach dla otuchy i zdecydowałem, że ruszamy dalej.",
       "kr_sha256": "9fddc0efaf3da91acb84fc5b644a937c3cf5040cb35b8d34c1d4f32c5adbbe03",
       "en_sha256": "19e92e6a36d4c69e11f53fe02625de7e3ae9b309402e956bd37de875035e44d1",
       "origin": "ai"
     },
     "dataList[id=97110302].successDesc[#0]": {
-      "pl": "Nie było to łatwe, lecz w końcu {0} zdołał rozchylić drzwi.\\n\\nA w środku rozsypane były zeschnięte ślady krwi i ślady rozpaczliwej walki.\\n\\n\"...To chyba identyfikator pracownika.\"\\n\\nPrzyjrzałem się małej plastikowej karcie, którą przyniósł Grzesznik.\\n\\nKrew zaschła na karcie tak grubymi warstwami, że nie dało się odczytać ani twarzy, ani imienia.\\n\\n...Chyba najlepiej będzie ją na razie zatrzymać.",
+      "pl": "Nie było to łatwe, lecz w końcu {0} zdołał rozchylić drzwi.\n\nA w środku rozsypane były zeschnięte ślady krwi i ślady rozpaczliwej walki.\n\n\"...To chyba identyfikator pracownika.\"\n\nPrzyjrzałem się małej plastikowej karcie, którą przyniósł Grzesznik.\n\nKrew zaschła na karcie tak grubymi warstwami, że nie dało się odczytać ani twarzy, ani imienia.\n\n...Chyba najlepiej będzie ją na razie zatrzymać.",
       "kr_sha256": "5f9cc06170c6576751ebcb7d79c9ab751b9e6a3f67588611c88c3696bbf3ca1b",
       "en_sha256": "d6e6a35186c19dda8d28c6b04e6ca8c64f7da68289e4abf6f5ff8efe751f3633",
       "origin": "ai"

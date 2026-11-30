@@ -3607,7 +3607,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2850].texts[#4].text": {
-      "pl": "Nie zdołają, ponieważ każdy w kolejce pragnie wejść jako pierwszy.\\nW związku z tym wspólnie umawiają się stworzyć regułę zwaną „kto pierwszy, ten lepszy”, i obdarzyć wynikającą kolejkę legitymizacją.",
+      "pl": "Nie zdołają, ponieważ każdy w kolejce pragnie wejść jako pierwszy.\nW związku z tym wspólnie umawiają się stworzyć regułę zwaną „kto pierwszy, ten lepszy”, i obdarzyć wynikającą kolejkę legitymizacją.",
       "kr_sha256": "3b565fabeb4432df82228c612821807f3ebe42acf7c418155000b37b8f59710b",
       "en_sha256": "5f801aba621e713f93d7ff0b5d54989985715f3f4a5ff6ea819643a4c4111e2a",
       "origin": "ai"
@@ -4489,7 +4489,7 @@
       "origin": "ai"
     },
     "dataList[key=D20221806].texts[#0].text": {
-      "pl": "Niebieska farba. Ryōshū odwraca głowę, wyglądając niezadowolona. Może lazurowy odcień przypomniał jej błękitną poświatę Korytarza Pinky Nursefather.\\nAraya, z drugiej strony, dudni radośnie, gdy podchodzimy do niebieskiej farby. Może niebieski to jej ulubiony kolor.",
+      "pl": "Niebieska farba. Ryōshū odwraca głowę, wyglądając niezadowolona. Może lazurowy odcień przypomniał jej błękitną poświatę Korytarza Pinky Nursefather.\nAraya, z drugiej strony, dudni radośnie, gdy podchodzimy do niebieskiej farby. Może niebieski to jej ulubiony kolor.",
       "kr_sha256": "d5425e67bb1bfe3450093d474a08e1abff4e8e74fdd4bc182e26db10f6168f0b",
       "en_sha256": "a519aaf94a961b7e37d5ae9b3da441f1fd46ba1a3f7f637a51cda7922865e60c",
       "origin": "ai"

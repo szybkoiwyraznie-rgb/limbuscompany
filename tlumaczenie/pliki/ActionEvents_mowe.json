@@ -25,13 +25,13 @@
       "origin": "ai"
     },
     "dataList[id=97102701].options[#1].result[#0]": {
-      "pl": "„Tak, to tylko dziesięć sekund, prawda? To raczej marnotrawstwo pieniędzy.”\\n\\nZakończyliśmy rozmowę uprzejmym pożegnaniem.\\n\\nSubtelny wyraz winy maluje się na twarzach Grzeszników.",
+      "pl": "„Tak, to tylko dziesięć sekund, prawda? To raczej marnotrawstwo pieniędzy.”\n\nZakończyliśmy rozmowę uprzejmym pożegnaniem.\n\nSubtelny wyraz winy maluje się na twarzach Grzeszników.",
       "kr_sha256": "d5f16ee12dd24352405d6c50e63d7e4470725deb7e5d2628285637e857895553",
       "en_sha256": "0acc41dc1aa4d46a7e2592c34e4e2c973332502b0a3308b86bbc1156587afbea",
       "origin": "ai"
     },
     "dataList[id=971027].desc": {
-      "pl": "Kasa biletowa na peronie pociągu WARP.\\n\\nPrzed nią długa kolejka ludzi, starających się o bilety.\\n\\nGdy staliśmy w kolejce, pasażer podszedł do nas. Ubrany jak pracownik Skrzydła...\\n\\n„Wybaczcie, czy mogę o coś zapytać, ludzie?”\\n\\n„Prawdziwie! Pytajcie śmiało!”\\n\\n„Skoro i tak zajmie to tylko dziesięć sekund... jaka jest prawdziwa różnica między miejscami pierwszej klasy a klasą ekonomiczną?”\\n\\n„Zarobiłem dużo na tej podróży służbowej, ale... bilet pierwszej klasy to chyba marnotrawstwo pieniędzy, co?”\\n\\nGrzesznicy wszyscy odwracają się ku mnie, gdy pasażer czeka na naszą odpowiedź.",
+      "pl": "Kasa biletowa na peronie pociągu WARP.\n\nPrzed nią długa kolejka ludzi, starających się o bilety.\n\nGdy staliśmy w kolejce, pasażer podszedł do nas. Ubrany jak pracownik Skrzydła...\n\n„Wybaczcie, czy mogę o coś zapytać, ludzie?”\n\n„Prawdziwie! Pytajcie śmiało!”\n\n„Skoro i tak zajmie to tylko dziesięć sekund... jaka jest prawdziwa różnica między miejscami pierwszej klasy a klasą ekonomiczną?”\n\n„Zarobiłem dużo na tej podróży służbowej, ale... bilet pierwszej klasy to chyba marnotrawstwo pieniędzy, co?”\n\nGrzesznicy wszyscy odwracają się ku mnie, gdy pasażer czeka na naszą odpowiedź.",
       "kr_sha256": "05f0b7a80332ccc4979821fb837d15eccaea32a01dcfcd32401526340e0eabc7",
       "en_sha256": "971f9ffe690c8386639c040a37714e7465f00ee8e03768c0f327b1b6200089c0",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=971027].options[#0].result[#0]": {
-      "pl": "Cóż, skoro już rozmawialiśmy... sądzę, że mała rada nie zaszkodzi.\\n\\nChoć nie mogliśmy wyjaśnić szczegółów, doradziliśmy, że dopóki stać ich na to, powinni kupić bilet pierwszej klasy.\\n\\n„Co? Bilet pierwszej klasy?”\\n\\nOczy pasażera rozszerzają się zaskoczone.",
+      "pl": "Cóż, skoro już rozmawialiśmy... sądzę, że mała rada nie zaszkodzi.\n\nChoć nie mogliśmy wyjaśnić szczegółów, doradziliśmy, że dopóki stać ich na to, powinni kupić bilet pierwszej klasy.\n\n„Co? Bilet pierwszej klasy?”\n\nOczy pasażera rozszerzają się zaskoczone.",
       "kr_sha256": "1094bf27d385c82fadecc62995dbb3ea607c6bb49751de0e54164ac7a56acc53",
       "en_sha256": "7404ad305afbc1cd2f245ed0eb57978d6d00ba70b1126cc6b099558a6f870e45",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=971027].options[#1].result[#0]": {
-      "pl": "Nigdy wcześniej nie widzieliśmy tej osoby. Nie ma powodu, by udzielać jej rad na drażliwy temat, jak Osobliwość Skrzydła.\\n\\nZakończyliśmy rozmowę uprzejmym pożegnaniem.\\n\\nSubtelny wyraz winy maluje się na twarzach Grzeszników.",
+      "pl": "Nigdy wcześniej nie widzieliśmy tej osoby. Nie ma powodu, by udzielać jej rad na drażliwy temat, jak Osobliwość Skrzydła.\n\nZakończyliśmy rozmowę uprzejmym pożegnaniem.\n\nSubtelny wyraz winy maluje się na twarzach Grzeszników.",
       "kr_sha256": "59ef2e707146315963ba4ebff1284696c0620aaa2dcfabe87e1478f8e9faa35b",
       "en_sha256": "614521fd84f383ce19231f373bfc14b3d4d5fcd25e85711131c4df849186245f",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=97102801].options[#0].result[#0]": {
-      "pl": "„Po pierwsze, jest wytrzymały. Zamówiłem go w jednym z droższych warsztatów, wiecie. Poza tym pomyślcie, jak często krzywdzicie ramiona i dłonie w robocie Fixera.”\\n\\n„Wiercie mi, utrzymanie protez jest dużo tańsze niż regeneracja własnego ciała.”\\n\\n„O, jeszcze jedno. Nie musicie krępo trzymać telefon policzkiem, gdy piszecie i rozmawiacie jednocześnie. Możecie otworzyć puszkę lodów dwoma rękami, gdy inne przeglądają dokumenty...”\\n\\n„Człowieku, kiedy pracowałem w zachodnich regionach, miałem tak, tak dużo pracy, że nawet pomyślałem o instalacji więcej zestawów ramion poza tymi czterema!”\\n\\n„…….”\\n\\nSam nie mam uszu, lecz zdaję się rozumieć, co znaczy „zagadać komuś uszy”.\\n\\nTeraz wiemy na pewno, jak fajnie mieć cztery ramiona.\\n\\nI prawdopodobnie nigdy nie zapomnimy, ile można zdziałać, otwierając puszkę.\\n\\n„Ojej, wygląda na to, że mój pociąg tu jest. Czas mnie.”\\n\\n„No, moi ciekawscy przyjaciele, mówią, że w tym świecie nie ma przypadkowych spotkań. Weźcie to, czemu nie?”",
+      "pl": "„Po pierwsze, jest wytrzymały. Zamówiłem go w jednym z droższych warsztatów, wiecie. Poza tym pomyślcie, jak często krzywdzicie ramiona i dłonie w robocie Fixera.”\n\n„Wiercie mi, utrzymanie protez jest dużo tańsze niż regeneracja własnego ciała.”\n\n„O, jeszcze jedno. Nie musicie krępo trzymać telefon policzkiem, gdy piszecie i rozmawiacie jednocześnie. Możecie otworzyć puszkę lodów dwoma rękami, gdy inne przeglądają dokumenty...”\n\n„Człowieku, kiedy pracowałem w zachodnich regionach, miałem tak, tak dużo pracy, że nawet pomyślałem o instalacji więcej zestawów ramion poza tymi czterema!”\n\n„…….”\n\nSam nie mam uszu, lecz zdaję się rozumieć, co znaczy „zagadać komuś uszy”.\n\nTeraz wiemy na pewno, jak fajnie mieć cztery ramiona.\n\nI prawdopodobnie nigdy nie zapomnimy, ile można zdziałać, otwierając puszkę.\n\n„Ojej, wygląda na to, że mój pociąg tu jest. Czas mnie.”\n\n„No, moi ciekawscy przyjaciele, mówią, że w tym świecie nie ma przypadkowych spotkań. Weźcie to, czemu nie?”",
       "kr_sha256": "7844c5ffaada712fadf7736b557ea5ff829a79437f2c5044b970ec2b81437cc0",
       "en_sha256": "7773735f24c3a43ea76d027e0e13a32d46ebed1bed6b53c9e16a919980bb066b",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=97102801].options[#1].result[#0]": {
-      "pl": "„Hm? D-dobrze. Udanej podróży i wam.”\\n\\nSzybko pożegnaliśmy się i przeszliśmy do innej kolejki..",
+      "pl": "„Hm? D-dobrze. Udanej podróży i wam.”\n\nSzybko pożegnaliśmy się i przeszliśmy do innej kolejki..",
       "kr_sha256": "741b544c0cb44a9f7e4cfe2006c2dc93ac729f5d93435b8f27f4f03a506af683",
       "en_sha256": "78dea63e4baeee89486d96d2142663dd064f44c681fa851c02add245233949bb",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=97102802].options[#0].result[#0]": {
-      "pl": "„Tak, z północy. Rozpoznaliście po ubiorze? Chyba północne ubiory wyróżniają się, jak ciężko się ubieramy.”\\n\\n„Fiu, naprawdę cieszę się widokami na południu. Mogę faktycznie ogarnąć horyzont, wiecie? Na północy mamy tyle cholernie wysokich budynków, że w zasadzie nie widzimy nigdy porządnej linii horyzontu. W śródmieściach jest jeszcze gorzej. Jakbym przechodził przez dżunglę budynków.”\\n\\n„Hm, wasze bronie są dość proste, co? Trzeba je pomalować, powiesić wiszące dodateczki, wyróżnić, łapacie? Będą was lekceważyć, jeśli nie pokażecie od razu, jak imponujący jesteście.”\\n\\n„O, a jeszcze jedno. Niech wam opowiem o trójkolorowej puszkowanej lodziarence sprzedawanej w mej rodzinnej okolicy. Człowieku, to prawdziwy przysmak. Gdybyście tylko—”\\n\\n„…….”\\n\\nSam nie mam uszu, lecz zdaję się rozumieć, co znaczy „zagadać komuś uszy”.\\n\\nNauczyliśmy się o północnych regionach więcej, niż chcieliśmy.\\n\\nChyba zgubiliśmy go gdzieś wokół tyrady o rozmaitych puskach P Corp.\\n\\n„Ojej, wygląda na to, że mój pociąg tu jest. Czas mnie.”\\n\\n„No, moi ciekawscy przyjaciele, mówią, że w tym świecie nie ma przypadkowych spotkań. Weźcie to, czemu nie?”",
+      "pl": "„Tak, z północy. Rozpoznaliście po ubiorze? Chyba północne ubiory wyróżniają się, jak ciężko się ubieramy.”\n\n„Fiu, naprawdę cieszę się widokami na południu. Mogę faktycznie ogarnąć horyzont, wiecie? Na północy mamy tyle cholernie wysokich budynków, że w zasadzie nie widzimy nigdy porządnej linii horyzontu. W śródmieściach jest jeszcze gorzej. Jakbym przechodził przez dżunglę budynków.”\n\n„Hm, wasze bronie są dość proste, co? Trzeba je pomalować, powiesić wiszące dodateczki, wyróżnić, łapacie? Będą was lekceważyć, jeśli nie pokażecie od razu, jak imponujący jesteście.”\n\n„O, a jeszcze jedno. Niech wam opowiem o trójkolorowej puszkowanej lodziarence sprzedawanej w mej rodzinnej okolicy. Człowieku, to prawdziwy przysmak. Gdybyście tylko—”\n\n„…….”\n\nSam nie mam uszu, lecz zdaję się rozumieć, co znaczy „zagadać komuś uszy”.\n\nNauczyliśmy się o północnych regionach więcej, niż chcieliśmy.\n\nChyba zgubiliśmy go gdzieś wokół tyrady o rozmaitych puskach P Corp.\n\n„Ojej, wygląda na to, że mój pociąg tu jest. Czas mnie.”\n\n„No, moi ciekawscy przyjaciele, mówią, że w tym świecie nie ma przypadkowych spotkań. Weźcie to, czemu nie?”",
       "kr_sha256": "319938e9f6453d3c282f5b153bc2e257b067b4ce01bb173edc3080e14329c426",
       "en_sha256": "9aadbda73cf5d80d9c4d1be6dbad66c503f0b9a79fcca29b1c86490d0070b40b",
       "origin": "ai"
@@ -133,13 +133,13 @@
       "origin": "ai"
     },
     "dataList[id=97102802].options[#1].result[#0]": {
-      "pl": "„Hm? D-dobrze. Udanej podróży i wam.”\\n\\nSzybko pożegnaliśmy się i przeszliśmy do innej kolejki..",
+      "pl": "„Hm? D-dobrze. Udanej podróży i wam.”\n\nSzybko pożegnaliśmy się i przeszliśmy do innej kolejki..",
       "kr_sha256": "741b544c0cb44a9f7e4cfe2006c2dc93ac729f5d93435b8f27f4f03a506af683",
       "en_sha256": "78dea63e4baeee89486d96d2142663dd064f44c681fa851c02add245233949bb",
       "origin": "ai"
     },
     "dataList[id=971028].desc": {
-      "pl": "Gdy czekaliśmy na peronie, natrafiliśmy na Fixera wyposażonego w rozmaite części protetyczne.\\n\\nZadbane stroje i cztery mechaniczne ramiona.\\n\\nTo było więcej niż dość, by wzbudzić zainteresowanie kilku Grzeszników. Wszyscy przypatrują się im uważnie.\\n\\nChyba Fixer poczuł ich wzrok.\\n\\nOdwracają się i patrzą w naszą stronę.\\n\\n„Spostrzegłem, że przypatrujecie mi się już chwilę. Co tam?”",
+      "pl": "Gdy czekaliśmy na peronie, natrafiliśmy na Fixera wyposażonego w rozmaite części protetyczne.\n\nZadbane stroje i cztery mechaniczne ramiona.\n\nTo było więcej niż dość, by wzbudzić zainteresowanie kilku Grzeszników. Wszyscy przypatrują się im uważnie.\n\nChyba Fixer poczuł ich wzrok.\n\nOdwracają się i patrzą w naszą stronę.\n\n„Spostrzegłem, że przypatrujecie mi się już chwilę. Co tam?”",
       "kr_sha256": "a937e072a292bfe4413f58a34b446a9209896323f403ccb1338ffef26b341826",
       "en_sha256": "c3ebf4013635c49cd891319e419de0ed78dad3681d5866c41fd4f2e2909f5879",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=971028].options[#0].result[#0]": {
-      "pl": "„Tak, z północy. Rozpoznaliście po ubiorze? Chyba północne ubiory wyróżniają się, jak ciężko się ubieramy.”\\n\\n„Fiu, naprawdę cieszę się widokami na południu. Mogę faktycznie ogarnąć horyzont, wiecie? Na północy mamy tyle cholernie wysokich budynków, że w zasadzie nie widzimy nigdy porządnej linii horyzontu. W śródmieściach jest jeszcze gorzej. Jakbym przechodził przez dżunglę budynków.”\\n\\n„Hm, wasze bronie są dość proste, co? Trzeba je pomalować, powiesić wiszące dodateczki, wyróżnić, łapacie? Będą was lekceważyć, jeśli nie pokażecie od razu, jak imponujący jesteście.”\\n\\n„O, a jeszcze jedno. Niech wam opowiem o trójkolorowej puszkowanej lodziarence sprzedawanej w mej rodzinnej okolicy. Człowieku, to prawdziwy przysmak. Gdybyście tylko—”\\n\\n„…….”\\n\\nSam nie mam uszu, lecz zdaję się rozumieć, co znaczy „zagadać komuś uszy”.\\n\\nNauczyliśmy się o północnych regionach więcej, niż chcieliśmy.\\n\\nChyba zgubiliśmy go gdzieś wokół tyrady o rozmaitych puskach P Corp.",
+      "pl": "„Tak, z północy. Rozpoznaliście po ubiorze? Chyba północne ubiory wyróżniają się, jak ciężko się ubieramy.”\n\n„Fiu, naprawdę cieszę się widokami na południu. Mogę faktycznie ogarnąć horyzont, wiecie? Na północy mamy tyle cholernie wysokich budynków, że w zasadzie nie widzimy nigdy porządnej linii horyzontu. W śródmieściach jest jeszcze gorzej. Jakbym przechodził przez dżunglę budynków.”\n\n„Hm, wasze bronie są dość proste, co? Trzeba je pomalować, powiesić wiszące dodateczki, wyróżnić, łapacie? Będą was lekceważyć, jeśli nie pokażecie od razu, jak imponujący jesteście.”\n\n„O, a jeszcze jedno. Niech wam opowiem o trójkolorowej puszkowanej lodziarence sprzedawanej w mej rodzinnej okolicy. Człowieku, to prawdziwy przysmak. Gdybyście tylko—”\n\n„…….”\n\nSam nie mam uszu, lecz zdaję się rozumieć, co znaczy „zagadać komuś uszy”.\n\nNauczyliśmy się o północnych regionach więcej, niż chcieliśmy.\n\nChyba zgubiliśmy go gdzieś wokół tyrady o rozmaitych puskach P Corp.",
       "kr_sha256": "aab96b2dc2233ba837cca9033d7b81f6a73bea37c6dfc7f76c029ba563fa06d3",
       "en_sha256": "eca81c42ca241157f985fee1225ccebbd2a48649530202f2c61927745f5afaca",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=971028].options[#1].result[#0]": {
-      "pl": "„Po pierwsze, jest wytrzymały. Zamówiłem go w jednym z droższych warsztatów, wiecie. Poza tym pomyślcie, jak często krzywdzicie ramiona i dłonie w robocie Fixera.”\\n\\n„Wiercie mi, utrzymanie protez jest dużo tańsze niż regeneracja własnego ciała.”\\n\\n„O, jeszcze jedno. Nie musicie krępo trzymać telefon policzkiem, gdy piszecie i rozmawiacie jednocześnie. Możecie otworzyć puszkę lodów dwoma rękami, gdy inne przeglądają dokumenty...”\\n\\n„Człowieku, kiedy pracowałem w zachodnich regionach, miałem tak, tak dużo pracy, że nawet pomyślałem o instalacji więcej zestawów ramion poza tymi czterema!”\\n\\n„…….”\\n\\nSam nie mam uszu, lecz zdaję się rozumieć, co znaczy „zagadać komuś uszy”.\\n\\nTeraz wiemy na pewno, jak fajnie mieć cztery ramiona.\\n\\nI prawdopodobnie nigdy nie zapomnimy, ile można zdziałać, otwierając puszkę.",
+      "pl": "„Po pierwsze, jest wytrzymały. Zamówiłem go w jednym z droższych warsztatów, wiecie. Poza tym pomyślcie, jak często krzywdzicie ramiona i dłonie w robocie Fixera.”\n\n„Wiercie mi, utrzymanie protez jest dużo tańsze niż regeneracja własnego ciała.”\n\n„O, jeszcze jedno. Nie musicie krępo trzymać telefon policzkiem, gdy piszecie i rozmawiacie jednocześnie. Możecie otworzyć puszkę lodów dwoma rękami, gdy inne przeglądają dokumenty...”\n\n„Człowieku, kiedy pracowałem w zachodnich regionach, miałem tak, tak dużo pracy, że nawet pomyślałem o instalacji więcej zestawów ramion poza tymi czterema!”\n\n„…….”\n\nSam nie mam uszu, lecz zdaję się rozumieć, co znaczy „zagadać komuś uszy”.\n\nTeraz wiemy na pewno, jak fajnie mieć cztery ramiona.\n\nI prawdopodobnie nigdy nie zapomnimy, ile można zdziałać, otwierając puszkę.",
       "kr_sha256": "7cafd39f2b9abeee5f98444a4db1df7511d5d067492ae553f67b26f0b971ca13",
       "en_sha256": "7736dfd20e49fb8d16977c81b9c346bfafa0f1c7ec3cc1e8b354417274af318f",
       "origin": "ai"
@@ -187,13 +187,13 @@
       "origin": "ai"
     },
     "dataList[id=971028].options[#2].result[#0]": {
-      "pl": "„Hm? D-dobrze. Udanej podróży i wam.”\\n\\nSzybko pożegnaliśmy się i przeszliśmy do innej kolejki..",
+      "pl": "„Hm? D-dobrze. Udanej podróży i wam.”\n\nSzybko pożegnaliśmy się i przeszliśmy do innej kolejki..",
       "kr_sha256": "741b544c0cb44a9f7e4cfe2006c2dc93ac729f5d93435b8f27f4f03a506af683",
       "en_sha256": "78dea63e4baeee89486d96d2142663dd064f44c681fa851c02add245233949bb",
       "origin": "ai"
     },
     "dataList[id=97102902].desc": {
-      "pl": "Grzesznik w straży przedniej rozgląda się na lewo, na prawo, po czym na mnie.\\n\\nAgenci Porządkowi depczą po dwóch różnych przedmiotach na podłodze.\\n\\nKażdy pojedynczy Bloodbag w tym wagonie spostrzeże nas, jak tylko weźmiemy choć jeden z nich.\\n\\nChciwość i próba wzięcia obu zbyt nas zwolnią.\\n\\nWybierzmy, który z nich zdaje się bardziej użyteczny dla nas.",
+      "pl": "Grzesznik w straży przedniej rozgląda się na lewo, na prawo, po czym na mnie.\n\nAgenci Porządkowi depczą po dwóch różnych przedmiotach na podłodze.\n\nKażdy pojedynczy Bloodbag w tym wagonie spostrzeże nas, jak tylko weźmiemy choć jeden z nich.\n\nChciwość i próba wzięcia obu zbyt nas zwolnią.\n\nWybierzmy, który z nich zdaje się bardziej użyteczny dla nas.",
       "kr_sha256": "ec8e3f227f67b11fb5ecd2be51467ecf8a25beebc8ee2d4f969228cf195479b2",
       "en_sha256": "37149158ca2cf7629f1202ba3f12fff96701f0022a187a15d8d6bf1bdd5cd89e",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=971029].desc": {
-      "pl": "Za drzwiami działowymi widzę kilku agentów Porządkowych W Corp., przemienionych w Bloodbagi.\\n\\nNieustannie błądzą po wagonie, jakby patrolowali teren.\\n\\nZnaki brutalnej walki obsypują podłogę. Rozmaite wyposażenia agentów pokryte krwią i trzewiami...\\n\\nJeszcze nas nie spostrzegli.\\n\\nPrawdopodobnie zdołalibyśmy się przekraść obok...\\n\\n... lecz może jest coś, czego możemy użyć, wśród wyposażenia obsypanego na podłodze.",
+      "pl": "Za drzwiami działowymi widzę kilku agentów Porządkowych W Corp., przemienionych w Bloodbagi.\n\nNieustannie błądzą po wagonie, jakby patrolowali teren.\n\nZnaki brutalnej walki obsypują podłogę. Rozmaite wyposażenia agentów pokryte krwią i trzewiami...\n\nJeszcze nas nie spostrzegli.\n\nPrawdopodobnie zdołalibyśmy się przekraść obok...\n\n... lecz może jest coś, czego możemy użyć, wśród wyposażenia obsypanego na podłodze.",
       "kr_sha256": "d775c8768aae911ab5edce62c0b1443fe77fe652424bc05cd4a8c71a9ff430f0",
       "en_sha256": "ebef22a5b4ae1bbdcad9bd4c4fd9654b5d860e4b5ec5ed0d754f5457721610f8",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=971029].options[#0].result[#0]": {
-      "pl": "Zdołaliśmy niepostrzeżenie wydostać się obok Bloodbagów.\\n\\nPodbieranie tego wyposażenia byłoby miłe, lecz nie ma potrzeby brać niepotrzebnego ryzyka w tej chwili.",
+      "pl": "Zdołaliśmy niepostrzeżenie wydostać się obok Bloodbagów.\n\nPodbieranie tego wyposażenia byłoby miłe, lecz nie ma potrzeby brać niepotrzebnego ryzyka w tej chwili.",
       "kr_sha256": "e5b2cffc9621b627dfd2da85901b9c56d5d2a0420469c4f8aa94b087340e1d2c",
       "en_sha256": "7e8376b6a1ab57b430d10b0a6aebbf9226eb2faa3a3b570f9e5c95344868022f",
       "origin": "ai"
@@ -277,13 +277,13 @@
       "origin": "ai"
     },
     "dataList[id=971029].options[#2].result[#0]": {
-      "pl": "Przekradanie się obok agentów nie będzie łatwe.\\n\\nNie możemy też po prostu poświęcić czasu na szukanie użytecznego wyposażenia na podłodze. Bloodbagi są na czujność.\\n\\nMoże lepszym pomysłem jest próba ataku wyprzedzającego, nim nas spostrzegą.\\n\\nOstrożnie podkradliśmy się, a Grzesznicy postanowili zaskoczyć agentów Porządkowych.",
+      "pl": "Przekradanie się obok agentów nie będzie łatwe.\n\nNie możemy też po prostu poświęcić czasu na szukanie użytecznego wyposażenia na podłodze. Bloodbagi są na czujność.\n\nMoże lepszym pomysłem jest próba ataku wyprzedzającego, nim nas spostrzegą.\n\nOstrożnie podkradliśmy się, a Grzesznicy postanowili zaskoczyć agentów Porządkowych.",
       "kr_sha256": "8561a209970b34b4b3def51b172d762ba4cdf9869c1443184589cd214f86308d",
       "en_sha256": "868365e4dad0f638465092d48a50ee7edb16e5a1df43c54bab2fcd01de2206f8",
       "origin": "ai"
     },
     "dataList[id=971030].desc": {
-      "pl": "Bicia serc. Napięcia tkanki mięśniowej. Szczotkowania skóry.\\n\\nTo były dźwięki, które wypełniały gigantyczny wagon, do którego wkroczyliśmy.\\n\\nNiebieskie zarysy pociągu WARP migają przerywanie między potężną maszyną z krwi i ciała.\\n\\nTo swego rodzaju centrum danych, stworzone, by coś przechowywać. Lecz części, które tworzą maszynę, są uczynione z organicznego materiału ludzi.\\n\\nGłos oznajmia, że autoryzacja biometryczna jest potrzebna, byśmy mogli przejść do następnego wagonu.\\n\\nTrzeba będzie podejść do środka pokoju, gdzie jest wiącą się, przeplecioną masą ciała.",
+      "pl": "Bicia serc. Napięcia tkanki mięśniowej. Szczotkowania skóry.\n\nTo były dźwięki, które wypełniały gigantyczny wagon, do którego wkroczyliśmy.\n\nNiebieskie zarysy pociągu WARP migają przerywanie między potężną maszyną z krwi i ciała.\n\nTo swego rodzaju centrum danych, stworzone, by coś przechowywać. Lecz części, które tworzą maszynę, są uczynione z organicznego materiału ludzi.\n\nGłos oznajmia, że autoryzacja biometryczna jest potrzebna, byśmy mogli przejść do następnego wagonu.\n\nTrzeba będzie podejść do środka pokoju, gdzie jest wiącą się, przeplecioną masą ciała.",
       "kr_sha256": "00a34f2c7e50b14a8d6b4266fe0a88fd0b13420d3bcfbe670c50774a3dc7588d",
       "en_sha256": "89de7e6c26f869e91750ccece3ff6d824d5556df657cf3947abe491ffa6a0e95",
       "origin": "ai"
@@ -313,13 +313,13 @@
       "origin": "ai"
     },
     "dataList[id=971030].options[#1].result[#0]": {
-      "pl": "Biokable utkane z ciała pasażera wyciągają się ku Grzesznikom.\\n\\nOkrągła masa i wstrętny dotyk są za dużo dla Grzeszników; natychmiast ruszają, by uciąć kable.\\n\\nNiezliczone żyły krwi, odłamki kości i trzewia dłubą jak wrząca woda.\\n\\nInny gruby kabel wyciąga się ku Grzesznikom...\\n\\n... lecz zdołaliśmy wydostać się do następnego wagonu.\\n\\nNad sercem jednego z Grzeszników, który się wydostał, jest coś.",
+      "pl": "Biokable utkane z ciała pasażera wyciągają się ku Grzesznikom.\n\nOkrągła masa i wstrętny dotyk są za dużo dla Grzeszników; natychmiast ruszają, by uciąć kable.\n\nNiezliczone żyły krwi, odłamki kości i trzewia dłubą jak wrząca woda.\n\nInny gruby kabel wyciąga się ku Grzesznikom...\n\n... lecz zdołaliśmy wydostać się do następnego wagonu.\n\nNad sercem jednego z Grzeszników, który się wydostał, jest coś.",
       "kr_sha256": "60caff947df68a6b1d1dc49a651cfbedc44e7ea8e9a95de955a1900ded86909e",
       "en_sha256": "4ce88bdb4c11d0878ed56e3099450e5f422a10df52429241ed7607d5aa176646",
       "origin": "ai"
     },
     "dataList[id=971031].desc": {
-      "pl": "Protetyczne ciało blokuje przejście między dwoma wagonami.\\n\\nPodechodzimy ostrożnie, na wszelki wypadek, gdyby to był Bloodbag.\\n\\n... To Bloodbag, jedynie uśpiony i unieruchomiony.\\n\\nBliższe przypatrzenie przez mechaniczne stawy ukazuje, że wszelkie mięso, które tam kiedyś było, całkowicie wyschło.\\n\\nSpuchnięte żyły przebiły się przez stalowy pancerz, stając się czerwonymi kryształami, wyrosłymi po całym protetycznym ciele.\\n\\nChoć ich wyraz twarzy jest niepostrzegalny, nie trudno domyślić się, że odczuwalny ból musiał towarzyszyć temu procesowi. Ostatnie chwile Fixera zostawiły je w skrzywionej formie, która nie mogła powstać z niczego innego jak niepojętego bólu.",
+      "pl": "Protetyczne ciało blokuje przejście między dwoma wagonami.\n\nPodechodzimy ostrożnie, na wszelki wypadek, gdyby to był Bloodbag.\n\n... To Bloodbag, jedynie uśpiony i unieruchomiony.\n\nBliższe przypatrzenie przez mechaniczne stawy ukazuje, że wszelkie mięso, które tam kiedyś było, całkowicie wyschło.\n\nSpuchnięte żyły przebiły się przez stalowy pancerz, stając się czerwonymi kryształami, wyrosłymi po całym protetycznym ciele.\n\nChoć ich wyraz twarzy jest niepostrzegalny, nie trudno domyślić się, że odczuwalny ból musiał towarzyszyć temu procesowi. Ostatnie chwile Fixera zostawiły je w skrzywionej formie, która nie mogła powstać z niczego innego jak niepojętego bólu.",
       "kr_sha256": "6c8555efe41ede78de6d6343ffc9b9e0e3ef6746909291e6644e590b532eeccf",
       "en_sha256": "3af80aef05993cb3ad75dc300e02e9828b5a2a7f27bac072efaf15f81a49c549",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=971031].options[#1].result[#0]": {
-      "pl": "Nie ma wątpliwości, że tego Fixera zaatakował Bloodfiend.\\n\\nGrzesznicy wzmagają czujność na widok wyschłych trzewi widocznych przez skrystalizowaną krew i protetyczną skorupę.\\n\\nPo krótkiej naradzie z Grzesznikami postanowiłem odłamać próbkę skrystalizowanej krwi.\\n\\nMoże się przydać.",
+      "pl": "Nie ma wątpliwości, że tego Fixera zaatakował Bloodfiend.\n\nGrzesznicy wzmagają czujność na widok wyschłych trzewi widocznych przez skrystalizowaną krew i protetyczną skorupę.\n\nPo krótkiej naradzie z Grzesznikami postanowiłem odłamać próbkę skrystalizowanej krwi.\n\nMoże się przydać.",
       "kr_sha256": "20b8da1d8f287398153bf0c891355708ebfe5318df978fe2727e8b5f49419702",
       "en_sha256": "0254ce142e7c265052c59ef7786950368faeb9a6feb613c94c121a3d45a52a18",
       "origin": "ai"

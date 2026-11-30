@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_equip_26_1].dlg": {
-      "pl": "„Jaka to... osobliwa misja. Po co nagrywać mój— Mm. Sądzę, że nie przysługuje mi swoboda wyboru, zważywszy na okoliczności.\\nMianujcie mnie Aeng-du. Jestem Salsu z Blade Lineage.",
+      "pl": "„Jaka to... osobliwa misja. Po co nagrywać mój— Mm. Sądzę, że nie przysługuje mi swoboda wyboru, zważywszy na okoliczności.\nMianujcie mnie Aeng-du. Jestem Salsu z Blade Lineage.",
       "kr_sha256": "1f1c99b7db8dbd05fd7dba8f0e3f753fc7c980650a062c43bac4a40e3713900b",
       "en_sha256": "857f2e06132efdcd103921a54a1cd98b6fabae93fc25505e3a36105d32eb7c80",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_round_takebigdmg_26_2].dlg": {
-      "pl": "„Normalnie, to właśnie tutaj odwrót może być mądrą opcją, lecz zdaje się, że nie przysługuje wam taki luksus.\\nHm... Chrońcie swych towarzyszy i walczcie dalej.",
+      "pl": "„Normalnie, to właśnie tutaj odwrót może być mądrą opcją, lecz zdaje się, że nie przysługuje wam taki luksus.\nHm... Chrońcie swych towarzyszy i walczcie dalej.",
       "kr_sha256": "b0e07d2940b0bc147c82bf14c0f3abb4a60b485eb9a03416846cb1a3cefdc835",
       "en_sha256": "3aceb0fa1970da1491d1e294b928097c7124195df7ceea5727414335ddfbe060",
       "origin": "ai"

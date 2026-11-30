@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=836602].desc": {
-      "pl": "Wygląda na to, że oprócz podstawowych funkcji Regeneratora możemy przywrócić jeden z dezaktywowanych systemów Zespołu Bezpieczeństwa.\\n\\nKtóry system reaktywujemy?",
+      "pl": "Wygląda na to, że oprócz podstawowych funkcji Regeneratora możemy przywrócić jeden z dezaktywowanych systemów Zespołu Bezpieczeństwa.\n\nKtóry system reaktywujemy?",
       "kr_sha256": "ed2ec2ffa596b8fb5db2d912ab13faa438ee1df8fcb695e8b780ff121cc266be",
       "en_sha256": "d13cbd7ef79d6a8ede745653f42d765f1006d22bd60ea609874970dfc58fe989",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=836602].options[#0].result[#0]": {
-      "pl": "Regenerator Mk2 został reaktywowany.\\n\\nCzuję, jak ciała Grzeszników szybko się odbudowują.\\n\\nZmęczenie i drobne rany również wkrótce całkowicie zniknęły.",
+      "pl": "Regenerator Mk2 został reaktywowany.\n\nCzuję, jak ciała Grzeszników szybko się odbudowują.\n\nZmęczenie i drobne rany również wkrótce całkowicie zniknęły.",
       "kr_sha256": "972fe3e3252ef08b2b3876fa97c518e897e2435cf18ce3078db0f134b83d7df4",
       "en_sha256": "64ac71a9f46d325774dcf413c96afac5bcd278b6ed6b236666fcdc0fcf3264f9",
       "origin": "ai"
@@ -37,13 +37,13 @@
       "origin": "ai"
     },
     "dataList[id=836602].options[#1].result[#0]": {
-      "pl": "Mental Corruption Neutralizing Gas został aktywowany.\\n\\nGrzesznicy wszyscy wyglądają na zauważalnie swobodniejszych, jakby im się oczyściły głowy.\\n\\nJesteśmy teraz wszyscy gotowi stoczyć następną bitwę.",
+      "pl": "Mental Corruption Neutralizing Gas został aktywowany.\n\nGrzesznicy wszyscy wyglądają na zauważalnie swobodniejszych, jakby im się oczyściły głowy.\n\nJesteśmy teraz wszyscy gotowi stoczyć następną bitwę.",
       "kr_sha256": "9157e396811732a57c877913b6109e74d1e1ef3559ab940d6d8d98bdcbdb1de0",
       "en_sha256": "684000a7124456553d8e182fb415d2e621d3e2680ce10f277988ce70019c2f21",
       "origin": "ai"
     },
     "dataList[id=971032].desc": {
-      "pl": "Napotykaliśmy jednostkę izolacyjną, gdy przemierzaliśmy korytarz. Jej drzwi sypią iskry piorunów.\\n\\nChyba generator się zepsuł; drzwi odmawiają zamknięcia. Ale nie wygląda na to, by jakaś Anomalia w środku uciekła.\\n\\nJak byśmy nie próbowali przyjrzeć się wnętrzu, wszechogarniająca ciemność jednostki izolacyjnej utrudnia rozpoznanie, co się w niej dzieje.\\n\\nPajęczyny zwisające z sufitu i podejrzanie czarny jak smoła podłóg były jednak dość dziwne dla oka.",
+      "pl": "Napotykaliśmy jednostkę izolacyjną, gdy przemierzaliśmy korytarz. Jej drzwi sypią iskry piorunów.\n\nChyba generator się zepsuł; drzwi odmawiają zamknięcia. Ale nie wygląda na to, by jakaś Anomalia w środku uciekła.\n\nJak byśmy nie próbowali przyjrzeć się wnętrzu, wszechogarniająca ciemność jednostki izolacyjnej utrudnia rozpoznanie, co się w niej dzieje.\n\nPajęczyny zwisające z sufitu i podejrzanie czarny jak smoła podłóg były jednak dość dziwne dla oka.",
       "kr_sha256": "3d911403ae9f3792ecc523f4be503b66fd5c9c199bd2e968850ab768f7cdce57",
       "en_sha256": "963e874025efacdd283f958cc520ec9a13040a907f73fa098af951a9f0d2a790",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=971032].options[#0].result[#0]": {
-      "pl": "Przeglądając pajęczyny, dostrzegamy... małe pająki pełzające między nimi.\\n\\nI że nie są to zwykłe pajęczyny.\\n\\nCiemność pochłonęła podłogę — rozświetla się, czerwone oczy świecą i biolą.\\n\\nMałe pająki spostrzegają generator i zaczynają tkać swoje sieci.\\n\\nKilka z nich przykleja się do Grzeszników, powoli pełząc po ich ciałach.",
+      "pl": "Przeglądając pajęczyny, dostrzegamy... małe pająki pełzające między nimi.\n\nI że nie są to zwykłe pajęczyny.\n\nCiemność pochłonęła podłogę — rozświetla się, czerwone oczy świecą i biolą.\n\nMałe pająki spostrzegają generator i zaczynają tkać swoje sieci.\n\nKilka z nich przykleja się do Grzeszników, powoli pełząc po ich ciałach.",
       "kr_sha256": "fc17cc09edf0bf1a7504ec11028f67f07de717132dc8da1d619fa96de5c8688b",
       "en_sha256": "bb9ec922a3a0659dbff3eb07a85e79d4aeb5eb3f44b58bade1820e5e565fabd1",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=971032].options[#1].result[#0]": {
-      "pl": "Na szczęście nie mija wiele czasu, nim zostaje zidentyfikowana zepsuta część.\\n\\nOstrożnie wyjmujemy zepsutą część...\\n\\n... i nagle generator przestaje sypać iskry, a drzwi jednostki izolacyjnej zatraskują się w mgnieniu oka.",
+      "pl": "Na szczęście nie mija wiele czasu, nim zostaje zidentyfikowana zepsuta część.\n\nOstrożnie wyjmujemy zepsutą część...\n\n... i nagle generator przestaje sypać iskry, a drzwi jednostki izolacyjnej zatraskują się w mgnieniu oka.",
       "kr_sha256": "5165e6f1a8e6adb49eb023c4ad765683b34942452a6bdabf1fa87b0a42f7a3da",
       "en_sha256": "45702336dbf0737c1840f3f12e41a97e95a75a399c32a44821da9eff367b6bef",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=971033].desc": {
-      "pl": "Każdy zakątek tego pokoju wypełnia szmaragdowe światło.\\n\\nKtoś rozlał na stole Enkephalin — na tyle, że powoli kapie na podłogę.\\n\\n'Wykonawczy Kierowniku, znaleźliśmy tu Enkephalin.'\\n\\n'Hm. Zdobycie ich z pewnością okaże się pomocne dla naszych dążeń.'\\n\\n'T.T.G.G.C.C?'\\n\\n'\"Cóż, weź tę szklaną gazówkę, kapisce?\" ... mówi...'",
+      "pl": "Każdy zakątek tego pokoju wypełnia szmaragdowe światło.\n\nKtoś rozlał na stole Enkephalin — na tyle, że powoli kapie na podłogę.\n\n'Wykonawczy Kierowniku, znaleźliśmy tu Enkephalin.'\n\n'Hm. Zdobycie ich z pewnością okaże się pomocne dla naszych dążeń.'\n\n'T.T.G.G.C.C?'\n\n'\"Cóż, weź tę szklaną gazówkę, kapisce?\" ... mówi...'",
       "kr_sha256": "bb8d4202bd386ca9edcbd4d3a92814e25a6e752923387e6080e11da6ca44476e",
       "en_sha256": "f36fd28827b02021395ba59d72a72e89704986fb070cf9135972606010159867",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=971033].options[#0].result[#0]": {
-      "pl": "'Gaz o nieznanym działaniu to straszna strategia! Uważam, że zostawmy gaz i zabierzmy tylko Enkephalin.'\\n\\n'Hmph, bredzisz o czymś, o czym nie masz pojęcia.'\\n\\n'Nie widzisz skrzywionego piękna, które wytryska z niepokojącego pojemnika z gazem?'\\n\\n'Nie, siostro. Nie widzę. To tylko ty.'\\n\\n'To, um... Nie będzie wówczas Enkephalin także zanieczyszczona czy coś?'\\n\\n'Enkephalin nie jest materiałem, który tak łatwo daje się splamić.'\\n\\nGrzesznicy wkrótce dzielą się jakby na dwie frakcje i zaczynają się spierać.\\n\\nKilka minut później znaleźliśmy się, pędząc przez korytarz z pudełkiem Enkephalin w rękach.",
+      "pl": "'Gaz o nieznanym działaniu to straszna strategia! Uważam, że zostawmy gaz i zabierzmy tylko Enkephalin.'\n\n'Hmph, bredzisz o czymś, o czym nie masz pojęcia.'\n\n'Nie widzisz skrzywionego piękna, które wytryska z niepokojącego pojemnika z gazem?'\n\n'Nie, siostro. Nie widzę. To tylko ty.'\n\n'To, um... Nie będzie wówczas Enkephalin także zanieczyszczona czy coś?'\n\n'Enkephalin nie jest materiałem, który tak łatwo daje się splamić.'\n\nGrzesznicy wkrótce dzielą się jakby na dwie frakcje i zaczynają się spierać.\n\nKilka minut później znaleźliśmy się, pędząc przez korytarz z pudełkiem Enkephalin w rękach.",
       "kr_sha256": "7ee0825d0be1e5b090a06b6fa0a09fcce088f2b226620c0d53c7bda524813012",
       "en_sha256": "b5873b38e9619ffadde300272a4165cc09a650caaa00d0caa5a4dead0a934817",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=971033].options[#1].result[#0]": {
-      "pl": "'Gaz o nieznanym działaniu to straszna strategia! Uważam, że zostawmy gaz i zabierzmy tylko Enkephalin.'\\n\\n'Hmph, bredzisz o czymś, o czym nie masz pojęcia.'\\n\\n'Nie widzisz skrzywionego piękna, które wytryska z niepokojącego pojemnika z gazem?'\\n\\n'Zamiłowanie budzi we mnie mętna lewitacja oparów.'\\n\\n'Ooo, zaiste! Lecz... jak zamierzacie dźwigać nieuchwytny gaz!?'\\n\\n'Patrzcie, tu jest przycisk do ekstrakcji gazu do przenośnej butli z gazem~'\\n\\nGrzesznicy wkrótce dzielą się jakby na dwie frakcje i zaczynają się spierać.\\n\\nKilka minut później znaleźliśmy się, pędząc przez korytarz z butlą z gazem w rękach.",
+      "pl": "'Gaz o nieznanym działaniu to straszna strategia! Uważam, że zostawmy gaz i zabierzmy tylko Enkephalin.'\n\n'Hmph, bredzisz o czymś, o czym nie masz pojęcia.'\n\n'Nie widzisz skrzywionego piękna, które wytryska z niepokojącego pojemnika z gazem?'\n\n'Zamiłowanie budzi we mnie mętna lewitacja oparów.'\n\n'Ooo, zaiste! Lecz... jak zamierzacie dźwigać nieuchwytny gaz!?'\n\n'Patrzcie, tu jest przycisk do ekstrakcji gazu do przenośnej butli z gazem~'\n\nGrzesznicy wkrótce dzielą się jakby na dwie frakcje i zaczynają się spierać.\n\nKilka minut później znaleźliśmy się, pędząc przez korytarz z butlą z gazem w rękach.",
       "kr_sha256": "92a8ba7affdb155b319b8f25cdfe7650c2801fb34c261e046cebcc4a246461af",
       "en_sha256": "2ba35a7bd5147e41a0cbf6ad925c191a6c9b9f5bc8065634c00b023f5bdd150b",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=971034].desc": {
-      "pl": "'Promień światła prześwituje przez szkło i uchylone drzwi.\\n\\nZa szkłem dostrzegamy dziwaczną czaszkę...\\n\\nLecącą czaszkę związaną cierniami do krzyża, otoczoną okrągłym światłem.\\n\\nPuste oczodoły czaszki gapią się prosto w nas.\\n\\n'Ta Anomalia nosi miano \"Jeden Grzech i Setki Dobrych Uczynków\".\\n\\n'Oczywiście, nie jest to ta sama istota, która niegdyś rezydowała w L Corp.'\\n\\n'Bezdenna głębia kryje się w oczodołach jego oczu; przeszywa nas.'",
+      "pl": "'Promień światła prześwituje przez szkło i uchylone drzwi.\n\nZa szkłem dostrzegamy dziwaczną czaszkę...\n\nLecącą czaszkę związaną cierniami do krzyża, otoczoną okrągłym światłem.\n\nPuste oczodoły czaszki gapią się prosto w nas.\n\n'Ta Anomalia nosi miano \"Jeden Grzech i Setki Dobrych Uczynków\".\n\n'Oczywiście, nie jest to ta sama istota, która niegdyś rezydowała w L Corp.'\n\n'Bezdenna głębia kryje się w oczodołach jego oczu; przeszywa nas.'",
       "kr_sha256": "7c593e53db026f922b9318456fadf79ebb2e74b6ce487c3db66ea36c6b5835e6",
       "en_sha256": "6db23e13e3d2fa57e8e1f5ba309f0c5bae3a0ae948ce906cc9a5d964d211b2c5",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=971035].desc": {
-      "pl": "Gdy podnosimy wzrok w oschłym korytarzu, pełno jest białych motyli.\\n\\nChoć dały się uchylić skrzydłom, motyle nie potrafią odlecieć w żadne miejsce, błąkając się w korytarzu.\\n\\nGdy nasze kroki docierają do miejsca, gdzie zdają się zatrzymywać dłużej, przez przezroczyste szkło dostrzegamy wielką trumnę.\\n\\nWydaje się zbyt wielka dla jednej osoby, lecz znowu nieprawdopodobnie mała dla wielu.\\n\\n'Samotna trumna leży'\\n\\n'Eee, trumna...? Mam złe przeczucie. Chyba nie powinnyśmy jej dotykać, co?'\\n\\n'Byłoby bezpieczniej jej nie dotykać... ale może w środku jest coś, co mogłoby nam pomóc?",
+      "pl": "Gdy podnosimy wzrok w oschłym korytarzu, pełno jest białych motyli.\n\nChoć dały się uchylić skrzydłom, motyle nie potrafią odlecieć w żadne miejsce, błąkając się w korytarzu.\n\nGdy nasze kroki docierają do miejsca, gdzie zdają się zatrzymywać dłużej, przez przezroczyste szkło dostrzegamy wielką trumnę.\n\nWydaje się zbyt wielka dla jednej osoby, lecz znowu nieprawdopodobnie mała dla wielu.\n\n'Samotna trumna leży'\n\n'Eee, trumna...? Mam złe przeczucie. Chyba nie powinnyśmy jej dotykać, co?'\n\n'Byłoby bezpieczniej jej nie dotykać... ale może w środku jest coś, co mogłoby nam pomóc?",
       "kr_sha256": "e366abeb06f9d9d0fab521dff39d1b627ecaa8eb9d39db6cabef2c0f5063091e",
       "en_sha256": "02cc56e5b75cbf940ffdd37bca276561c091fa4d61d2beda067ac31d4ec0a83c",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=971035].options[#0].result[#0]": {
-      "pl": "Uroczyście złożyliśmy hołd trumnie za drzwiami, po czym odeszliśmy.\\n\\nMotyle bez domu tańczą, fruwając ku nam na ośrnym, zimnym wietrze.\\n\\nNie da się wiedzieć, czy to ich bezwstydne cierpienie, czy machnięcia skrzydeł w hołdzie.\\n\\nCicho przypatrując się motylom, wspominam: że coś wróciło w całości dokąd przyszło.",
+      "pl": "Uroczyście złożyliśmy hołd trumnie za drzwiami, po czym odeszliśmy.\n\nMotyle bez domu tańczą, fruwając ku nam na ośrnym, zimnym wietrze.\n\nNie da się wiedzieć, czy to ich bezwstydne cierpienie, czy machnięcia skrzydeł w hołdzie.\n\nCicho przypatrując się motylom, wspominam: że coś wróciło w całości dokąd przyszło.",
       "kr_sha256": "344212b96912b5e61477b85dc8d77a74f9e52071038cbea47c67e6e6ac25369b",
       "en_sha256": "753a2df80650d7c683d841d412427cf17c95036bdb979d30c07890996a32707b",
       "origin": "ai"
@@ -235,13 +235,13 @@
       "origin": "ai"
     },
     "dataList[id=971035].options[#1].result[#0]": {
-      "pl": "Wewnątrz trumny zimny trup motyla spoczywa milcząco, cicho, po prostu cicho.\\n\\nBiałe motyle, które tak desperacko miotały drobnymi skrzydłami w wierze, że na końcu musi być coś, zniknęły; gone, niezauważone przez nikogo.\\n\\nCo leży za peryferiami śmierci, pyta ktoś. Prawda jest taka: nic, nic w ogóle.",
+      "pl": "Wewnątrz trumny zimny trup motyla spoczywa milcząco, cicho, po prostu cicho.\n\nBiałe motyle, które tak desperacko miotały drobnymi skrzydłami w wierze, że na końcu musi być coś, zniknęły; gone, niezauważone przez nikogo.\n\nCo leży za peryferiami śmierci, pyta ktoś. Prawda jest taka: nic, nic w ogóle.",
       "kr_sha256": "996868aabc8fb8af77ba8233d376543b13e16adc7208985c811771f3448e6e4b",
       "en_sha256": "7b07ddabba19c2ced6b028c5462b3a11a5f6ae1cb3acf25fc27333e741a0e32b",
       "origin": "ai"
     },
     "dataList[id=971036].desc": {
-      "pl": "Fabryka jasno oświetlona czerwonymi i zielonymi lampami.\\n\\nWśród chaotycznego zgiełku maszyn i brzęczących narzędzi...\\n\\n... małe gnomy czmykają zajętym ruchem między liniami montażowymi.\\n\\n'Ruchy szybciej-um!!'\\n\\n'Na taśmę-um!!'\\n\\n'Pakować-um!!'",
+      "pl": "Fabryka jasno oświetlona czerwonymi i zielonymi lampami.\n\nWśród chaotycznego zgiełku maszyn i brzęczących narzędzi...\n\n... małe gnomy czmykają zajętym ruchem między liniami montażowymi.\n\n'Ruchy szybciej-um!!'\n\n'Na taśmę-um!!'\n\n'Pakować-um!!'",
       "kr_sha256": "18675babc1f9351fa1d439c512d79b119032dae24b60e0b18efaede39268786a",
       "en_sha256": "d5b796557f4d5b1d578cf13ce7938b6626ea73193dd7569c78205d17ed8adbfb",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=971036].options[#0].result[#0]": {
-      "pl": "Pełno tu wszelakich fascynujących podarunków.\\n\\nMoże przejrzawszy je, zdołamy znaleźć coś, co okaże się pomocne.",
+      "pl": "Pełno tu wszelakich fascynujących podarunków.\n\nMoże przejrzawszy je, zdołamy znaleźć coś, co okaże się pomocne.",
       "kr_sha256": "5efdb5f0fba9d7eabdc48d394912b32dda641eb4367a79b7f060afc43f9b7f23",
       "en_sha256": "2451330ec58d0c45d37aeded91990f14e0098c5c0a2f529f98c2fe825e42c5ba",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=971037].desc": {
-      "pl": "Stare, skrzypiące łóżko spoczywa dostojnie w samym środku pokoju.\\n\\nWokół gęsto ustawione są lampiony i świeczniki.\\n\\nNiektóre wypalone na sucho, ich pozostałości popielate i zimne, zostawiając tylko ciemne przypalenia jako testament starych płomieni...\\n\\nLecz inne wciąż płoną, ich ciepłe płomienie gorliwie podążają w dół knotów.\\n\\nLecz złowrogie, ciemne cienie czające się przy nogach łóżka, tuż obok zsuwającej się pościeli, wciąż nie ustępują.\\n\\nDziwne drganie wstrząsa podłogą.\\n\\nI wkrótce słyszę odgłos czegoś ciągniętego po podłodze, wraz z poczuciem zimnego, chłodnego spojrzenia wpatrującego się w moją stronę...\\n\\nCo mogłoby leżeć pod tym łóżkiem?",
+      "pl": "Stare, skrzypiące łóżko spoczywa dostojnie w samym środku pokoju.\n\nWokół gęsto ustawione są lampiony i świeczniki.\n\nNiektóre wypalone na sucho, ich pozostałości popielate i zimne, zostawiając tylko ciemne przypalenia jako testament starych płomieni...\n\nLecz inne wciąż płoną, ich ciepłe płomienie gorliwie podążają w dół knotów.\n\nLecz złowrogie, ciemne cienie czające się przy nogach łóżka, tuż obok zsuwającej się pościeli, wciąż nie ustępują.\n\nDziwne drganie wstrząsa podłogą.\n\nI wkrótce słyszę odgłos czegoś ciągniętego po podłodze, wraz z poczuciem zimnego, chłodnego spojrzenia wpatrującego się w moją stronę...\n\nCo mogłoby leżeć pod tym łóżkiem?",
       "kr_sha256": "7e0bd94bcb5755642efb0b18b2f70b1ac834452e1fe4f9a7154814c85717cd7c",
       "en_sha256": "85f2905ebe952fdee72293aafdfb38bfe26f01e7ea9a57dc08352ff08e7cd65f",
       "origin": "ai"

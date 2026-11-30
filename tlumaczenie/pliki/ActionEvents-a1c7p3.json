@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=1070101].desc": {
-      "pl": "Minęliśmy wjazd i wkroczyliśmy do La Manchaland.\\n\\nKtórą Strefę odwiedzimy najpierw, by wydostać się z tego wesołego miasteczka-labiryntu?",
+      "pl": "Minęliśmy wjazd i wkroczyliśmy do La Manchaland.\n\nKtórą Strefę odwiedzimy najpierw, by wydostać się z tego wesołego miasteczka-labiryntu?",
       "kr_sha256": "f846c86945888a9d9e2f1f9b3a2ce4c4ea81a2b427a48434bd4393eb67fb352e",
       "en_sha256": "adc6deb1576176fbde3b1e5aab3a669b78cd8c482bf1f0dc46a3b9e621994886",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=1070101].options[#0].result[#0]": {
-      "pl": "Może droga wyjścia otworzy się, jeśli pokonamy jak najwięcej Bloodfiends.\\n\\nZgodnie z sugestią kilku Grzeszników postanowiliśmy znowu spróbować sił w Fantasy Blood-shooting.\\n\\n<i>Przygodnikom, którzy dotrą do końca atrakcji, wręczymy Znak Zwycięstwa!</i>\\n\\nZ przed lat nagranego głosu dopinguje nas Bloodfiend.\\n\\nSkończyliśmy to już raz; pewnie damy radę i tym razem.",
+      "pl": "Może droga wyjścia otworzy się, jeśli pokonamy jak najwięcej Bloodfiends.\n\nZgodnie z sugestią kilku Grzeszników postanowiliśmy znowu spróbować sił w Fantasy Blood-shooting.\n\n<i>Przygodnikom, którzy dotrą do końca atrakcji, wręczymy Znak Zwycięstwa!</i>\n\nZ przed lat nagranego głosu dopinguje nas Bloodfiend.\n\nSkończyliśmy to już raz; pewnie damy radę i tym razem.",
       "kr_sha256": "0f067e50a4e1399a95ff27745026b1ae6de866fbb8d990f13aac13a7409d076a",
       "en_sha256": "4ba4c39e60a77279f904a4649f873be183c1551fdc7edb6c9189f538675e3548",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=1070103].desc": {
-      "pl": "Bez zwłoki ruszyliśmy w stronę Strefy Parady.\\n\\nPo chwili marszu wzdłuż Parady, zjawił się znikąd Bloodfiend i zagadał.\\n\\n\"Może pamiątkowe zdjęcie na tle Parady?\"\\n\"Odrobina krwi, a ten moment zostanie z wami na wieki wieków!\"\\n\\nCo robimy?",
+      "pl": "Bez zwłoki ruszyliśmy w stronę Strefy Parady.\n\nPo chwili marszu wzdłuż Parady, zjawił się znikąd Bloodfiend i zagadał.\n\n\"Może pamiątkowe zdjęcie na tle Parady?\"\n\"Odrobina krwi, a ten moment zostanie z wami na wieki wieków!\"\n\nCo robimy?",
       "kr_sha256": "09cfd142f6432862450b552999ac75db1b0c4871ea44d1e796a053a44d6b5c95",
       "en_sha256": "d251db578c1cde55a7d0ec6f3a5e4169df2ce54ed37ff44f23f0935501198bbe",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=1070103].options[#0].result[#0]": {
-      "pl": "Kilku Grzeszników zgodziło się zapłacić krwią za kilka zdjęć.\\n\\nGdy stojamy razem do zdjęcia grupowego, nie sposób nie czuć bólu po pustce, którą zostawił Don Kichot.\\n\\nGdy odebraliśmy fotografię, która pojawiła się po błysku flesza, Parada odpłynęła daleko, a zniekształcona przestrzeń wróciła do normy.\\n\\nFotografia w moich dłoniach znikła; w dłoni została jedynie maska Bloodfienda.",
+      "pl": "Kilku Grzeszników zgodziło się zapłacić krwią za kilka zdjęć.\n\nGdy stojamy razem do zdjęcia grupowego, nie sposób nie czuć bólu po pustce, którą zostawił Don Kichot.\n\nGdy odebraliśmy fotografię, która pojawiła się po błysku flesza, Parada odpłynęła daleko, a zniekształcona przestrzeń wróciła do normy.\n\nFotografia w moich dłoniach znikła; w dłoni została jedynie maska Bloodfienda.",
       "kr_sha256": "51378feeca2f29a63f2fdfe8377f35008323319c94e2093ccc0c45137783b801",
       "en_sha256": "c48844543545ca346904f12241282be09baa81c99314e20e855600429d2ce473",
       "origin": "ai"
@@ -79,13 +79,13 @@
       "origin": "ai"
     },
     "dataList[id=1070103].options[#1].result[#0]": {
-      "pl": "Nie ma czasu do trwonienia na zdjęcia.\\n\\nPostanowiliśmy maszerować dalej, mijając Paradę.",
+      "pl": "Nie ma czasu do trwonienia na zdjęcia.\n\nPostanowiliśmy maszerować dalej, mijając Paradę.",
       "kr_sha256": "5e0ba2ac3acf999ee7c2ae5ba49eec5ee81b4b13e6f342b5c00877c15d3757ce",
       "en_sha256": "1a5b61c522fb7fb062b072bd2bde8ba93ece19585df6a15bb847e31005eadabe",
       "origin": "ai"
     },
     "dataList[id=10701].desc": {
-      "pl": "W tej zniekształconej przestrzeni podeszliśmy do wyblakłego szyldu.\\n\\n<i>Witamy w La Manchaland.</i>\\n\\nPod tym napisem wypisano dwa rodzaje biletów i ich ceny.\\n\\nWygląda na to, że by wejść do środka, trzeba tu kupić bilet...\\n\\nKtóry kupujemy?",
+      "pl": "W tej zniekształconej przestrzeni podeszliśmy do wyblakłego szyldu.\n\n<i>Witamy w La Manchaland.</i>\n\nPod tym napisem wypisano dwa rodzaje biletów i ich ceny.\n\nWygląda na to, że by wejść do środka, trzeba tu kupić bilet...\n\nKtóry kupujemy?",
       "kr_sha256": "51a54d902b727f1d4aa10f8f320c430fc86fc5cd1084e3c4b1b88f2a863cc227",
       "en_sha256": "3fd8cc08d19da594f4f0dc9900e7129ac749d4b857e0408a70c51e1425520225",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=10701].options[#0].result[#0]": {
-      "pl": "Każdy Grzesznik zapłacił za własną Przepustkę Całodniową krwią.\\n\\nJedni mruknęli niezadowoleni, lecz na szczęście wszyscy zgodzili się na Przepustki Całodniowe.\\n\\nZ tym biletem powinniśmy móc doświadczyć każdej atrakcji w tym miejscu.",
+      "pl": "Każdy Grzesznik zapłacił za własną Przepustkę Całodniową krwią.\n\nJedni mruknęli niezadowoleni, lecz na szczęście wszyscy zgodzili się na Przepustki Całodniowe.\n\nZ tym biletem powinniśmy móc doświadczyć każdej atrakcji w tym miejscu.",
       "kr_sha256": "b33ac4040b4e737cffa81664476e3ae1ce75a65de53522d3ecb5a555f70f6b57",
       "en_sha256": "a358e8338cb02ef80aaf04b18e32a643352e6a264454d02c0199c39a5ff16f62",
       "origin": "ai"
@@ -121,13 +121,13 @@
       "origin": "ai"
     },
     "dataList[id=10701].options[#1].result[#0]": {
-      "pl": "Może być niemądre tracić tyle krwi już przy wejściu.\\n\\nPo naradzie z Grzesznikami kupiliśmy Przepustkę Standardową, która nie wymaga płacenia krwią.\\n\\nNa bilecie widnieje zastrzeżenie: 'odwiedzający muszą zapłacić określoną ilość krwi przed skorzystaniem z atrakcji'.\\n\\nMożemy uzyskać więcej wartej naszej krwi, o ile będziemy rozważnie wybierać, na którą atrakcję pójdziemy.",
+      "pl": "Może być niemądre tracić tyle krwi już przy wejściu.\n\nPo naradzie z Grzesznikami kupiliśmy Przepustkę Standardową, która nie wymaga płacenia krwią.\n\nNa bilecie widnieje zastrzeżenie: 'odwiedzający muszą zapłacić określoną ilość krwi przed skorzystaniem z atrakcji'.\n\nMożemy uzyskać więcej wartej naszej krwi, o ile będziemy rozważnie wybierać, na którą atrakcję pójdziemy.",
       "kr_sha256": "b0633b99d8ff86f30d099b6f209febe7042121d46d6609252a918c464ff238e8",
       "en_sha256": "45c7486ea40a1ed0abdedb1e49b677ffcb00d5b24d64f0a9566cfa0245629b1c",
       "origin": "ai"
     },
     "dataList[id=1070201].desc": {
-      "pl": "Odrobina krwi nie dała nam nic.\\n\\nCzy tekst reklamowy kłamie?\\n\\nA może po prostu mieliśmy pecha.\\n\\nCo robimy?",
+      "pl": "Odrobina krwi nie dała nam nic.\n\nCzy tekst reklamowy kłamie?\n\nA może po prostu mieliśmy pecha.\n\nCo robimy?",
       "kr_sha256": "4e1b3265dc22bb0be82f2a980c76af82d9f2280371fba4e61de8e8313cb10843",
       "en_sha256": "929e3b71943bbc31c3fcabe69003bc876fc5ff30fc92c355f412aeee02646d65",
       "origin": "ai"
@@ -145,13 +145,13 @@
       "origin": "ai"
     },
     "dataList[id=1070201].options[#0].result[#0]": {
-      "pl": "Gdy Grzesznik zapłacił krwią, loszka zaczęła głośno szumieć.\\n\\n<i>Dostajecie... nic!</i>\\n\\nZe smutnym dzwonekiem maszyna powoli stanęła i zamilkła.\\n\\nSzansa na wyciągnięcie tego, czego chcemy, jest chyba dość niska.",
+      "pl": "Gdy Grzesznik zapłacił krwią, loszka zaczęła głośno szumieć.\n\n<i>Dostajecie... nic!</i>\n\nZe smutnym dzwonekiem maszyna powoli stanęła i zamilkła.\n\nSzansa na wyciągnięcie tego, czego chcemy, jest chyba dość niska.",
       "kr_sha256": "af778a5a53a8d51293e18d1223918aabeea63922661564dd60c48fd9d99edaeb",
       "en_sha256": "6c91d30daa34695ac582847f3f23bf1b40a20918cf62c6c310ef34f98cc87376",
       "origin": "ai"
     },
     "dataList[id=1070201].options[#0].result[#1]": {
-      "pl": "Gdy Grzesznik zapłacił krwią, loszka zaczęła głośno szumieć.\\n\\n<i>WYGRANA! WYGRANA!</i>\\n\\nOdzywa się głośna, radosna melodia, a z maszyny wyje sześcienny kryształ z krwi.\\n\\nMoże się kiedyś przyda.",
+      "pl": "Gdy Grzesznik zapłacił krwią, loszka zaczęła głośno szumieć.\n\n<i>WYGRANA! WYGRANA!</i>\n\nOdzywa się głośna, radosna melodia, a z maszyny wyje sześcienny kryształ z krwi.\n\nMoże się kiedyś przyda.",
       "kr_sha256": "8a6b4757cc13289846295ebe61449d2d6ac21c12c35d84d57d9edc9ce7791ca6",
       "en_sha256": "9eb08e97d1e80bd5ea9c717f73bec2556d6a6a14b219daf43edf3f89f8c4868b",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=1070201].options[#1].result[#0]": {
-      "pl": "Nikogo w pobliżu nie było, kto mógłby nam przeszkodzić.\\n\\nPo co płacić krwią Grzeszników, by uruchomić tę loszkę?\\n\\nNie możemy po prostu ją rozłupać i zabrać nagrodę w środku?\\n\\nRozkazuję Grzesznikom rozbić maszynę, a niektórzy chętnie się do tego pocynu.\\n\\nMaszyna zaczyna się dziwacznie deformować — po czym przed nami zjawia się potężne Peccatulum.",
+      "pl": "Nikogo w pobliżu nie było, kto mógłby nam przeszkodzić.\n\nPo co płacić krwią Grzeszników, by uruchomić tę loszkę?\n\nNie możemy po prostu ją rozłupać i zabrać nagrodę w środku?\n\nRozkazuję Grzesznikom rozbić maszynę, a niektórzy chętnie się do tego pocynu.\n\nMaszyna zaczyna się dziwacznie deformować — po czym przed nami zjawia się potężne Peccatulum.",
       "kr_sha256": "eff8f10db3e8725a5effe18732f866cf2c23264e18495394907952d01dfd8061",
       "en_sha256": "c008dd20ed6f194e120b0593f484983b5fb7b694ca94dc5af8d9c6a8e8dfcaad",
       "origin": "ai"
@@ -181,13 +181,13 @@
       "origin": "ai"
     },
     "dataList[id=1070201].options[#2].result[#0]": {
-      "pl": "Wątpię, by znalazło się tam coś dla nas użytecznego.\\n\\nPostanowiliśmy zignorować loszkę i iść dalej.",
+      "pl": "Wątpię, by znalazło się tam coś dla nas użytecznego.\n\nPostanowiliśmy zignorować loszkę i iść dalej.",
       "kr_sha256": "5be0276537703095fcd24982af31511f29f919a8c3b064e42533a7895c8496b4",
       "en_sha256": "c204bcadd7a4903e5befc7bcae4e6b397cb9b682c1e0f34b72362a94cfd2c3b1",
       "origin": "ai"
     },
     "dataList[id=10702].desc": {
-      "pl": "Widzimy drzwi do gigantycznej komory izolacji.\\n\\nBy wydostać się z tego labiryntu, musimy przejść właśnie tam.\\n\\nPo drodze do komory widnieje nieznana maszyna.\\n\\nChyba maszyna losująca nagrody, której La Manchaland używało w okresie imprez.\\n\\n<i>Odrobina krwi za coś naprawdę użytecznego!</i>\\n\\nReklama wypisana jest ozdobną typografią.\\n\\nMoże znajdziemy tam 'coś naprawdę użytecznego'?",
+      "pl": "Widzimy drzwi do gigantycznej komory izolacji.\n\nBy wydostać się z tego labiryntu, musimy przejść właśnie tam.\n\nPo drodze do komory widnieje nieznana maszyna.\n\nChyba maszyna losująca nagrody, której La Manchaland używało w okresie imprez.\n\n<i>Odrobina krwi za coś naprawdę użytecznego!</i>\n\nReklama wypisana jest ozdobną typografią.\n\nMoże znajdziemy tam 'coś naprawdę użytecznego'?",
       "kr_sha256": "f9aad9a1e6e734fee0c0fca58b08f7be2eacd9d5b53d6c5828a3165fbb8075f8",
       "en_sha256": "b18d52d5adc9096f6e2905c8ca65e7d130aecdf14989a0a8005a873ff8e0a388",
       "origin": "ai"
@@ -205,13 +205,13 @@
       "origin": "ai"
     },
     "dataList[id=10702].options[#0].result[#0]": {
-      "pl": "Gdy Grzesznik zapłacił krwią, loszka zaczęła głośno szumieć.\\n\\n<i>Dostajecie... nic!</i>\\n\\nZe smutnym dzwonekiem maszyna powoli stanęła i zamilkła.\\n\\nSzansa na wyciągnięcie tego, czego chcemy, jest chyba dość niska.",
+      "pl": "Gdy Grzesznik zapłacił krwią, loszka zaczęła głośno szumieć.\n\n<i>Dostajecie... nic!</i>\n\nZe smutnym dzwonekiem maszyna powoli stanęła i zamilkła.\n\nSzansa na wyciągnięcie tego, czego chcemy, jest chyba dość niska.",
       "kr_sha256": "af778a5a53a8d51293e18d1223918aabeea63922661564dd60c48fd9d99edaeb",
       "en_sha256": "6c91d30daa34695ac582847f3f23bf1b40a20918cf62c6c310ef34f98cc87376",
       "origin": "ai"
     },
     "dataList[id=10702].options[#0].result[#1]": {
-      "pl": "Gdy Grzesznik zapłacił krwią, loszka zaczęła głośno szumieć.\\n\\n<i>WYGRANA! WYGRANA!</i>\\n\\nOdzywa się głośna, radosna melodia, a z maszyny wyje sześcienny kryształ z krwi.\\n\\nMoże się kiedyś przyda.",
+      "pl": "Gdy Grzesznik zapłacił krwią, loszka zaczęła głośno szumieć.\n\n<i>WYGRANA! WYGRANA!</i>\n\nOdzywa się głośna, radosna melodia, a z maszyny wyje sześcienny kryształ z krwi.\n\nMoże się kiedyś przyda.",
       "kr_sha256": "8a6b4757cc13289846295ebe61449d2d6ac21c12c35d84d57d9edc9ce7791ca6",
       "en_sha256": "9eb08e97d1e80bd5ea9c717f73bec2556d6a6a14b219daf43edf3f89f8c4868b",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=10702].options[#1].result[#0]": {
-      "pl": "Nikogo w pobliżu nie było, kto mógłby nam przeszkodzić.\\n\\nPo co płacić krwią Grzeszników, by uruchomić tę loszkę?\\n\\nNie możemy po prostu ją rozłupać i zabrać nagrodę w środku?\\n\\nRozkazuję Grzesznikom rozbić maszynę, a niektórzy chętnie się do tego pocynu.\\n\\nMaszyna zaczyna się dziwacznie deformować — po czym przed nami zjawia się potężne Peccatulum.",
+      "pl": "Nikogo w pobliżu nie było, kto mógłby nam przeszkodzić.\n\nPo co płacić krwią Grzeszników, by uruchomić tę loszkę?\n\nNie możemy po prostu ją rozłupać i zabrać nagrodę w środku?\n\nRozkazuję Grzesznikom rozbić maszynę, a niektórzy chętnie się do tego pocynu.\n\nMaszyna zaczyna się dziwacznie deformować — po czym przed nami zjawia się potężne Peccatulum.",
       "kr_sha256": "eff8f10db3e8725a5effe18732f866cf2c23264e18495394907952d01dfd8061",
       "en_sha256": "c008dd20ed6f194e120b0593f484983b5fb7b694ca94dc5af8d9c6a8e8dfcaad",
       "origin": "ai"
@@ -241,13 +241,13 @@
       "origin": "ai"
     },
     "dataList[id=10702].options[#2].result[#0]": {
-      "pl": "Wątpię, by znalazło się tam coś dla nas użytecznego.\\n\\nPostanowiliśmy zignorować loszkę i iść dalej.",
+      "pl": "Wątpię, by znalazło się tam coś dla nas użytecznego.\n\nPostanowiliśmy zignorować loszkę i iść dalej.",
       "kr_sha256": "5be0276537703095fcd24982af31511f29f919a8c3b064e42533a7895c8496b4",
       "en_sha256": "c204bcadd7a4903e5befc7bcae4e6b397cb9b682c1e0f34b72362a94cfd2c3b1",
       "origin": "ai"
     },
     "dataList[id=1070301].desc": {
-      "pl": "\"Pożerają tę suchą, pozbawioną smaku 'żywność'.\"\\n\\n\"Lecz ich głód nie jest tego typu, by nasyciły go takie substytuty.\"\\n\\n\"Nie mogąc znieść tego pustego uczucia, próbują jeść więcej tej żywności.\"\\n\\n\"Jakby próbowali samych siebie przekonać, że objadanie się tą rzeczą uwolni ich z tego głodu.\"",
+      "pl": "\"Pożerają tę suchą, pozbawioną smaku 'żywność'.\"\n\n\"Lecz ich głód nie jest tego typu, by nasyciły go takie substytuty.\"\n\n\"Nie mogąc znieść tego pustego uczucia, próbują jeść więcej tej żywności.\"\n\n\"Jakby próbowali samych siebie przekonać, że objadanie się tą rzeczą uwolni ich z tego głodu.\"",
       "kr_sha256": "ec5e25825b066601a632fd6f952ceae79e382cf7421714c0505a41a9be7a464d",
       "en_sha256": "544d2c1d204a7506aea422581ac04128f65badda0410231feb64645079142ae6",
       "origin": "ai"
@@ -271,13 +271,13 @@
       "origin": "ai"
     },
     "dataList[id=1070301].options[#2].result[#0]": {
-      "pl": "Przez chwilę czekaliśmy, odmawiając jedzenia owej rzeczy. Przestrzeń wokół nas zafalowała i pokręciła się, nim otworzyła drogę naprzód.\\n\\nNie ma czasu na odpoczynek. Ruszajmy dalej.",
+      "pl": "Przez chwilę czekaliśmy, odmawiając jedzenia owej rzeczy. Przestrzeń wokół nas zafalowała i pokręciła się, nim otworzyła drogę naprzód.\n\nNie ma czasu na odpoczynek. Ruszajmy dalej.",
       "kr_sha256": "22c9bbcd5bfffca38258a438411dcf863555effa3eca19da8b7ebfe4cd80130a",
       "en_sha256": "fe98cf21697e3b5631e12247ac494c298360bcaef3408324c64db4fab44d3929",
       "origin": "ai"
     },
     "dataList[id=1070302].desc": {
-      "pl": "\"Znów pożerają żywność.\"\\n\\n\"Jedli, i jedli, i jedli, póki nie zdołali już wepchnąć sobie niczego więcej do ust.\"\\n\\n\"Ale o, jak nieszczęśliwie... Oni wciąż byli <i>głodni</i>.\"\\n\\n\"Rodzina raz jeszcze bezmyślnie zastawia stół tą pozbawioną smaku żywnością.\"",
+      "pl": "\"Znów pożerają żywność.\"\n\n\"Jedli, i jedli, i jedli, póki nie zdołali już wepchnąć sobie niczego więcej do ust.\"\n\n\"Ale o, jak nieszczęśliwie... Oni wciąż byli <i>głodni</i>.\"\n\n\"Rodzina raz jeszcze bezmyślnie zastawia stół tą pozbawioną smaku żywnością.\"",
       "kr_sha256": "aa2e63786b38ac13147bfe2851b27ed2f5db95d32759d5320cfe253d064152ea",
       "en_sha256": "c1d2eab9984a7fe135c6e7798305363a6c3cded9f77a622b0b9c3ecc1800186c",
       "origin": "ai"
@@ -325,13 +325,13 @@
       "origin": "ai"
     },
     "dataList[id=1070302].options[#3].result[#0]": {
-      "pl": "Przez chwilę czekaliśmy, odmawiając jedzenia owej rzeczy. Przestrzeń wokół nas zafalowała i pokręciła się, nim otworzyła drogę naprzód.\\n\\nNie ma czasu na odpoczynek. Ruszajmy dalej.",
+      "pl": "Przez chwilę czekaliśmy, odmawiając jedzenia owej rzeczy. Przestrzeń wokół nas zafalowała i pokręciła się, nim otworzyła drogę naprzód.\n\nNie ma czasu na odpoczynek. Ruszajmy dalej.",
       "kr_sha256": "22c9bbcd5bfffca38258a438411dcf863555effa3eca19da8b7ebfe4cd80130a",
       "en_sha256": "fe98cf21697e3b5631e12247ac494c298360bcaef3408324c64db4fab44d3929",
       "origin": "ai"
     },
     "dataList[id=1070303].desc": {
-      "pl": "\"Wydaje się, że oni, w swojej niekończącej się naiwności, wciąż wierzą, że po prostu nie zjedli dość żywności.\"\\n\\n\"Zobaczmy, jak długo potrwa ta... bezsensowna uczta.\"",
+      "pl": "\"Wydaje się, że oni, w swojej niekończącej się naiwności, wciąż wierzą, że po prostu nie zjedli dość żywności.\"\n\n\"Zobaczmy, jak długo potrwa ta... bezsensowna uczta.\"",
       "kr_sha256": "5eba5cbcccde98e856ab6a94e0b99228620f9a728388d61e60ac1d9f6b24b6bb",
       "en_sha256": "853347ade094a811a83be217ac937e518621e41f0d4ade864fc54620301549e7",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=1070303].options[#0].result[#0]": {
-      "pl": "\"Rodzina jadła, i jadła, i jadła w tym rozpaczliwym pragnieniu.\"\\n\\n\"Że ten bolesny głód może minąć.\"\\n\\n\"Następnie zjawiło się pewne oczekiwanie.\"\\n\\n\"Że być może, otóż być może, głód ten minie, gdy Rycerz i jego Giermek wrócą z przygody.\"\\n\\n\"Ale nie minie.\"\\n\\n\"Nigdy nie minie.\"\\n\\nGdy narracja milknie, czujemy nagły, bezdenny głód.\\n\\nKażdy Grzesznik nagina się z głodu tak intensywnego, że stał się bólem.\\n\\nLecz droga się otwiera, bez czasu, by napełnić brzuchy.\\n\\nChyba nie zostaje nic innego, jak iść dalej.",
+      "pl": "\"Rodzina jadła, i jadła, i jadła w tym rozpaczliwym pragnieniu.\"\n\n\"Że ten bolesny głód może minąć.\"\n\n\"Następnie zjawiło się pewne oczekiwanie.\"\n\n\"Że być może, otóż być może, głód ten minie, gdy Rycerz i jego Giermek wrócą z przygody.\"\n\n\"Ale nie minie.\"\n\n\"Nigdy nie minie.\"\n\nGdy narracja milknie, czujemy nagły, bezdenny głód.\n\nKażdy Grzesznik nagina się z głodu tak intensywnego, że stał się bólem.\n\nLecz droga się otwiera, bez czasu, by napełnić brzuchy.\n\nChyba nie zostaje nic innego, jak iść dalej.",
       "kr_sha256": "8cb1f21a37acbabb213eec8b7c54fedab7517b2105a3305351d705a881f57cdf",
       "en_sha256": "b13b847cb11c4b0a13f29e92a192989ffb286d80089ed6c6f79aec27127399ad",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=1070303].options[#1].result[#0]": {
-      "pl": "\"Rodzina jadła, i jadła, i jadła w tym rozpaczliwym pragnieniu.\"\\n\\n\"Że ten bolesny głód może minąć.\"\\n\\n\"Następnie zjawiło się pewne oczekiwanie.\"\\n\\n\"Że być może, otóż być może, głód ten minie, gdy Rycerz i jego Giermek wrócą z przygody.\"\\n\\n\"Ale nie minie.\"\\n\\n\"Nigdy nie minie.\"\\n\\nGdy narracja milknie, czujemy nagły, bezdenny głód.\\n\\nKażdy Grzesznik nagina się z głodu tak intensywnego, że stał się bólem.\\n\\nLecz droga się otwiera, bez czasu, by napełnić brzuchy.\\n\\nChyba nie zostaje nic innego, jak iść dalej.",
+      "pl": "\"Rodzina jadła, i jadła, i jadła w tym rozpaczliwym pragnieniu.\"\n\n\"Że ten bolesny głód może minąć.\"\n\n\"Następnie zjawiło się pewne oczekiwanie.\"\n\n\"Że być może, otóż być może, głód ten minie, gdy Rycerz i jego Giermek wrócą z przygody.\"\n\n\"Ale nie minie.\"\n\n\"Nigdy nie minie.\"\n\nGdy narracja milknie, czujemy nagły, bezdenny głód.\n\nKażdy Grzesznik nagina się z głodu tak intensywnego, że stał się bólem.\n\nLecz droga się otwiera, bez czasu, by napełnić brzuchy.\n\nChyba nie zostaje nic innego, jak iść dalej.",
       "kr_sha256": "8cb1f21a37acbabb213eec8b7c54fedab7517b2105a3305351d705a881f57cdf",
       "en_sha256": "b13b847cb11c4b0a13f29e92a192989ffb286d80089ed6c6f79aec27127399ad",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=1070303].options[#2].result[#0]": {
-      "pl": "\"Rodzina jadła, i jadła, i jadła w tym rozpaczliwym pragnieniu.\"\\n\\n\"Że ten bolesny głód może minąć.\"\\n\\n\"Następnie zjawiło się pewne oczekiwanie.\"\\n\\n\"Że być może, otóż być może, głód ten minie, gdy Rycerz i jego Giermek wrócą z przygody.\"\\n\\n\"Ale nie minie.\"\\n\\n\"Nigdy nie minie.\"\\n\\nGdy narracja milknie, czujemy nagły, bezdenny głód.\\n\\nKażdy Grzesznik nagina się z głodu tak intensywnego, że stał się bólem.\\n\\nLecz droga się otwiera, bez czasu, by napełnić brzuchy.\\n\\nChyba nie zostaje nic innego, jak iść dalej.",
+      "pl": "\"Rodzina jadła, i jadła, i jadła w tym rozpaczliwym pragnieniu.\"\n\n\"Że ten bolesny głód może minąć.\"\n\n\"Następnie zjawiło się pewne oczekiwanie.\"\n\n\"Że być może, otóż być może, głód ten minie, gdy Rycerz i jego Giermek wrócą z przygody.\"\n\n\"Ale nie minie.\"\n\n\"Nigdy nie minie.\"\n\nGdy narracja milknie, czujemy nagły, bezdenny głód.\n\nKażdy Grzesznik nagina się z głodu tak intensywnego, że stał się bólem.\n\nLecz droga się otwiera, bez czasu, by napełnić brzuchy.\n\nChyba nie zostaje nic innego, jak iść dalej.",
       "kr_sha256": "8cb1f21a37acbabb213eec8b7c54fedab7517b2105a3305351d705a881f57cdf",
       "en_sha256": "b13b847cb11c4b0a13f29e92a192989ffb286d80089ed6c6f79aec27127399ad",
       "origin": "ai"
@@ -403,13 +403,13 @@
       "origin": "ai"
     },
     "dataList[id=1070303].options[#3].result[#0]": {
-      "pl": "\"Rodzina jadła, i jadła, i jadła w tym rozpaczliwym pragnieniu.\"\\n\\n\"Że ten bolesny głód może minąć.\"\\n\\n\"Następnie zjawiło się pewne oczekiwanie.\"\\n\\n\"Że być może, otóż być może, głód ten minie, gdy Rycerz i jego Giermek wrócą z przygody.\"\\n\\n\"Ale nie minie.\"\\n\\n\"Nigdy nie minie.\"\\n\\nGdy narracja milknie, czujemy nagły, bezdenny głód.\\n\\nKażdy Grzesznik nagina się z głodu tak intensywnego, że stał się bólem.\\n\\nLecz droga się otwiera, bez czasu, by napełnić brzuchy.\\n\\nChyba nie zostaje nic innego, jak iść dalej.",
+      "pl": "\"Rodzina jadła, i jadła, i jadła w tym rozpaczliwym pragnieniu.\"\n\n\"Że ten bolesny głód może minąć.\"\n\n\"Następnie zjawiło się pewne oczekiwanie.\"\n\n\"Że być może, otóż być może, głód ten minie, gdy Rycerz i jego Giermek wrócą z przygody.\"\n\n\"Ale nie minie.\"\n\n\"Nigdy nie minie.\"\n\nGdy narracja milknie, czujemy nagły, bezdenny głód.\n\nKażdy Grzesznik nagina się z głodu tak intensywnego, że stał się bólem.\n\nLecz droga się otwiera, bez czasu, by napełnić brzuchy.\n\nChyba nie zostaje nic innego, jak iść dalej.",
       "kr_sha256": "8cb1f21a37acbabb213eec8b7c54fedab7517b2105a3305351d705a881f57cdf",
       "en_sha256": "b13b847cb11c4b0a13f29e92a192989ffb286d80089ed6c6f79aec27127399ad",
       "origin": "ai"
     },
     "dataList[id=10703].desc": {
-      "pl": "\"Gdy szlachetny Rycerz i jego Giermek trwali w swojej najcudowniejszej przygodzie...\"\\n\\n\"Reszta ich Rodziny czekała, nieruchomo żując to, co im dano za wyżywienie.\"\\n\\n\"Choć nie wiadomo, czy to czekanie było warte zachodu.\"\\n\\nZnikąd rozbrzmiewa sarkastyczna, bezcielesna narracja.\\n\\nPrzed Grzesznikami pojawia się owe 'pożywienie', którym Rodzina się żywiła.",
+      "pl": "\"Gdy szlachetny Rycerz i jego Giermek trwali w swojej najcudowniejszej przygodzie...\"\n\n\"Reszta ich Rodziny czekała, nieruchomo żując to, co im dano za wyżywienie.\"\n\n\"Choć nie wiadomo, czy to czekanie było warte zachodu.\"\n\nZnikąd rozbrzmiewa sarkastyczna, bezcielesna narracja.\n\nPrzed Grzesznikami pojawia się owe 'pożywienie', którym Rodzina się żywiła.",
       "kr_sha256": "6f8fb3cd541eb955c82b1625818afb4326434a2229e96e215613336e0eaac159",
       "en_sha256": "a5fee850b284a7df7486e41102e3f582e2da8347a94a7a960fac046cbce437f6",
       "origin": "ai"
@@ -427,13 +427,13 @@
       "origin": "ai"
     },
     "dataList[id=10703].options[#1].result[#0]": {
-      "pl": "Przez chwilę czekaliśmy, odmawiając jedzenia owej rzeczy. Przestrzeń wokół nas zafalowała i pokręciła się, nim otworzyła drogę naprzód.\\n\\nNie ma czasu na odpoczynek. Ruszajmy dalej.",
+      "pl": "Przez chwilę czekaliśmy, odmawiając jedzenia owej rzeczy. Przestrzeń wokół nas zafalowała i pokręciła się, nim otworzyła drogę naprzód.\n\nNie ma czasu na odpoczynek. Ruszajmy dalej.",
       "kr_sha256": "22c9bbcd5bfffca38258a438411dcf863555effa3eca19da8b7ebfe4cd80130a",
       "en_sha256": "fe98cf21697e3b5631e12247ac494c298360bcaef3408324c64db4fab44d3929",
       "origin": "ai"
     },
     "dataList[id=10704].desc": {
-      "pl": "Kępa kolczastych zarośli o ostrych cierniach zagradza nam drogę.\\n\\n\"Rycerz i Giermek bawili się w przygody przez długi, długi czas.\"\\n\\n\"Razem przeżyli tyle przygód.\"\\n\\n\"Która z nich była najciekawsza?\"\\n\\nNarracja, znów.\\n\\nCo należy odpowiedzieć?",
+      "pl": "Kępa kolczastych zarośli o ostrych cierniach zagradza nam drogę.\n\n\"Rycerz i Giermek bawili się w przygody przez długi, długi czas.\"\n\n\"Razem przeżyli tyle przygód.\"\n\n\"Która z nich była najciekawsza?\"\n\nNarracja, znów.\n\nCo należy odpowiedzieć?",
       "kr_sha256": "47032742a2af7e49339af0ece100cc3793ec8bbb09fa645153694c7221fa533d",
       "en_sha256": "91c042a55e8a32136dffee644545f867feeb0a8740c6edec39cca59633ae7a2a",
       "origin": "ai"
@@ -451,7 +451,7 @@
       "origin": "ai"
     },
     "dataList[id=10704].options[#0].result[#0]": {
-      "pl": "\"Dawno, dawno temu Rycerz i Giermek toczyli wojny z olbrzymami.\"\\n\\n\"Ale to nie było zbyt ekscytujące, bo zawsze kończyło się zwycięstwem Rycerza.\"\\n\\n\"Ciekawe, jaka inna przygoda czeka.\"'",
+      "pl": "\"Dawno, dawno temu Rycerz i Giermek toczyli wojny z olbrzymami.\"\n\n\"Ale to nie było zbyt ekscytujące, bo zawsze kończyło się zwycięstwem Rycerza.\"\n\n\"Ciekawe, jaka inna przygoda czeka.\"'",
       "kr_sha256": "3075d9f2a37f6949ced12403094f84f92abc62368d16e14593bb780ef08bd88d",
       "en_sha256": "643467bcfd1de99c899f37ed5e21aa7e9162983b9ef11955aff76b3d8a91ee7f",
       "origin": "ai"
@@ -469,7 +469,7 @@
       "origin": "ai"
     },
     "dataList[id=10704].options[#1].result[#0]": {
-      "pl": "\"Rycerz i Giermek wybawili nękaną wioskę.\"\\n\\n\"Było to dla nich takie proste — w końcu to dwie potężne istoty ukrywające swe prawdziwe moce.\"\\n\\n\"Ciekawe, jaka inna przygoda czeka.\"'",
+      "pl": "\"Rycerz i Giermek wybawili nękaną wioskę.\"\n\n\"Było to dla nich takie proste — w końcu to dwie potężne istoty ukrywające swe prawdziwe moce.\"\n\n\"Ciekawe, jaka inna przygoda czeka.\"'",
       "kr_sha256": "195cdfe1bea59ab4012e11f4674a457f6a06052c716f767a9fe789bd5e44b947",
       "en_sha256": "6e9ceacf8d64e061ca5ce250de27a7011452684f424980c51d7bd3c19441aed5",
       "origin": "ai"
@@ -487,7 +487,7 @@
       "origin": "ai"
     },
     "dataList[id=10704].options[#2].result[#0]": {
-      "pl": "\"Po długiej, uciążliwej podróży Rycerz i Giermek przywłaszczyli sobie wielki hełm Mambrino.\"\\n\\n\"Nie mając pojęcia o prawdziwych mocach hełmu.\"\\n\\n\"Ciekawe, jaka inna przygoda czeka.\"'",
+      "pl": "\"Po długiej, uciążliwej podróży Rycerz i Giermek przywłaszczyli sobie wielki hełm Mambrino.\"\n\n\"Nie mając pojęcia o prawdziwych mocach hełmu.\"\n\n\"Ciekawe, jaka inna przygoda czeka.\"'",
       "kr_sha256": "bb5d2307559fca3923c9b176b0aee6cfe385954908e7a07da4cabc96a74afb0e",
       "en_sha256": "7389d3ebee2383070186dacaf476218ffad77b01b59e1e5c544c345af6748326",
       "origin": "ai"
@@ -523,7 +523,7 @@
       "origin": "ai"
     },
     "dataList[id=837901].options[#1].result[#0]": {
-      "pl": "Chyba te gwoździe wyglądały zbyt groźnie.\\n\\nNikt nie chciał podchodzić do pluszowego misia.\\n\\nMiś opada ramionami, wyraźnie zraniony.\\n\\nWiększość Grzeszników ewidentnie żałowała tej decyzji.",
+      "pl": "Chyba te gwoździe wyglądały zbyt groźnie.\n\nNikt nie chciał podchodzić do pluszowego misia.\n\nMiś opada ramionami, wyraźnie zraniony.\n\nWiększość Grzeszników ewidentnie żałowała tej decyzji.",
       "kr_sha256": "1d585cd6a35df5f1189be65af09c5f7c332fedeba57e60fe9becae10005376ae",
       "en_sha256": "7cafe9cf217387f76c5b464be30ea4fb2955b1391c55614391bd78a10016e732",
       "origin": "ai"

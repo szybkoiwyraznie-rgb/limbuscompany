@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20906_1].dlg": {
-      "pl": "Jedynie ja mogę tańczyć ten piękny taniec...\\nWięc gdy utnę ci kostki...!",
+      "pl": "Jedynie ja mogę tańczyć ten piękny taniec...\nWięc gdy utnę ci kostki...!",
       "kr_sha256": "da44d0c314a765421a7ea0790933f2e59bab11fb9fe1108e7ccb9d70a926b1aa",
       "en_sha256": "01406ebdfc0da9fee52f84a2209ae66a37cc0f46f365db2b9426aa6ee47182af",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20909_1].dlg": {
-      "pl": "Wiem... Męczące było dojście aż tu?\\nCzemu nie zatrzymasz się na chwilę i nie odetchniesz?\\nSam ten widok ogrzeje twe serce.",
+      "pl": "Wiem... Męczące było dojście aż tu?\nCzemu nie zatrzymasz się na chwilę i nie odetchniesz?\nSam ten widok ogrzeje twe serce.",
       "kr_sha256": "11dd88c83284251b5160dd67c8a5c51e6b25ab6ada9af6553256909cbc569226",
       "en_sha256": "5b376a8d2763cbf13715753c13decaf84a0bc54519e535ef44c1c34e77a86fca",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_20910_1].dlg": {
-      "pl": "Wszystkie umysły, które opuściły cię, by błądzić... Zgromadzę je w ramionach, przytulę mocno...\\ni zaniosę do tej mojej wydrążonej zjawy.",
+      "pl": "Wszystkie umysły, które opuściły cię, by błądzić... Zgromadzę je w ramionach, przytulę mocno...\ni zaniosę do tej mojej wydrążonej zjawy.",
       "kr_sha256": "cae7f6f14351ffdc9e850330212cbfd3f428ecd600853d70d6c35c4c6f62f5d4",
       "en_sha256": "703e5406177f75da38fd0cf51db21e9df29288b266f86093e422ddb29020a23c",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_20906_1].dlg": {
-      "pl": "Ahahaha! Zaostrzę to na tyle, by skrało...\\nWszystko dla bardziej krwawego, soczystego odcienia czerwieni...!",
+      "pl": "Ahahaha! Zaostrzę to na tyle, by skrało...\nWszystko dla bardziej krwawego, soczystego odcienia czerwieni...!",
       "kr_sha256": "63b9bfd918b1f7c2d4284e6b4335b0c5c284331a4251efa4bad0dc55ee78c454",
       "en_sha256": "66e40da4cda14b19fd837e2197b8d2cf9775daabdf4dacfc63968cb8db5b1235",
       "origin": "ai"
@@ -211,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_20909_1].dlg": {
-      "pl": "Wyglądasz na strasznie zajętego... Ale naprawdę, zatrzymaj się na chwilę.\\nSpójrz! Te maluchy aż się pchają, by pójść z tobą.",
+      "pl": "Wyglądasz na strasznie zajętego... Ale naprawdę, zatrzymaj się na chwilę.\nSpójrz! Te maluchy aż się pchają, by pójść z tobą.",
       "kr_sha256": "ba95c89adc1756211cfa0e9f90e8cc94bcc8fafa41a7472a3f290e9d609dd410",
       "en_sha256": "221e1e67d2c5cde117bf95fca7c2436c90364ffbf95d2da2683142f637e2d6a5",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_20910_1].dlg": {
-      "pl": "Muszę coś trzymać... ściskać to własnymi dłońmi... cokolwiek.\\nNie chcę zostać wydrążona tak, jak teraz!",
+      "pl": "Muszę coś trzymać... ściskać to własnymi dłońmi... cokolwiek.\nNie chcę zostać wydrążona tak, jak teraz!",
       "kr_sha256": "485fa72fa378c80b27ec3ee1d1f46c9216054fcc07803e9a8d0ef556a31b68e6",
       "en_sha256": "e7c8581f77d4a64478fc73bf328be0a4d8b3a855a20a4953eb6834cf191c0065",
       "origin": "ai"

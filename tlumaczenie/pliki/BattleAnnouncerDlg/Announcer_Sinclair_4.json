@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_break_4_1].dlg": {
-      "pl": "Oh… To chyba nie jest dobry czas na atak.\\nPowinniśmy spróbować uciec ich uwadze… Myślę.",
+      "pl": "Oh… To chyba nie jest dobry czas na atak.\nPowinniśmy spróbować uciec ich uwadze… Myślę.",
       "kr_sha256": "f67a96ddec12053de299370c4630346b1d6de9647107c9801a0ca31c2f23fddb",
       "en_sha256": "374547e4070b4cd80b02482f968dc974de1e99ae9213e5253e0f03487bc90e63",
       "origin": "ai"

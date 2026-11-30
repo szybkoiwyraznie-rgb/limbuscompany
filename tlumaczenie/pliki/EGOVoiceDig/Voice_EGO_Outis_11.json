@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_21108_2].dlg": {
-      "pl": "Moja kula niezmiennie leci w tym samym kierunku, jej trajektoria przeznaczona.\\nNie ma przypadków.",
+      "pl": "Moja kula niezmiennie leci w tym samym kierunku, jej trajektoria przeznaczona.\nNie ma przypadków.",
       "kr_sha256": "c7a1ef197fa9d0b6c34c1e3d042879010f4505a1edc8bc1110f9377dfa7eb6ab",
       "en_sha256": "8e97283ba762e04d15285e11eea811ce83abf8af1b9886aa6b22d0aab5a9cdfd",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_21108_3].dlg": {
-      "pl": "Nie ma powrotu, skoro tak daleko zaszłam, wystrzeliwując tę kulę.\\nNawet jeśli ta droga, którą idę, to nieuchronna ścieżka do piekieł.",
+      "pl": "Nie ma powrotu, skoro tak daleko zaszłam, wystrzeliwując tę kulę.\nNawet jeśli ta droga, którą idę, to nieuchronna ścieżka do piekieł.",
       "kr_sha256": "cd26b29b23de05a0da6b89f60616a483d3cf5ef4be6c42000dcbcd7078ef3c16",
       "en_sha256": "e532e8f52df8ead54e7d58ad3389fcc48047f72b76f583fc5bb804104c1ab4f1",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_21108_4].dlg": {
-      "pl": "Nie szukaj mojej łaski, bo jedynie spustoszenie czeka\\ntych, którzy stają mi na drodze.",
+      "pl": "Nie szukaj mojej łaski, bo jedynie spustoszenie czeka\ntych, którzy stają mi na drodze.",
       "kr_sha256": "0c91cca61f382a77f17210cf6a84a326550d4f561d22279a0fb686c1f388655a",
       "en_sha256": "c9f0d006b243f74ecf618ca186949f8eedcb932550fc20c9edfee1b157e0df75",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_21108_5].dlg": {
-      "pl": "Trwaj niezachwianie. Zamilcz wszystko, co stanie przed tobą.\\nPodążaj za horyzontem lądu.",
+      "pl": "Trwaj niezachwianie. Zamilcz wszystko, co stanie przed tobą.\nPodążaj za horyzontem lądu.",
       "kr_sha256": "566a558f76765fe8ccc27effc7e5e565e4482e3452aa85e6c7682941b917ca9e",
       "en_sha256": "9553e7ec140e2f20c939b0a2368595045e05a82f76410922ab3ae58a872f0b22",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_21108_6].dlg": {
-      "pl": "Rozpaczające serce spłonęło na czarno, by już nie zblednąć.\\nJedynie ścinający chłód wypełnia wnętrze.",
+      "pl": "Rozpaczające serce spłonęło na czarno, by już nie zblednąć.\nJedynie ścinający chłód wypełnia wnętrze.",
       "kr_sha256": "5fbf73f6787a5cf38eba0f18c65f8824bfe25bd5c27a016d43d67634a4949bbf",
       "en_sha256": "87a000d3ae780c513d882480e557bc22d8b533f23eab38353284450c50db8cbd",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_awaken_21108_7].dlg": {
-      "pl": "Choć szukałam rozpaczy, trajektoria kuli...\\n...jest przesądzona!",
+      "pl": "Choć szukałam rozpaczy, trajektoria kuli...\n...jest przesądzona!",
       "kr_sha256": "4e53ede50603fdf7ea03c9d11e726952a06ef7a7ee6abf8fc557bb2e77059b3a",
       "en_sha256": "03f0bd32fdf89197e415c3af1f864429f7138f993d9892261884ceb5ff9f2455",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_21108_3].dlg": {
-      "pl": "Odkąd ta kula jest w moim posiadaniu,\\nogarnia mnie skrajne poczucie wszechmocy.",
+      "pl": "Odkąd ta kula jest w moim posiadaniu,\nogarnia mnie skrajne poczucie wszechmocy.",
       "kr_sha256": "cb7c0aaf694f6958d4c7661d88aa7caa9025e8cfabbf7295ad6051a462a91efc",
       "en_sha256": "de8a289679874e9ebac20690c4d68aa5340818459acb226ccf3e1e9a46005e2e",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_21108_5].dlg": {
-      "pl": "Trwaj niezmienna. Podążaj za horyzontem morza;\\nprzepleć kulę przez wszystkie.",
+      "pl": "Trwaj niezmienna. Podążaj za horyzontem morza;\nprzepleć kulę przez wszystkie.",
       "kr_sha256": "1816cd4a9ee343da2c23bce2863c90c8eec8e2426d49a41eeb5c30eb6fa2505c",
       "en_sha256": "997d2c7bdb8e2289da6b8070da40f752811142bb83c3bc9fd824b575d8526178",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_erosion_21108_7].dlg": {
-      "pl": "Choć może zabraknie mi woli, by iść naprzód...\\n...rozpędu kuli nie da się zatrzymać.",
+      "pl": "Choć może zabraknie mi woli, by iść naprzód...\n...rozpędu kuli nie da się zatrzymać.",
       "kr_sha256": "2571ee8724b9fa7e481555c34d0743e4f739267282c2b324043a6e2029c7704c",
       "en_sha256": "e3326b6ead324f5482cf3bd5f1e0cc804f7a8c3c92666ecf8600fee5aca8be8a",
       "origin": "ai"

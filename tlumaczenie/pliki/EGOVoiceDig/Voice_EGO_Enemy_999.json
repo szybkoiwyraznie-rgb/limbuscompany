@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=8SV-043].dlg": {
-      "pl": "Czujcie się wyróżnieni, że stojicie przede mną, albowiem wy...\\n...jako pierwsi ujrzycie potęgę tego Bolusa.",
+      "pl": "Czujcie się wyróżnieni, że stojicie przede mną, albowiem wy...\n...jako pierwsi ujrzycie potęgę tego Bolusa.",
       "kr_sha256": "657c19414b4445a53a858c76bf079d64780bc5eb449860120ea8a6b3d7632c08",
       "en_sha256": "a6bf61c9691ac7f77b7fadb3eb390197afd2c53ac843df152b3a44ae4b2eee47",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=9SV-BAT14-02-4].dlg": {
-      "pl": "Iż i ten moment...\\nma zostać odcięty.",
+      "pl": "Iż i ten moment...\nma zostać odcięty.",
       "kr_sha256": "cd215045a0e7ffa525e44eebe9f8df657e44f8812482eb4156003509587b7286",
       "en_sha256": "a29b0d26c0f7f1c9b6b1a55225d5183d641d35a40eecc246aaa1130702771998",
       "origin": "ai"
@@ -133,13 +133,13 @@
       "origin": "ai"
     },
     "dataList[id=S703V-1313].dlg": {
-      "pl": "Ja, Don Quixote, oświadczam na mocy mojego honoru:\\nta włócznia zakończy ten pusty, niedojrzały sen!",
+      "pl": "Ja, Don Quixote, oświadczam na mocy mojego honoru:\nta włócznia zakończy ten pusty, niedojrzały sen!",
       "kr_sha256": "fb33199927da7d66d7ec034c078c84f8022b12af70689382083bae993c5b463b",
       "en_sha256": "210d8317f3d0a6de0d0c12b6534a9fd0a6887853d41c0d557f8ada16e39a2edd",
       "origin": "ai"
     },
     "dataList[id=S703V-1314-1].dlg": {
-      "pl": "A ja, Sancho, oświadczam na mocy mojego honoru:\\nta włócznia zakończy ten gnijący, próżniaczy sen!",
+      "pl": "A ja, Sancho, oświadczam na mocy mojego honoru:\nta włócznia zakończy ten gnijący, próżniaczy sen!",
       "kr_sha256": "c7b1a8e9d431750230a12bc2f53353b4dda5f75c8cf0be1866c9047006cce652",
       "en_sha256": "6bdfee60aebe6abd1c0a69f8ce40d14462c0ac4c0f4f779786d805b5a9c0f898",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_8173_phase_3].dlg": {
-      "pl": "Proszę, Catherine. Pokaż się przede mną i rozedrzyj mnie na pół.\\nPozwól mi patrzeć ci w oczy, gdy dogorywam.",
+      "pl": "Proszę, Catherine. Pokaż się przede mną i rozedrzyj mnie na pół.\nPozwól mi patrzeć ci w oczy, gdy dogorywam.",
       "kr_sha256": "c1c721bdc7f19818cc74a3c40df899f6d9754b37c8c67ca05d8814aa1c2653e3",
       "en_sha256": "714d8f75005ee115c773a562935d423f7cbc94009d65629c65f5189bfa70be26",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_ak_8105_1-02].dlg": {
-      "pl": "Jestem Kapitanem tego Jeziora... tego Miasta...\\nUchwycę serce tej bestii i utnę zło u samych korzeni!",
+      "pl": "Jestem Kapitanem tego Jeziora... tego Miasta...\nUchwycę serce tej bestii i utnę zło u samych korzeni!",
       "kr_sha256": "84e52578b937b6d4fafbe9bfa8fa43c8e4237854730d0308085a7fdec08c54fb",
       "en_sha256": "eb9eb2618309164462aeb62b3024e5bbd102a72fc8c213edcb546f755d288a84",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=battle_entry_10001_1].dlg": {
-      "pl": "Gdy tracisz swój szlak z oczu,\\ngdy już nie wiesz, którą drogą iść...",
+      "pl": "Gdy tracisz swój szlak z oczu,\ngdy już nie wiesz, którą drogą iść...",
       "kr_sha256": "5b17a71a16e3480d4d2f013596b9ba74e9d0fbb91620608b416278d1a08275ca",
       "en_sha256": "4c269b0c12709b831cecde8615a066cc22c894e0c7a8e299014e52987bb80d90",
       "origin": "ai"

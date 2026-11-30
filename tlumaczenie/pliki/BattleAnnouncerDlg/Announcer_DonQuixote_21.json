@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_21_1].dlg": {
-      "pl": "„Twoje dalekowidzące — metaforycznie rzecz biorąc — oczy są istotnie... ach, zakręciły mi się łzy w samych moich oczach!\\nW jednej z moich ksiąg fixerskich wyczucji znalazłem idealny cytat na taką sytuację. No... zobaczmy...",
+      "pl": "„Twoje dalekowidzące — metaforycznie rzecz biorąc — oczy są istotnie... ach, zakręciły mi się łzy w samych moich oczach!\nW jednej z moich ksiąg fixerskich wyczucji znalazłem idealny cytat na taką sytuację. No... zobaczmy...",
       "kr_sha256": "118d09600efe0d1ef7076cc5850a335b80ee750400a4756914e371cdd65a9c68",
       "en_sha256": "4483a4c33ab3fcd7208d01174b0c550c37b9d548cafc61c12d5cec88cfc881a5",
       "origin": "ai"
@@ -19,13 +19,13 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_break_21_1].dlg": {
-      "pl": "„Nie lękajcie się czasem przyklęknąć! Odrobina mej śliny na ranę, a zabliźni się ślicznie, zaiste!\\n... Mm. Chyba przesadziłem...",
+      "pl": "„Nie lękajcie się czasem przyklęknąć! Odrobina mej śliny na ranę, a zabliźni się ślicznie, zaiste!\n... Mm. Chyba przesadziłem...",
       "kr_sha256": "5580be349d18f4ce0522a06eba5d923d61d2ff6abfa323838910772e7c4a428f",
       "en_sha256": "e3624bcf6cd61261f71ad69ad75252c68b7be8a9ff195c91e9500d381028feb8",
       "origin": "ai"
     },
     "dataList[id=announcer_ally_dead_21_1].dlg": {
-      "pl": "„... Ja zapamiętam ciebie; jak i Dostojny Kierownik Esquire.\\nTwój bój był dzielny. Wypatruję twego powrotu z utęsknieniem.",
+      "pl": "„... Ja zapamiętam ciebie; jak i Dostojny Kierownik Esquire.\nTwój bój był dzielny. Wypatruję twego powrotu z utęsknieniem.",
       "kr_sha256": "47eb04d72e5b94aedc2dba16a934d90dfb51ca1f10947ce6608603f080b4f63f",
       "en_sha256": "672f8eeb9e8a52d238552af089c7c4ca051c2f02f1dc94ed4fae1635bf4b69d2",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_specialdebuff_21_1].dlg": {
-      "pl": "Choć nie obdarzono mnie darem wymowy tak jak Kapłana, ja... użyję wszelkich starań, by wynieść z waszego serca ciężar.\\n... Czemu jeszcze bardziej marszczycie w gniewie swoje czoła?",
+      "pl": "Choć nie obdarzono mnie darem wymowy tak jak Kapłana, ja... użyję wszelkich starań, by wynieść z waszego serca ciężar.\n... Czemu jeszcze bardziej marszczycie w gniewie swoje czoła?",
       "kr_sha256": "9b0aef744f078e0d7299c1bfe5878ee197cf12d1cbc1e38ff507b514989e6176",
       "en_sha256": "79d69aa5519a1686c5e2b8ed6e44c1c58c41794c4c72087256cf40b09622d2be",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_adv_21_1].dlg": {
-      "pl": "Co byś uczyniła w takiej sytuacji, Ojcze?\\n... Haha. Chyba nigdy nie był w takiej sytuacji. Hej! To nie koniec, rodacy moi!",
+      "pl": "Co byś uczyniła w takiej sytuacji, Ojcze?\n... Haha. Chyba nigdy nie był w takiej sytuacji. Hej! To nie koniec, rodacy moi!",
       "kr_sha256": "f3fdab17dc32ef568f463f9a9fe8c42b0681f6fc04bddccd7a787c2ac5e1f230",
       "en_sha256": "68ebb8bec247f4035b4180b82cc5338cf34fdb8b942648939821e714680f231e",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_destroy_21_1].dlg": {
-      "pl": "Ah, odłamaście część! To przypomina mi przygodę moją sprzed lat, gdy—\\nMm.",
+      "pl": "Ah, odłamaście część! To przypomina mi przygodę moją sprzed lat, gdy—\nMm.",
       "kr_sha256": "65a60e510e4188702d1d86eed567449fdd8c2781e2cad282d4c3b5b061a35510",
       "en_sha256": "7c4951d00e7d6e00c15083d0dbf882e874a68a62adff96636743bbfaeac5b17b",
       "origin": "ai"
@@ -97,25 +97,25 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialbuff_21_1].dlg": {
-      "pl": "Karmili ich woreczkami krwi, czy co...? N-nie.\\nNasi wrogowie stoją tam, pełni zapału! Bądźcie czujni, proszę!",
+      "pl": "Karmili ich woreczkami krwi, czy co...? N-nie.\nNasi wrogowie stoją tam, pełni zapału! Bądźcie czujni, proszę!",
       "kr_sha256": "f2a0b8a122173182365395584fe8a19c8d033ebbbfcef36eeece564d78841cc6",
       "en_sha256": "1cefe78e2f697ac91b8800991422e4b81bdfeeccbe3443439644cf6e71e62b88",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialdebuff_21_1].dlg": {
-      "pl": "„Wasze uderzenie było dla nich jak prysznic zimnej wody dla mnie samej!\\nUgh... od samego wspomnienia lekko mi się zwróciło.",
+      "pl": "„Wasze uderzenie było dla nich jak prysznic zimnej wody dla mnie samej!\nUgh... od samego wspomnienia lekko mi się zwróciło.",
       "kr_sha256": "4a404d57c552fbcf5ae64e53519acd1e45228bf404714cd4f141efbc488df2ff",
       "en_sha256": "745b77600c66eb27886e159f2002161efc4fb60e2954343086bbce08cd34786a",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialgimmick_21_1].dlg": {
-      "pl": "„Pamiętacie przyciąganie Golibrody z jego obfitością zaskoczeń?!\\nPrzypatrujcie się bacznie, szeroko otwarte oczy, a niech taka nieuczciwość was nie omami!",
+      "pl": "„Pamiętacie przyciąganie Golibrody z jego obfitością zaskoczeń?!\nPrzypatrujcie się bacznie, szeroko otwarte oczy, a niech taka nieuczciwość was nie omami!",
       "kr_sha256": "2821f80e0c6b7da7695ccab8b3f4c970275d422412cd4758bee7c4a33b7325c5",
       "en_sha256": "ff9705087239c92c8fd03a85ef3c4d4957ac6a3cc65bc93546948af5777e28d6",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialskill_21_1].dlg": {
-      "pl": "Tak jak Dulcinea z rozmachem szykowała finał swojej Parady...\\nLecz ja już wiedziałam, że nadchodzi, więc niewiele mnie to ruszyło. ...A zatem! Nie zadręmy się taką chytrzością! Przygotujcie się należycie, proszę!",
+      "pl": "Tak jak Dulcinea z rozmachem szykowała finał swojej Parady...\nLecz ja już wiedziałam, że nadchodzi, więc niewiele mnie to ruszyło. ...A zatem! Nie zadręmy się taką chytrzością! Przygotujcie się należycie, proszę!",
       "kr_sha256": "a2878fd70f08ec025a63680f5a7967914fb42bae3f3128c88c1f6fa03b1cea49",
       "en_sha256": "1c7a4946d44635e0945904d0ea5ad4507085b1c9eba873bf2a485e92fad8034d",
       "origin": "ai"
@@ -151,13 +151,13 @@
       "origin": "ai"
     },
     "dataList[id=announcer_round_takebigdmg_21_1].dlg": {
-      "pl": "F-fi...\\nAgh... Ojciec zmógłby owego głupca zgładzić w mgnieniu oka...",
+      "pl": "F-fi...\nAgh... Ojciec zmógłby owego głupca zgładzić w mgnieniu oka...",
       "kr_sha256": "397b44959a2b5e3b412b46e23516f5a97a8db47cdf0df965e2a1ab580fa581a0",
       "en_sha256": "547fa4305e5420c94e9f10e4e0ea9ac2a046ef8b580e581527f55781967c97b4",
       "origin": "ai"
     },
     "dataList[id=announcer_round_takebigdmg_21_2].dlg": {
-      "pl": "„Ich natarcie było raczej bezlitosne... Lecz niech wasze serce nie ustaje, a przeżyjemy kolejny dzień!\\nZaiste, jakżeciek wiedzieć wynik bitwy bez ani jednej próby?!",
+      "pl": "„Ich natarcie było raczej bezlitosne... Lecz niech wasze serce nie ustaje, a przeżyjemy kolejny dzień!\nZaiste, jakżeciek wiedzieć wynik bitwy bez ani jednej próby?!",
       "kr_sha256": "e8d52804ad5281a34ed12fb6522312825a1cad2b8f489bb15bf6aee588a081f6",
       "en_sha256": "eb8b03adbf7855290bb320d6f7e4d2f462c5304974dca715058509353b726e2d",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_specialcheer_21_2].dlg": {
-      "pl": "„Nigdy jeszcze nie wybraliśmy się na przygodę bez niebezpieczeństwa! Lecz na końcu każdej opowieści to my zawsze dzierżyliśmy zwycięstwo!\\nZaiste, to opowieść o naszej własnej historii!",
+      "pl": "„Nigdy jeszcze nie wybraliśmy się na przygodę bez niebezpieczeństwa! Lecz na końcu każdej opowieści to my zawsze dzierżyliśmy zwycięstwo!\nZaiste, to opowieść o naszej własnej historii!",
       "kr_sha256": "4a01866e700e08f17af6860d713b4712713864cd178533d92d268275d6ddc0b9",
       "en_sha256": "c3e26bac43def6c718fc9a7c933d88f46269a009f3f60f2bd2dd4eb061d6bcf8",
       "origin": "ai"

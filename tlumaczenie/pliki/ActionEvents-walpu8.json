@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=971090].desc": {
-      "pl": "Syrena Przeciążenia Klifot rozbrzmiewa głośno w korytarzu.\\nPrzez okno przeciążonej jednostki izolacyjnej widzimy małego, słodkiego ptaszka.\\nObok jednostki na ścianie jest przyklejona notatka — \"Insight Work is effective.\"\\nLicznik Klifot spadł już do 10, lecz nie widzimy żadnych Agentów.\\n\\n\"Chyba, ehh, pani Hod albo ktoś ostrzegał nas o czymś takim przy jednej z naszych poprzednich wizyt...?\"\\n\"Mm. Powiedziano nam, że wzrost Wskaźnika Rozpadu może wywołać nadejście Prób.\"\\n\"Co? To nie czas na gadanie, trzeba prędko wejść!\"\\n\"T-ta, pewne, że to dobry pomysł, by to <i>my</i> tam weszli?\"\\n\\nCzy naprawdę byłoby w porządku zostawić to tu i iść dalej?",
+      "pl": "Syrena Przeciążenia Klifot rozbrzmiewa głośno w korytarzu.\nPrzez okno przeciążonej jednostki izolacyjnej widzimy małego, słodkiego ptaszka.\nObok jednostki na ścianie jest przyklejona notatka — \"Insight Work is effective.\"\nLicznik Klifot spadł już do 10, lecz nie widzimy żadnych Agentów.\n\n\"Chyba, ehh, pani Hod albo ktoś ostrzegał nas o czymś takim przy jednej z naszych poprzednich wizyt...?\"\n\"Mm. Powiedziano nam, że wzrost Wskaźnika Rozpadu może wywołać nadejście Prób.\"\n\"Co? To nie czas na gadanie, trzeba prędko wejść!\"\n\"T-ta, pewne, że to dobry pomysł, by to <i>my</i> tam weszli?\"\n\nCzy naprawdę byłoby w porządku zostawić to tu i iść dalej?",
       "kr_sha256": "29ef24e993d71ee2c33164b2c6fd967971904eb741effb08c98b49cd7e9d3108",
       "en_sha256": "f7d3dd80005c0bd4bba7fea06bca9d5a8d42071261987d93b9a9afb16379a077",
       "origin": "ai"
@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=971090].options[#0].message": {
-      "pl": "Nakazujemy Grzesznikowi z Ashen Constellation's Blessing przeprowadzenie \"Insight Work\" nad Anomalią.\\n<size=75%><color=#a16a3b>Wybór odblokowany z podarkiem E.G.O \"Ashen Constellation's Blessing\"</color></size>",
+      "pl": "Nakazujemy Grzesznikowi z Ashen Constellation's Blessing przeprowadzenie \"Insight Work\" nad Anomalią.\n<size=75%><color=#a16a3b>Wybór odblokowany z podarkiem E.G.O \"Ashen Constellation's Blessing\"</color></size>",
       "kr_sha256": "feb086d78c7a8c34146b675b43c335bd0d9456ac91ec35668dfa1b4d41a2e41d",
       "en_sha256": "484fe728dcc9af81038c7faf64d77789fc6b897fc9498c7d383c137bb1d953d2",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=971090].options[#0].result[#0]": {
-      "pl": "Mały ptak gniótł Grzesznika jak gniewna kula piór, lecz Grzesznik zdołał ukończyć Pracę dzięki Łasce.\\nCoś w tym najwyraźniej przypadło małemu ptakowi do gustu, bo podniósł wiszącą na jego żerdzi naszyjnik i założył go Grzesznikowi na szyję.",
+      "pl": "Mały ptak gniótł Grzesznika jak gniewna kula piór, lecz Grzesznik zdołał ukończyć Pracę dzięki Łasce.\nCoś w tym najwyraźniej przypadło małemu ptakowi do gustu, bo podniósł wiszącą na jego żerdzi naszyjnik i założył go Grzesznikowi na szyję.",
       "kr_sha256": "32358fa8cbb39fe52ddb66bbba1e9562dc4033f3ca31084687369a96d71cd373",
       "en_sha256": "931c31106d49eacef11bcffe472c3a5fdab1f8a1cc4bc9482a089a5b254444ac",
       "origin": "ai"
@@ -55,13 +55,13 @@
       "origin": "ai"
     },
     "dataList[id=971090].options[#2].result[#0]": {
-      "pl": "<Czy ktokolwiek z was wie, jak zarządzać tą rzeczą?>\\n\"…….\"\\n<... Zmykajmy.>\\n\\nZ pewnością nic dobrego nie wyjdzie z wciskania się do Pracy nad Anomalią, o której zarządzaniu nie mamy zielonego pojęcia.\\nPrędko zniknęliśmy z korytarza, nim Licznik Klifot spadł do 0.",
+      "pl": "<Czy ktokolwiek z was wie, jak zarządzać tą rzeczą?>\n\"…….\"\n<... Zmykajmy.>\n\nZ pewnością nic dobrego nie wyjdzie z wciskania się do Pracy nad Anomalią, o której zarządzaniu nie mamy zielonego pojęcia.\nPrędko zniknęliśmy z korytarza, nim Licznik Klifot spadł do 0.",
       "kr_sha256": "b75c247f893981480cd282bba4100600f3b41c8b10bb37cf9f67e053e934e12b",
       "en_sha256": "c9ef90e950553353d6212f8a25d551d19530bd3492fb2068de838199a255d500",
       "origin": "ai"
     },
     "dataList[id=971091].desc": {
-      "pl": "Syrena Przeciążenia Klifot rozbrzmiewa głośno w korytarzu.\\nPrzez okno przeciążonej jednostki izolacyjnej nie dostrzegamy nic — przesłania je jakiś szary, ziarnisty statyczny szum.\\nObok jednostki na ścianie jest przyklejona notatka — \"Repression Work is effective.\"\\nLicznik Klifot spadł już do 10, lecz nie widzimy żadnych Agentów.\\n\\n\"Chyba, ehh, pani Hod albo ktoś ostrzegał nas o czymś takim przy jednej z naszych poprzednich wizyt...?\"\\n\"Mm. Powiedziano nam, że wzrost Wskaźnika Rozpadu może wywołać nadejście Prób.\"\\n\"Co? To nie czas na gadanie, trzeba prędko wejść!\"\\n\"T-ta, pewne, że to dobry pomysł, by to <i>my</i> tam weszli?\"\\n\\nCzy naprawdę byłoby w porządku zostawić to tu i iść dalej?",
+      "pl": "Syrena Przeciążenia Klifot rozbrzmiewa głośno w korytarzu.\nPrzez okno przeciążonej jednostki izolacyjnej nie dostrzegamy nic — przesłania je jakiś szary, ziarnisty statyczny szum.\nObok jednostki na ścianie jest przyklejona notatka — \"Repression Work is effective.\"\nLicznik Klifot spadł już do 10, lecz nie widzimy żadnych Agentów.\n\n\"Chyba, ehh, pani Hod albo ktoś ostrzegał nas o czymś takim przy jednej z naszych poprzednich wizyt...?\"\n\"Mm. Powiedziano nam, że wzrost Wskaźnika Rozpadu może wywołać nadejście Prób.\"\n\"Co? To nie czas na gadanie, trzeba prędko wejść!\"\n\"T-ta, pewne, że to dobry pomysł, by to <i>my</i> tam weszli?\"\n\nCzy naprawdę byłoby w porządku zostawić to tu i iść dalej?",
       "kr_sha256": "07a7e34b6a21fa6092e21afe1e78663d88f7b40c22f0433ecce264b2a1b99f20",
       "en_sha256": "f9b84843afddc2ff69a571fdef959f9175ce19854b87a846cb4edc6c93dc0709",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=971091].options[#0].message": {
-      "pl": "Nakazujemy Grzesznikowi z Trauma Shield przeprowadzenie \"Insight Work\" nad Anomalią.\\n<size=75%><color=#a16a3b>Wybór odblokowany z podarkiem E.G.O \"Trauma Shield\"</color></size>",
+      "pl": "Nakazujemy Grzesznikowi z Trauma Shield przeprowadzenie \"Insight Work\" nad Anomalią.\n<size=75%><color=#a16a3b>Wybór odblokowany z podarkiem E.G.O \"Trauma Shield\"</color></size>",
       "kr_sha256": "c3c6c5e4a442553b457dd211ddf2788117ccb8c4f1644b022b904b38951da9c2",
       "en_sha256": "f1c61546059740486cf3706a203f4b7aaa44ad81e15a2c74544f4590d818d31e",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=971091].options[#0].result[#0]": {
-      "pl": "Głosy zwracające się o pomoc i odgłosy eksplozji spadły na Grzesznika, lecz dzięki Trauma Shield zdołał bezpiecznie ukończyć przydzieloną Pracę.\\nGdy Grzesznik się wyłonił, do jego piersi była przyklejona krótkofalówka, wydająca szum podobny do tego, co słychać wewnątrz jednostki izolacyjnej.",
+      "pl": "Głosy zwracające się o pomoc i odgłosy eksplozji spadły na Grzesznika, lecz dzięki Trauma Shield zdołał bezpiecznie ukończyć przydzieloną Pracę.\nGdy Grzesznik się wyłonił, do jego piersi była przyklejona krótkofalówka, wydająca szum podobny do tego, co słychać wewnątrz jednostki izolacyjnej.",
       "kr_sha256": "2434afb4897cc2b3c32ad303965264826ef73f457b2e308684633054f234f9d5",
       "en_sha256": "42fa77860ab4e5cfbd4d750943fa97cc4233bade8ecd722f32e45024139e781b",
       "origin": "ai"
@@ -115,13 +115,13 @@
       "origin": "ai"
     },
     "dataList[id=971091].options[#2].result[#0]": {
-      "pl": "<Czy ktokolwiek z was wie, jak zarządzać tą rzeczą?>\\n\"…….\"\\n<... Zmykajmy.>\\n\\nZ pewnością nic dobrego nie wyjdzie z wciskania się do Pracy nad Anomalią, o której zarządzaniu nie mamy zielonego pojęcia.\\nPrędko zniknęliśmy z korytarza, nim Licznik Klifot spadł do 0.",
+      "pl": "<Czy ktokolwiek z was wie, jak zarządzać tą rzeczą?>\n\"…….\"\n<... Zmykajmy.>\n\nZ pewnością nic dobrego nie wyjdzie z wciskania się do Pracy nad Anomalią, o której zarządzaniu nie mamy zielonego pojęcia.\nPrędko zniknęliśmy z korytarza, nim Licznik Klifot spadł do 0.",
       "kr_sha256": "b75c247f893981480cd282bba4100600f3b41c8b10bb37cf9f67e053e934e12b",
       "en_sha256": "c9ef90e950553353d6212f8a25d551d19530bd3492fb2068de838199a255d500",
       "origin": "ai"
     },
     "dataList[id=971092].desc": {
-      "pl": "W pokoju pracowniczym napotykamy pracowników w E.G.O Gears, stojących w grupce i rozprawiających.\\nKażdy z nich trzyma w dłoni biały kubek z kawą.\\n\\n\"Eh? Nie widziałem was. Z którego działu jesteście?\"",
+      "pl": "W pokoju pracowniczym napotykamy pracowników w E.G.O Gears, stojących w grupce i rozprawiających.\nKażdy z nich trzyma w dłoni biały kubek z kawą.\n\n\"Eh? Nie widziałem was. Z którego działu jesteście?\"",
       "kr_sha256": "7a54acf0f8146f6ed8cdd5ccd4ee05b6b729c72fcf51044a5ab3ae11790ad17d",
       "en_sha256": "a165a28331b4daf13c1f9b898dbfdd57a927d868640f3c1d104b7ee2cb2b3e5d",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=971092].options[#0].message": {
-      "pl": "Mówimy, że przybyliśmy z Górnej Warstwy, i prezentujemy nasze podarki E.G.O.\\n<size=75%><color=#a16a3b>Wybór odblokowany przy posiadaniu 5+ podarków E.G.O wyłącznych dla Theme Pack z pakietów \"The Noon of Violet\" i \"Hatred and Despair\"</color></size>",
+      "pl": "Mówimy, że przybyliśmy z Górnej Warstwy, i prezentujemy nasze podarki E.G.O.\n<size=75%><color=#a16a3b>Wybór odblokowany przy posiadaniu 5+ podarków E.G.O wyłącznych dla Theme Pack z pakietów \"The Noon of Violet\" i \"Hatred and Despair\"</color></size>",
       "kr_sha256": "4872064950d0ce82a0f63bfe4a311aeecfe39e189039f971583f5f34ffc3e79d",
       "en_sha256": "03620c248767656b4e14be7a216a1ccdb3da0cbd071a6bf56b7fa443e43d50fa",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=971092].options[#0].result[#0]": {
-      "pl": "Gdy ich oczy padają na różnorodność podarków E.G.O, które nosimy, przemija spojrzenie pełne litości.\\n\\n\"A jednak wciąż w jednym kawałku.\"\\n\"Jak tam w Górnej Warstwie? Podobno obciążenie pracą jest tam dość ciężkie.\"\\n\\nJeden z pracowników rzucających słowa otuchy na chwilę znika, po czym wraca, podając kubek z kawą.\\n\\n\"No dawaj, łeb do góry. Przeżyjemy i ten dzień, co?\"",
+      "pl": "Gdy ich oczy padają na różnorodność podarków E.G.O, które nosimy, przemija spojrzenie pełne litości.\n\n\"A jednak wciąż w jednym kawałku.\"\n\"Jak tam w Górnej Warstwie? Podobno obciążenie pracą jest tam dość ciężkie.\"\n\nJeden z pracowników rzucających słowa otuchy na chwilę znika, po czym wraca, podając kubek z kawą.\n\n\"No dawaj, łeb do góry. Przeżyjemy i ten dzień, co?\"",
       "kr_sha256": "5ccf1539efd699f94d435ee67dfa6b2ed64fd5ebbb81b8c07c62aa27a7eafb65",
       "en_sha256": "135ac9fc8e5e19c792c009ed25963d07a90bda043d59b5e2a097d5cddaf334f1",
       "origin": "ai"
@@ -163,13 +163,13 @@
       "origin": "ai"
     },
     "dataList[id=971092].options[#1].result[#0]": {
-      "pl": "\"... Och. No tak.\"\\n\\nNa pokój pracowniczy zapada niezręczna, spięta cisza.\\nStaliśmy tak przez kilka żałosnych minut, aż ich kawa w końcu wystygła.",
+      "pl": "\"... Och. No tak.\"\n\nNa pokój pracowniczy zapada niezręczna, spięta cisza.\nStaliśmy tak przez kilka żałosnych minut, aż ich kawa w końcu wystygła.",
       "kr_sha256": "81a1cebe9f417e4cd2e374be7c383335269e73880f82a662b459efe8d5cab431",
       "en_sha256": "c896d0b62f5c43f6b6d93ec482f81ab272407750496f02282813073f4e873f6d",
       "origin": "ai"
     },
     "dataList[id=971093].desc": {
-      "pl": "Drzwi windy otwierają się na ciemny, nieoświetlony korytarz.\\nWyraźny, intensywny zapach świeżo kwitnących kwiatów, które rozrosły się po ścianach i podłogach korytarza, kłuje w nos.\\n\\nNa posłaniu z kwiatów gnuśnie leżą pracownicy, z zamkniętymi oczami, jakby ich ogarniała sennność.",
+      "pl": "Drzwi windy otwierają się na ciemny, nieoświetlony korytarz.\nWyraźny, intensywny zapach świeżo kwitnących kwiatów, które rozrosły się po ścianach i podłogach korytarza, kłuje w nos.\n\nNa posłaniu z kwiatów gnuśnie leżą pracownicy, z zamkniętymi oczami, jakby ich ogarniała sennność.",
       "kr_sha256": "cbdcd361595864c709b74609e7f064200f1cb24919f3cf46e1d1bb94e6ce4dd8",
       "en_sha256": "8db9bd8e2334024b66a9beae279076d03c640e190d64875394e52d77a489dd92",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=971093].options[#0].result[#0]": {
-      "pl": "Dla nich to jeszcze nie za późno.\\nMoże zdołamy ich uratować, przenosząc ich do windy.",
+      "pl": "Dla nich to jeszcze nie za późno.\nMoże zdołamy ich uratować, przenosząc ich do windy.",
       "kr_sha256": "a711728c324eab5cc65ea111d117e37d896cd4e5980762f6f93aca30e1bd6819",
       "en_sha256": "4c91c52afac392fe8bb2eb6bfaef9cef86fc24c34194abc75305b2580558a450",
       "origin": "ai"
@@ -211,13 +211,13 @@
       "origin": "ai"
     },
     "dataList[id=971093].options[#1].result[#0]": {
-      "pl": "Może już jest za późno.\\nLepiej znaleźć inną drogę wokół tego korytarza.",
+      "pl": "Może już jest za późno.\nLepiej znaleźć inną drogę wokół tego korytarza.",
       "kr_sha256": "5a4f0dd9dec166587ab919fda35edde093ebb2901a6adcb609fe2508993c9f79",
       "en_sha256": "bd3338695a4b9543bf88ea16f7e808b03c6efe609726adb8064a4c66b8346cf0",
       "origin": "ai"
     },
     "dataList[id=971094].desc": {
-      "pl": "Do czasu, gdy skończyliśmy przenosić pracowników do windy,\\nze środka korytarza dobiegło przeraźliwe krzyknięcie.\\n\\nTam dostrzegliśmy zapadłych w panikę pracowników, zwiniętych w kule...\\n... i bestię bez oczu, wiszącą nad nimi, o ciele kształtem przypominającym ceramiczną laleczkę.\\n\\nTo właśnie wtedy u stóp bestii zakwitł wielki kwiat.",
+      "pl": "Do czasu, gdy skończyliśmy przenosić pracowników do windy,\nze środka korytarza dobiegło przeraźliwe krzyknięcie.\n\nTam dostrzegliśmy zapadłych w panikę pracowników, zwiniętych w kule...\n... i bestię bez oczu, wiszącą nad nimi, o ciele kształtem przypominającym ceramiczną laleczkę.\n\nTo właśnie wtedy u stóp bestii zakwitł wielki kwiat.",
       "kr_sha256": "fba6257b085c884203b198ec6480d27ca7fa90123f0a0e0a55d163b304d3a92b",
       "en_sha256": "6723ffa9acd306946a4f993ef1cdffb546723ea973a40a36be696fa8e76a7992",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=971095].desc": {
-      "pl": "U stóp bestii bez oczu zakwitł kolejny wielki kwiat.\\nUratowaliśmy wszystkich, których się dało.\\nCo teraz?",
+      "pl": "U stóp bestii bez oczu zakwitł kolejny wielki kwiat.\nUratowaliśmy wszystkich, których się dało.\nCo teraz?",
       "kr_sha256": "27d500b9193c0b02130552962906a4b5dbdfc033db85ec6b1f73261923e5c022",
       "en_sha256": "18b412bce4d4740fa7a130d1c12839a43e24b15791402c6dd6b45311195a10e1",
       "origin": "ai"
@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=971095].options[#0].result[#0]": {
-      "pl": "Chyba lepiej przynajmniej spróbować ją ujarzmić.\\nW chwili, gdy zbliżyliśmy się do bestii razem z Grzesznikami, u jej stóp znów zakwitł kwiat.\\n\\nZ sufitu wyrwały się jaskrawe, soczyste liście, po czym różowe kwiaty zlały się na nas jak deszcz.\\nW chwili, gdy mętne w drodzy płatków przesłoniły nam widok, Grzesznicy jednocześnie chwycili się za głowy, krzycząc w bólu.\\n\\nGdy kwiatowa burza ucichła, bestii już nie było.",
+      "pl": "Chyba lepiej przynajmniej spróbować ją ujarzmić.\nW chwili, gdy zbliżyliśmy się do bestii razem z Grzesznikami, u jej stóp znów zakwitł kwiat.\n\nZ sufitu wyrwały się jaskrawe, soczyste liście, po czym różowe kwiaty zlały się na nas jak deszcz.\nW chwili, gdy mętne w drodzy płatków przesłoniły nam widok, Grzesznicy jednocześnie chwycili się za głowy, krzycząc w bólu.\n\nGdy kwiatowa burza ucichła, bestii już nie było.",
       "kr_sha256": "d7adf2a3a3e9d2a2dc1f2839c8d3f4ee53d8eece080a3d33d9166f71e5b04226",
       "en_sha256": "a8565241a1a2be9f9dce195f975efbedcac5ccae115120cab45eff4c75008b17",
       "origin": "ai"
@@ -307,13 +307,13 @@
       "origin": "ai"
     },
     "dataList[id=971095].options[#1].result[#0]": {
-      "pl": "Coś w tym niepokojącym aromacie przesycającym korytarz wzmaga niepokój.\\nGrabując porzucone przy śniętych pracownikach przedmioty, które mogłyby się przydać, uciekliśmy.",
+      "pl": "Coś w tym niepokojącym aromacie przesycającym korytarz wzmaga niepokój.\nGrabując porzucone przy śniętych pracownikach przedmioty, które mogłyby się przydać, uciekliśmy.",
       "kr_sha256": "0b4caafeb8aa0b8620568ff086264be68b1366d61a7a92077be2bf46f3d0e215",
       "en_sha256": "9778e39e2dd84b82ff469c3a32db71e18dda298c3319dedcb4fb64dd8fd9a11d",
       "origin": "ai"
     },
     "dataList[id=971096].desc": {
-      "pl": "Pracownik w laboratorium zaczął spokojnym głosem.\\n\\n\"Ach, trafiliście idealnie w porę. Zwierzchnicy rozkazali nam zaobserwować reakcje obiektu na rodzaje Pracy inne niż Insight Work.\"\\n\"Nie martwcie się, nie będzie zbyt skomplikowane. Wystarczy wstrzymać oddech, wziąć ten kawałek mięsa i wręczyć go pszczołom wewnątrz jednostki izolacyjnej.\"\\n\"Będę naprawdę wdzięczny za pomoc, jeśli to nie kłopot.\"\\n\\nPozwierając za jego wzrokiem, spojrzeliśmy na monitor nadzoru jednostki izolacyjnej; kamera była wycelowana w ogromną pszczołę z tułowiem, który bardziej przypominał ul.",
+      "pl": "Pracownik w laboratorium zaczął spokojnym głosem.\n\n\"Ach, trafiliście idealnie w porę. Zwierzchnicy rozkazali nam zaobserwować reakcje obiektu na rodzaje Pracy inne niż Insight Work.\"\n\"Nie martwcie się, nie będzie zbyt skomplikowane. Wystarczy wstrzymać oddech, wziąć ten kawałek mięsa i wręczyć go pszczołom wewnątrz jednostki izolacyjnej.\"\n\"Będę naprawdę wdzięczny za pomoc, jeśli to nie kłopot.\"\n\nPozwierając za jego wzrokiem, spojrzeliśmy na monitor nadzoru jednostki izolacyjnej; kamera była wycelowana w ogromną pszczołę z tułowiem, który bardziej przypominał ul.",
       "kr_sha256": "a982c0a91051790d20a57756ca8bcd3b8baa445bf6141602e88f560d7eeae732",
       "en_sha256": "914682fa50c54cdc332504458c766f366de593f83a8453dccb31aff45c2c823f",
       "origin": "ai"
@@ -349,13 +349,13 @@
       "origin": "ai"
     },
     "dataList[id=971096].options[#1].result[#0]": {
-      "pl": "\"Szkoda. Nigdy nie zarządzałem tą Anomalią, ale wygląda na to, że będę musiał wejść tam sam.\"\\n\\nPracownik, wyszedłszy z jednostki izolacyjnej, zwrócił uwagę na ciągłe drapanie się po karku i ramionach.\\nZostawiliśmy go z jego swędzącymi kłopotami i opuściliśmy to miejsce.",
+      "pl": "\"Szkoda. Nigdy nie zarządzałem tą Anomalią, ale wygląda na to, że będę musiał wejść tam sam.\"\n\nPracownik, wyszedłszy z jednostki izolacyjnej, zwrócił uwagę na ciągłe drapanie się po karku i ramionach.\nZostawiliśmy go z jego swędzącymi kłopotami i opuściliśmy to miejsce.",
       "kr_sha256": "7729f714a4538e7bac24c5af2b86989e4567943683fc18807376d3ab1eb22fed",
       "en_sha256": "26368297db82b67c844834ca8eb0b66f64bd5a30938d2490869a3c614e5e4daf",
       "origin": "ai"
     },
     "dataList[id=971097].desc": {
-      "pl": "Od środka jednostki izolacyjnej dobiega płacz kogoś.\\nZajrzeliśmy do środka i zobaczyliśmy podejrzaną postać w ubiorze, który wyraźnie odróżniał się od strojów pracowników.\\nSpostrzegłszy nas, nagle podeszła do nas z jaśniejącą miną.\\n\\n\"M-muszę nastroić mój instrument do idealnej czystości, ale nie ma nikogo, kto by mi pomógł.\"\\n\"Wy... lubicie muzykę? Pomóżcie mi, a dam wam jeden z moich instrumentów.\"\\n\"N-no, co ty? Umowa?\"",
+      "pl": "Od środka jednostki izolacyjnej dobiega płacz kogoś.\nZajrzeliśmy do środka i zobaczyliśmy podejrzaną postać w ubiorze, który wyraźnie odróżniał się od strojów pracowników.\nSpostrzegłszy nas, nagle podeszła do nas z jaśniejącą miną.\n\n\"M-muszę nastroić mój instrument do idealnej czystości, ale nie ma nikogo, kto by mi pomógł.\"\n\"Wy... lubicie muzykę? Pomóżcie mi, a dam wam jeden z moich instrumentów.\"\n\"N-no, co ty? Umowa?\"",
       "kr_sha256": "cf71fa3738e194624995043a2d37941f4048fc7b3d6d79ddd17e1e045b156d47",
       "en_sha256": "a5a0f41c9f808b054bd55b95a69190a4bd0aa50bf0a2965aa6f326e4b87a63b7",
       "origin": "ai"
@@ -403,13 +403,13 @@
       "origin": "ai"
     },
     "dataList[id=971097].options[#2].result[#0]": {
-      "pl": "\"... Nie. Muszę... muszę znowu usłyszeć tę nieskazitelną, cudowną pieśń. Jeśli nie...\"\\n\"M-muszę znowu zagrać tę muzykę własnymi rękami. Jak mam to zrobić, skoro nie mogę sam nastroić instrumentów?\"\\n\\nJego dzikie spojrzenie przesuwa się ku Grzesznikom; w oczach widoczna jasna szaleństwo.\\nZatroskani, prędko oddaliliśmy się od jednostki izolacyjnej.",
+      "pl": "\"... Nie. Muszę... muszę znowu usłyszeć tę nieskazitelną, cudowną pieśń. Jeśli nie...\"\n\"M-muszę znowu zagrać tę muzykę własnymi rękami. Jak mam to zrobić, skoro nie mogę sam nastroić instrumentów?\"\n\nJego dzikie spojrzenie przesuwa się ku Grzesznikom; w oczach widoczna jasna szaleństwo.\nZatroskani, prędko oddaliliśmy się od jednostki izolacyjnej.",
       "kr_sha256": "5b478f5d890a1cbeaf8c6a4eed978b376aa5ee68bb56a3faf37892ecdc6c2b35",
       "en_sha256": "8f010dd6d653e54912834efdf72a23816683621f4713f4357b20699cace27b4e",
       "origin": "ai"
     },
     "dataList[id=971098].desc": {
-      "pl": "Instrument brzmi znacznie lepiej, w końcu poprawnie nastrojony.\\nPrzeglądając wręczony nam instrument, było jasne, że będzie nam znacznie pomocny w przyszłości.\\nZapytaliśmy, czy istnieje sposób, by wydobyć z niego więcej instrumentów.\\n\\n\"N-nie. Nie mogę już słyszeć jego pięknej muzyki.\"\\n\"... Grajcie dalej, dopóki nie będę zadowolony. W-wtedy wręczę wam dodatkowy instrument.\"",
+      "pl": "Instrument brzmi znacznie lepiej, w końcu poprawnie nastrojony.\nPrzeglądając wręczony nam instrument, było jasne, że będzie nam znacznie pomocny w przyszłości.\nZapytaliśmy, czy istnieje sposób, by wydobyć z niego więcej instrumentów.\n\n\"N-nie. Nie mogę już słyszeć jego pięknej muzyki.\"\n\"... Grajcie dalej, dopóki nie będę zadowolony. W-wtedy wręczę wam dodatkowy instrument.\"",
       "kr_sha256": "1acff18f49a8f62ab75f0b8c2cb22c81c7a4414c68cff444f000907e540e12c4",
       "en_sha256": "f0812d0d2e6c00afe71d51d212b87ea39d391f85fb58b2aced55d493efc0dfc8",
       "origin": "ai"
@@ -445,13 +445,13 @@
       "origin": "ai"
     },
     "dataList[id=971098].options[#1].result[#0]": {
-      "pl": "\"Dzięki temu, zdołam grać sporo dobrej muzyki przez jakiś czas. Dziękuję.\"\\n\\nOpuściliśmy komorę izolacyjną, zostawiając za sobą dźwięk muzyki, który cichł wraz z każdym krokiem.",
+      "pl": "\"Dzięki temu, zdołam grać sporo dobrej muzyki przez jakiś czas. Dziękuję.\"\n\nOpuściliśmy komorę izolacyjną, zostawiając za sobą dźwięk muzyki, który cichł wraz z każdym krokiem.",
       "kr_sha256": "0b1214a990f3b6cac6d65b4ab067a20b8e0712be690800e4e42ea4ae195d609c",
       "en_sha256": "e5129c1cbdc258f1c5fbd8d73fd1f3d4d01aed45d0e2fe35b48d88cbca09edad",
       "origin": "ai"
     },
     "dataList[id=971099].desc": {
-      "pl": "Instrument brzmi znacznie lepiej, w końcu poprawnie nastrojony.\\nPrzeglądając wręczony nam instrument, było jasne, że będzie nam znacznie pomocny w przyszłości.\\nZapytaliśmy, czy istnieje sposób, by wydobyć z nich więcej instrumentów.\\n\\n\"N-nie. Nie mogę już słyszeć jego pięknej muzyki.\"\\n\"... Grajcie dalej, dopóki nie będę zadowolony. W-wtedy wręczę wam dodatkowy instrument.\"",
+      "pl": "Instrument brzmi znacznie lepiej, w końcu poprawnie nastrojony.\nPrzeglądając wręczony nam instrument, było jasne, że będzie nam znacznie pomocny w przyszłości.\nZapytaliśmy, czy istnieje sposób, by wydobyć z nich więcej instrumentów.\n\n\"N-nie. Nie mogę już słyszeć jego pięknej muzyki.\"\n\"... Grajcie dalej, dopóki nie będę zadowolony. W-wtedy wręczę wam dodatkowy instrument.\"",
       "kr_sha256": "1acff18f49a8f62ab75f0b8c2cb22c81c7a4414c68cff444f000907e540e12c4",
       "en_sha256": "27ee433d0b0bad31ac1c6a3282cf5ff90113419e34064623a83912937f470f6b",
       "origin": "ai"
@@ -487,7 +487,7 @@
       "origin": "ai"
     },
     "dataList[id=971099].options[#1].result[#0]": {
-      "pl": "\"Dzięki temu, zdołam grać sporo dobrej muzyki przez jakiś czas. Dziękuję.\"\\n\\nOpuściliśmy komorę izolacyjną, zostawiając za sobą dźwięk muzyki, który cichł wraz z każdym krokiem.",
+      "pl": "\"Dzięki temu, zdołam grać sporo dobrej muzyki przez jakiś czas. Dziękuję.\"\n\nOpuściliśmy komorę izolacyjną, zostawiając za sobą dźwięk muzyki, który cichł wraz z każdym krokiem.",
       "kr_sha256": "0b1214a990f3b6cac6d65b4ab067a20b8e0712be690800e4e42ea4ae195d609c",
       "en_sha256": "e5129c1cbdc258f1c5fbd8d73fd1f3d4d01aed45d0e2fe35b48d88cbca09edad",
       "origin": "ai"

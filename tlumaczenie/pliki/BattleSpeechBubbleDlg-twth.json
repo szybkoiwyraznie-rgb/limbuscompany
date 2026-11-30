@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=9SV-EVENT1-BOSS-CS01].dlg": {
-      "pl": "Jesteście godni...\\nprzywileju oglądania mojej cenionej igły-tkaniny!",
+      "pl": "Jesteście godni...\nprzywileju oglądania mojej cenionej igły-tkaniny!",
       "kr_sha256": "e93dbe16124967f8135df25a09e49053cb5407feeab6bea821957dc74600c99d",
       "en_sha256": "17895da03636760a50139466a45fb47604abe6c3439e216e2001150393fd81c4",
       "origin": "ai"

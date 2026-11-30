@@ -7,13 +7,13 @@
       "origin": "ai"
     },
     "dataList[id=97104301].failureDesc[#0]": {
-      "pl": "\"Hm, zbyt duże obciążenie dla ciała, co? Chyba to nie był dla ciebie dobry wybór.\"\\n\\nNaukowiec marszczy brew, wyraźnie niezadowolony z wyników.\\n\\n{0} też krzywi minę — lecz głównie z bólu.\\n\\n\"Cóż, może potrzeba ci czasu, by się do tego przyzwyczaić. Weź to ze sobą i spróbuj się oswoić.\"\\n\\n\"Przymierz go parę razy, a jeśli uznasz, że nie do zniesienia, przynieś mi go z powrotem.\"",
+      "pl": "\"Hm, zbyt duże obciążenie dla ciała, co? Chyba to nie był dla ciebie dobry wybór.\"\n\nNaukowiec marszczy brew, wyraźnie niezadowolony z wyników.\n\n{0} też krzywi minę — lecz głównie z bólu.\n\n\"Cóż, może potrzeba ci czasu, by się do tego przyzwyczaić. Weź to ze sobą i spróbuj się oswoić.\"\n\n\"Przymierz go parę razy, a jeśli uznasz, że nie do zniesienia, przynieś mi go z powrotem.\"",
       "kr_sha256": "f3c8108eca3b7aae987fe1728a390c7c11c5c37226ea6539d78ec9397d6aa006",
       "en_sha256": "d3bfa8c75e00bfdda855435b7f46961c844d646cdd05011e07b452f5e9776be9",
       "origin": "ai"
     },
     "dataList[id=97104301].successDesc[#0]": {
-      "pl": "\"Oho, ciekawa reakcja. Znośna synchronizacja również.\"\\n\\nMoże naukowcowi spodobało się to, co zobaczył?\\n\\nPo skrobaniu swoich obserwacji na rozmaitych kartkach naukowiec wypuścił {0}.\\n\\n{0} zdjął sprzęt i podstawił go naukowcowi do zwrotu, lecz ten odmachał ręką.\\n\\n\"Ten sprzęt chyba pasuje do ciebie idealnie. Zabierz go ze sobą.\"",
+      "pl": "\"Oho, ciekawa reakcja. Znośna synchronizacja również.\"\n\nMoże naukowcowi spodobało się to, co zobaczył?\n\nPo skrobaniu swoich obserwacji na rozmaitych kartkach naukowiec wypuścił {0}.\n\n{0} zdjął sprzęt i podstawił go naukowcowi do zwrotu, lecz ten odmachał ręką.\n\n\"Ten sprzęt chyba pasuje do ciebie idealnie. Zabierz go ze sobą.\"",
       "kr_sha256": "23d0d32f6b7a7e6abe4d21d14b17bdf40007ed44a3c25e84db4c699a70261f20",
       "en_sha256": "5470f2ce7e080a8bd58dd8d7cfd189088c218ff1c4b9f0c91d5143099d30929d",
       "origin": "ai"
@@ -31,13 +31,13 @@
       "origin": "ai"
     },
     "dataList[id=97104401].failureDesc[#0]": {
-      "pl": "Twarz {0} marszczy się w bruzdy wstrętu, ledwie wziął łyk eliksiru od naukowca.\\n\\nWygląda na to, że {0} czuje się bardzo źle — co gorsza, nie potrafi przestać zwracać na smak.\\n\\n\"Wyniki testu klinicznego chyba są porażką... Przykro mi.\"\\n\\n\"Weź przynajmniej to. To jeden z naszych najnowszych leków.\"",
+      "pl": "Twarz {0} marszczy się w bruzdy wstrętu, ledwie wziął łyk eliksiru od naukowca.\n\nWygląda na to, że {0} czuje się bardzo źle — co gorsza, nie potrafi przestać zwracać na smak.\n\n\"Wyniki testu klinicznego chyba są porażką... Przykro mi.\"\n\n\"Weź przynajmniej to. To jeden z naszych najnowszych leków.\"",
       "kr_sha256": "c8a0746eb3a4c20b8336353f93a3b80feaf7d1f1b85b40e956c54b224278e670",
       "en_sha256": "d414aaed019b140448f185f40bd6b4189b4fd060ddb31a5aa58e3b99e7badb80",
       "origin": "ai"
     },
     "dataList[id=97104401].successDesc[#0]": {
-      "pl": "Twarz {0} rozświetla się zaskoczeniem, ledwie wziął łyk eliksiru od naukowca.\\n\\nEliksir zdaje się zdjąć z {0} ogromną część ciężaru — oczy aż lśnią.\\n\\n\"Test kliniczny zakończył się sukcesem. Dzięki za wolontariat.\"\\n\\n\"Proszę, weź to. To jeden z naszych najnowszych leków.\"",
+      "pl": "Twarz {0} rozświetla się zaskoczeniem, ledwie wziął łyk eliksiru od naukowca.\n\nEliksir zdaje się zdjąć z {0} ogromną część ciężaru — oczy aż lśnią.\n\n\"Test kliniczny zakończył się sukcesem. Dzięki za wolontariat.\"\n\n\"Proszę, weź to. To jeden z naszych najnowszych leków.\"",
       "kr_sha256": "580528a7d1240ea3b31bec4c5bc4b855c89bdeb2ad46d255616dbffcdcf922d3",
       "en_sha256": "cd3f77b157560696136e54f995924240de489c6917e0543367c42cd2860c25ba",
       "origin": "ai"
@@ -55,13 +55,13 @@
       "origin": "ai"
     },
     "dataList[id=97104701].failureDesc[#0]": {
-      "pl": "\"Chyba spróbujcie udawać choć trochę zapału, co?\"\\n\\n\"Cóż, przynajmniej doprowadzimy was do pełni sił. Nie krzywiącie się tak.\"\\n\\nKilkoro naukowców podeszło do Grzeszników i zaczęło ich przeglądać.\\n\\nGdy krótki czas minął, Grzesznicy wrócili do pełni formy.",
+      "pl": "\"Chyba spróbujcie udawać choć trochę zapału, co?\"\n\n\"Cóż, przynajmniej doprowadzimy was do pełni sił. Nie krzywiącie się tak.\"\n\nKilkoro naukowców podeszło do Grzeszników i zaczęło ich przeglądać.\n\nGdy krótki czas minął, Grzesznicy wrócili do pełni formy.",
       "kr_sha256": "c75e9a39370c5c725e53eef9e5463503cc1036f38490d375a2c0282475c9c35f",
       "en_sha256": "bbd4766bec8378ae539ddce0327d703a1fca9102301f99940eeac73147eb46fa",
       "origin": "ai"
     },
     "dataList[id=97104701].successDesc[#0]": {
-      "pl": "\"Lubię widzieć należny zapał. Tak... Podoba mi się wasza postawa. Weźcie to ze sobą.\"\\n\\n\"Przyda się w waszych badaniach.\"\\n\\nPo wręczeniu nam sprzętu kilkoro naukowców podeszło do Grzeszników i zaczęło ich przeglądać.\\n\\nGdy krótki czas minął, Grzesznicy wrócili do pełni formy.",
+      "pl": "\"Lubię widzieć należny zapał. Tak... Podoba mi się wasza postawa. Weźcie to ze sobą.\"\n\n\"Przyda się w waszych badaniach.\"\n\nPo wręczeniu nam sprzętu kilkoro naukowców podeszło do Grzeszników i zaczęło ich przeglądać.\n\nGdy krótki czas minął, Grzesznicy wrócili do pełni formy.",
       "kr_sha256": "749681d86bb38ae9c26b38206713cbfe0048960b24cbd72c219e68e20a9f83b5",
       "en_sha256": "f2b72858f1ac3ef69f4258dc062daa2b7b28a9965ad83e56a9266722438fc8dc",
       "origin": "ai"
@@ -79,13 +79,13 @@
       "origin": "ai"
     },
     "dataList[id=97104801].failureDesc[#0]": {
-      "pl": "Spostrzegłszy coś, {0} wskazał miejsce na ścianie.\\n\\nW szczelinie między niezliczonymi naskrobanymi literami, gdy ostrożnie wsuwam tam rękę...\\n\\nNa czubku palców czuję leczone ampułki poplamione krwią.\\n\\nCzy może toczyli się o nią spory?\\n\\nWokół ampułki pełno śladów rozpaczy i śmierci.\\n\\nUżyliśmy ampułki i odeszliśmy, lecz miny Grzeszników nie wyglądają wcale najlepiej.",
+      "pl": "Spostrzegłszy coś, {0} wskazał miejsce na ścianie.\n\nW szczelinie między niezliczonymi naskrobanymi literami, gdy ostrożnie wsuwam tam rękę...\n\nNa czubku palców czuję leczone ampułki poplamione krwią.\n\nCzy może toczyli się o nią spory?\n\nWokół ampułki pełno śladów rozpaczy i śmierci.\n\nUżyliśmy ampułki i odeszliśmy, lecz miny Grzeszników nie wyglądają wcale najlepiej.",
       "kr_sha256": "150750240df8146d54de3d63e71b1e0d330d74b7b54c33c7bfef58f5d8e2f75f",
       "en_sha256": "499c9b39fe0997ecb15ac94eab332a23a92a92a02bd96063e0f1659ce2c1d6bc",
       "origin": "ai"
     },
     "dataList[id=97104801].successDesc[#0]": {
-      "pl": "Spostrzegłszy coś, {0} wskazał miejsce na ścianie.\\n\\nW szczelinie między niezliczonymi naskrobanymi literami, gdy ostrożnie wsuwam tam rękę...\\n\\nNa czubku palców czuję kartę, którą ktoś chyba tam schował.\\n\\nPrzyda się może później.",
+      "pl": "Spostrzegłszy coś, {0} wskazał miejsce na ścianie.\n\nW szczelinie między niezliczonymi naskrobanymi literami, gdy ostrożnie wsuwam tam rękę...\n\nNa czubku palców czuję kartę, którą ktoś chyba tam schował.\n\nPrzyda się może później.",
       "kr_sha256": "08722e27aec825d00b39c05adcb54dedfc4d9769a232da4a67d35605b0bfd0ed",
       "en_sha256": "3c54b9c8afcc4f6fe8e5d38a630640c58cbfcd8a0961fdab1684130ea5d6be49",
       "origin": "ai"

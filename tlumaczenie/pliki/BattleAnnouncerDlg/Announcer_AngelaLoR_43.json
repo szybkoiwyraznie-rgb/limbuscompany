@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_dead_43_1].dlg": {
-      "pl": "„Nie będziecie tego pamiętali, gdy przyjmować będziecie gości, lecz nikt tutaj nie może odpoczywać bez mojej zgody.\\nWkrótce życie zawoła was z powrotem — zamknijcie na razie oczy.",
+      "pl": "„Nie będziecie tego pamiętali, gdy przyjmować będziecie gości, lecz nikt tutaj nie może odpoczywać bez mojej zgody.\nWkrótce życie zawoła was z powrotem — zamknijcie na razie oczy.",
       "kr_sha256": "a760f9b2297f7f991cc1e6cb3c635d0f6eaa9556af30772c08b4e094d825171a",
       "en_sha256": "741177fa8a5ad10470891dbb3e16563f5452a3e81f03046e587386517c4bbff9",
       "origin": "ai"
@@ -49,13 +49,13 @@
       "origin": "ai"
     },
     "dataList[id=announcer_battle_defeat_43_1].dlg": {
-      "pl": "„Goście, którzy przezwyciężyli próbę, zasługują na zdobycie ksiąg.\\nLecz skoro to niezgodne z zamysłem... zatrzymamy się tutaj. Przynajmniej do czasu, aż uczynimy z tamtego gościa księgę i ruszymy naprzód.",
+      "pl": "„Goście, którzy przezwyciężyli próbę, zasługują na zdobycie ksiąg.\nLecz skoro to niezgodne z zamysłem... zatrzymamy się tutaj. Przynajmniej do czasu, aż uczynimy z tamtego gościa księgę i ruszymy naprzód.",
       "kr_sha256": "d8b73cd496a3ac47da12dd0b80250c7ece74e8121e7f3c5fb2f1357e8287b266",
       "en_sha256": "2d5752b8db1ebe9d77b26699716fd87031dfe0ed000665e3bb15052708606d31",
       "origin": "ai"
     },
     "dataList[id=announcer_battle_defeat_43_2].dlg": {
-      "pl": "„Gdybym miała działać jak maszyna, według scenariusza osiągać przewidziany, fatum-owy sukces, nie zrujnowałabym jego planu.\\nPorażka się zdarza. Potknąć się to ludzka rzecz, nieprawdaż?",
+      "pl": "„Gdybym miała działać jak maszyna, według scenariusza osiągać przewidziany, fatum-owy sukces, nie zrujnowałabym jego planu.\nPorażka się zdarza. Potknąć się to ludzka rzecz, nieprawdaż?",
       "kr_sha256": "f618336a765f113c4db45c7ede2b4c936a04d7496fc29094744f73e0c637fd2b",
       "en_sha256": "4364eb7c0d2056a69860094458639005059e7d056efd9cd99775265f507a7596",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialgimmick_43_1].dlg": {
-      "pl": "„Biblioteka zadaje gościom próby, a goście odwzajemniają się bibliotekarzom cierpieniem.\\nNie mam rad do rozdania — patrzę tylko. Wymyślcie sami, jak stąd wybrnąć.",
+      "pl": "„Biblioteka zadaje gościom próby, a goście odwzajemniają się bibliotekarzom cierpieniem.\nNie mam rad do rozdania — patrzę tylko. Wymyślcie sami, jak stąd wybrnąć.",
       "kr_sha256": "b5256bfd9945f41744334fef5f86ad730561faf38b55f60bf2717ba04daa09c0",
       "en_sha256": "2e151e3bdd60a40700014359e14b82759b8e3fc89622b37b87a69ef682b619e8",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_equip_43_1].dlg": {
-      "pl": "„Sądzę, że wszyscy wiedzą już, kim jestem, lecz pozwolę sobie przedstawić się ponownie.\\nNazywam się Angela. Jestem główną bibliotekarką i dyrektorką tej świeżo otwartej biblioteki.",
+      "pl": "„Sądzę, że wszyscy wiedzą już, kim jestem, lecz pozwolę sobie przedstawić się ponownie.\nNazywam się Angela. Jestem główną bibliotekarką i dyrektorką tej świeżo otwartej biblioteki.",
       "kr_sha256": "d2990421fb126a1d75c66281dbd82d2a8771f998b391494a6640e790f87dbc45",
       "en_sha256": "69ade9f185c891a5ac957a02f37dba037318d9851eef6c45478f1b21ab831008",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_multikillenemy_43_1].dlg": {
-      "pl": "„Robi się nudno. Ludzie zabijający innych ludzi... widziałam tego aż nadto, by to imponowało.\\nAh, tym razem to nie-ludzie zabijają ludzi? I tak to samo stare widowisko. Widziałam takich spektakli aż nadto, by przejawiać zainteresowanie.",
+      "pl": "„Robi się nudno. Ludzie zabijający innych ludzi... widziałam tego aż nadto, by to imponowało.\nAh, tym razem to nie-ludzie zabijają ludzi? I tak to samo stare widowisko. Widziałam takich spektakli aż nadto, by przejawiać zainteresowanie.",
       "kr_sha256": "c0b0e054d6df6cc515463bc59bfada0a62b0cce52e7a9bd7f6c51eaa537b8809",
       "en_sha256": "582b50d7cb6b89b20775a76420000c83f1f2695a85ba46d4c5bff3d8ad973eb6",
       "origin": "ai"

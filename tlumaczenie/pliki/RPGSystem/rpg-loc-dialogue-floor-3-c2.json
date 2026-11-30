@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[key=D3563].texts[#0].text": {
-      "pl": "Mannequiny należące do Le Noir. Czy to Mannequin Grand Magasin, czy mannequin świata zewnętrznego?\\nJuż to nie ma znaczenia.",
+      "pl": "Mannequiny należące do Le Noir. Czy to Mannequin Grand Magasin, czy mannequin świata zewnętrznego?\nJuż to nie ma znaczenia.",
       "kr_sha256": "f31ec041e9f7390d237230ad40ab051200755609154ede9848f38e156b2b6396",
       "en_sha256": "4c883b6164ba56e40348d2098a05065e7fa8f88ebf2d7972aa5a5013030f9b56",
       "origin": "ai"

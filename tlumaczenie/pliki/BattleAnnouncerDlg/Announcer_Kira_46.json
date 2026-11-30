@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_adv_46_1].dlg": {
-      "pl": "Nierówna bójka bywa całkiem wesoła, gdy się w niej siedzi... a z pozycji widza to jakoś mocno przeciętne.\\nRzućcie jakieś kanciaste kwestie albo nakarmcie aurę — wyobraźcie sobie, że jesteście ekipą głównego bohatera, rozumiecie?",
+      "pl": "Nierówna bójka bywa całkiem wesoła, gdy się w niej siedzi... a z pozycji widza to jakoś mocno przeciętne.\nRzućcie jakieś kanciaste kwestie albo nakarmcie aurę — wyobraźcie sobie, że jesteście ekipą głównego bohatera, rozumiecie?",
       "kr_sha256": "1d0b32349fbe7b84a29bdde2d0f46b08f2577f39b1eb97220fd7bb4dd3977f1e",
       "en_sha256": "789730a5576f86a0cbce9a0454aca7d40a57adc359f581703eac45c54bdebb6b",
       "origin": "ai"
@@ -109,13 +109,13 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_destroy_46_2].dlg": {
-      "pl": "Była taka gra, w którą grałam z tatą, i było w niej coś takiego jak rozbijanie części wrogów... co zwykle była moja robota.\\nTata bardziej lubił spamować bajerskie umiejętności niż drążć mechanikę gry.",
+      "pl": "Była taka gra, w którą grałam z tatą, i było w niej coś takiego jak rozbijanie części wrogów... co zwykle była moja robota.\nTata bardziej lubił spamować bajerskie umiejętności niż drążć mechanikę gry.",
       "kr_sha256": "229ef4b20bc9b0ca873ddbbaf6dc8f7f987d3154943c9816c27a43d36710fec4",
       "en_sha256": "256eec16bd266371d0dd1a0a993f6f7c26d94e09037d952bb18f2e717af7bce9",
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialbuff_46_1].dlg": {
-      "pl": "Wszystkie ich buffy to „na siebie”, co? To jakiś samolubny gameplay, stary... Hej, wy też nie macie czegoś takiego?\\nO, nie macie? No, trudno, chyba.",
+      "pl": "Wszystkie ich buffy to „na siebie”, co? To jakiś samolubny gameplay, stary... Hej, wy też nie macie czegoś takiego?\nO, nie macie? No, trudno, chyba.",
       "kr_sha256": "02193aa18a0d7ee77fffa441161e86f5aa312e3270a37659c1c9c9d7b99aa6bb",
       "en_sha256": "33fada0140c703b79a293e2dd285539149844a7c036fc490f387d0030aba78b2",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_equip_46_1].dlg": {
-      "pl": "... Czyli jak to zrobię, oddacie moje komiksy? Lepiej dotrzymajcie słowa, jeśli chcecie zachować te okulary!\\nDobrze, zawieźcie mnie tam. Chyba oglądanie testów bojowych będzie ciekawsze niż siedzenie w celi bez niczego.",
+      "pl": "... Czyli jak to zrobię, oddacie moje komiksy? Lepiej dotrzymajcie słowa, jeśli chcecie zachować te okulary!\nDobrze, zawieźcie mnie tam. Chyba oglądanie testów bojowych będzie ciekawsze niż siedzenie w celi bez niczego.",
       "kr_sha256": "7965e87a07d152af9b9dd2f9570314f7e5615fe278e6fb5a2fdcfdd07a28dfc1",
       "en_sha256": "5b9c70e3cf596fb85341e924951665f287719128d6fe78391b6311773eb8787c",
       "origin": "ai"

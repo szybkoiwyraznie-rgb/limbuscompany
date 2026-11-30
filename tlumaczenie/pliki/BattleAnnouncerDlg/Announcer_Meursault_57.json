@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_cheer_57_1].dlg": {
-      "pl": "Ja po prostu dam z siebie najlepsze w powierzonym mi obowiązku, jak zawsze.\\nKierowniku... czy dajecie w tej chwili z siebie wszystko?",
+      "pl": "Ja po prostu dam z siebie najlepsze w powierzonym mi obowiązku, jak zawsze.\nKierowniku... czy dajecie w tej chwili z siebie wszystko?",
       "kr_sha256": "7a5e2272dbe138d747542054fe499a5001db1e8919e1e0ead8132888b874b02a",
       "en_sha256": "6343ff4914f827018ea75d6adf3b636c7d59fc7ae2f0e24c703a6b4e38a0d335",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_enemy_specialskill_57_1].dlg": {
-      "pl": "2 drgania z podłogi po lewej. 31 spojrzeń omiata nasze podatne punkty.\\nKierowniku, skoncentrowany szturm nadciąga.",
+      "pl": "2 drgania z podłogi po lewej. 31 spojrzeń omiata nasze podatne punkty.\nKierowniku, skoncentrowany szturm nadciąga.",
       "kr_sha256": "e958951db159c247e593c1524fbab9c36fbe4e1bb710fc8f36e7a352fca72ab6",
       "en_sha256": "7c8503cdd0d5513236720158b512a29b8de8584ae9f23e739b6566734f076b80",
       "origin": "ai"

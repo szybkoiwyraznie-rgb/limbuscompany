@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=971001].desc": {
-      "pl": "Dostrzegamy tych, którzy zagradzają drogę.\\nSiedzą przy stole, wrzeszcząc na siebie.\\n\"Spójrz na ten soczysty kawałek! Gęsty sok ściekający po włóknach wybornego mięsa... To jest to, czym jest kurczak!\"\\n\"Nie. Ten kawałek ma czysty smak, bez ani grama tłuszczu brudzącego język. To jest ten prawdziwy.\"\\nObie osoby odwracają się naraz ku tobie.\\n\"Ty tam! Powiedz nam, który jest lepszy!\"",
+      "pl": "Dostrzegamy tych, którzy zagradzają drogę.\nSiedzą przy stole, wrzeszcząc na siebie.\n\"Spójrz na ten soczysty kawałek! Gęsty sok ściekający po włóknach wybornego mięsa... To jest to, czym jest kurczak!\"\n\"Nie. Ten kawałek ma czysty smak, bez ani grama tłuszczu brudzącego język. To jest ten prawdziwy.\"\nObie osoby odwracają się naraz ku tobie.\n\"Ty tam! Powiedz nam, który jest lepszy!\"",
       "kr_sha256": "6e4362b68fdd3b78d3d78778dd90569c7bfb2f337b1278ae918ff4bcf9f55847",
       "en_sha256": "ec1f85c9277825ff7490b1a411b40af3f612437e843371ee65fc24ee4795ef69",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=971001].options[#0].result[#0]": {
-      "pl": "\"To jest... prawda.\"\\n\"Niezaprzeczalny argument.\"\\nOpuscili wskazujące dłonie i uspokoili się.\\n\"Głupio było o to walczyć, co.\"\\n\"Prawda... Jedną prawdą jest to, że kurczak zawsze ma rację.\"\\nPo gorącym uścisku dłoni oboje wręczyli wam kubeł kurczaka.\\n\"Mądry smakosz taki jak ty zasługuje na oba kawałki. Prosimy, weź to, nalegamy.\"",
+      "pl": "\"To jest... prawda.\"\n\"Niezaprzeczalny argument.\"\nOpuscili wskazujące dłonie i uspokoili się.\n\"Głupio było o to walczyć, co.\"\n\"Prawda... Jedną prawdą jest to, że kurczak zawsze ma rację.\"\nPo gorącym uścisku dłoni oboje wręczyli wam kubeł kurczaka.\n\"Mądry smakosz taki jak ty zasługuje na oba kawałki. Prosimy, weź to, nalegamy.\"",
       "kr_sha256": "ed598dc264f53418ffe2800cec11e54b867eb2221bd1c8f95ed07c6d2fa003ec",
       "en_sha256": "28a00fa0d6db184fa0c163c45d6b324c9d963ccae688db38cf3ad98bbbb0e1c6",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=971001].options[#1].result[#0]": {
-      "pl": "\"No proszę! Udko jest lepsze!\"\\n\"Nie znasz się na dobrym smaku.\"\\nTrzymający pierś kurczaka westchnął z niedowierzaniem.\\n\"Ey! Oto nagroda. Zasługujesz na własne udko.\"\\nZadowolony, ten z udkiem wręczył ci inne z kubełka.\\n\"Liczę na ciebie, że utrzymasz tę nogę w górze!\"\\nNie wiedząc, co to za zlecenie, opuściłeś stół z udkiem.",
+      "pl": "\"No proszę! Udko jest lepsze!\"\n\"Nie znasz się na dobrym smaku.\"\nTrzymający pierś kurczaka westchnął z niedowierzaniem.\n\"Ey! Oto nagroda. Zasługujesz na własne udko.\"\nZadowolony, ten z udkiem wręczył ci inne z kubełka.\n\"Liczę na ciebie, że utrzymasz tę nogę w górze!\"\nNie wiedząc, co to za zlecenie, opuściłeś stół z udkiem.",
       "kr_sha256": "d707d0ba39b5ae1ae954f64f6c9fd7cd865cf3c416a959f9e193c0f95fad6e37",
       "en_sha256": "c6a8194769ee2f305a04082b0d8d75934037567c3109270d3a1be51a8c283256",
       "origin": "ai"
@@ -61,13 +61,13 @@
       "origin": "ai"
     },
     "dataList[id=971001].options[#2].result[#0]": {
-      "pl": "\"Nie ma mowy! Zrezygnujesz z tej uczty soczystości...?\"\\n\"To nie sok, to tłuszcz. Pierś jest zdrowa, lekka, przychodzi w obfitych porcjach i łatwo się ją je — to oczywisty, rozsądny wybór.\"\\nTrzymający kawałek piersi kurczaka przyjemnie skwitował.\\n\"Proszę, nagroda dla ciebie. Weź tę pierś.\"\\nZ kubełka wyjęto niemały kawałek.\\n\"Powodzenia z przyrostami. Trzymam kciuki za zdrowie.\"\\nNie wiedząc, co masz przyrastać, opuściłeś stół z piersią kurczaka.",
+      "pl": "\"Nie ma mowy! Zrezygnujesz z tej uczty soczystości...?\"\n\"To nie sok, to tłuszcz. Pierś jest zdrowa, lekka, przychodzi w obfitych porcjach i łatwo się ją je — to oczywisty, rozsądny wybór.\"\nTrzymający kawałek piersi kurczaka przyjemnie skwitował.\n\"Proszę, nagroda dla ciebie. Weź tę pierś.\"\nZ kubełka wyjęto niemały kawałek.\n\"Powodzenia z przyrostami. Trzymam kciuki za zdrowie.\"\nNie wiedząc, co masz przyrastać, opuściłeś stół z piersią kurczaka.",
       "kr_sha256": "c28efb9b8609183c0cc5699ff9fab402432981d397b7a52eaa25bb0403211174",
       "en_sha256": "e607ca8dbc23104a412c4a1abe86c5573a4a64b88695cac3bec69c59b7412881",
       "origin": "ai"
     },
     "dataList[id=971003].desc": {
-      "pl": "Jaśniejący reflektor oświetla część gwarliwego rejonu.\\nWygląda na to, że kurczaki uczestniczą w... balu.\\n\"To tango.\"\\nWpatrując się w ich ruchy — czy to taniec, czy zapas — dostrzegasz, jak z jednego z nich wycieka sos.\\nSam chyba się o tym nie dowiaduje...",
+      "pl": "Jaśniejący reflektor oświetla część gwarliwego rejonu.\nWygląda na to, że kurczaki uczestniczą w... balu.\n\"To tango.\"\nWpatrując się w ich ruchy — czy to taniec, czy zapas — dostrzegasz, jak z jednego z nich wycieka sos.\nSam chyba się o tym nie dowiaduje...",
       "kr_sha256": "1c2a006e330e909b17eebbcd3947fca414c7ff47514ed584dba61b7ce9a876e6",
       "en_sha256": "473f26b2fe49dc335d06f1ef44429e6cc4f63bd0547ebbfc28ee3c56dc637c3d",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=971003].options[#0].result[#0]": {
-      "pl": "\"Baczcie!!!!! Z twego ciała wycieka sos!!!!!!\"\\n\"Nie krzycz tak głośno, głupku...\"\\nPowiadomiony o wycieku kurczak prędko przemaszerował skrzydłami po swoim grzbiecie — raczej po tym, co uchodzi za jego grzbiet.\\nNiestety, węzeł na jego szwach poluzował się.\\n\"Kieegh, kiiierg…\"\\nCzy chodzi o to, że sam nie zdoła? Zbliżając się ze smugą kapającego sosu, trzymał w dłoniach — raczej skrzydłach — nić i igłę.\\nChce, byśmy zaszyły jego grzbiet?",
+      "pl": "\"Baczcie!!!!! Z twego ciała wycieka sos!!!!!!\"\n\"Nie krzycz tak głośno, głupku...\"\nPowiadomiony o wycieku kurczak prędko przemaszerował skrzydłami po swoim grzbiecie — raczej po tym, co uchodzi za jego grzbiet.\nNiestety, węzeł na jego szwach poluzował się.\n\"Kieegh, kiiierg…\"\nCzy chodzi o to, że sam nie zdoła? Zbliżając się ze smugą kapającego sosu, trzymał w dłoniach — raczej skrzydłach — nić i igłę.\nChce, byśmy zaszyły jego grzbiet?",
       "kr_sha256": "e96d9507972c6f375278e128a413abb0b070f1c833e12cf2386b097e883f21d8",
       "en_sha256": "65ab42964056028f10db7e0efaefe6ef24f3006b9bc40cea9f4524bdd5cd205f",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=971003].options[#1].result[#0]": {
-      "pl": "\"Nie powiedzieć mu?\"\\n\"Yeah, lecz~ Wygląda całkiem szczęśliwie teraz, nie? Co tam szkodzi posiedzieć i popatrzeć jeszcze chwilę, co?\"\\n\"Co będzie, gdy straci cały sos?\"\\n\"Może stanie po prostu słabo doprawionym kurczakiem.\"\\nZ czasem wyciek ustał.\\n\"Kiehg!\"\\nChyba zauważył, że stał się lżejszy? Nagle zaprezentował skomplikowany ruch techniczny.\\n\"Zdumiewające.\"\\nKurczaki wokół przerwały swoje tańce i zapatrzyły się na jego występ. Wkrótce podszedł do wykonawcy, wydając głosy przypominające wiwaty.\\nWyszły z reflektora, podrzucając tego wybitnego w górę i w dół w celebracji.\\nTo, co zostało... to tylko rozlany sos.",
+      "pl": "\"Nie powiedzieć mu?\"\n\"Yeah, lecz~ Wygląda całkiem szczęśliwie teraz, nie? Co tam szkodzi posiedzieć i popatrzeć jeszcze chwilę, co?\"\n\"Co będzie, gdy straci cały sos?\"\n\"Może stanie po prostu słabo doprawionym kurczakiem.\"\nZ czasem wyciek ustał.\n\"Kiehg!\"\nChyba zauważył, że stał się lżejszy? Nagle zaprezentował skomplikowany ruch techniczny.\n\"Zdumiewające.\"\nKurczaki wokół przerwały swoje tańce i zapatrzyły się na jego występ. Wkrótce podszedł do wykonawcy, wydając głosy przypominające wiwaty.\nWyszły z reflektora, podrzucając tego wybitnego w górę i w dół w celebracji.\nTo, co zostało... to tylko rozlany sos.",
       "kr_sha256": "0cb8743203966244fce8bc5b95f3056570656056bbf571b772a059d6bfd9bea4",
       "en_sha256": "af4d00c27f54142f67c7b48b65e615371b7cda9bf80336bae523fff789688136",
       "origin": "ai"
@@ -127,13 +127,13 @@
       "origin": "ai"
     },
     "dataList[id=971003].options[#2].result[#0]": {
-      "pl": "\"Mm-mmm~ Ale czuję coś pysznego! Ciekawe, skąd ten zapach się ta~czy?!\"\\n\"... Widocznie głupotą byłoby oczekiwać bardziej wiarygodnej gry aktorskiej.\"\\nGłos Grzesznika sprawił, że kurczaki natychmiast przerwały swój żarliwy taniec.\\nObmacykując sobie nawzajem grzbiety, wkrótce znalazły epicentrum wycieku.\\n\"Kieh, kierg.\"\\n\"Giiegh.\"\\nBez paniki przyniosły nić i igłę, by zaszyć jego grzbiet — raczej to, co uchodzi za grzbiet.\\nIch biegłość była nieskalana.\\nGdy szycie się skończyło, zniknęły w mroku.\\nTo, co zostało, to tylko nić i igła, których użyły.",
+      "pl": "\"Mm-mmm~ Ale czuję coś pysznego! Ciekawe, skąd ten zapach się ta~czy?!\"\n\"... Widocznie głupotą byłoby oczekiwać bardziej wiarygodnej gry aktorskiej.\"\nGłos Grzesznika sprawił, że kurczaki natychmiast przerwały swój żarliwy taniec.\nObmacykując sobie nawzajem grzbiety, wkrótce znalazły epicentrum wycieku.\n\"Kieh, kierg.\"\n\"Giiegh.\"\nBez paniki przyniosły nić i igłę, by zaszyć jego grzbiet — raczej to, co uchodzi za grzbiet.\nIch biegłość była nieskalana.\nGdy szycie się skończyło, zniknęły w mroku.\nTo, co zostało, to tylko nić i igła, których użyły.",
       "kr_sha256": "e8d00af0b4fc7c59bd2e74f87b0b9b4da12cdb0a18c9c77069afec72916a5821",
       "en_sha256": "ece6f9d834099fbe0ad25fc52e5ba59b5aae42916cb18bf4f56635caa8770031",
       "origin": "ai"
     },
     "dataList[id=97101202].desc": {
-      "pl": "„Dziękujemy, wielkie dzięki...”\\n\\nMieszkańcy, oswobodzeni od groźby Kurokumo Clan, po kolei kłaniają się i dziękują nam.\\n\\n„Lecz... Nie wyglądacie na miejscowych.”\\n\\n„Jeśli nie przeszkadza to naszemu pytaniu... kimże jesteście?”",
+      "pl": "„Dziękujemy, wielkie dzięki...”\n\nMieszkańcy, oswobodzeni od groźby Kurokumo Clan, po kolei kłaniają się i dziękują nam.\n\n„Lecz... Nie wyglądacie na miejscowych.”\n\n„Jeśli nie przeszkadza to naszemu pytaniu... kimże jesteście?”",
       "kr_sha256": "0b0500640df7847a588006d8dbb0077fab425480d0385d877e39e981e82f2963",
       "en_sha256": "67a86e750fdcb6baa4165605329b4dc34454d98825f688e5907f1e4eba097923",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=97101202].options[#0].result[#0]": {
-      "pl": "„Eee...?”\\n\\nMieszkańcy wyglądają na zdezorientowanych.\\n\\n„Po prostu... „przechodzi pan obok” z taką gromadą ludzi za sobą?”\\n\\nMoże powinienem był się bardziej zastanowić, zanim odpowiem...\\n\\n„Po co pan nam pomaga, skoro nie ma nic do czynienia z Kurokumo Clan...?”\\n\\nSpojrzeli na siebie, wyraźnie zdezorientowani.\\n\\n„N-niemniej dziękujemy.”\\n\\n„U-udanych dalszych przechadzek!”\\n\\nPo tych słowach pośpiesznie oddalili się z miejsca.",
+      "pl": "„Eee...?”\n\nMieszkańcy wyglądają na zdezorientowanych.\n\n„Po prostu... „przechodzi pan obok” z taką gromadą ludzi za sobą?”\n\nMoże powinienem był się bardziej zastanowić, zanim odpowiem...\n\n„Po co pan nam pomaga, skoro nie ma nic do czynienia z Kurokumo Clan...?”\n\nSpojrzeli na siebie, wyraźnie zdezorientowani.\n\n„N-niemniej dziękujemy.”\n\n„U-udanych dalszych przechadzek!”\n\nPo tych słowach pośpiesznie oddalili się z miejsca.",
       "kr_sha256": "786030d54e313193b5588c464071341cb626304e487baa88bdce5399364c64c8",
       "en_sha256": "c712671eda9ece04a98dee7a9244616332ab5f33239c1f4717456127093c69ba",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=971012].desc": {
-      "pl": "„To teren Kurokumo Clan od tej pory.”\\n\\n„Trudno wam zrozumieć, że za korzystanie z naszej drogi trzeba płacić myto? Co?”\\n\\nLudzie w szatach Kurokumo Clan zasłaniają drogę nieuzbrojonym mieszkańcom, strasząc ich.\\n\\n„... Widocznie ta wymówka wystarczyła im, by dotlić i nasz teren.”\\n\\nAeng-du nie ukrywa swojej oburzenia. Zgrzyta zębami.\\n\\nCo z nimi zrobimy?",
+      "pl": "„To teren Kurokumo Clan od tej pory.”\n\n„Trudno wam zrozumieć, że za korzystanie z naszej drogi trzeba płacić myto? Co?”\n\nLudzie w szatach Kurokumo Clan zasłaniają drogę nieuzbrojonym mieszkańcom, strasząc ich.\n\n„... Widocznie ta wymówka wystarczyła im, by dotlić i nasz teren.”\n\nAeng-du nie ukrywa swojej oburzenia. Zgrzyta zębami.\n\nCo z nimi zrobimy?",
       "kr_sha256": "ffafe2bce120c8e7bd6ae076dbb21ab6b1129c3a73bd1f2fe410c2a0cdece153",
       "en_sha256": "365bf6406d38263105eab529507ec5a923bbdff06def78533ecde8e2cecf454e",
       "origin": "ai"
@@ -199,13 +199,13 @@
       "origin": "ai"
     },
     "dataList[id=971012].options[#1].result[#0]": {
-      "pl": "„Kolejny dzień, kolejny napad w Mieście.”\\n\\nJeden z Grzeszników wzdycha z westchnieniem.\\n\\n„……”\\n\\nAeng-du stoi z błagalnym spojrzeniem, byśmy coś zrobili, ale w końcu nie wychodzi naprzód.\\n\\nJeśli mamy przetrwać nadchodzące zmagania i zmierzyć się z Bamboo-hatted Kim, który czeka na końcu tej ścieżki...\\n\\n... lepiej unikać walk ponad potrzebę.\\n\\nZ niezłym posmakiem w ustach omijamy zajście.",
+      "pl": "„Kolejny dzień, kolejny napad w Mieście.”\n\nJeden z Grzeszników wzdycha z westchnieniem.\n\n„……”\n\nAeng-du stoi z błagalnym spojrzeniem, byśmy coś zrobili, ale w końcu nie wychodzi naprzód.\n\nJeśli mamy przetrwać nadchodzące zmagania i zmierzyć się z Bamboo-hatted Kim, który czeka na końcu tej ścieżki...\n\n... lepiej unikać walk ponad potrzebę.\n\nZ niezłym posmakiem w ustach omijamy zajście.",
       "kr_sha256": "4114c9741d04ccf69244ac8c2ed77e6805c52b0a22231bc72a033bba57ecf491",
       "en_sha256": "23a601fefd0c800228d6e7bbd1b91eda4b17837189d79f05dab9e7cb269f6115",
       "origin": "ai"
     },
     "dataList[id=971013].desc": {
-      "pl": "„To chyba karczma...”\\n\\nBar czy oberża tętni życiem, goście wesoło szturchają się słowami. Wszyscy zdają się w świetnym humorze.\\n\\nTrójka wśród gapiów przekomarza się wyjątkowo ostrygiście, wskazując sobie palcami.\\n\\n„Nie, NIE! Nie rozumiem, czego tu w ogóle się spierać! Klinga to oręż stworzony do cięcia, i «słusznie» posługiwać się nią, ciąć nią.”\\n\\n„Nie znasz się! Dźgnąć jeden punkt z całej siły, a przeciwnik padnie na pewno!”\\n\\n„... Oboje się mylicie. Z niedbałych cięć i pchnięć przeciwnik co najwyżej się wkurzy. I tak podniesie się na nogi!”\\n\\n„Złać mu czaszkę tępym końcem — jelec albo pochwa — i powalić na dobre! Odbierać mu przytomność, by się nie podniósł!”\\n\\nTrójka zdawała się toczyć poważny wywód, więc stanęliśmy posłuchać sporu...\\n\\nNagle odwrócili się w naszą stronę i zawołali nas.\\n\\n„Wy tam! Z daleka widać, że umiecie obchodzić się z orężem!”\\n\\n„Odpowiedzcie. Co jest najskuteczniejszym cięciem mieczem!”\\n\\n„Naturalnie cięcie najsprawniej posługuje się klingą?”\\n\\nCo na to odpowiedzieć?",
+      "pl": "„To chyba karczma...”\n\nBar czy oberża tętni życiem, goście wesoło szturchają się słowami. Wszyscy zdają się w świetnym humorze.\n\nTrójka wśród gapiów przekomarza się wyjątkowo ostrygiście, wskazując sobie palcami.\n\n„Nie, NIE! Nie rozumiem, czego tu w ogóle się spierać! Klinga to oręż stworzony do cięcia, i «słusznie» posługiwać się nią, ciąć nią.”\n\n„Nie znasz się! Dźgnąć jeden punkt z całej siły, a przeciwnik padnie na pewno!”\n\n„... Oboje się mylicie. Z niedbałych cięć i pchnięć przeciwnik co najwyżej się wkurzy. I tak podniesie się na nogi!”\n\n„Złać mu czaszkę tępym końcem — jelec albo pochwa — i powalić na dobre! Odbierać mu przytomność, by się nie podniósł!”\n\nTrójka zdawała się toczyć poważny wywód, więc stanęliśmy posłuchać sporu...\n\nNagle odwrócili się w naszą stronę i zawołali nas.\n\n„Wy tam! Z daleka widać, że umiecie obchodzić się z orężem!”\n\n„Odpowiedzcie. Co jest najskuteczniejszym cięciem mieczem!”\n\n„Naturalnie cięcie najsprawniej posługuje się klingą?”\n\nCo na to odpowiedzieć?",
       "kr_sha256": "8af5d1db61809b406c7c78c04020da08076a2806f2d6608961b5438f75e16648",
       "en_sha256": "024481ec58ac1b3084e62c0cb55bc9e3b56278011cb70c44b6361b11b4801fd9",
       "origin": "ai"
@@ -235,13 +235,13 @@
       "origin": "ai"
     },
     "dataList[id=971013].options[#1].result[#0]": {
-      "pl": "„Hm.”\\n\\nTrójka nagle robi się dobitnie skrępowana.\\n\\n„To właściwa odpowiedź, nieprawdaż?”\\n\\n„To z pewnością podręcznikowa odpowiedź.”\\n\\n„Nie tak, byśmy nie znali właściwej odpowiedzi...”\\n\\nOdsączają po kolei połyk z powściągliwością w kubkach.\\n\\n„A co, myślisz, że siadamy tu i gadamy o orężu jak generałowie szykujący się do wojny?”\\n\\n„To po prostu wesoły temat do kłótni przy trunkach. Cóż za sposób na zabicie nastroju tak nudną odpowiedzią...”\\n\\n„Bah, dość. Droga wolna, skoro tak!”\\n\\nOdwrócili się do nas plecami i wrócili do picia, najwyraźniej tracąc zainteresowanie...",
+      "pl": "„Hm.”\n\nTrójka nagle robi się dobitnie skrępowana.\n\n„To właściwa odpowiedź, nieprawdaż?”\n\n„To z pewnością podręcznikowa odpowiedź.”\n\n„Nie tak, byśmy nie znali właściwej odpowiedzi...”\n\nOdsączają po kolei połyk z powściągliwością w kubkach.\n\n„A co, myślisz, że siadamy tu i gadamy o orężu jak generałowie szykujący się do wojny?”\n\n„To po prostu wesoły temat do kłótni przy trunkach. Cóż za sposób na zabicie nastroju tak nudną odpowiedzią...”\n\n„Bah, dość. Droga wolna, skoro tak!”\n\nOdwrócili się do nas plecami i wrócili do picia, najwyraźniej tracąc zainteresowanie...",
       "kr_sha256": "babfd6567eed0a94e45850a5ee17e23914f500862c8e6641c04243ccc6a16234",
       "en_sha256": "f833dc949e50b61d7148d86bb0368c780ec4c9cf4e26a02cadc9bcc019465aa9",
       "origin": "ai"
     },
     "dataList[id=971014].desc": {
-      "pl": "„Coś tu dziwnego... ta mgła...”\\n\\nNie wiadomo od kiedy, ale gęsta warstwa mgły opadła wokół nas.\\n\\n„Słyszałem opowieść o takiej nocnej przechadzce. W niej nieuważny wędrowiec bezmyślnie błądzi w gęstniejącą mgłę i staje przed czymś spoza tego świata—”\\n\\n„AAARGH! Przestań, przestań!”\\n\\nKiedy Grzesznicy zaczęli głośno przekomarzać się ze sobą, dostrzegłem, że w pełzającym rzedzie coś mglanego stoi nam na drodze.\\n\\n„Czy ono... tańczy?”\\n\\nTajemnicze coś, ubrane na biało, tanecznie wirowało przed nami z wielką klingą w dłoni.\\n\\nGdy spotkało moim wzrokiem... znaczy, gdy mi się tak zdawało...\\n\\n... W mej dłoni niepostrzeżenie wylądowała klinga w starej pochwce.\\n\\nCo mam z nią zrobić?",
+      "pl": "„Coś tu dziwnego... ta mgła...”\n\nNie wiadomo od kiedy, ale gęsta warstwa mgły opadła wokół nas.\n\n„Słyszałem opowieść o takiej nocnej przechadzce. W niej nieuważny wędrowiec bezmyślnie błądzi w gęstniejącą mgłę i staje przed czymś spoza tego świata—”\n\n„AAARGH! Przestań, przestań!”\n\nKiedy Grzesznicy zaczęli głośno przekomarzać się ze sobą, dostrzegłem, że w pełzającym rzedzie coś mglanego stoi nam na drodze.\n\n„Czy ono... tańczy?”\n\nTajemnicze coś, ubrane na biało, tanecznie wirowało przed nami z wielką klingą w dłoni.\n\nGdy spotkało moim wzrokiem... znaczy, gdy mi się tak zdawało...\n\n... W mej dłoni niepostrzeżenie wylądowała klinga w starej pochwce.\n\nCo mam z nią zrobić?",
       "kr_sha256": "625f2c91c14056eed1688bf4d2f074bf234f86acc2eaa0bd7546a977b7aee49e",
       "en_sha256": "745d65f79d84da7cef055bcd8d26f1c13a116497a9110c785f123a33817698fc",
       "origin": "ai"
@@ -283,13 +283,13 @@
       "origin": "ai"
     },
     "dataList[id=971014].options[#2].result[#0]": {
-      "pl": "To nie jest Zniekształcenie, z którym mamy się uporać, a firma nie nakazała z nim walczyć.\\n\\nZ nieznanym zawsze lepiej unikać walki, jeśli nie jest konieczna.\\n\\nRzuciłem klingę na ziemię i oddaliłem się z Grzesznikami w inne miejsce.\\n\\n... Chichot płaczliwy zdawał się iść za mną przez całą drogę.",
+      "pl": "To nie jest Zniekształcenie, z którym mamy się uporać, a firma nie nakazała z nim walczyć.\n\nZ nieznanym zawsze lepiej unikać walki, jeśli nie jest konieczna.\n\nRzuciłem klingę na ziemię i oddaliłem się z Grzesznikami w inne miejsce.\n\n... Chichot płaczliwy zdawał się iść za mną przez całą drogę.",
       "kr_sha256": "22e3935a4eb067da7e465eea7b895f760d9221367b1a39c814dc0236dde7e7e3",
       "en_sha256": "5dd4d2b638d9ce7d4306f23419fb1303c27aa72a195aa7702579f5e4ab5daca3",
       "origin": "ai"
     },
     "dataList[id=971016].desc": {
-      "pl": "Wzdłuż kamiennej płoty dobiegają głosy dwóch wędrowców. Oboje noszą przy boku klingi.\\n\\n„Żal mi tu ludzi...”\\n\\n„Cóż, decyzja Skrzydła jest dla jego piór ostateczna. Mało mogą zrobić.”\\n\\nUbiór jednego z nich wyraźnie odstaje — może to nie stąd.\\n\\n„Jednak to, że pozwolili Kurokumo Clan wejść tak głęboko, to już przesada.”\\n\\n„Skrzydło zajęte jest innym: furkotaniem skrzydeł. Reszta staje się nieistotna.”\\n\\nBrzmi jak rozmowa o obecnym S Corp.\\n\\n„Kolejni obcy. Jak wygodnie.”\\n\\nPara zatrzymuje się i odwraca do nas twarze.\\n\\n„Kurokumo Clan... nie. Nie nosicie ich szat. Nie wyglądacie też na chłopów łaknących zysku w chaosie Zaułków...”\\n\\n„No cóż. Co wy, obcy, sądzicie o obecnym klimacie?”\\n\\nCo na to odpowiedzieć?",
+      "pl": "Wzdłuż kamiennej płoty dobiegają głosy dwóch wędrowców. Oboje noszą przy boku klingi.\n\n„Żal mi tu ludzi...”\n\n„Cóż, decyzja Skrzydła jest dla jego piór ostateczna. Mało mogą zrobić.”\n\nUbiór jednego z nich wyraźnie odstaje — może to nie stąd.\n\n„Jednak to, że pozwolili Kurokumo Clan wejść tak głęboko, to już przesada.”\n\n„Skrzydło zajęte jest innym: furkotaniem skrzydeł. Reszta staje się nieistotna.”\n\nBrzmi jak rozmowa o obecnym S Corp.\n\n„Kolejni obcy. Jak wygodnie.”\n\nPara zatrzymuje się i odwraca do nas twarze.\n\n„Kurokumo Clan... nie. Nie nosicie ich szat. Nie wyglądacie też na chłopów łaknących zysku w chaosie Zaułków...”\n\n„No cóż. Co wy, obcy, sądzicie o obecnym klimacie?”\n\nCo na to odpowiedzieć?",
       "kr_sha256": "3c8c7d647b204cf953308d28c57c787d0226da907e18e200f243f21b481d2b42",
       "en_sha256": "6fb46f3c0450f5ae7a145c5e5c003f6f954e8d6e94ce603017da2197f4974f8e",
       "origin": "ai"
@@ -319,13 +319,13 @@
       "origin": "ai"
     },
     "dataList[id=971016].options[#1].result[#0]": {
-      "pl": "„Szkoda, mówisz...”\\n\\nMężczyzna z klingą krzyżuje ramiona i głęboko wzdycha.\\n\\n„No dobrze, można i tak patrzeć. Myśli powinny pozostać wolne, to pewne.”\\n\\n„Jednak jeśli nie masz zdania, miej świadomość, że litość może być w sobie grzechem.”\\n\\nPara odchodzi. Oboje mają ponurą minę.",
+      "pl": "„Szkoda, mówisz...”\n\nMężczyzna z klingą krzyżuje ramiona i głęboko wzdycha.\n\n„No dobrze, można i tak patrzeć. Myśli powinny pozostać wolne, to pewne.”\n\n„Jednak jeśli nie masz zdania, miej świadomość, że litość może być w sobie grzechem.”\n\nPara odchodzi. Oboje mają ponurą minę.",
       "kr_sha256": "d34f7c45bc5ad7323b0f00068851b196f19a140ea8854a6abdc5e603020ceef2",
       "en_sha256": "775694f65811681a935776000736cc4c6b951a67390d274d4beaa7e7487b838a",
       "origin": "ai"
     },
     "dataList[id=971017].desc": {
-      "pl": "Migoczące błękitne litery unoszą się przed tobą.\\n\\nUkład tych podobnych słów tak się plącze, że trudno pojąć, co chcą powiedzieć.\\n\\nPowiedzieć, że to, co słuszne, jest słuszne, a to, co złe, jest złe, nie jest słuszne,\\n\\nlecz nie znaczy to, że powiedzieć, iż to, co złe, jest słuszne, a to, co słuszne, jest złe, jest złe.\\n\\nPowiedzieć, że to, co złe, jest słuszne, a to, co słuszne, jest złe, nie jest złe,\\n\\na powiedzieć, że to, co słuszne, jest słuszne, a to, co złe, jest złe, znaczy w istocie, że to złe jest słuszne.\\n\\n... Czy chce mojej oceny tych słów?\\n\\nO czym ono w ogóle mówi?",
+      "pl": "Migoczące błękitne litery unoszą się przed tobą.\n\nUkład tych podobnych słów tak się plącze, że trudno pojąć, co chcą powiedzieć.\n\nPowiedzieć, że to, co słuszne, jest słuszne, a to, co złe, jest złe, nie jest słuszne,\n\nlecz nie znaczy to, że powiedzieć, iż to, co złe, jest słuszne, a to, co słuszne, jest złe, jest złe.\n\nPowiedzieć, że to, co złe, jest słuszne, a to, co słuszne, jest złe, nie jest złe,\n\na powiedzieć, że to, co słuszne, jest słuszne, a to, co złe, jest złe, znaczy w istocie, że to złe jest słuszne.\n\n... Czy chce mojej oceny tych słów?\n\nO czym ono w ogóle mówi?",
       "kr_sha256": "42c1409eff39d3292f74019584ac3a198e441d3d13ed76d7b640dbcadcc1a594",
       "en_sha256": "61345a9ad8d36e9fbe58d03375c5c982208542e4f000b2582e40de26f5c8dfce",
       "origin": "ai"
@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[id=971021].desc": {
-      "pl": "Kolejny ruchliwy, ruchliwy zakład zegarkowy.\\n\\n„!@#$!#$#!$@#$!$#@$.”\\n\\nMężczyzna w błyszczących sznurowych butach i schludnym garniturze, widać właściciel fabryki, wrzeszczy na pracowników w poplamionych, zaolejonych kombinezonach.\\n\\nCoś przyciąga jego wzrok, przez co mruży oczy na jednego z pracowników i krzyczy z gniewu.\\n\\nPracownik, zajęty już swoją robotą, gubi się i próbuje coś powiedzieć, lecz jest tak spowolniony, że i na otwarcie ust potrzebuje mu wieków.\\n\\nWłaściciel, umierający z frustracji, wyciąga magnetofon, by odtworzyć własny głos, lecz porozumiewać się nie udaje.\\n\\n„Sprawdziłem właśnie kamerę. Spałeś przez dwie pełne godziny! Masz coś na swoją obronę?”\\n\\n„F… … … a… … …”\\n\\n„… … b… … … r… … …”\\n\\n„No mów szybciej, człowieku!”\\n\\nMoże gdzieś obok jest coś, co rozplącze tę sytuację?",
+      "pl": "Kolejny ruchliwy, ruchliwy zakład zegarkowy.\n\n„!@#$!#$#!$@#$!$#@$.”\n\nMężczyzna w błyszczących sznurowych butach i schludnym garniturze, widać właściciel fabryki, wrzeszczy na pracowników w poplamionych, zaolejonych kombinezonach.\n\nCoś przyciąga jego wzrok, przez co mruży oczy na jednego z pracowników i krzyczy z gniewu.\n\nPracownik, zajęty już swoją robotą, gubi się i próbuje coś powiedzieć, lecz jest tak spowolniony, że i na otwarcie ust potrzebuje mu wieków.\n\nWłaściciel, umierający z frustracji, wyciąga magnetofon, by odtworzyć własny głos, lecz porozumiewać się nie udaje.\n\n„Sprawdziłem właśnie kamerę. Spałeś przez dwie pełne godziny! Masz coś na swoją obronę?”\n\n„F… … … a… … …”\n\n„… … b… … … r… … …”\n\n„No mów szybciej, człowieku!”\n\nMoże gdzieś obok jest coś, co rozplącze tę sytuację?",
       "kr_sha256": "af87746317285bbe0e6b94120b166b18020e84c9bfbf435ed9404642f7ad0905",
       "en_sha256": "7999fce93fe35acd2c380d89a232e6a673a120cf900722287633bb0a748c0f2c",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=971022].desc": {
-      "pl": "Losowa ulica T Corp. Pracownik Poboru ściąga podatek od kogoś.\\n\\n„Czyżby płatność w czasie, czy w gotówce?”\\n\\n„No właśnie powiadamiamy, że podatek czasowy zapłaciliśmy już w pełni! I jeszcze trzysta milionów Ahn...”\\n\\n„Zapisy mówią, że urósł wam zobowiązanie z dodatkowego podatku czasowego z tytułu podatku od darowizny.”\\n\\n„No proszę. To dlatego, że oddałem swój czas dzieciom z Zaułków?”\\n\\n„Oddałem im tylko trzysta godzin, więc jak to się ma przekształcić w trzysta milionów Ahn podatku?! To nie ma sensu!”\\n\\n„Obliczenia podatkowe T Corp. są zawsze wyjątkowo dokładne.”\\n\\nPoborca Czasu kuwa do obywatela, by go unieszkodliwić.",
+      "pl": "Losowa ulica T Corp. Pracownik Poboru ściąga podatek od kogoś.\n\n„Czyżby płatność w czasie, czy w gotówce?”\n\n„No właśnie powiadamiamy, że podatek czasowy zapłaciliśmy już w pełni! I jeszcze trzysta milionów Ahn...”\n\n„Zapisy mówią, że urósł wam zobowiązanie z dodatkowego podatku czasowego z tytułu podatku od darowizny.”\n\n„No proszę. To dlatego, że oddałem swój czas dzieciom z Zaułków?”\n\n„Oddałem im tylko trzysta godzin, więc jak to się ma przekształcić w trzysta milionów Ahn podatku?! To nie ma sensu!”\n\n„Obliczenia podatkowe T Corp. są zawsze wyjątkowo dokładne.”\n\nPoborca Czasu kuwa do obywatela, by go unieszkodliwić.",
       "kr_sha256": "0b09d1da275d22d1e63b37d1425c97537c6b184921702d6fc93fcc92d1b49639",
       "en_sha256": "c2cb6407d46c4e2912e6410a4fbfd71529adb03eea64347785725871c7e6d06c",
       "origin": "ai"
@@ -427,13 +427,13 @@
       "origin": "ai"
     },
     "dataList[id=971022].options[#1].result[#0]": {
-      "pl": "Wygląda na to, że będzie się musiał jakoś bronić w Biurze Poboru.\\n\\nNie tak, by twoja interwencja cokolwiek zmieniła.\\n\\n... Nagle zdajesz sobie sprawę, że to właśnie takie myśli uczyniły z T Corp. to miejsce. Odwracasz się gwałtownie i próbujesz interweniować...\\n\\n... Lecz Poborca Czasu zdążył już wydrzeć czas obywatelowi, spowalniając go do pełzania.",
+      "pl": "Wygląda na to, że będzie się musiał jakoś bronić w Biurze Poboru.\n\nNie tak, by twoja interwencja cokolwiek zmieniła.\n\n... Nagle zdajesz sobie sprawę, że to właśnie takie myśli uczyniły z T Corp. to miejsce. Odwracasz się gwałtownie i próbujesz interweniować...\n\n... Lecz Poborca Czasu zdążył już wydrzeć czas obywatelowi, spowalniając go do pełzania.",
       "kr_sha256": "3879ed25604cab094d7df371c4489c5fb557b0d8ae30e90998a4c06e9a8cd00a",
       "en_sha256": "e8a1922b527212c0b924baf859b52be01721a4446c33ac0f331b3caa30cbddb4",
       "origin": "ai"
     },
     "dataList[id=971023].desc": {
-      "pl": "Ludzie każdego stanu, z różną liczbą godzin do dyspozycji w ciągu dnia, mówią i poruszają się w różnym tempie.\\n\\nDźwięk tej dziwnej nierówności napełnia ulicę niespójnością.\\n\\nW tym chaosie dwoje ludzi przykuwa twoją uwagę.\\n\\nBogato wyglądający młodzieniec, mimo oczywistego dostatku czasu, szybko rusza w stronę ulic...\\n\\n... a biednie wyglądający starzec, mimo oczywistego niedostatku czasu, powoli wchodzi do zaułka z pogodną miną.\\n\\nKogo śledzić?",
+      "pl": "Ludzie każdego stanu, z różną liczbą godzin do dyspozycji w ciągu dnia, mówią i poruszają się w różnym tempie.\n\nDźwięk tej dziwnej nierówności napełnia ulicę niespójnością.\n\nW tym chaosie dwoje ludzi przykuwa twoją uwagę.\n\nBogato wyglądający młodzieniec, mimo oczywistego dostatku czasu, szybko rusza w stronę ulic...\n\n... a biednie wyglądający starzec, mimo oczywistego niedostatku czasu, powoli wchodzi do zaułka z pogodną miną.\n\nKogo śledzić?",
       "kr_sha256": "8d7417b81a51d734e732c07c0be4e150df332226ac458a4299804426428ffdc8",
       "en_sha256": "0c934c4a164cfcfa686834ae2cf2014b051fafc565aed0a4140d5cabbb4b86b6",
       "origin": "ai"
@@ -475,13 +475,13 @@
       "origin": "ai"
     },
     "dataList[id=971023].options[#2].result[#0]": {
-      "pl": "Oni po prostu zajmują się swoimi sprawami, spędzając swój czas po swojemu.\\n\\nCzemu ich ścigać? My też wydamy nasz czas po swojemu.\\n\\nRozmyślając o nierówności czasu, szliście dalej ulicą.",
+      "pl": "Oni po prostu zajmują się swoimi sprawami, spędzając swój czas po swojemu.\n\nCzemu ich ścigać? My też wydamy nasz czas po swojemu.\n\nRozmyślając o nierówności czasu, szliście dalej ulicą.",
       "kr_sha256": "52fe5ad7d8e72b14098539da16e93e0ec8c00d6b88442fd0b0d73b1f95874837",
       "en_sha256": "60a3b43c53a28820c25fea84285c548a9a7dc82c3487f33052981f721573c96c",
       "origin": "ai"
     },
     "dataList[id=971024].desc": {
-      "pl": "Tajna kryjówka Yurodiviye. Yurodivy z zapałem recytuje teksty, które przekazał im Święty.\\n\\n„Staliśmy się niczym więcej niż trybikami w maszynie, która istnieje wyłącznie dla przemysłowców, burżuazji i Skrzydeł.”\\n\\n„Cóż innego, jakie inne ludzkie więzi pozostały między Obywatelami poza wąskim własnym interesem i bezdusznymi więzami tworzonymi przez kapitał?\\n\\n„Wobec tego odrzucimy zimny, pozbawiony uczuć metal, który nazywamy monetą; zamiast tego wymieniać się będziemy ciepłem, którego wzajemnie potrzebujemy!”\\n\\n„Dla mających prawa Gniazd są tarczami chroniącymi ich przywileje; dla nieposiadających są natomiast łańcuchami, które nas kują!”\\n\\n„Więc wzniecimy się przeciw prawom Gniazda! Pokażemy im gniew nieposiadających!”\\n\\n„Yurodiviye nie ma do stracenia nic prócz naszych łańcuchów; a do zdobycia — świat, w którym nikt nie zna głodu!”\\n\\nYurodivy nagle wskazuje w naszą stronę.\\n\\nWygląda na to, że będziemy musieli coś odpowiedzieć.",
+      "pl": "Tajna kryjówka Yurodiviye. Yurodivy z zapałem recytuje teksty, które przekazał im Święty.\n\n„Staliśmy się niczym więcej niż trybikami w maszynie, która istnieje wyłącznie dla przemysłowców, burżuazji i Skrzydeł.”\n\n„Cóż innego, jakie inne ludzkie więzi pozostały między Obywatelami poza wąskim własnym interesem i bezdusznymi więzami tworzonymi przez kapitał?\n\n„Wobec tego odrzucimy zimny, pozbawiony uczuć metal, który nazywamy monetą; zamiast tego wymieniać się będziemy ciepłem, którego wzajemnie potrzebujemy!”\n\n„Dla mających prawa Gniazd są tarczami chroniącymi ich przywileje; dla nieposiadających są natomiast łańcuchami, które nas kują!”\n\n„Więc wzniecimy się przeciw prawom Gniazda! Pokażemy im gniew nieposiadających!”\n\n„Yurodiviye nie ma do stracenia nic prócz naszych łańcuchów; a do zdobycia — świat, w którym nikt nie zna głodu!”\n\nYurodivy nagle wskazuje w naszą stronę.\n\nWygląda na to, że będziemy musieli coś odpowiedzieć.",
       "kr_sha256": "e09cd9ba3c198f887dad7498f6fdcc78778c7d9c89117b8f61a9eae71af062c1",
       "en_sha256": "99a57e2dea8e249e9b7c14772b89ce9bdee5e039ca471623dcfbe87bed68fd0c",
       "origin": "ai"
@@ -511,13 +511,13 @@
       "origin": "ai"
     },
     "dataList[id=971024].options[#1].result[#0]": {
-      "pl": "Ledwie Grzesznik kończy, w pokoju natychmiast robi się zimno i cicho.\\n\\nYurodivy wyglądający na przywódcę wskazuje na drzwi i daje znak, byście wyszli.\\n\\nOpuszczacie miejsce, zanim coś się stanie.",
+      "pl": "Ledwie Grzesznik kończy, w pokoju natychmiast robi się zimno i cicho.\n\nYurodivy wyglądający na przywódcę wskazuje na drzwi i daje znak, byście wyszli.\n\nOpuszczacie miejsce, zanim coś się stanie.",
       "kr_sha256": "0e494c4806c3a1d542e2658549a5be0f5c136926c3c5c912686b0d04a71fe4db",
       "en_sha256": "21ace796d7bab845acb27970028b11118c20fc6562e8a1a7783c999091a25b4f",
       "origin": "ai"
     },
     "dataList[id=971025].desc": {
-      "pl": "Widzisz ofiarę Time Rippera.\\n\\nNie sposób jej nawet dotknąć przez zjawisko superpozycji przemieszczenia czasoprzestrzennego.\\n\\nCzy da się jakoś pomóc?",
+      "pl": "Widzisz ofiarę Time Rippera.\n\nNie sposób jej nawet dotknąć przez zjawisko superpozycji przemieszczenia czasoprzestrzennego.\n\nCzy da się jakoś pomóc?",
       "kr_sha256": "141d8f13b10d46b8d5a17db5cf347389efa6e2fa04990250137c75767778d7d6",
       "en_sha256": "99a9e4f7068b4f02d0e7c41d00629201f23eacea04c3920a0b71de86b953e049",
       "origin": "ai"
@@ -547,7 +547,7 @@
       "origin": "ai"
     },
     "dataList[id=971025].options[#1].result[#0]": {
-      "pl": "Trzeba ruszyć w pogoń za Time Ripperem.\\n\\nNie ma czasu do stracenia.",
+      "pl": "Trzeba ruszyć w pogoń za Time Ripperem.\n\nNie ma czasu do stracenia.",
       "kr_sha256": "21ec9e96338b6dae890d20a9facbb7c5d941df18d304646386496cd0d769d372",
       "en_sha256": "e0836b7ef93354a7ff7f3b88175d82c82c4f79f141d968e4d6c88f042f4d4bb2",
       "origin": "ai"

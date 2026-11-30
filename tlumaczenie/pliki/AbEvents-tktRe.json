@@ -7,13 +7,13 @@
       "origin": "ai"
     },
     "dataList[id=1081401].failureDesc[#0]": {
-      "pl": "Grzesznik {0} wrócił, niosąc coś w dłoni.\\n\\nWygląda na miękką poduszkę.\\n\\nAle...\\n\\n\"Ej, no co ty? Ale ta jest mała!\"\\n\\nLedwo starczyłaby na przykrycie czyjegoś tułowia.\\n\\n\"N-no, w sumie lepiej to niż nie mieć nic do przełamania upadku!\"\\n\\nTak czy inaczej, nie było czasu szukać czegoś innego. Grzesznicy ustawili się w krąg, by przełamać upadek własnymi ciałami.\\n\\n... I w końcu upadł.\\n\\nAmortyzacja rozłożyła się na kilka ciał, a malutka poduszka przynajmniej obroniła plecy tego człowieka, ale...\\n\\n... gdy wszystko się skończyło, większość Grzeszników szwankowała na boku ze złamanymi rękami lub pękniętymi kręgosłupami.",
+      "pl": "Grzesznik {0} wrócił, niosąc coś w dłoni.\n\nWygląda na miękką poduszkę.\n\nAle...\n\n\"Ej, no co ty? Ale ta jest mała!\"\n\nLedwo starczyłaby na przykrycie czyjegoś tułowia.\n\n\"N-no, w sumie lepiej to niż nie mieć nic do przełamania upadku!\"\n\nTak czy inaczej, nie było czasu szukać czegoś innego. Grzesznicy ustawili się w krąg, by przełamać upadek własnymi ciałami.\n\n... I w końcu upadł.\n\nAmortyzacja rozłożyła się na kilka ciał, a malutka poduszka przynajmniej obroniła plecy tego człowieka, ale...\n\n... gdy wszystko się skończyło, większość Grzeszników szwankowała na boku ze złamanymi rękami lub pękniętymi kręgosłupami.",
       "kr_sha256": "df0fcf4d0b01fbcfa91a188087f88e7d7359d218b05bc6f69e9291e04aa6b4f4",
       "en_sha256": "04adcddcaf25b77e63d587e59a89630a9557907aab6112c6d8a11764fa0cd275",
       "origin": "ai"
     },
     "dataList[id=1081401].successDesc[#0]": {
-      "pl": "Grzesznik {0} wrócił, niosąc coś w dłoniach.\\n\\nWygląda na miękką poduszkę.\\n\\n\"Spróbujmy tak, by spadł na tę poduszkę, a nie chwytali go na własne ręce...\"\\n\\nPozostali Grzesznicy szybko odsunęli z okolic przewidywanego miejsca upadku wszystko, co groźne.\\n\\nI {0} rozłożył poduszkę szeroko, czyniąc miejsce upadku mieszkańca bezpiecznym.\\n\\n... W końcu spadający człowiek miękko dosiadł na poduszkę. Brzmiało to przyjemnie.",
+      "pl": "Grzesznik {0} wrócił, niosąc coś w dłoniach.\n\nWygląda na miękką poduszkę.\n\n\"Spróbujmy tak, by spadł na tę poduszkę, a nie chwytali go na własne ręce...\"\n\nPozostali Grzesznicy szybko odsunęli z okolic przewidywanego miejsca upadku wszystko, co groźne.\n\nI {0} rozłożył poduszkę szeroko, czyniąc miejsce upadku mieszkańca bezpiecznym.\n\n... W końcu spadający człowiek miękko dosiadł na poduszkę. Brzmiało to przyjemnie.",
       "kr_sha256": "2b55aa004837b69d27176b9d08cc7e38817862b7733ef4e5677fa8c304c96bb5",
       "en_sha256": "f0a5431db62400fac93e2b522798d97d94cea738b9f2e6ae1702430cd12a4171",
       "origin": "ai"
@@ -31,13 +31,13 @@
       "origin": "ai"
     },
     "dataList[id=1081501].failureDesc[#0]": {
-      "pl": "Postanowiliśmy załatwić przepustkę, lecz drzwi już się zamknięto.\\n\\n\"Czas jest cenniejszy niż Ahn. Następnym razem prosimy przybyć przed godziną zamknięcia.\"\\n\\nPrzed biurem recepcji witała nas tylko pospiesznie nakreślona i przybita kartka.",
+      "pl": "Postanowiliśmy załatwić przepustkę, lecz drzwi już się zamknięto.\n\n\"Czas jest cenniejszy niż Ahn. Następnym razem prosimy przybyć przed godziną zamknięcia.\"\n\nPrzed biurem recepcji witała nas tylko pospiesznie nakreślona i przybita kartka.",
       "kr_sha256": "9260c8283b3c2ac7e52a2be89db8e7a45c16ec1de64966fe11d52b9de30436db",
       "en_sha256": "4378eeee307cfddf22f1662d655c28b650ea498747560f3abf926d2583daa8f7",
       "origin": "ai"
     },
     "dataList[id=1081501].successDesc[#0]": {
-      "pl": "\"Przepustki przyjmuje się tutaj.\"\\n\\nJak wskazał recepcjonista, Grzesznik {0} bez wahania wypełnił zgłoszenie wydania przepustki.\\n\\n\"Prosimy wypełnić tu, tu i jeszcze tu.\"\\n\\n{0} wykonał zadanie jak gdyby nigdy nic.\\n\\n\"Dla takiego celu pobytu opłata podana jest tutaj.\"\\n\\n\"Ehh...\"\\n\\n{0} spojrzał ku nam z konsternacją.\\n\\n\"Ale, tym razem zwycięzca Loterii Czasu przekazał wygraną na opłacenie przepustek cywilów. Cóż za szczodra dusza.\"\\n\\n\"A teraz prosimy zapiąć tę odznakę. Po skończeniu sprawy prosimy ją osobiście zwrócić.\"\\n\\nUdało nam się uzyskać przepustkę bez wydawania ani jednego Ahn.",
+      "pl": "\"Przepustki przyjmuje się tutaj.\"\n\nJak wskazał recepcjonista, Grzesznik {0} bez wahania wypełnił zgłoszenie wydania przepustki.\n\n\"Prosimy wypełnić tu, tu i jeszcze tu.\"\n\n{0} wykonał zadanie jak gdyby nigdy nic.\n\n\"Dla takiego celu pobytu opłata podana jest tutaj.\"\n\n\"Ehh...\"\n\n{0} spojrzał ku nam z konsternacją.\n\n\"Ale, tym razem zwycięzca Loterii Czasu przekazał wygraną na opłacenie przepustek cywilów. Cóż za szczodra dusza.\"\n\n\"A teraz prosimy zapiąć tę odznakę. Po skończeniu sprawy prosimy ją osobiście zwrócić.\"\n\nUdało nam się uzyskać przepustkę bez wydawania ani jednego Ahn.",
       "kr_sha256": "c0cb4d3d0faf1ecaa589a63ce4235aa2c05ec2fd45cf02737467a029be6aab6f",
       "en_sha256": "50639a8558a4fed8d26d392636535530fb9e86839137b73b238b593299d39be3",
       "origin": "ai"
@@ -55,13 +55,13 @@
       "origin": "ai"
     },
     "dataList[id=1081601].failureDesc[#0]": {
-      "pl": "Gdy my się kryliśmy, Grzesznik {0} rozczytał szyfr z plakatu i ruszył w wyznaczone miejsce.\\n\\nAle...\\n\\n... nikt się nie zjawił.\\n\\nZamiast tego zza pleców dostrzegliśmy bandę ludzi w dziwnych szalikach.\\n\\n\"Wg zapisu, mieli przyjść w pojedynkę... wy, psy T Corp.?\"\\n\\n... Wygląda na to, że walka będzie nieunikniona.",
+      "pl": "Gdy my się kryliśmy, Grzesznik {0} rozczytał szyfr z plakatu i ruszył w wyznaczone miejsce.\n\nAle...\n\n... nikt się nie zjawił.\n\nZamiast tego zza pleców dostrzegliśmy bandę ludzi w dziwnych szalikach.\n\n\"Wg zapisu, mieli przyjść w pojedynkę... wy, psy T Corp.?\"\n\n... Wygląda na to, że walka będzie nieunikniona.",
       "kr_sha256": "95a9381cf361b46500e59ff939d5b313dfbce4c85a0da15083f6f305cc315694",
       "en_sha256": "627834fa67ef641a41dee582a7cbe0d5ab0c6b65ea8914e193b7b53c4266c8ec",
       "origin": "ai"
     },
     "dataList[id=1081601].successDesc[#0]": {
-      "pl": "Gdy my się kryliśmy, Grzesznik {0} rozczytał szyfr z plakatu i ruszył w wyznaczone miejsce.\\n\\nChwilę potem {0} krótko porozmawiał z kimś i wrócił do nas z czymś, co wygląda na mechanizm jakiejś maszyny.",
+      "pl": "Gdy my się kryliśmy, Grzesznik {0} rozczytał szyfr z plakatu i ruszył w wyznaczone miejsce.\n\nChwilę potem {0} krótko porozmawiał z kimś i wrócił do nas z czymś, co wygląda na mechanizm jakiejś maszyny.",
       "kr_sha256": "1b64fc29c8e4b45ac2f7df72a9f0feac155f7e8cfde1aa75ed40b0e03b707459",
       "en_sha256": "d265ab32526feeb7060471442eeb4c1c0491a81874463f5570f1450495b4d03c",
       "origin": "ai"
@@ -79,13 +79,13 @@
       "origin": "ai"
     },
     "dataList[id=1081701].failureDesc[#0]": {
-      "pl": "Grzesznik {0} skinął na mnie znak i ruszył naprzód.\\n\\nWtedy rozległy się głosy — inne niż te sprzed chwili.\\n\\n\"Zaraz, a czemu mamy im ufać?\"\\n\\n\"Machnęlibyśmy ręką i szli dalej! Przecież niezweryfikowanych nie...\"\\n\\n\"Przykro mi. Najwyraźniej zaproponowaliśmy, zanim sami doszliśmy do zgody. Zapomnijcie wszystko, co było.\"\\n\\nGrzesznik {0} dołożył jeszcze parę słów obrony, jakby mu to na prawdę leżało...\\n\\n\"A jeśli nie zapomnicie, będziemy musieli zabrać wasz czas.\"\\n\\nÓw człowiek najwyraźniej nie zamierzał zmieniać zdania; mknął obok nas bez zatrzymania.",
+      "pl": "Grzesznik {0} skinął na mnie znak i ruszył naprzód.\n\nWtedy rozległy się głosy — inne niż te sprzed chwili.\n\n\"Zaraz, a czemu mamy im ufać?\"\n\n\"Machnęlibyśmy ręką i szli dalej! Przecież niezweryfikowanych nie...\"\n\n\"Przykro mi. Najwyraźniej zaproponowaliśmy, zanim sami doszliśmy do zgody. Zapomnijcie wszystko, co było.\"\n\nGrzesznik {0} dołożył jeszcze parę słów obrony, jakby mu to na prawdę leżało...\n\n\"A jeśli nie zapomnicie, będziemy musieli zabrać wasz czas.\"\n\nÓw człowiek najwyraźniej nie zamierzał zmieniać zdania; mknął obok nas bez zatrzymania.",
       "kr_sha256": "6406152ebf9ce097c356d07b59f605a5619bb9bd0e52f1bcc37d6248ade8a327",
       "en_sha256": "8188469abe11448b0ea94f579fc6d5e842fe5a89294f07e216eead1a01181d70",
       "origin": "ai"
     },
     "dataList[id=1081701].successDesc[#0]": {
-      "pl": "Grzesznik {0} skinął na mnie znak i ruszył naprzód.\\n\\n\"Doskonały wybór! Usuniemy ci mózg i przyjmiemy cię do siebie.\"\\n\\n\"Czas nagli. Na razie ofiarujemy ci to...\"\\n\\n{0} zwyczajnie chwyta to, co mu podają, i — nie oglądając się za siebie — tup-tup wraca do nas.\\n\\n\"... A?\"\\n\\n\"M-musisz posłuchać do końca! Bo ty...\"\\n\\n\"Głupie stwory! Nie rozumiecie? Nas oszukali!\"\\n\\nNie zważaliśmy na nic i ruszyliśmy tam, gdzie mieliśmy początkowo iść.",
+      "pl": "Grzesznik {0} skinął na mnie znak i ruszył naprzód.\n\n\"Doskonały wybór! Usuniemy ci mózg i przyjmiemy cię do siebie.\"\n\n\"Czas nagli. Na razie ofiarujemy ci to...\"\n\n{0} zwyczajnie chwyta to, co mu podają, i — nie oglądając się za siebie — tup-tup wraca do nas.\n\n\"... A?\"\n\n\"M-musisz posłuchać do końca! Bo ty...\"\n\n\"Głupie stwory! Nie rozumiecie? Nas oszukali!\"\n\nNie zważaliśmy na nic i ruszyliśmy tam, gdzie mieliśmy początkowo iść.",
       "kr_sha256": "a065fe01dcef8019d8b29c5e41783b3786cb979519924d9f7ecc5123f6e09905",
       "en_sha256": "b345b1e0eabefdf9e41cb866e3eb8d3f78fb3811af2b1a1b9983c70a05e1e79d",
       "origin": "ai"

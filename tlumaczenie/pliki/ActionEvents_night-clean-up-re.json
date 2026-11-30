@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=971108].desc": {
-      "pl": "Skorzywszy swych obowiązków, Heishou rozdają Bolusy Mao, które otrzymali od Heishou-Xianrena.\\n\\n„A wy, kim jesteście? Nie widziałem was tu wcześniej...”\\n\\n„Chyba nowo przyjęci Zające?”\\n\\n„... Przedstawcie się.”",
+      "pl": "Skorzywszy swych obowiązków, Heishou rozdają Bolusy Mao, które otrzymali od Heishou-Xianrena.\n\n„A wy, kim jesteście? Nie widziałem was tu wcześniej...”\n\n„Chyba nowo przyjęci Zające?”\n\n„... Przedstawcie się.”",
       "kr_sha256": "f8725e86ff07887944262db4fe00c513d34b262d3872cf8cd0314c9e36c3f76d",
       "en_sha256": "7d11c4535e5ea2f01da9fdb3c2df6c1aad6ec6c47e86c78c7e978513a507f4ff",
       "origin": "ai"
@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=971108].options[#0].message": {
-      "pl": "Pokazujemy im Zajęczy Krok i mówimy, że jesteśmy nowi.\\n<size=75%><color=#a16a3b>Wybór odblokowany z 'Zajęczym Krokiem'</color></size>",
+      "pl": "Pokazujemy im Zajęczy Krok i mówimy, że jesteśmy nowi.\n<size=75%><color=#a16a3b>Wybór odblokowany z 'Zajęczym Krokiem'</color></size>",
       "kr_sha256": "c59588a12047e85760c50680c338943d5a596924ea00410eab43d291038e8155",
       "en_sha256": "9bf5dc25b9ca426d2707fc630b5f9cb108ada4cb775cd524db62048dc5983617",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=971109].desc": {
-      "pl": "Widzimy grupę zauszników Middle blokującą drogę przed nami, wszystkich w tym samym stroju jak ci, których widzieliśmy nad Wielkim Jeziorem.\\n\\nProste przejście przez nich ryzykowałoby walkę.\\n\\nRozglądając się, znajdujemy samotny Boombox jakiejś odległości od nich.\\n\\nCzy to źródło wrzaskliwej muzyki grającej w tle, ilekroć ci zausznicy się zjawiają?\\n\\nMoże przeniesienie go gdzie indziej wabiłoby zauszników od drogi jego muzyką.",
+      "pl": "Widzimy grupę zauszników Middle blokującą drogę przed nami, wszystkich w tym samym stroju jak ci, których widzieliśmy nad Wielkim Jeziorem.\n\nProste przejście przez nich ryzykowałoby walkę.\n\nRozglądając się, znajdujemy samotny Boombox jakiejś odległości od nich.\n\nCzy to źródło wrzaskliwej muzyki grającej w tle, ilekroć ci zausznicy się zjawiają?\n\nMoże przeniesienie go gdzie indziej wabiłoby zauszników od drogi jego muzyką.",
       "kr_sha256": "6615e5740c98280bc75391596132b6044312dac38e2ecb66fa41c8926afebcb4",
       "en_sha256": "a6a21d812a3f263e69c407cf32e20bf7a7b6dc3fc2e06625d074aad4bb1ebf14",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=971109].options[#1].result[#0]": {
-      "pl": "Nie ma powodu, by ryzykować walkę, idąc tą drogą.\\n\\nCicho zmieniamy kurs i ruszamy inną ścieżką.",
+      "pl": "Nie ma powodu, by ryzykować walkę, idąc tą drogą.\n\nCicho zmieniamy kurs i ruszamy inną ścieżką.",
       "kr_sha256": "79140b1457df1d64e8c878be08c86a83f3db6c4ff40e7be209f4757550bc8939",
       "en_sha256": "a585e442d0468b0129cb51c4d295bd05d521357a40ce6371dfab204aa05e14ab",
       "origin": "ai"

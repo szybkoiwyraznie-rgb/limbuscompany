@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_ally_advex_40_1].dlg": {
-      "pl": "Patrzcie-że, niet ma nic, co by mi się bardziej podobało niż ten oszalały wzrok w okach gościa, jak ma umrzeć. To ten rodzaj morderczej obsesji, co ją naprawdę cenię, rozumiecie?\\nMnie to pasuje! Pójdźmy aż do końca i zobaczmy, kto się utrzyma!",
+      "pl": "Patrzcie-że, niet ma nic, co by mi się bardziej podobało niż ten oszalały wzrok w okach gościa, jak ma umrzeć. To ten rodzaj morderczej obsesji, co ją naprawdę cenię, rozumiecie?\nMnie to pasuje! Pójdźmy aż do końca i zobaczmy, kto się utrzyma!",
       "kr_sha256": "28a3fb3815aa86edf962d3257622efe10987ba2f3dc084ceed994e72c7598667",
       "en_sha256": "403a115b9537d94ffb9548b0852674f5187903593c380cd14046c594a1e82441",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_equip_40_1].dlg": {
-      "pl": "<i>Hwat</i>...? Znowu jedno z tych dziwacznych zleceń dla mnie? No, to... mówić moje imię i gadać w mikrofon, jakbym wrzeszczał rozkazy do chłopców Kciuka?\\nNo dobrze, w takim razie. Lei Heng to imię, i nie ma innego, którego bym wolał. Ludzie niet mają kręgosłupa, by tak mnie wołać... ha!",
+      "pl": "<i>Hwat</i>...? Znowu jedno z tych dziwacznych zleceń dla mnie? No, to... mówić moje imię i gadać w mikrofon, jakbym wrzeszczał rozkazy do chłopców Kciuka?\nNo dobrze, w takim razie. Lei Heng to imię, i nie ma innego, którego bym wolał. Ludzie niet mają kręgosłupa, by tak mnie wołać... ha!",
       "kr_sha256": "25d59924c3b881505ef01e59a9008b7e9b284b63ab2563c46f440623a9f8feee",
       "en_sha256": "c9de21f0c73a433f26d7b57a4fef5a43c9f6f0b095fa7dab617caf7331021681",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=announcer_multikillenemy_40_1].dlg": {
-      "pl": "*whistle* Ha! Zastanawia mnie, czy to nie jest podobne do tego, co tamci ludzie próbowali stworzyć, potając gości w lewo i w prawo...\\nWidzę ten urok, że wam przecię...",
+      "pl": "*whistle* Ha! Zastanawia mnie, czy to nie jest podobne do tego, co tamci ludzie próbowali stworzyć, potając gości w lewo i w prawo...\nWidzę ten urok, że wam przecię...",
       "kr_sha256": "a58362d3d4684c3b622ae1d83a22ccf8010fed6e9316bccfb5873d0af15efef2",
       "en_sha256": "892062df0b9fc4daeec2820c003fd1be91b504e7e2b602f6a9325afd0e43e382",
       "origin": "ai"

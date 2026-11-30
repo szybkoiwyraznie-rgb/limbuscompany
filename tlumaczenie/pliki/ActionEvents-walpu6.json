@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=971060].desc": {
-      "pl": "To Anomalia rozpaczy, która przeszła przez powtarzający się cykl wiary i zdrady, zostawiając tylko emocję wyrażaną czarnymi łzami.\\n\\nBohaterka, niegdyś ogłaszająca się rycerzem i obrończynią sprawiedliwości, jest dziś nie do znalezienia.\\n\\nTyle rzeczy, które kiedyś wydawały się niezmiennymi, się zmieniło, a jej niegdyś niezłomna duma leży wyblakła i zerodowana.\\n\\nOczodoł, nieustanne źródło łez, jest teraz skrzywiony na czarno; tylko ciemny, wypalony ślad łzy spoczywa pod nim od dawna.",
+      "pl": "To Anomalia rozpaczy, która przeszła przez powtarzający się cykl wiary i zdrady, zostawiając tylko emocję wyrażaną czarnymi łzami.\n\nBohaterka, niegdyś ogłaszająca się rycerzem i obrończynią sprawiedliwości, jest dziś nie do znalezienia.\n\nTyle rzeczy, które kiedyś wydawały się niezmiennymi, się zmieniło, a jej niegdyś niezłomna duma leży wyblakła i zerodowana.\n\nOczodoł, nieustanne źródło łez, jest teraz skrzywiony na czarno; tylko ciemny, wypalony ślad łzy spoczywa pod nim od dawna.",
       "kr_sha256": "b60eed5e97f8016794ce065ea7ce21bc5dcac9876c8ed800be874b9f5857e00f",
       "en_sha256": "c2550128c5782513bd4e8550a5dd2cc7cb7b020a393372c6135ef5b058cfce0e",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=971061].desc": {
-      "pl": "Drzwi jednostki izolacyjnej były szeroko otwarte.\\n\\nWewnątrz jednostki była dziewczyna, szepcząca, mamrocząca do siebie, zwinięta na ziemi w smutku.\\n\\n\"Na świecie jest dobro i zło.\"\\n\\n\"Gdzie jest światło, jest i ciemność. Nie może być tylko jedno albo drugie.\"\\n\\n\"Ja jestem dobra, więc one są złe.\"\\n\\n\"Jestem wybrana.\"\\n\\n\"Czy jestem niepotrzebna?\"\\n\\n\"Nienawidzę... pokoju...?\"\\n\\nNiepokój. Przymus. Obsesja. Wyczerpanie.\\n\\nCiemna energia promieniuje wokół niej, jakby materializacja tych właśnie słów.",
+      "pl": "Drzwi jednostki izolacyjnej były szeroko otwarte.\n\nWewnątrz jednostki była dziewczyna, szepcząca, mamrocząca do siebie, zwinięta na ziemi w smutku.\n\n\"Na świecie jest dobro i zło.\"\n\n\"Gdzie jest światło, jest i ciemność. Nie może być tylko jedno albo drugie.\"\n\n\"Ja jestem dobra, więc one są złe.\"\n\n\"Jestem wybrana.\"\n\n\"Czy jestem niepotrzebna?\"\n\n\"Nienawidzę... pokoju...?\"\n\nNiepokój. Przymus. Obsesja. Wyczerpanie.\n\nCiemna energia promieniuje wokół niej, jakby materializacja tych właśnie słów.",
       "kr_sha256": "18ab9afd1fc6f0dce9deb403c040954ec75d93979d5db76a9e8c63118777b647",
       "en_sha256": "e4cad18ce025b67c0162ca55045122bca1b281e6c780dc12bd7587f0b00517dc",
       "origin": "ai"
@@ -73,13 +73,13 @@
       "origin": "ai"
     },
     "dataList[id=971061].options[#1].result[#0]": {
-      "pl": "\"... No, tak.\"\\n\\nDrganie nagle się zatrzymuje. Dziewczyna zdaje się dojść do wniosku.\\n\\n\"Jeśli nie będzie pokoju, mogę istnieć znów.\"\\n\\nPowoli unosi się w powietrze, po czym azurowe włócznie pojawiają się znikąd i przebijają ją na wskroś.\\n\\nWkrótce z wnętrza, jakby wykluwając się z jajka, wyłania się niepokojąca, wężowa istota, która błyskawicznie wpełza na zewnątrz Jednostki Izolacyjnej.",
+      "pl": "\"... No, tak.\"\n\nDrganie nagle się zatrzymuje. Dziewczyna zdaje się dojść do wniosku.\n\n\"Jeśli nie będzie pokoju, mogę istnieć znów.\"\n\nPowoli unosi się w powietrze, po czym azurowe włócznie pojawiają się znikąd i przebijają ją na wskroś.\n\nWkrótce z wnętrza, jakby wykluwając się z jajka, wyłania się niepokojąca, wężowa istota, która błyskawicznie wpełza na zewnątrz Jednostki Izolacyjnej.",
       "kr_sha256": "8a84125e1c96e13c5108ce0a5364d30e6fd2cf177119e4c2e5e08b5e24c68a05",
       "en_sha256": "3738adc556ed4bc04cb07b4493302e13fc947a17bd891c279e8afa804dfbe895",
       "origin": "ai"
     },
     "dataList[id=971062].desc": {
-      "pl": "Na biurku pracownika Central Command Team leży raport.\\n\\n<Raport Posprzedażowy Usługi Badawczej DAY ■■, ■■ ■■>\\n\\nRaport był częściowo ocenzurowany, ale zdawał się mówić o nowo opracowanej tarczy nabojowej.\\n\\n'Trauma Shield może chronić użytkownika przed psychologicznymi szkodami z zewnętrznych źródeł przez ■■ ■■, lub ■■■.'\\n\\n'Jeśli potrzebna jest tarcza nabojowa ■■, zwróć się do Kierownika albo ■■■ o pomoc.'\\n\\nObok mocno zredagowanego raportu stoi pudełko oznaczone 'Trauma Shield sample & manual'.",
+      "pl": "Na biurku pracownika Central Command Team leży raport.\n\n<Raport Posprzedażowy Usługi Badawczej DAY ■■, ■■ ■■>\n\nRaport był częściowo ocenzurowany, ale zdawał się mówić o nowo opracowanej tarczy nabojowej.\n\n'Trauma Shield może chronić użytkownika przed psychologicznymi szkodami z zewnętrznych źródeł przez ■■ ■■, lub ■■■.'\n\n'Jeśli potrzebna jest tarcza nabojowa ■■, zwróć się do Kierownika albo ■■■ o pomoc.'\n\nObok mocno zredagowanego raportu stoi pudełko oznaczone 'Trauma Shield sample & manual'.",
       "kr_sha256": "1c63dfd91603c5447498afd47eecbb7bc3be02de973c6dc98bea3e28b052d315",
       "en_sha256": "ae444502e711fd69bd07b95c054a8d951d4c175d371e29ae84a0c13aca4fe6be",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=971062].options[#0].result[#0]": {
-      "pl": "\"Pamiętasz ostatnio w tym... Zespole Szkoleniowym? To wygląda trochę podobnie do ampułki... która wtedy w mnie trafiła.\"\\n\\n\"Zdaje się, że nazwa jest inna, choć cel — ochrona celu — zdaje się wspólny.\"\\n\\nJak mówią Grzesznicy, jeśli to naprawdę działa pozytywnie, to na pewno okaże się przydatne.\\n\\nZabraliśmy próbkę.",
+      "pl": "\"Pamiętasz ostatnio w tym... Zespole Szkoleniowym? To wygląda trochę podobnie do ampułki... która wtedy w mnie trafiła.\"\n\n\"Zdaje się, że nazwa jest inna, choć cel — ochrona celu — zdaje się wspólny.\"\n\nJak mówią Grzesznicy, jeśli to naprawdę działa pozytywnie, to na pewno okaże się przydatne.\n\nZabraliśmy próbkę.",
       "kr_sha256": "e458b318fab751e1b474cd9bb1fd89cb887c662c34cdb1f29256d01f702adec3",
       "en_sha256": "c07001a2b22cf7f2d7362c58fadd0dfccc247cb41526773f68545bd159710bea",
       "origin": "ai"
@@ -115,13 +115,13 @@
       "origin": "ai"
     },
     "dataList[id=971062].options[#1].result[#0]": {
-      "pl": "Lepiej nie mieszać się z czymś, czego dość nie rozumiemy. Co jeśli stanie się coś nieoczekiwanego?\\n\\nPostanowiliśmy zostawić to w spokoju.",
+      "pl": "Lepiej nie mieszać się z czymś, czego dość nie rozumiemy. Co jeśli stanie się coś nieoczekiwanego?\n\nPostanowiliśmy zostawić to w spokoju.",
       "kr_sha256": "79dc8a65575f75202eb6c883523624ece351124727ccedb634a5d162c37d9574",
       "en_sha256": "07c872f638b9d7e0ab7e25efed652ac69268a0b95260b77cab7cf41718cf2716",
       "origin": "ai"
     },
     "dataList[id=971063].desc": {
-      "pl": "Jesteśmy w pomieszczeniu magazynowym Lobotomy Corporation.\\n\\nWśród wraków zepsutej maszyny pomieszane są kawałki wyglądające jak mięso.\\n\\n\"Co... to jest? Dlaczego to leży w magazynie?\"\\n\\n\"Faust wyjaśnia, że to pozostałość poprzedniej iteracji Sephirah, zutylizowana przy wymianie.\"\\n\\n\"... Czyli zwłoki?\"\\n\\n\"Niezupłanie. Resetowane są tylko wspomnienia; przy wymianie odtwarzana jest identyczna wersja Sephirah z momentu jej początkowej produkcji.\"\\n\\n\"Zdaje się niemal tak samo, jak my jesteśmy cofani.\"\\n\\n\"E, trochę jak my, co?\"\\n\\nZrobiło się odrobinę niezręcznie.\\n\\nCo mogę powiedzieć jako kierownik, by poprawić humor?",
+      "pl": "Jesteśmy w pomieszczeniu magazynowym Lobotomy Corporation.\n\nWśród wraków zepsutej maszyny pomieszane są kawałki wyglądające jak mięso.\n\n\"Co... to jest? Dlaczego to leży w magazynie?\"\n\n\"Faust wyjaśnia, że to pozostałość poprzedniej iteracji Sephirah, zutylizowana przy wymianie.\"\n\n\"... Czyli zwłoki?\"\n\n\"Niezupłanie. Resetowane są tylko wspomnienia; przy wymianie odtwarzana jest identyczna wersja Sephirah z momentu jej początkowej produkcji.\"\n\n\"Zdaje się niemal tak samo, jak my jesteśmy cofani.\"\n\n\"E, trochę jak my, co?\"\n\nZrobiło się odrobinę niezręcznie.\n\nCo mogę powiedzieć jako kierownik, by poprawić humor?",
       "kr_sha256": "342048a434a9ec4f0b77ba2b0e94bac4a62224fa83fdcf1de447a36b8a3e6f52",
       "en_sha256": "5bad4481ae0602f1356b6ca37c7c3ac2a7c456475c9687382b32e9503a12dd9a",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=971063].options[#0].result[#0]": {
-      "pl": "\"Bardzo pozytywne nastawienie~\"\\n\\n\"Ooo~ Dante, czy to czuję coś na kształt pewności siebie?\"\\n\\nWbrew moim obawom, to zdołało błyskawicznie podnieść ducha zespołu.",
+      "pl": "\"Bardzo pozytywne nastawienie~\"\n\n\"Ooo~ Dante, czy to czuję coś na kształt pewności siebie?\"\n\nWbrew moim obawom, to zdołało błyskawicznie podnieść ducha zespołu.",
       "kr_sha256": "a533e092e9f4dcbcdab5e18acced585164c3c930aa2d289e94cdf02139140ac2",
       "en_sha256": "3c595f1d13bada47b64eb387fd2f14f5299c2f76f0fce2a16ae3114a4d2d157f",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=971063].options[#1].result[#0]": {
-      "pl": "\"Toż to... pewnie trzeba to powiedzieć w takim momencie...?\"\\n\\n\"Głupcze, czy nie pojmujesz, że to ledwie demonstracja wybornego, wykwintnego humoru Wykonawczego Kierownika — doskonałego lekarstwa na ten skrępowany milczący ciężar?\"\\n\\n\"Co...?\"\\n\\nWbrew moim obawom, to zdołało błyskawicznie podnieść ducha zespołu.",
+      "pl": "\"Toż to... pewnie trzeba to powiedzieć w takim momencie...?\"\n\n\"Głupcze, czy nie pojmujesz, że to ledwie demonstracja wybornego, wykwintnego humoru Wykonawczego Kierownika — doskonałego lekarstwa na ten skrępowany milczący ciężar?\"\n\n\"Co...?\"\n\nWbrew moim obawom, to zdołało błyskawicznie podnieść ducha zespołu.",
       "kr_sha256": "ad19d988e37a2268258ea446899d019a9a454bdf29e29114fd973f7b6faca01b",
       "en_sha256": "313cc3f0cd2c623c35d168bf51660390913e34abdaae0e866297d95c989f8c17",
       "origin": "ai"
