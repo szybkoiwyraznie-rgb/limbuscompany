@@ -4,8 +4,8 @@ Stan na **2026-11-30** (E-104).
 
 ## Gdzie jesteśmy
 
-- **Paczka do gry — patch v39:** `LCB_PL_Polski_26917622.zip` (`7 690 791` B,
-  SHA-256 `ee0de652…deb2`, build Steam **`26917622`**): `2 422` pliki JSON,
+- **Paczka do gry — patch v39:** `LCB_PL_Polski_26917622.zip` (`7 690 802` B,
+  SHA-256 `5f6ff31e…79a4`, build Steam **`26917622`**): `2 422` pliki JSON,
   **`114 982 / 193 309` = `59,48%`** liści po polsku, fallback EN dla reszty,
   0 znaczników diagnostycznych. Zbudowana z repozytorium (`build_lang.py`).
 - **Czytanki PL v31:** `LCB_Czytanki_PL_2026-11-30_v31.zip` — 112 plików MD w
@@ -88,7 +88,7 @@ Stan na **2026-11-30** (E-104).
 - **Lalka z Gliny Zagłady (E-103):** `K13` — 종말 토우 / 종말의 달력 jak w
   nazwach jednostek (Lalka z Gliny Zagłady, Kalendarz Zagłady) zamiast
   angielskich Clay Doll / Doomsday Calendar w 9 opisach pasywek i umiejętności.
-- **Nazwy jednostek w tekstach AI (E-104):** `K14` — 449 tekstów AI z
+- **Nazwy jednostek w tekstach AI (E-104):** `K14` — 462 teksty AI z
   angielskimi nazwami jednostek, części, Anomalii i Umiejętności: KR
   znaczeniowy → polska forma odmieniona (Świeca Kary, Wygarbowany Więzień,
   Strażnik, Biuro Klina…), KR fonetyczny → EN zostaje (Lobotomy E.G.O, Sous

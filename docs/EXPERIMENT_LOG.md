@@ -2328,7 +2328,7 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   „przez Kroczącą Perłę”, „Rdzeń Znaku Róż zostaje zabity”); nazwy bez
   łatwej odmiany w cudzysłowie („używa „Szkarłatne Rozpłatanie””, „część
   „Odwrócona Łuska””).
-- **Zakres (449 adresów AI, 0 wpisów Tłumacza):** m.in. Candle of Retribution
+- **Zakres (462 adresy AI, 0 wpisów Tłumacza):** m.in. Candle of Retribution
   → Świeca Kary, Green Slime → Zielony Śluz, Fairy Wine → Wino Wróżek, Tanned
   Prisoner → Wygarbowany Więzień, The Warden / The Chaplain → Strażnik /
   Ksiądz, Fairy Gentleman → Wróżkowy Dżentelmen, Bamboo-hatted Kim → Kim w
@@ -2336,14 +2336,14 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   Róż, Steam Blaster → Miotacz Pary, Le Rouge Senior Staff → Starszy Personel
   Le Rouge, Ripped Flesh of the Crimson God → Wyrwane Ciało Karmazynowego
   Boga, wymiary Refrakcji, części i przywołańce bossów, cytowane Umiejętności,
-  dymki walki pozostawione po angielsku. Wedge Office → Biuro Klina
+  dymki walki pozostawione po angielsku; 설계도 jako rodzaj jednostki w pasywkach Jeanne = „jednostka Planu”. Wedge Office → Biuro Klina
   (`Fikser <noparse>Biura Klina</noparse> Sinclair`, `Szef … Outis`; przy okazji
   „Biura Klin” → „Biura Klina” w tytułach Tożsamości). Nazwy-wpisy z KR
   znaczeniowym: Become Strong? Genuinely? → Silniejszy? Naprawdę?, Coil /
   Feral Mane / Mimicry Corroded → Skorodowany Zwój / Skorodowana Zwierzęca
   Grzywa / Skorodowane Mimicry, Four-hundred Roses → Czterysta Róż, Kromer the
   Attempted Protoplast → Kromer, która chciała być Pierwszym Człowiekiem, Pink
-  Shoes-A → Różowe Buty-A, W Corp. Bloodbag → Worek Krwi Korp. W, Peccatulum
+  Shoes / Pink Shoes-A → Różowe Buciki / Różowe Buciki-A (kanon Tłumacza 분홍신, także w 12 nazwach skutków E.G.O), W Corp. Bloodbag → Worek Krwi Korp. W, Peccatulum
   Irae/Luxuriae/… → Peccatulum Gniewu/Żądzy/…, a także łacina, włoski i
   hiszpański z KR znaczeniowym (Vicarius Dei → Namiestnik Boga, Dies Irae →
   Dzień Sądu, Unctio Extrema → Ostatnie Namaszczenie, Sacramentum
@@ -2363,12 +2363,12 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   zmian; seria Le Fauvisme / Casque de Fauve zostaje po francusku jak w
   SŁOWNIKU, choć część KR jest znaczeniowa; „Kim w Słomkowym Kapeluszu” w
   węzłach lochu (52 wystąpienia) nie ujednolicone z nazwą jednostki.
-- **Narzędzia:** tabela `paczki_ai/K14_nazwy_jednostek.tsv` (258 reguł:
+- **Narzędzia:** tabela `paczki_ai/K14_nazwy_jednostek.tsv` (260 reguł:
   kontekstowe formy przed formą ogólną; wzorce całych wpisów zawężone
   zakresem KR tam, gdzie trzeba ominąć `LobbyBGM`), zwrotka
   `zwrotki/ai/K14_nazwy_jednostek` (`korekta_ai.py podmiany`). Po imporcie w
   tekstach AI nie zostało żadne angielskie wystąpienie nazw spoza listy
   wyjątków.
-- **Wydanie:** patch v39 (`7 690 791` B, SHA-256 `ee0de652…deb2`; `114 982 /
-  193 309` liści, bez zmian liczby); Czytanki v31 (112 MD, `3 222 381` B,
-  SHA-256 `a74a8f79…351f`).
+- **Wydanie:** patch v39 (`7 690 802` B, SHA-256 `5f6ff31e…79a4`; `114 982 /
+  193 309` liści, bez zmian liczby); Czytanki v31 (112 MD, `3 222 375` B,
+  SHA-256 `e4ef4fae…256c`).

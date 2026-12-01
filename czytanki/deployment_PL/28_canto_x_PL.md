@@ -7526,21 +7526,21 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 Początek tury: przywołuje „Plan Systemu Sisyphe - Le Rouge” i „Plan Systemu Sisyphe - Le Noir” tak, by na polu było po 2 z każdego
 
-od 2. tury po zmianie Fazy zamienia 1 jednostkę Blueprint w postać „Krojczyni Jeanne Sartre”
-- priorytet: jednostki Blueprint bez [Wrażliwość]
-- z wyłączeniem jednostki Blueprint, która przeszła w stan „Krojczyni Jeanne Sartre” w poprzedniej turze
+od 2. tury po zmianie Fazy zamienia 1 jednostkę Planu w postać „Krojczyni Jeanne Sartre”
+- priorytet: jednostki Planu bez [Wrażliwość]
+- z wyłączeniem jednostki Planu, która przeszła w stan „Krojczyni Jeanne Sartre” w poprzedniej turze
 - jeżeli jest Przełamana, dochodzi do siebie
 
 po wejściu w stan „Krojczyni Jeanne Sartre” używa Umiejętności „Na tej scenie wszystko jest ustalone.”
-- jeżeli Umiejętność Meursaulta wygra Starcie z „Na tej scenie wszystko jest ustalone.”, ta jednostka Blueprint od następnej tury zyskuje 5 [Wrażliwość] co turę
+- jeżeli Umiejętność Meursaulta wygra Starcie z „Na tej scenie wszystko jest ustalone.”, ta jednostka Planu od następnej tury zyskuje 5 [Wrażliwość] co turę
 
-za każdym razem, gdy stan „Krojczyni Jeanne Sartre” zostanie zdeaktywowany, od następnej tury 1 jednostka Blueprint wyposaża Umiejętność Jeanne „Uprawnienia: Ban”
-- liczba jednostek Blueprint wyposażających Umiejętności Jeanne rośnie łącznie o 1
+za każdym razem, gdy stan „Krojczyni Jeanne Sartre” zostanie zdeaktywowany, od następnej tury 1 jednostka Planu wyposaża Umiejętność Jeanne „Uprawnienia: Ban”
+- liczba jednostek Planu wyposażających Umiejętności Jeanne rośnie łącznie o 1
 
-pokonanie jednostki Blueprint uruchamia następujące efekty:
+pokonanie jednostki Planu uruchamia następujące efekty:
 - Jeanne traci 5% HP
-- wszystkie pozostałe jednostki Blueprint zyskują 1 [Délaissement]
-- od następnej tury 1 jednostka Blueprint wyposaża Umiejętność Jeanne „Uprawnienia: Wzrok” zamiast „Uprawnienia: Ban”
+- wszystkie pozostałe jednostki Planu zyskują 1 [Délaissement]
+- od następnej tury 1 jednostka Planu wyposaża Umiejętność Jeanne „Uprawnienia: Wzrok” zamiast „Uprawnienia: Ban”
 
 #### Krojczyni Jeanne Sartre
 

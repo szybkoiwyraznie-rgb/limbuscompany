@@ -88,6 +88,7 @@
 *	„Timekilling Time BokGak”	„Czas Zabijania Czasu BokGak”	시간 살인 시간 (pakiet tematyczny)
 *	(?<![A-Za-z\[])Shower\ of\ Stinging\ Sunshine(?![A-Za-z])(?! Battle| Phase)	Deszczu Kłującego Słońca	따갑게 내리쬐는 햇살 („pod wpływem …”)
 *	(?<![A-Za-z\[])The\ Overseer(?![A-Za-z])(?! Battle| Phase)	Nadzorcy	통제자 (dopełniacz)
+*	jednost(ka|ki|kę|ce|ek|kom|kami|kach) Blueprint(?![A-Za-z])	jednost\1 Planu	설계도 (jednostki Planu Jeanne)
 *	(?<![A-Za-z\[])Grand\ Magasin\ Sisyphe\ Blueprint(?![A-Za-z])(?! Battle| Phase)	Plan Grand Magasin Sisyphe	시지프 백화점 설계도
 *	użycia Devouring Fluid	użycia Płynu Podżerającego	잠식 액체
 *	(?<![A-Za-z\[])Devouring\ Fluid(?![A-Za-z])(?! Battle| Phase)	Płyn Podżerający	잠식 액체
@@ -219,7 +220,8 @@
 *	(?<![A-Za-z\[])Ultimate\ True\ Decapitation\ Deathblow\ \(眞\-眞鎭終斬\)(?![A-Za-z])(?! Battle| Phase)	Ostateczna Prawdziwa Dekapitacja (眞-眞鎭終斬)	진 - 진진종참
 *	(?<![A-Za-z\[])Heart\ of\ the\ Townsfolk(?![A-Za-z])(?! Battle| Phase)	Serce Mieszkańca Miasteczka	마을 주민의 심장
 *	(?<![A-Za-z\[])You\ Win\.\.\.(?![A-Za-z])(?! Battle| Phase)	Wygrałeś...	네가 이겼어
-*	(?<![A-Za-z\[])Pink\ Shoes(?![A-Za-z])(?! Battle| Phase)	Różowe Buty	분홍신
+*	(?<![A-Za-z\[])Pink\ Shoes(?![A-Za-z])(?! Battle| Phase)	Różowe Buciki	분홍신 — kanon Tłumacza (SŁOWNIK)
+*	Różowe Buty(?![a-ząćęłńóśźż])	Różowe Buciki	분홍신 = Różowe Buciki (kanon Tłumacza)
 *	(?<![A-Za-z\[])Aah!\ I'm\ on\ lunch\ break,\ you\ hear\?(?![A-Za-z])(?! Battle| Phase)	Ach! To czas mojego lunchu, rozumiecie?	앗! 제 식사시간인거예요
 *	(?<![A-Za-z\[])At\ least\ on\ this\ stage,\ everything's\ set\ and\ fixed\.(?![A-Za-z])(?! Battle| Phase)	Na tej scenie wszystko jest ustalone.	이 무대에서만큼은…
 *	(?<![A-Za-z\[])Burst\ Forth\ the\ Pulsing\ Crimson\ under\ Your\ Skin\.(?![A-Za-z])(?! Battle| Phase)	Niech Pulsujący Karmazyn Wybuchnie pod Twoją Skórą.	당신의 피부 아래…
@@ -243,7 +245,7 @@
 *	^Mimicry\ Corroded$	Skorodowane Mimicry	미미크리 침식자 (미미크리 fonetyczne)
 *	^Four\-hundred\ Roses$	Czterysta Róż	사백 송이 장미
 *	^Kromer\ the\ Attempted\ Protoplast$	Kromer, która chciała być Pierwszym Człowiekiem	첫사람이 되려한 크로머
-*	^Pink\ Shoes\-A$	Różowe Buty-A	분홍신-a
+*	^Pink\ Shoes\-A$	Różowe Buciki-A	분홍신-a
 *	^Muddled\ Heishou\ of\ the\ Corpse\ Palanquin$	Zamroczony Heishou z Karawanu	혼각온량흑수 (흑수 = Heishou)
 *	^W\ Corp\.\ Bloodbag$	Worek Krwi Korp. W	W사 피주머니
 *	^Regola\ Infranta$	Złamana Reguła	어긋난 규율
