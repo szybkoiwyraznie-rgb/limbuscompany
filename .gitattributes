@@ -19,3 +19,7 @@ index/static-data/** -text
 # Czytanki: dwie spacje na końcu wiersza to markdownowe twarde łamanie
 # (zatwierdzony układ, docs/CZYTANKI.md) — `git diff --check` ich nie zgłasza.
 czytanki/**/*.md whitespace=-blank-at-eol
+
+# Zwrotki Tłumacza: pliki przechowywane bajt w bajt jak z Dysku (pochodzenie
+# przekładu); spacje na końcu wierszy pochodzą z pakietu, nie są poprawiane.
+zwrotki/tlumacz/** whitespace=-blank-at-eol
