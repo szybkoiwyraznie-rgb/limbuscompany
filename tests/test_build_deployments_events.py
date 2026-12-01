@@ -223,6 +223,47 @@ class DeploymentEventTests(unittest.TestCase):
             self.assertNotIn(gone, text)
 
 
+    def test_cards_only_at_first_encounter(self) -> None:
+        """E-105: chronological layout — after each encounter's waves the full
+        cards of units new in this file; later encounters only refer back;
+        occurrence totals cover the whole file."""
+        from tools.build_deployments import Context
+        names = {1: "Synthetic Doll", 2: "Synthetic Boss"}
+        names = {1: "Synthetic Doll", 2: "Synthetic Boss", 3: "Synthetic Doll", 4: "Synthetic Doll"}
+        hp = {1: 20, 2: 99, 3: 20, 4: 48}  # 3 = same card as 1 (other id), 4 = other data
+        ctx = SimpleNamespace(card_count=0, name=names.get, enemies_loc={}, unit2nameid={})
+
+        def card(out, uid, occ, heading="####"):
+            ctx.card_count += 1
+            out += [f"{heading} {names[uid]}", "", "\x00OCC:%d\x00" % uid, "", f"HP {hp[uid]}", ""]
+
+        ctx.card = card
+        for meth in ("encounter", "occ_line", "resolve_occ", "begin_file", "_add_occ", "wave_name"):
+            setattr(ctx, meth, getattr(Context, meth).__get__(ctx))
+        ctx.begin_file()
+        wave = lambda *units: {"unitList": [{"unitID": u, "unitCount": c, "unitLevel": l}  # noqa: E731
+                                            for u, c, l in units]}
+        out: list[str] = []
+        self.assertEqual(ctx.encounter(out, [wave((1, 2, 5))]), 1)
+        self.assertEqual(ctx.encounter(out, [wave((1, 1, 6)), wave((2, 1, 8))]), 1)
+        text = ctx.resolve_occ("\n".join(out))
+        self.assertEqual(text.count("#### Synthetic Doll"), 1)
+        self.assertLess(text.index("#### Synthetic Doll"), text.index("#### Synthetic Boss"))
+        self.assertIn("*Opis przy wcześniejszym spotkaniu: Synthetic Doll.*", text)
+        self.assertIn("*Wystąpienia w tej części: ×3 w 2 spotkaniach (poz. 5, 6).*", text)
+        self.assertIn("*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 8).*", text)
+        out = []
+        self.assertEqual(ctx.encounter(out, [wave((3, 1, 7), (4, 1, 9))]), 1)
+        text = ctx.resolve_occ("\n".join(out))
+        self.assertIn("*Opis przy wcześniejszym spotkaniu: Synthetic Doll.*", text)
+        self.assertIn("#### Synthetic Doll (wariant 2)", text)
+        self.assertIn("- **Fala 1:** Synthetic Doll ×1 (poz. 7); Synthetic Doll (wariant 2) ×1 (poz. 9)", text)
+        self.assertEqual(ctx.occ_line(1), "*Wystąpienia w tej części: ×4 w 3 spotkaniach (poz. 5, 6, 7).*")
+        ctx.begin_file()
+        out = []
+        self.assertEqual(ctx.encounter(out, [wave((1, 1, 5))]), 1)  # new file → card again
+
+
     def test_dev_note_passives_hidden(self) -> None:
         """E-101: KR dev placeholders of passives the game never shows are skipped."""
         loc = {1: {"name": "나오면 안되는 텍스트 (번역 x)", "desc": "나오면 안되는 텍스트 (번역 x)"},

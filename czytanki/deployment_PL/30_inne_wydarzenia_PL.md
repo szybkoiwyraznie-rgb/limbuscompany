@@ -1,6 +1,6 @@
 # Limbus Company — Inne wydarzenia i pozostałe części — deploymenty misji
 
-Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `a1c9115`
 
@@ -10,7 +10,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Zdeterminowany Członek Klanu Kurokumo
 
-*Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×21 w 6 spotkaniach (poz. 50) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
@@ -56,7 +56,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Spięty Członek Klanu Kurokumo
 
-*Wystąpienia: ×7 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×35 w 8 spotkaniach (poz. 50) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
@@ -104,55 +104,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Spięty Członek Klanu Kurokumo ×3 (poz. 50); Wprawna Członkini Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-#### Spięty Członek Klanu Kurokumo
-
-*Wystąpienia: ×6 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 54 (+1,86 za poziom)                                                   |
-| Szybkość          | 1–3                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 70% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Zamach
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozcięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Ostre Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          2 |         +3 |      3 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          3 |         +5 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
+*Opis przy wcześniejszym spotkaniu: Spięty Członek Klanu Kurokumo.*
 
 #### Wprawna Członkini Klanu Kurokumo
 
-*Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×16 w 6 spotkaniach (poz. 50) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
@@ -200,55 +156,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Spięty Członek Klanu Kurokumo ×3 (poz. 50); Zmęczona Członkini Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-#### Spięty Członek Klanu Kurokumo
-
-*Wystąpienia: ×6 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 54 (+1,86 za poziom)                                                   |
-| Szybkość          | 1–3                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 70% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Zamach
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozcięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Ostre Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          2 |         +3 |      3 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          3 |         +5 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
+*Opis przy wcześniejszym spotkaniu: Spięty Członek Klanu Kurokumo.*
 
 #### Zmęczona Członkini Klanu Kurokumo
 
-*Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×14 w 6 spotkaniach (poz. 50) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
@@ -296,753 +208,25 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Spięty Członek Klanu Kurokumo ×3 (poz. 50); Wprawna Członkini Klanu Kurokumo ×2 (poz. 50); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-#### Spięty Członek Klanu Kurokumo
-
-*Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 54 (+1,86 za poziom)                                                   |
-| Szybkość          | 1–3                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 70% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Zamach
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozcięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Ostre Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          2 |         +3 |      3 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          3 |         +5 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Wprawna Członkini Klanu Kurokumo
-
-*Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 42 (+1,45 za poziom)                                                   |
-| Szybkość          | 1–3                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 50% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Cięcie w Dół
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Odbite Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Skupione Uderzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +5 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Zdeterminowany Członek Klanu Kurokumo
-
-*Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 65 (+2,24 za poziom)                                                   |
-| Szybkość          | 2–4                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 60% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozcięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Skupione Uderzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Rozpadająca się Chmura
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          4 |         +6 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Zmęczona Członkini Klanu Kurokumo
-
-*Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 50 (+1,72 za poziom)                                                   |
-| Szybkość          | 2–4                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 50% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Przebijające Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +2 |      3 |    1 |
-
-##### Umiejętność: Precyzyjny cios
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Skupione Uderzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |        +10 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
+*Opis przy wcześniejszym spotkaniu: Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zdeterminowany Członek Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
 
 ### Etap 6
 
 - **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×2 (poz. 50); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-#### Zdeterminowany Członek Klanu Kurokumo
-
-*Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 65 (+2,24 za poziom)                                                   |
-| Szybkość          | 2–4                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 60% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozcięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Skupione Uderzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Rozpadająca się Chmura
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          4 |         +6 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Spięty Członek Klanu Kurokumo
-
-*Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 54 (+1,86 za poziom)                                                   |
-| Szybkość          | 1–3                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 70% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Zamach
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozcięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Ostre Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          2 |         +3 |      3 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          3 |         +5 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Wprawna Członkini Klanu Kurokumo
-
-*Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 42 (+1,45 za poziom)                                                   |
-| Szybkość          | 1–3                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 50% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Cięcie w Dół
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Odbite Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Skupione Uderzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +5 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Zmęczona Członkini Klanu Kurokumo
-
-*Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 50 (+1,72 za poziom)                                                   |
-| Szybkość          | 2–4                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 50% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Przebijające Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +2 |      3 |    1 |
-
-##### Umiejętność: Precyzyjny cios
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Skupione Uderzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |        +10 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
 
 ### Etap 7
 
 - **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×1 (poz. 50); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-#### Zdeterminowany Członek Klanu Kurokumo
-
-*Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 65 (+2,24 za poziom)                                                   |
-| Szybkość          | 2–4                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 60% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozcięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Skupione Uderzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Rozpadająca się Chmura
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          4 |         +6 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Spięty Członek Klanu Kurokumo
-
-*Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 54 (+1,86 za poziom)                                                   |
-| Szybkość          | 1–3                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 70% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Zamach
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozcięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Ostre Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          2 |         +3 |      3 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          3 |         +5 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Wprawna Członkini Klanu Kurokumo
-
-*Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 42 (+1,45 za poziom)                                                   |
-| Szybkość          | 1–3                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 50% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Cięcie w Dół
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Odbite Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Skupione Uderzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +5 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Zmęczona Członkini Klanu Kurokumo
-
-*Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 50 (+1,72 za poziom)                                                   |
-| Szybkość          | 2–4                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 50% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Przebijające Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +2 |      3 |    1 |
-
-##### Umiejętność: Precyzyjny cios
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Skupione Uderzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |        +10 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
 
 ### Etap 8
 
 - **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×1 (poz. 50); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-#### Zdeterminowany Członek Klanu Kurokumo
-
-*Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 65 (+2,24 za poziom)                                                   |
-| Szybkość          | 2–4                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 60% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozcięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Skupione Uderzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Rozpadająca się Chmura
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          4 |         +6 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Spięty Członek Klanu Kurokumo
-
-*Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 54 (+1,86 za poziom)                                                   |
-| Szybkość          | 1–3                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 70% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Zamach
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozcięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Ostre Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          2 |         +3 |      3 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          3 |         +5 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Wprawna Członkini Klanu Kurokumo
-
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 42 (+1,45 za poziom)                                                   |
-| Szybkość          | 1–3                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 50% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Cięcie w Dół
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Odbite Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Skupione Uderzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +5 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Zmęczona Członkini Klanu Kurokumo
-
-*Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 50 (+1,72 za poziom)                                                   |
-| Szybkość          | 2–4                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 50% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Przebijające Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +2 |      3 |    1 |
-
-##### Umiejętność: Precyzyjny cios
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Skupione Uderzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |        +10 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
 
 ### Etap 9
 
@@ -1051,7 +235,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatulum Gniewu
 
-*Wystąpienia: ×3 (poz. 50).*
+*Wystąpienia w tej części: ×13 w 8 spotkaniach (poz. 40, 50).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1090,7 +274,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatulum Przygnębienia
 
-*Wystąpienia: ×3 (poz. 50).*
+*Wystąpienia w tej części: ×11 w 7 spotkaniach (poz. 40, 50).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1129,7 +313,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatula Gniewu?
 
-*Wystąpienia: ×2 (poz. 50).*
+*Wystąpienia w tej części: ×17 w 9 spotkaniach (poz. 40, 50).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1180,7 +364,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatula Przygnębienia?
 
-*Wystąpienia: ×2 (poz. 50).*
+*Wystąpienia w tej części: ×14 w 8 spotkaniach (poz. 40, 50).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1233,193 +417,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Zdeterminowany Członek Klanu Kurokumo ×2 (poz. 50); Spięty Członek Klanu Kurokumo ×1 (poz. 50); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Spięty Członek Klanu Kurokumo ×1 (poz. 50) (wsparcie); Wprawna Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 50) (wsparcie); Jun, Kapitan Klanu Kurokumo ×1 (poz. 50) (wsparcie)
 
-#### Zdeterminowany Członek Klanu Kurokumo
-
-*Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 65 (+2,24 za poziom)                                                   |
-| Szybkość          | 2–4                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 60% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozcięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Skupione Uderzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Rozpadająca się Chmura
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          4 |         +6 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Spięty Członek Klanu Kurokumo
-
-*Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 54 (+1,86 za poziom)                                                   |
-| Szybkość          | 1–3                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 70% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Zamach
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozcięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Ostre Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          2 |         +3 |      3 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          3 |         +5 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Wprawna Członkini Klanu Kurokumo
-
-*Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 42 (+1,45 za poziom)                                                   |
-| Szybkość          | 1–3                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 50% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Cięcie w Dół
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Odbite Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Skupione Uderzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +5 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Zmęczona Członkini Klanu Kurokumo
-
-*Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 50 (+1,72 za poziom)                                                   |
-| Szybkość          | 2–4                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 50% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Przebijające Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +2 |      3 |    1 |
-
-##### Umiejętność: Precyzyjny cios
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Skupione Uderzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |        +10 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
+*Opis przy wcześniejszym spotkaniu: Zdeterminowany Członek Klanu Kurokumo, Spięty Członek Klanu Kurokumo, Wprawna Członkini Klanu Kurokumo, Zmęczona Członkini Klanu Kurokumo.*
 
 #### Jun, Kapitan Klanu Kurokumo
 
-*Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                               |
 | ----------------- | --------------------------------------------------------------------- |
@@ -1481,7 +483,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Zniekształcający Kim w Bambusowym Kapeluszu
 
-*Wystąpienia: ×1 (poz. 50).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -2635,7 +1637,7 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 
 #### Shi Huazhen
 
-*Wystąpienia: ×1 (poz. 52).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 52).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -2700,7 +1702,7 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 
 #### Shi Sijing
 
-*Wystąpienia: ×1 (poz. 53).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 53).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -2764,7 +1766,7 @@ przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Zmroczonego Rozbitego 
 
 #### Wang Qingshan
 
-*Wystąpienia: ×1 (poz. 53).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 53).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -2834,7 +1836,7 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 #### Xue Pan
 
-*Wystąpienia: ×1 (poz. 55).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -2896,7 +1898,7 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 #### Sinclair
 
-*Wystąpienia: ×1 (poz. 55).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -3202,7 +2204,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 #### Zielony Świt - Wątpliwość - β
 
-*Wystąpienia: ×11 (poz. 40) · też jako wsparcie.*
+*Wystąpienia w tej części: ×44 w 2 spotkaniach (poz. 40) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -3256,7 +2258,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 #### Zielony Świt - Wątpliwość - α
 
-*Wystąpienia: ×13 (poz. 40) · też jako wsparcie.*
+*Wystąpienia w tej części: ×44 w 2 spotkaniach (poz. 40) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -3310,7 +2312,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 #### Zielony Świt - Wątpliwość - γ
 
-*Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
+*Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 40) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -3364,7 +2366,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 #### Zielony Świt - Wątpliwość - δ
 
-*Wystąpienia: ×2 (poz. 40) · też jako wsparcie.*
+*Wystąpienia w tej części: ×7 w 2 spotkaniach (poz. 40) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -3420,229 +2422,15 @@ Szybkość w następnej turze jest ustalona na 10
 
 - **Fala 1:** Zielony Świt - Wątpliwość - β ×2 (poz. 40); Zielony Świt - Wątpliwość - α ×2 (poz. 40); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie)
 
-#### Zielony Świt - Wątpliwość - β
-
-*Wystąpienia: ×33 (poz. 40) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 30                    |
-| HP          | 38 (+6,06 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Wróg zwykły
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                                                  |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                        |
-| HP                | 38 (+6,06 za poziom)                                                                                                                                                                     |
-| Szybkość          | 1–4                                                                                                                                                                                      |
-| Progi przełamania | 50% / 0%                                                                                                                                                                                 |
-| Odporności        | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 |
-|                   |   (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                                       |
-
-*Opis:* Część
-
-##### Umiejętność: Pchnięcie (×4)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Przygniecenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Ból
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Zielony Świt - Wątpliwość - α
-
-*Wystąpienia: ×31 (poz. 40) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 30                    |
-| HP          | 38 (+6,06 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Wróg zwykły
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                                                  |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                        |
-| HP                | 38 (+6,06 za poziom)                                                                                                                                                                     |
-| Szybkość          | 1–4                                                                                                                                                                                      |
-| Progi przełamania | 50% / 0%                                                                                                                                                                                 |
-| Odporności        | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 |
-|                   |   (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                                       |
-
-*Opis:* Część
-
-##### Umiejętność: Pchnięcie (×4)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
-
-##### Umiejętność: Przygniecenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Ból
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      3 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |         +5 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Zielony Świt - Wątpliwość - γ
-
-*Wystąpienia: ×8 (poz. 40) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 30                    |
-| HP          | 38 (+6,06 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Wróg zwykły
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                                                  |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                        |
-| HP                | 38 (+6,06 za poziom)                                                                                                                                                                     |
-| Szybkość          | 1–4                                                                                                                                                                                      |
-| Progi przełamania | 50% / 0%                                                                                                                                                                                 |
-| Odporności        | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 |
-|                   |   (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                                       |
-
-*Opis:* Część
-
-##### Umiejętność: Pchnięcie (×4)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Przygniecenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          6 |         +4 |      2 |    1 |
-
-##### Umiejętność: Ból
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Zielony Świt - Wątpliwość - δ
-
-*Wystąpienia: ×5 (poz. 40) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 30                    |
-| HP          | 38 (+6,06 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Wróg zwykły
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                                                  |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                        |
-| HP                | 38 (+6,06 za poziom)                                                                                                                                                                     |
-| Szybkość          | 1–4                                                                                                                                                                                      |
-| Progi przełamania | 50% / 0%                                                                                                                                                                                 |
-| Odporności        | Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 |
-|                   |   (Zabójcza); Trwoga ×2 (Zabójcza)                                                                                                                                                       |
-
-*Opis:* Część
-
-##### Umiejętność: Pchnięcie (×4)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +3 |      2 |    1 |
-
-##### Umiejętność: Przygniecenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa |   Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | -----------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 | +5 / +5 / +2 |      3 |    1 |
-
-##### Umiejętność: Ból
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +3 |      4 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +3 |      2 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
+*Opis przy wcześniejszym spotkaniu: Zielony Świt - Wątpliwość - β, Zielony Świt - Wątpliwość - α, Zielony Świt - Wątpliwość - γ, Zielony Świt - Wątpliwość - δ.*
 
 ### Etap 5-52
 
-- **Fala 1:** Zielony Świt - Wątpliwość - β ×2 (poz. 20); Zielony Świt - Wątpliwość - α ×2 (poz. 20); Zielony Świt - Wątpliwość - β ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Świt - Wątpliwość - β (wariant 2) ×2 (poz. 20); Zielony Świt - Wątpliwość - α (wariant 2) ×2 (poz. 20); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - δ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - δ (wariant 2) ×1 (poz. 40) (wsparcie)
 
-#### Zielony Świt - Wątpliwość - β
+#### Zielony Świt - Wątpliwość - β (wariant 2)
 
-*Wystąpienia: ×11 (poz. 20, 25, 30, 33, 35) · też jako wsparcie.*
+*Wystąpienia w tej części: ×54 w 3 spotkaniach (poz. 20, 25, 27, 30, 33, 35, 37, 40) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                   |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
@@ -3682,9 +2470,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Zielony Świt - Wątpliwość - α
+#### Zielony Świt - Wątpliwość - α (wariant 2)
 
-*Wystąpienia: ×12 (poz. 20, 25, 30, 33, 35) · też jako wsparcie.*
+*Wystąpienia w tej części: ×55 w 3 spotkaniach (poz. 20, 25, 27, 30, 33, 35, 37, 40) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                   |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
@@ -3724,9 +2512,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Zielony Świt - Wątpliwość - γ
+#### Zielony Świt - Wątpliwość - γ (wariant 2)
 
-*Wystąpienia: ×5 (poz. 30, 33, 35) · też jako wsparcie.*
+*Wystąpienia w tej części: ×19 w 3 spotkaniach (poz. 27, 30, 33, 35, 37, 40) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                   |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
@@ -3766,9 +2554,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Zielony Świt - Wątpliwość - δ
+#### Zielony Świt - Wątpliwość - δ (wariant 2)
 
-*Wystąpienia: ×2 (poz. 35, 40) · też jako wsparcie.*
+*Wystąpienia w tej części: ×9 w 3 spotkaniach (poz. 33, 35, 40) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                   |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
@@ -3810,347 +2598,15 @@ Szybkość w następnej turze jest ustalona na 10
 
 ### Etap 5-53
 
-- **Fala 1:** Zielony Świt - Wątpliwość - β ×2 (poz. 20); Zielony Świt - Wątpliwość - α ×2 (poz. 20); Zielony Świt - Wątpliwość - β ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Świt - Wątpliwość - β (wariant 2) ×2 (poz. 20); Zielony Świt - Wątpliwość - α (wariant 2) ×2 (poz. 20); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 27) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - δ (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - δ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 37) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 40) (wsparcie); Zielony Świt - Wątpliwość - δ (wariant 2) ×1 (poz. 40) (wsparcie)
 
-#### Zielony Świt - Wątpliwość - β
-
-*Wystąpienia: ×32 (poz. 20, 25, 27, 30, 33, 35, 37, 40) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                   |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 30                                                                                                                        |
-| HP                | 10 (+2,4 za poziom)                                                                                                       |
-| Szybkość          | 2–5                                                                                                                       |
-| Sloty akcji       | start: 1/1/1 · maks. 1                                                                                                    |
-| Progi przełamania | 50%                                                                                                                       |
-| Typ paniki        | (brak danych)                                                                                                             |
-| Odporności        | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Wróg zwykły
-
-##### Umiejętność: Pchnięcie (×4)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Przygniecenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Ból
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Zielony Świt - Wątpliwość - α
-
-*Wystąpienia: ×31 (poz. 20, 25, 27, 30, 33, 35, 37, 40) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                   |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 30                                                                                                                        |
-| HP                | 10 (+1,6 za poziom)                                                                                                       |
-| Szybkość          | 2–5                                                                                                                       |
-| Sloty akcji       | start: 1/1/1 · maks. 1                                                                                                    |
-| Progi przełamania | 50%                                                                                                                       |
-| Typ paniki        | (brak danych)                                                                                                             |
-| Odporności        | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Wróg zwykły
-
-##### Umiejętność: Pchnięcie (×4)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
-
-##### Umiejętność: Przygniecenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Ból
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      3 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |         +5 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Zielony Świt - Wątpliwość - γ
-
-*Wystąpienia: ×9 (poz. 27, 30, 33, 35, 37, 40) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                   |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 30                                                                                                                        |
-| HP                | 10 (+3,2 za poziom)                                                                                                       |
-| Szybkość          | 2–5                                                                                                                       |
-| Sloty akcji       | start: 1/1/1 · maks. 1                                                                                                    |
-| Progi przełamania | 50%                                                                                                                       |
-| Typ paniki        | (brak danych)                                                                                                             |
-| Odporności        | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Wróg zwykły
-
-##### Umiejętność: Pchnięcie (×4)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Przygniecenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          6 |         +4 |      2 |    1 |
-
-##### Umiejętność: Ból
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Zielony Świt - Wątpliwość - δ
-
-*Wystąpienia: ×5 (poz. 33, 35, 40) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                   |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 30                                                                                                                        |
-| HP                | 10 (+4,3 za poziom)                                                                                                       |
-| Szybkość          | 2–5                                                                                                                       |
-| Sloty akcji       | start: 1/1/1 · maks. 1                                                                                                    |
-| Progi przełamania | 30%                                                                                                                       |
-| Typ paniki        | (brak danych)                                                                                                             |
-| Odporności        | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Wróg zwykły
-
-##### Umiejętność: Pchnięcie (×4)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +3 |      2 |    1 |
-
-##### Umiejętność: Przygniecenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa |   Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | -----------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 | +5 / +5 / +2 |      3 |    1 |
-
-##### Umiejętność: Ból
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +3 |      4 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +3 |      2 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
+*Opis przy wcześniejszym spotkaniu: Zielony Świt - Wątpliwość - β (wariant 2), Zielony Świt - Wątpliwość - α (wariant 2), Zielony Świt - Wątpliwość - γ (wariant 2), Zielony Świt - Wątpliwość - δ (wariant 2).*
 
 ### Etap 5-54
 
-- **Fala 1:** Zielony Świt - Wątpliwość - β ×2 (poz. 20); Zielony Świt - Wątpliwość - α ×2 (poz. 20); Zielony Świt - Wątpliwość - β ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - δ ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Świt - Wątpliwość - β (wariant 2) ×2 (poz. 20); Zielony Świt - Wątpliwość - α (wariant 2) ×2 (poz. 20); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 25) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 30) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 33) (wsparcie); Zielony Świt - Wątpliwość - δ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - β (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - γ (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - α (wariant 2) ×1 (poz. 35) (wsparcie); Zielony Świt - Wątpliwość - δ (wariant 2) ×1 (poz. 40) (wsparcie)
 
-#### Zielony Świt - Wątpliwość - β
-
-*Wystąpienia: ×11 (poz. 20, 25, 30, 33, 35) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                   |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 30                                                                                                                        |
-| HP                | 10 (+2,4 za poziom)                                                                                                       |
-| Szybkość          | 2–5                                                                                                                       |
-| Sloty akcji       | start: 1/1/1 · maks. 1                                                                                                    |
-| Progi przełamania | 50%                                                                                                                       |
-| Typ paniki        | (brak danych)                                                                                                             |
-| Odporności        | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Wróg zwykły
-
-##### Umiejętność: Pchnięcie (×4)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Przygniecenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Ból
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Zielony Świt - Wątpliwość - α
-
-*Wystąpienia: ×12 (poz. 20, 25, 30, 33, 35) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                   |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 30                                                                                                                        |
-| HP                | 10 (+1,6 za poziom)                                                                                                       |
-| Szybkość          | 2–5                                                                                                                       |
-| Sloty akcji       | start: 1/1/1 · maks. 1                                                                                                    |
-| Progi przełamania | 50%                                                                                                                       |
-| Typ paniki        | (brak danych)                                                                                                             |
-| Odporności        | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Wróg zwykły
-
-##### Umiejętność: Pchnięcie (×4)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +5 |      1 |    1 |
-
-##### Umiejętność: Przygniecenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Ból
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      3 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |         +5 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Zielony Świt - Wątpliwość - γ
-
-*Wystąpienia: ×5 (poz. 30, 33, 35) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                   |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 30                                                                                                                        |
-| HP                | 10 (+3,2 za poziom)                                                                                                       |
-| Szybkość          | 2–5                                                                                                                       |
-| Sloty akcji       | start: 1/1/1 · maks. 1                                                                                                    |
-| Progi przełamania | 50%                                                                                                                       |
-| Typ paniki        | (brak danych)                                                                                                             |
-| Odporności        | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Wróg zwykły
-
-##### Umiejętność: Pchnięcie (×4)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Przygniecenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          6 |         +4 |      2 |    1 |
-
-##### Umiejętność: Ból
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Zielony Świt - Wątpliwość - δ
-
-*Wystąpienia: ×2 (poz. 35, 40) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                   |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 30                                                                                                                        |
-| HP                | 10 (+4,3 za poziom)                                                                                                       |
-| Szybkość          | 2–5                                                                                                                       |
-| Sloty akcji       | start: 1/1/1 · maks. 1                                                                                                    |
-| Progi przełamania | 30%                                                                                                                       |
-| Typ paniki        | (brak danych)                                                                                                             |
-| Odporności        | Kłucie ×1,2; Obuch ×1,5; Gniew ×1,5 (Słaba); Żądza ×1,2; Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Wróg zwykły
-
-##### Umiejętność: Pchnięcie (×4)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +3 |      2 |    1 |
-
-##### Umiejętność: Przygniecenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa |   Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | -----------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 | +5 / +5 / +2 |      3 |    1 |
-
-##### Umiejętność: Ból
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +3 |      4 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +3 |      2 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
+*Opis przy wcześniejszym spotkaniu: Zielony Świt - Wątpliwość - β (wariant 2), Zielony Świt - Wątpliwość - α (wariant 2), Zielony Świt - Wątpliwość - γ (wariant 2), Zielony Świt - Wątpliwość - δ (wariant 2).*
 
 ## Część: Część `exme`
 
@@ -6325,1309 +4781,55 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 - **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Gniewu? ×2 (poz. 40); Peccatula Przygnębienia? ×1 (poz. 40)
 
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Peccatulum Przygnębienia
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
-| Szybkość          | 4–6                                                                                                                                                        |
-| Progi przełamania | 60%                                                                                                                                                        |
-| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Strzelanie Serią
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Wybuchająca Przygnębienie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
-
-#### Peccatula Gniewu?
-
-*Wystąpienia: ×2 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 75 (+2,6 za poziom)                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                         |
-| Progi przełamania | 50% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wbicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bicz Ogonem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wdmuchnięcie Tchnienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
-
-#### Peccatula Przygnębienia?
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 69 (+2,36 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 69 (+2,36 za poziom)                                                                                                                          |
-| Szybkość          | 2–4                                                                                                                                           |
-| Progi przełamania | 50% / 0%                                                                                                                                      |
-| Odporności        | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wpadnięcie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
-
-##### Umiejętność: Zgryzienie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Wodna Bomba
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          6 |        +10 |      1 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Przygnębienia, Peccatula Gniewu?, Peccatula Przygnębienia?.*
 
 ### Etap 30
 
 - **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Gniewu? ×1 (poz. 40); Peccatula Przygnębienia? ×2 (poz. 40)
 
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Peccatulum Przygnębienia
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
-| Szybkość          | 4–6                                                                                                                                                        |
-| Progi przełamania | 60%                                                                                                                                                        |
-| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Strzelanie Serią
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Wybuchająca Przygnębienie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
-
-#### Peccatula Gniewu?
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 75 (+2,6 za poziom)                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                         |
-| Progi przełamania | 50% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wbicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bicz Ogonem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wdmuchnięcie Tchnienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
-
-#### Peccatula Przygnębienia?
-
-*Wystąpienia: ×2 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 69 (+2,36 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 69 (+2,36 za poziom)                                                                                                                          |
-| Szybkość          | 2–4                                                                                                                                           |
-| Progi przełamania | 50% / 0%                                                                                                                                      |
-| Odporności        | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wpadnięcie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
-
-##### Umiejętność: Zgryzienie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Wodna Bomba
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          6 |        +10 |      1 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Przygnębienia, Peccatula Gniewu?, Peccatula Przygnębienia?.*
 
 ### Etap 31
 
 - **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatula Gniewu? ×2 (poz. 40); Peccatula Przygnębienia? ×2 (poz. 40)
 
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Peccatula Gniewu?
-
-*Wystąpienia: ×2 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 75 (+2,6 za poziom)                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                         |
-| Progi przełamania | 50% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wbicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bicz Ogonem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wdmuchnięcie Tchnienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
-
-#### Peccatula Przygnębienia?
-
-*Wystąpienia: ×2 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 69 (+2,36 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 69 (+2,36 za poziom)                                                                                                                          |
-| Szybkość          | 2–4                                                                                                                                           |
-| Progi przełamania | 50% / 0%                                                                                                                                      |
-| Odporności        | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wpadnięcie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
-
-##### Umiejętność: Zgryzienie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Wodna Bomba
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          6 |        +10 |      1 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatula Gniewu?, Peccatula Przygnębienia?.*
 
 ### Etap 32
 
 - **Fala 1:** Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Gniewu? ×2 (poz. 40); Peccatula Przygnębienia? ×2 (poz. 40)
 
-#### Peccatulum Przygnębienia
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
-| Szybkość          | 4–6                                                                                                                                                        |
-| Progi przełamania | 60%                                                                                                                                                        |
-| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Strzelanie Serią
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Wybuchająca Przygnębienie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
-
-#### Peccatula Gniewu?
-
-*Wystąpienia: ×2 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 75 (+2,6 za poziom)                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                         |
-| Progi przełamania | 50% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wbicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bicz Ogonem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wdmuchnięcie Tchnienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
-
-#### Peccatula Przygnębienia?
-
-*Wystąpienia: ×2 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 69 (+2,36 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 69 (+2,36 za poziom)                                                                                                                          |
-| Szybkość          | 2–4                                                                                                                                           |
-| Progi przełamania | 50% / 0%                                                                                                                                      |
-| Odporności        | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wpadnięcie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
-
-##### Umiejętność: Zgryzienie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Wodna Bomba
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          6 |        +10 |      1 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Przygnębienia, Peccatula Gniewu?, Peccatula Przygnębienia?.*
 
 ### Etap 33
 
 - **Fala 1:** Peccatulum Gniewu ×2 (poz. 40); Peccatulum Przygnębienia ×1 (poz. 40); Peccatula Gniewu? ×1 (poz. 40); Peccatula Przygnębienia? ×1 (poz. 40)
 
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×2 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Peccatulum Przygnębienia
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
-| Szybkość          | 4–6                                                                                                                                                        |
-| Progi przełamania | 60%                                                                                                                                                        |
-| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Strzelanie Serią
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Wybuchająca Przygnębienie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
-
-#### Peccatula Gniewu?
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 75 (+2,6 za poziom)                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                         |
-| Progi przełamania | 50% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wbicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bicz Ogonem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wdmuchnięcie Tchnienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
-
-#### Peccatula Przygnębienia?
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 69 (+2,36 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 69 (+2,36 za poziom)                                                                                                                          |
-| Szybkość          | 2–4                                                                                                                                           |
-| Progi przełamania | 50% / 0%                                                                                                                                      |
-| Odporności        | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wpadnięcie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
-
-##### Umiejętność: Zgryzienie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Wodna Bomba
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          6 |        +10 |      1 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Przygnębienia, Peccatula Gniewu?, Peccatula Przygnębienia?.*
 
 ### Etap 34
 
 - **Fala 1:** Peccatulum Gniewu ×1 (poz. 40); Peccatulum Przygnębienia ×2 (poz. 40); Peccatula Gniewu? ×1 (poz. 40); Peccatula Przygnębienia? ×1 (poz. 40)
 
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Peccatulum Przygnębienia
-
-*Wystąpienia: ×2 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
-| Szybkość          | 4–6                                                                                                                                                        |
-| Progi przełamania | 60%                                                                                                                                                        |
-| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Strzelanie Serią
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Wybuchająca Przygnębienie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
-
-#### Peccatula Gniewu?
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 75 (+2,6 za poziom)                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                         |
-| Progi przełamania | 50% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wbicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bicz Ogonem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wdmuchnięcie Tchnienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
-
-#### Peccatula Przygnębienia?
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 69 (+2,36 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 69 (+2,36 za poziom)                                                                                                                          |
-| Szybkość          | 2–4                                                                                                                                           |
-| Progi przełamania | 50% / 0%                                                                                                                                      |
-| Odporności        | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wpadnięcie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
-
-##### Umiejętność: Zgryzienie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Wodna Bomba
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          6 |        +10 |      1 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Przygnębienia, Peccatula Gniewu?, Peccatula Przygnębienia?.*
 
 ### Etap 35
 
 - **Fala 1:** Peccatulum Gniewu ×2 (poz. 40); Peccatula Gniewu? ×3 (poz. 40)
 
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×2 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Peccatula Gniewu?
-
-*Wystąpienia: ×3 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 75 (+2,6 za poziom)                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                         |
-| Progi przełamania | 50% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wbicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bicz Ogonem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wdmuchnięcie Tchnienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatula Gniewu?.*
 
 ### Etap 36
 
 - **Fala 1:** Peccatulum Gniewu ×2 (poz. 40); Peccatula Przygnębienia? ×3 (poz. 40)
 
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×2 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Peccatula Przygnębienia?
-
-*Wystąpienia: ×3 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 69 (+2,36 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 69 (+2,36 za poziom)                                                                                                                          |
-| Szybkość          | 2–4                                                                                                                                           |
-| Progi przełamania | 50% / 0%                                                                                                                                      |
-| Odporności        | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wpadnięcie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
-
-##### Umiejętność: Zgryzienie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Wodna Bomba
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          6 |        +10 |      1 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatula Przygnębienia?.*
 
 ### Etap 37
 
 - **Fala 1:** Peccatulum Przygnębienia ×2 (poz. 40); Peccatula Gniewu? ×3 (poz. 40)
 
-#### Peccatulum Przygnębienia
-
-*Wystąpienia: ×2 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
-| Szybkość          | 4–6                                                                                                                                                        |
-| Progi przełamania | 60%                                                                                                                                                        |
-| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Strzelanie Serią
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Wybuchająca Przygnębienie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
-
-#### Peccatula Gniewu?
-
-*Wystąpienia: ×3 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 75 (+2,6 za poziom)                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                         |
-| Progi przełamania | 50% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wbicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bicz Ogonem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wdmuchnięcie Tchnienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Przygnębienia, Peccatula Gniewu?.*
 
 ## Część: Część `bossraid-exme`
 
@@ -9668,11 +6870,11 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 ### Etap 60003
 
-- **Fala 1:** Sprzątacz Miasta A ×2 (poz. 65); Sprzątacz Miasta B ×2 (poz. 65); Sprzątacz Miasta C ×1 (poz. 65); Sprzątacz Miasta D ×1 (poz. 65); Sprzątacz Miasta A ×1 (poz. 65) (wsparcie); Sprzątacz Miasta B ×1 (poz. 65) (wsparcie); Sprzątacz Miasta C ×1 (poz. 65) (wsparcie); Sprzątacz Miasta D ×1 (poz. 65) (wsparcie)
+- **Fala 1:** Sprzątacz Miasta A ×2 (poz. 65); Sprzątacz Miasta B ×2 (poz. 65); Sprzątacz Miasta B ×1 (poz. 65); Sprzątacz Miasta A ×1 (poz. 65); Sprzątacz Miasta A ×1 (poz. 65) (wsparcie); Sprzątacz Miasta B ×1 (poz. 65) (wsparcie); Sprzątacz Miasta B ×1 (poz. 65) (wsparcie); Sprzątacz Miasta A ×1 (poz. 65) (wsparcie)
 
 #### Sprzątacz Miasta A
 
-*Wystąpienia: ×3 (poz. 65) · też jako wsparcie.*
+*Wystąpienia w tej części: ×5 w 1 spotkaniu (poz. 65) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                 |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
@@ -9718,7 +6920,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 #### Sprzątacz Miasta B
 
-*Wystąpienia: ×3 (poz. 65) · też jako wsparcie.*
+*Wystąpienia w tej części: ×5 w 1 spotkaniu (poz. 65) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                 |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
@@ -9765,104 +6967,6 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          6 |         +4 |      2 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Sprzątacz Miasta C
-
-*Wystąpienia: ×2 (poz. 65) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 1                                                                                                                       |
-| HP                | 82 (+2,83 za poziom)                                                                                                    |
-| Szybkość          | 2–6                                                                                                                     |
-| Sloty akcji       | start: 1 · maks. 1                                                                                                      |
-| Progi przełamania | 25%                                                                                                                     |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                          |
-| Typ paniki        | Noc w Zaułkach                                                                                                          |
-| Odporności        | Kłucie ×2; Obuch ×0,75; Żądza ×1,75; Pycha ×1,75; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Leczenia HP] i 1 [Wrażliwość]
-**Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku], 2 [Wzrost Leczenia HP] i 1 [Wrażliwość]
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Wydobycie Paliwa (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zamiatanie Zaułków (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: 333..1973
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          2 |         +4 |      2 |    1 |
-
-##### Umiejętność: Dla rodziny
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: blok |         10 |         +5 |      1 |    1 |
-
-##### Umiejętność: Noc w Zaułkach
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +4 |      2 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Sprzątacz Miasta D
-
-*Wystąpienia: ×2 (poz. 65) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 1                                                                                                                       |
-| HP                | 82 (+2,83 za poziom)                                                                                                    |
-| Szybkość          | 2–6                                                                                                                     |
-| Sloty akcji       | start: 1 · maks. 1                                                                                                      |
-| Progi przełamania | 25%                                                                                                                     |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                          |
-| Typ paniki        | Noc w Zaułkach                                                                                                          |
-| Odporności        | Kłucie ×2; Obuch ×0,75; Żądza ×1,75; Pycha ×1,75; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Leczenia HP] i 1 [Wrażliwość]
-**Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku], 2 [Wzrost Leczenia HP] i 1 [Wrażliwość]
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Wydobycie Paliwa (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zamiatanie Zaułków (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Wywóz Śmieci
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +5 |      2 |    1 |
-
-##### Umiejętność: 333..1973
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          2 |         +4 |      2 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -9872,7 +6976,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 #### Pies Stróżujący Zaułków
 
-*Wystąpienia: ×1 (poz. 65).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
 | Parametr   | Wartość                 |
 | ---------- | ----------------------- |
@@ -9993,7 +7097,7 @@ wszystkie Umiejętności ataku Psa Stróżującego Zaułków zostają w tej turz
 
 #### Czteronogi
 
-*Wystąpienia: ×4 (poz. 65).*
+*Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 65).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -10057,7 +7161,7 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 #### Elegancki Worek Krwi
 
-*Wystąpienia: ×6 (poz. 58) · też jako wsparcie.*
+*Wystąpienia w tej części: ×15 w 4 spotkaniach (poz. 50, 58, 100) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                          |
 | ----------------- | -------------------------------------------------------------------------------- |
@@ -10112,7 +7216,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 #### Przystrojony Worek Krwi
 
-*Wystąpienia: ×6 (poz. 58) · też jako wsparcie.*
+*Wystąpienia w tej części: ×15 w 4 spotkaniach (poz. 50, 58, 100) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                          |
 | ----------------- | -------------------------------------------------------------------------------- |
@@ -10171,7 +7275,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 #### Worek Krwi z Bolesnej Parady
 
-*Wystąpienia: ×6 (poz. 58) · też jako wsparcie.*
+*Wystąpienia w tej części: ×6 w 1 spotkaniu (poz. 58) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                          |
 | ----------------- | -------------------------------------------------------------------------------- |
@@ -10225,7 +7329,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 #### Worek Krwi z Tylnej Parady
 
-*Wystąpienia: ×6 (poz. 58) · też jako wsparcie.*
+*Wystąpienia w tej części: ×6 w 1 spotkaniu (poz. 58) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                          |
 | ----------------- | -------------------------------------------------------------------------------- |
@@ -10279,59 +7383,11 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 ### Etap 60009
 
-- **Fala 1:** Upiorny Worek Krwi ×4 (poz. 58); Złowrogi Worek Krwi ×4 (poz. 58); Upiorny Worek Krwi ×2 (poz. 58) (wsparcie); Złowrogi Worek Krwi ×2 (poz. 58) (wsparcie)
+- **Fala 1:** Upiorny Worek Krwi ×4 (poz. 58); Upiorny Worek Krwi ×4 (poz. 58); Upiorny Worek Krwi ×2 (poz. 58) (wsparcie); Upiorny Worek Krwi ×2 (poz. 58) (wsparcie)
 
 #### Upiorny Worek Krwi
 
-*Wystąpienia: ×6 (poz. 58) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                          |
-| ----------------- | -------------------------------------------------------------------------------- |
-| Poziom            | 1                                                                                |
-| HP                | 80 (+2,76 za poziom)                                                             |
-| Szybkość          | 1–3                                                                              |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
-| Progi przełamania | 70% / 30% / 0%                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki        | Żądza Krwi                                                                       |
-| Odporności        | Cięcie ×0,75; Kłucie ×0,5; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
-**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
-
-*Opis:* jednostka
-
-##### Umiejętność: Smagnięcie z Twardej Krwi
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wymach z Twardej Krwi
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          6 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
-zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
-
-#### Złowrogi Worek Krwi
-
-*Wystąpienia: ×6 (poz. 58) · też jako wsparcie.*
+*Wystąpienia w tej części: ×12 w 1 spotkaniu (poz. 58) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                          |
 | ----------------- | -------------------------------------------------------------------------------- |
@@ -10383,7 +7439,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 #### Pracownik Le Rouge [Napromieniony]
 
-*Wystąpienia: ×2 (poz. 63).*
+*Wystąpienia w tej części: ×5 w 3 spotkaniach (poz. 63).*
 
 | Parametr          | Wartość                                                                          |
 | ----------------- | -------------------------------------------------------------------------------- |
@@ -10445,69 +7501,11 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 - **Fala 1:** Pracownik Le Rouge [Napromieniony] ×2 (poz. 63); Pracownik Le Noir [Napromieniony] ×2 (poz. 63)
 
-#### Pracownik Le Rouge [Napromieniony]
-
-*Wystąpienia: ×2 (poz. 63).*
-
-| Parametr          | Wartość                                                                          |
-| ----------------- | -------------------------------------------------------------------------------- |
-| Poziom            | 63                                                                               |
-| HP                | 120 (+4,14 za poziom)                                                            |
-| Szybkość          | 2–5                                                                              |
-| Sloty akcji       | start: 2/2/2/2 · maks. 3                                                         |
-| Progi przełamania | 30% / 0%                                                                         |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki        | Porzucić Skórę!                                                                  |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
-**Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
-
-##### Umiejętność: Szywanie
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Tłoczenie
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Potrójny Ścieg
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Agresywny Marketing
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          7 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Przemiana Materii** — Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [Pulsacja]
-
-zyskuje 1 [Pulsacja] za każde 10 łącznie zużytych Liczników [Pulsacja] tej jednostki w tej walce
-- **Le Rouge: Żakiet** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
-
-Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładowanie], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładowanie] (1 raz na Umiejętność atakującego)
-za każde uruchomienie powyższego efektu zyskuje 1 [Wzrost Poziomu Ataku]
-Początek tury: zużywa do 5 nadmiarowych Liczników [Pulsacja] tej jednostki powyżej 15, aby przywrócić (zużyte Liczniki [Pulsacja])% HP
-- **Desperacja** — Początek tury: przy 3+ Siły [Pulsacja] i 10+ Licznika [Pulsacja] używa potężnej Umiejętności
-
-Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
-- **Słyszę… głos innego boga…!** — Na początku etapu: zyskuje [Promienie Słońca]
-- Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
-
-Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
+*Opis przy wcześniejszym spotkaniu: Pracownik Le Rouge [Napromieniony].*
 
 #### Pracownik Le Noir [Napromieniony]
 
-*Wystąpienia: ×2 (poz. 63).*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 63).*
 
 | Parametr          | Wartość                                                                          |
 | ----------------- | -------------------------------------------------------------------------------- |
@@ -10560,343 +7558,19 @@ Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 
 - **Fala 1:** Elegancki Worek Krwi ×2 (poz. 50); Przystrojony Worek Krwi ×2 (poz. 50)
 
-#### Elegancki Worek Krwi
-
-*Wystąpienia: ×2 (poz. 50).*
-
-| Parametr          | Wartość                                                                          |
-| ----------------- | -------------------------------------------------------------------------------- |
-| Poziom            | 1                                                                                |
-| HP                | 56 (+1,93 za poziom)                                                             |
-| Szybkość          | 1–4                                                                              |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
-| Progi przełamania | 70% / 30% / 0%                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki        | Żądza Krwi                                                                       |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
-**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
-
-*Opis:* jednostka
-
-##### Umiejętność: Dźgnięcie z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Cięcie z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          8 |         +7 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          2 |         +9 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
-zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
-
-#### Przystrojony Worek Krwi
-
-*Wystąpienia: ×2 (poz. 50).*
-
-| Parametr          | Wartość                                                                          |
-| ----------------- | -------------------------------------------------------------------------------- |
-| Poziom            | 1                                                                                |
-| HP                | 56 (+1,93 za poziom)                                                             |
-| Szybkość          | 1–4                                                                              |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
-| Progi przełamania | 70% / 30% / 0%                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki        | Żądza Krwi                                                                       |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
-**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
-
-*Opis:* jednostka
-
-##### Umiejętność: Klin z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Rąbnięcie z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Wzmocnione Rąbnięcie z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |         10 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
-zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
+*Opis przy wcześniejszym spotkaniu: Elegancki Worek Krwi, Przystrojony Worek Krwi.*
 
 ### Etap 60013
 
 - **Fala 1:** Elegancki Worek Krwi ×3 (poz. 100); Przystrojony Worek Krwi ×3 (poz. 100)
 
-#### Elegancki Worek Krwi
-
-*Wystąpienia: ×3 (poz. 100).*
-
-| Parametr          | Wartość                                                                          |
-| ----------------- | -------------------------------------------------------------------------------- |
-| Poziom            | 1                                                                                |
-| HP                | 56 (+1,93 za poziom)                                                             |
-| Szybkość          | 1–4                                                                              |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
-| Progi przełamania | 70% / 30% / 0%                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki        | Żądza Krwi                                                                       |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
-**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
-
-*Opis:* jednostka
-
-##### Umiejętność: Dźgnięcie z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Cięcie z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          8 |         +7 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          2 |         +9 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
-zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
-
-#### Przystrojony Worek Krwi
-
-*Wystąpienia: ×3 (poz. 100).*
-
-| Parametr          | Wartość                                                                          |
-| ----------------- | -------------------------------------------------------------------------------- |
-| Poziom            | 1                                                                                |
-| HP                | 56 (+1,93 za poziom)                                                             |
-| Szybkość          | 1–4                                                                              |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
-| Progi przełamania | 70% / 30% / 0%                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki        | Żądza Krwi                                                                       |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
-**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
-
-*Opis:* jednostka
-
-##### Umiejętność: Klin z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Rąbnięcie z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Wzmocnione Rąbnięcie z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |         10 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
-zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
+*Opis przy wcześniejszym spotkaniu: Elegancki Worek Krwi, Przystrojony Worek Krwi.*
 
 ### Etap 60014
 
 - **Fala 1:** Elegancki Worek Krwi ×4 (poz. 58); Przystrojony Worek Krwi ×4 (poz. 58)
 
-#### Elegancki Worek Krwi
-
-*Wystąpienia: ×4 (poz. 58).*
-
-| Parametr          | Wartość                                                                          |
-| ----------------- | -------------------------------------------------------------------------------- |
-| Poziom            | 1                                                                                |
-| HP                | 56 (+1,93 za poziom)                                                             |
-| Szybkość          | 1–4                                                                              |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
-| Progi przełamania | 70% / 30% / 0%                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki        | Żądza Krwi                                                                       |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
-**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
-
-*Opis:* jednostka
-
-##### Umiejętność: Dźgnięcie z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Cięcie z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Wzmocnione Cięcie z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          8 |         +7 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          2 |         +9 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
-zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
-
-#### Przystrojony Worek Krwi
-
-*Wystąpienia: ×4 (poz. 58).*
-
-| Parametr          | Wartość                                                                          |
-| ----------------- | -------------------------------------------------------------------------------- |
-| Poziom            | 1                                                                                |
-| HP                | 56 (+1,93 za poziom)                                                             |
-| Szybkość          | 1–4                                                                              |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                         |
-| Progi przełamania | 70% / 30% / 0%                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki        | Żądza Krwi                                                                       |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
-**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
-
-*Opis:* jednostka
-
-##### Umiejętność: Klin z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Rąbnięcie z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Wzmocnione Rąbnięcie z Twardej Krwi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |         10 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wysysanie Krwi** — przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Twardnienie Krwi** — po zakończeniu Ataku: jeżeli cel ma 8+ [Krwawienie], zyskuje 1 [Skrzepnięta Krew]
-- **Pragnienie Krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Zakrwawione Ostrza Nożyc** — przy 1+ [Zakrwawione Ostrza Nożyc], ostrza nożyc są wzmocnione.
-- **Worek Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
-zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa Uczta] o 30
+*Opis przy wcześniejszym spotkaniu: Elegancki Worek Krwi, Przystrojony Worek Krwi.*
 
 ### Etap 60015
 
@@ -10904,7 +7578,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 
 #### Spragniony Kaki
 
-*Wystąpienia: ×3 (poz. 58) · też jako wsparcie.*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 58) · też jako wsparcie.*
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
@@ -10954,7 +7628,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 #### Głodny Kaki
 
-*Wystąpienia: ×3 (poz. 58) · też jako wsparcie.*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 58) · też jako wsparcie.*
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
@@ -11006,7 +7680,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 #### Potwór z Dzbana z Talizmanem
 
-*Wystąpienia: ×3 (poz. 58) · też jako wsparcie.*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 58) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -11051,7 +7725,7 @@ jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
 #### Przybity Potwór z Dzbana
 
-*Wystąpienia: ×3 (poz. 58) · też jako wsparcie.*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 58) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -11099,65 +7773,7 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozdarcie] i 1 Licznika [Rozdarc
 
 - **Fala 1:** Pracownik Le Rouge [Napromieniony] ×1 (poz. 63)
 
-#### Pracownik Le Rouge [Napromieniony]
-
-*Wystąpienia: ×1 (poz. 63).*
-
-| Parametr          | Wartość                                                                          |
-| ----------------- | -------------------------------------------------------------------------------- |
-| Poziom            | 63                                                                               |
-| HP                | 120 (+4,14 za poziom)                                                            |
-| Szybkość          | 2–5                                                                              |
-| Sloty akcji       | start: 2/2/2/2 · maks. 3                                                         |
-| Progi przełamania | 30% / 0%                                                                         |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
-| Typ paniki        | Porzucić Skórę!                                                                  |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
-**Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
-
-##### Umiejętność: Szywanie
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Tłoczenie
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Potrójny Ścieg
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Agresywny Marketing
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          7 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Przemiana Materii** — Przy pierwszym pojawieniu się w walce zyskuje 10 Licznika [Pulsacja]
-
-zyskuje 1 [Pulsacja] za każde 10 łącznie zużytych Liczników [Pulsacja] tej jednostki w tej walce
-- **Le Rouge: Żakiet** — Koniec tury: zyskuje lub traci do 10 Licznika [Pulsacja]
-
-Przy trafieniu, jeżeli atakujący użył Umiejętności zyskujących [Ładowanie], przenosi na atakującego 1 Licznika [Pulsacja] jako 1 Licznika [Ładowanie] (1 raz na Umiejętność atakującego)
-za każde uruchomienie powyższego efektu zyskuje 1 [Wzrost Poziomu Ataku]
-Początek tury: zużywa do 5 nadmiarowych Liczników [Pulsacja] tej jednostki powyżej 15, aby przywrócić (zużyte Liczniki [Pulsacja])% HP
-- **Desperacja** — Początek tury: przy 3+ Siły [Pulsacja] i 10+ Licznika [Pulsacja] używa potężnej Umiejętności
-
-Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
-- **Słyszę… głos innego boga…!** — Na początku etapu: zyskuje [Promienie Słońca]
-- Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
-
-Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
+*Opis przy wcześniejszym spotkaniu: Pracownik Le Rouge [Napromieniony].*
 
 ### Etap 60018
 
@@ -11165,7 +7781,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 #### L'Inamovible
 
-*Wystąpienia: ×1 (poz. 63).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 63).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -11237,7 +7853,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 #### Pracownik Le Rouge Mimosa
 
-*Wystąpienia: ×5 (poz. 63) · też jako wsparcie.*
+*Wystąpienia w tej części: ×5 w 1 spotkaniu (poz. 63) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -11293,11 +7909,11 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 ### Etap 60019
 
-- **Fala 1:** Mine, Patriarcha Trzeciej Rodziny Klanu Kurokumo ×1 (poz. 63); Jun, Kapitan Klanu Kurokumo ×1 (poz. 63); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 63); Wprawna Członkini Klanu Kurokumo ×1 (poz. 63); Spięty Członek Klanu Kurokumo ×1 (poz. 63); Zdeterminowany Członek Klanu Kurokumo ×1 (poz. 63); Wprawna Członkini Klanu Kurokumo ×1 (poz. 63) (wsparcie); Zmęczona Członkini Klanu Kurokumo ×1 (poz. 63) (wsparcie)
+- **Fala 1:** Mine, Patriarcha Trzeciej Rodziny Klanu Kurokumo ×1 (poz. 63); Jun, Kapitan Klanu Kurokumo (wariant 2) ×1 (poz. 63); Zmęczona Członkini Klanu Kurokumo (wariant 2) ×1 (poz. 63); Wprawna Członkini Klanu Kurokumo (wariant 2) ×1 (poz. 63); Spięty Członek Klanu Kurokumo (wariant 2) ×1 (poz. 63); Zdeterminowany Członek Klanu Kurokumo (wariant 2) ×1 (poz. 63); Wprawna Członkini Klanu Kurokumo (wariant 2) ×1 (poz. 63) (wsparcie); Zmęczona Członkini Klanu Kurokumo (wariant 2) ×1 (poz. 63) (wsparcie)
 
 #### Mine, Patriarcha Trzeciej Rodziny Klanu Kurokumo
 
-*Wystąpienia: ×1 (poz. 63).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 63).*
 
 | Parametr          | Wartość                                                                                                                                           |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -11384,9 +8000,9 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **za każdym razem, gdy sojusznicza jednostka z Klanu Kurokumo zostaje pokonana, Minimalna i Maksymalna Szybkość Mine, Patriarchy Trzeciej Rodziny Klanu Kurokumo +1 (każda maks. +5)**
 
-#### Jun, Kapitan Klanu Kurokumo
+#### Jun, Kapitan Klanu Kurokumo (wariant 2)
 
-*Wystąpienia: ×1 (poz. 63).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 63).*
 
 | Parametr          | Wartość                                                                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -11446,9 +8062,9 @@ po zmianie wzoru zyskuje następujące efekty:
 - Maks. HP +75%, usunięcie jednego Progu Przełamania (30%)
 - **otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)**
 
-#### Zmęczona Członkini Klanu Kurokumo
+#### Zmęczona Członkini Klanu Kurokumo (wariant 2)
 
-*Wystąpienia: ×2 (poz. 63) · też jako wsparcie.*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 63) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                  |
 | ----------------- | -------------------------------------------------------- |
@@ -11492,9 +8108,9 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Wprawna Członkini Klanu Kurokumo
+#### Wprawna Członkini Klanu Kurokumo (wariant 2)
 
-*Wystąpienia: ×2 (poz. 63) · też jako wsparcie.*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 63) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                  |
 | ----------------- | -------------------------------------------------------- |
@@ -11538,9 +8154,9 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Spięty Członek Klanu Kurokumo
+#### Spięty Członek Klanu Kurokumo (wariant 2)
 
-*Wystąpienia: ×1 (poz. 63).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 63).*
 
 | Parametr          | Wartość                                                  |
 | ----------------- | -------------------------------------------------------- |
@@ -11584,9 +8200,9 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Zdeterminowany Członek Klanu Kurokumo
+#### Zdeterminowany Członek Klanu Kurokumo (wariant 2)
 
-*Wystąpienia: ×1 (poz. 63).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 63).*
 
 | Parametr          | Wartość                                                  |
 | ----------------- | -------------------------------------------------------- |
@@ -11641,7 +8257,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 #### Zielony Gnom
 
-*Wystąpienia: ×6 (poz. 50).*
+*Wystąpienia w tej części: ×28 w 7 spotkaniach (poz. 50) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -11684,7 +8300,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 #### Czerwony Gnom
 
-*Wystąpienia: ×4 (poz. 50).*
+*Wystąpienia w tej części: ×31 w 8 spotkaniach (poz. 50) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -11727,7 +8343,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 #### Czarny Gnom
 
-*Wystąpienia: ×2 (poz. 50).*
+*Wystąpienia w tej części: ×16 w 7 spotkaniach (poz. 50) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -11770,7 +8386,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 #### Dodoru
 
-*Wystąpienia: ×1 (poz. 50).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
 | Parametr          | Wartość                                                                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -11821,451 +8437,29 @@ po zmianie wzoru zyskuje następujące efekty:
 
 - **Fala 1:** Zielony Gnom ×3 (poz. 50); Czerwony Gnom ×2 (poz. 50); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie)
 
-#### Zielony Gnom
-
-*Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 42 (+1,45 za poziom)                                                                                                                                       |
-| Szybkość          | 1–4                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
-| Progi przełamania | 60% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Człowiek-om! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: Złapać Ich-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
-
-##### Umiejętność: Om, Om!!
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Czerwony Gnom
-
-*Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 45 (+1,55 za poziom)                                                                                                                                       |
-| Szybkość          | 1–3                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
-| Progi przełamania | 70% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Świeżuteńkie Mięsko-om (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Żwawy Jak Trzeba-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom.*
 
 ### Etap 5
 
 - **Fala 1:** Czerwony Gnom ×3 (poz. 50); Czarny Gnom ×2 (poz. 50); Czerwony Gnom ×1 (poz. 50) (wsparcie); Czarny Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Czarny Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie)
 
-#### Czerwony Gnom
-
-*Wystąpienia: ×6 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 45 (+1,55 za poziom)                                                                                                                                       |
-| Szybkość          | 1–3                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
-| Progi przełamania | 70% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Świeżuteńkie Mięsko-om (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Żwawy Jak Trzeba-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Czarny Gnom
-
-*Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 48 (+1,66 za poziom)                                                                                                                                       |
-| Szybkość          | 1–2                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
-| Progi przełamania | 50% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Zrobię z Was Mebel-om! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ruchy z Tym-om!
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Hum hum~
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+*Opis przy wcześniejszym spotkaniu: Czerwony Gnom, Czarny Gnom.*
 
 ### Etap 6
 
 - **Fala 1:** Zielony Gnom ×3 (poz. 50); Czarny Gnom ×2 (poz. 50); Czerwony Gnom ×1 (poz. 50) (wsparcie); Czarny Gnom ×1 (poz. 50) (wsparcie); Czarny Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie)
 
-#### Zielony Gnom
-
-*Wystąpienia: ×3 (poz. 50).*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 42 (+1,45 za poziom)                                                                                                                                       |
-| Szybkość          | 1–4                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
-| Progi przełamania | 60% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Człowiek-om! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: Złapać Ich-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
-
-##### Umiejętność: Om, Om!!
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Czarny Gnom
-
-*Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 48 (+1,66 za poziom)                                                                                                                                       |
-| Szybkość          | 1–2                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
-| Progi przełamania | 50% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Zrobię z Was Mebel-om! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ruchy z Tym-om!
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Hum hum~
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Czerwony Gnom
-
-*Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 45 (+1,55 za poziom)                                                                                                                                       |
-| Szybkość          | 1–3                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
-| Progi przełamania | 70% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Świeżuteńkie Mięsko-om (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Żwawy Jak Trzeba-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czarny Gnom, Czerwony Gnom.*
 
 ### Etap 7
 
 - **Fala 1:** Czerwony Gnom ×3 (poz. 50); Czarny Gnom ×2 (poz. 50); Zielony Gnom ×1 (poz. 50) (wsparcie); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Czarny Gnom ×1 (poz. 50) (wsparcie); Gnom Kierownik ×1 (poz. 50) (wsparcie)
 
-#### Czerwony Gnom
-
-*Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 45 (+1,55 za poziom)                                                                                                                                       |
-| Szybkość          | 1–3                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
-| Progi przełamania | 70% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Świeżuteńkie Mięsko-om (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Żwawy Jak Trzeba-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Czarny Gnom
-
-*Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 48 (+1,66 za poziom)                                                                                                                                       |
-| Szybkość          | 1–2                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
-| Progi przełamania | 50% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Zrobię z Was Mebel-om! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ruchy z Tym-om!
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Hum hum~
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Zielony Gnom
-
-*Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 42 (+1,45 za poziom)                                                                                                                                       |
-| Szybkość          | 1–4                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
-| Progi przełamania | 60% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Człowiek-om! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: Złapać Ich-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
-
-##### Umiejętność: Om, Om!!
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+*Opis przy wcześniejszym spotkaniu: Czerwony Gnom, Czarny Gnom, Zielony Gnom.*
 
 #### Gnom Kierownik
 
-*Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×7 w 4 spotkaniach (poz. 50) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -12316,557 +8510,29 @@ po zmianie wzoru zyskuje następujące efekty:
 
 - **Fala 1:** Zielony Gnom ×2 (poz. 50); Czerwony Gnom ×2 (poz. 50); Czarny Gnom ×1 (poz. 50); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Gnom Kierownik ×1 (poz. 50) (wsparcie)
 
-#### Zielony Gnom
-
-*Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 42 (+1,45 za poziom)                                                                                                                                       |
-| Szybkość          | 1–4                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
-| Progi przełamania | 60% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Człowiek-om! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: Złapać Ich-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
-
-##### Umiejętność: Om, Om!!
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Czerwony Gnom
-
-*Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 45 (+1,55 za poziom)                                                                                                                                       |
-| Szybkość          | 1–3                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
-| Progi przełamania | 70% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Świeżuteńkie Mięsko-om (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Żwawy Jak Trzeba-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Czarny Gnom
-
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 48 (+1,66 za poziom)                                                                                                                                       |
-| Szybkość          | 1–2                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
-| Progi przełamania | 50% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Zrobię z Was Mebel-om! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ruchy z Tym-om!
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Hum hum~
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Gnom Kierownik
-
-*Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 79 (+2,72 za poziom)                                                                                                                                       |
-| Szybkość          | 2–5                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                     |
-| Progi przełamania | 45% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Porwę Was-om! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Złoto Znalezione-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Materiał Lokalny-om!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom Kierownik.*
 
 ### Etap 9
 
 - **Fala 1:** Zielony Gnom ×2 (poz. 50); Czerwony Gnom ×1 (poz. 50); Czarny Gnom ×1 (poz. 50); Gnom Kierownik ×1 (poz. 50); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Gnom Kierownik ×1 (poz. 50) (wsparcie)
 
-#### Zielony Gnom
-
-*Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 42 (+1,45 za poziom)                                                                                                                                       |
-| Szybkość          | 1–4                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
-| Progi przełamania | 60% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Człowiek-om! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: Złapać Ich-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
-
-##### Umiejętność: Om, Om!!
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Czerwony Gnom
-
-*Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 45 (+1,55 za poziom)                                                                                                                                       |
-| Szybkość          | 1–3                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
-| Progi przełamania | 70% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Świeżuteńkie Mięsko-om (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Żwawy Jak Trzeba-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Czarny Gnom
-
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 48 (+1,66 za poziom)                                                                                                                                       |
-| Szybkość          | 1–2                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
-| Progi przełamania | 50% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Zrobię z Was Mebel-om! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ruchy z Tym-om!
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Hum hum~
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Gnom Kierownik
-
-*Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 79 (+2,72 za poziom)                                                                                                                                       |
-| Szybkość          | 2–5                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                     |
-| Progi przełamania | 45% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Porwę Was-om! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Złoto Znalezione-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Materiał Lokalny-om!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom Kierownik.*
 
 ### Etap 10
 
 - **Fala 1:** Zielony Gnom ×2 (poz. 50); Czerwony Gnom ×1 (poz. 50); Czarny Gnom ×1 (poz. 50); Gnom Kierownik ×1 (poz. 50); Zielony Gnom ×1 (poz. 50) (wsparcie); Zielony Gnom ×1 (poz. 50) (wsparcie); Czerwony Gnom ×1 (poz. 50) (wsparcie); Gnom Kierownik ×1 (poz. 50) (wsparcie); Gnom Kierownik ×1 (poz. 50) (wsparcie)
 
-#### Zielony Gnom
-
-*Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 42 (+1,45 za poziom)                                                                                                                                       |
-| Szybkość          | 1–4                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
-| Progi przełamania | 60% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Człowiek-om! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: Złapać Ich-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
-
-##### Umiejętność: Om, Om!!
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Czerwony Gnom
-
-*Wystąpienia: ×2 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 45 (+1,55 za poziom)                                                                                                                                       |
-| Szybkość          | 1–3                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
-| Progi przełamania | 70% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Świeżuteńkie Mięsko-om (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Żwawy Jak Trzeba-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Czarny Gnom
-
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 48 (+1,66 za poziom)                                                                                                                                       |
-| Szybkość          | 1–2                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                     |
-| Progi przełamania | 50% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Zrobię z Was Mebel-om! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ruchy z Tym-om!
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Hum hum~
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Gnom Kierownik
-
-*Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 79 (+2,72 za poziom)                                                                                                                                       |
-| Szybkość          | 2–5                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                     |
-| Progi przełamania | 45% / 0%                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                                                 |
-| Odporności        | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Porwę Was-om! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Złoto Znalezione-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Materiał Lokalny-om!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Świeży Człowieeek!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mojeee-ee** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom Kierownik.*
 
 ### Etap 11
 
-- **Fala 1:** Zielony Gnom ×1 (poz. 50); Czerwony Gnom ×1 (poz. 50); Czarny Gnom ×1 (poz. 50)
-- **Fala 2:** Zielony Gnom ×1 (poz. 50); Czerwony Gnom ×1 (poz. 50); Gnom Kierownik ×2 (poz. 50)
+- **Fala 1:** Zielony Gnom (wariant 2) ×1 (poz. 50); Czerwony Gnom (wariant 2) ×1 (poz. 50); Czarny Gnom (wariant 2) ×1 (poz. 50)
+- **Fala 2:** Zielony Gnom (wariant 2) ×1 (poz. 50); Czerwony Gnom (wariant 2) ×1 (poz. 50); Gnom Kierownik (wariant 2) ×2 (poz. 50)
 - **Fala 3:** Santata ×1 (poz. 50)
 
-#### Zielony Gnom
+#### Zielony Gnom (wariant 2)
 
-*Wystąpienia: ×2 (poz. 50).*
+*Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -12914,9 +8580,9 @@ po zmianie wzoru zyskuje następujące efekty:
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          3 |         +3 |      2 |    1 |
 
-#### Czerwony Gnom
+#### Czerwony Gnom (wariant 2)
 
-*Wystąpienia: ×2 (poz. 50).*
+*Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -12964,9 +8630,9 @@ po zmianie wzoru zyskuje następujące efekty:
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
 
-#### Czarny Gnom
+#### Czarny Gnom (wariant 2)
 
-*Wystąpienia: ×1 (poz. 50).*
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -13014,9 +8680,9 @@ po zmianie wzoru zyskuje następujące efekty:
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
 
-#### Gnom Kierownik
+#### Gnom Kierownik (wariant 2)
 
-*Wystąpienia: ×2 (poz. 50).*
+*Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -13072,7 +8738,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 #### Santata
 
-*Wystąpienia: ×1 (poz. 50).*
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -13154,297 +8820,11 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 ### Etap 13
 
-- **Fala 1:** Zielony Gnom ×1 (poz. 50); Czerwony Gnom ×1 (poz. 50); Czarny Gnom ×1 (poz. 50)
-- **Fala 2:** Zielony Gnom ×1 (poz. 50); Czerwony Gnom ×1 (poz. 50); Gnom Kierownik ×2 (poz. 50)
+- **Fala 1:** Zielony Gnom (wariant 2) ×1 (poz. 50); Czerwony Gnom (wariant 2) ×1 (poz. 50); Czarny Gnom (wariant 2) ×1 (poz. 50)
+- **Fala 2:** Zielony Gnom (wariant 2) ×1 (poz. 50); Czerwony Gnom (wariant 2) ×1 (poz. 50); Gnom Kierownik (wariant 2) ×2 (poz. 50)
 - **Fala 3:** Santata ×1 (poz. 50)
 
-#### Zielony Gnom
-
-*Wystąpienia: ×2 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 52 (+1,61 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 52 (+1,61 za poziom)                                                                                                                                       |
-| Szybkość          | 1–4                                                                                                                                                        |
-| Progi przełamania | 60% / 0%                                                                                                                                                   |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Człowiek-om! (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: Złapać Ich-om! (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
-
-##### Umiejętność: Om, Om!!
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +3 |      2 |    1 |
-
-#### Czerwony Gnom
-
-*Wystąpienia: ×2 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 52 (+1,61 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 52 (+1,61 za poziom)                                                                                                                                       |
-| Szybkość          | 1–3                                                                                                                                                        |
-| Progi przełamania | 70% / 0%                                                                                                                                                   |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Świeżuteńkie Mięsko-om (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Żwawy Jak Trzeba-om! (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
-
-#### Czarny Gnom
-
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 52 (+1,61 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 52 (+1,61 za poziom)                                                                                                                                       |
-| Szybkość          | 1–2                                                                                                                                                        |
-| Progi przełamania | 50% / 0%                                                                                                                                                   |
-| Odporności        | Kłucie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Zrobię z Was Mebel-om! (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ruchy z Tym-om! (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Hum hum~
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-#### Gnom Kierownik
-
-*Wystąpienia: ×2 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 78 (+2,67 za poziom)                           |
-| Sloty akcji  | start: 2 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 78 (+2,67 za poziom)                                                                                                                                       |
-| Szybkość          | 1–4                                                                                                                                                        |
-| Progi przełamania | 45% / 0%                                                                                                                                                   |
-| Odporności        | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Porwę Was-om! (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Złoto Znalezione-om! (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Materiał Lokalny-om!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +8 |      1 |    1 |
-
-#### Santata
-
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 264 (+10 za poziom)                            |
-| Sloty akcji  | start: 5 · maks. 5                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 211 (+8 za poziom)                                                                                                                                 |
-| Szybkość          | 2–5                                                                                                                                                |
-| Progi przełamania | 30% / 0% / -10%                                                                                                                                    |
-| Odporności        | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,2; Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Worek z Prezentami
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 51 (+1,94 za poziom)                                                                                                                               |
-| Szybkość          | 2–5                                                                                                                                                |
-| Progi przełamania | 20% / 0% / -10%                                                                                                                                    |
-| Odporności        | Kłucie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,2; Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: (bez nazwy)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |         +3 |      1 |    1 |
-
-##### Umiejętność: (bez nazwy)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: (bez nazwy)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          6 |         +8 |      1 |    1 |
-
-##### Umiejętność: Pakuję
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          9 |         +3 |      3 |    1 |
-
-##### Umiejętność: (bez nazwy)
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         80 |        +20 |      1 |    1 |
-
-**Pasywki:**
-
-- **Rechot Santaty** — przy 10+ Licznika [Ładowanie], zyskuje [HO! HO! HO!] w następnej turze.
-przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
-- **Gaśnięcie Światełek** — traci wszystkie Liczniki [Ładowanie], gdy przechodzi w Przełamanie.
-- **Rozproszony Oddech** — traci 1 [Oddech], gdy otrzymuje trafienie od Umiejętności ataku
-- **NIE MOGĘ ZAPAKOWAĆ PREZENTÓW!!** — Moc Bazowa „Pakuję” -2, jeżeli Część „Worek z Prezentami” została zniszczona.
+*Opis przy wcześniejszym spotkaniu: Zielony Gnom (wariant 2), Czerwony Gnom (wariant 2), Czarny Gnom (wariant 2), Gnom Kierownik (wariant 2), Santata.*
 
 ## Część: Wydarzenie: Nowy Rok (`91-16`)
 
@@ -13454,7 +8834,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 #### Podstępny Fikser Biura Trzech Toporów
 
-*Wystąpienia: ×2 (poz. 45).*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 45).*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -13499,7 +8879,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 #### Niezgrabny Fikser Biura Trzech Toporów
 
-*Wystąpienia: ×3 (poz. 45).*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 45).*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -13548,7 +8928,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 #### Twardo Wyglądający Nieznajomy
 
-*Wystąpienia: ×6 (poz. 43) · też jako wsparcie.*
+*Wystąpienia w tej części: ×10 w 2 spotkaniach (poz. 43) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                            |
 | ----------------- | ------------------------------------------------------------------ |
@@ -13591,7 +8971,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 #### Nieznajomy o Ostrym Spojrzeniu
 
-*Wystąpienia: ×4 (poz. 43) · też jako wsparcie.*
+*Wystąpienia w tej części: ×10 w 2 spotkaniach (poz. 43) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                            |
 | ----------------- | ------------------------------------------------------------------ |
@@ -13636,91 +9016,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 - **Fala 1:** Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43); Twardo Wyglądający Nieznajomy ×1 (poz. 43); Twardo Wyglądający Nieznajomy ×1 (poz. 43); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43) (wsparcie); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43) (wsparcie); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 43) (wsparcie); Twardo Wyglądający Nieznajomy ×1 (poz. 43) (wsparcie); Twardo Wyglądający Nieznajomy ×1 (poz. 43) (wsparcie)
 
-#### Nieznajomy o Ostrym Spojrzeniu
-
-*Wystąpienia: ×6 (poz. 43) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                            |
-| ----------------- | ------------------------------------------------------------------ |
-| Poziom            | 1                                                                  |
-| HP                | 76 (+2,62 za poziom)                                               |
-| Szybkość          | 1–3                                                                |
-| Progi przełamania | 50% / 10%                                                          |
-| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -20                     |
-| Typ paniki        | Wzburzenie                                                         |
-| Odporności        | Cięcie ×2; Obuch ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozcięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Ranienie Mięśnia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +3 |      2 |    1 |
-
-##### Umiejętność: Szybkie Uderzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +6 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          5 |         +3 |      1 |    1 |
-
-#### Twardo Wyglądający Nieznajomy
-
-*Wystąpienia: ×4 (poz. 43) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                            |
-| ----------------- | ------------------------------------------------------------------ |
-| Poziom            | 1                                                                  |
-| HP                | 76 (+2,62 za poziom)                                               |
-| Szybkość          | 1–3                                                                |
-| Progi przełamania | 50% / 10%                                                          |
-| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -20                     |
-| Typ paniki        | Wzburzenie                                                         |
-| Odporności        | Cięcie ×2; Obuch ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozcięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Ranienie Nogi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Atak na Oślep
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: kontra |          5 |         +3 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Nieznajomy o Ostrym Spojrzeniu, Twardo Wyglądający Nieznajomy.*
 
 ### Etap 8 · Wataha Heishou
 
@@ -13728,7 +9024,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 #### Wataha Heishou - Mao: Lekki Cios
 
-*Wystąpienia: ×3 (poz. 60).*
+*Wystąpienia w tej części: ×5 w 2 spotkaniach (poz. 60).*
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
@@ -13773,7 +9069,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 #### Wataha Heishou - Mao: Mroczny Cios
 
-*Wystąpienia: ×2 (poz. 60).*
+*Wystąpienia w tej części: ×5 w 2 spotkaniach (poz. 60).*
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
@@ -13820,95 +9116,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 - **Fala 1:** Wataha Heishou - Mao: Lekki Cios ×2 (poz. 60); Wataha Heishou - Mao: Mroczny Cios ×3 (poz. 60)
 
-#### Wataha Heishou - Mao: Lekki Cios
-
-*Wystąpienia: ×2 (poz. 60).*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 1                                                                      |
-| HP                | 75 (+2,59 za poziom)                                                   |
-| Szybkość          | 3–5                                                                    |
-| Progi przełamania | 70% / 25%                                                              |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Podstęp                                                                |
-| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
-**Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Niespodziewane Uderzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Powstrzymanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          3 |         +5 |      2 |    1 |
-
-##### Umiejętność: Strzał Piór
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Zamachnięcie
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | obrona: kontra |          3 |         +8 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Wataha Heishou - Mao: Mroczny Cios
-
-*Wystąpienia: ×3 (poz. 60).*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 1                                                                      |
-| HP                | 75 (+2,59 za poziom)                                                   |
-| Szybkość          | 3–5                                                                    |
-| Progi przełamania | 70% / 25%                                                              |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Podstęp                                                                |
-| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
-**Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Pościg
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Przytłoczenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          3 |         +5 |      2 |    1 |
-
-##### Umiejętność: Cios z Cienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Zamachnięcie
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | obrona: kontra |          3 |         +8 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
+*Opis przy wcześniejszym spotkaniu: Wataha Heishou - Mao: Lekki Cios, Wataha Heishou - Mao: Mroczny Cios.*
 
 ### Etap 10 · Niespodziewany Wróg
 
@@ -13918,7 +9126,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 #### Zilu
 
-*Wystąpienia: ×1 (poz. 75).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 75).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -13985,7 +9193,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 #### Surowy Młodszy Brat Środkowego Palca
 
-*Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
+*Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 40) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -14053,7 +9261,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 #### Krzepki Młodszy Brat Środkowego Palca
 
-*Wystąpienia: ×3 (poz. 40) · też jako wsparcie.*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 40) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -14120,7 +9328,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 #### Ricardo
 
-*Wystąpienia: ×1 (poz. 60).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -14220,7 +9428,7 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 #### Młodszy Brat Werner
 
-*Wystąpienia: ×1 (poz. 50).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -14283,13 +9491,13 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 ### Etap 11 · Noc w Zaułkach
 
-- **Fala 1:** Sprzątacz Miasta A ×2 (poz. 50); Sprzątacz Miasta B ×2 (poz. 50); Sprzątacz Miasta C ×1 (poz. 50); Sprzątacz Miasta D ×2 (poz. 50); Sprzątacz Miasta A ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B ×1 (poz. 50) (wsparcie); Sprzątacz Miasta C ×1 (poz. 50) (wsparcie); Sprzątacz Miasta D ×1 (poz. 50) (wsparcie); Sprzątacz Miasta A ×1 (poz. 50) (wsparcie); Sprzątacz Miasta C ×1 (poz. 50) (wsparcie); Sprzątacz Miasta D ×1 (poz. 50) (wsparcie)
-- **Fala 2:** Sprzątacz Miasta A ×2 (poz. 50); Sprzątacz Miasta B ×2 (poz. 50); Sprzątacz Miasta C ×2 (poz. 50); Sprzątacz Miasta D ×1 (poz. 50); Sprzątacz Miasta B ×1 (poz. 50) (wsparcie); Sprzątacz Miasta C ×1 (poz. 50) (wsparcie); Sprzątacz Miasta D ×1 (poz. 50) (wsparcie); Sprzątacz Miasta A ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B ×1 (poz. 50) (wsparcie); Sprzątacz Miasta C ×1 (poz. 50) (wsparcie); Sprzątacz Miasta D ×1 (poz. 50) (wsparcie)
-- **Fala 3:** Sprzątacz Miasta A ×2 (poz. 50); Sprzątacz Miasta B ×1 (poz. 50); Sprzątacz Miasta C ×2 (poz. 50); Sprzątacz Miasta D ×1 (poz. 50); Sprzątacz Miasta A ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B ×1 (poz. 50) (wsparcie); Sprzątacz Miasta C ×1 (poz. 50) (wsparcie); Sprzątacz Miasta D ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B ×1 (poz. 50) (wsparcie); Sprzątacz Miasta D ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Sprzątacz Miasta A (wariant 2) ×2 (poz. 50); Sprzątacz Miasta B (wariant 2) ×2 (poz. 50); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50); Sprzątacz Miasta A (wariant 2) ×2 (poz. 50); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie)
+- **Fala 2:** Sprzątacz Miasta A (wariant 2) ×2 (poz. 50); Sprzątacz Miasta B (wariant 2) ×2 (poz. 50); Sprzątacz Miasta B (wariant 2) ×2 (poz. 50); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie)
+- **Fala 3:** Sprzątacz Miasta A (wariant 2) ×2 (poz. 50); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50); Sprzątacz Miasta B (wariant 2) ×2 (poz. 50); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta B (wariant 2) ×1 (poz. 50) (wsparcie); Sprzątacz Miasta A (wariant 2) ×1 (poz. 50) (wsparcie)
 
-#### Sprzątacz Miasta A
+#### Sprzątacz Miasta A (wariant 2)
 
-*Wystąpienia: ×10 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×20 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
@@ -14333,9 +9541,9 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-#### Sprzątacz Miasta B
+#### Sprzątacz Miasta B (wariant 2)
 
-*Wystąpienia: ×10 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×20 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
@@ -14382,104 +9590,6 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          8 |         +4 |      2 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Sprzątacz Miasta C
-
-*Wystąpienia: ×10 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 1                                                                      |
-| HP                | 100 (+0,21 za poziom)                                                  |
-| Szybkość          | 2–6                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 25%                                                                    |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Noc w Zaułkach                                                         |
-| Odporności        | Kłucie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Leczenia HP] i 1 [Wrażliwość]
-**Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku], 2 [Wzrost Leczenia HP] i 1 [Wrażliwość]
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Wydobycie Paliwa (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zamiatanie Zaułków (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: 333..1973
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Dla rodziny
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: blok |         10 |         +5 |      1 |    1 |
-
-##### Umiejętność: Noc w Zaułkach
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          8 |         +4 |      2 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Sprzątacz Miasta D
-
-*Wystąpienia: ×10 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 1                                                                      |
-| HP                | 80 (+0,19 za poziom)                                                   |
-| Szybkość          | 2–6                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 25%                                                                    |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Noc w Zaułkach                                                         |
-| Odporności        | Kłucie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Leczenia HP] i 1 [Wrażliwość]
-**Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku], 2 [Wzrost Leczenia HP] i 1 [Wrażliwość]
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Wydobycie Paliwa (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zamiatanie Zaułków (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Wywóz Śmieci
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: 333..1973
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -14491,7 +9601,7 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 #### Kkomi i Vergilius?
 
-*Wystąpienia: ×1 (poz. 50).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |

@@ -1,6 +1,6 @@
 # Limbus Company — 8.5-EX: Pielgrzymka dobrej woli — deploymenty misji
 
-Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-20`
 
@@ -10,7 +10,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Ślizgacz Morskiej Niziny
 
-*Wystąpienia: ×12 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×86 w 12 spotkaniach (poz. 50) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -44,9 +44,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×3 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
 
+*Opis przy wcześniejszym spotkaniu: Ślizgacz Morskiej Niziny.*
+
 #### Biegacz Wybrzeża
 
-*Wystąpienia: ×12 (poz. 48) · też jako wsparcie.*
+*Wystąpienia w tej części: ×106 w 10 spotkaniach (poz. 48) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -74,109 +76,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 **Pasywki:**
 
 - **Groza Otchłani** — nakłada o 1 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-
-#### Ślizgacz Morskiej Niziny
-
-*Wystąpienia: ×8 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 55                                                                                                                                                       |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                     |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Standardowy Wróg
-
-##### Umiejętność: Rozbicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozrzucanie Strzępów
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Groza Otchłani** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
 
 ### Etap 5 · Mała Fala
 
 - **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Żniwiarz Morskiej Niecki ×1 (poz. 57); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie)
 
-#### Biegacz Wybrzeża
-
-*Wystąpienia: ×11 (poz. 48) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 55                                                                                                                                                       |
-| HP                | 20 (+1,2 za poziom)                                                                                                                                      |
-| Szybkość          | 3–5                                                                                                                                                      |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Standardowy Wróg
-
-##### Umiejętność: Gryzienie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Natarcie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          3 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **Groza Otchłani** — nakłada o 1 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-
-#### Ślizgacz Morskiej Niziny
-
-*Wystąpienia: ×8 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 55                                                                                                                                                       |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                     |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Standardowy Wróg
-
-##### Umiejętność: Rozbicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozrzucanie Strzępów
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Groza Otchłani** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża, Ślizgacz Morskiej Niziny.*
 
 #### Żniwiarz Morskiej Niecki
 
-*Wystąpienia: ×1 (poz. 57).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57).*
 
 | Parametr          | Wartość                                                                                                                                       |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -224,11 +133,11 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ### Etap 6 · Inkwizytor
 
-- **Fala 1:** Biegacz Wybrzeża ×3 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
-#### Biegacz Wybrzeża
+#### Biegacz Wybrzeża (wariant 2)
 
-*Wystąpienia: ×10 (poz. 48) · też jako wsparcie.*
+*Wystąpienia w tej części: ×162 w 22 spotkaniach (poz. 48) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -265,9 +174,9 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          3 |         +6 |      1 |    1 |
 
-#### Ślizgacz Morskiej Niziny
+#### Ślizgacz Morskiej Niziny (wariant 2)
 
-*Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×116 w 22 spotkaniach (poz. 50) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -306,7 +215,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 #### Założyciel Głębin
 
-*Wystąpienia: ×2 (poz. 52) · też jako wsparcie.*
+*Wystąpienia w tej części: ×64 w 22 spotkaniach (poz. 52) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -345,7 +254,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 #### Wydzielacz Głębin
 
-*Wystąpienia: ×2 (poz. 54) · też jako wsparcie.*
+*Wystąpienia w tej części: ×42 w 20 spotkaniach (poz. 54) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -388,7 +297,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 #### Zwinny Wyznawca Głębin
 
-*Wystąpienia: ×3 (poz. 50).*
+*Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -441,7 +350,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 #### Wytrwały Wyznawca Głębin
 
-*Wystąpienia: ×3 (poz. 50).*
+*Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -494,7 +403,7 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 #### Fabius
 
-*Wystąpienia: ×1 (poz. 50).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -558,89 +467,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ### Etap 8 · Porozumienie Trójstronne
 
-- **Fala 1:** Biegacz Wybrzeża ×2 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Żniwiarz Morskiej Niecki ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Żniwiarz Morskiej Niecki (wariant 2) ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie)
 
-#### Biegacz Wybrzeża
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Założyciel Głębin, Wydzielacz Głębin.*
 
-*Wystąpienia: ×2 (poz. 48).*
+#### Żniwiarz Morskiej Niecki (wariant 2)
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 20 (+1,2 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 20 (+1,2 za poziom)                                                                                                                                      |
-| Szybkość          | 3–5                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Gryzienie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Natarcie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          3 |         +6 |      1 |    1 |
-
-#### Ślizgacz Morskiej Niziny
-
-*Wystąpienia: ×8 (poz. 50) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 16 (+1,12 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                     |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozbicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozrzucanie Strzępów
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
-
-#### Żniwiarz Morskiej Niecki
-
-*Wystąpienia: ×1 (poz. 57).*
+*Wystąpienia w tej części: ×10 w 7 spotkaniach (poz. 57) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -682,455 +515,18 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: kontra |          4 |         +3 |      2 |    1 |
-
-#### Założyciel Głębin
-
-*Wystąpienia: ×6 (poz. 52) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 36 (+2,8 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 36 (+2,8 za poziom)                                                                                                                                      |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 40% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozcinający Zagryz
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Nieustanne Żerowanie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |         +3 |      3 |    1 |
-
-#### Wydzielacz Głębin
-
-*Wystąpienia: ×3 (poz. 54) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 18 (+1,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 18 (+1,6 za poziom)                                                                                                                           |
-| Szybkość          | 1–2                                                                                                                                           |
-| Progi przełamania | 40% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przebicie Życia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +2 |      3 |    3 |
-
-##### Umiejętność: Wyrzut
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          4 |         +3 |      3 |    3 |
 
 ### Etap 9 · Operacja Odbicia Latarni
 
-- **Fala 1:** Biegacz Wybrzeża ×3 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Żniwiarz Morskiej Niecki ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Żniwiarz Morskiej Niecki (wariant 2) ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie)
 
-#### Biegacz Wybrzeża
-
-*Wystąpienia: ×12 (poz. 48) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 20 (+1,2 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 20 (+1,2 za poziom)                                                                                                                                      |
-| Szybkość          | 3–5                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Gryzienie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Natarcie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          3 |         +6 |      1 |    1 |
-
-#### Ślizgacz Morskiej Niziny
-
-*Wystąpienia: ×10 (poz. 50) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 16 (+1,12 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                     |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozbicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozrzucanie Strzępów
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
-
-#### Żniwiarz Morskiej Niecki
-
-*Wystąpienia: ×1 (poz. 57).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 40 (+5 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Standardowy Wróg
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 40 (+5 za poziom)                                                                                                                             |
-| Szybkość          | 1–1                                                                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Skrawkowanie Życia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +3 |      2 |    1 |
-
-##### Umiejętność: Furia
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          8 |         +2 |      3 |    1 |
-
-##### Umiejętność: Zbiór Substancji Odżywczych
-
-| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: kontra |          4 |         +3 |      2 |    1 |
-
-#### Założyciel Głębin
-
-*Wystąpienia: ×2 (poz. 52) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 36 (+2,8 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 36 (+2,8 za poziom)                                                                                                                                      |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 40% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozcinający Zagryz
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Nieustanne Żerowanie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |         +3 |      3 |    1 |
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Żniwiarz Morskiej Niecki (wariant 2), Założyciel Głębin.*
 
 ### Etap 10 · Wzburzone Fale
 
-- **Fala 1:** Biegacz Wybrzeża ×2 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Żniwiarz Morskiej Niecki ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Żniwiarz Morskiej Niecki ×1 (poz. 57) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Żniwiarz Morskiej Niecki (wariant 2) ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Żniwiarz Morskiej Niecki (wariant 2) ×1 (poz. 57) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie)
 
-#### Biegacz Wybrzeża
-
-*Wystąpienia: ×9 (poz. 48) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 20 (+1,2 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 20 (+1,2 za poziom)                                                                                                                                      |
-| Szybkość          | 3–5                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Gryzienie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Natarcie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          3 |         +6 |      1 |    1 |
-
-#### Ślizgacz Morskiej Niziny
-
-*Wystąpienia: ×9 (poz. 50) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 16 (+1,12 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                     |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozbicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozrzucanie Strzępów
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
-
-#### Żniwiarz Morskiej Niecki
-
-*Wystąpienia: ×2 (poz. 57) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 40 (+5 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Standardowy Wróg
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 40 (+5 za poziom)                                                                                                                             |
-| Szybkość          | 1–1                                                                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Skrawkowanie Życia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +3 |      2 |    1 |
-
-##### Umiejętność: Furia
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          8 |         +2 |      3 |    1 |
-
-##### Umiejętność: Zbiór Substancji Odżywczych
-
-| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: kontra |          4 |         +3 |      2 |    1 |
-
-#### Założyciel Głębin
-
-*Wystąpienia: ×2 (poz. 52) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 36 (+2,8 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 36 (+2,8 za poziom)                                                                                                                                      |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 40% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozcinający Zagryz
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Nieustanne Żerowanie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |         +3 |      3 |    1 |
-
-#### Wydzielacz Głębin
-
-*Wystąpienia: ×3 (poz. 54) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 18 (+1,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 18 (+1,6 za poziom)                                                                                                                           |
-| Szybkość          | 1–2                                                                                                                                           |
-| Progi przełamania | 40% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przebicie Życia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +2 |      3 |    3 |
-
-##### Umiejętność: Wyrzut
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          4 |         +3 |      3 |    3 |
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Żniwiarz Morskiej Niecki (wariant 2), Założyciel Głębin, Wydzielacz Głębin.*
 
 ### Etap 11 · Rycerz z Baśni
 
@@ -1138,7 +534,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 #### Ostatni Rycerz
 
-*Wystąpienia: ×1 (poz. 85).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -1388,319 +784,14 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 ### Etap 12 · Rhodes Island
 
-- **Fala 1:** Biegacz Wybrzeża ×1 (poz. 48); Ślizgacz Morskiej Niziny ×1 (poz. 50); Żniwiarz Morskiej Niecki ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Zwinny Wyznawca Głębin ×1 (poz. 50); Wytrwały Wyznawca Głębin ×1 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
-- **Fala 2:** Zwinny Wyznawca Głębin ×2 (poz. 50); Wytrwały Wyznawca Głębin ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Fabius ×1 (poz. 55); Biegacz Wybrzeża ×2 (poz. 48) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×1 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50); Żniwiarz Morskiej Niecki (wariant 2) ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Zwinny Wyznawca Głębin ×1 (poz. 50); Wytrwały Wyznawca Głębin ×1 (poz. 50); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+- **Fala 2:** Zwinny Wyznawca Głębin ×2 (poz. 50); Wytrwały Wyznawca Głębin ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Fabius (wariant 2) ×1 (poz. 55); Biegacz Wybrzeża (wariant 2) ×2 (poz. 48) (wsparcie)
 
-#### Biegacz Wybrzeża
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Żniwiarz Morskiej Niecki (wariant 2), Założyciel Głębin, Wydzielacz Głębin, Zwinny Wyznawca Głębin, Wytrwały Wyznawca Głębin.*
 
-*Wystąpienia: ×10 (poz. 48) · też jako wsparcie.*
+#### Fabius (wariant 2)
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 20 (+1,2 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 20 (+1,2 za poziom)                                                                                                                                      |
-| Szybkość          | 3–5                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Gryzienie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Natarcie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          3 |         +6 |      1 |    1 |
-
-#### Ślizgacz Morskiej Niziny
-
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 16 (+1,12 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                     |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozbicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozrzucanie Strzępów
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
-
-#### Żniwiarz Morskiej Niecki
-
-*Wystąpienia: ×1 (poz. 57).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 40 (+5 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Standardowy Wróg
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 40 (+5 za poziom)                                                                                                                             |
-| Szybkość          | 1–1                                                                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Skrawkowanie Życia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +3 |      2 |    1 |
-
-##### Umiejętność: Furia
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          8 |         +2 |      3 |    1 |
-
-##### Umiejętność: Zbiór Substancji Odżywczych
-
-| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: kontra |          4 |         +3 |      2 |    1 |
-
-#### Założyciel Głębin
-
-*Wystąpienia: ×2 (poz. 52).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 36 (+2,8 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 36 (+2,8 za poziom)                                                                                                                                      |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 40% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozcinający Zagryz
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Nieustanne Żerowanie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |         +3 |      3 |    1 |
-
-#### Wydzielacz Głębin
-
-*Wystąpienia: ×1 (poz. 54).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 18 (+1,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 18 (+1,6 za poziom)                                                                                                                           |
-| Szybkość          | 1–2                                                                                                                                           |
-| Progi przełamania | 40% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przebicie Życia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +2 |      3 |    3 |
-
-##### Umiejętność: Wyrzut
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          4 |         +3 |      3 |    3 |
-
-#### Zwinny Wyznawca Głębin
-
-*Wystąpienia: ×3 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 55                                             |
-| HP           | 67 (+2,29 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Panika                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 67 (+2,29 za poziom)                                                                                                                                     |
-| Szybkość          | 1–4                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozdzierające Cięcie (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Cięcie z Machnięcia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      3 |    1 |
-
-##### Umiejętność: Seria Pchnięć
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          3 |         +5 |      2 |    1 |
-
-**Pasywki:**
-
-- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
-
-#### Wytrwały Wyznawca Głębin
-
-*Wystąpienia: ×3 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 55                                             |
-| HP           | 67 (+2,29 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Panika                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 67 (+2,29 za poziom)                                                                                                                                     |
-| Szybkość          | 1–4                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wstrzyknięcie Komórek
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: Rozdzierające Cięcie (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Cięcie z Machnięcia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      3 |    1 |
-
-**Pasywki:**
-
-- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
-
-#### Fabius
-
-*Wystąpienia: ×1 (poz. 55).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -1776,19 +867,25 @@ na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakła
 
 **Loch Pielgrzymki dobrej woli — walki i wydarzenia**
 
-*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
 **Spotkanie 1 · Walka** (sektor 1; ścieżka 1 z 3) — *Głębia Mayors*
 
 - **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×3 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie)
 
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża, Ślizgacz Morskiej Niziny.*
+
 **Spotkanie 2 · Walka** (sektor 1; ścieżka 2 z 3) — *Głębia Mayors*
 
 - **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×3 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
 
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża, Ślizgacz Morskiej Niziny.*
+
 **Spotkanie 3 · Walka** (sektor 1; ścieżka 3 z 3) — *Głębia Mayors*
 
 - **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×3 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża, Ślizgacz Morskiej Niziny.*
 
 **Wydarzenie · Iberczycy i Ægirowie - #3** (sektor 2; ścieżka 1 z 2) — *Głębia Mayors*
 
@@ -1980,23 +1077,33 @@ Postanowiliśmy ruszać dalej.
 
 **Spotkanie 4 · Walka z Anomalią** (sektor 3; ścieżka 1 z 3) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża ×3 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Założyciel Głębin, Wydzielacz Głębin.*
 
 **Spotkanie 5 · Walka z Anomalią** (sektor 3; ścieżka 2 z 3) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×2 (poz. 54); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×4 (poz. 48); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×2 (poz. 54); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Założyciel Głębin, Wydzielacz Głębin, Ślizgacz Morskiej Niziny (wariant 2).*
 
 **Spotkanie 6 · Walka z Anomalią** (sektor 3; ścieżka 3 z 3) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża ×3 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Założyciel Głębin, Wydzielacz Głębin.*
 
 **Spotkanie 7 · Trudna walka z Anomalią** (sektor 4; ścieżka 1 z 2) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Żniwiarz Morskiej Niecki ×2 (poz. 57); Założyciel Głębin ×1 (poz. 52); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Żniwiarz Morskiej Niecki ×1 (poz. 57) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×4 (poz. 48); Żniwiarz Morskiej Niecki (wariant 2) ×2 (poz. 57); Założyciel Głębin ×1 (poz. 52); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Żniwiarz Morskiej Niecki (wariant 2) ×1 (poz. 57) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Żniwiarz Morskiej Niecki (wariant 2), Założyciel Głębin, Ślizgacz Morskiej Niziny (wariant 2), Wydzielacz Głębin.*
 
 **Spotkanie 8 · Trudna walka z Anomalią** (sektor 4; ścieżka 2 z 2) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża ×2 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Żniwiarz Morskiej Niecki ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Żniwiarz Morskiej Niecki (wariant 2) ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Żniwiarz Morskiej Niecki (wariant 2), Założyciel Głębin, Wydzielacz Głębin.*
 
 **Wydarzenie · Opowieść o latarnikach i Wielkiej Ciszy — #3** (sektor 5; ścieżka 1 z 3) — *Głębia Mayors*
 
@@ -2258,275 +1365,13 @@ Po wystarczającym odpoczynku kontynuujemy marsz ku refraktowemu światłu.
 
 **Spotkanie 9 · Walka z bossem** (sektor 7) — *Głębia Mayors*
 
-- **Fala 1:** Mayors, Tęskniący Dryf ×1 (poz. 60); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Żniwiarz Morskiej Niecki ×1 (poz. 57) (wsparcie)
+- **Fala 1:** Mayors, Tęskniący Dryf ×1 (poz. 60); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Żniwiarz Morskiej Niecki (wariant 2) ×1 (poz. 57) (wsparcie)
 
-#### Biegacz Wybrzeża
-
-*Wystąpienia: ×30 (poz. 48) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 55                                                                                                                                                       |
-| HP                | 20 (+1,2 za poziom)                                                                                                                                      |
-| Szybkość          | 3–5                                                                                                                                                      |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Standardowy Wróg
-
-##### Umiejętność: Gryzienie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Natarcie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          3 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **Groza Otchłani** — nakłada o 1 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-
-#### Ślizgacz Morskiej Niziny
-
-*Wystąpienia: ×15 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 55                                                                                                                                                       |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                     |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Standardowy Wróg
-
-##### Umiejętność: Rozbicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozrzucanie Strzępów
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Groza Otchłani** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
-
-#### Biegacz Wybrzeża
-
-*Wystąpienia: ×38 (poz. 48) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 20 (+1,2 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 20 (+1,2 za poziom)                                                                                                                                      |
-| Szybkość          | 3–5                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Gryzienie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Natarcie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          3 |         +6 |      1 |    1 |
-
-#### Ślizgacz Morskiej Niziny
-
-*Wystąpienia: ×26 (poz. 50) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 16 (+1,12 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                     |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozbicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozrzucanie Strzępów
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
-
-#### Założyciel Głębin
-
-*Wystąpienia: ×18 (poz. 52) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 36 (+2,8 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 36 (+2,8 za poziom)                                                                                                                                      |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 40% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozcinający Zagryz
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Nieustanne Żerowanie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |         +3 |      3 |    1 |
-
-#### Wydzielacz Głębin
-
-*Wystąpienia: ×12 (poz. 54) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 18 (+1,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 18 (+1,6 za poziom)                                                                                                                           |
-| Szybkość          | 1–2                                                                                                                                           |
-| Progi przełamania | 40% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przebicie Życia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +2 |      3 |    3 |
-
-##### Umiejętność: Wyrzut
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          4 |         +3 |      3 |    3 |
-
-#### Żniwiarz Morskiej Niecki
-
-*Wystąpienia: ×5 (poz. 57) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 40 (+5 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Standardowy Wróg
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 40 (+5 za poziom)                                                                                                                             |
-| Szybkość          | 1–1                                                                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Skrawkowanie Życia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +3 |      2 |    1 |
-
-##### Umiejętność: Furia
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          8 |         +2 |      3 |    1 |
-
-##### Umiejętność: Zbiór Substancji Odżywczych
-
-| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: kontra |          4 |         +3 |      2 |    1 |
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Założyciel Głębin, Wydzielacz Głębin, Żniwiarz Morskiej Niecki (wariant 2).*
 
 #### Mayors, Tęskniący Dryf
 
-*Wystąpienia: ×1 (poz. 60).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -2725,175 +1570,23 @@ Nie rozumiem dokładnie zasady działania, ale brzmi to zdecydowanie pomocnie.
 
 - **Fala 1:** Ślizgacz Morskiej Niziny ×7 (poz. 50); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie)
 
-#### Ślizgacz Morskiej Niziny
-
-*Wystąpienia: ×12 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 55                                                                                                                                                       |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                     |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Standardowy Wróg
-
-##### Umiejętność: Rozbicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozrzucanie Strzępów
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Groza Otchłani** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+*Opis przy wcześniejszym spotkaniu: Ślizgacz Morskiej Niziny.*
 
 ### Etap 4 · Statek Masas
 
 - **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×3 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
 
-#### Biegacz Wybrzeża
-
-*Wystąpienia: ×12 (poz. 48) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 55                                                                                                                                                       |
-| HP                | 20 (+1,2 za poziom)                                                                                                                                      |
-| Szybkość          | 3–5                                                                                                                                                      |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Standardowy Wróg
-
-##### Umiejętność: Gryzienie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Natarcie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          3 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **Groza Otchłani** — nakłada o 1 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-
-#### Ślizgacz Morskiej Niziny
-
-*Wystąpienia: ×8 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 55                                                                                                                                                       |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                     |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Standardowy Wróg
-
-##### Umiejętność: Rozbicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozrzucanie Strzępów
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Groza Otchłani** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża, Ślizgacz Morskiej Niziny.*
 
 ### Etap 5 · Mała Fala
 
-- **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Żniwiarz Morskiej Niecki ×1 (poz. 57); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Żniwiarz Morskiej Niecki (wariant 3) ×1 (poz. 57); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie)
 
-#### Biegacz Wybrzeża
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża, Ślizgacz Morskiej Niziny.*
 
-*Wystąpienia: ×11 (poz. 48) · też jako wsparcie.*
+#### Żniwiarz Morskiej Niecki (wariant 3)
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 55                                                                                                                                                       |
-| HP                | 20 (+1,2 za poziom)                                                                                                                                      |
-| Szybkość          | 3–5                                                                                                                                                      |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Standardowy Wróg
-
-##### Umiejętność: Gryzienie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Natarcie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          3 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **Groza Otchłani** — nakłada o 1 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-
-#### Ślizgacz Morskiej Niziny
-
-*Wystąpienia: ×8 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 55                                                                                                                                                       |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                     |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Standardowy Wróg
-
-##### Umiejętność: Rozbicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozrzucanie Strzępów
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Groza Otchłani** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
-
-#### Żniwiarz Morskiej Niecki
-
-*Wystąpienia: ×1 (poz. 57).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57).*
 
 | Parametr          | Wartość                                                                                                                                       |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -2941,277 +1634,19 @@ na koniec tury w stanie [Stan Bojowy], otrzymuje stałe obrażenia równe 10% HP
 
 ### Etap 6 · Inkwizytor
 
-- **Fala 1:** Biegacz Wybrzeża ×3 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
-#### Biegacz Wybrzeża
-
-*Wystąpienia: ×10 (poz. 48) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 20 (+1,2 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 20 (+1,2 za poziom)                                                                                                                                      |
-| Szybkość          | 3–5                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Gryzienie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Natarcie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          3 |         +6 |      1 |    1 |
-
-#### Ślizgacz Morskiej Niziny
-
-*Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 16 (+1,12 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                     |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozbicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozrzucanie Strzępów
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
-
-#### Założyciel Głębin
-
-*Wystąpienia: ×2 (poz. 52) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 36 (+2,8 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 36 (+2,8 za poziom)                                                                                                                                      |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 40% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozcinający Zagryz
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Nieustanne Żerowanie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |         +3 |      3 |    1 |
-
-#### Wydzielacz Głębin
-
-*Wystąpienia: ×2 (poz. 54) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 18 (+1,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 18 (+1,6 za poziom)                                                                                                                           |
-| Szybkość          | 1–2                                                                                                                                           |
-| Progi przełamania | 40% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przebicie Życia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +2 |      3 |    3 |
-
-##### Umiejętność: Wyrzut
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          4 |         +3 |      3 |    3 |
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Założyciel Głębin, Wydzielacz Głębin.*
 
 ### Etap 7 · Obracający się Zegar
 
-- **Fala 1:** Zwinny Wyznawca Głębin ×3 (poz. 50); Wytrwały Wyznawca Głębin ×3 (poz. 50); Fabius ×1 (poz. 50)
+- **Fala 1:** Zwinny Wyznawca Głębin ×3 (poz. 50); Wytrwały Wyznawca Głębin ×3 (poz. 50); Fabius (wariant 3) ×1 (poz. 50)
 
-#### Zwinny Wyznawca Głębin
+*Opis przy wcześniejszym spotkaniu: Zwinny Wyznawca Głębin, Wytrwały Wyznawca Głębin.*
 
-*Wystąpienia: ×3 (poz. 50).*
+#### Fabius (wariant 3)
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 55                                             |
-| HP           | 67 (+2,29 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Panika                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 67 (+2,29 za poziom)                                                                                                                                     |
-| Szybkość          | 1–4                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozdzierające Cięcie (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Cięcie z Machnięcia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      3 |    1 |
-
-##### Umiejętność: Seria Pchnięć
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          3 |         +5 |      2 |    1 |
-
-**Pasywki:**
-
-- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
-
-#### Wytrwały Wyznawca Głębin
-
-*Wystąpienia: ×3 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 55                                             |
-| HP           | 67 (+2,29 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Panika                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 67 (+2,29 za poziom)                                                                                                                                     |
-| Szybkość          | 1–4                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wstrzyknięcie Komórek
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: Rozdzierające Cięcie (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Cięcie z Machnięcia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      3 |    1 |
-
-**Pasywki:**
-
-- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
-
-#### Fabius
-
-*Wystąpienia: ×1 (poz. 50).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -3275,89 +1710,13 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 ### Etap 8 · Porozumienie Trójstronne
 
-- **Fala 1:** Biegacz Wybrzeża ×2 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Żniwiarz Morskiej Niecki ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Żniwiarz Morskiej Niecki (wariant 4) ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie)
 
-#### Biegacz Wybrzeża
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Założyciel Głębin, Wydzielacz Głębin.*
 
-*Wystąpienia: ×2 (poz. 48).*
+#### Żniwiarz Morskiej Niecki (wariant 4)
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 20 (+1,2 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 20 (+1,2 za poziom)                                                                                                                                      |
-| Szybkość          | 3–5                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Gryzienie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Natarcie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          3 |         +6 |      1 |    1 |
-
-#### Ślizgacz Morskiej Niziny
-
-*Wystąpienia: ×8 (poz. 50) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 16 (+1,12 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                     |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozbicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozrzucanie Strzępów
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
-
-#### Żniwiarz Morskiej Niecki
-
-*Wystąpienia: ×1 (poz. 57).*
+*Wystąpienia w tej części: ×10 w 7 spotkaniach (poz. 57) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -3399,463 +1758,26 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: kontra |          4 |         +3 |      2 |    1 |
-
-#### Założyciel Głębin
-
-*Wystąpienia: ×6 (poz. 52) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 36 (+2,8 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 36 (+2,8 za poziom)                                                                                                                                      |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 40% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozcinający Zagryz
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Nieustanne Żerowanie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |         +3 |      3 |    1 |
-
-#### Wydzielacz Głębin
-
-*Wystąpienia: ×3 (poz. 54) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 18 (+1,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 18 (+1,6 za poziom)                                                                                                                           |
-| Szybkość          | 1–2                                                                                                                                           |
-| Progi przełamania | 40% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przebicie Życia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +2 |      3 |    3 |
-
-##### Umiejętność: Wyrzut
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          4 |         +3 |      3 |    3 |
 
 ### Etap 9 · Operacja Odbicia Latarni
 
-- **Fala 1:** Biegacz Wybrzeża ×3 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Żniwiarz Morskiej Niecki ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Żniwiarz Morskiej Niecki (wariant 4) ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie)
 
-#### Biegacz Wybrzeża
-
-*Wystąpienia: ×12 (poz. 48) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 20 (+1,2 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 20 (+1,2 za poziom)                                                                                                                                      |
-| Szybkość          | 3–5                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Gryzienie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Natarcie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          3 |         +6 |      1 |    1 |
-
-#### Ślizgacz Morskiej Niziny
-
-*Wystąpienia: ×10 (poz. 50) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 16 (+1,12 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                     |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozbicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozrzucanie Strzępów
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
-
-#### Żniwiarz Morskiej Niecki
-
-*Wystąpienia: ×1 (poz. 57).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 64 (+8 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 64 (+8 za poziom)                                                                                                                             |
-| Szybkość          | 1–1                                                                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Skrawkowanie Życia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +3 |      2 |    1 |
-
-##### Umiejętność: Furia
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          8 |         +2 |      3 |    1 |
-
-##### Umiejętność: Zbiór Substancji Odżywczych
-
-| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: kontra |          4 |         +3 |      2 |    1 |
-
-#### Założyciel Głębin
-
-*Wystąpienia: ×2 (poz. 52) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 36 (+2,8 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 36 (+2,8 za poziom)                                                                                                                                      |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 40% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozcinający Zagryz
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Nieustanne Żerowanie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |         +3 |      3 |    1 |
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Żniwiarz Morskiej Niecki (wariant 4), Założyciel Głębin.*
 
 ### Etap 10 · Wzburzone Fale
 
-- **Fala 1:** Biegacz Wybrzeża ×2 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Żniwiarz Morskiej Niecki ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Żniwiarz Morskiej Niecki ×1 (poz. 57) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Żniwiarz Morskiej Niecki (wariant 4) ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Żniwiarz Morskiej Niecki (wariant 4) ×1 (poz. 57) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie)
 
-#### Biegacz Wybrzeża
-
-*Wystąpienia: ×9 (poz. 48) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 20 (+1,2 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 20 (+1,2 za poziom)                                                                                                                                      |
-| Szybkość          | 3–5                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Gryzienie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Natarcie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          3 |         +6 |      1 |    1 |
-
-#### Ślizgacz Morskiej Niziny
-
-*Wystąpienia: ×9 (poz. 50) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 16 (+1,12 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                     |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozbicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozrzucanie Strzępów
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
-
-#### Żniwiarz Morskiej Niecki
-
-*Wystąpienia: ×2 (poz. 57) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 64 (+8 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 64 (+8 za poziom)                                                                                                                             |
-| Szybkość          | 1–1                                                                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Skrawkowanie Życia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +3 |      2 |    1 |
-
-##### Umiejętność: Furia
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          8 |         +2 |      3 |    1 |
-
-##### Umiejętność: Zbiór Substancji Odżywczych
-
-| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: kontra |          4 |         +3 |      2 |    1 |
-
-#### Założyciel Głębin
-
-*Wystąpienia: ×2 (poz. 52) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 36 (+2,8 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 36 (+2,8 za poziom)                                                                                                                                      |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 40% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozcinający Zagryz
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Nieustanne Żerowanie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |         +3 |      3 |    1 |
-
-#### Wydzielacz Głębin
-
-*Wystąpienia: ×3 (poz. 54) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 18 (+1,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 18 (+1,6 za poziom)                                                                                                                           |
-| Szybkość          | 1–2                                                                                                                                           |
-| Progi przełamania | 40% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przebicie Życia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +2 |      3 |    3 |
-
-##### Umiejętność: Wyrzut
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          4 |         +3 |      3 |    3 |
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Żniwiarz Morskiej Niecki (wariant 4), Założyciel Głębin, Wydzielacz Głębin.*
 
 ### Etap 11 · Rycerz z Baśni
 
-- **Fala 1:** Ostatni Rycerz ×1 (poz. 90)
+- **Fala 1:** Ostatni Rycerz (wariant 2) ×1 (poz. 90)
 
-#### Ostatni Rycerz
+#### Ostatni Rycerz (wariant 2)
 
-*Wystąpienia: ×1 (poz. 90).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 90).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -4105,319 +2027,14 @@ Nie zostanie związany, ilekroć fale na niego runą.*
 
 ### Etap 12 · Rhodes Island
 
-- **Fala 1:** Biegacz Wybrzeża ×1 (poz. 48); Ślizgacz Morskiej Niziny ×1 (poz. 50); Żniwiarz Morskiej Niecki ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Zwinny Wyznawca Głębin ×1 (poz. 50); Wytrwały Wyznawca Głębin ×1 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
-- **Fala 2:** Zwinny Wyznawca Głębin ×2 (poz. 50); Wytrwały Wyznawca Głębin ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Fabius ×1 (poz. 55); Biegacz Wybrzeża ×2 (poz. 48) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×1 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50); Żniwiarz Morskiej Niecki (wariant 4) ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Zwinny Wyznawca Głębin ×1 (poz. 50); Wytrwały Wyznawca Głębin ×1 (poz. 50); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+- **Fala 2:** Zwinny Wyznawca Głębin ×2 (poz. 50); Wytrwały Wyznawca Głębin ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Fabius (wariant 4) ×1 (poz. 55); Biegacz Wybrzeża (wariant 2) ×2 (poz. 48) (wsparcie)
 
-#### Biegacz Wybrzeża
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Żniwiarz Morskiej Niecki (wariant 4), Założyciel Głębin, Wydzielacz Głębin, Zwinny Wyznawca Głębin, Wytrwały Wyznawca Głębin.*
 
-*Wystąpienia: ×10 (poz. 48) · też jako wsparcie.*
+#### Fabius (wariant 4)
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 20 (+1,2 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 20 (+1,2 za poziom)                                                                                                                                      |
-| Szybkość          | 3–5                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Gryzienie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Natarcie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          3 |         +6 |      1 |    1 |
-
-#### Ślizgacz Morskiej Niziny
-
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 16 (+1,12 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                     |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozbicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozrzucanie Strzępów
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
-
-#### Żniwiarz Morskiej Niecki
-
-*Wystąpienia: ×1 (poz. 57).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 64 (+8 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 64 (+8 za poziom)                                                                                                                             |
-| Szybkość          | 1–1                                                                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Skrawkowanie Życia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +3 |      2 |    1 |
-
-##### Umiejętność: Furia
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          8 |         +2 |      3 |    1 |
-
-##### Umiejętność: Zbiór Substancji Odżywczych
-
-| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: kontra |          4 |         +3 |      2 |    1 |
-
-#### Założyciel Głębin
-
-*Wystąpienia: ×2 (poz. 52).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 36 (+2,8 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 36 (+2,8 za poziom)                                                                                                                                      |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 40% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozcinający Zagryz
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Nieustanne Żerowanie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |         +3 |      3 |    1 |
-
-#### Wydzielacz Głębin
-
-*Wystąpienia: ×1 (poz. 54).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 18 (+1,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 18 (+1,6 za poziom)                                                                                                                           |
-| Szybkość          | 1–2                                                                                                                                           |
-| Progi przełamania | 40% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przebicie Życia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +2 |      3 |    3 |
-
-##### Umiejętność: Wyrzut
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          4 |         +3 |      3 |    3 |
-
-#### Zwinny Wyznawca Głębin
-
-*Wystąpienia: ×3 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 55                                             |
-| HP           | 67 (+2,29 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Panika                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 67 (+2,29 za poziom)                                                                                                                                     |
-| Szybkość          | 1–4                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozdzierające Cięcie (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Cięcie z Machnięcia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      3 |    1 |
-
-##### Umiejętność: Seria Pchnięć
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          3 |         +5 |      2 |    1 |
-
-**Pasywki:**
-
-- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
-
-#### Wytrwały Wyznawca Głębin
-
-*Wystąpienia: ×3 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 55                                             |
-| HP           | 67 (+2,29 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Panika                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 67 (+2,29 za poziom)                                                                                                                                     |
-| Szybkość          | 1–4                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,1; Kłucie ×1,1; Obuch ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wstrzyknięcie Komórek
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: Rozdzierające Cięcie (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Cięcie z Machnięcia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      3 |    1 |
-
-**Pasywki:**
-
-- **Kult Otchłani** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
-
-#### Fabius
-
-*Wystąpienia: ×1 (poz. 55).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -4493,19 +2110,25 @@ na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakła
 
 **Loch Pielgrzymki dobrej woli (Trudny) — walki i wydarzenia**
 
-*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
 **Spotkanie 1 · Walka** (sektor 1; ścieżka 1 z 3) — *Głębia Mayors*
 
 - **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×3 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie)
 
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża, Ślizgacz Morskiej Niziny.*
+
 **Spotkanie 2 · Walka** (sektor 1; ścieżka 2 z 3) — *Głębia Mayors*
 
 - **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×3 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
 
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża, Ślizgacz Morskiej Niziny.*
+
 **Spotkanie 3 · Walka** (sektor 1; ścieżka 3 z 3) — *Głębia Mayors*
 
 - **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Ślizgacz Morskiej Niziny ×3 (poz. 50); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża, Ślizgacz Morskiej Niziny.*
 
 **Wydarzenie · Iberczycy i Ægirowie - #3** (sektor 2; ścieżka 1 z 2) — *Głębia Mayors*
 
@@ -4697,23 +2320,33 @@ Postanowiliśmy ruszać dalej.
 
 **Spotkanie 4 · Walka z Anomalią** (sektor 3; ścieżka 1 z 3) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża ×3 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Założyciel Głębin, Wydzielacz Głębin.*
 
 **Spotkanie 5 · Walka z Anomalią** (sektor 3; ścieżka 2 z 3) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×2 (poz. 54); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×4 (poz. 48); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×2 (poz. 54); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Założyciel Głębin, Wydzielacz Głębin, Ślizgacz Morskiej Niziny (wariant 2).*
 
 **Spotkanie 6 · Walka z Anomalią** (sektor 3; ścieżka 3 z 3) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża ×3 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Założyciel Głębin, Wydzielacz Głębin.*
 
 **Spotkanie 7 · Trudna walka z Anomalią** (sektor 4; ścieżka 1 z 2) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża ×4 (poz. 48); Żniwiarz Morskiej Niecki ×2 (poz. 57); Założyciel Głębin ×1 (poz. 52); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Żniwiarz Morskiej Niecki ×1 (poz. 57) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×4 (poz. 48); Żniwiarz Morskiej Niecki (wariant 4) ×2 (poz. 57); Założyciel Głębin ×1 (poz. 52); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Żniwiarz Morskiej Niecki (wariant 4) ×1 (poz. 57) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Żniwiarz Morskiej Niecki (wariant 4), Założyciel Głębin, Ślizgacz Morskiej Niziny (wariant 2), Wydzielacz Głębin.*
 
 **Spotkanie 8 · Trudna walka z Anomalią** (sektor 4; ścieżka 2 z 2) — *Głębia Mayors*
 
-- **Fala 1:** Biegacz Wybrzeża ×2 (poz. 48); Ślizgacz Morskiej Niziny ×2 (poz. 50); Żniwiarz Morskiej Niecki ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie)
+- **Fala 1:** Biegacz Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz Morskiej Niziny (wariant 2) ×2 (poz. 50); Żniwiarz Morskiej Niecki (wariant 4) ×1 (poz. 57); Założyciel Głębin ×1 (poz. 52); Wydzielacz Głębin ×1 (poz. 54); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Żniwiarz Morskiej Niecki (wariant 4), Założyciel Głębin, Wydzielacz Głębin.*
 
 **Wydarzenie · Opowieść o latarnikach i Wielkiej Ciszy — #3** (sektor 5; ścieżka 1 z 3) — *Głębia Mayors*
 
@@ -4975,275 +2608,13 @@ Po wystarczającym odpoczynku kontynuujemy marsz ku refraktowemu światłu.
 
 **Spotkanie 9 · Walka z bossem** (sektor 7) — *Głębia Mayors*
 
-- **Fala 1:** Mayors, Tęskniący Dryf ×1 (poz. 60); Biegacz Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Żniwiarz Morskiej Niecki ×1 (poz. 57) (wsparcie)
+- **Fala 1:** Mayors, Tęskniący Dryf (wariant 2) ×1 (poz. 60); Biegacz Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz Morskiej Niziny (wariant 2) ×1 (poz. 50) (wsparcie); Założyciel Głębin ×1 (poz. 52) (wsparcie); Wydzielacz Głębin ×1 (poz. 54) (wsparcie); Żniwiarz Morskiej Niecki (wariant 4) ×1 (poz. 57) (wsparcie)
 
-#### Biegacz Wybrzeża
+*Opis przy wcześniejszym spotkaniu: Biegacz Wybrzeża (wariant 2), Ślizgacz Morskiej Niziny (wariant 2), Założyciel Głębin, Wydzielacz Głębin, Żniwiarz Morskiej Niecki (wariant 4).*
 
-*Wystąpienia: ×30 (poz. 48) · też jako wsparcie.*
+#### Mayors, Tęskniący Dryf (wariant 2)
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 55                                                                                                                                                       |
-| HP                | 20 (+1,2 za poziom)                                                                                                                                      |
-| Szybkość          | 3–5                                                                                                                                                      |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Standardowy Wróg
-
-##### Umiejętność: Gryzienie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Natarcie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          3 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **Groza Otchłani** — nakłada o 1 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-
-#### Ślizgacz Morskiej Niziny
-
-*Wystąpienia: ×15 (poz. 50) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 55                                                                                                                                                       |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                     |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Standardowy Wróg
-
-##### Umiejętność: Rozbicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozrzucanie Strzępów
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Groza Otchłani** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Utopia Piętna Morza Otchłani** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] są podwojone
-
-#### Biegacz Wybrzeża
-
-*Wystąpienia: ×38 (poz. 48) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 20 (+1,2 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 20 (+1,2 za poziom)                                                                                                                                      |
-| Szybkość          | 3–5                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×1,5; Obuch ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Gryzienie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Natarcie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          3 |         +6 |      1 |    1 |
-
-#### Ślizgacz Morskiej Niziny
-
-*Wystąpienia: ×26 (poz. 50) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 16 (+1,12 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                     |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 60% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozbicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Rozrzucanie Strzępów
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +3 |      2 |    1 |
-
-#### Założyciel Głębin
-
-*Wystąpienia: ×18 (poz. 52) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 36 (+2,8 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 36 (+2,8 za poziom)                                                                                                                                      |
-| Szybkość          | 2–3                                                                                                                                                      |
-| Progi przełamania | 40% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozcinający Zagryz
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Nieustanne Żerowanie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |         +3 |      3 |    1 |
-
-#### Wydzielacz Głębin
-
-*Wystąpienia: ×12 (poz. 54) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 18 (+1,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 18 (+1,6 za poziom)                                                                                                                           |
-| Szybkość          | 1–2                                                                                                                                           |
-| Progi przełamania | 40% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×1,2; Kłucie ×1,2; Obuch ×1,2; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przebicie Życia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +2 |      3 |    3 |
-
-##### Umiejętność: Wyrzut
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          4 |         +3 |      3 |    3 |
-
-#### Żniwiarz Morskiej Niecki
-
-*Wystąpienia: ×5 (poz. 57) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 64 (+8 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 64 (+8 za poziom)                                                                                                                             |
-| Szybkość          | 1–1                                                                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                                                                      |
-| Odporności        | Cięcie ×0,8; Kłucie ×0,8; Obuch ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Skrawkowanie Życia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +3 |      2 |    1 |
-
-##### Umiejętność: Furia
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          8 |         +2 |      3 |    1 |
-
-##### Umiejętność: Zbiór Substancji Odżywczych
-
-| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: kontra |          4 |         +3 |      2 |    1 |
-
-#### Mayors, Tęskniący Dryf
-
-*Wystąpienia: ×1 (poz. 60).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |

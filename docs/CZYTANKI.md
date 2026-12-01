@@ -258,9 +258,16 @@ tutoriali).
 ## „Deploymenty” — przeciwnicy etapów (E-021)
 
 Piąta seria (`tools/build_deployments.py` → `czytanki/deployment_PL`,
-31 plików + spis; wzór SRW `srwy_mission_deployments.md`) — dla **każdego
-etapu** lista fal przeciwników i pełne karty tych jednostek (dane celowo się
-powtarzają między etapami):
+31 plików + spis; wzór SRW `srwy_mission_deployments.md`) — **chronologicznie**
+(E-105, polecenie właściciela): każde spotkanie (etap fabularny, walka lochu,
+walka po wyborze w wydarzeniu, spotkanie z Anomalią) — lista fal, a zaraz pod
+nią pełne karty jednostek, które **w tym pliku (Canto/części) pojawiają się po
+raz pierwszy**; przy kolejnych spotkaniach tylko odsyłacz „*Opis przy
+wcześniejszym spotkaniu: …*”. Wydarzenia wplecione w miejscu wystąpienia. Na
+karcie „Wystąpienia w tej części: ×N w M spotkaniach (poz. …)” — suma z całego
+pliku. Jednostka o innym id, ale z identyczną kartą jak już opisana, liczy się
+jako ta sama; ta sama nazwa z innymi danymi (statystyki, umiejętności) ma
+własną kartę „Nazwa (wariant N)”, tak też w liniach fal:
 
 * pliki grupują etapy według kolejności fabuły, jak seria `fabula_PL`
   (Prolog → Canto I–X → Intervallo → Noce Walpurgii → inne wydarzenia →
@@ -281,7 +288,7 @@ powtarzają między etapami):
   → osobny blok „### <nazwa z `DungeonName_Event`>” w części. W etapie:
   „Loch — walki” — „Spotkanie N · Walka / Trudna walka / Walka z Anomalią /
   Walka z bossem (piętro, sektor; ścieżka i z n)” z nazwą pomieszczenia
-  (`DungeonNode*`) i falami, pod spodem karty wszystkich przeciwników lochu.
+  (`DungeonNode*`) i falami, pod każdą walką karty nowych przeciwników.
   Sektor, którego węzły łączą się ze sobą, to łańcuch (bez „ścieżki”).
   Wydarzenia fabularne lochu (E-100): węzły `event` w kolejności mapy jako
   „Wydarzenie · <nazwa> (piętro, sektor; ścieżka)” — struktura z
@@ -293,8 +300,8 @@ powtarzają między etapami):
   robocze notatki z Hangul pomijane. Dalsze wydarzenia (`nextEventID`) —
   „<nazwa> — ciąg dalszy (po wyborze „…” / po sukcesie / po porażce)”, każde
   raz; walki uruchamiane wyborem (`nextBattleID` w `battle-dungeon`,
-  `battle-ab` lub `battle-story`) — „Walka po tym wyborze:” z falami, ich
-  przeciwnicy w kartach lochu, a wiersze `battle-ab` znikają z pul
+  `battle-ab` lub `battle-story`) — „Walka po tym wyborze:” z falami i
+  kartami nowych przeciwników, a wiersze `battle-ab` znikają z pul
   „Spotkania z Anomalią”.
   Spotkania z Anomaliami rozdziałów głównych spoza map → sekcja „Spotkania
   z Anomalią — Canto N” na końcu pliku rozdziału (E-025);

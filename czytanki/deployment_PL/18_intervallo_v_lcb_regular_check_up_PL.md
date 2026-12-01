@@ -1,6 +1,6 @@
 # Limbus Company — Intervallo V: Okresowe badania LCB — deploymenty misji
 
-Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-14`
 
@@ -10,162 +10,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatula Zazdrości
 
-*Wystąpienia: ×1 (poz. 47).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-#### Peccatula Zazdrości
-
-*Wystąpienia: ×1 (poz. 47).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-#### Peccatula Zazdrości
-
-*Wystąpienia: ×1 (poz. 47).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-#### Peccatula Zazdrości
-
-*Wystąpienia: ×1 (poz. 47).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-#### Peccatula Zazdrości
-
-*Wystąpienia: ×1 (poz. 47).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-#### Peccatula Zazdrości
-
-*Wystąpienia: ×1 (poz. 47).*
+*Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 47, 60).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -202,7 +47,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatulum Gniewu
 
-*Wystąpienia: ×2 (poz. 45).*
+*Wystąpienia w tej części: ×22 w 8 spotkaniach (poz. 45, 50, 60).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -241,7 +86,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatula Gniewu?
 
-*Wystąpienia: ×2 (poz. 45).*
+*Wystąpienia w tej części: ×14 w 8 spotkaniach (poz. 45, 50, 60).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -292,7 +137,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatulum Obżarstwa
 
-*Wystąpienia: ×2 (poz. 45).*
+*Wystąpienia w tej części: ×16 w 8 spotkaniach (poz. 45, 50, 60).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -331,7 +176,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatulum Przygnębienia
 
-*Wystąpienia: ×2 (poz. 45).*
+*Wystąpienia w tej części: ×10 w 4 spotkaniach (poz. 45, 50, 60).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -370,7 +215,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatulum Pychy
 
-*Wystąpienia: ×3 (poz. 45).*
+*Wystąpienia w tej części: ×16 w 6 spotkaniach (poz. 45, 50, 60).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -409,7 +254,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatulum Żądzy
 
-*Wystąpienia: ×1 (poz. 45).*
+*Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 45, 50, 60).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -450,134 +295,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Peccatulum Gniewu ×1 (poz. 50); Peccatulum Gniewu ×1 (poz. 50); Peccatula Gniewu? ×1 (poz. 50); Peccatulum Obżarstwa ×1 (poz. 50); Peccatulum Obżarstwa ×1 (poz. 50)
 
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×2 (poz. 50).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Peccatula Gniewu?
-
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 75 (+2,6 za poziom)                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                         |
-| Progi przełamania | 50% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wbicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bicz Ogonem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wdmuchnięcie Tchnienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
-
-#### Peccatulum Obżarstwa
-
-*Wystąpienia: ×2 (poz. 50).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                       |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                    |
-| Szybkość          | 1–4                                                                                                                                                     |
-| Progi przełamania | 50%                                                                                                                                                     |
-| Odporności        | Cięcie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Bite (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Chciwe Żarcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          2 |         +1 |      3 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatula Gniewu?, Peccatulum Obżarstwa.*
 
 ### Etap 6 · Bezcelowy Gniew
 
@@ -585,99 +303,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Fala 2:** Peccatula Gniewu? ×1 (poz. 50); Peccatula Gniewu? ×1 (poz. 50); Peccatula Gniewu? ×1 (poz. 50)
 - **Fala 3:** Peccatula Gniewu?? ×1 (poz. 50)
 
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×5 (poz. 50).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Peccatula Gniewu?
-
-*Wystąpienia: ×3 (poz. 50).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 75 (+2,6 za poziom)                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                         |
-| Progi przełamania | 50% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wbicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bicz Ogonem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wdmuchnięcie Tchnienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatula Gniewu?.*
 
 #### Peccatula Gniewu??
 
-*Wystąpienia: ×1 (poz. 50).*
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50, 60).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -732,7 +362,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatulum Lenistwa
 
-*Wystąpienia: ×5 (poz. 50).*
+*Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 50, 60).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -771,7 +401,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatula Lenistwa?
 
-*Wystąpienia: ×3 (poz. 50).*
+*Wystąpienia w tej części: ×8 w 4 spotkaniach (poz. 50, 60).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -820,7 +450,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatula Lenistwa??
 
-*Wystąpienia: ×1 (poz. 50).*
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50, 60).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -876,87 +506,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Fala 2:** Peccatula Obżarstwa? ×1 (poz. 50); Peccatula Obżarstwa? ×1 (poz. 50); Peccatula Przygnębienia? ×1 (poz. 50); Peccatula Przygnębienia? ×1 (poz. 50)
 - **Fala 3:** Peccatula Przygnębienia?? ×1 (poz. 50)
 
-#### Peccatulum Obżarstwa
-
-*Wystąpienia: ×2 (poz. 50).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                       |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                    |
-| Szybkość          | 1–4                                                                                                                                                     |
-| Progi przełamania | 50%                                                                                                                                                     |
-| Odporności        | Cięcie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Bite (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Chciwe Żarcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          2 |         +1 |      3 |    1 |
-
-#### Peccatulum Przygnębienia
-
-*Wystąpienia: ×3 (poz. 50).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
-| Szybkość          | 4–6                                                                                                                                                        |
-| Progi przełamania | 60%                                                                                                                                                        |
-| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Strzelanie Serią
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Wybuchająca Przygnębienie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Obżarstwa, Peccatulum Przygnębienia.*
 
 #### Peccatula Obżarstwa?
 
-*Wystąpienia: ×2 (poz. 50).*
+*Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 50, 60).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1005,7 +559,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatula Przygnębienia?
 
-*Wystąpienia: ×2 (poz. 50).*
+*Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 50, 60).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1056,7 +610,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatula Przygnębienia??
 
-*Wystąpienia: ×1 (poz. 50).*
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50, 60).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1111,87 +665,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Fala 1:** Peccatulum Pychy ×1 (poz. 50); Peccatulum Pychy ×1 (poz. 50); Peccatulum Pychy ×1 (poz. 50); Peccatulum Pychy ×1 (poz. 50); Peccatulum Żądzy ×1 (poz. 50)
 - **Fala 2:** Peccatula Rozpusty? ×1 (poz. 50); Peccatula Rozpusty? ×1 (poz. 50); Peccatula Pychy? ×1 (poz. 50)
 
-#### Peccatulum Pychy
-
-*Wystąpienia: ×4 (poz. 50).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+2,81 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                |
-| HP                | 33 (+2,81 za poziom)                                                                                                                             |
-| Szybkość          | 3–5                                                                                                                                              |
-| Progi przełamania | 40%                                                                                                                                              |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Grinding
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Dumne Miażdżenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
-
-#### Peccatulum Żądzy
-
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+3,04 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 33 (+3,04 za poziom)                                                                                                                               |
-| Szybkość          | 1–3                                                                                                                                                |
-| Progi przełamania | 50%                                                                                                                                                |
-| Odporności        | Cięcie ×2; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Ściągnięcie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Przebijające Pożądanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pychy, Peccatulum Żądzy.*
 
 #### Peccatula Rozpusty?
 
-*Wystąpienia: ×2 (poz. 50).*
+*Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 50, 60).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1242,7 +720,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatula Pychy?
 
-*Wystąpienia: ×1 (poz. 50).*
+*Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 50, 60).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1298,112 +776,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatula Zazdrości?
 
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-**Pasywki:**
-
-- **Peccatulum Zazdrości 2. stadium** — zadaje +15% obrażeń i otrzymuje o 15% mniej obrażeń
-
-#### Peccatula Zazdrości?
-
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-**Pasywki:**
-
-- **Peccatulum Zazdrości 2. stadium** — zadaje +15% obrażeń i otrzymuje o 15% mniej obrażeń
-
-#### Peccatula Zazdrości?
-
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-**Pasywki:**
-
-- **Peccatulum Zazdrości 2. stadium** — zadaje +15% obrażeń i otrzymuje o 15% mniej obrażeń
-
-#### Peccatula Zazdrości?
-
-*Wystąpienia: ×1 (poz. 50).*
+*Wystąpienia w tej części: ×8 w 2 spotkaniach (poz. 50, 60).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -1442,7 +815,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Sancho
 
-*Wystąpienia: ×1 (poz. 85).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -1532,7 +905,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Rozdz. 7.5 — Loch Okresowych Badań LCB — walki i wydarzenia**
 
-*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
 **Wydarzenie** (sektor 1) — *Głębia Hohenheima*
 
@@ -1576,11 +949,105 @@ Bierzemy podarunek E.G.O „Iluzoryczne Polowanie”.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50)
+- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50)
+
+#### Ocenzurowany Agent 3. Poziomu Lobotomy Corp.
+
+*Wystąpienia w tej części: ×24 w 8 spotkaniach (poz. 50, 60).*
+
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 42 (+1,45 za poziom)                                                                                                                                                   |
+| Szybkość          | 1–4                                                                                                                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                                 |
+| Progi przełamania | 60% / 0%                                                                                                                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                         |
+| Typ paniki        | Obłęd                                                                                                                                                                  |
+| Odporności        | Cięcie ×0,8; Obuch ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Przy pierwszym wejściu w Niskie Morale atakuje cele bez rozróżnienia
+**Efekt Paniki:** Atakuje bez rozróżnienia; Moc Starcia +1 oraz zyskaj 2 Wzrost Obrażeń
+
+*Opis:* Korpus
+
+##### Umiejętność: ***ew (×2)
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Obuch |          4 |         +7 |      1 |    1 |
+
+##### Umiejętność: Le***'*** ***t
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
+
+##### Umiejętność: I***'s Y***r ***rn N***!!
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Obuch |          3 |         +4 |      3 |    1 |
+
+##### Umiejętność: Gar***
+
+| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | obrona: blok |          4 |        +10 |      1 |    1 |
+
+**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
+
+#### Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2)
+
+*Wystąpienia w tej części: ×24 w 8 spotkaniach (poz. 50, 60).*
+
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 42 (+1,45 za poziom)                                                                                                                                                   |
+| Szybkość          | 1–4                                                                                                                                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                                 |
+| Progi przełamania | 60% / 0%                                                                                                                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                         |
+| Typ paniki        | Obłęd                                                                                                                                                                  |
+| Odporności        | Cięcie ×0,8; Obuch ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Przy pierwszym wejściu w Niskie Morale atakuje cele bez rozróżnienia
+**Efekt Paniki:** Atakuje bez rozróżnienia; Moc Starcia +1 oraz zyskaj 2 Wzrost Obrażeń
+
+*Opis:* Korpus
+
+##### Umiejętność: Wa***ha (×2)
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Obuch |          4 |         +7 |      1 |    1 |
+
+##### Umiejętność: C***an
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
+
+##### Umiejętność: Ti*** to E***!
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Obuch |          3 |         +4 |      3 |    1 |
+
+##### Umiejętność: ***rd
+
+| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | obrona: blok |          4 |        +10 |      1 |    1 |
+
+**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
 **Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50)
+- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50)
+
+*Opis przy wcześniejszym spotkaniu: Ocenzurowany Agent 3. Poziomu Lobotomy Corp., Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2).*
 
 **Wydarzenie · To my jesteśmy 'próbkami'.** (sektor 3; ścieżka 1 z 2) — *Głębia Hohenheima*
 
@@ -1682,11 +1149,15 @@ Wygląda na to, że Grzesznik czuje się bardzo źle — co gorsza, nie potrafi 
 
 **Spotkanie 3 · Walka** (sektor 4; ścieżka 1 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50)
+- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50)
+
+*Opis przy wcześniejszym spotkaniu: Ocenzurowany Agent 3. Poziomu Lobotomy Corp., Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2).*
 
 **Spotkanie 4 · Walka** (sektor 4; ścieżka 2 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50)
+- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 50)
+
+*Opis przy wcześniejszym spotkaniu: Ocenzurowany Agent 3. Poziomu Lobotomy Corp., Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2).*
 
 **Wydarzenie** (sektor 5; ścieżka 1 z 2) — *Głębia Hohenheima*
 
@@ -1764,13 +1235,121 @@ Badacz przeczkał obok nas.
 
 - **Fala 1:** Peccatulum Gniewu ×1 (poz. 50); Peccatulum Gniewu ×1 (poz. 50); Peccatula Gniewu? ×1 (poz. 50); Peccatulum Obżarstwa ×1 (poz. 50); Peccatulum Obżarstwa ×1 (poz. 50)
 
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatula Gniewu?, Peccatulum Obżarstwa.*
+
 **Spotkanie 6 · Trudna walka z Anomalią** (sektor 7; ścieżka 1 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Peccatula Lenistwa?? ×1 (poz. 50); Peccatula Przygnębienia?? ×1 (poz. 50)
+- **Fala 1:** Peccatula Lenistwa?? (wariant 2) ×1 (poz. 50); Peccatula Przygnębienia?? (wariant 2) ×1 (poz. 50)
+
+#### Peccatula Lenistwa?? (wariant 2)
+
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50, 60).*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Poziom      | 50                    |
+| HP          | 104 (+7,17 za poziom) |
+| Sloty akcji | start: 3 · maks. 3    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+*Opis:* Korpus
+
+**Części (anatomia):**
+
+##### Korpus
+
+| Parametr          | Wartość                                                                                                                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                         |
+| HP                | 104 (+7,17 za poziom)                                                                                                                                                                     |
+| Szybkość          | 2–5                                                                                                                                                                                       |
+| Progi przełamania | 60%                                                                                                                                                                                       |
+| Odporności        | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Przygnębienie ×1,75; Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
+|                   |   (Zabójcza)                                                                                                                                                                              |
+
+*Opis:* Część
+
+##### Umiejętność: Kamienna Kąpiel
+
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Obuch |          4 |         +3 |      2 |    1 |
+
+##### Umiejętność: Zbieranie Kamieni
+
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Obuch |          5 |         +8 |      1 |    1 |
+
+##### Umiejętność: Wzrastające Lenistwo
+
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Obuch |          8 |        +10 |      1 |    1 |
+
+##### Umiejętność: Garda
+
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
+
+#### Peccatula Przygnębienia?? (wariant 2)
+
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50, 60).*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Poziom      | 50                    |
+| HP          | 157 (+8,12 za poziom) |
+| Sloty akcji | start: 3 · maks. 3    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+*Opis:* Korpus
+
+**Części (anatomia):**
+
+##### Korpus
+
+| Parametr          | Wartość                                                                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                            |
+| HP                | 157 (+8,12 za poziom)                                                                                                                                                                        |
+| Szybkość          | 2–5                                                                                                                                                                                          |
+| Progi przełamania | 20%                                                                                                                                                                                          |
+| Odporności        | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,5 (Nieskut.); Żądza ×0,8; Lenistwo ×0,8; Obżar. ×1,5 (Słaba); Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 |
+|                   |   (Zabójcza)                                                                                                                                                                                 |
+
+*Opis:* Część
+
+##### Umiejętność: Zderzenie Rozkładu
+
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          5 |         +6 |      1 |    1 |
+
+##### Umiejętność: Nawał Wody
+
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          4 |         +8 |      1 |    1 |
+
+##### Umiejętność: Kaskada Przygnębienia
+
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Kłucie |          6 |         +6 |      2 |    1 |
+
+##### Umiejętność: Unik
+
+| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: unik |          3 |        +12 |      1 |    1 |
 
 **Spotkanie 7 · Walka z Anomalią** (sektor 7; ścieżka 2 z 2) — *Głębia Hohenheima*
 
 - **Fala 1:** Peccatulum Lenistwa ×1 (poz. 50); Peccatula Lenistwa? ×1 (poz. 50); Peccatulum Pychy ×1 (poz. 50); Peccatula Pychy? ×1 (poz. 50)
+
+*Opis przy wcześniejszym spotkaniu: Peccatulum Lenistwa, Peccatula Lenistwa?, Peccatulum Pychy, Peccatula Pychy?.*
 
 **Wydarzenie · Przyjmij i prowadź badania.** (sektor 8; ścieżka 1 z 2) — *Głębia Hohenheima*
 
@@ -1870,512 +1449,9 @@ Użyliśmy ampułki i odeszliśmy, lecz miny Grzeszników nie wyglądają wcale 
 
 - **Fala 1:** Zniekształcony Hohenheim ×1 (poz. 50)
 
-#### Ocenzurowany Agent 3. Poziomu Lobotomy Corp.
-
-*Wystąpienia: ×12 (poz. 50).*
-
-| Parametr          | Wartość                                                                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                      |
-| HP                | 42 (+1,45 za poziom)                                                                                                                                                   |
-| Szybkość          | 1–4                                                                                                                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                         |
-| Typ paniki        | Obłęd                                                                                                                                                                  |
-| Odporności        | Cięcie ×0,8; Obuch ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Przy pierwszym wejściu w Niskie Morale atakuje cele bez rozróżnienia
-**Efekt Paniki:** Atakuje bez rozróżnienia; Moc Starcia +1 oraz zyskaj 2 Wzrost Obrażeń
-
-*Opis:* Korpus
-
-##### Umiejętność: ***ew (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Le***'*** ***t
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: I***'s Y***r ***rn N***!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +4 |      3 |    1 |
-
-##### Umiejętność: Gar***
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: blok |          4 |        +10 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Ocenzurowany Agent 3. Poziomu Lobotomy Corp.
-
-*Wystąpienia: ×12 (poz. 50).*
-
-| Parametr          | Wartość                                                                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                      |
-| HP                | 42 (+1,45 za poziom)                                                                                                                                                   |
-| Szybkość          | 1–4                                                                                                                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                         |
-| Typ paniki        | Obłęd                                                                                                                                                                  |
-| Odporności        | Cięcie ×0,8; Obuch ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Przy pierwszym wejściu w Niskie Morale atakuje cele bez rozróżnienia
-**Efekt Paniki:** Atakuje bez rozróżnienia; Moc Starcia +1 oraz zyskaj 2 Wzrost Obrażeń
-
-*Opis:* Korpus
-
-##### Umiejętność: Wa***ha (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: C***an
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Ti*** to E***!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +4 |      3 |    1 |
-
-##### Umiejętność: ***rd
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: blok |          4 |        +10 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×2 (poz. 50).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Peccatula Gniewu?
-
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 75 (+2,6 za poziom)                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                         |
-| Progi przełamania | 50% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wbicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bicz Ogonem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wdmuchnięcie Tchnienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
-
-#### Peccatulum Obżarstwa
-
-*Wystąpienia: ×2 (poz. 50).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                       |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                    |
-| Szybkość          | 1–4                                                                                                                                                     |
-| Progi przełamania | 50%                                                                                                                                                     |
-| Odporności        | Cięcie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Bite (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Chciwe Żarcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          2 |         +1 |      3 |    1 |
-
-#### Peccatula Lenistwa??
-
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 50                    |
-| HP          | 104 (+7,17 za poziom) |
-| Sloty akcji | start: 3 · maks. 3    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                                                   |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                         |
-| HP                | 104 (+7,17 za poziom)                                                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                                                       |
-| Progi przełamania | 60%                                                                                                                                                                                       |
-| Odporności        | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Przygnębienie ×1,75; Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
-|                   |   (Zabójcza)                                                                                                                                                                              |
-
-*Opis:* Część
-
-##### Umiejętność: Kamienna Kąpiel
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Zbieranie Kamieni
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +8 |      1 |    1 |
-
-##### Umiejętność: Wzrastające Lenistwo
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
-
-#### Peccatula Przygnębienia??
-
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 50                    |
-| HP          | 157 (+8,12 za poziom) |
-| Sloty akcji | start: 3 · maks. 3    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                                                      |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                            |
-| HP                | 157 (+8,12 za poziom)                                                                                                                                                                        |
-| Szybkość          | 2–5                                                                                                                                                                                          |
-| Progi przełamania | 20%                                                                                                                                                                                          |
-| Odporności        | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,5 (Nieskut.); Żądza ×0,8; Lenistwo ×0,8; Obżar. ×1,5 (Słaba); Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 |
-|                   |   (Zabójcza)                                                                                                                                                                                 |
-
-*Opis:* Część
-
-##### Umiejętność: Zderzenie Rozkładu
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Nawał Wody
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Kaskada Przygnębienia
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          6 |         +6 |      2 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: unik |          3 |        +12 |      1 |    1 |
-
-#### Peccatulum Lenistwa
-
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                            |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                         |
-| Szybkość          | 1–2                                                                                                                                                          |
-| Progi przełamania | 30%                                                                                                                                                          |
-| Odporności        | Obuch ×2; Lenistwo ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przetaczanie (×3)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         −1 |      1 |    1 |
-
-##### Umiejętność: Leniwy Uścisk
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +1 |      1 |    1 |
-
-#### Peccatula Lenistwa?
-
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 83 (+2,86 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                         |
-| ----------------- | ----------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                               |
-| HP                | 83 (+2,86 za poziom)                                                                            |
-| Szybkość          | 1–2                                                                                             |
-| Progi przełamania | 30% / 0%                                                                                        |
-| Odporności        | Obuch ×1,75; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×1,75; Pycha ×0,5 (Nieskut.) |
-
-*Opis:* Część
-
-##### Umiejętność: Chwyt
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Układanie Kamieni
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Leniwy Zgniot
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
-
-#### Peccatulum Pychy
-
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+2,81 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                |
-| HP                | 33 (+2,81 za poziom)                                                                                                                             |
-| Szybkość          | 3–5                                                                                                                                              |
-| Progi przełamania | 40%                                                                                                                                              |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Grinding
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Dumne Miażdżenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
-
-#### Peccatula Pychy?
-
-*Wystąpienia: ×1 (poz. 50).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 63 (+4,34 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* jednostka
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                             |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                   |
-| HP                | 63 (+4,34 za poziom)                                                                                                                |
-| Szybkość          | 1–3                                                                                                                                 |
-| Progi przełamania | 40%                                                                                                                                 |
-| Odporności        | Obuch ×1,75; Gniew ×1,75; Żądza ×0,75 (Odporna); Lenistwo ×1,75; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Mielenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Rozgniotenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Dumny Zgniot
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |        +12 |      1 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | obrona: kontra |          6 |         +7 |      1 |    1 |
-
 #### Zniekształcony Hohenheim
 
-*Wystąpienia: ×1 (poz. 50).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -2740,191 +1816,7 @@ Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzk�
 
 - **Fala 1:** Peccatula Zazdrości ×1 (poz. 60); Peccatula Zazdrości ×1 (poz. 60); Peccatula Zazdrości ×1 (poz. 60); Peccatula Zazdrości ×1 (poz. 60); Peccatula Zazdrości ×1 (poz. 60); Peccatula Zazdrości ×1 (poz. 60)
 
-#### Peccatula Zazdrości
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-#### Peccatula Zazdrości
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-#### Peccatula Zazdrości
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-#### Peccatula Zazdrości
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-#### Peccatula Zazdrości
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-#### Peccatula Zazdrości
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
+*Opis przy wcześniejszym spotkaniu: Peccatula Zazdrości.*
 
 ### Etap 4 · Hohenheim
 
@@ -2932,384 +1824,13 @@ Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzk�
 - **Fala 2:** Peccatulum Obżarstwa ×1 (poz. 60); Peccatulum Obżarstwa ×1 (poz. 60); Peccatulum Przygnębienia ×1 (poz. 60); Peccatulum Przygnębienia ×1 (poz. 60)
 - **Fala 3:** Peccatulum Pychy ×1 (poz. 60); Peccatulum Pychy ×1 (poz. 60); Peccatulum Pychy ×1 (poz. 60); Peccatulum Żądzy ×1 (poz. 60)
 
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×2 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Peccatula Gniewu?
-
-*Wystąpienia: ×2 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 75 (+2,6 za poziom)                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                         |
-| Progi przełamania | 50% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wbicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bicz Ogonem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wdmuchnięcie Tchnienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
-
-#### Peccatulum Obżarstwa
-
-*Wystąpienia: ×2 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                       |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                    |
-| Szybkość          | 1–4                                                                                                                                                     |
-| Progi przełamania | 50%                                                                                                                                                     |
-| Odporności        | Cięcie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Bite (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Chciwe Żarcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          2 |         +1 |      3 |    1 |
-
-#### Peccatulum Przygnębienia
-
-*Wystąpienia: ×2 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
-| Szybkość          | 4–6                                                                                                                                                        |
-| Progi przełamania | 60%                                                                                                                                                        |
-| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Strzelanie Serią
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Wybuchająca Przygnębienie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
-
-#### Peccatulum Pychy
-
-*Wystąpienia: ×3 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+2,81 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                |
-| HP                | 33 (+2,81 za poziom)                                                                                                                             |
-| Szybkość          | 3–5                                                                                                                                              |
-| Progi przełamania | 40%                                                                                                                                              |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Grinding
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Dumne Miażdżenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
-
-#### Peccatulum Żądzy
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+3,04 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 33 (+3,04 za poziom)                                                                                                                               |
-| Szybkość          | 1–3                                                                                                                                                |
-| Progi przełamania | 50%                                                                                                                                                |
-| Odporności        | Cięcie ×2; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Ściągnięcie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Przebijające Pożądanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatula Gniewu?, Peccatulum Obżarstwa, Peccatulum Przygnębienia, Peccatulum Pychy, Peccatulum Żądzy.*
 
 ### Etap 5 · Asystentka
 
 - **Fala 1:** Peccatulum Gniewu ×1 (poz. 60); Peccatulum Gniewu ×1 (poz. 60); Peccatula Gniewu? ×1 (poz. 60); Peccatulum Obżarstwa ×1 (poz. 60); Peccatulum Obżarstwa ×1 (poz. 60)
 
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×2 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Peccatula Gniewu?
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 75 (+2,6 za poziom)                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                         |
-| Progi przełamania | 50% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wbicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bicz Ogonem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wdmuchnięcie Tchnienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
-
-#### Peccatulum Obżarstwa
-
-*Wystąpienia: ×2 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                       |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                    |
-| Szybkość          | 1–4                                                                                                                                                     |
-| Progi przełamania | 50%                                                                                                                                                     |
-| Odporności        | Cięcie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Bite (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Chciwe Żarcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          2 |         +1 |      3 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatula Gniewu?, Peccatulum Obżarstwa.*
 
 ### Etap 6 · Bezcelowy Gniew
 
@@ -3317,144 +1838,7 @@ Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzk�
 - **Fala 2:** Peccatula Gniewu? ×1 (poz. 60); Peccatula Gniewu? ×1 (poz. 60); Peccatula Gniewu? ×1 (poz. 60)
 - **Fala 3:** Peccatula Gniewu?? ×1 (poz. 60)
 
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×5 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Peccatula Gniewu?
-
-*Wystąpienia: ×3 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 75 (+2,6 za poziom)                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                         |
-| Progi przełamania | 50% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wbicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bicz Ogonem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wdmuchnięcie Tchnienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
-
-#### Peccatula Gniewu??
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 203 (+7,01 za poziom) |
-| Sloty akcji | start: 5 · maks. 5    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                       |
-| HP                | 66 (+2,27 za poziom)                                                                                                                                    |
-| Szybkość          | 2–5                                                                                                                                                     |
-| Progi przełamania | 60% / 0%                                                                                                                                                |
-| Odporności        | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×0,8; Przygnębienie ×1,75; Pycha ×0,8 |
-
-*Opis:* Część
-
-##### Umiejętność: Kolejne Sztychy
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Rąbanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Erupcja Wściekłości
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         +4 |      3 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          6 |         +4 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatula Gniewu?, Peccatula Gniewu??.*
 
 ### Etap 7 · Bezładne Lenistwo
 
@@ -3462,145 +1846,7 @@ Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzk�
 - **Fala 2:** Peccatula Lenistwa? ×1 (poz. 60); Peccatula Lenistwa? ×1 (poz. 60); Peccatula Lenistwa? ×1 (poz. 60)
 - **Fala 3:** Peccatula Lenistwa?? ×1 (poz. 60)
 
-#### Peccatulum Lenistwa
-
-*Wystąpienia: ×5 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                            |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                         |
-| Szybkość          | 1–2                                                                                                                                                          |
-| Progi przełamania | 30%                                                                                                                                                          |
-| Odporności        | Obuch ×2; Lenistwo ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przetaczanie (×3)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         −1 |      1 |    1 |
-
-##### Umiejętność: Leniwy Uścisk
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +1 |      1 |    1 |
-
-#### Peccatula Lenistwa?
-
-*Wystąpienia: ×3 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 83 (+2,86 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                         |
-| ----------------- | ----------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                               |
-| HP                | 83 (+2,86 za poziom)                                                                            |
-| Szybkość          | 1–2                                                                                             |
-| Progi przełamania | 30% / 0%                                                                                        |
-| Odporności        | Obuch ×1,75; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×1,75; Pycha ×0,5 (Nieskut.) |
-
-*Opis:* Część
-
-##### Umiejętność: Chwyt
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Układanie Kamieni
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Leniwy Zgniot
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
-
-#### Peccatula Lenistwa??
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 50                    |
-| HP          | 104 (+7,17 za poziom) |
-| Sloty akcji | start: 5 · maks. 5    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                                                   |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                         |
-| HP                | 104 (+7,17 za poziom)                                                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                                                       |
-| Progi przełamania | 20%                                                                                                                                                                                       |
-| Odporności        | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Przygnębienie ×1,75; Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
-|                   |   (Zabójcza)                                                                                                                                                                              |
-
-*Opis:* Część
-
-##### Umiejętność: Kamienna Kąpiel
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Zbieranie Kamieni
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +8 |      1 |    1 |
-
-##### Umiejętność: Wzrastające Lenistwo
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Lenistwa, Peccatula Lenistwa?, Peccatula Lenistwa??.*
 
 ### Etap 8 · Dobrowolne Zatonięcie
 
@@ -3608,573 +1854,29 @@ Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzk�
 - **Fala 2:** Peccatula Obżarstwa? ×1 (poz. 60); Peccatula Obżarstwa? ×1 (poz. 60); Peccatula Przygnębienia? ×1 (poz. 60); Peccatula Przygnębienia? ×1 (poz. 60)
 - **Fala 3:** Peccatula Przygnębienia?? ×1 (poz. 60)
 
-#### Peccatulum Obżarstwa
-
-*Wystąpienia: ×2 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                       |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                    |
-| Szybkość          | 1–4                                                                                                                                                     |
-| Progi przełamania | 50%                                                                                                                                                     |
-| Odporności        | Cięcie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Bite (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Chciwe Żarcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          2 |         +1 |      3 |    1 |
-
-#### Peccatulum Przygnębienia
-
-*Wystąpienia: ×3 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 33 (+0,67 za poziom)                                                                                                                                       |
-| Szybkość          | 4–6                                                                                                                                                        |
-| Progi przełamania | 60%                                                                                                                                                        |
-| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Strzelanie Serią
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Wybuchająca Przygnębienie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
-
-#### Peccatula Obżarstwa?
-
-*Wystąpienia: ×2 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 52 (+1,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                             |
-| HP                | 52 (+1,79 za poziom)                                                                          |
-| Szybkość          | 1–4                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                      |
-| Odporności        | Cięcie ×1,75; Gniew ×1,75; Żądza ×1,75; Obżar. ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozszarpanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Czas Na Żarcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          2 |         +3 |      4 |    1 |
-
-##### Umiejętność: Zarłaczna Uczta
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          3 |         +3 |      4 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
-
-#### Peccatula Przygnębienia?
-
-*Wystąpienia: ×2 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 69 (+2,36 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 69 (+2,36 za poziom)                                                                                                                          |
-| Szybkość          | 2–4                                                                                                                                           |
-| Progi przełamania | 50% / 0%                                                                                                                                      |
-| Odporności        | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wpadnięcie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
-
-##### Umiejętność: Zgryzienie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Wodna Bomba
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          6 |        +10 |      1 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
-
-#### Peccatula Przygnębienia??
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 50                    |
-| HP          | 157 (+8,12 za poziom) |
-| Sloty akcji | start: 5 · maks. 5    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                                                      |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                            |
-| HP                | 157 (+8,12 za poziom)                                                                                                                                                                        |
-| Szybkość          | 2–5                                                                                                                                                                                          |
-| Progi przełamania | 20%                                                                                                                                                                                          |
-| Odporności        | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,5 (Nieskut.); Żądza ×0,8; Lenistwo ×0,8; Obżar. ×1,5 (Słaba); Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 |
-|                   |   (Zabójcza)                                                                                                                                                                                 |
-
-*Opis:* Część
-
-##### Umiejętność: Zderzenie Rozkładu
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Nawał Wody
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Kaskada Przygnębienia
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          6 |         +6 |      2 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: unik |          3 |        +12 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Obżarstwa, Peccatulum Przygnębienia, Peccatula Obżarstwa?, Peccatula Przygnębienia?, Peccatula Przygnębienia??.*
 
 ### Etap 9 · Stępiony Harpun
 
 - **Fala 1:** Peccatulum Pychy ×1 (poz. 60); Peccatulum Pychy ×1 (poz. 60); Peccatulum Pychy ×1 (poz. 60); Peccatulum Pychy ×1 (poz. 60); Peccatulum Żądzy ×1 (poz. 60)
 - **Fala 2:** Peccatula Rozpusty? ×1 (poz. 60); Peccatula Rozpusty? ×1 (poz. 60); Peccatula Pychy? ×1 (poz. 60)
 
-#### Peccatulum Pychy
-
-*Wystąpienia: ×4 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+2,81 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                |
-| HP                | 33 (+2,81 za poziom)                                                                                                                             |
-| Szybkość          | 3–5                                                                                                                                              |
-| Progi przełamania | 40%                                                                                                                                              |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Grinding
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Dumne Miażdżenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
-
-#### Peccatulum Żądzy
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+3,04 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 33 (+3,04 za poziom)                                                                                                                               |
-| Szybkość          | 1–3                                                                                                                                                |
-| Progi przełamania | 50%                                                                                                                                                |
-| Odporności        | Cięcie ×2; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Ściągnięcie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Przebijające Pożądanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
-
-#### Peccatula Rozpusty?
-
-*Wystąpienia: ×2 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 52 (+3,59 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* jednostka
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 52 (+3,59 za poziom)                                                                                                                  |
-| Szybkość          | 1–5                                                                                                                                   |
-| Progi przełamania | 50%                                                                                                                                   |
-| Odporności        | Cięcie ×1,75; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,75; Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przygniecenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Przebite Pożądanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Stłumione Pożądanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +5 |      3 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: blok |         10 |        +10 |      1 |    1 |
-
-#### Peccatula Pychy?
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 63 (+4,34 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* jednostka
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                             |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                   |
-| HP                | 63 (+4,34 za poziom)                                                                                                                |
-| Szybkość          | 1–3                                                                                                                                 |
-| Progi przełamania | 40%                                                                                                                                 |
-| Odporności        | Obuch ×1,75; Gniew ×1,75; Żądza ×0,75 (Odporna); Lenistwo ×1,75; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Mielenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Rozgniotenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Dumny Zgniot
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |        +12 |      1 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | obrona: kontra |          6 |         +7 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pychy, Peccatulum Żądzy, Peccatula Rozpusty?, Peccatula Pychy?.*
 
 ### Etap 10 · Ukłucie
 
 - **Fala 1:** Peccatula Zazdrości? ×1 (poz. 60); Peccatula Zazdrości? ×1 (poz. 60)
 - **Fala 2:** Peccatula Zazdrości? ×1 (poz. 60); Peccatula Zazdrości? ×1 (poz. 60)
 
-#### Peccatula Zazdrości?
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-**Pasywki:**
-
-- **Peccatulum Zazdrości 2. stadium** — zadaje +15% obrażeń i otrzymuje o 15% mniej obrażeń
-
-#### Peccatula Zazdrości?
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-**Pasywki:**
-
-- **Peccatulum Zazdrości 2. stadium** — zadaje +15% obrażeń i otrzymuje o 15% mniej obrażeń
-
-#### Peccatula Zazdrości?
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-**Pasywki:**
-
-- **Peccatulum Zazdrości 2. stadium** — zadaje +15% obrażeń i otrzymuje o 15% mniej obrażeń
-
-#### Peccatula Zazdrości?
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | — (+— za poziom)                               |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-**Pasywki:**
-
-- **Peccatulum Zazdrości 2. stadium** — zadaje +15% obrażeń i otrzymuje o 15% mniej obrażeń
+*Opis przy wcześniejszym spotkaniu: Peccatula Zazdrości?.*
 
 ### Etap 11 · Cena Ciekawości
 
-- **Fala 1:** Sancho ×1 (poz. 85)
+- **Fala 1:** Sancho (wariant 2) ×1 (poz. 85)
 
-#### Sancho
+#### Sancho (wariant 2)
 
-*Wystąpienia: ×1 (poz. 85).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -4264,7 +1966,7 @@ Choć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzk�
 
 **Rozdz. 7.5 — Loch Okresowych Badań LCB (Trudny) — walki i wydarzenia**
 
-*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
 **Wydarzenie** (sektor 1) — *Głębia Hohenheima*
 
@@ -4308,11 +2010,15 @@ Bierzemy podarunek E.G.O „Iluzoryczne Polowanie”.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60)
+- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60)
+
+*Opis przy wcześniejszym spotkaniu: Ocenzurowany Agent 3. Poziomu Lobotomy Corp., Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2).*
 
 **Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60)
+- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60)
+
+*Opis przy wcześniejszym spotkaniu: Ocenzurowany Agent 3. Poziomu Lobotomy Corp., Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2).*
 
 **Wydarzenie · To my jesteśmy 'próbkami'.** (sektor 3; ścieżka 1 z 2) — *Głębia Hohenheima*
 
@@ -4414,11 +2120,15 @@ Wygląda na to, że Grzesznik czuje się bardzo źle — co gorsza, nie potrafi 
 
 **Spotkanie 3 · Walka** (sektor 4; ścieżka 1 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60)
+- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60)
+
+*Opis przy wcześniejszym spotkaniu: Ocenzurowany Agent 3. Poziomu Lobotomy Corp., Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2).*
 
 **Spotkanie 4 · Walka** (sektor 4; ścieżka 2 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60)
+- **Fala 1:** Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60); Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2) ×1 (poz. 60)
+
+*Opis przy wcześniejszym spotkaniu: Ocenzurowany Agent 3. Poziomu Lobotomy Corp., Ocenzurowany Agent 3. Poziomu Lobotomy Corp. (wariant 2).*
 
 **Wydarzenie** (sektor 5; ścieżka 1 z 2) — *Głębia Hohenheima*
 
@@ -4496,6 +2206,8 @@ Badacz przeczkał obok nas.
 
 - **Fala 1:** Peccatulum Gniewu ×1 (poz. 60); Peccatulum Gniewu ×1 (poz. 60); Peccatula Gniewu? ×1 (poz. 60); Peccatulum Obżarstwa ×1 (poz. 60); Peccatulum Obżarstwa ×1 (poz. 60)
 
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatula Gniewu?, Peccatulum Obżarstwa.*
+
 **Wydarzenie · Ćma Szkarłatnego Płomienia — Naruszenie Izolacji** (sektor 7; ścieżka 1 z 3) — *Głębia Hohenheima*
 
 Chyba zarządzanie bezpieczeństwem jednostki izolacyjnej rozluźniało się.  
@@ -4536,6 +2248,93 @@ Naukowcy przekazali nam sprzęt E.G.O, który wciąż był testowany, nazywając
 *Walka po porażce:*
 
 - **Fala 1:** Ćma Szkarłatnego Płomienia ×1 (poz. 60)
+
+#### Ćma Szkarłatnego Płomienia
+
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
+
+| Parametr    | Wartość                |
+| ----------- | ---------------------- |
+| Poziom      | —                      |
+| HP          | 538 (+24,12 za poziom) |
+| Sloty akcji | start: 6 · maks. 6     |
+| Odporności  | wszystkie ×1 (Zwykła)  |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Korpus
+
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 538 (+24,12 za poziom)                                                                                                                                   |
+| Szybkość          | 1–2                                                                                                                                                      |
+| Progi przełamania | 60% / 0% / -20%                                                                                                                                          |
+| Odporności        | Kłucie ×0,5; Gniew ×0,2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,2; Przygnębienie ×1,2; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Skrzydła
+
+| Parametr   | Wartość                                                                                                                                                                                |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                      |
+| HP         | 119 (+5,35 za poziom)                                                                                                                                                                  |
+| Szybkość   | 1–2                                                                                                                                                                                    |
+| Odporności | Cięcie ×1,5; Kłucie ×0,5; Gniew ×0,2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,5 (Słaba); Przygnębienie ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Uderzenie Ogniem
+
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Obuch |          5 |         +6 |      1 |    1 |
+
+##### Umiejętność: Skrzydła Rozżarzenia
+
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Obuch |          6 |         +6 |      1 |    1 |
+
+##### Umiejętność: Iskra
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Kłucie |          5 |         +4 |      2 |    1 |
+
+##### Umiejętność: Wybuch Pyłu
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Kłucie |          5 |         +5 |      2 |    1 |
+
+##### Umiejętność: Gwiazda Płomiennego Kwiatu
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Obuch |         10 |         +3 |      3 |    5 |
+
+##### Umiejętność: Unik
+
+| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Neutral | obrona: unik |          8 |         +8 |      1 |    1 |
+
+##### Umiejętność: Rozdmuchanie Płomieni
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Obuch |         10 |         +3 |      3 |    5 |
+
+**Pasywki:**
+
+- **Płonący Ognik** — zamienia Umiejętności o atrybucie innym niż Gniew, w liczbie równej wartości Ognika, na Atrybut Gniewu.
+- **Zazębujący się Szkarłatny Płomień** — przy trafieniu, nakłada [Podpalenie] w liczbie równej liczbie Umiejętności Atrybutu Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze.
+przy trafieniu, przywraca HP równe (liczba Umiejętności Atrybutu Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze x 2).
+- **Ostatni Ognik** — przy 30% HP lub mniej, zyskuje o 1 więcej [Ognik]
 
 **Wydarzenie · Wstrząsowa Stonoga** (sektor 7; ścieżka 2 z 3) — *Głębia Hohenheima*
 
@@ -4619,13 +2418,93 @@ W końcu nie mogliśmy zrobić nic innego, niż patrzeć, jak Faelantern rzeźbi
 
 - **Fala 1:** Wróżkowa Latarnia ×1 (poz. 60)
 
+#### Wróżkowa Latarnia
+
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
+
+| Parametr   | Wartość                |
+| ---------- | ---------------------- |
+| Poziom     | 10                     |
+| HP         | 597 (+20,59 za poziom) |
+| Odporności | wszystkie ×1 (Zwykła)  |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Wróżka
+
+| Parametr          | Wartość                                                                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                   |
+| HP                | 53 (+1,83 za poziom)                                                                                                                                                |
+| Szybkość          | 1–1                                                                                                                                                                 |
+| Progi przełamania | 50% / 0%                                                                                                                                                            |
+| Odporności        | Cięcie ×2; Kłucie ×0,5; Żądza ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×0,5 (Nieskut.); Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                   |
+| HP                | 424 (+14,61 za poziom)                                                                                                                                              |
+| Szybkość          | 1–1                                                                                                                                                                 |
+| Progi przełamania | 70% / 40% / 0%                                                                                                                                                      |
+| Odporności        | Cięcie ×2; Kłucie ×0,5; Żądza ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×0,5 (Nieskut.); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Zahaczona Przynęta
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Obuch |          5 |         +6 |      1 |    1 |
+
+##### Umiejętność: Kopiące Korzenie
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Obuch |          5 |         +9 |      1 |    1 |
+
+##### Umiejętność: Rozrastające się Korzenie
+
+| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Obuch |          6 |         +8 |      1 |    2 |
+
+##### Umiejętność: Podżerające Pędy
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Obuch |          7 |         +8 |      1 |    5 |
+
+##### Umiejętność: Odsłonięta Otchłań
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Obuch |         10 |         +8 |      1 |    5 |
+
+**Pasywki:**
+
+- **Odsłonięta Otchłań** — odkrywa Korpus, gdy Wróżka zostaje zniszczona
+wszystkie Buffy i Debuffy wygasają, gdy Korpus ponownie się ukryje
+- **Zniszczony Pniak** — gdy Korpus zostaje zniszczony:
+- Wróżka będzie miała 60% Maks. HP po odrośnięciu
+- Core przywraca o 20 więcej HP z efektów Umiejętności
+
 **Spotkanie 6 · Trudna walka z Anomalią** (sektor 8; ścieżka 1 z 2) — *Głębia Hohenheima*
 
-- **Fala 1:** Peccatula Lenistwa?? ×1 (poz. 60); Peccatula Przygnębienia?? ×1 (poz. 60)
+- **Fala 1:** Peccatula Lenistwa?? (wariant 2) ×1 (poz. 60); Peccatula Przygnębienia?? (wariant 2) ×1 (poz. 60)
+
+*Opis przy wcześniejszym spotkaniu: Peccatula Lenistwa?? (wariant 2), Peccatula Przygnębienia?? (wariant 2).*
 
 **Spotkanie 7 · Walka z Anomalią** (sektor 8; ścieżka 2 z 2) — *Głębia Hohenheima*
 
 - **Fala 1:** Peccatulum Lenistwa ×1 (poz. 60); Peccatula Lenistwa? ×1 (poz. 60); Peccatulum Pychy ×1 (poz. 60); Peccatula Pychy? ×1 (poz. 60)
+
+*Opis przy wcześniejszym spotkaniu: Peccatulum Lenistwa, Peccatula Lenistwa?, Peccatulum Pychy, Peccatula Pychy?.*
 
 **Wydarzenie · Przyjmij i prowadź badania.** (sektor 9; ścieżka 1 z 2) — *Głębia Hohenheima*
 
@@ -4793,514 +2672,11 @@ W pewnym momencie pojąłem, że marnujemy zbyt wiele czasu, forsując drzwi, na
 
 **Spotkanie 8 · Walka z bossem** (sektor 11) — *Głębia Hohenheima*
 
-- **Fala 1:** Zniekształcony Hohenheim ×1 (poz. 60)
+- **Fala 1:** Zniekształcony Hohenheim (wariant 2) ×1 (poz. 60)
 
-#### Ocenzurowany Agent 3. Poziomu Lobotomy Corp.
+#### Zniekształcony Hohenheim (wariant 2)
 
-*Wystąpienia: ×12 (poz. 60).*
-
-| Parametr          | Wartość                                                                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                      |
-| HP                | 42 (+1,45 za poziom)                                                                                                                                                   |
-| Szybkość          | 1–4                                                                                                                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                         |
-| Typ paniki        | Obłęd                                                                                                                                                                  |
-| Odporności        | Cięcie ×0,8; Obuch ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Przy pierwszym wejściu w Niskie Morale atakuje cele bez rozróżnienia
-**Efekt Paniki:** Atakuje bez rozróżnienia; Moc Starcia +1 oraz zyskaj 2 Wzrost Obrażeń
-
-*Opis:* Korpus
-
-##### Umiejętność: ***ew (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Le***'*** ***t
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: I***'s Y***r ***rn N***!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +4 |      3 |    1 |
-
-##### Umiejętność: Gar***
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: blok |          4 |        +10 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Ocenzurowany Agent 3. Poziomu Lobotomy Corp.
-
-*Wystąpienia: ×12 (poz. 60).*
-
-| Parametr          | Wartość                                                                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                      |
-| HP                | 42 (+1,45 za poziom)                                                                                                                                                   |
-| Szybkość          | 1–4                                                                                                                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                                 |
-| Progi przełamania | 60% / 0%                                                                                                                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                         |
-| Typ paniki        | Obłęd                                                                                                                                                                  |
-| Odporności        | Cięcie ×0,8; Obuch ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Przy pierwszym wejściu w Niskie Morale atakuje cele bez rozróżnienia
-**Efekt Paniki:** Atakuje bez rozróżnienia; Moc Starcia +1 oraz zyskaj 2 Wzrost Obrażeń
-
-*Opis:* Korpus
-
-##### Umiejętność: Wa***ha (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: C***an
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Ti*** to E***!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +4 |      3 |    1 |
-
-##### Umiejętność: ***rd
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: blok |          4 |        +10 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×2 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Peccatula Gniewu?
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 75 (+2,6 za poziom)                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                         |
-| Progi przełamania | 50% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wbicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bicz Ogonem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wdmuchnięcie Tchnienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
-
-#### Peccatulum Obżarstwa
-
-*Wystąpienia: ×2 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                       |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                    |
-| Szybkość          | 1–4                                                                                                                                                     |
-| Progi przełamania | 50%                                                                                                                                                     |
-| Odporności        | Cięcie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Bite (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Chciwe Żarcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          2 |         +1 |      3 |    1 |
-
-#### Peccatula Lenistwa??
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 50                    |
-| HP          | 104 (+7,17 za poziom) |
-| Sloty akcji | start: 3 · maks. 3    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                                                   |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                         |
-| HP                | 104 (+7,17 za poziom)                                                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                                                       |
-| Progi przełamania | 60%                                                                                                                                                                                       |
-| Odporności        | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Przygnębienie ×1,75; Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
-|                   |   (Zabójcza)                                                                                                                                                                              |
-
-*Opis:* Część
-
-##### Umiejętność: Kamienna Kąpiel
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Zbieranie Kamieni
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +8 |      1 |    1 |
-
-##### Umiejętność: Wzrastające Lenistwo
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
-
-#### Peccatula Przygnębienia??
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 50                    |
-| HP          | 157 (+8,12 za poziom) |
-| Sloty akcji | start: 3 · maks. 3    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Korpus
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                                                      |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                            |
-| HP                | 157 (+8,12 za poziom)                                                                                                                                                                        |
-| Szybkość          | 2–5                                                                                                                                                                                          |
-| Progi przełamania | 20%                                                                                                                                                                                          |
-| Odporności        | Cięcie ×0,5; Kłucie ×0,5; Obuch ×0,5; Gniew ×0,5 (Nieskut.); Żądza ×0,8; Lenistwo ×0,8; Obżar. ×1,5 (Słaba); Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 |
-|                   |   (Zabójcza)                                                                                                                                                                                 |
-
-*Opis:* Część
-
-##### Umiejętność: Zderzenie Rozkładu
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Nawał Wody
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Kaskada Przygnębienia
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          6 |         +6 |      2 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: unik |          3 |        +12 |      1 |    1 |
-
-#### Peccatulum Lenistwa
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                            |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                         |
-| Szybkość          | 1–2                                                                                                                                                          |
-| Progi przełamania | 30%                                                                                                                                                          |
-| Odporności        | Obuch ×2; Lenistwo ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przetaczanie (×3)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         −1 |      1 |    1 |
-
-##### Umiejętność: Leniwy Uścisk
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +1 |      1 |    1 |
-
-#### Peccatula Lenistwa?
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 83 (+2,86 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                         |
-| ----------------- | ----------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                               |
-| HP                | 83 (+2,86 za poziom)                                                                            |
-| Szybkość          | 1–2                                                                                             |
-| Progi przełamania | 30% / 0%                                                                                        |
-| Odporności        | Obuch ×1,75; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×1,75; Pycha ×0,5 (Nieskut.) |
-
-*Opis:* Część
-
-##### Umiejętność: Chwyt
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Układanie Kamieni
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Leniwy Zgniot
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
-
-#### Peccatulum Pychy
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+2,81 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                |
-| HP                | 33 (+2,81 za poziom)                                                                                                                             |
-| Szybkość          | 3–5                                                                                                                                              |
-| Progi przełamania | 40%                                                                                                                                              |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Grinding
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Dumne Miażdżenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
-
-#### Peccatula Pychy?
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 63 (+4,34 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* jednostka
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                             |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                   |
-| HP                | 63 (+4,34 za poziom)                                                                                                                |
-| Szybkość          | 1–3                                                                                                                                 |
-| Progi przełamania | 40%                                                                                                                                 |
-| Odporności        | Obuch ×1,75; Gniew ×1,75; Żądza ×0,75 (Odporna); Lenistwo ×1,75; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Mielenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Rozgniotenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Dumny Zgniot
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |        +12 |      1 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | obrona: kontra |          6 |         +7 |      1 |    1 |
-
-#### Zniekształcony Hohenheim
-
-*Wystąpienia: ×1 (poz. 60).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5705,166 +3081,3 @@ na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 ce
 (nie uruchamia się, gdy Hohenheim jest w Panice)
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-
-#### Ćma Szkarłatnego Płomienia
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | —                      |
-| HP          | 538 (+24,12 za poziom) |
-| Sloty akcji | start: 6 · maks. 6     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 538 (+24,12 za poziom)                                                                                                                                   |
-| Szybkość          | 1–2                                                                                                                                                      |
-| Progi przełamania | 60% / 0% / -20%                                                                                                                                          |
-| Odporności        | Kłucie ×0,5; Gniew ×0,2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,2; Przygnębienie ×1,2; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Skrzydła
-
-| Parametr   | Wartość                                                                                                                                                                                |
-| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                                                                                                                      |
-| HP         | 119 (+5,35 za poziom)                                                                                                                                                                  |
-| Szybkość   | 1–2                                                                                                                                                                                    |
-| Odporności | Cięcie ×1,5; Kłucie ×0,5; Gniew ×0,2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,5 (Słaba); Przygnębienie ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Uderzenie Ogniem
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Skrzydła Rozżarzenia
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          6 |         +6 |      1 |    1 |
-
-##### Umiejętność: Iskra
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Wybuch Pyłu
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Gwiazda Płomiennego Kwiatu
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |         10 |         +3 |      3 |    5 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          8 |         +8 |      1 |    1 |
-
-##### Umiejętność: Rozdmuchanie Płomieni
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |         10 |         +3 |      3 |    5 |
-
-**Pasywki:**
-
-- **Płonący Ognik** — zamienia Umiejętności o atrybucie innym niż Gniew, w liczbie równej wartości Ognika, na Atrybut Gniewu.
-- **Zazębujący się Szkarłatny Płomień** — przy trafieniu, nakłada [Podpalenie] w liczbie równej liczbie Umiejętności Atrybutu Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze.
-przy trafieniu, przywraca HP równe (liczba Umiejętności Atrybutu Gniewu, których Ćma Szkarłatnego Płomienia użyje w tej turze x 2).
-- **Ostatni Ognik** — przy 30% HP lub mniej, zyskuje o 1 więcej [Ognik]
-
-#### Wróżkowa Latarnia
-
-*Wystąpienia: ×1 (poz. 60).*
-
-| Parametr   | Wartość                |
-| ---------- | ---------------------- |
-| Poziom     | 10                     |
-| HP         | 597 (+20,59 za poziom) |
-| Odporności | wszystkie ×1 (Zwykła)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Wróżka
-
-| Parametr          | Wartość                                                                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                                                                                                                |
-| Szybkość          | 1–1                                                                                                                                                                 |
-| Progi przełamania | 50% / 0%                                                                                                                                                            |
-| Odporności        | Cięcie ×2; Kłucie ×0,5; Żądza ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×0,5 (Nieskut.); Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                   |
-| HP                | 424 (+14,61 za poziom)                                                                                                                                              |
-| Szybkość          | 1–1                                                                                                                                                                 |
-| Progi przełamania | 70% / 40% / 0%                                                                                                                                                      |
-| Odporności        | Cięcie ×2; Kłucie ×0,5; Żądza ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×0,5 (Nieskut.); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Zahaczona Przynęta
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Kopiące Korzenie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Rozrastające się Korzenie
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          6 |         +8 |      1 |    2 |
-
-##### Umiejętność: Podżerające Pędy
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          7 |         +8 |      1 |    5 |
-
-##### Umiejętność: Odsłonięta Otchłań
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |         10 |         +8 |      1 |    5 |
-
-**Pasywki:**
-
-- **Odsłonięta Otchłań** — odkrywa Korpus, gdy Wróżka zostaje zniszczona
-wszystkie Buffy i Debuffy wygasają, gdy Korpus ponownie się ukryje
-- **Zniszczony Pniak** — gdy Korpus zostaje zniszczony:
-- Wróżka będzie miała 60% Maks. HP po odrośnięciu
-- Core przywraca o 20 więcej HP z efektów Umiejętności

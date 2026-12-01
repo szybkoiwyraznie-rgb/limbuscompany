@@ -1,6 +1,6 @@
 # Limbus Company — Canto X: Obserwowany — deploymenty misji
 
-Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Canto X · część 1 (`a1c10p1`)
 
@@ -10,7 +10,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Spragniony Kaki
 
-*Wystąpienia: ×2 (poz. 10).*
+*Wystąpienia w tej części: ×6 w 2 spotkaniach (poz. 10) · też jako wsparcie.*
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
@@ -60,7 +60,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 #### Głodny Kaki
 
-*Wystąpienia: ×2 (poz. 10).*
+*Wystąpienia w tej części: ×6 w 2 spotkaniach (poz. 10) · też jako wsparcie.*
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
@@ -116,7 +116,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 #### Pracownik Le Noir Gustave
 
-*Wystąpienia: ×1 (poz. 10).*
+*Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 10, 13).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -197,64 +197,11 @@ zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
 
 ### Etap 10-4 · Dom Towarowy Sisyphe
 
-- **Fala 1:** Spragniony Kaki ×3 (poz. 35); Głodny Kaki ×2 (poz. 35)
+- **Fala 1:** Spragniony Kaki (wariant 2) ×3 (poz. 35); Spragniony Kaki (wariant 2) ×2 (poz. 35)
 
-#### Spragniony Kaki
+#### Spragniony Kaki (wariant 2)
 
-*Wystąpienia: ×3 (poz. 35).*
-
-| Parametr          | Wartość                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------ |
-| Poziom            | 35                                                                                               |
-| HP                | 70 (+2,41 za poziom)                                                                             |
-| Szybkość          | 2–3                                                                                              |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                                         |
-| Progi przełamania | 55% / 0%                                                                                         |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                   |
-| Typ paniki        | FOMO                                                                                             |
-| Odporności        | Żądza ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
-Zyskaj 1 [Wrażliwość]
-**Efekt Paniki:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
-Zyskaj 1 [Wrażliwość]
-
-##### Umiejętność: Grzebanie (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wygrabienie
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Złapany!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
-
-##### Umiejętność: Ej! To Moje!
-
-| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: kontra |          4 |         +4 |      2 |    1 |
-
-**Pasywki:**
-
-- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
-- jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
-- Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
-
-#### Głodny Kaki
-
-*Wystąpienia: ×2 (poz. 35).*
+*Wystąpienia w tej części: ×20 w 4 spotkaniach (poz. 35).*
 
 | Parametr          | Wartość                                                                                          |
 | ----------------- | ------------------------------------------------------------------------------------------------ |
@@ -311,7 +258,7 @@ Zyskaj 1 [Wrażliwość]
 
 #### Skórzany Portfel
 
-*Wystąpienia: ×4 (poz. 35).*
+*Wystąpienia w tej części: ×7 w 2 spotkaniach (poz. 35).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -369,7 +316,7 @@ Zyskaj 1 [Wrażliwość]
 
 #### L'Inamovible
 
-*Wystąpienia: ×1 (poz. 43).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 43).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -441,11 +388,11 @@ Zyskaj 1 [Wrażliwość]
 
 ### Etap 10-8
 
-- **Fala 1:** Sous-chef ×1 (poz. 35); Skórzany Portfel ×4 (poz. 35); Skórzany Portfel ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Sous-chef ×1 (poz. 35); Skórzany Portfel (wariant 2) ×4 (poz. 35); Skórzany Portfel (wariant 2) ×1 (poz. 35) (wsparcie)
 
 #### Sous-chef
 
-*Wystąpienia: ×1 (poz. 35).*
+*Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 35, 64).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -535,9 +482,9 @@ Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Ach! To czas moj
 Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Umiejętności Gniewu
 - **Pyszności, pyszniutkie, słyszysz?** — Początek tury: przywraca 3 SP za każde 1 [Smakołyki zjedzone, siła nabyta, jasne?] tej jednostki
 
-#### Skórzany Portfel
+#### Skórzany Portfel (wariant 2)
 
-*Wystąpienia: ×5 (poz. 35) · też jako wsparcie.*
+*Wystąpienia w tej części: ×10 w 2 spotkaniach (poz. 35) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -590,7 +537,7 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 #### Pracownik Le Noir [Napromieniony]
 
-*Wystąpienia: ×3 (poz. 18).*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 18).*
 
 | Parametr          | Wartość                                                                                                                       |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------- |
@@ -645,7 +592,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 
 #### Kierownik 3. Piętra
 
-*Wystąpienia: ×1 (poz. 40).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 40).*
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
@@ -741,7 +688,7 @@ przy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpion
 
 #### Karmazynowy Bóg [Zarodek Życia]
 
-*Wystąpienia: ×1 (poz. 50).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -892,7 +839,7 @@ następnie nie traci Stosów [Paroksyzm], dopóki Część Lifecord nie zostanie
 
 #### Wyrwane Ciało Karmazynowego Boga
 
-*Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -934,7 +881,7 @@ jednostka zostaje pokonana, gdy [Instynkt Życia] wygaśnie
 
 #### Pracownik Le Rouge [Napromieniony]
 
-*Wystąpienia: ×3 (poz. 15).*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 15).*
 
 | Parametr          | Wartość                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
@@ -998,7 +945,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 #### Czteronogi
 
-*Wystąpienia: ×1 (poz. 23).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 23).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -1062,7 +1009,7 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 #### Jednonogi
 
-*Wystąpienia: ×1 (poz. 25).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 25).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -1128,7 +1075,7 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 #### Igiełka Osnowy
 
-*Wystąpienia: ×2 (poz. 38).*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 38).*
 
 | Parametr          | Wartość                                                                                                     |
 | ----------------- | ----------------------------------------------------------------------------------------------------------- |
@@ -1177,7 +1124,7 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 #### Igiełka Wątku
 
-*Wystąpienia: ×1 (poz. 38).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 38).*
 
 | Parametr          | Wartość                                                                                                     |
 | ----------------- | ----------------------------------------------------------------------------------------------------------- |
@@ -1226,11 +1173,11 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 
 ### Etap 10-16
 
-- **Fala 1:** Król Szycia ×1 (poz. 43); Igiełka Osnowy ×1 (poz. 35) (wsparcie); Igiełka Wątku ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Król Szycia ×1 (poz. 43); Igiełka Osnowy (wariant 2) ×1 (poz. 35) (wsparcie); Igiełka Wątku (wariant 2) ×1 (poz. 35) (wsparcie)
 
 #### Król Szycia
 
-*Wystąpienia: ×1 (poz. 43).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 43).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -1328,9 +1275,9 @@ w turze, w której słychać „Cry of the Cocoon”, ta jednostka jest odporna 
 
 jeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w następnej turze 2 [Wrażliwość]
 
-#### Igiełka Osnowy
+#### Igiełka Osnowy (wariant 2)
 
-*Wystąpienia: ×1 (poz. 35) · też jako wsparcie.*
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 35, 59) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -1387,9 +1334,9 @@ jeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w nast
 - **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
 - **Małe i Ostre Gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
 
-#### Igiełka Wątku
+#### Igiełka Wątku (wariant 2)
 
-*Wystąpienia: ×1 (poz. 35) · też jako wsparcie.*
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 35, 59) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -1450,323 +1397,23 @@ jeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w nast
 
 - **Fala 1:** Pracownik Le Noir Gustave ×1 (poz. 13)
 
-#### Pracownik Le Noir Gustave
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 417 (+17,26 za poziom)                         |
-| Sloty akcji  | start: 7 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Z Powrotem do Skorupy…                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
-**Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
-
-*Opis:* Boss 1. piętra
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                           |
-| HP                | 417 (+17,26 za poziom)                                                                      |
-| Szybkość          | 2–4                                                                                         |
-| Progi przełamania | 40%                                                                                         |
-| Odporności        | Cięcie ×0,8; Obuch ×1,2; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Proszę, koszule tutaj.
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Proszę, spodnie tutaj.
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Tego towaru nie można przymierzać, kliencie.
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          7 |         +6 |      1 |    1 |
-
-##### Umiejętność: Przymierzajcie Państwo co wolisz, kliencie.
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          6 |         +7 |      1 |    1 |
-
-##### Umiejętność: Proszę dbać, by towar nie ucierpiał.
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          8 |         +5 |      1 |    1 |
-
-##### Umiejętność: Kliencie! Proszę nie gniotć towaru!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          7 |         +5 |      1 |    7 |
-
-##### Umiejętność: Tego towaru nie mamy w Państwa rozmiarze; sprawdzę magazyn w centrali.
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | obrona: blok |          6 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **Le Noir: Tkanina** — Na początku etapu: zyskuje 5 [Le Noir: Tkanina Czesankowa]
-Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
-- **Obsługa Klientów** — zadaje +10% obrażeń i otrzymuje +10% obrażeń od celu za każde 1 [Nieprzestrzeganie Instrukcji] celu
-zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
+*Opis przy wcześniejszym spotkaniu: Pracownik Le Noir Gustave.*
 
 ### Etap 10-18
 
-- **Fala 1:** Spragniony Kaki ×3 (poz. 35); Głodny Kaki ×2 (poz. 35)
+- **Fala 1:** Spragniony Kaki (wariant 2) ×3 (poz. 35); Spragniony Kaki (wariant 2) ×2 (poz. 35)
 
-#### Spragniony Kaki
-
-*Wystąpienia: ×3 (poz. 35).*
-
-| Parametr          | Wartość                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------ |
-| Poziom            | 35                                                                                               |
-| HP                | 70 (+2,41 za poziom)                                                                             |
-| Szybkość          | 2–3                                                                                              |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                                         |
-| Progi przełamania | 55% / 0%                                                                                         |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                   |
-| Typ paniki        | FOMO                                                                                             |
-| Odporności        | Żądza ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
-Zyskaj 1 [Wrażliwość]
-**Efekt Paniki:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
-Zyskaj 1 [Wrażliwość]
-
-##### Umiejętność: Grzebanie (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wygrabienie
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Złapany!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
-
-##### Umiejętność: Ej! To Moje!
-
-| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: kontra |          4 |         +4 |      2 |    1 |
-
-**Pasywki:**
-
-- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
-- jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
-- Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
-
-#### Głodny Kaki
-
-*Wystąpienia: ×2 (poz. 35).*
-
-| Parametr          | Wartość                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------ |
-| Poziom            | 35                                                                                               |
-| HP                | 70 (+2,41 za poziom)                                                                             |
-| Szybkość          | 2–3                                                                                              |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                                         |
-| Progi przełamania | 55% / 0%                                                                                         |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                   |
-| Typ paniki        | FOMO                                                                                             |
-| Odporności        | Żądza ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
-Zyskaj 1 [Wrażliwość]
-**Efekt Paniki:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
-Zyskaj 1 [Wrażliwość]
-
-##### Umiejętność: Grzebanie (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wygrabienie
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Złapany!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
-
-##### Umiejętność: Ej! To Moje!
-
-| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: kontra |          4 |         +4 |      2 |    1 |
-
-**Pasywki:**
-
-- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
-- jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
-- Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
+*Opis przy wcześniejszym spotkaniu: Spragniony Kaki (wariant 2).*
 
 ### Etap 10-19
 
-- **Fala 1:** Skórzany Portfel ×3 (poz. 35); Spragniony Kaki ×1 (poz. 35); Głodny Kaki ×1 (poz. 35)
+- **Fala 1:** Skórzany Portfel ×3 (poz. 35); Spragniony Kaki (wariant 3) ×1 (poz. 35); Spragniony Kaki (wariant 3) ×1 (poz. 35)
 
-#### Skórzany Portfel
+*Opis przy wcześniejszym spotkaniu: Skórzany Portfel.*
 
-*Wystąpienia: ×3 (poz. 35).*
+#### Spragniony Kaki (wariant 3)
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 60                    |
-| HP          | 73 (+2,52 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                           |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                 |
-| HP                | 73 (+2,52 za poziom)                                                                                                              |
-| Szybkość          | 2–4                                                                                                                               |
-| Progi przełamania | 50% / 0%                                                                                                                          |
-| Odporności        | Cięcie ×1,25; Żądza ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Mniam Mniam (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Mlaskanie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Beeełk na Pustym Żołądku
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          7 |         +8 |      1 |    1 |
-
-##### Umiejętność: Powłóczenie
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: blok |          5 |        +10 |      1 |    1 |
-
-**Pasywki:**
-
-- **Smakowity Składnik Kulinarny.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
-- **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
-
-#### Spragniony Kaki
-
-*Wystąpienia: ×1 (poz. 35).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 70 (+2,41 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | FOMO                                           |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
-Zyskaj 1 [Wrażliwość]
-**Efekt Paniki:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
-Zyskaj 1 [Wrażliwość]
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                |
-| HP                | 70 (+2,41 za poziom)                                                                             |
-| Szybkość          | 2–3                                                                                              |
-| Progi przełamania | 55% / 0%                                                                                         |
-| Odporności        | Żądza ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Grzebanie (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wygrabienie
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Złapany!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
-
-##### Umiejętność: Ej! To Moje!
-
-| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: kontra |          4 |         +4 |      2 |    1 |
-
-**Pasywki:**
-
-- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
-- jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
-- Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
-
-#### Głodny Kaki
-
-*Wystąpienia: ×1 (poz. 35).*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 35).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -1831,11 +1478,11 @@ Zyskaj 1 [Wrażliwość]
 
 ### Etap 10-20
 
-- **Fala 1:** Pracownik Le Noir [Napromieniony] ×3 (poz. 35)
+- **Fala 1:** Pracownik Le Noir [Napromieniony] (wariant 2) ×3 (poz. 35)
 
-#### Pracownik Le Noir [Napromieniony]
+#### Pracownik Le Noir [Napromieniony] (wariant 2)
 
-*Wystąpienia: ×3 (poz. 35).*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 35).*
 
 | Parametr          | Wartość                                                                                                                       |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------- |
@@ -1886,7 +1533,7 @@ przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika 
 
 #### Pracownik Le Rouge Mimosa
 
-*Wystąpienia: ×3 (poz. 35).*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 35).*
 
 | Parametr          | Wartość                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
@@ -1945,376 +1592,29 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 ### Etap 10-22
 
-- **Fala 1:** Spragniony Kaki ×2 (poz. 35); Głodny Kaki ×3 (poz. 35)
+- **Fala 1:** Spragniony Kaki (wariant 2) ×2 (poz. 35); Spragniony Kaki (wariant 2) ×3 (poz. 35)
 
-#### Spragniony Kaki
-
-*Wystąpienia: ×2 (poz. 35).*
-
-| Parametr          | Wartość                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------ |
-| Poziom            | 35                                                                                               |
-| HP                | 70 (+2,41 za poziom)                                                                             |
-| Szybkość          | 2–3                                                                                              |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                                         |
-| Progi przełamania | 55% / 0%                                                                                         |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                   |
-| Typ paniki        | FOMO                                                                                             |
-| Odporności        | Żądza ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
-Zyskaj 1 [Wrażliwość]
-**Efekt Paniki:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
-Zyskaj 1 [Wrażliwość]
-
-##### Umiejętność: Grzebanie (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wygrabienie
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Złapany!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
-
-##### Umiejętność: Ej! To Moje!
-
-| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: kontra |          4 |         +4 |      2 |    1 |
-
-**Pasywki:**
-
-- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
-- jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
-- Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
-
-#### Głodny Kaki
-
-*Wystąpienia: ×3 (poz. 35).*
-
-| Parametr          | Wartość                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------ |
-| Poziom            | 35                                                                                               |
-| HP                | 70 (+2,41 za poziom)                                                                             |
-| Szybkość          | 2–3                                                                                              |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                                         |
-| Progi przełamania | 55% / 0%                                                                                         |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                   |
-| Typ paniki        | FOMO                                                                                             |
-| Odporności        | Żądza ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
-Zyskaj 1 [Wrażliwość]
-**Efekt Paniki:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
-Zyskaj 1 [Wrażliwość]
-
-##### Umiejętność: Grzebanie (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wygrabienie
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Złapany!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
-
-##### Umiejętność: Ej! To Moje!
-
-| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: kontra |          4 |         +4 |      2 |    1 |
-
-**Pasywki:**
-
-- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
-- jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
-- Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
+*Opis przy wcześniejszym spotkaniu: Spragniony Kaki (wariant 2).*
 
 ### Etap 10-23
 
-- **Fala 1:** Spragniony Kaki ×2 (poz. 35); Głodny Kaki ×3 (poz. 35)
+- **Fala 1:** Spragniony Kaki (wariant 2) ×2 (poz. 35); Spragniony Kaki (wariant 2) ×3 (poz. 35)
 
-#### Spragniony Kaki
-
-*Wystąpienia: ×2 (poz. 35).*
-
-| Parametr          | Wartość                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------ |
-| Poziom            | 35                                                                                               |
-| HP                | 70 (+2,41 za poziom)                                                                             |
-| Szybkość          | 2–3                                                                                              |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                                         |
-| Progi przełamania | 55% / 0%                                                                                         |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                   |
-| Typ paniki        | FOMO                                                                                             |
-| Odporności        | Żądza ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
-Zyskaj 1 [Wrażliwość]
-**Efekt Paniki:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
-Zyskaj 1 [Wrażliwość]
-
-##### Umiejętność: Grzebanie (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wygrabienie
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Złapany!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
-
-##### Umiejętność: Ej! To Moje!
-
-| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: kontra |          4 |         +4 |      2 |    1 |
-
-**Pasywki:**
-
-- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
-- jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
-- Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
-
-#### Głodny Kaki
-
-*Wystąpienia: ×3 (poz. 35).*
-
-| Parametr          | Wartość                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------ |
-| Poziom            | 35                                                                                               |
-| HP                | 70 (+2,41 za poziom)                                                                             |
-| Szybkość          | 2–3                                                                                              |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                                                         |
-| Progi przełamania | 55% / 0%                                                                                         |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                   |
-| Typ paniki        | FOMO                                                                                             |
-| Odporności        | Żądza ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
-Zyskaj 1 [Wrażliwość]
-**Efekt Paniki:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
-Zyskaj 1 [Wrażliwość]
-
-##### Umiejętność: Grzebanie (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wygrabienie
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Złapany!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
-
-##### Umiejętność: Ej! To Moje!
-
-| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: kontra |          4 |         +4 |      2 |    1 |
-
-**Pasywki:**
-
-- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
-- jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
-- Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
+*Opis przy wcześniejszym spotkaniu: Spragniony Kaki (wariant 2).*
 
 ### Etap 10-24
 
-- **Fala 1:** Sous-chef ×1 (poz. 35); Skórzany Portfel ×4 (poz. 35); Skórzany Portfel ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Sous-chef ×1 (poz. 35); Skórzany Portfel (wariant 2) ×4 (poz. 35); Skórzany Portfel (wariant 2) ×1 (poz. 35) (wsparcie)
 
-#### Sous-chef
-
-*Wystąpienia: ×1 (poz. 35).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 480 (+29,81 za poziom)                         |
-| Sloty akcji  | start: 4 · maks. 4                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Tęsknota Kulinarna                             |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Poziom Ataku +1 oraz otrzymywane obrażenia +3% za każdy ładunek [Głoduję, jasne?] na sobie
-**Efekt Paniki:** Poziom Ataku +2 oraz otrzymywane obrażenia +5% za każdy ładunek [Głoduję, jasne?] na sobie
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                      |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                            |
-| HP                | 480 (+29,81 za poziom)                                                                                                       |
-| Szybkość          | 2–4                                                                                                                          |
-| Progi przełamania | 30%                                                                                                                          |
-| Odporności        | Cięcie ×1,2; Obuch ×0,5; Żądza ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Kroję mięso, rozumiecie?
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Kroję duże kawałki, rozumiecie?
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Rąbić, krajać, szatkować, rozumiecie?
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Mój Firmowy Styl Noża, rozumiecie?
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      4 |    5 |
-
-##### Umiejętność: Zbieram składniki, rozumiecie?
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          7 |         +8 |      1 |    1 |
-
-##### Umiejętność: Mniamkus! Wsysaj to, rozumiecie?
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          4 |         +4 |      3 |    4 |
-
-##### Umiejętność: Ach! To czas mojego lunchu, rozumiecie?
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          0 |         +0 |      1 |   11 |
-
-##### Umiejętność: Gotowanie!!! Pozwólcie mi gotować, rozumiecie?!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          5 |         +6 |      3 |   10 |
-
-**Pasywki:**
-
-- **Sous-chef** — **przy zabiciu celu Umiejętnością ataku zyskuje 1 [Pokrojone Składniki]**
-- przy użyciu Umiejętności zyskuje dodatkowo 1 [Pokrojone Składniki] za każde 3 efektów statusu tego celu (maks. 2)
-- **Umiem gotować takie pyszności, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”**
-(nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo ta jednostka jest Przełamana)
-Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [Głoduję, jasne?]
-- **Kulinarne Ambicje** — co 4 tury używa potężnej Umiejętności Obżarstwa
-(jeżeli efekt nie mógł się uruchomić przez Przełamanie, uruchamia się w następnej turze)
-- Koniec tury: przy 5+ [Smakołyki zjedzone, siła nabyta, jasne?] używa w następnej turze potężnej Umiejętności Obżarstwa
-
-Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Umiejętności Gniewu
-- **Pyszności, pyszniutkie, słyszysz?** — Początek tury: przywraca 3 SP za każde 1 [Smakołyki zjedzone, siła nabyta, jasne?] tej jednostki
-
-#### Skórzany Portfel
-
-*Wystąpienia: ×5 (poz. 35) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 42 (+1,45 za poziom)  |
-| Sloty akcji | start: 4 · maks. 4    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                           |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                 |
-| HP                | 42 (+1,45 za poziom)                                                                                                              |
-| Szybkość          | 1–4                                                                                                                               |
-| Progi przełamania | 50% / 0%                                                                                                                          |
-| Odporności        | Cięcie ×1,25; Żądza ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Mniam Mniam
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Mlaskanie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Beeełk
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          7 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Smakowity Składnik Kulinarny.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
-- **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
-- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [Głoduję, jasne?]
+*Opis przy wcześniejszym spotkaniu: Sous-chef, Skórzany Portfel (wariant 2).*
 
 ### Etap 10-43
 
-- **Fala 1:** Jednonogi ×1 (poz. 25)
+- **Fala 1:** Jednonogi (wariant 2) ×1 (poz. 25)
 
-#### Jednonogi
+#### Jednonogi (wariant 2)
 
-*Wystąpienia: ×1 (poz. 25).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 25).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -2376,86 +1676,7 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 - **Fala 1:** Pracownik Le Noir Gustave ×1 (poz. 10)
 
-#### Pracownik Le Noir Gustave
-
-*Wystąpienia: ×1 (poz. 10).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 417 (+17,26 za poziom)                         |
-| Sloty akcji  | start: 7 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Z Powrotem do Skorupy…                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
-**Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
-
-*Opis:* Boss 1. piętra
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                           |
-| HP                | 417 (+17,26 za poziom)                                                                      |
-| Szybkość          | 2–4                                                                                         |
-| Progi przełamania | 40%                                                                                         |
-| Odporności        | Cięcie ×0,8; Obuch ×1,2; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Proszę, koszule tutaj.
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Proszę, spodnie tutaj.
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Tego towaru nie można przymierzać, kliencie.
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          7 |         +6 |      1 |    1 |
-
-##### Umiejętność: Przymierzajcie Państwo co wolisz, kliencie.
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          6 |         +7 |      1 |    1 |
-
-##### Umiejętność: Proszę dbać, by towar nie ucierpiał.
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          8 |         +5 |      1 |    1 |
-
-##### Umiejętność: Kliencie! Proszę nie gniotć towaru!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          7 |         +5 |      1 |    7 |
-
-##### Umiejętność: Tego towaru nie mamy w Państwa rozmiarze; sprawdzę magazyn w centrali.
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | obrona: blok |          6 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **Le Noir: Tkanina** — Na początku etapu: zyskuje 5 [Le Noir: Tkanina Czesankowa]
-Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
-- **Obsługa Klientów** — zadaje +10% obrażeń i otrzymuje +10% obrażeń od celu za każde 1 [Nieprzestrzeganie Instrukcji] celu
-zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
+*Opis przy wcześniejszym spotkaniu: Pracownik Le Noir Gustave.*
 
 ## Pula Canto X · część 1 (`a1c10p1`) — jednostki bez przypisanego etapu
 
@@ -3109,7 +2330,7 @@ Zyskaj 1 [Wrażliwość]
 
 #### Flanela
 
-*Wystąpienia: ×1 (poz. 46).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 46).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -3177,7 +2398,7 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 #### Maison du Noir
 
-*Wystąpienia: ×4 (poz. 45).*
+*Wystąpienia w tej części: ×7 w 2 spotkaniach (poz. 45, 62).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -3243,7 +2464,7 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 #### Krawcowa Annette
 
-*Wystąpienia: ×1 (poz. 48).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 48).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -3317,7 +2538,7 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 #### ???
 
-*Wystąpienia: ×1 (poz. 55).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -3414,7 +2635,7 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Któ
 
 #### Ten, Który Wyłonił się z Ziemi
 
-*Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -3469,7 +2690,7 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Któ
 
 #### jednostka 1489
 
-*Wystąpienia: ×1 (poz. 45).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -3541,7 +2762,7 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Któ
 
 #### jednostka 1490
 
-*Wystąpienia: ×1 (poz. 45).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -3617,7 +2838,7 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Któ
 
 #### Nadzorca
 
-*Wystąpienia: ×1 (poz. 65).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -3708,7 +2929,7 @@ przy naruszeniu reguły nakłada 1 [Naruszenie Zasad Garbarni]
 
 #### Wygarbowany Więzień
 
-*Wystąpienia: ×1 (poz. 60) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -3755,11 +2976,11 @@ przy naruszeniu reguły nakłada 1 [Naruszenie Zasad Garbarni]
 
 ### Etap 10-31
 
-- **Fala 1:** Dyrektor Marki Le Noir ×1 (poz. 70); Pracownik Le Noir ×3 (poz. 68) (wsparcie); Maison du Noir ×2 (poz. 68) (wsparcie)
+- **Fala 1:** Dyrektor Marki Le Noir ×1 (poz. 70); Pracownik Le Noir ×3 (poz. 68) (wsparcie); Maison du Noir (wariant 2) ×2 (poz. 68) (wsparcie)
 
 #### Dyrektor Marki Le Noir
 
-*Wystąpienia: ×1 (poz. 70).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 70).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -3853,7 +3074,7 @@ przy naruszeniu reguły nakłada 1 [Naruszenie Zasad Garbarni]
 
 #### Pracownik Le Noir
 
-*Wystąpienia: ×3 (poz. 68) · też jako wsparcie.*
+*Wystąpienia w tej części: ×6 w 2 spotkaniach (poz. 60, 68) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -3911,9 +3132,9 @@ przy naruszeniu reguły nakłada 1 [Naruszenie Zasad Garbarni]
 
 Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
 
-#### Maison du Noir
+#### Maison du Noir (wariant 2)
 
-*Wystąpienia: ×2 (poz. 68) · też jako wsparcie.*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 68) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -3977,11 +3198,13 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 ### Etap 10-32
 
-- **Fala 1:** Król Szycia ×1 (poz. 64); Igiełka Osnowy ×1 (poz. 59) (wsparcie); Igiełka Wątku ×1 (poz. 59) (wsparcie)
+- **Fala 1:** Król Szycia (wariant 2) ×1 (poz. 64); Igiełka Osnowy (wariant 2) ×1 (poz. 59) (wsparcie); Igiełka Wątku (wariant 2) ×1 (poz. 59) (wsparcie)
 
-#### Król Szycia
+*Opis przy wcześniejszym spotkaniu: Igiełka Osnowy (wariant 2), Igiełka Wątku (wariant 2).*
 
-*Wystąpienia: ×1 (poz. 64).*
+#### Król Szycia (wariant 2)
+
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 64).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -4080,131 +3303,13 @@ nie może zostać unieruchomiona
 
 Na początku etapu: zyskuje [Parzące Promienie Słońca [Król Szycia]]
 
-#### Igiełka Osnowy
-
-*Wystąpienia: ×1 (poz. 59) · też jako wsparcie.*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 43 (+1,2 za poziom)                            |
-| Sloty akcji  | start: 1 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Splątane Szycie                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku]
-**Efekt Paniki:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku] oraz 1 [Spadek Obrażeń]
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                            |
-| HP                | 43 (+1,2 za poziom)                                                                                          |
-| Szybkość          | 1–3                                                                                                          |
-| Progi przełamania | 40% / 0%                                                                                                     |
-| Odporności        | Kłucie ×1,5; Obuch ×0,8; Gniew ×1,2; Obżar. ×1,2; Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Szew Bieżący - Osnowa (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Szew Tymczasowy - Osnowa (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zszywanie - Osnowa
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Ślepy Szew - Osnowa
-
-| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: blok |          6 |         +4 |      1 |    1 |
-
-**Pasywki:**
-
-- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
-- **Małe i Ostre Gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
-
-#### Igiełka Wątku
-
-*Wystąpienia: ×1 (poz. 59) · też jako wsparcie.*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 43 (+1,2 za poziom)                            |
-| Sloty akcji  | start: 1 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Splątane Szycie                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku]
-**Efekt Paniki:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku] oraz 1 [Spadek Obrażeń]
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                            |
-| HP                | 43 (+1,2 za poziom)                                                                                          |
-| Szybkość          | 1–3                                                                                                          |
-| Progi przełamania | 40% / 0%                                                                                                     |
-| Odporności        | Kłucie ×1,5; Obuch ×0,8; Żądza ×1,2; Obżar. ×1,2; Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Szew Bieżący - Wątek (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Szew Tymczasowy - Wątek (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zszywanie - Wątek
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Ślepy Szew - Wątek
-
-| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: blok |          6 |         +4 |      1 |    1 |
-
-**Pasywki:**
-
-- **Szycie** — nakłada o 1 więcej Stosów [Gwoździk] na cele mające 1.5+ Odporności na Kłucie lub Zazdrość
-- **Małe i Ostre Gwoździe** — nakładając Umiejętnościami Siłę [Krwawienie] na wrogów mających [Gwoździk], nakłada dodatkowo (Stosy [Gwoździk] celu) Siły [Krwawienie] (maks. 3)
-
 ### Etap 10-33
 
-- **Fala 1:** Sous-chef ×1 (poz. 64); Skórzany Portfel ×4 (poz. 57); Skórzany Portfel ×1 (poz. 57) (wsparcie)
+- **Fala 1:** Sous-chef (wariant 2) ×1 (poz. 64); Skórzany Portfel (wariant 3) ×4 (poz. 57); Skórzany Portfel (wariant 3) ×1 (poz. 57) (wsparcie)
 
-#### Sous-chef
+#### Sous-chef (wariant 2)
 
-*Wystąpienia: ×1 (poz. 64).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 64).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -4296,9 +3401,9 @@ Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Ach! To czas moj
 Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Umiejętności Gniewu
 - **Pyszności, pyszniutkie, słyszysz?** — Początek tury: przywraca 3 SP za każde 1 [Smakołyki zjedzone, siła nabyta, jasne?] tej jednostki
 
-#### Skórzany Portfel
+#### Skórzany Portfel (wariant 3)
 
-*Wystąpienia: ×5 (poz. 57) · też jako wsparcie.*
+*Wystąpienia w tej części: ×15 w 3 spotkaniach (poz. 57) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -4348,11 +3453,11 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 ### Etap 10-34
 
-- **Fala 1:** Kierownik 3. Piętra ×1 (poz. 64)
+- **Fala 1:** Kierownik 3. Piętra (wariant 2) ×1 (poz. 64)
 
-#### Kierownik 3. Piętra
+#### Kierownik 3. Piętra (wariant 2)
 
-*Wystąpienia: ×1 (poz. 64).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 64).*
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
@@ -4451,7 +3556,7 @@ przy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpion
 
 #### Czarna Nić Dawnego Morza
 
-*Wystąpienia: ×1 (poz. 65).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -4593,7 +3698,7 @@ Koniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0
 
 #### Kit
 
-*Wystąpienia: ×1 (poz. 64).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 64).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -4653,11 +3758,11 @@ Koniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0
 
 ### Etap 10-42
 
-- **Fala 1:** Jednonogi ×1 (poz. 50)
+- **Fala 1:** Jednonogi (wariant 3) ×1 (poz. 50)
 
-#### Jednonogi
+#### Jednonogi (wariant 3)
 
-*Wystąpienia: ×1 (poz. 50).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -4725,11 +3830,11 @@ rozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy
 
 ### Etap 10-44
 
-- **Fala 1:** Spragniony Kaki ×2 (poz. 40); Głodny Kaki ×2 (poz. 40)
+- **Fala 1:** Spragniony Kaki (wariant 4) ×2 (poz. 40); Głodny Kaki (wariant 2) ×2 (poz. 40)
 
-#### Spragniony Kaki
+#### Spragniony Kaki (wariant 4)
 
-*Wystąpienia: ×2 (poz. 40).*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 40).*
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
@@ -4778,9 +3883,9 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 - **Muszę napełnić butelkę** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
 - **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
-#### Głodny Kaki
+#### Głodny Kaki (wariant 2)
 
-*Wystąpienia: ×2 (poz. 40).*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 40).*
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
@@ -4833,11 +3938,11 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 ### Etap 10-46
 
-- **Fala 1:** Pracownik Le Noir Gustave ×1 (poz. 43); Pracownik Le Noir ×4 (poz. 43)
+- **Fala 1:** Pracownik Le Noir Gustave (wariant 2) ×1 (poz. 43); Pracownik Le Noir (wariant 2) ×4 (poz. 43)
 
-#### Pracownik Le Noir Gustave
+#### Pracownik Le Noir Gustave (wariant 2)
 
-*Wystąpienia: ×1 (poz. 43).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 43).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -4917,9 +4022,9 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% M
 zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
 - **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
-#### Pracownik Le Noir
+#### Pracownik Le Noir (wariant 2)
 
-*Wystąpienia: ×4 (poz. 43).*
+*Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 43).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -4974,11 +4079,11 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ### Etap 10-47
 
-- **Fala 1:** Pracownik Le Rouge Mimosa ×1 (poz. 43)
+- **Fala 1:** Pracownik Le Rouge Mimosa (wariant 2) ×1 (poz. 43)
 
-#### Pracownik Le Rouge Mimosa
+#### Pracownik Le Rouge Mimosa (wariant 2)
 
-*Wystąpienia: ×1 (poz. 43).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 43).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5038,11 +4143,11 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 ### Etap 10-48
 
-- **Fala 1:** Pracownik Le Rouge [Napromieniony] ×3 (poz. 45)
+- **Fala 1:** Pracownik Le Rouge [Napromieniony] (wariant 2) ×3 (poz. 45)
 
-#### Pracownik Le Rouge [Napromieniony]
+#### Pracownik Le Rouge [Napromieniony] (wariant 2)
 
-*Wystąpienia: ×3 (poz. 45).*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 45).*
 
 | Parametr          | Wartość                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
@@ -5105,135 +4210,15 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 - **Fala 1:** Maison du Noir ×3 (poz. 62); Pracownik Le Noir ×3 (poz. 60)
 
-#### Maison du Noir
-
-*Wystąpienia: ×3 (poz. 62).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 104 (+3,59 za poziom)                          |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Z Powrotem do Skorupy…                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
-**Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                           |
-| HP                | 104 (+3,59 za poziom)                                                                       |
-| Szybkość          | 2–4                                                                                         |
-| Progi przełamania | 0%                                                                                          |
-| Odporności        | Cięcie ×0,8; Obuch ×1,2; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-##### Umiejętność: Ile Państwo Cenią?
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Wad Na Okrągło
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Tłoczenie [Filc]
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      3 |    1 |
-
-##### Umiejętność: Tłoczenie [Reverb]
-
-| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: blok |          6 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
-
-Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
-
-gdy staje się Przełamana, traci wszystkie [Le Noir: Tkanina Czesankowa]
-Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [Le Noir: Tkanina Czesankowa]
-- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
-
-#### Pracownik Le Noir
-
-*Wystąpienia: ×3 (poz. 60).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 78 (+2,7 za poziom)                            |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Z Powrotem do Skorupy…                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
-**Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                           |
-| HP                | 78 (+2,7 za poziom)                                                                         |
-| Szybkość          | 2–4                                                                                         |
-| Progi przełamania | 60% / 0%                                                                                    |
-| Odporności        | Cięcie ×0,8; Obuch ×1,2; Lenistwo ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Nie dotykaj...!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          2 |         +2 |      3 |    1 |
-
-##### Umiejętność: Zabierz łapy...!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          2 |         +3 |      3 |    1 |
-
-##### Umiejętność: Nie powinniśmy nic robić...!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +3 |      4 |    1 |
-
-##### Umiejętność: Tłoczenie [Reverb]
-
-| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: blok |          6 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje 5 [Le Noir: Tkanina Czesankowa]
-
-Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa])% Maks. HP tej jednostki
+*Opis przy wcześniejszym spotkaniu: Maison du Noir, Pracownik Le Noir.*
 
 ### Etap 10-51
 
-- **Fala 1:** Czteronogi ×1 (poz. 48)
+- **Fala 1:** Czteronogi (wariant 2) ×1 (poz. 48)
 
-#### Czteronogi
+#### Czteronogi (wariant 2)
 
-*Wystąpienia: ×1 (poz. 48).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 48).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5298,11 +4283,11 @@ rozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy
 
 ### Etap 10-52
 
-- **Fala 1:** Skórzany Portfel ×4 (poz. 57)
+- **Fala 1:** Skórzany Portfel (wariant 4) ×4 (poz. 57)
 
-#### Skórzany Portfel
+#### Skórzany Portfel (wariant 4)
 
-*Wystąpienia: ×4 (poz. 57).*
+*Wystąpienia w tej części: ×7 w 2 spotkaniach (poz. 57).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -5357,132 +4342,13 @@ rozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy
 
 ### Etap 10-53
 
-- **Fala 1:** Skórzany Portfel ×3 (poz. 57); Spragniony Kaki ×1 (poz. 57); Głodny Kaki ×1 (poz. 57)
+- **Fala 1:** Skórzany Portfel (wariant 4) ×3 (poz. 57); Spragniony Kaki (wariant 5) ×1 (poz. 57); Spragniony Kaki (wariant 5) ×1 (poz. 57)
 
-#### Skórzany Portfel
+*Opis przy wcześniejszym spotkaniu: Skórzany Portfel (wariant 4).*
 
-*Wystąpienia: ×3 (poz. 57).*
+#### Spragniony Kaki (wariant 5)
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 60                    |
-| HP          | 73 (+2,52 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                           |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                 |
-| HP                | 73 (+2,52 za poziom)                                                                                                              |
-| Szybkość          | 2–4                                                                                                                               |
-| Progi przełamania | 50% / 0%                                                                                                                          |
-| Odporności        | Cięcie ×1,25; Żądza ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Mniam Mniam (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Mlaskanie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Beeełk na Pustym Żołądku
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          7 |         +8 |      1 |    1 |
-
-##### Umiejętność: Powłóczenie
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: blok |          5 |        +10 |      1 |    1 |
-
-**Pasywki:**
-
-- **Smakowity Składnik Kulinarny.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
-- **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
-- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
-
-#### Spragniony Kaki
-
-*Wystąpienia: ×1 (poz. 57).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 70 (+2,41 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | FOMO                                           |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
-Zyskaj 1 [Wrażliwość]
-**Efekt Paniki:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
-Zyskaj 1 [Wrażliwość]
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                |
-| HP                | 70 (+2,41 za poziom)                                                                             |
-| Szybkość          | 2–3                                                                                              |
-| Progi przełamania | 55% / 0%                                                                                         |
-| Odporności        | Żądza ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Grzebanie (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wygrabienie
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Złapany!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
-
-##### Umiejętność: Ej! To Moje!
-
-| Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: kontra |          4 |         +4 |      2 |    1 |
-
-**Pasywki:**
-
-- **Kopanie** — Początek Starcia: zyskuje w następnej turze 2 Siły [Oddech] za każdy rodzaj efektu celu (maks. 10)
-- jeżeli cel ma 3+ rodzajów efektów, zyskuje w następnej turze 3 Licznika [Oddech]
-- **Oczekiwanie na Trend Sezonu** — przy 6+ Siły [Oddech] Moc Monety +1
-- **Kurczowe Trzymanie się Resztek** — Początek tury: przywraca 3 SP za każde 10% utraconego HP tej jednostki (maks. 15)
-- **Słyszę… głos innego boga…!** — Przy pierwszym pojawieniu się w walce zyskuje 2 [Promienie Słońca]
-- Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
-- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
-
-#### Głodny Kaki
-
-*Wystąpienia: ×1 (poz. 57).*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 57).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5548,303 +4414,23 @@ Zyskaj 1 [Wrażliwość]
 
 ### Etap 10-54
 
-- **Fala 1:** Sous-chef ×1 (poz. 64); Skórzany Portfel ×4 (poz. 57); Skórzany Portfel ×1 (poz. 57) (wsparcie)
+- **Fala 1:** Sous-chef ×1 (poz. 64); Skórzany Portfel (wariant 3) ×4 (poz. 57); Skórzany Portfel (wariant 3) ×1 (poz. 57) (wsparcie)
 
-#### Sous-chef
-
-*Wystąpienia: ×1 (poz. 64).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 480 (+29,81 za poziom)                         |
-| Sloty akcji  | start: 4 · maks. 4                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Tęsknota Kulinarna                             |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Poziom Ataku +1 oraz otrzymywane obrażenia +3% za każdy ładunek [Głoduję, jasne?] na sobie
-**Efekt Paniki:** Poziom Ataku +2 oraz otrzymywane obrażenia +5% za każdy ładunek [Głoduję, jasne?] na sobie
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                      |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                            |
-| HP                | 480 (+29,81 za poziom)                                                                                                       |
-| Szybkość          | 2–4                                                                                                                          |
-| Progi przełamania | 30%                                                                                                                          |
-| Odporności        | Cięcie ×1,2; Obuch ×0,5; Żądza ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Kroję mięso, rozumiecie?
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Kroję duże kawałki, rozumiecie?
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Rąbić, krajać, szatkować, rozumiecie?
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Mój Firmowy Styl Noża, rozumiecie?
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      4 |    5 |
-
-##### Umiejętność: Zbieram składniki, rozumiecie?
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          7 |         +8 |      1 |    1 |
-
-##### Umiejętność: Mniamkus! Wsysaj to, rozumiecie?
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          4 |         +4 |      3 |    4 |
-
-##### Umiejętność: Ach! To czas mojego lunchu, rozumiecie?
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          0 |         +0 |      1 |   11 |
-
-##### Umiejętność: Gotowanie!!! Pozwólcie mi gotować, rozumiecie?!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          5 |         +6 |      3 |   10 |
-
-**Pasywki:**
-
-- **Sous-chef** — **przy zabiciu celu Umiejętnością ataku zyskuje 1 [Pokrojone Składniki]**
-- przy użyciu Umiejętności zyskuje dodatkowo 1 [Pokrojone Składniki] za każde 3 efektów statusu tego celu (maks. 2)
-- **Umiem gotować takie pyszności, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”**
-(nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo ta jednostka jest Przełamana)
-Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [Głoduję, jasne?]
-- **Kulinarne Ambicje** — co 4 tury używa potężnej Umiejętności Obżarstwa
-(jeżeli efekt nie mógł się uruchomić przez Przełamanie, uruchamia się w następnej turze)
-- Koniec tury: przy 5+ [Smakołyki zjedzone, siła nabyta, jasne?] używa w następnej turze potężnej Umiejętności Obżarstwa
-
-Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Umiejętności Gniewu
-- **Pyszności, pyszniutkie, słyszysz?** — Początek tury: przywraca 3 SP za każde 1 [Smakołyki zjedzone, siła nabyta, jasne?] tej jednostki
-
-#### Skórzany Portfel
-
-*Wystąpienia: ×5 (poz. 57) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 42 (+1,45 za poziom)  |
-| Sloty akcji | start: 4 · maks. 4    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                           |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                 |
-| HP                | 42 (+1,45 za poziom)                                                                                                              |
-| Szybkość          | 1–4                                                                                                                               |
-| Progi przełamania | 50% / 0%                                                                                                                          |
-| Odporności        | Cięcie ×1,25; Żądza ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Mniam Mniam
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Mlaskanie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Beeełk
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          7 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Smakowity Składnik Kulinarny.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
-- **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
-- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [Głoduję, jasne?]
-- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
+*Opis przy wcześniejszym spotkaniu: Sous-chef, Skórzany Portfel (wariant 3).*
 
 ### Etap 10-55
 
-- **Fala 1:** Sous-chef ×1 (poz. 64); Skórzany Portfel ×4 (poz. 57); Skórzany Portfel ×1 (poz. 57) (wsparcie)
+- **Fala 1:** Sous-chef ×1 (poz. 64); Skórzany Portfel (wariant 3) ×4 (poz. 57); Skórzany Portfel (wariant 3) ×1 (poz. 57) (wsparcie)
 
-#### Sous-chef
-
-*Wystąpienia: ×1 (poz. 64).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 480 (+29,81 za poziom)                         |
-| Sloty akcji  | start: 4 · maks. 4                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Tęsknota Kulinarna                             |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Poziom Ataku +1 oraz otrzymywane obrażenia +3% za każdy ładunek [Głoduję, jasne?] na sobie
-**Efekt Paniki:** Poziom Ataku +2 oraz otrzymywane obrażenia +5% za każdy ładunek [Głoduję, jasne?] na sobie
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                      |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                            |
-| HP                | 480 (+29,81 za poziom)                                                                                                       |
-| Szybkość          | 2–4                                                                                                                          |
-| Progi przełamania | 30%                                                                                                                          |
-| Odporności        | Cięcie ×1,2; Obuch ×0,5; Żądza ×1,2; Obżar. ×1,2; Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Kroję mięso, rozumiecie?
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Kroję duże kawałki, rozumiecie?
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Rąbić, krajać, szatkować, rozumiecie?
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Mój Firmowy Styl Noża, rozumiecie?
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      4 |    5 |
-
-##### Umiejętność: Zbieram składniki, rozumiecie?
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          7 |         +8 |      1 |    1 |
-
-##### Umiejętność: Mniamkus! Wsysaj to, rozumiecie?
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          4 |         +4 |      3 |    4 |
-
-##### Umiejętność: Ach! To czas mojego lunchu, rozumiecie?
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          0 |         +0 |      1 |   11 |
-
-##### Umiejętność: Gotowanie!!! Pozwólcie mi gotować, rozumiecie?!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          5 |         +6 |      3 |   10 |
-
-**Pasywki:**
-
-- **Sous-chef** — **przy zabiciu celu Umiejętnością ataku zyskuje 1 [Pokrojone Składniki]**
-- przy użyciu Umiejętności zyskuje dodatkowo 1 [Pokrojone Składniki] za każde 3 efektów statusu tego celu (maks. 2)
-- **Umiem gotować takie pyszności, słyszysz?** — **jeżeli ta jednostka ma [Pokrojone Składniki], używa na samym końcu tury Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”**
-(nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo ta jednostka jest Przełamana)
-Koniec tury: jeżeli ta jednostka nie użyła Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [Głoduję, jasne?]
-- **Kulinarne Ambicje** — co 4 tury używa potężnej Umiejętności Obżarstwa
-(jeżeli efekt nie mógł się uruchomić przez Przełamanie, uruchamia się w następnej turze)
-- Koniec tury: przy 5+ [Smakołyki zjedzone, siła nabyta, jasne?] używa w następnej turze potężnej Umiejętności Obżarstwa
-
-Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Umiejętności Gniewu
-- **Pyszności, pyszniutkie, słyszysz?** — Początek tury: przywraca 3 SP za każde 1 [Smakołyki zjedzone, siła nabyta, jasne?] tej jednostki
-
-#### Skórzany Portfel
-
-*Wystąpienia: ×5 (poz. 57) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 42 (+1,45 za poziom)  |
-| Sloty akcji | start: 4 · maks. 4    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                           |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                 |
-| HP                | 42 (+1,45 za poziom)                                                                                                              |
-| Szybkość          | 1–4                                                                                                                               |
-| Progi przełamania | 50% / 0%                                                                                                                          |
-| Odporności        | Cięcie ×1,25; Żądza ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Mniam Mniam
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Mlaskanie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Beeełk
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          7 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Smakowity Składnik Kulinarny.** — jeżeli ta jednostka ma 5+ efektów statusu, zyskuje 3 Poziomu Ataku i 3 Poziomu Obrony
-- **Enzymatyczne Zmiękczanie** — przy trafieniu zyskuje w następnej turze 1 Spadek Poziomu Obrony i 1 Wzrost Poziomu Ataku (maks. 3 na turę)
-- **Głodny…** — Koniec tury: jeżeli Sous Chef nie użył Umiejętności „Ach! To czas mojego lunchu, rozumiecie?”, zyskuje 1 [Głoduję, jasne?]
-- **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
+*Opis przy wcześniejszym spotkaniu: Sous-chef, Skórzany Portfel (wariant 3).*
 
 ### Etap 10-56
 
-- **Fala 1:** Pracownik Le Noir [Napromieniony] ×3 (poz. 60)
+- **Fala 1:** Pracownik Le Noir [Napromieniony] (wariant 3) ×3 (poz. 60)
 
-#### Pracownik Le Noir [Napromieniony]
+#### Pracownik Le Noir [Napromieniony] (wariant 3)
 
-*Wystąpienia: ×3 (poz. 60).*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 60).*
 
 | Parametr          | Wartość                                                                                                                       |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------- |
@@ -5892,11 +4478,11 @@ przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika 
 
 ### Etap 10-57
 
-- **Fala 1:** Pracownik Le Rouge Mimosa ×3 (poz. 60)
+- **Fala 1:** Pracownik Le Rouge Mimosa (wariant 3) ×3 (poz. 60)
 
-#### Pracownik Le Rouge Mimosa
+#### Pracownik Le Rouge Mimosa (wariant 3)
 
-*Wystąpienia: ×3 (poz. 60).*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 60).*
 
 | Parametr          | Wartość                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
@@ -5956,11 +4542,11 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 ### Etap 10-58
 
-- **Fala 1:** Igiełka Osnowy ×1 (poz. 59); Igiełka Wątku ×1 (poz. 59); Igiełka Osnowy ×1 (poz. 59)
+- **Fala 1:** Igiełka Osnowy (wariant 3) ×1 (poz. 59); Igiełka Wątku (wariant 3) ×1 (poz. 59); Igiełka Osnowy (wariant 3) ×1 (poz. 59)
 
-#### Igiełka Osnowy
+#### Igiełka Osnowy (wariant 3)
 
-*Wystąpienia: ×2 (poz. 59).*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 59).*
 
 | Parametr          | Wartość                                                                                                     |
 | ----------------- | ----------------------------------------------------------------------------------------------------------- |
@@ -6008,9 +4594,9 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 - Początek tury: gdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 50%, [Promienie Słońca] zamienia się w [Parzące Promienie Słońca]
 - **Deszcz Kłującego Słońca** — poziom tej jednostki jest podniesiony pod wpływem słońca
 
-#### Igiełka Wątku
+#### Igiełka Wątku (wariant 3)
 
-*Wystąpienia: ×1 (poz. 59).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 59).*
 
 | Parametr          | Wartość                                                                                                     |
 | ----------------- | ----------------------------------------------------------------------------------------------------------- |
@@ -6060,11 +4646,11 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 ### Etap 10-59
 
-- **Fala 1:** Maison du Noir ×3 (poz. 62)
+- **Fala 1:** Maison du Noir (wariant 3) ×3 (poz. 62)
 
-#### Maison du Noir
+#### Maison du Noir (wariant 3)
 
-*Wystąpienia: ×3 (poz. 62).*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 62).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -6126,11 +4712,11 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 ### Etap 10-92
 
-- **Fala 1:** Pracownik Le Noir [Napromieniony] ×3 (poz. 45)
+- **Fala 1:** Pracownik Le Noir [Napromieniony] (wariant 4) ×3 (poz. 45)
 
-#### Pracownik Le Noir [Napromieniony]
+#### Pracownik Le Noir [Napromieniony] (wariant 4)
 
-*Wystąpienia: ×3 (poz. 45).*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 45).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -6186,107 +4772,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: Tkanina Czesankowa
 
 - **Fala 1:** Spragniony Kaki ×2 (poz. 10); Głodny Kaki ×2 (poz. 10); Spragniony Kaki ×2 (poz. 10) (wsparcie); Głodny Kaki ×2 (poz. 10) (wsparcie)
 
-#### Spragniony Kaki
-
-*Wystąpienia: ×4 (poz. 10) · też jako wsparcie.*
-
-| Parametr          | Wartość                                        |
-| ----------------- | ---------------------------------------------- |
-| Poziom            | 60                                             |
-| HP                | 90 (+3,1 za poziom)                            |
-| Szybkość          | 1–3                                            |
-| Sloty akcji       | start: 1 · maks. 2                             |
-| Progi przełamania | 40% / 0%                                       |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki        | Wzburzenie                                     |
-| Odporności        | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza)    |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-##### Umiejętność: Bicie (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Bodnięcie Tułowiem
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +5 |      2 |    1 |
-
-##### Umiejętność: Rozbicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +4 |      1 |    1 |
-
-**Pasywki:**
-
-- **Ze szklanymi butelkami trzeba ostrożnie…!** — przy trafieniu Umiejętnością zyskuje 3 [Krwawienie] (1 raz na Umiejętność)
-
-przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] (maks. 2)
-- **Uff, moja butelka jest cała** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
-- **Muszę napełnić butelkę** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
-
-#### Głodny Kaki
-
-*Wystąpienia: ×4 (poz. 10) · też jako wsparcie.*
-
-| Parametr          | Wartość                                        |
-| ----------------- | ---------------------------------------------- |
-| Poziom            | 60                                             |
-| HP                | 90 (+3,1 za poziom)                            |
-| Szybkość          | 1–3                                            |
-| Sloty akcji       | start: 1 · maks. 2                             |
-| Progi przełamania | 40% / 0%                                       |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki        | Wzburzenie                                     |
-| Odporności        | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza)    |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Część
-
-##### Umiejętność: Cios (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Popychanie Tułowiem
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          3 |         +5 |      2 |    1 |
-
-##### Umiejętność: Rozbicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      2 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +4 |      1 |    1 |
-
-**Pasywki:**
-
-- **Ze szklanymi butelkami trzeba ostrożnie…!** — przy trafieniu Umiejętnością zyskuje 3 [Krwawienie] (1 raz na Umiejętność)
-
-przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] (maks. 2)
-- **Uff, moja butelka jest cała** — Koniec tury: jeżeli ta jednostka nie ma [Krwawienie], przywraca 5 SP
-- **Muszę napełnić butelkę** — jeżeli cel trafiony Umiejętnością tej jednostki ma [Krwawienie], a ta jednostka nie ma pełnego HP, przywraca 2% HP (2 razy na turę; zaokrąglone w dół)
+*Opis przy wcześniejszym spotkaniu: Spragniony Kaki, Głodny Kaki.*
 
 ## Pula Canto X · część 2 (`a1c10p2`) — jednostki bez przypisanego etapu
 
@@ -6546,11 +5032,11 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 ### Etap 10-7 · Dym
 
-- **Fala 1:** Pracownik Le Rouge Mimosa ×1 (poz. 10)
+- **Fala 1:** Pracownik Le Rouge Mimosa (wariant 4) ×1 (poz. 10)
 
-#### Pracownik Le Rouge Mimosa
+#### Pracownik Le Rouge Mimosa (wariant 4)
 
-*Wystąpienia: ×1 (poz. 10).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 10).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -6610,7 +5096,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 #### Strażnik
 
-*Wystąpienia: ×1 (poz. 90).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 90).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -6673,7 +5159,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 #### Świeca Kary
 
-*Wystąpienia: ×1 (poz. 1) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 1) · też jako wsparcie.*
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -6703,7 +5189,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 #### Krojczyni Jeanne Sartre
 
-*Wystąpienia: ×1 (poz. 90).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 90).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -6763,7 +5249,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 #### Plan Grand Magasin Sisyphe
 
-*Wystąpienia: ×3 (poz. 65) · też jako wsparcie.*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 65) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -6794,7 +5280,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 #### Plan Systemu Sisyphe - Le Rouge
 
-*Wystąpienia: ×1 (poz. 65) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -6843,7 +5329,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 #### Plan Systemu Sisyphe - Le Noir
 
-*Wystąpienia: ×1 (poz. 65) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -6892,11 +5378,11 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 ### Etap 10-41
 
-- **Fala 1:** Karmazynowy Bóg [Dorosłość] ×1 (poz. 90); Wyrwane Ciało Karmazynowego Boga ×3 (poz. 65); Wyrwane Ciało Karmazynowego Boga ×1 (poz. 65) (wsparcie); Starszy Personel Le Rouge ×1 (poz. 65) (wsparcie)
+- **Fala 1:** Karmazynowy Bóg [Dorosłość] ×1 (poz. 90); Wyrwane Ciało Karmazynowego Boga (wariant 2) ×3 (poz. 65); Wyrwane Ciało Karmazynowego Boga (wariant 2) ×1 (poz. 65) (wsparcie); Starszy Personel Le Rouge ×1 (poz. 65) (wsparcie)
 
 #### Karmazynowy Bóg [Dorosłość]
 
-*Wystąpienia: ×1 (poz. 90).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 90).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -7028,9 +5514,9 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 - zyskuje 2 [Wrażliwość]
 - przy użyciu Umiejętności, jeżeli cel **ma [Doświadczenie z Pwie], Moc Monety -1**
 
-#### Wyrwane Ciało Karmazynowego Boga
+#### Wyrwane Ciało Karmazynowego Boga (wariant 2)
 
-*Wystąpienia: ×4 (poz. 65) · też jako wsparcie.*
+*Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 65) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -7070,7 +5556,7 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 #### Starszy Personel Le Rouge
 
-*Wystąpienia: ×1 (poz. 65) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |

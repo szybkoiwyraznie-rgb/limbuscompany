@@ -1,6 +1,6 @@
 # Limbus Company — Canto V: Uznana za zło — deploymenty misji
 
-Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Canto V · część 1 (`a1c5p1`)
 
@@ -11,7 +11,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Wąsaty Pirat Dwóch Haków
 
-*Wystąpienia: ×6 (poz. 32).*
+*Wystąpienia w tej części: ×48 w 12 spotkaniach (poz. 32, 33, 34, 35, 36, 37, 38) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -61,7 +61,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 #### Pirat Dwóch Haków w Bandanie
 
-*Wystąpienia: ×4 (poz. 32).*
+*Wystąpienia w tej części: ×53 w 12 spotkaniach (poz. 32, 33, 34, 35, 36, 37, 38) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -114,213 +114,17 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 33); Pirat Dwóch Haków w Bandanie ×3 (poz. 33)
 - **Fala 2:** Wąsaty Pirat Dwóch Haków ×2 (poz. 33); Pirat Dwóch Haków w Bandanie ×3 (poz. 33)
 
-#### Wąsaty Pirat Dwóch Haków
-
-*Wystąpienia: ×4 (poz. 33).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Cięcie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Kolejne Cięcia Hakiem (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-
-#### Pirat Dwóch Haków w Bandanie
-
-*Wystąpienia: ×6 (poz. 33).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Zahaczenie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Hak: Uderzenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
+*Opis przy wcześniejszym spotkaniu: Wąsaty Pirat Dwóch Haków, Pirat Dwóch Haków w Bandanie.*
 
 ### Etap 5-6 · Klub
 
 - **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 34); Pirat Dwóch Haków w Bandanie ×3 (poz. 34); Wąsaty Pirat Dwóch Haków ×1 (poz. 34) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 34) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 34) (wsparcie); Wąsaty Pirat Dwóch Haków ×1 (poz. 34) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 34) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 34) (wsparcie)
 
-#### Wąsaty Pirat Dwóch Haków
-
-*Wystąpienia: ×4 (poz. 34) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Cięcie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Kolejne Cięcia Hakiem (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-
-#### Pirat Dwóch Haków w Bandanie
-
-*Wystąpienia: ×5 (poz. 34) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Zahaczenie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Hak: Uderzenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
+*Opis przy wcześniejszym spotkaniu: Wąsaty Pirat Dwóch Haków, Pirat Dwóch Haków w Bandanie.*
 
 #### Zwinny Pirat Dwóch Haków
 
-*Wystąpienia: ×2 (poz. 34) · też jako wsparcie.*
+*Wystąpienia w tej części: ×17 w 9 spotkaniach (poz. 34, 36, 37, 38) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                            |
 | ----------------- | ------------------------------------------------------------------ |
@@ -380,109 +184,11 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 35); Pirat Dwóch Haków w Bandanie ×3 (poz. 35)
 - **Fala 2:** Wąsaty Pirat Dwóch Haków ×1 (poz. 35); Pirat Dwóch Haków w Bandanie ×3 (poz. 35); Krzepki Pirat Dwóch Haków ×2 (poz. 35)
 
-#### Wąsaty Pirat Dwóch Haków
-
-*Wystąpienia: ×3 (poz. 35).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Cięcie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Kolejne Cięcia Hakiem (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-
-#### Pirat Dwóch Haków w Bandanie
-
-*Wystąpienia: ×6 (poz. 35).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Zahaczenie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Hak: Uderzenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
+*Opis przy wcześniejszym spotkaniu: Wąsaty Pirat Dwóch Haków, Pirat Dwóch Haków w Bandanie.*
 
 #### Krzepki Pirat Dwóch Haków
 
-*Wystąpienia: ×2 (poz. 35).*
+*Wystąpienia w tej części: ×21 w 8 spotkaniach (poz. 35, 36, 37, 38) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -543,663 +249,24 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 - **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 36); Pirat Dwóch Haków w Bandanie ×2 (poz. 36); Zwinny Pirat Dwóch Haków ×1 (poz. 36)
 - **Fala 2:** Wąsaty Pirat Dwóch Haków ×2 (poz. 36); Pirat Dwóch Haków w Bandanie ×2 (poz. 36); Zwinny Pirat Dwóch Haków ×1 (poz. 36); Krzepki Pirat Dwóch Haków ×1 (poz. 36)
 
-#### Wąsaty Pirat Dwóch Haków
-
-*Wystąpienia: ×4 (poz. 36).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Cięcie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Kolejne Cięcia Hakiem (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-
-#### Pirat Dwóch Haków w Bandanie
-
-*Wystąpienia: ×4 (poz. 36).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Zahaczenie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Hak: Uderzenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-
-#### Zwinny Pirat Dwóch Haków
-
-*Wystąpienia: ×2 (poz. 36).*
-
-| Parametr          | Wartość                                                            |
-| ----------------- | ------------------------------------------------------------------ |
-| Poziom            | 2                                                                  |
-| HP                | 62 (+2,14 za poziom)                                               |
-| Szybkość          | 2–4                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                             |
-| Progi przełamania | 60% / 20%                                                          |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                     |
-| Typ paniki        | Skurczenie                                                         |
-| Odporności        | Cięcie ×0,5; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozdzieranie Cielistki (×5)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wdzieram się (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Szybciej
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          3 |         +4 |      3 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +8 |      1 |    1 |
-
-##### Umiejętność: Grabież
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
-
-#### Krzepki Pirat Dwóch Haków
-
-*Wystąpienia: ×1 (poz. 36).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 97 (+3,34 za poziom)                                                |
-| Szybkość          | 1–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 10% / 0%                                                      |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,5; Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Bij Mnie Jeszcze (×5)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Uderz właśnie Tutaj (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          6 |         +4 |      2 |    1 |
-
-##### Umiejętność: Jeszcze Twardziej
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          6 |         +5 |      2 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |         +7 |      1 |    1 |
-
-##### Umiejętność: Grabież
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Na Linię Frontu!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
-- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+*Opis przy wcześniejszym spotkaniu: Wąsaty Pirat Dwóch Haków, Pirat Dwóch Haków w Bandanie, Zwinny Pirat Dwóch Haków, Krzepki Pirat Dwóch Haków.*
 
 ### Etap 5-9 · Pierwsza Oficer
 
 - **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 36); Pirat Dwóch Haków w Bandanie ×1 (poz. 36); Zwinny Pirat Dwóch Haków ×1 (poz. 36); Krzepki Pirat Dwóch Haków ×1 (poz. 36)
 - **Fala 2:** Wąsaty Pirat Dwóch Haków ×1 (poz. 36); Pirat Dwóch Haków w Bandanie ×3 (poz. 36); Krzepki Pirat Dwóch Haków ×2 (poz. 36)
 
-#### Wąsaty Pirat Dwóch Haków
-
-*Wystąpienia: ×3 (poz. 36).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Cięcie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Kolejne Cięcia Hakiem (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-
-#### Pirat Dwóch Haków w Bandanie
-
-*Wystąpienia: ×4 (poz. 36).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Zahaczenie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Hak: Uderzenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-
-#### Zwinny Pirat Dwóch Haków
-
-*Wystąpienia: ×1 (poz. 36).*
-
-| Parametr          | Wartość                                                            |
-| ----------------- | ------------------------------------------------------------------ |
-| Poziom            | 2                                                                  |
-| HP                | 62 (+2,14 za poziom)                                               |
-| Szybkość          | 2–4                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                             |
-| Progi przełamania | 60% / 20%                                                          |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                     |
-| Typ paniki        | Skurczenie                                                         |
-| Odporności        | Cięcie ×0,5; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozdzieranie Cielistki (×5)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wdzieram się (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Szybciej
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          3 |         +4 |      3 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +8 |      1 |    1 |
-
-##### Umiejętność: Grabież
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
-
-#### Krzepki Pirat Dwóch Haków
-
-*Wystąpienia: ×3 (poz. 36).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 97 (+3,34 za poziom)                                                |
-| Szybkość          | 1–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 10% / 0%                                                      |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,5; Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Bij Mnie Jeszcze (×5)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Uderz właśnie Tutaj (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          6 |         +4 |      2 |    1 |
-
-##### Umiejętność: Jeszcze Twardziej
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          6 |         +5 |      2 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |         +7 |      1 |    1 |
-
-##### Umiejętność: Grabież
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Na Linię Frontu!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
-- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+*Opis przy wcześniejszym spotkaniu: Wąsaty Pirat Dwóch Haków, Pirat Dwóch Haków w Bandanie, Zwinny Pirat Dwóch Haków, Krzepki Pirat Dwóch Haków.*
 
 ### Etap 5-10 · Pierwsza Oficer 2
 
 - **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 37); Pirat Dwóch Haków w Bandanie ×2 (poz. 37); Wąsaty Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 37) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Pierwszy Oficer Piratów Dwóch Haków Smee ×1 (poz. 37) (wsparcie)
 
-#### Wąsaty Pirat Dwóch Haków
-
-*Wystąpienia: ×3 (poz. 37) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Cięcie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Kolejne Cięcia Hakiem (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-
-#### Pirat Dwóch Haków w Bandanie
-
-*Wystąpienia: ×3 (poz. 37) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Zahaczenie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Hak: Uderzenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-
-#### Zwinny Pirat Dwóch Haków
-
-*Wystąpienia: ×3 (poz. 37) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                            |
-| ----------------- | ------------------------------------------------------------------ |
-| Poziom            | 2                                                                  |
-| HP                | 62 (+2,14 za poziom)                                               |
-| Szybkość          | 2–4                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                             |
-| Progi przełamania | 60% / 20%                                                          |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                     |
-| Typ paniki        | Skurczenie                                                         |
-| Odporności        | Cięcie ×0,5; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozdzieranie Cielistki (×5)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wdzieram się (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Szybciej
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          3 |         +4 |      3 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +8 |      1 |    1 |
-
-##### Umiejętność: Grabież
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
-
-#### Krzepki Pirat Dwóch Haków
-
-*Wystąpienia: ×4 (poz. 37) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 97 (+3,34 za poziom)                                                |
-| Szybkość          | 1–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 10% / 0%                                                      |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,5; Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Bij Mnie Jeszcze (×5)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Uderz właśnie Tutaj (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          6 |         +4 |      2 |    1 |
-
-##### Umiejętność: Jeszcze Twardziej
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          6 |         +5 |      2 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |         +7 |      1 |    1 |
-
-##### Umiejętność: Grabież
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Na Linię Frontu!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
-- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+*Opis przy wcześniejszym spotkaniu: Wąsaty Pirat Dwóch Haków, Pirat Dwóch Haków w Bandanie, Zwinny Pirat Dwóch Haków, Krzepki Pirat Dwóch Haków.*
 
 #### Pierwszy Oficer Piratów Dwóch Haków Smee
 
-*Wystąpienia: ×1 (poz. 37) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 37) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -1270,819 +337,25 @@ pozostali sojusznicy przywracają 10 SP
 
 - **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 36); Pirat Dwóch Haków w Bandanie ×3 (poz. 36); Wąsaty Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 36) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 36) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 36) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 36) (wsparcie)
 
-#### Wąsaty Pirat Dwóch Haków
-
-*Wystąpienia: ×3 (poz. 36) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Cięcie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Kolejne Cięcia Hakiem (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-
-#### Pirat Dwóch Haków w Bandanie
-
-*Wystąpienia: ×6 (poz. 36) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Zahaczenie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Hak: Uderzenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-
-#### Zwinny Pirat Dwóch Haków
-
-*Wystąpienia: ×1 (poz. 36) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                            |
-| ----------------- | ------------------------------------------------------------------ |
-| Poziom            | 2                                                                  |
-| HP                | 62 (+2,14 za poziom)                                               |
-| Szybkość          | 2–4                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                             |
-| Progi przełamania | 60% / 20%                                                          |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                     |
-| Typ paniki        | Skurczenie                                                         |
-| Odporności        | Cięcie ×0,5; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozdzieranie Cielistki (×5)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wdzieram się (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Szybciej
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          3 |         +4 |      3 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +8 |      1 |    1 |
-
-##### Umiejętność: Grabież
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+*Opis przy wcześniejszym spotkaniu: Wąsaty Pirat Dwóch Haków, Pirat Dwóch Haków w Bandanie, Zwinny Pirat Dwóch Haków.*
 
 ### Etap 5-12 · Kontenery 2
 
 - **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 36); Pirat Dwóch Haków w Bandanie ×2 (poz. 36); Zwinny Pirat Dwóch Haków ×1 (poz. 36); Wąsaty Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Wąsaty Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 36) (wsparcie)
 
-#### Wąsaty Pirat Dwóch Haków
-
-*Wystąpienia: ×4 (poz. 36) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Cięcie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Kolejne Cięcia Hakiem (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-
-#### Pirat Dwóch Haków w Bandanie
-
-*Wystąpienia: ×2 (poz. 36).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Zahaczenie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Hak: Uderzenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-
-#### Zwinny Pirat Dwóch Haków
-
-*Wystąpienia: ×1 (poz. 36).*
-
-| Parametr          | Wartość                                                            |
-| ----------------- | ------------------------------------------------------------------ |
-| Poziom            | 2                                                                  |
-| HP                | 62 (+2,14 za poziom)                                               |
-| Szybkość          | 2–4                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                             |
-| Progi przełamania | 60% / 20%                                                          |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                     |
-| Typ paniki        | Skurczenie                                                         |
-| Odporności        | Cięcie ×0,5; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozdzieranie Cielistki (×5)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wdzieram się (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Szybciej
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          3 |         +4 |      3 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +8 |      1 |    1 |
-
-##### Umiejętność: Grabież
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
-
-#### Krzepki Pirat Dwóch Haków
-
-*Wystąpienia: ×4 (poz. 36) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 97 (+3,34 za poziom)                                                |
-| Szybkość          | 1–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 10% / 0%                                                      |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,5; Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Bij Mnie Jeszcze (×5)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Uderz właśnie Tutaj (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          6 |         +4 |      2 |    1 |
-
-##### Umiejętność: Jeszcze Twardziej
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          6 |         +5 |      2 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |         +7 |      1 |    1 |
-
-##### Umiejętność: Grabież
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Na Linię Frontu!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
-- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+*Opis przy wcześniejszym spotkaniu: Wąsaty Pirat Dwóch Haków, Pirat Dwóch Haków w Bandanie, Zwinny Pirat Dwóch Haków, Krzepki Pirat Dwóch Haków.*
 
 ### Etap 5-16 · Piraci
 
 - **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 36); Pirat Dwóch Haków w Bandanie ×4 (poz. 36); Wąsaty Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Wąsaty Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Wąsaty Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Wąsaty Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 36) (wsparcie)
 
-#### Wąsaty Pirat Dwóch Haków
-
-*Wystąpienia: ×6 (poz. 36) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Cięcie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Kolejne Cięcia Hakiem (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-
-#### Pirat Dwóch Haków w Bandanie
-
-*Wystąpienia: ×4 (poz. 36).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Zahaczenie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Hak: Uderzenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-
-#### Zwinny Pirat Dwóch Haków
-
-*Wystąpienia: ×1 (poz. 36) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                            |
-| ----------------- | ------------------------------------------------------------------ |
-| Poziom            | 2                                                                  |
-| HP                | 62 (+2,14 za poziom)                                               |
-| Szybkość          | 2–4                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                             |
-| Progi przełamania | 60% / 20%                                                          |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                     |
-| Typ paniki        | Skurczenie                                                         |
-| Odporności        | Cięcie ×0,5; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozdzieranie Cielistki (×5)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wdzieram się (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Szybciej
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          3 |         +4 |      3 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +8 |      1 |    1 |
-
-##### Umiejętność: Grabież
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
-
-#### Krzepki Pirat Dwóch Haków
-
-*Wystąpienia: ×1 (poz. 36) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 97 (+3,34 za poziom)                                                |
-| Szybkość          | 1–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 10% / 0%                                                      |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,5; Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Bij Mnie Jeszcze (×5)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Uderz właśnie Tutaj (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          6 |         +4 |      2 |    1 |
-
-##### Umiejętność: Jeszcze Twardziej
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          6 |         +5 |      2 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |         +7 |      1 |    1 |
-
-##### Umiejętność: Grabież
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Na Linię Frontu!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
-- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+*Opis przy wcześniejszym spotkaniu: Wąsaty Pirat Dwóch Haków, Pirat Dwóch Haków w Bandanie, Zwinny Pirat Dwóch Haków, Krzepki Pirat Dwóch Haków.*
 
 ### Etap 5-17 · Piraci 2
 
 - **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 36); Pirat Dwóch Haków w Bandanie ×3 (poz. 36); Krzepki Pirat Dwóch Haków ×1 (poz. 36); Wąsaty Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 36) (wsparcie); Wąsaty Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 36) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 36) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 36) (wsparcie)
 
-#### Wąsaty Pirat Dwóch Haków
-
-*Wystąpienia: ×4 (poz. 36) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Cięcie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Kolejne Cięcia Hakiem (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-
-#### Pirat Dwóch Haków w Bandanie
-
-*Wystąpienia: ×5 (poz. 36) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Zahaczenie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Hak: Uderzenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-
-#### Krzepki Pirat Dwóch Haków
-
-*Wystąpienia: ×2 (poz. 36) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 97 (+3,34 za poziom)                                                |
-| Szybkość          | 1–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 10% / 0%                                                      |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,5; Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Bij Mnie Jeszcze (×5)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Uderz właśnie Tutaj (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          6 |         +4 |      2 |    1 |
-
-##### Umiejętność: Jeszcze Twardziej
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          6 |         +5 |      2 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |         +7 |      1 |    1 |
-
-##### Umiejętność: Grabież
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Na Linię Frontu!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
-- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
-
-#### Zwinny Pirat Dwóch Haków
-
-*Wystąpienia: ×1 (poz. 36) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                            |
-| ----------------- | ------------------------------------------------------------------ |
-| Poziom            | 2                                                                  |
-| HP                | 62 (+2,14 za poziom)                                               |
-| Szybkość          | 2–4                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                             |
-| Progi przełamania | 60% / 20%                                                          |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                     |
-| Typ paniki        | Skurczenie                                                         |
-| Odporności        | Cięcie ×0,5; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozdzieranie Cielistki (×5)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wdzieram się (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Szybciej
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          3 |         +4 |      3 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +8 |      1 |    1 |
-
-##### Umiejętność: Grabież
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+*Opis przy wcześniejszym spotkaniu: Wąsaty Pirat Dwóch Haków, Pirat Dwóch Haków w Bandanie, Krzepki Pirat Dwóch Haków, Zwinny Pirat Dwóch Haków.*
 
 ### Etap 5-18 · Fale
 
@@ -2091,7 +364,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 #### Syrena Wieloryb Porowatej Dłoni
 
-*Wystąpienia: ×10 (poz. 37).*
+*Wystąpienia w tej części: ×25 w 2 spotkaniach (poz. 37, 38).*
 
 | Parametr          | Wartość                                                                                                                        |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
@@ -2137,7 +410,7 @@ powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
 
 #### Syrena Żołnierz Wieloryb Porowatej Dłoni
 
-*Wystąpienia: ×1 (poz. 37).*
+*Wystąpienia w tej części: ×7 w 2 spotkaniach (poz. 37, 38).*
 
 | Parametr          | Wartość                                                                                                               |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------- |
@@ -2194,103 +467,7 @@ powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
 - **Fala 3:** Syrena Wieloryb Porowatej Dłoni ×3 (poz. 38); Syrena Żołnierz Wieloryb Porowatej Dłoni ×2 (poz. 38)
 - **Fala 4:** Syrena Wieloryb Porowatej Dłoni ×3 (poz. 38); Syrena Żołnierz Wieloryb Porowatej Dłoni ×3 (poz. 38)
 
-#### Syrena Wieloryb Porowatej Dłoni
-
-*Wystąpienia: ×15 (poz. 38).*
-
-| Parametr          | Wartość                                                                                                                        |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | 2                                                                                                                              |
-| HP                | 51 (+1,76 za poziom)                                                                                                           |
-| Szybkość          | 1–3                                                                                                                            |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                         |
-| Progi przełamania | 70% / 30% / 0%                                                                                                                 |
-| Typ paniki        | Skaza                                                                                                                          |
-| Odporności        | Kłucie ×2; Gniew ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Zwracanie Piany (×3)
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Clawing (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Strumień Wody
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          8 |         +5 |      1 |    1 |
-
-##### Umiejętność: Śliski Naskórek
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **Więź z Wielorybem** — gdy ta jednostka zostaje pokonana, zadaje obrażenia Whale of the Porous Hand
-- **Połączony Ból** — po śmierci zadaje połączonym Syrenom 10 obrażeń i nakłada im 2 Wzrost Obrażeń w następnej turze.
-powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
-
-#### Syrena Żołnierz Wieloryb Porowatej Dłoni
-
-*Wystąpienia: ×6 (poz. 38).*
-
-| Parametr          | Wartość                                                                                                               |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                     |
-| HP                | 135 (+4,66 za poziom)                                                                                                 |
-| Szybkość          | 4–5                                                                                                                   |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                |
-| Progi przełamania | 40% / 0% / 0%                                                                                                         |
-| Typ paniki        | Skaza                                                                                                                 |
-| Odporności        | Kłucie ×2; Gniew ×1,2; Przygnębienie ×0,5 (Nieskut.); Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Strumień Wody (×3)
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Wilgotne Uderzenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          6 |         +9 |      1 |    1 |
-
-##### Umiejętność: Uścisk Fal
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         +3 |      4 |    1 |
-
-##### Umiejętność: Szlochające Fale
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |         12 |         +4 |      1 |    1 |
-
-##### Umiejętność: Śliski Naskórek
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Więź z Wielorybem** — gdy ta jednostka zostaje pokonana, zadaje obrażenia Whale of the Porous Hand
-- **Połączony Ból** — po śmierci zadaje połączonym Syrenom 10 obrażeń i nakłada im 2 Wzrost Obrażeń w następnej turze.
-powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
+*Opis przy wcześniejszym spotkaniu: Syrena Wieloryb Porowatej Dłoni, Syrena Żołnierz Wieloryb Porowatej Dłoni.*
 
 ## Pula Canto V · część 1 (`a1c5p1`) — jednostki bez przypisanego etapu
 
@@ -3512,7 +1689,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Syrena Wieloryb Tysiąca Pasm
 
-*Wystąpienia: ×10 (poz. 35).*
+*Wystąpienia w tej części: ×20 w 2 spotkaniach (poz. 35).*
 
 | Parametr          | Wartość                                                                                                          |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------- |
@@ -3559,49 +1736,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Fala 1:** Syrena Wieloryb Tysiąca Pasm ×5 (poz. 35)
 - **Fala 2:** Syrena Wieloryb Tysiąca Pasm ×5 (poz. 35)
 
-#### Syrena Wieloryb Tysiąca Pasm
-
-*Wystąpienia: ×10 (poz. 35).*
-
-| Parametr          | Wartość                                                                                                          |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                |
-| HP                | 55 (+1,9 za poziom)                                                                                              |
-| Szybkość          | 1–4                                                                                                              |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                           |
-| Progi przełamania | 45% / 0%                                                                                                         |
-| Typ paniki        | (brak danych)                                                                                                    |
-| Odporności        | Kłucie ×1,5; Obżar. ×0,8; Przygnębienie ×0,8; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Sianie Strachu (×3)
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          8 |         −3 |      2 |    1 |
-
-##### Umiejętność: Wyrycie Grozy (×2)
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |         10 |         −6 |      1 |    1 |
-
-##### Umiejętność: Żniwa Grozy
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |         12 |         −4 |      2 |    1 |
-
-##### Umiejętność: Paraliż Umysłu
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |         14 |         −6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Niewysłowiony Kształt** — gdy zostaje pokonana w walce, zadaje 10 obrażeń SP jednostce, która atakowała ją jako ostatnia
+*Opis przy wcześniejszym spotkaniu: Syrena Wieloryb Tysiąca Pasm.*
 
 ### Etap 5-25 · Wielorybnik
 
@@ -3609,7 +1744,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Pobladły Stwór - Pirat
 
-*Wystąpienia: ×4 (poz. 36) · też jako wsparcie.*
+*Wystąpienia w tej części: ×11 w 4 spotkaniach (poz. 36, 37) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                          |
 | ----------------- | -------------------------------------------------------------------------------- |
@@ -3659,7 +1794,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Pobladły Stwór - Hak
 
-*Wystąpienia: ×4 (poz. 36) · też jako wsparcie.*
+*Wystąpienia w tej części: ×11 w 4 spotkaniach (poz. 36, 37) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                         |
 | ----------------- | ------------------------------------------------------------------------------- |
@@ -3709,7 +1844,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Blada Biała Syrena
 
-*Wystąpienia: ×3 (poz. 36) · też jako wsparcie.*
+*Wystąpienia w tej części: ×42 w 12 spotkaniach (poz. 36, 37, 38) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                 |
 | ----------------- | ------------------------------------------------------------------------------------------------------- |
@@ -3751,9 +1886,11 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Fala 1:** Pobladły Stwór - Tarcza ×3 (poz. 36); Blada Biała Syrena ×2 (poz. 36); Pobladły Stwór - Tarcza ×1 (poz. 36) (wsparcie); Pobladły Stwór - Pałka ×1 (poz. 36) (wsparcie); Blada Biała Syrena ×1 (poz. 36) (wsparcie); Pobladły Stwór - Tarcza ×1 (poz. 36) (wsparcie); Pobladły Stwór - Pałka ×1 (poz. 36) (wsparcie); Blada Biała Syrena ×1 (poz. 36) (wsparcie)
 
+*Opis przy wcześniejszym spotkaniu: Blada Biała Syrena.*
+
 #### Pobladły Stwór - Tarcza
 
-*Wystąpienia: ×5 (poz. 36) · też jako wsparcie.*
+*Wystąpienia w tej części: ×18 w 7 spotkaniach (poz. 36, 37, 38) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                           |
 | ----------------- | --------------------------------------------------------------------------------- |
@@ -3802,49 +1939,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Gromadzący się Materiał Organiczny** — Poziom Obrony +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
 - **Rozpadający się Materiał Nieorganiczny** — jeżeli ginie sojusznik, zyskuje 1 Kruchości w następnej turze
 
-#### Blada Biała Syrena
-
-*Wystąpienia: ×4 (poz. 36) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                       |
-| HP                | 53 (+1,83 za poziom)                                                                                    |
-| Szybkość          | 1–4                                                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                  |
-| Progi przełamania | 80% / 60% / 0%                                                                                          |
-| Typ paniki        | (brak danych)                                                                                           |
-| Odporności        | Kłucie ×1,2; Obuch ×0,8; Przygnębienie ×0,8; Zazdrość ×1,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: -... - ..- (×3)
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          6 |         −2 |      2 |    1 |
-
-##### Umiejętność: -- ... -.- (×2)
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          7 |         −4 |      1 |    1 |
-
-##### Umiejętność: ...- .
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |         13 |         −6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
-
 #### Pobladły Stwór - Pałka
 
-*Wystąpienia: ×2 (poz. 36) · też jako wsparcie.*
+*Wystąpienia w tej części: ×13 w 7 spotkaniach (poz. 36, 37, 38) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                           |
 | ----------------- | --------------------------------------------------------------------------------- |
@@ -3891,49 +1988,11 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Fala 1:** Blada Biała Syrena ×3 (poz. 37); Blada Spleciona Syrena ×2 (poz. 37); Blada Biała Syrena ×1 (poz. 37) (wsparcie); Blada Spleciona Syrena ×1 (poz. 37) (wsparcie); Blada Biała Syrena ×1 (poz. 37) (wsparcie); Blada Spleciona Syrena ×1 (poz. 37) (wsparcie); Blada Biała Syrena ×1 (poz. 37) (wsparcie)
 
-#### Blada Biała Syrena
-
-*Wystąpienia: ×6 (poz. 37) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                       |
-| HP                | 53 (+1,83 za poziom)                                                                                    |
-| Szybkość          | 1–4                                                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                  |
-| Progi przełamania | 80% / 60% / 0%                                                                                          |
-| Typ paniki        | (brak danych)                                                                                           |
-| Odporności        | Kłucie ×1,2; Obuch ×0,8; Przygnębienie ×0,8; Zazdrość ×1,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: -... - ..- (×3)
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          6 |         −2 |      2 |    1 |
-
-##### Umiejętność: -- ... -.- (×2)
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          7 |         −4 |      1 |    1 |
-
-##### Umiejętność: ...- .
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |         13 |         −6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
+*Opis przy wcześniejszym spotkaniu: Blada Biała Syrena.*
 
 #### Blada Spleciona Syrena
 
-*Wystąpienia: ×4 (poz. 37) · też jako wsparcie.*
+*Wystąpienia w tej części: ×23 w 8 spotkaniach (poz. 36, 37, 38) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                              |
 | ----------------- | ---------------------------------------------------------------------------------------------------- |
@@ -3975,500 +2034,13 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Fala 1:** Pobladły Stwór - Tarcza ×2 (poz. 37); Pobladły Stwór - Pirat ×2 (poz. 37); Pobladły Stwór - Pałka ×1 (poz. 37) (wsparcie); Pobladły Stwór - Hak ×1 (poz. 37) (wsparcie); Pobladły Stwór - Pałka ×1 (poz. 37) (wsparcie); Pobladły Stwór - Hak ×1 (poz. 37) (wsparcie); Pobladły Stwór - Hak ×1 (poz. 37) (wsparcie); Pobladły Stwór - Tarcza ×1 (poz. 37) (wsparcie); Pobladły Stwór - Pałka ×1 (poz. 37) (wsparcie); Pobladły Stwór - Pirat ×1 (poz. 37) (wsparcie); Blada Biała Syrena ×1 (poz. 37) (wsparcie); Blada Biała Syrena ×1 (poz. 37) (wsparcie); Blada Spleciona Syrena ×1 (poz. 37) (wsparcie); Pobladły Stwór - Hak ×1 (poz. 37) (wsparcie); Blada Biała Syrena ×1 (poz. 37) (wsparcie); Blada Spleciona Syrena ×1 (poz. 37) (wsparcie); Pobladły Stwór - Hak ×1 (poz. 37) (wsparcie); Blada Biała Syrena ×1 (poz. 37) (wsparcie); Blada Spleciona Syrena ×1 (poz. 37) (wsparcie)
 
-#### Pobladły Stwór - Tarcza
-
-*Wystąpienia: ×3 (poz. 37) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                           |
-| ----------------- | --------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                 |
-| HP                | 85 (+2,93 za poziom)                                                              |
-| Szybkość          | 1–4                                                                               |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                            |
-| Progi przełamania | 75% / 0%                                                                          |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                                    |
-| Typ paniki        | Skaza                                                                             |
-| Odporności        | Kłucie ×2; Obuch ×0,5; Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Zyskaj 1 Wrażliwość. Po przegranym Starciu cel traci 2 SP
-**Efekt Paniki:** Zyskaj 2 Wrażliwość. Po przegranym Starciu cel traci 5 SP
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: -- . -.- (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          8 |         −3 |      2 |    1 |
-
-##### Umiejętność: -... .- (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |         12 |         −7 |      1 |    1 |
-
-##### Umiejętność: -.-. ..-
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |         12 |         −5 |      2 |    1 |
-
-##### Umiejętność: .--. .
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         15 |         −8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Gromadzący się Materiał Organiczny** — Poziom Obrony +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
-- **Rozpadający się Materiał Nieorganiczny** — jeżeli ginie sojusznik, zyskuje 1 Kruchości w następnej turze
-
-#### Pobladły Stwór - Pirat
-
-*Wystąpienia: ×3 (poz. 37) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                          |
-| ----------------- | -------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                |
-| HP                | 50 (+1,72 za poziom)                                                             |
-| Szybkość          | 1–4                                                                              |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                           |
-| Progi przełamania | 80% / 45% / 0%                                                                   |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                                   |
-| Typ paniki        | Skaza                                                                            |
-| Odporności        | Cięcie ×0,75; Kłucie ×2; Gniew ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Zyskaj 1 Wrażliwość. Po przegranym Starciu cel traci 2 SP
-**Efekt Paniki:** Zyskaj 2 Wrażliwość. Po przegranym Starciu cel traci 5 SP
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: --. . ...- (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |         10 |         −4 |      1 |    1 |
-
-##### Umiejętność: ...- … (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |         11 |         −5 |      2 |    1 |
-
-##### Umiejętność: .--. .... -
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |         13 |         −6 |      2 |    1 |
-
-##### Umiejętność: -.- -
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         15 |         −5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Organiczny Oddech** — jeżeli to ta jednostka zadała cios kończący, nakłada 5 Oddechu wszystkim Zbielałym sojusznikom. Nakłada 1 Licznika Oddechu
-
-#### Pobladły Stwór - Pałka
-
-*Wystąpienia: ×3 (poz. 37) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                           |
-| ----------------- | --------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                 |
-| HP                | 50 (+1,72 za poziom)                                                              |
-| Szybkość          | 1–4                                                                               |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                            |
-| Progi przełamania | 85% / 50% / 0%                                                                    |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                                    |
-| Typ paniki        | Skaza                                                                             |
-| Odporności        | Kłucie ×2; Obuch ×0,5; Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Zyskaj 1 Wrażliwość. Po przegranym Starciu cel traci 2 SP
-**Efekt Paniki:** Zyskaj 2 Wrażliwość. Po przegranym Starciu cel traci 5 SP
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: ..-. . (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |         10 |         −6 |      1 |    1 |
-
-##### Umiejętność: .-.. . (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |         13 |         −8 |      1 |    1 |
-
-##### Umiejętność: .-.. .-
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |         14 |         −6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Spleciony Materiał Organiczny** — Poziom Ataku +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
-- **Rozrzucony Materiał Nieorganiczny** — jeżeli ginie sojusznik, zyskuje 1 Spadek Mocy Ataku w następnej turze
-
-#### Pobladły Stwór - Hak
-
-*Wystąpienia: ×5 (poz. 37) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                         |
-| ----------------- | ------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                               |
-| HP                | 47 (+1,62 za poziom)                                                            |
-| Szybkość          | 1–4                                                                             |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                          |
-| Progi przełamania | 80% / 45% / 0%                                                                  |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                                  |
-| Typ paniki        | Skaza                                                                           |
-| Odporności        | Cięcie ×0,5; Kłucie ×2; Gniew ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Zyskaj 1 Wrażliwość. Po przegranym Starciu cel traci 2 SP
-**Efekt Paniki:** Zyskaj 2 Wrażliwość. Po przegranym Starciu cel traci 5 SP
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: .--. - (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |         10 |         −4 |      1 |    1 |
-
-##### Umiejętność: .-.. - ..- (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |         12 |         −5 |      2 |    1 |
-
-##### Umiejętność: -- .... -
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |         14 |         −6 |      2 |    1 |
-
-##### Umiejętność: -.- ..
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         20 |        −10 |      1 |    1 |
-
-**Pasywki:**
-
-- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Organiczne Twardnienie** — jeżeli to ta jednostka zadała cios kończący, nakłada 1 Ochrony i 2 Wzrost Poziomu Obrony wszystkim sojusznikom.
-
-#### Blada Biała Syrena
-
-*Wystąpienia: ×4 (poz. 37) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                       |
-| HP                | 53 (+1,83 za poziom)                                                                                    |
-| Szybkość          | 1–4                                                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                  |
-| Progi przełamania | 80% / 60% / 0%                                                                                          |
-| Typ paniki        | (brak danych)                                                                                           |
-| Odporności        | Kłucie ×1,2; Obuch ×0,8; Przygnębienie ×0,8; Zazdrość ×1,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: -... - ..- (×3)
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          6 |         −2 |      2 |    1 |
-
-##### Umiejętność: -- ... -.- (×2)
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          7 |         −4 |      1 |    1 |
-
-##### Umiejętność: ...- .
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |         13 |         −6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
-
-#### Blada Spleciona Syrena
-
-*Wystąpienia: ×3 (poz. 37) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                    |
-| HP                | 46 (+1,59 za poziom)                                                                                 |
-| Szybkość          | 1–4                                                                                                  |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                               |
-| Progi przełamania | 80% / 40% / 0%                                                                                       |
-| Typ paniki        | (brak danych)                                                                                        |
-| Odporności        | Kłucie ×1,2; Obuch ×0,8; Przygnębienie ×0,8; Pycha ×1,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: -... .… (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |         10 |         −4 |      2 |    1 |
-
-##### Umiejętność: .--- . (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |         11 |         −7 |      1 |    1 |
-
-##### Umiejętność: -. .…
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |         15 |         −5 |      2 |    1 |
-
-**Pasywki:**
-
-- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Leczenie Urazy** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy pozostali Zbielali sojusznicy przywracają (liczba pozostałych Zbielałych sojuszników x 3) HP
+*Opis przy wcześniejszym spotkaniu: Pobladły Stwór - Tarcza, Pobladły Stwór - Pirat, Pobladły Stwór - Pałka, Pobladły Stwór - Hak, Blada Biała Syrena, Blada Spleciona Syrena.*
 
 ### Etap 5-30 · Harpuny
 
 - **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 38); Pirat Dwóch Haków w Bandanie ×1 (poz. 38); Zwinny Pirat Dwóch Haków ×1 (poz. 38); Krzepki Pirat Dwóch Haków ×1 (poz. 38); Wąsaty Pirat Dwóch Haków ×1 (poz. 38) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 38) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 38) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 38) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 38) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 38) (wsparcie); Wąsaty Pirat Dwóch Haków ×1 (poz. 38) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 38) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 38) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 38) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 38) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 38) (wsparcie)
 
-#### Wąsaty Pirat Dwóch Haków
-
-*Wystąpienia: ×4 (poz. 38) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Cięcie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Kolejne Cięcia Hakiem (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-
-#### Pirat Dwóch Haków w Bandanie
-
-*Wystąpienia: ×4 (poz. 38) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 70% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Hak: Zahaczenie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Hak: Uderzenie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
-
-##### Umiejętność: Szarp Szparę
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-
-#### Zwinny Pirat Dwóch Haków
-
-*Wystąpienia: ×5 (poz. 38) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                            |
-| ----------------- | ------------------------------------------------------------------ |
-| Poziom            | 2                                                                  |
-| HP                | 62 (+2,14 za poziom)                                               |
-| Szybkość          | 2–4                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                             |
-| Progi przełamania | 60% / 20%                                                          |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                     |
-| Typ paniki        | Skurczenie                                                         |
-| Odporności        | Cięcie ×0,5; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozdzieranie Cielistki (×5)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wdzieram się (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Szybciej
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          3 |         +4 |      3 |    1 |
-
-##### Umiejętność: Bitewny Okrzyk
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +8 |      1 |    1 |
-
-##### Umiejętność: Grabież
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
-
-#### Krzepki Pirat Dwóch Haków
-
-*Wystąpienia: ×4 (poz. 38) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 97 (+3,34 za poziom)                                                |
-| Szybkość          | 1–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 10% / 0%                                                      |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,5; Kłucie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Bij Mnie Jeszcze (×5)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Uderz właśnie Tutaj (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          6 |         +4 |      2 |    1 |
-
-##### Umiejętność: Jeszcze Twardziej
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          6 |         +5 |      2 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |         +7 |      1 |    1 |
-
-##### Umiejętność: Grabież
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          6 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Swobodny Oddech** — gdy ta jednostka ma Oddech, przy wygranej Starciu zyskuje 5 Oddechu.
-- **Dwie Strony Monety** — w każdej turze, gdy pierwsza Moneta trafia Awersem, zyskuje 1 Wzrost Obrażeń w następnej turze.
-gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej turze
-- **Na Linię Frontu!!** — zyskując Ochronę, przy Szybkości 1 zyskuje dodatkowo 1 Ochrony.
-- **Nie Kłuje?** — przy trafieniu, jeżeli cel ma Krwawienie, przywraca SP równe Krwawieniu celu
+*Opis przy wcześniejszym spotkaniu: Wąsaty Pirat Dwóch Haków, Pirat Dwóch Haków w Bandanie, Zwinny Pirat Dwóch Haków, Krzepki Pirat Dwóch Haków.*
 
 ### Etap 5-32 · Starszy Brat
 
@@ -4478,7 +2050,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 #### Krzepki Młodszy Brat Środkowego Palca
 
-*Wystąpienia: ×7 (poz. 40) · też jako wsparcie.*
+*Wystąpienia w tej części: ×7 w 1 spotkaniu (poz. 40) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -4545,7 +2117,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 #### Surowy Młodszy Brat Środkowego Palca
 
-*Wystąpienia: ×7 (poz. 40) · też jako wsparcie.*
+*Wystąpienia w tej części: ×7 w 1 spotkaniu (poz. 40) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -4612,7 +2184,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 #### Ricardo
 
-*Wystąpienia: ×1 (poz. 60).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -4713,7 +2285,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 #### Blada Błękitna Syrena
 
-*Wystąpienia: ×8 (poz. 37) · też jako wsparcie.*
+*Wystąpienia w tej części: ×19 w 5 spotkaniach (poz. 36, 37, 38, 39) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                             |
 | ----------------- | --------------------------------------------------------------------------------------------------- |
@@ -4753,7 +2325,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 #### Blada i Błękitna Syrena
 
-*Wystąpienia: ×1 (poz. 37) · też jako wsparcie.*
+*Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 37, 39) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                               |
 | ----------------- | ----------------------------------------------------------------------------------------------------- |
@@ -4795,85 +2367,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 - **Fala 1:** Blada Błękitna Syrena ×4 (poz. 39); Blada i Błękitna Syrena ×1 (poz. 39); Blada Błękitna Syrena ×1 (poz. 39) (wsparcie); Blada i Błękitna Syrena ×1 (poz. 39) (wsparcie); Blada Błękitna Syrena ×1 (poz. 39) (wsparcie); Blada i Błękitna Syrena ×1 (poz. 39) (wsparcie); Blada Błękitna Syrena ×1 (poz. 39) (wsparcie)
 
-#### Blada Błękitna Syrena
-
-*Wystąpienia: ×7 (poz. 39) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                             |
-| ----------------- | --------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                   |
-| HP                | 39 (+1,34 za poziom)                                                                                |
-| Szybkość          | 1–4                                                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                              |
-| Progi przełamania | 80% / 45% / 0%                                                                                      |
-| Typ paniki        | (brak danych)                                                                                       |
-| Odporności        | Przygnębienie ×0,8; Pycha ×1,6; Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: ..-. . (×3)
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |         10 |         −4 |      2 |    1 |
-
-##### Umiejętność: ..-. . -- (×2)
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |         10 |         −5 |      1 |    1 |
-
-##### Umiejętność: .-.. -
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |         12 |         −4 |      2 |    1 |
-
-**Pasywki:**
-
-- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
-
-#### Blada i Błękitna Syrena
-
-*Wystąpienia: ×3 (poz. 39) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                               |
-| ----------------- | ----------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                     |
-| HP                | 64 (+2,21 za poziom)                                                                                  |
-| Szybkość          | 2–5                                                                                                   |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                |
-| Progi przełamania | 60% / 0%                                                                                              |
-| Typ paniki        | (brak danych)                                                                                         |
-| Odporności        | Przygnębienie ×0,5 (Nieskut.); Pycha ×1,2; Zazdrość ×1,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: ..-. . (×3)
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |         10 |         −4 |      2 |    1 |
-
-##### Umiejętność: ..-. . -- (×2)
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |         10 |         −5 |      1 |    1 |
-
-##### Umiejętność: .-.. -
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |         12 |         −4 |      2 |    1 |
-
-**Pasywki:**
-
-- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
+*Opis przy wcześniejszym spotkaniu: Blada Błękitna Syrena, Blada i Błękitna Syrena.*
 
 ## Pula Canto V · część 2 (`a1c5p2`) — jednostki bez przypisanego etapu
 
@@ -5323,646 +2817,33 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 **Loch — walki i wydarzenia**
 
-*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
 **Spotkanie 1 · Walka** (piętro 1, sektor 1) — *Długa Rzeka*
 
 - **Fala 1:** Blada Biała Syrena ×2 (poz. 36); Blada Błękitna Syrena ×2 (poz. 36)
 
+*Opis przy wcześniejszym spotkaniu: Blada Biała Syrena, Blada Błękitna Syrena.*
+
 **Spotkanie 2 · Walka** (piętro 1, sektor 1) — *Długa Rzeka 2*
 
 - **Fala 1:** Pobladły Stwór - Tarcza ×3 (poz. 36); Pobladły Stwór - Pałka ×2 (poz. 36)
+
+*Opis przy wcześniejszym spotkaniu: Pobladły Stwór - Tarcza, Pobladły Stwór - Pałka.*
 
 **Spotkanie 3 · Walka** (piętro 1, sektor 1) — *Długa Rzeka 3*
 
 - **Fala 1:** Blada Biała Syrena ×2 (poz. 36); Blada Błękitna Syrena ×1 (poz. 36); Blada Spleciona Syrena ×2 (poz. 36)
 
+*Opis przy wcześniejszym spotkaniu: Blada Biała Syrena, Blada Błękitna Syrena, Blada Spleciona Syrena.*
+
 **Spotkanie 4 · Walka** (piętro 1, sektor 1) — *Miasteczko Pequod*
 
 - **Fala 1:** Oślepiony Mieszkaniec Miasteczka Pequod ×2 (poz. 37); Zakneblowany Mieszkaniec Miasteczka Pequod ×2 (poz. 37)
 
-**Spotkanie 5 · Walka** (piętro 1, sektor 1) — *Miasteczko Pequod 2*
-
-- **Fala 1:** Oślepiony Mieszkaniec Miasteczka Pequod ×2 (poz. 37); Zakneblowany Mieszkaniec Miasteczka Pequod ×2 (poz. 37)
-
-**Spotkanie 6 · Walka z bossem** (piętro 1, sektor 1) — *Miasteczko Pequod 3*
-
-- **Fala 1:** ??? ×1 (poz. 39); Oślepiony Mieszkaniec Miasteczka Pequod ×1 (poz. 39) (wsparcie); Zakneblowany Mieszkaniec Miasteczka Pequod ×1 (poz. 39) (wsparcie)
-
-**Spotkanie 7 · Walka** (piętro 2, sektor 1) — *Queequeg*
-
-- **Fala 1:** Pobladły Stwór - Pirat ×3 (poz. 37); Pobladły Stwór - Hak ×1 (poz. 37); Blada Spleciona Syrena ×1 (poz. 37)
-
-**Wydarzenie · Sprawdzenie łodzi** (piętro 2, sektor 1) — *Queequeg 2*
-
-Nie minęło wiele, odkąd statek ruszył...
-
-"Uwaga!"
-
-...Zaczęliśmy słyszeć, jak coś trzęsie pod kadłubem.
-
-"Co to takiego...?"
-
-"Zaprawdę, pod naszą burtą może drapać się jakiś wróg!
-
-"... No, wróży to nic dobrego. Lepiej sprawdzić."
-
-Co robimy?
-
-**Wybór 1:** Sprawdzamy dno statku.
-
-*Dalej: Sprawdzić dno łodzi (ciąg dalszy poniżej).*
-
-**Wybór 2:** Nie wiemy, co się stanie, jeśli zaczniemy. Zostajemy na miejscach.
-
-*Wynik 1:* "Mamy to zignorować? Co to w ogóle jest..."
-
-Zirytowany Grzesznik zaczynał coś wykrzyczeć... lecz w połowie słowa się zatrzymał. Chyba uznał to za stracony wysiłek.
-
-"...Drapanie coraz się nasila."
-
-Uczciwie mówiąc, to nie jest zwykły statek... więc może on po prostu od czasu do czasu wydaje takie dźwięki.
-
-"...Wygląda na to, że zamilkło."
-
-"Czasem bezczynność rzeczywiście bywa rozwiązaniem."
-
-Po chwili dźwięki drapania ucichły, jakby nigdy nie istniały.
-
-...Chyba to nie statek był ich źródłem. Mieliśmy szczęście.
-
-*Wynik 2:* "Mamy to zignorować? Co to w ogóle jest..."
-
-Zirytowany Grzesznik zaczynał coś wykrzyczeć... lecz w połowie słowa się zatrzymał. Chyba uznał to za stracony wysiłek.
-
-"...Drapanie coraz się nasila."
-
-Uczciwie mówiąc, to nie jest zwykły statek... więc może on po prostu od czasu do czasu wydaje takie dźwięki.
-
-A jeśli... nie...
-
-"Zaraz, to mi przypomina. Te statki pirackie..."
-
-"Chyba po to były te gwoździe wbite w dno."
-
-Drapanie wciąż się nasila, aż przesuwa się w stronę burty. Wkrótce jego źródło wychodzi na jaw.
-
-...Syreny.
-
-"Zaraza, jednak trzeba było sprawdzić."
-
-Nie miałem na to żadnej odpowiedzi.
-
-Trzeba było walczyć.
-
-*Walka po tym wyborze:*
-
-- **Fala 1:** Pobladły Stwór - Tarcza ×1 (poz. 38); Pobladły Stwór - Pałka ×1 (poz. 38); Pobladły Stwór - Tarcza ×1 (poz. 38); Pobladły Stwór - Pałka ×1 (poz. 38); Blada Biała Syrena ×1 (poz. 38)
-
-**Sprawdzić dno łodzi — ciąg dalszy** *(po wyborze „Sprawdzamy dno statku.”)*
-
-„Jasne, że trzeba."  
-Skoro tylko postanowiliśmy sprawdzić dno łodzi, od rufy odbiło się potężne wstrząśnięcie.  
-„Syreny! Coś wspina się od spodu…"  
-„Jeśli ktoś wyjdzie i zrzuci je, zanim wejdą na pokład, zminimalizujemy straty."  
-Ledwie to padło, dwóch Grzeszników zerwało się z miejsc i podeszło do mnie.  
-„Ja pójdę, Kierowniku!"  
-„Nie. Ja lepiej nadam się do tego."  
-Dwóch Grzeszników zaczęło przekomarzać się, kto rozwiąże sprawę skuteczniej.
-
-*Wybór:* …Nie wiadomo, co się tam wydarzy, więc lepiej, żeby poszedł Grzesznik, który boi się mniej.
-
-*Sukces:* Grzesznik z trudem odbił Syrenę próbującą wspiąć się z wód.
-
-*Sukces:* Grzesznik w sekundzie po mojej decyzji rzucił się pędem i roztrzaskał głowę Syrenie, która dopiero co przekradała się na łódź.  
-„Nie można marnować czasu na takie syreny."  
-Za mówiącym Grzesznikiem odpadło coś o znajomym kształcie.  
-„……."  
-To odznaka pracownika LCCB… taka sama, jaką miał Pilot.  
-…Ciężko mi na sercu, ale trzeba iść dalej.
-
-*Porażka:* Grzesznik zamarł, gdy jego spojrzenie spotkało się ze spojrzeniem Syreny wspinającej się z wody.  
-„……."  
-A może zachwiało nim coś innego niż oczy.  
-„Czemu stoisz?!"  
-„Za chwilę wlecą stadami!"  
-…Najpierw trzeba rozprawić się z tymi, które już się wdrapały.  
-Powód dowiemy się później.
-
-*Walka po porażce:*
-
-- **Fala 1:** Pobladły Stwór - Tarcza ×1 (poz. 38); Pobladły Stwór - Pałka ×1 (poz. 38); Pobladły Stwór - Tarcza ×1 (poz. 38); Pobladły Stwór - Pałka ×1 (poz. 38); Blada Biała Syrena ×1 (poz. 38)
-
-**Spotkanie 8 · Walka** (piętro 2, sektor 1) — *Queequeg 3*
-
-- **Fala 1:** Pobladły Stwór - Pirat ×1 (poz. 37); Pobladły Stwór - Hak ×1 (poz. 37); Pobladły Stwór - Tarcza ×2 (poz. 37); Pobladły Stwór - Pałka ×1 (poz. 37)
-
-**Wydarzenie · W prawo czy w lewo** (piętro 2, sektor 1) — *Queequeg 4*
-
-Weszliśmy chyba w ciasny kanał.  
-„…Kierowniku."  
-Pod powierzchnią widać Syreny.  
-Syreny przyklejone do ścian także wpatrują się w nas.  
-„Trudno tu. Sterować. Pilnować. Kierunku. Naraz. Trudno."  
-Chyba ktoś będzie musiał wybrać drogę i pomóc w nawigacji.
-
-*Wybór:* Który Grzesznik będzie odpowiedni?
-
-*Sukces:* „W lewo!"  
-„…Trójdroże? O, wolne na godzinie drugiej!"  
-Dzięki jasnym wskazówkom Grzesznika sprawnie płynęliśmy kanałem.  
-„…Coś te ataki nie mają końca."  
-Ale Syreny wciąż się wspinają, a końca kanału nie widać.
-
-*Sukces:* „W lewo!"  
-„…Trójdroże? O, wolne na godzinie drugiej!"  
-Dzięki jasnym wskazówkom Grzesznika sprawnie płynęliśmy kanałem.  
-„…Dawno, nieprawdaż? Takiego czegoś."  
-„Bywało. Starbuck przy sterze. Ty i ja, krzyczący do Starbucka…"  
-„Tak…"  
-„…Coś te ataki nie mają końca."  
-Ale Syreny wciąż się wspinają, a końca kanału nie widać.
-
-*Dalej: W prawo czy w lewo (ciąg dalszy poniżej).*
-
-*Porażka:* „W pra— nie, w lewo! Chyba lewa jest wolna…"  
-„…Są trzy drogi. E… to znaczy…"  
-Grzesznik, jak się zdaje, słabo orientował się w trasie i nie zdążył przekazać kierunku…"  
-„Czat, do walki…!"  
-Wynik był oczywisty.
-
-*Walka po porażce:*
-
-- **Fala 1:** Blada Biała Syrena ×3 (poz. 38); Blada Spleciona Syrena ×2 (poz. 38); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Spleciona Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Spleciona Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie)
-
-**W prawo czy w lewo — ciąg dalszy** *(po sukcesie)*
-
-„Jeszcze. Wyjście. Daleko."
-
-*Wybór:* Chyba ktoś będzie musiał dalej trzymać kierunek. Tym razem też w ten sam sposób?
-
-*Sukces:* „Tutaj prosto!"  
-„…Teraz! Ster ostro w prawo!"  
-Dzięki jasnym wskazówkom Grzesznika sprawnie płynęliśmy kanałem.  
-„…Coś te ataki nie mają końca."  
-Ale Syreny wciąż się wspinają, a końca kanału nie widać.
-
-*Sukces:* „Tutaj prosto!"  
-„…Teraz! Ster ostro w prawo!"  
-Dzięki jasnym wskazówkom Grzesznika sprawnie płynęliśmy kanałem.  
-„…Dawno, nieprawdaż? Takiego czegoś."  
-„Bywało. Starbuck przy sterze. Ty i ja, krzyczący do Starbucka…"  
-„Tak…"  
-„…Coś te ataki nie mają końca."  
-Ale Syreny wciąż się wspinają, a końca kanału nie widać.
-
-*Dalej: W prawo czy w lewo (ciąg dalszy poniżej).*
-
-*Porażka:* „…Czy idzie się tędy tylko prosto?"  
-„A-acz! Chyba właśnie mijałem inną drogę i przegapiłem…"  
-Grzesznik, jak się zdaje, kiepsko orientował się w trasie i nie zdołał szybko przekazać kierunku…  
-„Czat, do walki…!"  
-Wynik był oczywisty.
-
-*Walka po porażce:*
-
-- **Fala 1:** Blada Biała Syrena ×3 (poz. 38); Blada Spleciona Syrena ×2 (poz. 38); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Spleciona Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Spleciona Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie)
-
-**W prawo czy w lewo — ciąg dalszy** *(po sukcesie)*
-
-„Finał. Zaraz. Wyjdziemy. Do następnej przestrzeni."  
-Wydaje się, że wyjście jest naprawdę blisko.
-
-*Wybór:* Do samego końca trzeba będzie dobrze wskazywać kierunek.
-
-*Sukces:* „Robi się szerzej… O! Wodospad! Trzymać przy powierzchni!"  
-„Uff… o! Znowu skały! Trzymać lewą… i ostro w prawo!"  
-Dzięki pewnym wskazówkom Grzesznik prześlizgnęliśmy się obok wszystkich nacierających Syren i wydostaliśmy się z kanału.
-
-*Sukces:* „Robi się szerzej… O! Wodospad! Trzymać przy powierzchni!"  
-„Uff… o! Znowu skały! Trzymać lewą… i ostro w prawo!"  
-Dzięki pewnym wskazówkom Grzesznik prześlizgnęliśmy się obok wszystkich nacierających Syren i wydostaliśmy się z kanału.  
-„…Dawno, nieprawdaż? Takiego czegoś."  
-„Bywało. Starbuck przy sterze. Ty i ja, krzyczący do Starbucka…"  
-„Tak…"  
-Po łodzi wsiąkła krew i olej Syren, których przebyliśmy po drodze.  
-„Przydadzą się. Te. Do beczki."  
-Gdy przelewałem do beczki olej rozlewający się po pokładzie, łódź sama dryfowała do następnej przestrzeni.
-
-*Porażka:* „…? A! Wodospad…?! T-to znaczy…"  
-„Hę, heee… n-nie widzę dobrze przed sobą…"  
-Grzesznik chyba robił, co mógł, ale chyba z wyczerpania nie potrafił podawać skutecznych wskazówek.  
-„Ugh… już prawie widać koniec…!"  
-Czyż do samego końca nie pozostaje nam nic innego, jak przygotować się do walki.
-
-*Walka po porażce:*
-
-- **Fala 1:** Blada Biała Syrena ×3 (poz. 38); Blada Spleciona Syrena ×2 (poz. 38); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Spleciona Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Spleciona Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie)
-
-**Spotkanie 9 · Walka z bossem** (piętro 2, sektor 1) — *Prawy Przedsionek*
-
-- **Fala 1:** Krocząca Perła ×1 (poz. 39); Zielony Śluz ×1 (poz. 39) (wsparcie)
-
-**Wydarzenie · W stronę Tętnicy** (piętro 2, sektor 1) — *Prawy Przedsionek 3*
-
-Po pokonaniu Anomalii płynęliśmy przez chwilę bez przeszkód, gdy…  
-„Ściana…"  
-…przed nami stanęła ściana o potężnej grubości.  
-„Za ścianą. Tętnica. Jest."  
-„Otwiera. Zamyka. Okno. Krótkie. Jeśli Syrena chwyci. Przetnie. Na dwoje."  
-Gdy tylko skończyła mówić, ściana nagle otworzyła się z potężnym wstrząsem.  
-„Zrzucać. Syreny. Jeśli zwolnimy. Połowa."  
-Jakby wyczuły drgania, Syreny, które dotąd czekały cicho, rzuciły się na naszą łódź.
-
-*Wybór:* Którego Grzesznika wystawić na czoło, by zrzucać Syreny?
-
-*Sukces:* Grzesznik wysuwa się na czoło i strzasa Syreny z łodzi.  
-„Wystarczy, tyle."  
-„Dobrze, że przeszliśmy cało…"  
-„Uff, ta ściana drga. Zaraz się zatrzaśnie…"  
-Zanim zdążono dokończyć, ledwie rufa naszej łodzi minęła ścianę, ta z hukiem się zatrzaskała.  
-…Płyńmy dalej w stronę Tętnicy.
-
-*Sukces:* Grzesznik wysuwa się na czoło i strzasa Syreny z łodzi.  
-„Wystarczy, tyle."  
-„Dobrze, że przeszliśmy cało…"  
-„Nie można tracić czujności. Skupcie się."  
-„Uff, ta ściana drga. Zaraz się zatrzaśnie…"  
-Zanim zdążono dokończyć, ledwie rufa naszej łodzi minęła ścianę, ta z hukiem się zatrzaskała.  
-…Płyńmy dalej w stronę Tętnicy.
-
-*Porażka:* Grzesznik wysuwa się na czoło i strzasa Syreny z łodzi.  
-Ale…  
-„Chyba jest ich więcej, niż myśleliśmy…?"  
-„Hej! Pomóż mu!"  
-„Agh, m-moment…!"  
-Grzesznicy, czując powagę sytuacji, rzucili się na Syreny, splątawszy się wzajemnie.  
-Dzięki temu zdołaliśmy jakoś przegonić Syreny i wydostać się, zanim szczelina się zamknie, ale…  
-„Haa…"  
-Wszyscy są wyczerpani, a niektórzy chyba odnieśli niespodziewane rany.  
-…Nie zostaje nic innego, niż płynąć dalej do Tętnicy.
-
-**Spotkanie 10 · Walka z Anomalią** (piętro 2, sektor 1) — *Prawa Komora*
-
-- **Fala 1:** Peccatulum Obżarstwa ×2 (poz. 38); Peccatulum Przygnębienia ×2 (poz. 38); Peccatulum Gniewu ×1 (poz. 38)
-
-**Spotkanie 11 · Walka** (piętro 2, sektor 1) — *Prawa Komora 2*
-
-- **Fala 1:** Blada Biała Syrena ×1 (poz. 38); Blada Błękitna Syrena ×1 (poz. 38); Blada Spleciona Syrena ×1 (poz. 38); Pobladły Stwór - Pałka ×1 (poz. 38); Pobladły Stwór - Tarcza ×1 (poz. 38)
-
-**Spotkanie 12 · Walka z bossem** (piętro 2, sektor 1) — *Most ze Ścięgien*
-
-- **Fala 1:** Prorok Skóry ×1 (poz. 39); Świeca ×4 (poz. 39)
-
-**Wydarzenie · Tętnica** (piętro 2, sektor 1) — *Echo Bicia Serca*
-
-To na pewno tętnica, o której mówiła Ahab. Gdy to przecniemy... droga do centrum serca stanie otworem.
-
-**Wybór 1:** Przecinamy tętnicę.
-
-*Dalej: Tętnica Moby Dicka (ciąg dalszy poniżej).*
-
-**Tętnica Moby Dicka — ciąg dalszy** *(po wyborze „Przecinamy tętnicę.”)*
-
-„Grubsza, niż myślałem…"  
-I zgodnie z tym słowem — nie przypomina miękkiej i cienkiej Tętnicy, którą można sobie wyobrazić.  
-Jedno cięcie będzie trudne, a jeśli stracimy tu zbyt wiele czasu, ciężko będzie zdążyć na umówioną zbiórkę.
-
-*Wybór:* Czy jest… ktoś, kto zetnie ją jednym ruchem?
-
-*Sukces:* Grzesznik wyrównał oddech i skupił się…  
-„Ooo!"  
-i jednym cięciem rozciął Tętnicę na dobre.  
-„Wylewa się przerażającą siłą."  
-Zaledwie zdążyłem pomyśleć, że krew bucha strumieniem, gdy ciasno zatkana droga powoli zaczęła się otwierać.  
-…Płyńmy do Serca.
-
-*Porażka:* Grzesznik uderzył w Tętnicę z całej siły, ale…  
-„Tylko rysa…"  
-Tętnica nawet nie drgnęła.  
-„A czasu coraz mniej…"  
-Skonsternowany Grzesznik zaczął uderzać w Tętnicę raz za raz, tak gwałtownie, że mogło się to wydawać przesadą.  
-…Na szczęście zdołaliśmy przeciąć Tętnicę szybciej, niż myślałem, ale Grzesznik wygląda na porządnie zmęczonego.  
-„Wylewa się przerażającą siłą."  
-Zaledwie zdążyłem pomyśleć, że krew bucha strumieniem, gdy ciasno zatkana droga powoli zaczęła się otwierać.  
-…Płyńmy do Serca.
-
-**Spotkanie 13 · Walka z Anomalią** (piętro 2, sektor 1) — *Echo Bicia Serca 2*
-
-- **Fala 1:** Peccatulum Lenistwa ×2 (poz. 39); Peccatulum Przygnębienia ×1 (poz. 39); Peccatulum Pychy ×2 (poz. 39)
-
-**Wydarzenie · Skrzynie z zaopatrzeniem** (piętro 2, sektor 1) — *Echo Bicia Serca 3*
-
-"To... drewniana skrzynia?"
-
-Grzesznicy wypatrzyli chaotycznie porzuconą stertę skrzyń.
-
-"Po wyglądzie można wywnioskować, że służyć miały za skrzynie zaopatrzeniowe."
-
-Na niektórych widnieje logo Twinhook Pirates, na innych logo Before Team.
-
-Wieloryb musiał połknąć i te skrzynie.
-
-"Rozsądnie będzie zabrać kilka jako nasze zapasy!"
-
-Właśnie. Nie wiemy, co się wydarzy, gdy dotrzemy do serca.
-
-Zabrać kilka, na wszelki wypadek?
-
-**Wybór 1:** Przeszukujemy skrzynie z zaopatrzeniem.
-
-*Dalej: Skrzynia z Zaopatrzeniem 1 (ciąg dalszy poniżej).*
-
-**Wybór 2:** Odpuszczamy.
-
-Mieszanie w podejrzanych rzeczach typu ten nigdy nie kończyło się dobrze.
-
-Opuściliśmy pokój, zostawiając wszystko jak było.
-
-**Skrzynia z Zaopatrzeniem 1 — ciąg dalszy** *(po wyborze „Przeszukujemy skrzynie z zaopatrzeniem.”)*
-
-Stanęliśmy przed skrzynią z godłem Piratów z Podwójnym Haczykiem.  
-„Wygląda na zabezpieczoną zamkiem."  
-„Zardzewiała… rozłożenie jej wygląda na kłopot."  
-„W takich chwilach najlepiej po prostu ją rozbić!"  
-…Ale sama skrzynia wygląda kruchawo — gdy źle dozujemy siłę, możemy rozbić także zawartość.
-
-*Wybór:* Kto z Grzeszników potrafi dobrze opanować siłę uderzenia?
-
-*Sukces:* Grzesznik obejrzał skrzynię z każdej strony, po czym jednym powściągniętym uderzeniem rozbił tylko jej wieko.  
-W środku znalazł się zardzewiały haczyk, brudno opleciony białą błoną i krwią — chyba służył do łapania i zabijania Syren.  
-Nie wiem, do czego może się to przydać… ale nie zaszkodzi zabrać.  
-Obejrzymy też pozostałe skrzynie.
-
-*Dalej: Skrzynia z Zaopatrzeniem 2 (ciąg dalszy poniżej).*
-
-*Porażka:* „Ojej…"  
-Czy to dlatego, że siła poszła za daleko, czy że nawet nie próbował dozować…  
-Skrzynia roztrzaskała się okrutnie, a to, co w niej leżało, zniekształciło się nie do poznania.  
-Nie zostaje nic innego, niż obejrzeć inne skrzynie…
-
-**Skrzynia z Zaopatrzeniem 2 — ciąg dalszy** *(po sukcesie)*
-
-Ta skrzynia ma na sobie godło LCCB.  
-Nie wygląda na coś, co da się po prostu rozbić.  
-„Wygląda na wyrafinowany elektroniczny zamek."  
-„Nie wygląda, żeby dało się go otworzyć ot tak…"  
-„Chyba coś mi świta…"  
-A tak przy okazji — Grzesznik, który używał Tożsamości LCCB, może mieć jakiś trop.
-
-*Wybór:* Który Grzesznik nada się najbardziej?
-
-*Sukces:* „Chyba tak to szło…"  
-Grzesznik odblokował zamek i otworzył skrzynię.  
-„Wygląda na magazynek."  
-I rzeczywiście — w środku leżał magazynek pełen amunicji.  
-Zatrzymanie go na pewno się gdzieś przyda.  
-Nie ma już skrzyń wartych oględzin, więc ruszyliśmy do następnej przestrzeni.
-
-*Sukces:* Grzesznik odblokował zamek i otworzył skrzynię.  
-„Wygląda na magazynek."  
-I rzeczywiście — w środku leżał magazynek pełen amunicji.  
-Zatrzymanie go na pewno się gdzieś przyda.  
-Nie ma już skrzyń wartych oględzin, więc ruszyliśmy do następnej przestrzeni.
-
-*Porażka:* Grzesznik pokręcił się przy zamku, ale ten nie zareagował.  
-„Hm…"  
-Po kilku próbach skrzynia całkiem się zablokowała.  
-„Cóż, bywa."  
-Szkoda, ale nie wygląda na skrzynię, którą da się rozbić. Trzeba ją porzucić.  
-Nie ma już skrzyń wartych oględzin, więc ruszyliśmy do następnej przestrzeni.
-
-**Spotkanie 14 · Walka z bossem** (piętro 3, sektor 1) — *Miejsce Zbiórki przed Sercem*
-
-- **Fala 1:** Mułowy Prąd Pożerający Sny ×1 (poz. 40); Dryfujące Szczątki ×1 (poz. 40) (wsparcie)
-
-**Spotkanie 15 · Walka z bossem** (piętro 3, sektor 1) — *Serce Wieloryba*
-
-- **Fala 1:** Ahab ×1 (poz. 40); Queequeg ×1 (poz. 40); Starbuck ×1 (poz. 40)
-
-**Spotkanie 16 · Walka z bossem** (piętro 3, sektor 1) — *Serce Wieloryba 3*
-
-- **Fala 1:** Rozkwitłe E.G.O::Harpun Gazowy ×1 (poz. 40)
-
-#### Blada Biała Syrena
-
-*Wystąpienia: ×12 (poz. 36, 38) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                       |
-| HP                | 53 (+1,83 za poziom)                                                                                    |
-| Szybkość          | 1–4                                                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                  |
-| Progi przełamania | 80% / 60% / 0%                                                                                          |
-| Typ paniki        | (brak danych)                                                                                           |
-| Odporności        | Kłucie ×1,2; Obuch ×0,8; Przygnębienie ×0,8; Zazdrość ×1,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: -... - ..- (×3)
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          6 |         −2 |      2 |    1 |
-
-##### Umiejętność: -- ... -.- (×2)
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          7 |         −4 |      1 |    1 |
-
-##### Umiejętność: ...- .
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |         13 |         −6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
-
-#### Blada Błękitna Syrena
-
-*Wystąpienia: ×4 (poz. 36, 38).*
-
-| Parametr          | Wartość                                                                                             |
-| ----------------- | --------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                   |
-| HP                | 39 (+1,34 za poziom)                                                                                |
-| Szybkość          | 1–4                                                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                              |
-| Progi przełamania | 80% / 45% / 0%                                                                                      |
-| Typ paniki        | (brak danych)                                                                                       |
-| Odporności        | Przygnębienie ×0,8; Pycha ×1,6; Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: ..-. . (×3)
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |         10 |         −4 |      2 |    1 |
-
-##### Umiejętność: ..-. . -- (×2)
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |         10 |         −5 |      1 |    1 |
-
-##### Umiejętność: .-.. -
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |         12 |         −4 |      2 |    1 |
-
-**Pasywki:**
-
-- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Rozprzestrzeniający się Plugawy Ogień** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
-
-#### Pobladły Stwór - Tarcza
-
-*Wystąpienia: ×8 (poz. 36, 37, 38).*
-
-| Parametr          | Wartość                                                                           |
-| ----------------- | --------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                 |
-| HP                | 85 (+2,93 za poziom)                                                              |
-| Szybkość          | 1–4                                                                               |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                            |
-| Progi przełamania | 75% / 0%                                                                          |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                                    |
-| Typ paniki        | Skaza                                                                             |
-| Odporności        | Kłucie ×2; Obuch ×0,5; Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Zyskaj 1 Wrażliwość. Po przegranym Starciu cel traci 2 SP
-**Efekt Paniki:** Zyskaj 2 Wrażliwość. Po przegranym Starciu cel traci 5 SP
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: -- . -.- (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          8 |         −3 |      2 |    1 |
-
-##### Umiejętność: -... .- (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |         12 |         −7 |      1 |    1 |
-
-##### Umiejętność: -.-. ..-
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |         12 |         −5 |      2 |    1 |
-
-##### Umiejętność: .--. .
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         15 |         −8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Gromadzący się Materiał Organiczny** — Poziom Obrony +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
-- **Rozpadający się Materiał Nieorganiczny** — jeżeli ginie sojusznik, zyskuje 1 Kruchości w następnej turze
-
-#### Pobladły Stwór - Pałka
-
-*Wystąpienia: ×6 (poz. 36, 37, 38).*
-
-| Parametr          | Wartość                                                                           |
-| ----------------- | --------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                 |
-| HP                | 50 (+1,72 za poziom)                                                              |
-| Szybkość          | 1–4                                                                               |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                            |
-| Progi przełamania | 85% / 50% / 0%                                                                    |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                                    |
-| Typ paniki        | Skaza                                                                             |
-| Odporności        | Kłucie ×2; Obuch ×0,5; Zazdrość ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Zyskaj 1 Wrażliwość. Po przegranym Starciu cel traci 2 SP
-**Efekt Paniki:** Zyskaj 2 Wrażliwość. Po przegranym Starciu cel traci 5 SP
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: ..-. . (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |         10 |         −6 |      1 |    1 |
-
-##### Umiejętność: .-.. . (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |         13 |         −8 |      1 |    1 |
-
-##### Umiejętność: .-.. .-
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |         14 |         −6 |      2 |    1 |
-
-**Pasywki:**
-
-- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Spleciony Materiał Organiczny** — Poziom Ataku +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
-- **Rozrzucony Materiał Nieorganiczny** — jeżeli ginie sojusznik, zyskuje 1 Spadek Mocy Ataku w następnej turze
-
-#### Blada Spleciona Syrena
-
-*Wystąpienia: ×8 (poz. 36, 37, 38) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                    |
-| HP                | 46 (+1,59 za poziom)                                                                                 |
-| Szybkość          | 1–4                                                                                                  |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                               |
-| Progi przełamania | 80% / 40% / 0%                                                                                       |
-| Typ paniki        | (brak danych)                                                                                        |
-| Odporności        | Kłucie ×1,2; Obuch ×0,8; Przygnębienie ×0,8; Pycha ×1,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: -... .… (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |         10 |         −4 |      2 |    1 |
-
-##### Umiejętność: .--- . (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |         11 |         −7 |      1 |    1 |
-
-##### Umiejętność: -. .…
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |         15 |         −5 |      2 |    1 |
-
-**Pasywki:**
-
-- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Leczenie Urazy** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy pozostali Zbielali sojusznicy przywracają (liczba pozostałych Zbielałych sojuszników x 3) HP
-
 #### Oślepiony Mieszkaniec Miasteczka Pequod
 
-*Wystąpienia: ×4 (poz. 37).*
+*Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 37).*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -6020,7 +2901,7 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 
 #### Zakneblowany Mieszkaniec Miasteczka Pequod
 
-*Wystąpienia: ×4 (poz. 37).*
+*Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 37).*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -6076,9 +2957,19 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 - **Wstrzyknięta Nienawiść i Wrogość** — Koniec tury: przy 50% HP lub mniej zyskuje 1 Wzrost Mocy Ataku w następnej turze. (1 raz na walkę)
 - **Napierające Pobladnienie** — Koniec tury: przy SP poniżej 0, 50% szans na zmianę wzorca Umiejętności.
 
+**Spotkanie 5 · Walka** (piętro 1, sektor 1) — *Miasteczko Pequod 2*
+
+- **Fala 1:** Oślepiony Mieszkaniec Miasteczka Pequod ×2 (poz. 37); Zakneblowany Mieszkaniec Miasteczka Pequod ×2 (poz. 37)
+
+*Opis przy wcześniejszym spotkaniu: Oślepiony Mieszkaniec Miasteczka Pequod, Zakneblowany Mieszkaniec Miasteczka Pequod.*
+
+**Spotkanie 6 · Walka z bossem** (piętro 1, sektor 1) — *Miasteczko Pequod 3*
+
+- **Fala 1:** ??? ×1 (poz. 39); Oślepiony Mieszkaniec Miasteczka Pequod (wariant 2) ×1 (poz. 39) (wsparcie); Zakneblowany Mieszkaniec Miasteczka Pequod (wariant 2) ×1 (poz. 39) (wsparcie)
+
 #### ???
 
-*Wystąpienia: ×1 (poz. 39).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 39).*
 
 | Parametr     | Wartość                                                            |
 | ------------ | ------------------------------------------------------------------ |
@@ -6163,9 +3054,9 @@ do rozpoczęcia Fazy 2 jej HP nie spada poniżej 1.
 Początek Fazy 2: przywraca HP do 50% Maks. HP i przywołuje 4 sojuszników; na początku każdej tury nakłada [Piętno Zdobyczy] na 1 wroga z najniższym procentem aktualnego HP.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Oślepiony Mieszkaniec Miasteczka Pequod
+#### Oślepiony Mieszkaniec Miasteczka Pequod (wariant 2)
 
-*Wystąpienia: ×1 (poz. 39) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 39) · też jako wsparcie.*
 
 | Parametr     | Wartość                                                             |
 | ------------ | ------------------------------------------------------------------- |
@@ -6233,9 +3124,9 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 - **Wstrzyknięta Nienawiść i Wrogość** — Koniec tury: przy 50% HP lub mniej zyskuje 1 Wzrost Mocy Ataku w następnej turze. (1 raz na walkę)
 - **Napierające Pobladnienie** — Koniec tury: przy SP poniżej 0, 50% szans na zmianę wzorca Umiejętności.
 
-#### Zakneblowany Mieszkaniec Miasteczka Pequod
+#### Zakneblowany Mieszkaniec Miasteczka Pequod (wariant 2)
 
-*Wystąpienia: ×1 (poz. 39) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 39) · też jako wsparcie.*
 
 | Parametr     | Wartość                                                             |
 | ------------ | ------------------------------------------------------------------- |
@@ -6303,109 +3194,237 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 - **Wstrzyknięta Nienawiść i Wrogość** — Koniec tury: przy 50% HP lub mniej zyskuje 1 Wzrost Mocy Ataku w następnej turze. (1 raz na walkę)
 - **Napierające Pobladnienie** — Koniec tury: przy SP poniżej 0, 50% szans na zmianę wzorca Umiejętności.
 
-#### Pobladły Stwór - Pirat
+**Spotkanie 7 · Walka** (piętro 2, sektor 1) — *Queequeg*
 
-*Wystąpienia: ×4 (poz. 37).*
+- **Fala 1:** Pobladły Stwór - Pirat ×3 (poz. 37); Pobladły Stwór - Hak ×1 (poz. 37); Blada Spleciona Syrena ×1 (poz. 37)
 
-| Parametr          | Wartość                                                                          |
-| ----------------- | -------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                |
-| HP                | 50 (+1,72 za poziom)                                                             |
-| Szybkość          | 1–4                                                                              |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                           |
-| Progi przełamania | 80% / 45% / 0%                                                                   |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                                   |
-| Typ paniki        | Skaza                                                                            |
-| Odporności        | Cięcie ×0,75; Kłucie ×2; Gniew ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+*Opis przy wcześniejszym spotkaniu: Pobladły Stwór - Pirat, Pobladły Stwór - Hak, Blada Spleciona Syrena.*
 
-**Efekt Niskiego Morale:** Zyskaj 1 Wrażliwość. Po przegranym Starciu cel traci 2 SP
-**Efekt Paniki:** Zyskaj 2 Wrażliwość. Po przegranym Starciu cel traci 5 SP
+**Wydarzenie · Sprawdzenie łodzi** (piętro 2, sektor 1) — *Queequeg 2*
 
-*Opis:* Główne Ciało
+Nie minęło wiele, odkąd statek ruszył...
 
-##### Umiejętność: --. . ...- (×3)
+"Uwaga!"
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |         10 |         −4 |      1 |    1 |
+...Zaczęliśmy słyszeć, jak coś trzęsie pod kadłubem.
 
-##### Umiejętność: ...- … (×2)
+"Co to takiego...?"
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |         11 |         −5 |      2 |    1 |
+"Zaprawdę, pod naszą burtą może drapać się jakiś wróg!
 
-##### Umiejętność: .--. .... -
+"... No, wróży to nic dobrego. Lepiej sprawdzić."
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |         13 |         −6 |      2 |    1 |
+Co robimy?
 
-##### Umiejętność: -.- -
+**Wybór 1:** Sprawdzamy dno statku.
 
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         15 |         −5 |      1 |    1 |
+*Dalej: Sprawdzić dno łodzi (ciąg dalszy poniżej).*
 
-**Pasywki:**
+**Wybór 2:** Nie wiemy, co się stanie, jeśli zaczniemy. Zostajemy na miejscach.
 
-- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Organiczny Oddech** — jeżeli to ta jednostka zadała cios kończący, nakłada 5 Oddechu wszystkim Zbielałym sojusznikom. Nakłada 1 Licznika Oddechu
+*Wynik 1:* "Mamy to zignorować? Co to w ogóle jest..."
 
-#### Pobladły Stwór - Hak
+Zirytowany Grzesznik zaczynał coś wykrzyczeć... lecz w połowie słowa się zatrzymał. Chyba uznał to za stracony wysiłek.
 
-*Wystąpienia: ×2 (poz. 37).*
+"...Drapanie coraz się nasila."
 
-| Parametr          | Wartość                                                                         |
-| ----------------- | ------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                               |
-| HP                | 47 (+1,62 za poziom)                                                            |
-| Szybkość          | 1–4                                                                             |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                          |
-| Progi przełamania | 80% / 45% / 0%                                                                  |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                                  |
-| Typ paniki        | Skaza                                                                           |
-| Odporności        | Cięcie ×0,5; Kłucie ×2; Gniew ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+Uczciwie mówiąc, to nie jest zwykły statek... więc może on po prostu od czasu do czasu wydaje takie dźwięki.
 
-**Efekt Niskiego Morale:** Zyskaj 1 Wrażliwość. Po przegranym Starciu cel traci 2 SP
-**Efekt Paniki:** Zyskaj 2 Wrażliwość. Po przegranym Starciu cel traci 5 SP
+"...Wygląda na to, że zamilkło."
 
-*Opis:* Główne Ciało
+"Czasem bezczynność rzeczywiście bywa rozwiązaniem."
 
-##### Umiejętność: .--. - (×3)
+Po chwili dźwięki drapania ucichły, jakby nigdy nie istniały.
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |         10 |         −4 |      1 |    1 |
+...Chyba to nie statek był ich źródłem. Mieliśmy szczęście.
 
-##### Umiejętność: .-.. - ..- (×2)
+*Wynik 2:* "Mamy to zignorować? Co to w ogóle jest..."
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |         12 |         −5 |      2 |    1 |
+Zirytowany Grzesznik zaczynał coś wykrzyczeć... lecz w połowie słowa się zatrzymał. Chyba uznał to za stracony wysiłek.
 
-##### Umiejętność: -- .... -
+"...Drapanie coraz się nasila."
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |         14 |         −6 |      2 |    1 |
+Uczciwie mówiąc, to nie jest zwykły statek... więc może on po prostu od czasu do czasu wydaje takie dźwięki.
 
-##### Umiejętność: -.- ..
+A jeśli... nie...
 
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         20 |        −10 |      1 |    1 |
+"Zaraz, to mi przypomina. Te statki pirackie..."
 
-**Pasywki:**
+"Chyba po to były te gwoździe wbite w dno."
 
-- **Pobladnienie** — za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony
-- **Napierający Brud** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
-- **Organiczne Twardnienie** — jeżeli to ta jednostka zadała cios kończący, nakłada 1 Ochrony i 2 Wzrost Poziomu Obrony wszystkim sojusznikom.
+Drapanie wciąż się nasila, aż przesuwa się w stronę burty. Wkrótce jego źródło wychodzi na jaw.
+
+...Syreny.
+
+"Zaraza, jednak trzeba było sprawdzić."
+
+Nie miałem na to żadnej odpowiedzi.
+
+Trzeba było walczyć.
+
+*Walka po tym wyborze:*
+
+- **Fala 1:** Pobladły Stwór - Tarcza ×1 (poz. 38); Pobladły Stwór - Pałka ×1 (poz. 38); Pobladły Stwór - Tarcza ×1 (poz. 38); Pobladły Stwór - Pałka ×1 (poz. 38); Blada Biała Syrena ×1 (poz. 38)
+
+*Opis przy wcześniejszym spotkaniu: Pobladły Stwór - Tarcza, Pobladły Stwór - Pałka, Blada Biała Syrena.*
+
+**Sprawdzić dno łodzi — ciąg dalszy** *(po wyborze „Sprawdzamy dno statku.”)*
+
+„Jasne, że trzeba."  
+Skoro tylko postanowiliśmy sprawdzić dno łodzi, od rufy odbiło się potężne wstrząśnięcie.  
+„Syreny! Coś wspina się od spodu…"  
+„Jeśli ktoś wyjdzie i zrzuci je, zanim wejdą na pokład, zminimalizujemy straty."  
+Ledwie to padło, dwóch Grzeszników zerwało się z miejsc i podeszło do mnie.  
+„Ja pójdę, Kierowniku!"  
+„Nie. Ja lepiej nadam się do tego."  
+Dwóch Grzeszników zaczęło przekomarzać się, kto rozwiąże sprawę skuteczniej.
+
+*Wybór:* …Nie wiadomo, co się tam wydarzy, więc lepiej, żeby poszedł Grzesznik, który boi się mniej.
+
+*Sukces:* Grzesznik z trudem odbił Syrenę próbującą wspiąć się z wód.
+
+*Sukces:* Grzesznik w sekundzie po mojej decyzji rzucił się pędem i roztrzaskał głowę Syrenie, która dopiero co przekradała się na łódź.  
+„Nie można marnować czasu na takie syreny."  
+Za mówiącym Grzesznikiem odpadło coś o znajomym kształcie.  
+„……."  
+To odznaka pracownika LCCB… taka sama, jaką miał Pilot.  
+…Ciężko mi na sercu, ale trzeba iść dalej.
+
+*Porażka:* Grzesznik zamarł, gdy jego spojrzenie spotkało się ze spojrzeniem Syreny wspinającej się z wody.  
+„……."  
+A może zachwiało nim coś innego niż oczy.  
+„Czemu stoisz?!"  
+„Za chwilę wlecą stadami!"  
+…Najpierw trzeba rozprawić się z tymi, które już się wdrapały.  
+Powód dowiemy się później.
+
+*Walka po porażce:*
+
+- **Fala 1:** Pobladły Stwór - Tarcza ×1 (poz. 38); Pobladły Stwór - Pałka ×1 (poz. 38); Pobladły Stwór - Tarcza ×1 (poz. 38); Pobladły Stwór - Pałka ×1 (poz. 38); Blada Biała Syrena ×1 (poz. 38)
+
+*Opis przy wcześniejszym spotkaniu: Pobladły Stwór - Tarcza, Pobladły Stwór - Pałka, Blada Biała Syrena.*
+
+**Spotkanie 8 · Walka** (piętro 2, sektor 1) — *Queequeg 3*
+
+- **Fala 1:** Pobladły Stwór - Pirat ×1 (poz. 37); Pobladły Stwór - Hak ×1 (poz. 37); Pobladły Stwór - Tarcza ×2 (poz. 37); Pobladły Stwór - Pałka ×1 (poz. 37)
+
+*Opis przy wcześniejszym spotkaniu: Pobladły Stwór - Pirat, Pobladły Stwór - Hak, Pobladły Stwór - Tarcza, Pobladły Stwór - Pałka.*
+
+**Wydarzenie · W prawo czy w lewo** (piętro 2, sektor 1) — *Queequeg 4*
+
+Weszliśmy chyba w ciasny kanał.  
+„…Kierowniku."  
+Pod powierzchnią widać Syreny.  
+Syreny przyklejone do ścian także wpatrują się w nas.  
+„Trudno tu. Sterować. Pilnować. Kierunku. Naraz. Trudno."  
+Chyba ktoś będzie musiał wybrać drogę i pomóc w nawigacji.
+
+*Wybór:* Który Grzesznik będzie odpowiedni?
+
+*Sukces:* „W lewo!"  
+„…Trójdroże? O, wolne na godzinie drugiej!"  
+Dzięki jasnym wskazówkom Grzesznika sprawnie płynęliśmy kanałem.  
+„…Coś te ataki nie mają końca."  
+Ale Syreny wciąż się wspinają, a końca kanału nie widać.
+
+*Sukces:* „W lewo!"  
+„…Trójdroże? O, wolne na godzinie drugiej!"  
+Dzięki jasnym wskazówkom Grzesznika sprawnie płynęliśmy kanałem.  
+„…Dawno, nieprawdaż? Takiego czegoś."  
+„Bywało. Starbuck przy sterze. Ty i ja, krzyczący do Starbucka…"  
+„Tak…"  
+„…Coś te ataki nie mają końca."  
+Ale Syreny wciąż się wspinają, a końca kanału nie widać.
+
+*Dalej: W prawo czy w lewo (ciąg dalszy poniżej).*
+
+*Porażka:* „W pra— nie, w lewo! Chyba lewa jest wolna…"  
+„…Są trzy drogi. E… to znaczy…"  
+Grzesznik, jak się zdaje, słabo orientował się w trasie i nie zdążył przekazać kierunku…"  
+„Czat, do walki…!"  
+Wynik był oczywisty.
+
+*Walka po porażce:*
+
+- **Fala 1:** Blada Biała Syrena ×3 (poz. 38); Blada Spleciona Syrena ×2 (poz. 38); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Spleciona Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Spleciona Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Blada Biała Syrena, Blada Spleciona Syrena.*
+
+**W prawo czy w lewo — ciąg dalszy** *(po sukcesie)*
+
+„Jeszcze. Wyjście. Daleko."
+
+*Wybór:* Chyba ktoś będzie musiał dalej trzymać kierunek. Tym razem też w ten sam sposób?
+
+*Sukces:* „Tutaj prosto!"  
+„…Teraz! Ster ostro w prawo!"  
+Dzięki jasnym wskazówkom Grzesznika sprawnie płynęliśmy kanałem.  
+„…Coś te ataki nie mają końca."  
+Ale Syreny wciąż się wspinają, a końca kanału nie widać.
+
+*Sukces:* „Tutaj prosto!"  
+„…Teraz! Ster ostro w prawo!"  
+Dzięki jasnym wskazówkom Grzesznika sprawnie płynęliśmy kanałem.  
+„…Dawno, nieprawdaż? Takiego czegoś."  
+„Bywało. Starbuck przy sterze. Ty i ja, krzyczący do Starbucka…"  
+„Tak…"  
+„…Coś te ataki nie mają końca."  
+Ale Syreny wciąż się wspinają, a końca kanału nie widać.
+
+*Dalej: W prawo czy w lewo (ciąg dalszy poniżej).*
+
+*Porażka:* „…Czy idzie się tędy tylko prosto?"  
+„A-acz! Chyba właśnie mijałem inną drogę i przegapiłem…"  
+Grzesznik, jak się zdaje, kiepsko orientował się w trasie i nie zdołał szybko przekazać kierunku…  
+„Czat, do walki…!"  
+Wynik był oczywisty.
+
+*Walka po porażce:*
+
+- **Fala 1:** Blada Biała Syrena ×3 (poz. 38); Blada Spleciona Syrena ×2 (poz. 38); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Spleciona Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Spleciona Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Blada Biała Syrena, Blada Spleciona Syrena.*
+
+**W prawo czy w lewo — ciąg dalszy** *(po sukcesie)*
+
+„Finał. Zaraz. Wyjdziemy. Do następnej przestrzeni."  
+Wydaje się, że wyjście jest naprawdę blisko.
+
+*Wybór:* Do samego końca trzeba będzie dobrze wskazywać kierunek.
+
+*Sukces:* „Robi się szerzej… O! Wodospad! Trzymać przy powierzchni!"  
+„Uff… o! Znowu skały! Trzymać lewą… i ostro w prawo!"  
+Dzięki pewnym wskazówkom Grzesznik prześlizgnęliśmy się obok wszystkich nacierających Syren i wydostaliśmy się z kanału.
+
+*Sukces:* „Robi się szerzej… O! Wodospad! Trzymać przy powierzchni!"  
+„Uff… o! Znowu skały! Trzymać lewą… i ostro w prawo!"  
+Dzięki pewnym wskazówkom Grzesznik prześlizgnęliśmy się obok wszystkich nacierających Syren i wydostaliśmy się z kanału.  
+„…Dawno, nieprawdaż? Takiego czegoś."  
+„Bywało. Starbuck przy sterze. Ty i ja, krzyczący do Starbucka…"  
+„Tak…"  
+Po łodzi wsiąkła krew i olej Syren, których przebyliśmy po drodze.  
+„Przydadzą się. Te. Do beczki."  
+Gdy przelewałem do beczki olej rozlewający się po pokładzie, łódź sama dryfowała do następnej przestrzeni.
+
+*Porażka:* „…? A! Wodospad…?! T-to znaczy…"  
+„Hę, heee… n-nie widzę dobrze przed sobą…"  
+Grzesznik chyba robił, co mógł, ale chyba z wyczerpania nie potrafił podawać skutecznych wskazówek.  
+„Ugh… już prawie widać koniec…!"  
+Czyż do samego końca nie pozostaje nam nic innego, jak przygotować się do walki.
+
+*Walka po porażce:*
+
+- **Fala 1:** Blada Biała Syrena ×3 (poz. 38); Blada Spleciona Syrena ×2 (poz. 38); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Spleciona Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie); Blada Spleciona Syrena ×1 (poz. 38) (wsparcie); Blada Biała Syrena ×1 (poz. 38) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Blada Biała Syrena, Blada Spleciona Syrena.*
+
+**Spotkanie 9 · Walka z bossem** (piętro 2, sektor 1) — *Prawy Przedsionek*
+
+- **Fala 1:** Krocząca Perła ×1 (poz. 39); Zielony Śluz ×1 (poz. 39) (wsparcie)
 
 #### Krocząca Perła
 
-*Wystąpienia: ×1 (poz. 39).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 39).*
 
 | Parametr   | Wartość                |
 | ---------- | ---------------------- |
@@ -6521,7 +3540,7 @@ gdy dochodzi do siebie z Przełamania, zyskuje 10 Zielonego Śluzu.
 
 #### Zielony Śluz
 
-*Wystąpienia: ×1 (poz. 39) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 39) · też jako wsparcie.*
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -6553,9 +3572,52 @@ gdy dochodzi do siebie z Przełamania, zyskuje 10 Zielonego Śluzu.
 - **Zielony Śluz** — gdy zostaje pokonana przez Kroczącą Perłę, Krocząca Perła zyskuje 3 Zielonego Śluzu.
 - **Skażający Śluz** — Koniec tury: nakłada (2 + liczba żyjących Zielonych Śluzów) Zatrucia wszystkim wrogom.
 
+**Wydarzenie · W stronę Tętnicy** (piętro 2, sektor 1) — *Prawy Przedsionek 3*
+
+Po pokonaniu Anomalii płynęliśmy przez chwilę bez przeszkód, gdy…  
+„Ściana…"  
+…przed nami stanęła ściana o potężnej grubości.  
+„Za ścianą. Tętnica. Jest."  
+„Otwiera. Zamyka. Okno. Krótkie. Jeśli Syrena chwyci. Przetnie. Na dwoje."  
+Gdy tylko skończyła mówić, ściana nagle otworzyła się z potężnym wstrząsem.  
+„Zrzucać. Syreny. Jeśli zwolnimy. Połowa."  
+Jakby wyczuły drgania, Syreny, które dotąd czekały cicho, rzuciły się na naszą łódź.
+
+*Wybór:* Którego Grzesznika wystawić na czoło, by zrzucać Syreny?
+
+*Sukces:* Grzesznik wysuwa się na czoło i strzasa Syreny z łodzi.  
+„Wystarczy, tyle."  
+„Dobrze, że przeszliśmy cało…"  
+„Uff, ta ściana drga. Zaraz się zatrzaśnie…"  
+Zanim zdążono dokończyć, ledwie rufa naszej łodzi minęła ścianę, ta z hukiem się zatrzaskała.  
+…Płyńmy dalej w stronę Tętnicy.
+
+*Sukces:* Grzesznik wysuwa się na czoło i strzasa Syreny z łodzi.  
+„Wystarczy, tyle."  
+„Dobrze, że przeszliśmy cało…"  
+„Nie można tracić czujności. Skupcie się."  
+„Uff, ta ściana drga. Zaraz się zatrzaśnie…"  
+Zanim zdążono dokończyć, ledwie rufa naszej łodzi minęła ścianę, ta z hukiem się zatrzaskała.  
+…Płyńmy dalej w stronę Tętnicy.
+
+*Porażka:* Grzesznik wysuwa się na czoło i strzasa Syreny z łodzi.  
+Ale…  
+„Chyba jest ich więcej, niż myśleliśmy…?"  
+„Hej! Pomóż mu!"  
+„Agh, m-moment…!"  
+Grzesznicy, czując powagę sytuacji, rzucili się na Syreny, splątawszy się wzajemnie.  
+Dzięki temu zdołaliśmy jakoś przegonić Syreny i wydostać się, zanim szczelina się zamknie, ale…  
+„Haa…"  
+Wszyscy są wyczerpani, a niektórzy chyba odnieśli niespodziewane rany.  
+…Nie zostaje nic innego, niż płynąć dalej do Tętnicy.
+
+**Spotkanie 10 · Walka z Anomalią** (piętro 2, sektor 1) — *Prawa Komora*
+
+- **Fala 1:** Peccatulum Obżarstwa ×2 (poz. 38); Peccatulum Przygnębienia ×2 (poz. 38); Peccatulum Gniewu ×1 (poz. 38)
+
 #### Peccatulum Obżarstwa
 
-*Wystąpienia: ×2 (poz. 38).*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 38).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -6594,7 +3656,7 @@ gdy dochodzi do siebie z Przełamania, zyskuje 10 Zielonego Śluzu.
 
 #### Peccatulum Przygnębienia
 
-*Wystąpienia: ×3 (poz. 38, 39).*
+*Wystąpienia w tej części: ×3 w 2 spotkaniach (poz. 38, 39).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -6633,7 +3695,7 @@ gdy dochodzi do siebie z Przełamania, zyskuje 10 Zielonego Śluzu.
 
 #### Peccatulum Gniewu
 
-*Wystąpienia: ×1 (poz. 38).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 38).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -6670,9 +3732,19 @@ gdy dochodzi do siebie z Przełamania, zyskuje 10 Zielonego Śluzu.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Kłucie |          5 |        +10 |      1 |    1 |
 
+**Spotkanie 11 · Walka** (piętro 2, sektor 1) — *Prawa Komora 2*
+
+- **Fala 1:** Blada Biała Syrena ×1 (poz. 38); Blada Błękitna Syrena ×1 (poz. 38); Blada Spleciona Syrena ×1 (poz. 38); Pobladły Stwór - Pałka ×1 (poz. 38); Pobladły Stwór - Tarcza ×1 (poz. 38)
+
+*Opis przy wcześniejszym spotkaniu: Blada Biała Syrena, Blada Błękitna Syrena, Blada Spleciona Syrena, Pobladły Stwór - Pałka, Pobladły Stwór - Tarcza.*
+
+**Spotkanie 12 · Walka z bossem** (piętro 2, sektor 1) — *Most ze Ścięgien*
+
+- **Fala 1:** Prorok Skóry ×1 (poz. 39); Świeca ×4 (poz. 39)
+
 #### Prorok Skóry
 
-*Wystąpienia: ×1 (poz. 39).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 39).*
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -6775,7 +3847,7 @@ I każdy z Grzeszników zdaje się otrząsnąć z niewysłowionego wstrząsu.
 
 #### Świeca
 
-*Wystąpienia: ×4 (poz. 39).*
+*Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 39).*
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -6817,9 +3889,48 @@ przy 1 HP zapala Candle i używa Umiejętności ataku.
 - **Pogrążająca Ciemność** — gdy wszystkie Candle są zapalone, używa Umiejętności obrony.
 gdy Tarcza się wyczerpie, Candle gasną w następnej turze.
 
+**Wydarzenie · Tętnica** (piętro 2, sektor 1) — *Echo Bicia Serca*
+
+To na pewno tętnica, o której mówiła Ahab. Gdy to przecniemy... droga do centrum serca stanie otworem.
+
+**Wybór 1:** Przecinamy tętnicę.
+
+*Dalej: Tętnica Moby Dicka (ciąg dalszy poniżej).*
+
+**Tętnica Moby Dicka — ciąg dalszy** *(po wyborze „Przecinamy tętnicę.”)*
+
+„Grubsza, niż myślałem…"  
+I zgodnie z tym słowem — nie przypomina miękkiej i cienkiej Tętnicy, którą można sobie wyobrazić.  
+Jedno cięcie będzie trudne, a jeśli stracimy tu zbyt wiele czasu, ciężko będzie zdążyć na umówioną zbiórkę.
+
+*Wybór:* Czy jest… ktoś, kto zetnie ją jednym ruchem?
+
+*Sukces:* Grzesznik wyrównał oddech i skupił się…  
+„Ooo!"  
+i jednym cięciem rozciął Tętnicę na dobre.  
+„Wylewa się przerażającą siłą."  
+Zaledwie zdążyłem pomyśleć, że krew bucha strumieniem, gdy ciasno zatkana droga powoli zaczęła się otwierać.  
+…Płyńmy do Serca.
+
+*Porażka:* Grzesznik uderzył w Tętnicę z całej siły, ale…  
+„Tylko rysa…"  
+Tętnica nawet nie drgnęła.  
+„A czasu coraz mniej…"  
+Skonsternowany Grzesznik zaczął uderzać w Tętnicę raz za raz, tak gwałtownie, że mogło się to wydawać przesadą.  
+…Na szczęście zdołaliśmy przeciąć Tętnicę szybciej, niż myślałem, ale Grzesznik wygląda na porządnie zmęczonego.  
+„Wylewa się przerażającą siłą."  
+Zaledwie zdążyłem pomyśleć, że krew bucha strumieniem, gdy ciasno zatkana droga powoli zaczęła się otwierać.  
+…Płyńmy do Serca.
+
+**Spotkanie 13 · Walka z Anomalią** (piętro 2, sektor 1) — *Echo Bicia Serca 2*
+
+- **Fala 1:** Peccatulum Lenistwa ×2 (poz. 39); Peccatulum Przygnębienia ×1 (poz. 39); Peccatulum Pychy ×2 (poz. 39)
+
+*Opis przy wcześniejszym spotkaniu: Peccatulum Przygnębienia.*
+
 #### Peccatulum Lenistwa
 
-*Wystąpienia: ×2 (poz. 39).*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 39).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -6858,7 +3969,7 @@ gdy Tarcza się wyczerpie, Candle gasną w następnej turze.
 
 #### Peccatulum Pychy
 
-*Wystąpienia: ×2 (poz. 39).*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 39).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -6895,9 +4006,94 @@ gdy Tarcza się wyczerpie, Candle gasną w następnej turze.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
 
+**Wydarzenie · Skrzynie z zaopatrzeniem** (piętro 2, sektor 1) — *Echo Bicia Serca 3*
+
+"To... drewniana skrzynia?"
+
+Grzesznicy wypatrzyli chaotycznie porzuconą stertę skrzyń.
+
+"Po wyglądzie można wywnioskować, że służyć miały za skrzynie zaopatrzeniowe."
+
+Na niektórych widnieje logo Twinhook Pirates, na innych logo Before Team.
+
+Wieloryb musiał połknąć i te skrzynie.
+
+"Rozsądnie będzie zabrać kilka jako nasze zapasy!"
+
+Właśnie. Nie wiemy, co się wydarzy, gdy dotrzemy do serca.
+
+Zabrać kilka, na wszelki wypadek?
+
+**Wybór 1:** Przeszukujemy skrzynie z zaopatrzeniem.
+
+*Dalej: Skrzynia z Zaopatrzeniem 1 (ciąg dalszy poniżej).*
+
+**Wybór 2:** Odpuszczamy.
+
+Mieszanie w podejrzanych rzeczach typu ten nigdy nie kończyło się dobrze.
+
+Opuściliśmy pokój, zostawiając wszystko jak było.
+
+**Skrzynia z Zaopatrzeniem 1 — ciąg dalszy** *(po wyborze „Przeszukujemy skrzynie z zaopatrzeniem.”)*
+
+Stanęliśmy przed skrzynią z godłem Piratów z Podwójnym Haczykiem.  
+„Wygląda na zabezpieczoną zamkiem."  
+„Zardzewiała… rozłożenie jej wygląda na kłopot."  
+„W takich chwilach najlepiej po prostu ją rozbić!"  
+…Ale sama skrzynia wygląda kruchawo — gdy źle dozujemy siłę, możemy rozbić także zawartość.
+
+*Wybór:* Kto z Grzeszników potrafi dobrze opanować siłę uderzenia?
+
+*Sukces:* Grzesznik obejrzał skrzynię z każdej strony, po czym jednym powściągniętym uderzeniem rozbił tylko jej wieko.  
+W środku znalazł się zardzewiały haczyk, brudno opleciony białą błoną i krwią — chyba służył do łapania i zabijania Syren.  
+Nie wiem, do czego może się to przydać… ale nie zaszkodzi zabrać.  
+Obejrzymy też pozostałe skrzynie.
+
+*Dalej: Skrzynia z Zaopatrzeniem 2 (ciąg dalszy poniżej).*
+
+*Porażka:* „Ojej…"  
+Czy to dlatego, że siła poszła za daleko, czy że nawet nie próbował dozować…  
+Skrzynia roztrzaskała się okrutnie, a to, co w niej leżało, zniekształciło się nie do poznania.  
+Nie zostaje nic innego, niż obejrzeć inne skrzynie…
+
+**Skrzynia z Zaopatrzeniem 2 — ciąg dalszy** *(po sukcesie)*
+
+Ta skrzynia ma na sobie godło LCCB.  
+Nie wygląda na coś, co da się po prostu rozbić.  
+„Wygląda na wyrafinowany elektroniczny zamek."  
+„Nie wygląda, żeby dało się go otworzyć ot tak…"  
+„Chyba coś mi świta…"  
+A tak przy okazji — Grzesznik, który używał Tożsamości LCCB, może mieć jakiś trop.
+
+*Wybór:* Który Grzesznik nada się najbardziej?
+
+*Sukces:* „Chyba tak to szło…"  
+Grzesznik odblokował zamek i otworzył skrzynię.  
+„Wygląda na magazynek."  
+I rzeczywiście — w środku leżał magazynek pełen amunicji.  
+Zatrzymanie go na pewno się gdzieś przyda.  
+Nie ma już skrzyń wartych oględzin, więc ruszyliśmy do następnej przestrzeni.
+
+*Sukces:* Grzesznik odblokował zamek i otworzył skrzynię.  
+„Wygląda na magazynek."  
+I rzeczywiście — w środku leżał magazynek pełen amunicji.  
+Zatrzymanie go na pewno się gdzieś przyda.  
+Nie ma już skrzyń wartych oględzin, więc ruszyliśmy do następnej przestrzeni.
+
+*Porażka:* Grzesznik pokręcił się przy zamku, ale ten nie zareagował.  
+„Hm…"  
+Po kilku próbach skrzynia całkiem się zablokowała.  
+„Cóż, bywa."  
+Szkoda, ale nie wygląda na skrzynię, którą da się rozbić. Trzeba ją porzucić.  
+Nie ma już skrzyń wartych oględzin, więc ruszyliśmy do następnej przestrzeni.
+
+**Spotkanie 14 · Walka z bossem** (piętro 3, sektor 1) — *Miejsce Zbiórki przed Sercem*
+
+- **Fala 1:** Mułowy Prąd Pożerający Sny ×1 (poz. 40); Dryfujące Szczątki ×1 (poz. 40) (wsparcie)
+
 #### Mułowy Prąd Pożerający Sny
 
-*Wystąpienia: ×1 (poz. 40).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 40).*
 
 | Parametr   | Wartość                |
 | ---------- | ---------------------- |
@@ -7020,7 +4216,7 @@ zwiększa Licznik Oddechu o 3. od 2. tury, jeżeli część Fluorescence jest zn
 
 #### Dryfujące Szczątki
 
-*Wystąpienia: ×1 (poz. 40) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 40) · też jako wsparcie.*
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -7055,9 +4251,13 @@ obrażenia poniżej 12 są zerowane.
 - **Zniszczone Szczątki** — przy śmierci HP nie spada poniżej 1.
 staje się Zniszczonymi Szczątkami.
 
+**Spotkanie 15 · Walka z bossem** (piętro 3, sektor 1) — *Serce Wieloryba*
+
+- **Fala 1:** Ahab ×1 (poz. 40); Queequeg ×1 (poz. 40); Starbuck ×1 (poz. 40)
+
 #### Ahab
 
-*Wystąpienia: ×1 (poz. 40).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 40).*
 
 | Parametr     | Wartość                                                            |
 | ------------ | ------------------------------------------------------------------ |
@@ -7145,7 +4345,7 @@ Koniec tury: jeżeli jest w Panice, dochodzi do siebie i SP wraca do 0.
 
 #### Queequeg
 
-*Wystąpienia: ×1 (poz. 40).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 40).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -7237,7 +4437,7 @@ Początek tury: przy SP równym -45, na koniec tury dochodzi do siebie z Paniki 
 
 #### Starbuck
 
-*Wystąpienia: ×1 (poz. 40).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 40).*
 
 | Parametr     | Wartość                                                            |
 | ------------ | ------------------------------------------------------------------ |
@@ -7326,9 +4526,13 @@ Początek tury: przy SP równym -45, na koniec tury dochodzi do siebie z Paniki 
 - **Wyryta Nienawiść i Wrogość** — Koniec tury: przy 50% HP lub mniej zyskuje 2 Pośpiechu i 2 Wzrost Mocy Ataku w następnej turze. (1 raz na walkę)
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
+**Spotkanie 16 · Walka z bossem** (piętro 3, sektor 1) — *Serce Wieloryba 3*
+
+- **Fala 1:** Rozkwitłe E.G.O::Harpun Gazowy ×1 (poz. 40)
+
 #### Rozkwitłe E.G.O::Harpun Gazowy
 
-*Wystąpienia: ×1 (poz. 40).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 40).*
 
 | Parametr     | Wartość                                                            |
 | ------------ | ------------------------------------------------------------------ |

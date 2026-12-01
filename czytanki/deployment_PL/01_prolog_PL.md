@@ -1,6 +1,6 @@
 # Limbus Company — Prolog — deploymenty misji
 
-Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Prolog
 
@@ -10,7 +10,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### jednostka 99001
 
-*Wystąpienia: ×1 (poz. 1).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 1).*
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
@@ -46,7 +46,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### jednostka 99002
 
-*Wystąpienia: ×1 (poz. 1).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 1).*
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
@@ -82,7 +82,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### jednostka 99003
 
-*Wystąpienia: ×1 (poz. 1).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 1).*
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
@@ -122,7 +122,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Chuligan Liczący Liczby
 
-*Wystąpienia: ×1 (poz. 1).*
+*Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 1).*
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
@@ -146,7 +146,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Ostry Chuligan
 
-*Wystąpienia: ×2 (poz. 1).*
+*Wystąpienia w tej części: ×6 w 3 spotkaniach (poz. 1).*
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
@@ -170,7 +170,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Wygłodniały Chuligan
 
-*Wystąpienia: ×2 (poz. 1).*
+*Wystąpienia w tej części: ×5 w 3 spotkaniach (poz. 1).*
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
@@ -194,59 +194,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 0-3 · W drogę
 
-- **Fala 1:** Chuligan Liczący Liczby ×1 (poz. 1); Ostry Chuligan ×2 (poz. 1); Wygłodniały Chuligan ×1 (poz. 1); Wygłodniały Chuligan ×1 (poz. 1)
+- **Fala 1:** Chuligan Liczący Liczby ×1 (poz. 1); Ostry Chuligan ×2 (poz. 1); Wygłodniały Chuligan (wariant 2) ×1 (poz. 1); Wygłodniały Chuligan ×1 (poz. 1)
 
-#### Chuligan Liczący Liczby
+*Opis przy wcześniejszym spotkaniu: Chuligan Liczący Liczby, Ostry Chuligan, Wygłodniały Chuligan.*
 
-*Wystąpienia: ×1 (poz. 1).*
+#### Wygłodniały Chuligan (wariant 2)
 
-| Parametr          | Wartość                                        |
-| ----------------- | ---------------------------------------------- |
-| Poziom            | 1                                              |
-| HP                | 48 (+2 za poziom)                              |
-| Szybkość          | 5–5                                            |
-| Sloty akcji       | start: 1/2 · maks. 2                           |
-| Progi przełamania | 35%                                            |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki        | Przytłoczenie                                  |
-| Odporności        | Cięcie ×2                                      |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-##### Umiejętność: Nieudolna Rąbanka
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +1 |      1 |    1 |
-
-#### Ostry Chuligan
-
-*Wystąpienia: ×2 (poz. 1).*
-
-| Parametr          | Wartość                                        |
-| ----------------- | ---------------------------------------------- |
-| Poziom            | 1                                              |
-| HP                | 48 (+2 za poziom)                              |
-| Szybkość          | 4–4                                            |
-| Sloty akcji       | start: 1/2 · maks. 2                           |
-| Progi przełamania | 35%                                            |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki        | Przytłoczenie                                  |
-| Odporności        | Cięcie ×2                                      |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-##### Umiejętność: Skolcone Pchnięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +2 |      1 |    1 |
-
-#### Wygłodniały Chuligan
-
-*Wystąpienia: ×1 (poz. 1).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 1).*
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
@@ -268,102 +222,8 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Obuch |          7 |         +2 |      1 |    1 |
 
-#### Wygłodniały Chuligan
-
-*Wystąpienia: ×1 (poz. 1).*
-
-| Parametr          | Wartość                                        |
-| ----------------- | ---------------------------------------------- |
-| Poziom            | 1                                              |
-| HP                | 48 (+2 za poziom)                              |
-| Szybkość          | 1–1                                            |
-| Sloty akcji       | start: 1/2 · maks. 2                           |
-| Progi przełamania | 35%                                            |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki        | Przytłoczenie                                  |
-| Odporności        | Cięcie ×2                                      |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-##### Umiejętność: Słabiutkie Uderzenie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +2 |      2 |    1 |
-
 ### Etap 0-4 · Możliwości
 
 - **Fala 1:** Chuligan Liczący Liczby ×1 (poz. 1); Ostry Chuligan ×2 (poz. 1); Wygłodniały Chuligan ×2 (poz. 1)
 
-#### Chuligan Liczący Liczby
-
-*Wystąpienia: ×1 (poz. 1).*
-
-| Parametr          | Wartość                                        |
-| ----------------- | ---------------------------------------------- |
-| Poziom            | 1                                              |
-| HP                | 48 (+2 za poziom)                              |
-| Szybkość          | 5–5                                            |
-| Sloty akcji       | start: 1/2 · maks. 2                           |
-| Progi przełamania | 35%                                            |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki        | Przytłoczenie                                  |
-| Odporności        | Cięcie ×2                                      |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-##### Umiejętność: Nieudolna Rąbanka
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +1 |      1 |    1 |
-
-#### Ostry Chuligan
-
-*Wystąpienia: ×2 (poz. 1).*
-
-| Parametr          | Wartość                                        |
-| ----------------- | ---------------------------------------------- |
-| Poziom            | 1                                              |
-| HP                | 48 (+2 za poziom)                              |
-| Szybkość          | 4–4                                            |
-| Sloty akcji       | start: 1/2 · maks. 2                           |
-| Progi przełamania | 35%                                            |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki        | Przytłoczenie                                  |
-| Odporności        | Cięcie ×2                                      |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-##### Umiejętność: Skolcone Pchnięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +2 |      1 |    1 |
-
-#### Wygłodniały Chuligan
-
-*Wystąpienia: ×2 (poz. 1).*
-
-| Parametr          | Wartość                                        |
-| ----------------- | ---------------------------------------------- |
-| Poziom            | 1                                              |
-| HP                | 48 (+2 za poziom)                              |
-| Szybkość          | 1–1                                            |
-| Sloty akcji       | start: 1/2 · maks. 2                           |
-| Progi przełamania | 35%                                            |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki        | Przytłoczenie                                  |
-| Odporności        | Cięcie ×2                                      |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-##### Umiejętność: Słabiutkie Uderzenie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +2 |      2 |    1 |
+*Opis przy wcześniejszym spotkaniu: Chuligan Liczący Liczby, Ostry Chuligan, Wygłodniały Chuligan.*

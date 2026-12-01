@@ -1,6 +1,6 @@
 # Limbus Company — Canto IX: Nierozerwana — deploymenty misji
 
-Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Canto IX · część 1 (`a1c9p1`)
 
@@ -10,7 +10,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Automanekin Korporyzmu Serdecznego Palca - Bojownik
 
-*Wystąpienia: ×10 (poz. 55) · też jako wsparcie.*
+*Wystąpienia w tej części: ×20 w 6 spotkaniach (poz. 55, 56, 57) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------- |
@@ -45,11 +45,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 9-3 · Podręcznik
 
-- **Fala 1:** Uczeń z Kciuka - Lucio ×1 (poz. 65); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×2 (poz. 55); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 55); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 55) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Uczeń z Kciuka - Lucio ×1 (poz. 65); Automanekin Korporyzmu Serdecznego Palca - Bojownik (wariant 2) ×2 (poz. 55); Automanekin Korporyzmu Serdecznego Palca - Bojownik (wariant 2) ×1 (poz. 55); Automanekin Korporyzmu Serdecznego Palca - Bojownik (wariant 2) ×1 (poz. 55) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Bojownik (wariant 2) ×1 (poz. 55) (wsparcie)
 
 #### Uczeń z Kciuka - Lucio
 
-*Wystąpienia: ×1 (poz. 65).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -109,9 +109,9 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: kontra |          4 |         +4 |      2 |    1 |
 
-#### Automanekin Korporyzmu Serdecznego Palca - Bojownik
+#### Automanekin Korporyzmu Serdecznego Palca - Bojownik (wariant 2)
 
-*Wystąpienia: ×5 (poz. 55) · też jako wsparcie.*
+*Wystąpienia w tej części: ×5 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -162,7 +162,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 #### Peccatulum Lenistwa
 
-*Wystąpienia: ×2 (poz. 55) · też jako wsparcie.*
+*Wystąpienia w tej części: ×5 w 4 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -201,7 +201,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 #### Peccatulum Gniewu
 
-*Wystąpienia: ×1 (poz. 55).*
+*Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -240,7 +240,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 #### Peccatula Przygnębienia?
 
-*Wystąpienia: ×1 (poz. 55).*
+*Wystąpienia w tej części: ×4 w 3 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -291,7 +291,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 #### Peccatula Obżarstwa?
 
-*Wystąpienia: ×1 (poz. 55).*
+*Wystąpienia w tej części: ×4 w 3 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -340,7 +340,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 #### Peccatula Pychy?
 
-*Wystąpienia: ×1 (poz. 55).*
+*Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -391,7 +391,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 #### Peccatulum Obżarstwa
 
-*Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -430,7 +430,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 #### Peccatulum Pychy
 
-*Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
+*Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -469,7 +469,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 #### Peccatula Lenistwa?
 
-*Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
+*Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -518,7 +518,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 #### Peccatula Gniewu?
 
-*Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
+*Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -569,7 +569,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 #### Peccatula Rozpusty?
 
-*Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
+*Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -622,328 +622,11 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 - **Fala 1:** Peccatulum Lenistwa ×1 (poz. 55); Peccatulum Pychy ×1 (poz. 55); Peccatula Przygnębienia? ×1 (poz. 55); Peccatula Rozpusty? ×1 (poz. 55); Peccatula Obżarstwa? ×1 (poz. 55); Peccatula Gniewu? ×1 (poz. 55); Peccatulum Gniewu ×1 (poz. 55) (wsparcie); Peccatulum Żądzy ×1 (poz. 55) (wsparcie); Peccatula Obżarstwa? ×1 (poz. 55) (wsparcie); Peccatula Pychy? ×1 (poz. 55) (wsparcie); Peccatula Lenistwa? ×1 (poz. 55) (wsparcie); Peccatula Przygnębienia? ×1 (poz. 55) (wsparcie)
 
-#### Peccatulum Lenistwa
-
-*Wystąpienia: ×1 (poz. 55).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                            |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                         |
-| Szybkość          | 1–2                                                                                                                                                          |
-| Progi przełamania | 30%                                                                                                                                                          |
-| Odporności        | Obuch ×2; Lenistwo ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przetaczanie (×3)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         −1 |      1 |    1 |
-
-##### Umiejętność: Leniwy Uścisk
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +1 |      1 |    1 |
-
-#### Peccatulum Pychy
-
-*Wystąpienia: ×1 (poz. 55).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+2,81 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                |
-| HP                | 33 (+2,81 za poziom)                                                                                                                             |
-| Szybkość          | 3–5                                                                                                                                              |
-| Progi przełamania | 40%                                                                                                                                              |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Grinding
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Dumne Miażdżenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
-
-#### Peccatula Przygnębienia?
-
-*Wystąpienia: ×2 (poz. 55) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 69 (+2,36 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 69 (+2,36 za poziom)                                                                                                                          |
-| Szybkość          | 2–4                                                                                                                                           |
-| Progi przełamania | 50% / 0%                                                                                                                                      |
-| Odporności        | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wpadnięcie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
-
-##### Umiejętność: Zgryzienie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Wodna Bomba
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          6 |        +10 |      1 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
-
-#### Peccatula Rozpusty?
-
-*Wystąpienia: ×1 (poz. 55).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 52 (+3,59 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* jednostka
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 52 (+3,59 za poziom)                                                                                                                  |
-| Szybkość          | 1–5                                                                                                                                   |
-| Progi przełamania | 50%                                                                                                                                   |
-| Odporności        | Cięcie ×1,75; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,75; Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przygniecenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Przebite Pożądanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Stłumione Pożądanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +5 |      3 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: blok |         10 |        +10 |      1 |    1 |
-
-#### Peccatula Obżarstwa?
-
-*Wystąpienia: ×2 (poz. 55) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 52 (+1,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                             |
-| HP                | 52 (+1,79 za poziom)                                                                          |
-| Szybkość          | 1–4                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                      |
-| Odporności        | Cięcie ×1,75; Gniew ×1,75; Żądza ×1,75; Obżar. ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozszarpanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Czas Na Żarcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          2 |         +3 |      4 |    1 |
-
-##### Umiejętność: Zarłaczna Uczta
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          3 |         +3 |      4 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
-
-#### Peccatula Gniewu?
-
-*Wystąpienia: ×1 (poz. 55).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 75 (+2,6 za poziom)                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                         |
-| Progi przełamania | 50% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wbicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bicz Ogonem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wdmuchnięcie Tchnienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
-
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Lenistwa, Peccatulum Pychy, Peccatula Przygnębienia?, Peccatula Rozpusty?, Peccatula Obżarstwa?, Peccatula Gniewu?, Peccatulum Gniewu, Peccatula Pychy?, Peccatula Lenistwa?.*
 
 #### Peccatulum Żądzy
 
-*Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
+*Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -980,113 +663,13 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
 
-#### Peccatula Pychy?
-
-*Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 63 (+4,34 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* jednostka
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                             |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                   |
-| HP                | 63 (+4,34 za poziom)                                                                                                                |
-| Szybkość          | 1–3                                                                                                                                 |
-| Progi przełamania | 40%                                                                                                                                 |
-| Odporności        | Obuch ×1,75; Gniew ×1,75; Żądza ×0,75 (Odporna); Lenistwo ×1,75; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Mielenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Rozgniotenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Dumny Zgniot
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |        +12 |      1 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | obrona: kontra |          6 |         +7 |      1 |    1 |
-
-#### Peccatula Lenistwa?
-
-*Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 83 (+2,86 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                         |
-| ----------------- | ----------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                               |
-| HP                | 83 (+2,86 za poziom)                                                                            |
-| Szybkość          | 1–2                                                                                             |
-| Progi przełamania | 30% / 0%                                                                                        |
-| Odporności        | Obuch ×1,75; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×1,75; Pycha ×0,5 (Nieskut.) |
-
-*Opis:* Część
-
-##### Umiejętność: Chwyt
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Układanie Kamieni
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Leniwy Zgniot
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
-
 ### Etap 9-8 · Ułuda
 
 - **Fala 1:** Wróżkowa Latarnia ×1 (poz. 56)
 
 #### Wróżkowa Latarnia
 
-*Wystąpienia: ×1 (poz. 56).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 56).*
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -1271,7 +854,7 @@ przy ponownym ukryciu Korpusu usuwa wszystkie posiadane bonusy i debuffy
 
 #### Zbłąkany Pasażer
 
-*Wystąpienia: ×1 (poz. 57).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57).*
 
 | Parametr    | Wartość                  |
 | ----------- | ------------------------ |
@@ -1398,7 +981,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 #### Krwawiący Wymiar
 
-*Wystąpienia: ×1 (poz. 57) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1446,7 +1029,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 #### Wymiar Wrzącej Trucizny
 
-*Wystąpienia: ×1 (poz. 57) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1494,7 +1077,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 #### Nieustannie Wstrząsany Wymiar
 
-*Wystąpienia: ×1 (poz. 57) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1542,7 +1125,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 #### Wymiar Emitujący Prąd
 
-*Wystąpienia: ×1 (poz. 57) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1594,7 +1177,7 @@ następnie traci 5 Licznika [Ładowanie], a wszystkie jej Części otrzymują 30
 
 #### Jabłko Hebanowej Królowej
 
-*Wystąpienia: ×1 (poz. 58).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 58).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1742,9 +1325,11 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 - **Fala 1:** Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 56); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 56); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 56); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 56); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 56) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 56) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 56) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 56) (wsparcie)
 
+*Opis przy wcześniejszym spotkaniu: Automanekin Korporyzmu Serdecznego Palca - Bojownik.*
+
 #### Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania
 
-*Wystąpienia: ×2 (poz. 56) · też jako wsparcie.*
+*Wystąpienia w tej części: ×21 w 5 spotkaniach (poz. 56, 57) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1782,7 +1367,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 #### Automanekin Korporyzmu Serdecznego Palca - Badacz
 
-*Wystąpienia: ×3 (poz. 56) · też jako wsparcie.*
+*Wystąpienia w tej części: ×11 w 5 spotkaniach (poz. 56, 57) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------- |
@@ -1800,41 +1385,6 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 |    1 | Lenistwo | Kłucie |          6 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Rozdzieranie Mięsa
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Kurcz Mięśni
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
-
-#### Automanekin Korporyzmu Serdecznego Palca - Bojownik
-
-*Wystąpienia: ×3 (poz. 56) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------- |
-| Poziom            | 50                                                                                                         |
-| HP                | 70 (+2,5 za poziom)                                                                                        |
-| Szybkość          | 1–3                                                                                                        |
-| Sloty akcji       | start: 1 · maks. 1                                                                                         |
-| Progi przełamania | 50%                                                                                                        |
-| Odporności        | Cięcie ×1,25; Obuch ×0,75; Gniew ×1,25; Żądza ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-##### Umiejętność: Sztych
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Rozdzieranie Naczyń
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1854,225 +1404,13 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 - **Fala 1:** Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 56); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 56); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 56); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 56); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 56) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 56) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 56) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 56) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 56) (wsparcie)
 
-#### Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania
-
-*Wystąpienia: ×4 (poz. 56) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 50                                                                                                                                                 |
-| HP                | 120 (+2,5 za poziom)                                                                                                                               |
-| Szybkość          | 1–3                                                                                                                                                |
-| Sloty akcji       | start: 1 · maks. 1                                                                                                                                 |
-| Progi przełamania | 50%                                                                                                                                                |
-| Odporności        | Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Pycha ×1,5 (Słaba); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-##### Umiejętność: Skrepowane Mięśnie
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Szarp i Rozdzieraj
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Ściskające Wstążki
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
-- **Węzeł Przywiązany do Kości** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
-następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy Ataku]
-- **Różowe Wstążki** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
-
-#### Automanekin Korporyzmu Serdecznego Palca - Badacz
-
-*Wystąpienia: ×3 (poz. 56) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------- |
-| Poziom            | 50                                                                                                         |
-| HP                | 70 (+2,5 za poziom)                                                                                        |
-| Szybkość          | 1–3                                                                                                        |
-| Sloty akcji       | start: 1 · maks. 1                                                                                         |
-| Progi przełamania | 50%                                                                                                        |
-| Odporności        | Cięcie ×1,25; Obuch ×0,75; Gniew ×1,25; Żądza ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-##### Umiejętność: Przebicie
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Rozdzieranie Mięsa
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Kurcz Mięśni
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
-
-#### Automanekin Korporyzmu Serdecznego Palca - Bojownik
-
-*Wystąpienia: ×2 (poz. 56) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------- |
-| Poziom            | 50                                                                                                         |
-| HP                | 70 (+2,5 za poziom)                                                                                        |
-| Szybkość          | 1–3                                                                                                        |
-| Sloty akcji       | start: 1 · maks. 1                                                                                         |
-| Progi przełamania | 50%                                                                                                        |
-| Odporności        | Cięcie ×1,25; Obuch ×0,75; Gniew ×1,25; Żądza ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-##### Umiejętność: Sztych
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Rozdzieranie Naczyń
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Kurcz Mięśni
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+*Opis przy wcześniejszym spotkaniu: Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania, Automanekin Korporyzmu Serdecznego Palca - Badacz, Automanekin Korporyzmu Serdecznego Palca - Bojownik.*
 
 ### Etap 9-17 · Ojcowie-Piastuni
 
 - **Fala 1:** Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 57) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 57) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57) (wsparcie)
 
-#### Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania
-
-*Wystąpienia: ×7 (poz. 57) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 50                                                                                                                                                 |
-| HP                | 120 (+2,5 za poziom)                                                                                                                               |
-| Szybkość          | 1–3                                                                                                                                                |
-| Sloty akcji       | start: 1 · maks. 1                                                                                                                                 |
-| Progi przełamania | 50%                                                                                                                                                |
-| Odporności        | Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Pycha ×1,5 (Słaba); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-##### Umiejętność: Skrepowane Mięśnie
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Szarp i Rozdzieraj
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Ściskające Wstążki
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
-- **Węzeł Przywiązany do Kości** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
-następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy Ataku]
-- **Różowe Wstążki** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
-
-#### Automanekin Korporyzmu Serdecznego Palca - Badacz
-
-*Wystąpienia: ×1 (poz. 57) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------- |
-| Poziom            | 50                                                                                                         |
-| HP                | 70 (+2,5 za poziom)                                                                                        |
-| Szybkość          | 1–3                                                                                                        |
-| Sloty akcji       | start: 1 · maks. 1                                                                                         |
-| Progi przełamania | 50%                                                                                                        |
-| Odporności        | Cięcie ×1,25; Obuch ×0,75; Gniew ×1,25; Żądza ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-##### Umiejętność: Przebicie
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Rozdzieranie Mięsa
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Kurcz Mięśni
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
-
-#### Automanekin Korporyzmu Serdecznego Palca - Bojownik
-
-*Wystąpienia: ×1 (poz. 57) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------- |
-| Poziom            | 50                                                                                                         |
-| HP                | 70 (+2,5 za poziom)                                                                                        |
-| Szybkość          | 1–3                                                                                                        |
-| Sloty akcji       | start: 1 · maks. 1                                                                                         |
-| Progi przełamania | 50%                                                                                                        |
-| Odporności        | Cięcie ×1,25; Obuch ×0,75; Gniew ×1,25; Żądza ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-##### Umiejętność: Sztych
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Rozdzieranie Naczyń
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Kurcz Mięśni
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+*Opis przy wcześniejszym spotkaniu: Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania, Automanekin Korporyzmu Serdecznego Palca - Badacz, Automanekin Korporyzmu Serdecznego Palca - Bojownik.*
 
 ### Etap 9-18 · Papierosy i Ojciec-Piastun
 
@@ -2080,7 +1418,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 #### Uczeń z Małego Palca - Ren
 
-*Wystąpienia: ×1 (poz. 65).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -2176,7 +1514,7 @@ otrzymuje o 20% mniej obrażeń od celów innych niż Ryōshū
 
 #### Uczennica z Serdecznego Palca - Albina
 
-*Wystąpienia: ×1 (poz. 65) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -2689,255 +2027,11 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 
 - **Fala 1:** Peccatulum Lenistwa ×1 (poz. 56); Peccatulum Gniewu ×1 (poz. 56); Peccatulum Żądzy ×1 (poz. 56); Peccatula Przygnębienia? ×1 (poz. 56); Peccatulum Obżarstwa ×1 (poz. 56) (wsparcie); Peccatulum Pychy ×1 (poz. 56) (wsparcie); Peccatulum Przygnębienia ×1 (poz. 56) (wsparcie); Peccatula Gniewu? ×1 (poz. 56) (wsparcie)
 
-#### Peccatulum Lenistwa
-
-*Wystąpienia: ×1 (poz. 56).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                            |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                         |
-| Szybkość          | 1–2                                                                                                                                                          |
-| Progi przełamania | 30%                                                                                                                                                          |
-| Odporności        | Obuch ×2; Lenistwo ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przetaczanie (×3)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         −1 |      1 |    1 |
-
-##### Umiejętność: Leniwy Uścisk
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +1 |      1 |    1 |
-
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×1 (poz. 56).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Peccatulum Żądzy
-
-*Wystąpienia: ×1 (poz. 56).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+3,04 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 33 (+3,04 za poziom)                                                                                                                               |
-| Szybkość          | 1–3                                                                                                                                                |
-| Progi przełamania | 50%                                                                                                                                                |
-| Odporności        | Cięcie ×2; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Ściągnięcie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Przebijające Pożądanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
-
-#### Peccatula Przygnębienia?
-
-*Wystąpienia: ×1 (poz. 56).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 69 (+2,36 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 69 (+2,36 za poziom)                                                                                                                          |
-| Szybkość          | 2–4                                                                                                                                           |
-| Progi przełamania | 50% / 0%                                                                                                                                      |
-| Odporności        | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wpadnięcie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
-
-##### Umiejętność: Zgryzienie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Wodna Bomba
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          6 |        +10 |      1 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
-
-#### Peccatulum Obżarstwa
-
-*Wystąpienia: ×1 (poz. 56) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                       |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                    |
-| Szybkość          | 1–4                                                                                                                                                     |
-| Progi przełamania | 50%                                                                                                                                                     |
-| Odporności        | Cięcie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Bite (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Chciwe Żarcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          2 |         +1 |      3 |    1 |
-
-#### Peccatulum Pychy
-
-*Wystąpienia: ×1 (poz. 56) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+2,81 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                |
-| HP                | 33 (+2,81 za poziom)                                                                                                                             |
-| Szybkość          | 3–5                                                                                                                                              |
-| Progi przełamania | 40%                                                                                                                                              |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Grinding
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Dumne Miażdżenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Lenistwa, Peccatulum Gniewu, Peccatulum Żądzy, Peccatula Przygnębienia?, Peccatulum Obżarstwa, Peccatulum Pychy, Peccatula Gniewu?.*
 
 #### Peccatulum Przygnębienia
 
-*Wystąpienia: ×1 (poz. 56) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 56) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -2974,416 +2068,11 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 | ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Obuch |          3 |         +6 |      1 |    1 |
 
-#### Peccatula Gniewu?
-
-*Wystąpienia: ×1 (poz. 56) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 75 (+2,6 za poziom)                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                         |
-| Progi przełamania | 50% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wbicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bicz Ogonem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wdmuchnięcie Tchnienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
-
 ### Etap 9-22 · Nowi Pracownicy 2
 
 - **Fala 1:** Peccatulum Żądzy ×1 (poz. 56); Peccatulum Pychy ×1 (poz. 56); Peccatula Lenistwa? ×1 (poz. 56); Peccatula Obżarstwa? ×1 (poz. 56); Peccatulum Gniewu ×1 (poz. 56) (wsparcie); Peccatulum Lenistwa ×1 (poz. 56) (wsparcie); Peccatula Pychy? ×1 (poz. 56) (wsparcie); Peccatula Rozpusty? ×1 (poz. 56) (wsparcie)
 
-#### Peccatulum Żądzy
-
-*Wystąpienia: ×1 (poz. 56).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+3,04 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 33 (+3,04 za poziom)                                                                                                                               |
-| Szybkość          | 1–3                                                                                                                                                |
-| Progi przełamania | 50%                                                                                                                                                |
-| Odporności        | Cięcie ×2; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Ściągnięcie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Przebijające Pożądanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
-
-#### Peccatulum Pychy
-
-*Wystąpienia: ×1 (poz. 56).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+2,81 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                |
-| HP                | 33 (+2,81 za poziom)                                                                                                                             |
-| Szybkość          | 3–5                                                                                                                                              |
-| Progi przełamania | 40%                                                                                                                                              |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Grinding
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Dumne Miażdżenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
-
-#### Peccatula Lenistwa?
-
-*Wystąpienia: ×1 (poz. 56).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 83 (+2,86 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                         |
-| ----------------- | ----------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                               |
-| HP                | 83 (+2,86 za poziom)                                                                            |
-| Szybkość          | 1–2                                                                                             |
-| Progi przełamania | 30% / 0%                                                                                        |
-| Odporności        | Obuch ×1,75; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×1,75; Pycha ×0,5 (Nieskut.) |
-
-*Opis:* Część
-
-##### Umiejętność: Chwyt
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Układanie Kamieni
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Leniwy Zgniot
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
-
-#### Peccatula Obżarstwa?
-
-*Wystąpienia: ×1 (poz. 56).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 52 (+1,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                             |
-| HP                | 52 (+1,79 za poziom)                                                                          |
-| Szybkość          | 1–4                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                      |
-| Odporności        | Cięcie ×1,75; Gniew ×1,75; Żądza ×1,75; Obżar. ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozszarpanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Czas Na Żarcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          2 |         +3 |      4 |    1 |
-
-##### Umiejętność: Zarłaczna Uczta
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          3 |         +3 |      4 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
-
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×1 (poz. 56) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Peccatulum Lenistwa
-
-*Wystąpienia: ×1 (poz. 56) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                            |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                         |
-| Szybkość          | 1–2                                                                                                                                                          |
-| Progi przełamania | 30%                                                                                                                                                          |
-| Odporności        | Obuch ×2; Lenistwo ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przetaczanie (×3)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         −1 |      1 |    1 |
-
-##### Umiejętność: Leniwy Uścisk
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +1 |      1 |    1 |
-
-#### Peccatula Pychy?
-
-*Wystąpienia: ×1 (poz. 56) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 63 (+4,34 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* jednostka
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                             |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                   |
-| HP                | 63 (+4,34 za poziom)                                                                                                                |
-| Szybkość          | 1–3                                                                                                                                 |
-| Progi przełamania | 40%                                                                                                                                 |
-| Odporności        | Obuch ×1,75; Gniew ×1,75; Żądza ×0,75 (Odporna); Lenistwo ×1,75; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Mielenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Rozgniotenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Dumny Zgniot
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |        +12 |      1 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | obrona: kontra |          6 |         +7 |      1 |    1 |
-
-#### Peccatula Rozpusty?
-
-*Wystąpienia: ×1 (poz. 56) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 52 (+3,59 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* jednostka
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 52 (+3,59 za poziom)                                                                                                                  |
-| Szybkość          | 1–5                                                                                                                                   |
-| Progi przełamania | 50%                                                                                                                                   |
-| Odporności        | Cięcie ×1,75; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,75; Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Przygniecenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Przebite Pożądanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Stłumione Pożądanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +5 |      3 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: blok |         10 |        +10 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Żądzy, Peccatulum Pychy, Peccatula Lenistwa?, Peccatula Obżarstwa?, Peccatulum Gniewu, Peccatulum Lenistwa, Peccatula Pychy?, Peccatula Rozpusty?.*
 
 ### Etap 9-25 · Wstrząsowa Stonoga
 
@@ -3391,7 +2080,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 
 #### Wstrząsowa Stonoga
 
-*Wystąpienia: ×1 (poz. 57).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -3497,113 +2186,7 @@ zyskuje 10 [Samoładowanie], gdy ten efekt się uruchomi
 
 - **Fala 1:** Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 57) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 57) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57) (wsparcie)
 
-#### Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania
-
-*Wystąpienia: ×4 (poz. 57) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 50                                                                                                                                                 |
-| HP                | 120 (+2,5 za poziom)                                                                                                                               |
-| Szybkość          | 1–3                                                                                                                                                |
-| Sloty akcji       | start: 1 · maks. 1                                                                                                                                 |
-| Progi przełamania | 50%                                                                                                                                                |
-| Odporności        | Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Pycha ×1,5 (Słaba); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-##### Umiejętność: Skrepowane Mięśnie
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Szarp i Rozdzieraj
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Ściskające Wstążki
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
-- **Węzeł Przywiązany do Kości** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
-następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy Ataku]
-- **Różowe Wstążki** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
-
-#### Automanekin Korporyzmu Serdecznego Palca - Badacz
-
-*Wystąpienia: ×2 (poz. 57) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------- |
-| Poziom            | 50                                                                                                         |
-| HP                | 70 (+2,5 za poziom)                                                                                        |
-| Szybkość          | 1–3                                                                                                        |
-| Sloty akcji       | start: 1 · maks. 1                                                                                         |
-| Progi przełamania | 50%                                                                                                        |
-| Odporności        | Cięcie ×1,25; Obuch ×0,75; Gniew ×1,25; Żądza ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-##### Umiejętność: Przebicie
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Rozdzieranie Mięsa
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Kurcz Mięśni
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
-
-#### Automanekin Korporyzmu Serdecznego Palca - Bojownik
-
-*Wystąpienia: ×2 (poz. 57) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------- |
-| Poziom            | 50                                                                                                         |
-| HP                | 70 (+2,5 za poziom)                                                                                        |
-| Szybkość          | 1–3                                                                                                        |
-| Sloty akcji       | start: 1 · maks. 1                                                                                         |
-| Progi przełamania | 50%                                                                                                        |
-| Odporności        | Cięcie ×1,25; Obuch ×0,75; Gniew ×1,25; Żądza ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-##### Umiejętność: Sztych
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Rozdzieranie Naczyń
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Kurcz Mięśni
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+*Opis przy wcześniejszym spotkaniu: Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania, Automanekin Korporyzmu Serdecznego Palca - Badacz, Automanekin Korporyzmu Serdecznego Palca - Bojownik.*
 
 ### Etap 9-28 · Kontrakt 2
 
@@ -3611,7 +2194,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 #### Ćma Szkarłatnego Płomienia
 
-*Wystąpienia: ×1 (poz. 57).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -3746,113 +2329,7 @@ na koniec tury przywraca Korpusowi HP równe (Licznik [Podpalenie] jednostki x 5
 
 - **Fala 1:** Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 57) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 57) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57) (wsparcie); Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania ×1 (poz. 57) (wsparcie)
 
-#### Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania
-
-*Wystąpienia: ×4 (poz. 57) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 50                                                                                                                                                 |
-| HP                | 120 (+2,5 za poziom)                                                                                                                               |
-| Szybkość          | 1–3                                                                                                                                                |
-| Sloty akcji       | start: 1 · maks. 1                                                                                                                                 |
-| Progi przełamania | 50%                                                                                                                                                |
-| Odporności        | Obuch ×0,75; Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Pycha ×1,5 (Słaba); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-##### Umiejętność: Skrepowane Mięśnie
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Szarp i Rozdzieraj
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Ściskające Wstążki
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
-- **Węzeł Przywiązany do Kości** — przy Przełamaniu dochodzi do siebie z Przełamania w następnej turze i zyskuje 2 [Spętanie]
-następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy Ataku]
-- **Różowe Wstążki** — po wygranej w Starciu: nakłada 1 [Różowa Wstążka]
-
-#### Automanekin Korporyzmu Serdecznego Palca - Badacz
-
-*Wystąpienia: ×2 (poz. 57) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------- |
-| Poziom            | 50                                                                                                         |
-| HP                | 70 (+2,5 za poziom)                                                                                        |
-| Szybkość          | 1–3                                                                                                        |
-| Sloty akcji       | start: 1 · maks. 1                                                                                         |
-| Progi przełamania | 50%                                                                                                        |
-| Odporności        | Cięcie ×1,25; Obuch ×0,75; Gniew ×1,25; Żądza ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-##### Umiejętność: Przebicie
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Rozdzieranie Mięsa
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Kurcz Mięśni
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
-
-#### Automanekin Korporyzmu Serdecznego Palca - Bojownik
-
-*Wystąpienia: ×2 (poz. 57) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------- |
-| Poziom            | 50                                                                                                         |
-| HP                | 70 (+2,5 za poziom)                                                                                        |
-| Szybkość          | 1–3                                                                                                        |
-| Sloty akcji       | start: 1 · maks. 1                                                                                         |
-| Progi przełamania | 50%                                                                                                        |
-| Odporności        | Cięcie ×1,25; Obuch ×0,75; Gniew ×1,25; Żądza ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-##### Umiejętność: Sztych
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Rozdzieranie Naczyń
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Kurcz Mięśni
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
+*Opis przy wcześniejszym spotkaniu: Automanekin Korporyzmu Serdecznego Palca - Korozja Różanego Pożądania, Automanekin Korporyzmu Serdecznego Palca - Badacz, Automanekin Korporyzmu Serdecznego Palca - Bojownik.*
 
 ### Etap 9-30 · Wola Nakazu
 
@@ -3860,7 +2337,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 #### Uczeń ze Wskaziciela - Sora
 
-*Wystąpienia: ×1 (poz. 65).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -3991,7 +2468,7 @@ przy HP równym 20% lub mniej, [Ekstremalny Nacisk] osiąga maksimum
 
 #### Piastun z Małego Palca - Shiomi Yoru
 
-*Wystąpienia: ×1 (poz. 77).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 77).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -4996,11 +3473,11 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 ### Etap 9-37 · Serdeczny
 
-- **Fala 1:** Automanekin Korporyzmu Serdecznego Palca - Badacz ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Bojownik ×1 (poz. 57); Uczennica z Serdecznego Palca - Albina ×1 (poz. 65); Teatr Ciała ×1 (poz. 40) (wsparcie); Uczennica z Serdecznego Palca - Albina ×1 (poz. 65) (wsparcie); Piastun z Serdecznego Palca - Callisto ×1 (poz. 83) (wsparcie)
+- **Fala 1:** Automanekin Korporyzmu Serdecznego Palca - Badacz (wariant 2) ×1 (poz. 57); Automanekin Korporyzmu Serdecznego Palca - Bojownik (wariant 3) ×1 (poz. 57); Uczennica z Serdecznego Palca - Albina (wariant 2) ×1 (poz. 65); Teatr Ciała ×1 (poz. 40) (wsparcie); Uczennica z Serdecznego Palca - Albina (wariant 3) ×1 (poz. 65) (wsparcie); Piastun z Serdecznego Palca - Callisto ×1 (poz. 83) (wsparcie)
 
-#### Automanekin Korporyzmu Serdecznego Palca - Badacz
+#### Automanekin Korporyzmu Serdecznego Palca - Badacz (wariant 2)
 
-*Wystąpienia: ×1 (poz. 57).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -5045,9 +3522,9 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 - **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
-#### Automanekin Korporyzmu Serdecznego Palca - Bojownik
+#### Automanekin Korporyzmu Serdecznego Palca - Bojownik (wariant 3)
 
-*Wystąpienia: ×1 (poz. 57).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -5092,9 +3569,9 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 - **Dzieło Piastuna z Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
-#### Uczennica z Serdecznego Palca - Albina
+#### Uczennica z Serdecznego Palca - Albina (wariant 2)
 
-*Wystąpienia: ×1 (poz. 65).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5178,7 +3655,7 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 #### Teatr Ciała
 
-*Wystąpienia: ×1 (poz. 40) · też jako wsparcie.*
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 40) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -5219,9 +3696,9 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 - przechodzi w stan „unieruchomienia”
 - bonusy, HP i SP tej jednostki nie mogą się zmieniać
 
-#### Uczennica z Serdecznego Palca - Albina
+#### Uczennica z Serdecznego Palca - Albina (wariant 3)
 
-*Wystąpienia: ×1 (poz. 65) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5311,7 +3788,7 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 
 #### Piastun z Serdecznego Palca - Callisto
 
-*Wystąpienia: ×1 (poz. 83) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 83) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5424,7 +3901,7 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 
 #### Piastun ze Środkowego Palca - Matthias
 
-*Wystąpienia: ×1 (poz. 85).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5549,7 +4026,7 @@ otrzymuje o 50% mniej wzrostu Próg Przełamania (zaokrąglając w dół)
 
 #### Uczeń ze Środkowego Palca - Kira
 
-*Wystąpienia: ×1 (poz. 65).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5638,11 +4115,11 @@ na koniec tury, przy mniej niż 3 [Dostałam Pochwałę!], [Ostrza Termiczne - O
 
 ### Etap 9-41 · Araya
 
-- **Fala 1:** Piastun z Małego Palca - Shiomi Yoru ×1 (poz. 77)
+- **Fala 1:** Piastun z Małego Palca - Shiomi Yoru (wariant 2) ×1 (poz. 77)
 
-#### Piastun z Małego Palca - Shiomi Yoru
+#### Piastun z Małego Palca - Shiomi Yoru (wariant 2)
 
-*Wystąpienia: ×1 (poz. 77).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 77).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5754,11 +4231,11 @@ na koniec tury co 4 tury w tej walce zyskuje 2 [Wrażliwość] i 2 [Wzrost Obra�
 
 ### Etap 9-42 · Bilet
 
-- **Fala 1:** Uczeń z Kciuka - Lucio ×1 (poz. 65); Piastun z Kciuka - Valencina ×1 (poz. 77) (wsparcie)
+- **Fala 1:** Uczeń z Kciuka - Lucio (wariant 2) ×1 (poz. 65); Piastun z Kciuka - Valencina ×1 (poz. 77) (wsparcie)
 
-#### Uczeń z Kciuka - Lucio
+#### Uczeń z Kciuka - Lucio (wariant 2)
 
-*Wystąpienia: ×1 (poz. 65).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5814,7 +4291,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 #### Piastun z Kciuka - Valencina
 
-*Wystąpienia: ×1 (poz. 77) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 77) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5890,11 +4367,13 @@ Nie może zyskać Mang przy użyciu umiejętności
 
 ### Etap 9-43 · Wyklucie
 
-- **Fala 1:** Uczennica z Serdecznego Palca - Albina ×1 (poz. 65); Piastun z Serdecznego Palca - Callisto ×1 (poz. 83); Teatr Ciała ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Uczennica z Serdecznego Palca - Albina (wariant 4) ×1 (poz. 65); Piastun z Serdecznego Palca - Callisto (wariant 2) ×1 (poz. 83); Teatr Ciała ×1 (poz. 40) (wsparcie)
 
-#### Uczennica z Serdecznego Palca - Albina
+*Opis przy wcześniejszym spotkaniu: Teatr Ciała.*
 
-*Wystąpienia: ×1 (poz. 65).*
+#### Uczennica z Serdecznego Palca - Albina (wariant 4)
+
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5976,9 +4455,9 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Piastun z Serdecznego Palca - Callisto
+#### Piastun z Serdecznego Palca - Callisto (wariant 2)
 
-*Wystąpienia: ×1 (poz. 83).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 83).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -6070,56 +4549,13 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Teatr Ciała
-
-*Wystąpienia: ×1 (poz. 40) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 31 (+1,07 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* jednostka tworzona przez Umiejętność The Ring Nursefather
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                    |
-| ----------------- | -------------------------------------------------------------------------- |
-| Poziom            | —                                                                          |
-| HP                | 31 (+1,07 za poziom)                                                       |
-| Szybkość          | 1–1                                                                        |
-| Progi przełamania | 80%                                                                        |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętności
-
-*Brak danych o umiejętnościach.*
-
-**Pasywki:**
-
-- **Zbiór Składników** — jeżeli Teatr Ciała zostanie zniszczony przez The Ring Nursefather, powiązana jednostka staje się niedostępna w tej walce
-- **Ucieczka przed Sztuką** — jeżeli Teatr Ciała zostanie zniszczony przez jednostkę inną niż The Ring Nursefather, uruchamiają się następujące efekty:
-- powiązana jednostka wraca do walki w następnej turze; jeżeli ma mniej niż 10 SP, przywraca SP do 10
-- The Ring Nursefather i The Ring Apprentice tracą 10 SP
-- zyskuje po 2 zasobów E.G.O każdej Afinności
-- **Materiał Łatwopalny** — otrzymuje 2x obrażeń od [Podpalenie]
-- **Więzy** — nakłada następujące efekty na jednostkę powiązaną z Teatrem Ciała:
-- przechodzi w stan „unieruchomienia”
-- bonusy, HP i SP tej jednostki nie mogą się zmieniać
-
 ### Etap 9-44 · Rodzina
 
-- **Fala 1:** Piastun ze Środkowego Palca - Matthias ×1 (poz. 85); Uczeń ze Środkowego Palca - Kira ×1 (poz. 65)
+- **Fala 1:** Piastun ze Środkowego Palca - Matthias (wariant 2) ×1 (poz. 85); Uczeń ze Środkowego Palca - Kira (wariant 2) ×1 (poz. 65)
 
-#### Piastun ze Środkowego Palca - Matthias
+#### Piastun ze Środkowego Palca - Matthias (wariant 2)
 
-*Wystąpienia: ×1 (poz. 85).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -6255,9 +4691,9 @@ wskazuje jednostkę posiadającą [Głęboki Oddech - Czerwień]
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Uczeń ze Środkowego Palca - Kira
+#### Uczeń ze Środkowego Palca - Kira (wariant 2)
 
-*Wystąpienia: ×1 (poz. 65).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -6353,7 +4789,7 @@ na koniec tury przy HP niższym niż 80% / 60% / 40% zyskuje [Środkowy - Uraza]
 
 #### Karaluchowy Cesarz
 
-*Wystąpienia: ×1 (poz. 90).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 90).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -6474,7 +4910,7 @@ następnie obowiązują następujące efekty:
 
 #### Piastun z Małego Palca - ???
 
-*Wystąpienia: ×1 (poz. 77).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 77).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -6612,11 +5048,11 @@ na koniec walki: **jeżeli wszystkie Umiejętności „Wyznaczony Przeciwnik” 
 
 ### Etap 9-49 · Nie-ja
 
-- **Fala 1:** Uczeń ze Wskaziciela - Sora ×1 (poz. 65); Uczeń z Małego Palca - Ren ×1 (poz. 65)
+- **Fala 1:** Uczeń ze Wskaziciela - Sora (wariant 2) ×1 (poz. 65); Uczeń z Małego Palca - Ren (wariant 2) ×1 (poz. 65)
 
-#### Uczeń ze Wskaziciela - Sora
+#### Uczeń ze Wskaziciela - Sora (wariant 2)
 
-*Wystąpienia: ×1 (poz. 65).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -6721,9 +5157,9 @@ Min. i Maks. Szybkość +10 w turze użycia potężnego ataku
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Uczeń z Małego Palca - Ren
+#### Uczeń z Małego Palca - Ren (wariant 2)
 
-*Wystąpienia: ×1 (poz. 65).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -6818,7 +5254,7 @@ otrzymuje o 20% mniej obrażeń od celów innych niż Ryōshū
 
 #### Piastun ze Wskaziciela - Rien
 
-*Wystąpienia: ×1 (poz. 85).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |

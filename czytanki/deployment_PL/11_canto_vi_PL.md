@@ -1,6 +1,6 @@
 # Limbus Company — Canto VI: Rozdarty — deploymenty misji
 
-Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Canto VI · część 1 (`a1c6p1`)
 
@@ -10,7 +10,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Spieszący się Gangster T Corp.
 
-*Wystąpienia: ×5 (poz. 25) · też jako wsparcie.*
+*Wystąpienia w tej części: ×10 w 2 spotkaniach (poz. 25) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                            |
 | ----------------- | ------------------------------------------------------------------ |
@@ -52,7 +52,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Przestraszony Gangster T Corp.
 
-*Wystąpienia: ×6 (poz. 25) · też jako wsparcie.*
+*Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 25) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                            |
 | ----------------- | ------------------------------------------------------------------ |
@@ -96,89 +96,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Spieszący się Gangster T Corp. ×2 (poz. 25); Przestraszony Gangster T Corp. ×3 (poz. 25); Spieszący się Gangster T Corp. ×1 (poz. 25) (wsparcie); Przestraszony Gangster T Corp. ×1 (poz. 25) (wsparcie); Spieszący się Gangster T Corp. ×1 (poz. 25) (wsparcie); Przestraszony Gangster T Corp. ×1 (poz. 25) (wsparcie); Spieszący się Gangster T Corp. ×1 (poz. 25) (wsparcie); Przestraszony Gangster T Corp. ×1 (poz. 25) (wsparcie)
 
-#### Spieszący się Gangster T Corp.
-
-*Wystąpienia: ×5 (poz. 25) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                            |
-| ----------------- | ------------------------------------------------------------------ |
-| Poziom            | 2                                                                  |
-| HP                | 76 (+2,62 za poziom)                                               |
-| Szybkość          | 1–2                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                             |
-| Progi przełamania | 70% / 30% / 0%                                                     |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                     |
-| Typ paniki        | Wzburzenie                                                         |
-| Odporności        | Kłucie ×0,8; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-##### Umiejętność: Hej, hej (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: To Zaboleje! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Znalazłem Szparę!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +5 |      1 |    1 |
-
-#### Przestraszony Gangster T Corp.
-
-*Wystąpienia: ×6 (poz. 25) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                            |
-| ----------------- | ------------------------------------------------------------------ |
-| Poziom            | 2                                                                  |
-| HP                | 51 (+1,76 za poziom)                                               |
-| Szybkość          | 1–3                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                             |
-| Progi przełamania | 70% / 30% / 0%                                                     |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                     |
-| Typ paniki        | Wzburzenie                                                         |
-| Odporności        | Kłucie ×0,8; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-##### Umiejętność: Nie Zatrzymuj się (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Otwil się?! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wiruj w Oczach!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +5 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Spieszący się Gangster T Corp., Przestraszony Gangster T Corp..*
 
 ### Etap 6-9 · Gorące Powitanie
 
@@ -186,7 +104,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Ciężki Zbir Dead Rabbits
 
-*Wystąpienia: ×5 (poz. 37) · też jako wsparcie.*
+*Wystąpienia w tej części: ×5 w 1 spotkaniu (poz. 37) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -232,7 +150,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Powolny Zbir Dead Rabbits
 
-*Wystąpienia: ×4 (poz. 37) · też jako wsparcie.*
+*Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 37) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -282,7 +200,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Wrogi Kamerdyner Wichrowych Wzgórz
 
-*Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
+*Wystąpienia w tej części: ×10 w 2 spotkaniach (poz. 40, 42) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -330,7 +248,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Wyszkolony Kamerdyner Wichrowych Wzgórz
 
-*Wystąpienia: ×6 (poz. 40) · też jako wsparcie.*
+*Wystąpienia w tej części: ×15 w 2 spotkaniach (poz. 40, 42) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -380,105 +298,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Wrogi Kamerdyner Wichrowych Wzgórz ×2 (poz. 42); Wyszkolony Kamerdyner Wichrowych Wzgórz ×3 (poz. 42); Wrogi Kamerdyner Wichrowych Wzgórz ×1 (poz. 42) (wsparcie); Wrogi Kamerdyner Wichrowych Wzgórz ×1 (poz. 42) (wsparcie); Wyszkolony Kamerdyner Wichrowych Wzgórz ×1 (poz. 42) (wsparcie); Wyszkolony Kamerdyner Wichrowych Wzgórz ×1 (poz. 42) (wsparcie); Wyszkolony Kamerdyner Wichrowych Wzgórz ×1 (poz. 42) (wsparcie); Wyszkolony Kamerdyner Wichrowych Wzgórz ×1 (poz. 42) (wsparcie); Wrogi Kamerdyner Wichrowych Wzgórz ×1 (poz. 42) (wsparcie); Wyszkolony Kamerdyner Wichrowych Wzgórz ×1 (poz. 42) (wsparcie); Wrogi Kamerdyner Wichrowych Wzgórz ×1 (poz. 42) (wsparcie); Wyszkolony Kamerdyner Wichrowych Wzgórz ×1 (poz. 42) (wsparcie); Josephine ×1 (poz. 42) (wsparcie)
 
-#### Wrogi Kamerdyner Wichrowych Wzgórz
-
-*Wystąpienia: ×6 (poz. 42) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 77 (+2,66 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 80% / 40% / 0%                                                      |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki        | Echa Posiadłości                                                    |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Moc Starcia -1. Zadawane obrażenia +10% przy Trafieniu Awersem
-**Efekt Paniki:** Moc Starcia -2. Zyskaj 1 [Wzrost Obrażeń]
-
-##### Umiejętność: Start Sprzątania (×3)
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          2 |         +4 |      2 |    1 |
-
-##### Umiejętność: Powitanie Natręta (×2)
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |         +5 |      2 |    1 |
-
-##### Umiejętność: Sztuki Ugoszczenia 2: Więzienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          5 |         +3 |      3 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Zrobię… Co w Mojej Mocy** — Koniec tury: jeżeli przechodzi w Przełamanie, przywraca 12 SP. Zyskuje 2 Spadek Poziomu Obrony (maks. 1).
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Przepraszam… Pani!** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
-
-#### Wyszkolony Kamerdyner Wichrowych Wzgórz
-
-*Wystąpienia: ×9 (poz. 42) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 2                                                                   |
-| HP                | 77 (+2,66 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 80% / 40% / 0%                                                      |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki        | Echa Posiadłości                                                    |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Moc Starcia -1. Zadawane obrażenia +10% przy Trafieniu Awersem
-**Efekt Paniki:** Moc Starcia -2. Zyskaj 1 [Wzrost Obrażeń]
-
-##### Umiejętność: Start Sprzątania (×3)
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          2 |         +4 |      2 |    1 |
-
-##### Umiejętność: Reakcja na Intruza (×2)
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          2 |         +5 |      2 |    1 |
-
-##### Umiejętność: Sztuki Ugoszczenia 2: Zmięknienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          5 |         +3 |      3 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Zrobię… Co w Mojej Mocy** — Koniec tury: jeżeli przechodzi w Przełamanie, przywraca 12 SP. Zyskuje 2 Spadek Poziomu Obrony (maks. 1).
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Przepraszam… Pani!** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
+*Opis przy wcześniejszym spotkaniu: Wrogi Kamerdyner Wichrowych Wzgórz, Wyszkolony Kamerdyner Wichrowych Wzgórz.*
 
 #### Josephine
 
-*Wystąpienia: ×1 (poz. 42) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 42) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                              |
 | ----------------- | -------------------------------------------------------------------- |
@@ -539,7 +363,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Zaciekły Zbir Dead Rabbits
 
-*Wystąpienia: ×5 (poz. 39) · też jako wsparcie.*
+*Wystąpienia w tej części: ×35 w 7 spotkaniach (poz. 39, 40, 41, 42, 44) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -587,7 +411,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Bystry Zbir Dead Rabbits
 
-*Wystąpienia: ×4 (poz. 39) · też jako wsparcie.*
+*Wystąpienia w tej części: ×30 w 7 spotkaniach (poz. 39, 40, 41, 42, 44) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -637,209 +461,21 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Zaciekły Zbir Dead Rabbits ×3 (poz. 40); Bystry Zbir Dead Rabbits ×2 (poz. 40); Zaciekły Zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 40) (wsparcie)
 
-#### Zaciekły Zbir Dead Rabbits
-
-*Wystąpienia: ×6 (poz. 40) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                  |
-| HP                | 74 (+2,55 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                             |
-| Progi przełamania | 65% / 30% / 0%                                                                                                                                     |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                     |
-| Typ paniki        | Rozszczepienie                                                                                                                                     |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
-
-##### Umiejętność: Rozpa...trywanie (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: U...suń... (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zatrzy...mać...
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Kon...
-
-| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: kontra |          4 |         +3 |      1 |    1 |
-
-**Pasywki:**
-
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Bystry Zbir Dead Rabbits
-
-*Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                  |
-| HP                | 74 (+2,55 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                             |
-| Progi przełamania | 65% / 30% / 0%                                                                                                                                     |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                     |
-| Typ paniki        | Rozszczepienie                                                                                                                                     |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
-
-##### Umiejętność: Us...tąp (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wyp...rowadź... (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Prze...bij
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: ...atak...
-
-| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: kontra |          3 |         +4 |      1 |    1 |
-
-**Pasywki:**
-
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+*Opis przy wcześniejszym spotkaniu: Zaciekły Zbir Dead Rabbits, Bystry Zbir Dead Rabbits.*
 
 ### Etap 6-18 · Martwe Króliki 2
 
 - **Fala 1:** Zaciekły Zbir Dead Rabbits ×2 (poz. 41); Bystry Zbir Dead Rabbits ×3 (poz. 41); Zaciekły Zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 41) (wsparcie)
 
-#### Zaciekły Zbir Dead Rabbits
-
-*Wystąpienia: ×5 (poz. 41) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                  |
-| HP                | 74 (+2,55 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                             |
-| Progi przełamania | 65% / 30% / 0%                                                                                                                                     |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                     |
-| Typ paniki        | Rozszczepienie                                                                                                                                     |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
-
-##### Umiejętność: Rozpa...trywanie (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: U...suń... (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zatrzy...mać...
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Kon...
-
-| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: kontra |          4 |         +3 |      1 |    1 |
-
-**Pasywki:**
-
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Bystry Zbir Dead Rabbits
-
-*Wystąpienia: ×6 (poz. 41) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                  |
-| HP                | 74 (+2,55 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                             |
-| Progi przełamania | 65% / 30% / 0%                                                                                                                                     |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                     |
-| Typ paniki        | Rozszczepienie                                                                                                                                     |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
-
-##### Umiejętność: Us...tąp (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wyp...rowadź... (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Prze...bij
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: ...atak...
-
-| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: kontra |          3 |         +4 |      1 |    1 |
-
-**Pasywki:**
-
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+*Opis przy wcześniejszym spotkaniu: Zaciekły Zbir Dead Rabbits, Bystry Zbir Dead Rabbits.*
 
 ### Etap 6-19 · Pamiętnik
 
-- **Fala 1:** Zwinny Kamerdyner Rodu Edgarów ×3 (poz. 42); Szybki Kamerdyner Rodu Edgarów ×1 (poz. 42); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 42); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 42) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 42) (wsparcie); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 42) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 42) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 42) (wsparcie); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 42) (wsparcie)
+- **Fala 1:** Zwinny Kamerdyner Rodu Edgarów ×3 (poz. 42); Szybki Kamerdyner Rodu Edgarów ×1 (poz. 42); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 42); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 42) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 42) (wsparcie); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 42) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 42) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 42) (wsparcie); Doświadczony Kamerdyner Rodu Edgarów (wariant 2) ×1 (poz. 42) (wsparcie)
 
 #### Zwinny Kamerdyner Rodu Edgarów
 
-*Wystąpienia: ×3 (poz. 42).*
+*Wystąpienia w tej części: ×6 w 2 spotkaniach (poz. 42, 43) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                              |
 | ----------------- | -------------------------------------------------------------------- |
@@ -886,7 +522,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Szybki Kamerdyner Rodu Edgarów
 
-*Wystąpienia: ×1 (poz. 42).*
+*Wystąpienia w tej części: ×5 w 3 spotkaniach (poz. 42, 43, 44) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                              |
 | ----------------- | -------------------------------------------------------------------- |
@@ -933,7 +569,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Doświadczony Kamerdyner Rodu Edgarów
 
-*Wystąpienia: ×1 (poz. 42).*
+*Wystąpienia w tej części: ×5 w 3 spotkaniach (poz. 42, 43, 44) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                               |
 | ----------------- | --------------------------------------------------------------------- |
@@ -987,7 +623,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Przebiegły Kamerdyner Rodu Edgarów
 
-*Wystąpienia: ×2 (poz. 42) · też jako wsparcie.*
+*Wystąpienia w tej części: ×9 w 3 spotkaniach (poz. 42, 43, 44) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                              |
 | ----------------- | -------------------------------------------------------------------- |
@@ -1034,7 +670,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Wprawny Kamerdyner Rodu Edgarów
 
-*Wystąpienia: ×3 (poz. 42) · też jako wsparcie.*
+*Wystąpienia w tej części: ×9 w 3 spotkaniach (poz. 42, 43, 44) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                              |
 | ----------------- | -------------------------------------------------------------------- |
@@ -1079,9 +715,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Doświadczony Kamerdyner Rodu Edgarów
+#### Doświadczony Kamerdyner Rodu Edgarów (wariant 2)
 
-*Wystąpienia: ×1 (poz. 42) · też jako wsparcie.*
+*Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 42, 43, 44) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                               |
 | ----------------- | --------------------------------------------------------------------- |
@@ -1137,401 +773,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Zaciekły Zbir Dead Rabbits ×2 (poz. 41); Bystry Zbir Dead Rabbits ×3 (poz. 41); Zaciekły Zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 41) (wsparcie)
 
-#### Zaciekły Zbir Dead Rabbits
-
-*Wystąpienia: ×5 (poz. 41) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                  |
-| HP                | 74 (+2,55 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                             |
-| Progi przełamania | 65% / 30% / 0%                                                                                                                                     |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                     |
-| Typ paniki        | Rozszczepienie                                                                                                                                     |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
-
-##### Umiejętność: Rozpa...trywanie (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: U...suń... (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zatrzy...mać...
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Kon...
-
-| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: kontra |          4 |         +3 |      1 |    1 |
-
-**Pasywki:**
-
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Bystry Zbir Dead Rabbits
-
-*Wystąpienia: ×6 (poz. 41) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                  |
-| HP                | 74 (+2,55 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                             |
-| Progi przełamania | 65% / 30% / 0%                                                                                                                                     |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                     |
-| Typ paniki        | Rozszczepienie                                                                                                                                     |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
-
-##### Umiejętność: Us...tąp (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wyp...rowadź... (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Prze...bij
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: ...atak...
-
-| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: kontra |          3 |         +4 |      1 |    1 |
-
-**Pasywki:**
-
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+*Opis przy wcześniejszym spotkaniu: Zaciekły Zbir Dead Rabbits, Bystry Zbir Dead Rabbits.*
 
 ### Etap 6-21 · Kominek
 
-- **Fala 1:** Zwinny Kamerdyner Rodu Edgarów ×2 (poz. 43); Szybki Kamerdyner Rodu Edgarów ×2 (poz. 43); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 43); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Zwinny Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Szybki Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie)
+- **Fala 1:** Zwinny Kamerdyner Rodu Edgarów ×2 (poz. 43); Szybki Kamerdyner Rodu Edgarów ×2 (poz. 43); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 43); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Zwinny Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Szybki Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 43) (wsparcie); Doświadczony Kamerdyner Rodu Edgarów (wariant 2) ×1 (poz. 43) (wsparcie)
 
-#### Zwinny Kamerdyner Rodu Edgarów
-
-*Wystąpienia: ×3 (poz. 43) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                              |
-| ----------------- | -------------------------------------------------------------------- |
-| Poziom            | 2                                                                    |
-| HP                | 62 (+2,14 za poziom)                                                 |
-| Szybkość          | 3–5                                                                  |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                               |
-| Progi przełamania | 60% / 30% / 0%                                                       |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                       |
-| Typ paniki        | Przymus Porządkowania                                                |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 5 SP po przegranym Starciu. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 2)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 3)
-
-##### Umiejętność: Technika Niszczenia Obrony (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Wyczuwanie Słabych Punktów (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Cięcie |          2 |         +4 |      2 |    1 |
-
-##### Umiejętność: Pęknięcie Pancerza
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Cięcie |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          4 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **Sprzątanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Szybki Kamerdyner Rodu Edgarów
-
-*Wystąpienia: ×3 (poz. 43) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                              |
-| ----------------- | -------------------------------------------------------------------- |
-| Poziom            | 2                                                                    |
-| HP                | 62 (+2,14 za poziom)                                                 |
-| Szybkość          | 3–5                                                                  |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                               |
-| Progi przełamania | 60% / 30% / 0%                                                       |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                       |
-| Typ paniki        | Przymus Porządkowania                                                |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 5 SP po przegranym Starciu. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 2)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 3)
-
-##### Umiejętność: Kontratak (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: Technika Neutralizacji (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Unieruchomienie
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Cięcie |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          4 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **Sprzątanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Przebiegły Kamerdyner Rodu Edgarów
-
-*Wystąpienia: ×4 (poz. 43) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                              |
-| ----------------- | -------------------------------------------------------------------- |
-| Poziom            | 2                                                                    |
-| HP                | 92 (+3,17 za poziom)                                                 |
-| Szybkość          | 4–5                                                                  |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                               |
-| Progi przełamania | 50% / 0%                                                             |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                       |
-| Typ paniki        | Przymus Porządkowania                                                |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 5 SP po przegranym Starciu. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 2)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 3)
-
-##### Umiejętność: Łapanie Szczurów (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Skręcanie (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Cięcie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Pogłębienie Rany
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +3 |      4 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Wprawny Kamerdyner Rodu Edgarów
-
-*Wystąpienia: ×4 (poz. 43) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                              |
-| ----------------- | -------------------------------------------------------------------- |
-| Poziom            | 2                                                                    |
-| HP                | 92 (+3,17 za poziom)                                                 |
-| Szybkość          | 4–5                                                                  |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                               |
-| Progi przełamania | 50% / 0%                                                             |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                       |
-| Typ paniki        | Przymus Porządkowania                                                |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 5 SP po przegranym Starciu. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 2)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 3)
-
-##### Umiejętność: Łapanie Szczurów (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Skręcanie (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Cięcie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Dziubanie Nerwu
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +3 |      4 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Doświadczony Kamerdyner Rodu Edgarów
-
-*Wystąpienia: ×2 (poz. 43) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                               |
-| ----------------- | --------------------------------------------------------------------- |
-| Poziom            | 2                                                                     |
-| HP                | 92 (+3,17 za poziom)                                                  |
-| Szybkość          | 3–5                                                                   |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                |
-| Progi przełamania | 60% / 30% / 0%                                                        |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki        | Przymus Porządkowania                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 5 SP po przegranym Starciu. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 2)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 3)
-
-##### Umiejętność: Parowanie (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +3 |      1 |    1 |
-
-##### Umiejętność: Tłumienie (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Cięcie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Technika Spętania
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Cięcie |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Porządek i Czystość
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          4 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **Sprzątanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
-- **Porządkowanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, zadaje +30% obrażeń
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Doświadczony Kamerdyner Rodu Edgarów
-
-*Wystąpienia: ×1 (poz. 43) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                               |
-| ----------------- | --------------------------------------------------------------------- |
-| Poziom            | 2                                                                     |
-| HP                | 138 (+4,76 za poziom)                                                 |
-| Szybkość          | 5–6                                                                   |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                |
-| Progi przełamania | 60% / -10%                                                            |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki        | Przymus Porządkowania                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 5 SP po przegranym Starciu. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 2)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 3)
-
-##### Umiejętność: Polowanie na Szczury (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          2 |         +4 |      2 |    1 |
-
-##### Umiejętność: Obława na Szczury (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          2 |         +5 |      2 |    1 |
-
-##### Umiejętność: Technika Usuwania Intruzów
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Cięcie |          5 |         +3 |      4 |    1 |
-
-##### Umiejętność: Wręczenie Skrzyni
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          5 |         +3 |      2 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          6 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
-- **Polowanie na Szczury** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1 i zadaje +20% obrażeń
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+*Opis przy wcześniejszym spotkaniu: Zwinny Kamerdyner Rodu Edgarów, Szybki Kamerdyner Rodu Edgarów, Przebiegły Kamerdyner Rodu Edgarów, Wprawny Kamerdyner Rodu Edgarów, Doświadczony Kamerdyner Rodu Edgarów, Doświadczony Kamerdyner Rodu Edgarów (wariant 2).*
 
 ## Część: Canto VI · część 2 (`a1c6p2`)
 
@@ -1541,7 +789,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatulum Przygnębienia
 
-*Wystąpienia: ×2 (poz. 39).*
+*Wystąpienia w tej części: ×6 w 2 spotkaniach (poz. 39) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1580,7 +828,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatulum Gniewu
 
-*Wystąpienia: ×2 (poz. 39) · też jako wsparcie.*
+*Wystąpienia w tej części: ×6 w 3 spotkaniach (poz. 39) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1619,7 +867,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatulum Żądzy
 
-*Wystąpienia: ×3 (poz. 39) · też jako wsparcie.*
+*Wystąpienia w tej części: ×7 w 2 spotkaniach (poz. 39) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1658,7 +906,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatula Przygnębienia?
 
-*Wystąpienia: ×1 (poz. 39) · też jako wsparcie.*
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 39, 40) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1711,9 +959,11 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Peccatulum Obżarstwa ×2 (poz. 39); Peccatulum Żądzy ×2 (poz. 39); Peccatulum Pychy ×1 (poz. 39); Peccatula Obżarstwa? ×1 (poz. 39) (wsparcie); Peccatulum Żądzy ×1 (poz. 39) (wsparcie); Peccatulum Gniewu ×1 (poz. 39) (wsparcie); Peccatulum Żądzy ×1 (poz. 39) (wsparcie); Peccatulum Gniewu ×1 (poz. 39) (wsparcie)
 
+*Opis przy wcześniejszym spotkaniu: Peccatulum Żądzy, Peccatulum Gniewu.*
+
 #### Peccatulum Obżarstwa
 
-*Wystąpienia: ×2 (poz. 39).*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 39).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1750,48 +1000,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +3 |      3 |    1 |
 
-#### Peccatulum Żądzy
-
-*Wystąpienia: ×4 (poz. 39) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 65 (+2,7 za poziom)   |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 48 (+1,28 za poziom)                                                                                                                               |
-| Szybkość          | 1–3                                                                                                                                                |
-| Progi przełamania | 50%                                                                                                                                                |
-| Odporności        | Cięcie ×2; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Ściągnięcie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Przebijające Pożądanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +4 |      2 |    1 |
-
 #### Peccatulum Pychy
 
-*Wystąpienia: ×1 (poz. 39).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 39).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1830,7 +1041,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatula Obżarstwa?
 
-*Wystąpienia: ×1 (poz. 39) · też jako wsparcie.*
+*Wystąpienia w tej części: ×14 w 6 spotkaniach (poz. 39, 40, 44, 45) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1877,52 +1088,15 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
 
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×2 (poz. 39) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 65 (+2,02 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 48 (+0,96 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |        +10 |      1 |    1 |
-
 ### Etap 6-24 · Szklane Kapsuły
 
 - **Fala 1:** Peccatula Gniewu? ×1 (poz. 39); Peccatulum Lenistwa ×2 (poz. 39); Peccatulum Przygnębienia ×3 (poz. 39); Peccatula Gniewu? ×1 (poz. 39) (wsparcie); Peccatula Lenistwa? ×1 (poz. 39) (wsparcie); Peccatulum Gniewu ×1 (poz. 39) (wsparcie); Peccatulum Gniewu ×1 (poz. 39) (wsparcie); Peccatulum Przygnębienia ×1 (poz. 39) (wsparcie)
 
+*Opis przy wcześniejszym spotkaniu: Peccatulum Przygnębienia, Peccatulum Gniewu.*
+
 #### Peccatula Gniewu?
 
-*Wystąpienia: ×2 (poz. 39) · też jako wsparcie.*
+*Wystąpienia w tej części: ×5 w 4 spotkaniach (poz. 39, 40, 44, 45) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -1973,7 +1147,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Peccatulum Lenistwa
 
-*Wystąpienia: ×2 (poz. 39).*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 39).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -2010,48 +1184,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
 
-#### Peccatulum Przygnębienia
-
-*Wystąpienia: ×4 (poz. 39) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 65 (+2,25 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                          |
-| HP                | 48 (+1,07 za poziom)                                                                                                                                       |
-| Szybkość          | 4–6                                                                                                                                                        |
-| Progi przełamania | 60%                                                                                                                                                        |
-| Odporności        | Kłucie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Strzelanie Serią
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Kłucie |          2 |         +4 |      2 |    1 |
-
-##### Umiejętność: Wybuchająca Przygnębienie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |         +6 |      1 |    1 |
-
 #### Peccatula Lenistwa?
 
-*Wystąpienia: ×1 (poz. 39) · też jako wsparcie.*
+*Wystąpienia w tej części: ×15 w 6 spotkaniach (poz. 39, 40, 44) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -2098,52 +1233,13 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
 
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×2 (poz. 39) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 65 (+2,02 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 48 (+0,96 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |        +10 |      1 |    1 |
-
 ### Etap 6-25 · Imitacje
 
 - **Fala 1:** Zauroczony Badacz Serdecznego Palca? ×3 (poz. 40); Szalony Badacz Serdecznego Palca? ×1 (poz. 40); Zauroczony Badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Szalony Badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Zauroczony Badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Szalony Badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie)
 
 #### Zauroczony Badacz Serdecznego Palca?
 
-*Wystąpienia: ×5 (poz. 40) · też jako wsparcie.*
+*Wystąpienia w tej części: ×15 w 3 spotkaniach (poz. 40, 42) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                               |
 | ----------------- | --------------------------------------------------------------------- |
@@ -2190,7 +1286,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Szalony Badacz Serdecznego Palca?
 
-*Wystąpienia: ×3 (poz. 40) · też jako wsparcie.*
+*Wystąpienia w tej części: ×13 w 3 spotkaniach (poz. 40, 42) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                               |
 | ----------------- | --------------------------------------------------------------------- |
@@ -2239,409 +1335,27 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Peccatula Lenistwa? ×1 (poz. 40); Peccatula Obżarstwa? ×1 (poz. 40); Peccatula Gniewu? ×1 (poz. 40); Peccatula Przygnębienia? ×1 (poz. 40)
 
-#### Peccatula Lenistwa?
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 83 (+2,86 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                         |
-| ----------------- | ----------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                               |
-| HP                | 83 (+2,86 za poziom)                                                                            |
-| Szybkość          | 1–2                                                                                             |
-| Progi przełamania | 30% / 0%                                                                                        |
-| Odporności        | Obuch ×1,75; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×1,75; Pycha ×0,5 (Nieskut.) |
-
-*Opis:* Część
-
-##### Umiejętność: Chwyt
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Układanie Kamieni
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Leniwy Zgniot
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
-
-#### Peccatula Obżarstwa?
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 52 (+1,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                             |
-| HP                | 52 (+1,79 za poziom)                                                                          |
-| Szybkość          | 1–4                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                      |
-| Odporności        | Cięcie ×1,75; Gniew ×1,75; Żądza ×1,75; Obżar. ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozszarpanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Czas Na Żarcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          2 |         +3 |      4 |    1 |
-
-##### Umiejętność: Zarłaczna Uczta
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          3 |         +3 |      4 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
-
-#### Peccatula Gniewu?
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 75 (+2,6 za poziom)                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                         |
-| Progi przełamania | 50% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wbicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bicz Ogonem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wdmuchnięcie Tchnienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
-
-#### Peccatula Przygnębienia?
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 69 (+2,36 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 69 (+2,36 za poziom)                                                                                                                          |
-| Szybkość          | 2–4                                                                                                                                           |
-| Progi przełamania | 50% / 0%                                                                                                                                      |
-| Odporności        | Kłucie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wpadnięcie
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          4 |         +2 |      2 |    1 |
-
-##### Umiejętność: Zgryzienie
-
-| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Wodna Bomba
-
-| Poz. | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | Obuch |          6 |        +10 |      1 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatula Lenistwa?, Peccatula Obżarstwa?, Peccatula Gniewu?, Peccatula Przygnębienia?.*
 
 ### Etap 6-27 · Imitacje 3
 
 - **Fala 1:** Zauroczony Badacz Serdecznego Palca? ×3 (poz. 40); Szalony Badacz Serdecznego Palca? ×2 (poz. 40); Zauroczony Badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Szalony Badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Zauroczony Badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Szalony Badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Szalony Badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie)
 
-#### Zauroczony Badacz Serdecznego Palca?
-
-*Wystąpienia: ×5 (poz. 40) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                               |
-| ----------------- | --------------------------------------------------------------------- |
-| Poziom            | 2                                                                     |
-| HP                | 60 (+2,07 za poziom)                                                  |
-| Szybkość          | 1–4                                                                   |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                |
-| Progi przełamania | 70% / 30% / 0%                                                        |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki        | Zniekształcony Obraz                                                  |
-| Odporności        | Cięcie ×1,8; Kłucie ×0,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Zyskaj 1 [Wzrost Mocy Ataku] oraz 1 [Wrażliwość]
-**Efekt Paniki:** Zyskaj 1 [Wzmocnienie Monet Plus] oraz 3 [Wrażliwość].
-
-##### Umiejętność: Szkic (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
-
-##### Umiejętność: Pociągnięcie Pędzla (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +2 |      3 |    1 |
-
-##### Umiejętność: Krwiste Kropki
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      3 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Naturalny Styl** — podczas Starcia, Moc Starcia +1
-- **Krwawy Puentylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
-
-#### Szalony Badacz Serdecznego Palca?
-
-*Wystąpienia: ×5 (poz. 40) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                               |
-| ----------------- | --------------------------------------------------------------------- |
-| Poziom            | 2                                                                     |
-| HP                | 60 (+2,07 za poziom)                                                  |
-| Szybkość          | 1–4                                                                   |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                |
-| Progi przełamania | 70% / 30% / 0%                                                        |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki        | Zniekształcony Obraz                                                  |
-| Odporności        | Cięcie ×1,8; Kłucie ×0,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Zyskaj 1 [Wzrost Mocy Ataku] oraz 1 [Wrażliwość]
-**Efekt Paniki:** Zyskaj 1 [Wzmocnienie Monet Plus] oraz 3 [Wrażliwość].
-
-##### Umiejętność: Kreska (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
-
-##### Umiejętność: Kreska (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Podpalenie Krwią
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      3 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Naturalny Styl** — podczas Starcia, Moc Starcia +1
-- **Krwawy Puentylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+*Opis przy wcześniejszym spotkaniu: Zauroczony Badacz Serdecznego Palca?, Szalony Badacz Serdecznego Palca?.*
 
 ### Etap 6-28 · Stęskniona Twarz
 
 - **Fala 1:** Zauroczony Badacz Serdecznego Palca? ×3 (poz. 42); Szalony Badacz Serdecznego Palca? ×2 (poz. 42); Zauroczony Badacz Serdecznego Palca? ×1 (poz. 42) (wsparcie); Szalony Badacz Serdecznego Palca? ×1 (poz. 42) (wsparcie); Zauroczony Badacz Serdecznego Palca? ×1 (poz. 42) (wsparcie); Szalony Badacz Serdecznego Palca? ×1 (poz. 42) (wsparcie); Szalony Badacz Serdecznego Palca? ×1 (poz. 42) (wsparcie)
 
-#### Zauroczony Badacz Serdecznego Palca?
-
-*Wystąpienia: ×5 (poz. 42) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                               |
-| ----------------- | --------------------------------------------------------------------- |
-| Poziom            | 2                                                                     |
-| HP                | 60 (+2,07 za poziom)                                                  |
-| Szybkość          | 1–4                                                                   |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                |
-| Progi przełamania | 70% / 30% / 0%                                                        |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki        | Zniekształcony Obraz                                                  |
-| Odporności        | Cięcie ×1,8; Kłucie ×0,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Zyskaj 1 [Wzrost Mocy Ataku] oraz 1 [Wrażliwość]
-**Efekt Paniki:** Zyskaj 1 [Wzmocnienie Monet Plus] oraz 3 [Wrażliwość].
-
-##### Umiejętność: Szkic (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
-
-##### Umiejętność: Pociągnięcie Pędzla (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +2 |      3 |    1 |
-
-##### Umiejętność: Krwiste Kropki
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      3 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Naturalny Styl** — podczas Starcia, Moc Starcia +1
-- **Krwawy Puentylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
-
-#### Szalony Badacz Serdecznego Palca?
-
-*Wystąpienia: ×5 (poz. 42) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                               |
-| ----------------- | --------------------------------------------------------------------- |
-| Poziom            | 2                                                                     |
-| HP                | 60 (+2,07 za poziom)                                                  |
-| Szybkość          | 1–4                                                                   |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                |
-| Progi przełamania | 70% / 30% / 0%                                                        |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki        | Zniekształcony Obraz                                                  |
-| Odporności        | Cięcie ×1,8; Kłucie ×0,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Zyskaj 1 [Wzrost Mocy Ataku] oraz 1 [Wrażliwość]
-**Efekt Paniki:** Zyskaj 1 [Wzmocnienie Monet Plus] oraz 3 [Wrażliwość].
-
-##### Umiejętność: Kreska (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
-
-##### Umiejętność: Kreska (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Podpalenie Krwią
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      3 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |         +5 |      1 |    1 |
-
-**Pasywki:**
-
-- **Naturalny Styl** — podczas Starcia, Moc Starcia +1
-- **Krwawy Puentylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+*Opis przy wcześniejszym spotkaniu: Zauroczony Badacz Serdecznego Palca?, Szalony Badacz Serdecznego Palca?.*
 
 ### Etap 6-29 · Imitacje 4
 
-- **Fala 1:** Puentylistyczny Badacz Serdecznego Palca? ×1 (poz. 43); Zauroczony Badacz Serdecznego Palca? ×1 (poz. 43); Szalony Badacz Serdecznego Palca? ×1 (poz. 43)
+- **Fala 1:** Puentylistyczny Badacz Serdecznego Palca? ×1 (poz. 43); Zauroczony Badacz Serdecznego Palca? (wariant 2) ×1 (poz. 43); Szalony Badacz Serdecznego Palca? (wariant 2) ×1 (poz. 43)
 
 #### Puentylistyczny Badacz Serdecznego Palca?
 
-*Wystąpienia: ×1 (poz. 43).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 43).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -2706,9 +1420,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Posiłki** — gdy sojusznik zostaje pokonany, zyskuje 1 Slot w następnej turze (maks. 2)
 - **Jeden Punkt Sztuki** — wygrana w Starciu: wszyscy sojusznicy (łącznie z tą jednostką) przywracają po 3 SP
 
-#### Zauroczony Badacz Serdecznego Palca?
+#### Zauroczony Badacz Serdecznego Palca? (wariant 2)
 
-*Wystąpienia: ×1 (poz. 43).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 43).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -2765,9 +1479,9 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 - **Naturalny Styl** — podczas Starcia, Moc Starcia +1
 - **Krwawy Puentylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
 
-#### Szalony Badacz Serdecznego Palca?
+#### Szalony Badacz Serdecznego Palca? (wariant 2)
 
-*Wystąpienia: ×1 (poz. 43).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 43).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -2828,205 +1542,17 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Zaciekły Zbir Dead Rabbits ×3 (poz. 40); Bystry Zbir Dead Rabbits ×1 (poz. 40); Zaciekły Zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 40) (wsparcie)
 
-#### Zaciekły Zbir Dead Rabbits
-
-*Wystąpienia: ×6 (poz. 40) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                  |
-| HP                | 74 (+2,55 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                             |
-| Progi przełamania | 65% / 30% / 0%                                                                                                                                     |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                     |
-| Typ paniki        | Rozszczepienie                                                                                                                                     |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
-
-##### Umiejętność: Rozpa...trywanie (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: U...suń... (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zatrzy...mać...
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Kon...
-
-| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: kontra |          4 |         +3 |      1 |    1 |
-
-**Pasywki:**
-
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Bystry Zbir Dead Rabbits
-
-*Wystąpienia: ×2 (poz. 40) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                  |
-| HP                | 74 (+2,55 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                             |
-| Progi przełamania | 65% / 30% / 0%                                                                                                                                     |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                     |
-| Typ paniki        | Rozszczepienie                                                                                                                                     |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
-
-##### Umiejętność: Us...tąp (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wyp...rowadź... (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Prze...bij
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: ...atak...
-
-| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: kontra |          3 |         +4 |      1 |    1 |
-
-**Pasywki:**
-
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+*Opis przy wcześniejszym spotkaniu: Zaciekły Zbir Dead Rabbits, Bystry Zbir Dead Rabbits.*
 
 ### Etap 6-31 · Czarna Trawa
 
 - **Fala 1:** Zaciekły Zbir Dead Rabbits ×2 (poz. 42); Bystry Zbir Dead Rabbits ×3 (poz. 42); Zaciekły Zbir Dead Rabbits ×1 (poz. 42) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 42) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 42) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 42) (wsparcie); Hindley ×1 (poz. 42) (wsparcie)
 
-#### Zaciekły Zbir Dead Rabbits
-
-*Wystąpienia: ×4 (poz. 42) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                  |
-| HP                | 74 (+2,55 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                             |
-| Progi przełamania | 65% / 30% / 0%                                                                                                                                     |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                     |
-| Typ paniki        | Rozszczepienie                                                                                                                                     |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
-
-##### Umiejętność: Rozpa...trywanie (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: U...suń... (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zatrzy...mać...
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Kon...
-
-| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: kontra |          4 |         +3 |      1 |    1 |
-
-**Pasywki:**
-
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Bystry Zbir Dead Rabbits
-
-*Wystąpienia: ×5 (poz. 42) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                  |
-| HP                | 74 (+2,55 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                             |
-| Progi przełamania | 65% / 30% / 0%                                                                                                                                     |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                     |
-| Typ paniki        | Rozszczepienie                                                                                                                                     |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
-
-##### Umiejętność: Us...tąp (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wyp...rowadź... (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Prze...bij
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: ...atak...
-
-| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: kontra |          3 |         +4 |      1 |    1 |
-
-**Pasywki:**
-
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+*Opis przy wcześniejszym spotkaniu: Zaciekły Zbir Dead Rabbits, Bystry Zbir Dead Rabbits.*
 
 #### Hindley
 
-*Wystąpienia: ×1 (poz. 42) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 42) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
@@ -3086,7 +1612,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Hindley, Ograbiony Lamentujący
 
-*Wystąpienia: ×1 (poz. 43).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 43).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -3184,7 +1710,7 @@ przybiera nowy wzorzec
 
 #### Szef Dead Rabbits
 
-*Wystąpienia: ×1 (poz. 44).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 44).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -3261,7 +1787,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 #### Dziwaczny Zbir Dead Rabbits
 
-*Wystąpienia: ×2 (poz. 44).*
+*Wystąpienia w tej części: ×8 w 3 spotkaniach (poz. 44).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -3321,7 +1847,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 #### Zasłonięty Zbir Dead Rabbits
 
-*Wystąpienia: ×1 (poz. 44).*
+*Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 44).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -3385,7 +1911,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 #### Heathcliff?
 
-*Wystąpienia: ×1 (poz. 45).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -3844,7 +2370,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 #### Heathcliff o Złamanym Sercu
 
-*Wystąpienia: ×1 (poz. 45).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
@@ -4033,360 +2559,19 @@ od następnej tury priorytet: Identyfikacje z [Cel Gniewu].
 
 ### Etap 6-37 · Piorunochron
 
-- **Fala 1:** Przebiegły Kamerdyner Rodu Edgarów ×2 (poz. 44); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 44); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 44); Szybki Kamerdyner Rodu Edgarów ×1 (poz. 44) (wsparcie); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 44) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 44) (wsparcie); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 44) (wsparcie); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 44) (wsparcie)
+- **Fala 1:** Przebiegły Kamerdyner Rodu Edgarów ×2 (poz. 44); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 44); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 44); Szybki Kamerdyner Rodu Edgarów ×1 (poz. 44) (wsparcie); Przebiegły Kamerdyner Rodu Edgarów ×1 (poz. 44) (wsparcie); Wprawny Kamerdyner Rodu Edgarów ×1 (poz. 44) (wsparcie); Doświadczony Kamerdyner Rodu Edgarów ×1 (poz. 44) (wsparcie); Doświadczony Kamerdyner Rodu Edgarów (wariant 2) ×1 (poz. 44) (wsparcie)
 
-#### Przebiegły Kamerdyner Rodu Edgarów
-
-*Wystąpienia: ×3 (poz. 44) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                              |
-| ----------------- | -------------------------------------------------------------------- |
-| Poziom            | 2                                                                    |
-| HP                | 92 (+3,17 za poziom)                                                 |
-| Szybkość          | 4–5                                                                  |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                               |
-| Progi przełamania | 50% / 0%                                                             |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                       |
-| Typ paniki        | Przymus Porządkowania                                                |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 5 SP po przegranym Starciu. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 2)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 3)
-
-##### Umiejętność: Łapanie Szczurów (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Skręcanie (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Cięcie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Pogłębienie Rany
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +3 |      4 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Wprawny Kamerdyner Rodu Edgarów
-
-*Wystąpienia: ×2 (poz. 44) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                              |
-| ----------------- | -------------------------------------------------------------------- |
-| Poziom            | 2                                                                    |
-| HP                | 92 (+3,17 za poziom)                                                 |
-| Szybkość          | 4–5                                                                  |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                               |
-| Progi przełamania | 50% / 0%                                                             |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                       |
-| Typ paniki        | Przymus Porządkowania                                                |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 5 SP po przegranym Starciu. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 2)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 3)
-
-##### Umiejętność: Łapanie Szczurów (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Skręcanie (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Cięcie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Dziubanie Nerwu
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +3 |      4 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Doświadczony Kamerdyner Rodu Edgarów
-
-*Wystąpienia: ×2 (poz. 44) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                               |
-| ----------------- | --------------------------------------------------------------------- |
-| Poziom            | 2                                                                     |
-| HP                | 92 (+3,17 za poziom)                                                  |
-| Szybkość          | 3–5                                                                   |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                |
-| Progi przełamania | 60% / 30% / 0%                                                        |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki        | Przymus Porządkowania                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 5 SP po przegranym Starciu. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 2)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 3)
-
-##### Umiejętność: Parowanie (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +3 |      1 |    1 |
-
-##### Umiejętność: Tłumienie (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Cięcie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Technika Spętania
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Cięcie |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Porządek i Czystość
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          4 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **Sprzątanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
-- **Porządkowanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, zadaje +30% obrażeń
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Szybki Kamerdyner Rodu Edgarów
-
-*Wystąpienia: ×1 (poz. 44) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                              |
-| ----------------- | -------------------------------------------------------------------- |
-| Poziom            | 2                                                                    |
-| HP                | 62 (+2,14 za poziom)                                                 |
-| Szybkość          | 3–5                                                                  |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                               |
-| Progi przełamania | 60% / 30% / 0%                                                       |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                       |
-| Typ paniki        | Przymus Porządkowania                                                |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 5 SP po przegranym Starciu. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 2)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 3)
-
-##### Umiejętność: Kontratak (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: Technika Neutralizacji (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Unieruchomienie
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Cięcie |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          4 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **Sprzątanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Doświadczony Kamerdyner Rodu Edgarów
-
-*Wystąpienia: ×1 (poz. 44) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                               |
-| ----------------- | --------------------------------------------------------------------- |
-| Poziom            | 2                                                                     |
-| HP                | 138 (+4,76 za poziom)                                                 |
-| Szybkość          | 5–6                                                                   |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                |
-| Progi przełamania | 60% / -10%                                                            |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki        | Przymus Porządkowania                                                 |
-| Odporności        | Cięcie ×1,5; Kłucie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 5 SP po przegranym Starciu. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 2)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 3)
-
-##### Umiejętność: Polowanie na Szczury (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          2 |         +4 |      2 |    1 |
-
-##### Umiejętność: Obława na Szczury (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          2 |         +5 |      2 |    1 |
-
-##### Umiejętność: Technika Usuwania Intruzów
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Cięcie |          5 |         +3 |      4 |    1 |
-
-##### Umiejętność: Wręczenie Skrzyni
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          5 |         +3 |      2 |    1 |
-
-##### Umiejętność: Unik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          6 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Ślepy Zaułek** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
-- **Polowanie na Szczury** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1 i zadaje +20% obrażeń
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+*Opis przy wcześniejszym spotkaniu: Przebiegły Kamerdyner Rodu Edgarów, Wprawny Kamerdyner Rodu Edgarów, Doświadczony Kamerdyner Rodu Edgarów, Szybki Kamerdyner Rodu Edgarów, Doświadczony Kamerdyner Rodu Edgarów (wariant 2).*
 
 ### Etap 6-38 · Dziki Gon
 
 - **Fala 1:** Zaciekły Zbir Dead Rabbits ×2 (poz. 44); Bystry Zbir Dead Rabbits ×1 (poz. 44); Hindley z Dzikiego Gonu ×1 (poz. 44); Zaciekły Zbir Dead Rabbits ×1 (poz. 44) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 44) (wsparcie); Zaciekły Zbir Dead Rabbits ×1 (poz. 44) (wsparcie); Bystry Zbir Dead Rabbits ×1 (poz. 44) (wsparcie); Josephine z Dzikiego Gonu ×1 (poz. 44) (wsparcie)
 
-#### Zaciekły Zbir Dead Rabbits
-
-*Wystąpienia: ×4 (poz. 44) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                  |
-| HP                | 74 (+2,55 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                             |
-| Progi przełamania | 65% / 30% / 0%                                                                                                                                     |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                     |
-| Typ paniki        | Rozszczepienie                                                                                                                                     |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
-
-##### Umiejętność: Rozpa...trywanie (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: U...suń... (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zatrzy...mać...
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Kon...
-
-| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: kontra |          4 |         +3 |      1 |    1 |
-
-**Pasywki:**
-
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Bystry Zbir Dead Rabbits
-
-*Wystąpienia: ×3 (poz. 44) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                  |
-| HP                | 74 (+2,55 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                             |
-| Progi przełamania | 65% / 30% / 0%                                                                                                                                     |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                     |
-| Typ paniki        | Rozszczepienie                                                                                                                                     |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
-
-##### Umiejętność: Us...tąp (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Wyp...rowadź... (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Prze...bij
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: ...atak...
-
-| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: kontra |          3 |         +4 |      1 |    1 |
-
-**Pasywki:**
-
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+*Opis przy wcześniejszym spotkaniu: Zaciekły Zbir Dead Rabbits, Bystry Zbir Dead Rabbits.*
 
 #### Hindley z Dzikiego Gonu
 
-*Wystąpienia: ×1 (poz. 44).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 44).*
 
 | Parametr          | Wartość                                                                                                                                                                                |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -4444,7 +2629,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 #### Josephine z Dzikiego Gonu
 
-*Wystąpienia: ×1 (poz. 44) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 44) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                                                                                                                      |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -4508,434 +2693,26 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 - **Fala 1:** Peccatula Lenistwa? ×2 (poz. 44); Peccatula Obżarstwa? ×2 (poz. 44); Zasłonięty Zbir Dead Rabbits ×1 (poz. 44)
 - **Fala 2:** Peccatula Lenistwa? ×2 (poz. 44); Dziwaczny Zbir Dead Rabbits ×2 (poz. 44); Zasłonięty Zbir Dead Rabbits ×2 (poz. 44)
 
-#### Peccatula Lenistwa?
-
-*Wystąpienia: ×4 (poz. 44).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 83 (+2,86 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                         |
-| ----------------- | ----------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                               |
-| HP                | 83 (+2,86 za poziom)                                                                            |
-| Szybkość          | 1–2                                                                                             |
-| Progi przełamania | 30% / 0%                                                                                        |
-| Odporności        | Obuch ×1,75; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×1,75; Pycha ×0,5 (Nieskut.) |
-
-*Opis:* Część
-
-##### Umiejętność: Chwyt
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Układanie Kamieni
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Leniwy Zgniot
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
-
-#### Peccatula Obżarstwa?
-
-*Wystąpienia: ×2 (poz. 44).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 52 (+1,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                             |
-| HP                | 52 (+1,79 za poziom)                                                                          |
-| Szybkość          | 1–4                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                      |
-| Odporności        | Cięcie ×1,75; Gniew ×1,75; Żądza ×1,75; Obżar. ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozszarpanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Czas Na Żarcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          2 |         +3 |      4 |    1 |
-
-##### Umiejętność: Zarłaczna Uczta
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          3 |         +3 |      4 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
-
-#### Zasłonięty Zbir Dead Rabbits
-
-*Wystąpienia: ×3 (poz. 44).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 2                                              |
-| HP           | 74 (+2,55 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Rozszczepienie                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 74 (+2,55 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                |
-| Progi przełamania | 65% / 30% / 0%                                                                                                                                     |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: (bez nazwy) (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: (bez nazwy) (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: (bez nazwy)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: (bez nazwy)
-
-| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: kontra |          3 |         +4 |      1 |    1 |
-
-**Pasywki:**
-
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Dziwaczny Zbir Dead Rabbits
-
-*Wystąpienia: ×2 (poz. 44).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 2                                              |
-| HP           | 74 (+2,55 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Rozszczepienie                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 74 (+2,55 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                |
-| Progi przełamania | 65% / 30% / 0%                                                                                                                                     |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: (bez nazwy) (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: (bez nazwy) (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: (bez nazwy)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: (bez nazwy)
-
-| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: kontra |          4 |         +3 |      1 |    1 |
-
-**Pasywki:**
-
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+*Opis przy wcześniejszym spotkaniu: Peccatula Lenistwa?, Peccatula Obżarstwa?, Zasłonięty Zbir Dead Rabbits, Dziwaczny Zbir Dead Rabbits.*
 
 ### Etap 6-40 · Dziki Gon 3
 
 - **Fala 1:** Peccatula Lenistwa? ×2 (poz. 44); Peccatula Obżarstwa? ×3 (poz. 44)
 - **Fala 2:** Peccatula Lenistwa? ×3 (poz. 44); Peccatula Obżarstwa? ×3 (poz. 44)
 
-#### Peccatula Lenistwa?
-
-*Wystąpienia: ×5 (poz. 44).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 83 (+2,86 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                         |
-| ----------------- | ----------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                               |
-| HP                | 83 (+2,86 za poziom)                                                                            |
-| Szybkość          | 1–2                                                                                             |
-| Progi przełamania | 30% / 0%                                                                                        |
-| Odporności        | Obuch ×1,75; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×1,75; Pycha ×0,5 (Nieskut.) |
-
-*Opis:* Część
-
-##### Umiejętność: Chwyt
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Układanie Kamieni
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Leniwy Zgniot
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
-
-#### Peccatula Obżarstwa?
-
-*Wystąpienia: ×6 (poz. 44).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 52 (+1,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                             |
-| HP                | 52 (+1,79 za poziom)                                                                          |
-| Szybkość          | 1–4                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                      |
-| Odporności        | Cięcie ×1,75; Gniew ×1,75; Żądza ×1,75; Obżar. ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozszarpanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Czas Na Żarcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          2 |         +3 |      4 |    1 |
-
-##### Umiejętność: Zarłaczna Uczta
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          3 |         +3 |      4 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatula Lenistwa?, Peccatula Obżarstwa?.*
 
 ### Etap 6-41 · Droga bez Przejścia
 
 - **Fala 1:** Peccatula Lenistwa? ×2 (poz. 44); Peccatula Obżarstwa? ×1 (poz. 44); Linton z Dzikiego Gonu ×1 (poz. 44)
 - **Fala 2:** Peccatula Gniewu?? ×1 (poz. 44)
-- **Fala 3:** Josephine z Dzikiego Gonu ×1 (poz. 48); Hindley z Dzikiego Gonu ×1 (poz. 48); Linton z Dzikiego Gonu ×1 (poz. 48); Ograbiony Lamentujący z Dzikiego Gonu ×1 (poz. 48); Peccatula Gniewu?? ×1 (poz. 50) (wsparcie); Peccatula Obżarstwa? ×1 (poz. 45) (wsparcie); Peccatula Gniewu? ×1 (poz. 45) (wsparcie); Ograbiony Lamentujący z Dzikiego Gonu ×1 (poz. 48) (wsparcie); Josephine z Dzikiego Gonu ×1 (poz. 48) (wsparcie); Hindley z Dzikiego Gonu ×1 (poz. 48) (wsparcie); Linton z Dzikiego Gonu ×1 (poz. 48) (wsparcie)
+- **Fala 3:** Josephine z Dzikiego Gonu (wariant 2) ×1 (poz. 48); Hindley z Dzikiego Gonu (wariant 2) ×1 (poz. 48); Linton z Dzikiego Gonu ×1 (poz. 48); Ograbiony Lamentujący z Dzikiego Gonu ×1 (poz. 48); Peccatula Gniewu?? (wariant 2) ×1 (poz. 50) (wsparcie); Peccatula Obżarstwa? ×1 (poz. 45) (wsparcie); Peccatula Gniewu? ×1 (poz. 45) (wsparcie); Ograbiony Lamentujący z Dzikiego Gonu ×1 (poz. 48) (wsparcie); Josephine z Dzikiego Gonu (wariant 2) ×1 (poz. 48) (wsparcie); Hindley z Dzikiego Gonu (wariant 2) ×1 (poz. 48) (wsparcie); Linton z Dzikiego Gonu ×1 (poz. 48) (wsparcie)
 
-#### Peccatula Lenistwa?
-
-*Wystąpienia: ×2 (poz. 44).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 83 (+2,86 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                         |
-| ----------------- | ----------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                               |
-| HP                | 83 (+2,86 za poziom)                                                                            |
-| Szybkość          | 1–2                                                                                             |
-| Progi przełamania | 30% / 0%                                                                                        |
-| Odporności        | Obuch ×1,75; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×1,75; Pycha ×0,5 (Nieskut.) |
-
-*Opis:* Część
-
-##### Umiejętność: Chwyt
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Układanie Kamieni
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Leniwy Zgniot
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
-
-#### Peccatula Obżarstwa?
-
-*Wystąpienia: ×2 (poz. 44, 45) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 52 (+1,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                             |
-| HP                | 52 (+1,79 za poziom)                                                                          |
-| Szybkość          | 1–4                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                      |
-| Odporności        | Cięcie ×1,75; Gniew ×1,75; Żądza ×1,75; Obżar. ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozszarpanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Czas Na Żarcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          2 |         +3 |      4 |    1 |
-
-##### Umiejętność: Zarłaczna Uczta
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          3 |         +3 |      4 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatula Lenistwa?, Peccatula Obżarstwa?, Peccatula Gniewu?.*
 
 #### Linton z Dzikiego Gonu
 
-*Wystąpienia: ×3 (poz. 44, 48) · też jako wsparcie.*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 44, 48) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5004,7 +2781,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 #### Peccatula Gniewu??
 
-*Wystąpienia: ×1 (poz. 44).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 44).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -5051,9 +2828,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          6 |         +4 |      1 |    1 |
 
-#### Josephine z Dzikiego Gonu
+#### Josephine z Dzikiego Gonu (wariant 2)
 
-*Wystąpienia: ×2 (poz. 48) · też jako wsparcie.*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 48) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5121,9 +2898,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 - **Yo...** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
 - **Koszmar** — w tej turze, jeżeli sojusznik (łącznie z tą jednostką) przegrywa Starcie lub otrzymuje obrażenia od ataku wroga, zyskuje 1 [Wzrost Poziomu Ataku] i przywraca 1 SP (do 12 razy)
 
-#### Hindley z Dzikiego Gonu
+#### Hindley z Dzikiego Gonu (wariant 2)
 
-*Wystąpienia: ×2 (poz. 48) · też jako wsparcie.*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 48) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5192,7 +2969,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 #### Ograbiony Lamentujący z Dzikiego Gonu
 
-*Wystąpienia: ×2 (poz. 48) · też jako wsparcie.*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 48) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5277,9 +3054,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Koszmar** — w tej turze, jeżeli sojusznik (łącznie z tą jednostką) przegrywa Starcie lub otrzymuje obrażenia od ataku wroga, zyskuje 1 [Wzrost Poziomu Ataku] i przywraca 1 SP (do 12 razy)
 
-#### Peccatula Gniewu??
+#### Peccatula Gniewu?? (wariant 2)
 
-*Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
@@ -5326,278 +3103,20 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          8 |         +4 |      1 |    1 |
 
-#### Peccatula Gniewu?
-
-*Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 75 (+2,6 za poziom)                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                         |
-| Progi przełamania | 50% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wbicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bicz Ogonem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wdmuchnięcie Tchnienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
-
 ### Etap 6-42 · Na Dach
 
 - **Fala 1:** Peccatula Lenistwa? ×1 (poz. 44); Peccatula Obżarstwa? ×1 (poz. 44); Dziwaczny Zbir Dead Rabbits ×2 (poz. 44)
 - **Fala 2:** Peccatula Lenistwa? ×1 (poz. 44); Peccatula Obżarstwa? ×1 (poz. 44); Peccatula Gniewu? ×1 (poz. 44); Dziwaczny Zbir Dead Rabbits ×2 (poz. 44)
 
-#### Peccatula Lenistwa?
-
-*Wystąpienia: ×2 (poz. 44).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 83 (+2,86 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                         |
-| ----------------- | ----------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                               |
-| HP                | 83 (+2,86 za poziom)                                                                            |
-| Szybkość          | 1–2                                                                                             |
-| Progi przełamania | 30% / 0%                                                                                        |
-| Odporności        | Obuch ×1,75; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×1,75; Pycha ×0,5 (Nieskut.) |
-
-*Opis:* Część
-
-##### Umiejętność: Chwyt
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Układanie Kamieni
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Leniwy Zgniot
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Garda
-
-| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
-
-#### Peccatula Obżarstwa?
-
-*Wystąpienia: ×2 (poz. 44).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 52 (+1,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                             |
-| HP                | 52 (+1,79 za poziom)                                                                          |
-| Szybkość          | 1–4                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                      |
-| Odporności        | Cięcie ×1,75; Gniew ×1,75; Żądza ×1,75; Obżar. ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.) |
-
-*Opis:* Część
-
-##### Umiejętność: Rozszarpanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Czas Na Żarcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          2 |         +3 |      4 |    1 |
-
-##### Umiejętność: Zarłaczna Uczta
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          3 |         +3 |      4 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
-
-#### Dziwaczny Zbir Dead Rabbits
-
-*Wystąpienia: ×4 (poz. 44).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 2                                              |
-| HP           | 74 (+2,55 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Rozszczepienie                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 74 (+2,55 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                |
-| Progi przełamania | 65% / 30% / 0%                                                                                                                                     |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: (bez nazwy) (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: (bez nazwy) (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: (bez nazwy)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: (bez nazwy)
-
-| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Przygnębienie | obrona: kontra |          4 |         +3 |      1 |    1 |
-
-**Pasywki:**
-
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Peccatula Gniewu?
-
-*Wystąpienia: ×1 (poz. 44).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                           |
-| HP                | 75 (+2,6 za poziom)                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                         |
-| Progi przełamania | 50% / 0%                                                                                                                                    |
-| Odporności        | Obuch ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wbicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bicz Ogonem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Wdmuchnięcie Tchnienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatula Lenistwa?, Peccatula Obżarstwa?, Dziwaczny Zbir Dead Rabbits, Peccatula Gniewu?.*
 
 ### Etap 6-44 · Król Olch
 
-- **Fala 1:** Król Olch Heathcliff ×1 (poz. 45); Bystry Zbir Dead Rabbits ×3 (poz. 45); Josephine z Dzikiego Gonu ×1 (poz. 45) (wsparcie); Bystry Zbir Dead Rabbits ×2 (poz. 45) (wsparcie); Linton z Dzikiego Gonu ×1 (poz. 45) (wsparcie); Josephine z Dzikiego Gonu ×1 (poz. 45) (wsparcie); Hindley z Dzikiego Gonu ×1 (poz. 45) (wsparcie); Hindley z Dzikiego Gonu ×2 (poz. 45) (wsparcie); Ograbiony Lamentujący z Dzikiego Gonu ×1 (poz. 45) (wsparcie); Bystry Zbir Dead Rabbits ×4 (poz. 45) (wsparcie)
+- **Fala 1:** Król Olch Heathcliff ×1 (poz. 45); Bystry Zbir Dead Rabbits (wariant 2) ×3 (poz. 45); Josephine z Dzikiego Gonu (wariant 3) ×1 (poz. 45) (wsparcie); Bystry Zbir Dead Rabbits (wariant 2) ×2 (poz. 45) (wsparcie); Linton z Dzikiego Gonu (wariant 2) ×1 (poz. 45) (wsparcie); Josephine z Dzikiego Gonu (wariant 4) ×1 (poz. 45) (wsparcie); Hindley z Dzikiego Gonu (wariant 3) ×1 (poz. 45) (wsparcie); Hindley z Dzikiego Gonu (wariant 3) ×2 (poz. 45) (wsparcie); Ograbiony Lamentujący z Dzikiego Gonu (wariant 2) ×1 (poz. 45) (wsparcie); Bystry Zbir Dead Rabbits (wariant 2) ×4 (poz. 45) (wsparcie)
 
 #### Król Olch Heathcliff
 
-*Wystąpienia: ×1 (poz. 45).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5695,9 +3214,9 @@ Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do sie
 Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury zyskuje 2 [Wzrost Mocy Ataku]
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Bystry Zbir Dead Rabbits
+#### Bystry Zbir Dead Rabbits (wariant 2)
 
-*Wystąpienia: ×9 (poz. 45) · też jako wsparcie.*
+*Wystąpienia w tej części: ×9 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5743,9 +3262,9 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 - **...** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Josephine z Dzikiego Gonu
+#### Josephine z Dzikiego Gonu (wariant 3)
 
-*Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5799,9 +3318,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Yo...** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
 
-#### Linton z Dzikiego Gonu
+#### Linton z Dzikiego Gonu (wariant 2)
 
-*Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5848,9 +3367,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Josephine z Dzikiego Gonu
+#### Josephine z Dzikiego Gonu (wariant 4)
 
-*Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -5898,64 +3417,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Yo...** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
 
-#### Hindley z Dzikiego Gonu
+#### Hindley z Dzikiego Gonu (wariant 3)
 
-*Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 2                                              |
-| HP           | 85 (+3,1 za poziom)                            |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-**Efekt Paniki:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w tej i następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                |
-| HP                | 85 (+3,1 za poziom)                                                                                                                              |
-| Szybkość          | 2–5                                                                                                                                              |
-| Progi przełamania | 70% / 30% / 0%                                                                                                                                   |
-| Odporności        | Gniew ×1,2; Lenistwo ×0,8; Przygnębienie ×1,5 (Słaba); Pycha ×0,5 (Nieskut.); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Zwy...ndy...
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Usun...ię...
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: ...ię...
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          5 |         +5 |      2 |    1 |
-
-**Pasywki:**
-
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Hindley z Dzikiego Gonu
-
-*Wystąpienia: ×2 (poz. 45) · też jako wsparcie.*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -6008,9 +3472,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Ograbiony Lamentujący z Dzikiego Gonu
+#### Ograbiony Lamentujący z Dzikiego Gonu (wariant 2)
 
-*Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -6070,7 +3534,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 #### Nelly
 
-*Wystąpienia: ×1 (poz. 45).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -6270,11 +3734,11 @@ przy trafieniu w wroga w Przełamaniu zadaje +20% obrażeń
 
 ### Etap 6-48 · Każdy ze Światów
 
-- **Fala 1:** Król Olch Heathcliff ×1 (poz. 45); Król Olch Heathcliff ×1 (poz. 45) (wsparcie); Wszystkie Catherine ×1 (poz. 45) (wsparcie); Lewa Ręka Wszystkich Catherine ×1 (poz. 45) (wsparcie); Prawa Ręka Wszystkich Catherine ×1 (poz. 45) (wsparcie); Lewa Ręka Wszystkich Catherine ×1 (poz. 45) (wsparcie); Prawa Ręka Wszystkich Catherine ×1 (poz. 45) (wsparcie); Linton z Dzikiego Gonu ×1 (poz. 45) (wsparcie); Josephine z Dzikiego Gonu ×1 (poz. 45) (wsparcie); Hindley z Dzikiego Gonu ×1 (poz. 45) (wsparcie); Ograbiony Lamentujący z Dzikiego Gonu ×1 (poz. 45) (wsparcie)
+- **Fala 1:** Król Olch Heathcliff (wariant 2) ×1 (poz. 45); Król Olch Heathcliff (wariant 2) ×1 (poz. 45) (wsparcie); Wszystkie Catherine ×1 (poz. 45) (wsparcie); Lewa Ręka Wszystkich Catherine ×1 (poz. 45) (wsparcie); Prawa Ręka Wszystkich Catherine ×1 (poz. 45) (wsparcie); Lewa Ręka Wszystkich Catherine (wariant 2) ×1 (poz. 45) (wsparcie); Prawa Ręka Wszystkich Catherine (wariant 2) ×1 (poz. 45) (wsparcie); Linton z Dzikiego Gonu (wariant 3) ×1 (poz. 45) (wsparcie); Josephine z Dzikiego Gonu (wariant 5) ×1 (poz. 45) (wsparcie); Hindley z Dzikiego Gonu (wariant 4) ×1 (poz. 45) (wsparcie); Ograbiony Lamentujący z Dzikiego Gonu (wariant 3) ×1 (poz. 45) (wsparcie)
 
-#### Król Olch Heathcliff
+#### Król Olch Heathcliff (wariant 2)
 
-*Wystąpienia: ×2 (poz. 45) · też jako wsparcie.*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -6593,7 +4057,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 #### Wszystkie Catherine
 
-*Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -6650,7 +4114,7 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 #### Lewa Ręka Wszystkich Catherine
 
-*Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -6710,7 +4174,7 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 #### Prawa Ręka Wszystkich Catherine
 
-*Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -6768,9 +4232,9 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 - **Głęboka Żałoba** — podczas gdy HP wynosi 1, jednostka jest w Przełamaniu; HP nie spada poniżej 1.
 - **Dłoń Odcinająca Niedolę** — jeżeli na koniec tury następnej po turze, w której ta Ręka spadła do 1 HP, druga Ręka ma 2+ HP, jednostka przywraca HP równe 50% aktualnego HP drugiej Ręki. (zaokrąglone w dół)
 
-#### Lewa Ręka Wszystkich Catherine
+#### Lewa Ręka Wszystkich Catherine (wariant 2)
 
-*Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -6833,9 +4297,9 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 - **Głęboka Żałoba** — podczas gdy HP wynosi 1, jednostka jest w Przełamaniu; HP nie spada poniżej 1.
 
-#### Prawa Ręka Wszystkich Catherine
+#### Prawa Ręka Wszystkich Catherine (wariant 2)
 
-*Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -6898,9 +4362,9 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 - **Głęboka Żałoba** — podczas gdy HP wynosi 1, jednostka jest w Przełamaniu; HP nie spada poniżej 1.
 
-#### Linton z Dzikiego Gonu
+#### Linton z Dzikiego Gonu (wariant 3)
 
-*Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -6959,9 +4423,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Josephine z Dzikiego Gonu
+#### Josephine z Dzikiego Gonu (wariant 5)
 
-*Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -7021,9 +4485,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Yo...** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
 
-#### Hindley z Dzikiego Gonu
+#### Hindley z Dzikiego Gonu (wariant 4)
 
-*Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -7082,9 +4546,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Ograbiony Lamentujący z Dzikiego Gonu
+#### Ograbiony Lamentujący z Dzikiego Gonu (wariant 3)
 
-*Wystąpienia: ×1 (poz. 45) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |

@@ -2372,3 +2372,30 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Wydanie:** patch v39 (`7 690 802` B, SHA-256 `5f6ff31e…79a4`; `114 982 /
   193 309` liści, bez zmian liczby); Czytanki v31 (112 MD, `3 222 375` B,
   SHA-256 `e4ef4fae…256c`).
+
+## E-105 · 2026-11-30 · Deploymenty chronologicznie: spotkanie → karty nowych przeciwników — Czytanki v32
+
+- **Polecenie właściciela:** zamiast listy spotkań i osobnego katalogu
+  przeciwników — chronologicznie: „Spotkanie 1 — lista przeciwników/Anomalii,
+  występujący w nim przeciwnicy — pełne opisy; Spotkanie 2 — …”, wydarzenia
+  wplecione jak dotąd; pełne opisy tylko przy pierwszym wystąpieniu w danym
+  Canto.
+- **`build_deployments.py`:** `Context.encounter()` — dla każdego spotkania
+  (etap fabularny, walka lochu, walka po wyborze w wydarzeniu, spotkanie z
+  Anomalią z puli rozdziału) fale, a pod nimi pełne karty jednostek nowych w
+  pliku; jednostki już opisane — odsyłacz „*Opis przy wcześniejszym spotkaniu:
+  …*”. Stan zerowany na początku każdego pliku (`begin_file`), więc „pierwsze
+  wystąpienie” liczy się osobno dla każdego Canto/Intervallo/Nocy Walpurgii.
+  Karta podaje sumę z całego pliku: „Wystąpienia w tej części: ×N w M
+  spotkaniach (poz. …)” (znacznik rozwiązywany po zbudowaniu pliku).
+- **Warianty:** wiele jednostek ma tę samą nazwę, ale inne dane (np. Chuligan
+  Liczący Liczby w 1-2: HP 20, w 1-3: HP 48; trzy różne Peccatulum Obżarstwa
+  w jednej walce lochu 1-11). Karta identyczna z już opisaną (inne id) = ta
+  sama jednostka (odsyłacz); inne dane → osobna karta „Nazwa (wariant N)”,
+  tak samo w liniach fal, by było jasne, której karty dotyczy.
+- **Efekt:** kart jednostek w serii `1 062` zamiast `2 129` (wcześniej
+  powtarzane w każdym etapie), deploymenty `4,2` MB zamiast `7,0` MB; spis i META opisują nowy układ. Test
+  `test_cards_only_at_first_encounter`; testy 111/111.
+- **Wydanie:** Czytanki v32 (112 MD, `3 151 771` B, SHA-256 `3f4ec651…2e14`);
+  patch v39 bez zmian.
+

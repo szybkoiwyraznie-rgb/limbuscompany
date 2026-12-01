@@ -608,9 +608,10 @@ def build_index_file(files: dict[str, tuple[str, int]], lang: str,
         out += [
             "### Seria deploymentów (`deployment_<LANG>`)",
             "",
-            "Dla każdego etapu: fale przeciwników i pełne karty jednostek"
-            " (statystyki, opis, umiejętności, pasywki); kolejność jak seria"
-            " fabuły.",
+            "Chronologicznie: każde spotkanie z falami przeciwników, pod nim"
+            " pełne karty jednostek (statystyki, opis, umiejętności, pasywki)"
+            " przy ich pierwszym wystąpieniu w danej części; kolejność jak"
+            " seria fabuły.",
             "",
             "| Plik | Część | Etapy | Karty jednostek |",
             "|---|---|---:|---:|",

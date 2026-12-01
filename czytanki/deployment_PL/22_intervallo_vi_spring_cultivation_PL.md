@@ -1,6 +1,6 @@
 # Limbus Company — Intervallo VI: Wiosenne szlify — deploymenty misji
 
-Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-19`
 
@@ -10,7 +10,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Wataha Heishou - Si: Zasłonięty Cios
 
-*Wystąpienia: ×5 (poz. 60) · też jako wsparcie.*
+*Wystąpienia w tej części: ×13 w 3 spotkaniach (poz. 60) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
@@ -60,7 +60,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Wataha Heishou - Si: Cienisty Cios
 
-*Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
+*Wystąpienia w tej części: ×13 w 3 spotkaniach (poz. 60) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
@@ -110,7 +110,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Wataha Heishou - Si: Głęboki Cios
 
-*Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
+*Wystąpienia w tej części: ×9 w 3 spotkaniach (poz. 60) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                               |
 | ----------------- | --------------------------------------------------------------------- |
@@ -163,156 +163,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Wataha Heishou - Si: Zasłonięty Cios ×2 (poz. 60); Wataha Heishou - Si: Cienisty Cios ×3 (poz. 60); Wataha Heishou - Si: Głęboki Cios ×1 (poz. 60); Wataha Heishou - Si: Zasłonięty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Zasłonięty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Cienisty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Cienisty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Głęboki Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Głęboki Cios ×1 (poz. 60) (wsparcie)
 
-#### Wataha Heishou - Si: Zasłonięty Cios
-
-*Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | —                                                                      |
-| HP                | 52 (+1,79 za poziom)                                                   |
-| Szybkość          | 2–5                                                                    |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                               |
-| Progi przełamania | 50% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Ramię Cienia                                                           |
-| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
-**Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozciągająca Dłoń (伸長手) (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Ręka Przebijającego Węża (蛇貫腕) (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Wężowe Skryte Przebicie (隱擊貫蛇)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |        +13 |      1 |    1 |
-
-##### Umiejętność: Rozglądanie za Okazją
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Teraz Nasza Szansa** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
-- **Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Wataha Heishou - Si: Cienisty Cios
-
-*Wystąpienia: ×5 (poz. 60) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | —                                                                      |
-| HP                | 52 (+1,79 za poziom)                                                   |
-| Szybkość          | 2–5                                                                    |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                               |
-| Progi przełamania | 50% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Ramię Cienia                                                           |
-| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
-**Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozciągająca Ręka (伸長腕) (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Ręka Gryzącego Węża (蛇噛腕) (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Wężowe Cieniste Przebicie (陰擊貫蛇)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Szukam Okazji
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Teraz Nasza Szansa** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
-- **Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Wataha Heishou - Si: Głęboki Cios
-
-*Wystąpienia: ×3 (poz. 60) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                               |
-| ----------------- | --------------------------------------------------------------------- |
-| Poziom            | —                                                                     |
-| HP                | 76 (+2,63 za poziom)                                                  |
-| Szybkość          | 3–5                                                                   |
-| Sloty akcji       | start: 1/2/3/3 · maks. 3                                              |
-| Progi przełamania | 50% / 0%                                                              |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki        | Ramię Cienia                                                          |
-| Odporności        | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
-**Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Zmutowana Rozciągnięta Ręka (變形伸腕) (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Ręka Rozciągającego Węża (蛇伸長腕) (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Wężowy Ostry Kolec (蛇尖貫極)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |        +16 |      1 |    1 |
-
-##### Umiejętność: Czekaj na Okazję
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Widzę Twoją Słabość** — przy ataku [Ostrzał Bez Celowania], atakując tego samego celu, zadaje +20% obrażeń i nakłada o 1 więcej Siły albo Licznika [Rozdarcie]
-- **Widzę Okazję** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
-- **Śmiertelny Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 15%)
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+*Opis przy wcześniejszym spotkaniu: Wataha Heishou - Si: Zasłonięty Cios, Wataha Heishou - Si: Cienisty Cios, Wataha Heishou - Si: Głęboki Cios.*
 
 ### Etap 8 · Adeptka
 
@@ -320,7 +171,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Wei
 
-*Wystąpienia: ×1 (poz. 75).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 75).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -421,7 +272,7 @@ przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Ob
 
 #### Pijanica Nocny Wędrowiec
 
-*Wystąpienia: ×1 (poz. 70).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 70).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -504,164 +355,15 @@ Szybkość w następnej turze jest ustalona na 10
 
 - **Fala 1:** Wataha Heishou - Si: Zasłonięty Cios ×2 (poz. 60); Wataha Heishou - Si: Cienisty Cios ×2 (poz. 60); Wataha Heishou - Si: Głęboki Cios ×2 (poz. 60); Wataha Heishou - Si: Zasłonięty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Zasłonięty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Cienisty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Cienisty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Głęboki Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Głęboki Cios ×1 (poz. 60) (wsparcie)
 
-#### Wataha Heishou - Si: Zasłonięty Cios
-
-*Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | —                                                                      |
-| HP                | 52 (+1,79 za poziom)                                                   |
-| Szybkość          | 2–5                                                                    |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                               |
-| Progi przełamania | 50% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Ramię Cienia                                                           |
-| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
-**Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozciągająca Dłoń (伸長手) (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Ręka Przebijającego Węża (蛇貫腕) (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Wężowe Skryte Przebicie (隱擊貫蛇)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |        +13 |      1 |    1 |
-
-##### Umiejętność: Rozglądanie za Okazją
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Teraz Nasza Szansa** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
-- **Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Wataha Heishou - Si: Cienisty Cios
-
-*Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | —                                                                      |
-| HP                | 52 (+1,79 za poziom)                                                   |
-| Szybkość          | 2–5                                                                    |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                                               |
-| Progi przełamania | 50% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Ramię Cienia                                                           |
-| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
-**Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozciągająca Ręka (伸長腕) (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Ręka Gryzącego Węża (蛇噛腕) (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Wężowe Cieniste Przebicie (陰擊貫蛇)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Szukam Okazji
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Teraz Nasza Szansa** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
-- **Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +2.5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 7.5%)
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-
-#### Wataha Heishou - Si: Głęboki Cios
-
-*Wystąpienia: ×4 (poz. 60) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                               |
-| ----------------- | --------------------------------------------------------------------- |
-| Poziom            | —                                                                     |
-| HP                | 76 (+2,63 za poziom)                                                  |
-| Szybkość          | 3–5                                                                   |
-| Sloty akcji       | start: 1/2/3/3 · maks. 3                                              |
-| Progi przełamania | 50% / 0%                                                              |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki        | Ramię Cienia                                                          |
-| Odporności        | Cięcie ×1,25; Obuch ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
-**Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Zmutowana Rozciągnięta Ręka (變形伸腕) (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Ręka Rozciągającego Węża (蛇伸長腕) (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Wężowy Ostry Kolec (蛇尖貫極)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zazdrość | Kłucie |          4 |        +16 |      1 |    1 |
-
-##### Umiejętność: Czekaj na Okazję
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Widzę Twoją Słabość** — przy ataku [Ostrzał Bez Celowania], atakując tego samego celu, zadaje +20% obrażeń i nakłada o 1 więcej Siły albo Licznika [Rozdarcie]
-- **Widzę Okazję** — w ciągu tury, jeżeli jednostka zredukowała Licznik [Obrzęd Śmierci【Jad】] celu do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
-- **Śmiertelny Jad Węża** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 15%)
-- **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+*Opis przy wcześniejszym spotkaniu: Wataha Heishou - Si: Zasłonięty Cios, Wataha Heishou - Si: Cienisty Cios, Wataha Heishou - Si: Głęboki Cios.*
 
 ### Etap 11 · Gdy Uczeń Przerasta Mistrza
 
-- **Fala 1:** Prawdziwy Pijanica Nocny Wędrowiec ×1 (poz. 70); Wataha Heishou - Si: Zasłonięty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Zasłonięty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Cienisty Cios ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Głęboki Cios ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Prawdziwy Pijanica Nocny Wędrowiec ×1 (poz. 70); Wataha Heishou - Si: Zasłonięty Cios (wariant 2) ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Zasłonięty Cios (wariant 2) ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Cienisty Cios (wariant 2) ×1 (poz. 60) (wsparcie); Wataha Heishou - Si: Głęboki Cios (wariant 2) ×1 (poz. 60) (wsparcie)
 
 #### Prawdziwy Pijanica Nocny Wędrowiec
 
-*Wystąpienia: ×1 (poz. 70).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 70).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -756,9 +458,9 @@ Szybkość w następnej turze jest ustalona na 10
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Panika zablokowana** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-#### Wataha Heishou - Si: Zasłonięty Cios
+#### Wataha Heishou - Si: Zasłonięty Cios (wariant 2)
 
-*Wystąpienia: ×2 (poz. 60) · też jako wsparcie.*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -816,9 +518,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Wataha Heishou - Si: Cienisty Cios
+#### Wataha Heishou - Si: Cienisty Cios (wariant 2)
 
-*Wystąpienia: ×1 (poz. 60) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -876,9 +578,9 @@ Szybkość w następnej turze jest ustalona na 10
 
 - **Wyjście z Paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-#### Wataha Heishou - Si: Głęboki Cios
+#### Wataha Heishou - Si: Głęboki Cios (wariant 2)
 
-*Wystąpienia: ×1 (poz. 60) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |

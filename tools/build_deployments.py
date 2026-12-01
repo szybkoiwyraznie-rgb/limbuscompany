@@ -1057,12 +1057,13 @@ class Renderer:
         return out
 
 
-def _wave_line(enemies_loc: dict[int, dict], unit2nameid: dict[int, int], wave: dict) -> str:
+def _wave_line(enemies_loc: dict[int, dict], unit2nameid: dict[int, int], wave: dict,
+               name_of=None) -> str:
     units = []
     for bucket, tag in (("unitList", ""), ("subUnitList", " (wsparcie)")):
         for unit in wave.get(bucket, []) or []:
             uid = int(unit.get("unitID", 0) or 0)
-            name = _unit_name(enemies_loc, unit2nameid, uid)
+            name = name_of(uid) if name_of else _unit_name(enemies_loc, unit2nameid, uid)
             count = unit.get("unitCount", 1)
             level = unit.get("unitLevel")
             units.append(f"{name} ×{count}" + (f" (poz. {level})" if level is not None else "") + tag)
@@ -1136,6 +1137,10 @@ def _render_passives(out: list[str], renderer: Renderer, passive_ids: list,
         out += ["**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*", ""]
 
 
+OCC_MARK = "\x00OCC:{}\x00"
+OCC_MARK_RE = re.compile("\x00OCC:(\\d+)\x00")
+
+
 class Context:
     """Wspólne mapy dla całej serii."""
 
@@ -1174,6 +1179,9 @@ class Context:
         for recs in self.pools.values():
             for rec in recs:
                 self.families.setdefault(rec["fam"], {}).setdefault("waves", True)
+        # stan pliku (części): karty tylko przy pierwszym wystąpieniu (E-105)
+        self.begin_file()
+        self.card_count = 0
         self.used_uids: set[int] = set()
         all_waves = [w for rec in self.waves.values() for w in _block_waves(rec)]
         all_waves += [w for recs in self.loose_dungeons.values()
@@ -1205,18 +1213,101 @@ class Context:
     def name(self, uid: int) -> str:
         return _unit_name(self.enemies_loc, self.unit2nameid, uid)
 
-    def card(self, out: list[str], uid: int, occ: dict, heading: str = "####") -> None:
-        """Karta jednostki: wystąpienia, statystyki, opis, umiejętności, pasywki."""
+    def begin_file(self) -> None:
+        """Nowy plik (Canto/część): karty znów przy pierwszym wystąpieniu."""
+        self.seen = set()
+        self.file_occ = {}
+        self.canon: dict[int, int] = {}       # uid → uid karty, która go opisuje
+        self.label: dict[int, str] = {}       # uid karty → nazwa (z „wariant N”)
+        self.card_keys: dict[str, int] = {}   # treść karty → uid karty
+        self.name_variants: dict[str, int] = {}
+        self.encounter_no = 0
+
+    def encounter(self, out: list[str], waves: list[dict], heading: str = "####") -> int:
+        """Pod falami spotkania: pełne karty jednostek, które w tym pliku
+        pojawiają się po raz pierwszy; pozostałe — odsyłacz (E-105).
+
+        Jednostka o tej samej nazwie i identycznej karcie co już opisana (inne
+        id w danych gry) liczy się jako ta sama; ta sama nazwa z innymi danymi
+        (statystyki, umiejętności) dostaje własną kartę „(wariant N)”.
+        → liczba kart."""
+        self.encounter_no += 1
+        old: list[int] = []
+        new: set[int] = set()
+        cards: list[list[str]] = []
+        for uid, rec in _occurrences(self, waves).items():
+            if uid not in self.canon:
+                tmp: list[str] = []
+                self.card(tmp, uid, None, heading)
+                key = "\n".join(tmp[1:]).replace(OCC_MARK.format(uid), "")
+                if key in self.card_keys:
+                    self.card_count -= 1
+                    self.canon[uid] = self.card_keys[key]
+                else:
+                    self.card_keys[key] = self.canon[uid] = uid
+                    name = self.name(uid)
+                    n = self.name_variants[name] = self.name_variants.get(name, 0) + 1
+                    self.label[uid] = name if n == 1 else f"{name} (wariant {n})"
+                    tmp[0] = f"{heading} {self.label[uid]}"
+                    cards.append(tmp)
+                    new.add(uid)
+                    self.seen.add(uid)
+            cid = self.canon[uid]
+            self._add_occ(cid, rec)
+            if cid not in new and cid not in old:
+                old.append(cid)
+        for wi, wave in enumerate(waves, 1):
+            out.append(f"- **Fala {wi}:** {_wave_line(self.enemies_loc, self.unit2nameid, wave, self.wave_name)}")
+        if waves:
+            out.append("")
+        if old:
+            out += ["*Opis przy wcześniejszym spotkaniu: "
+                    + ", ".join(dict.fromkeys(self.label[cid] for cid in old)) + ".*", ""]
+        for tmp in cards:
+            out += tmp
+        return len(cards)
+
+    def wave_name(self, uid: int) -> str:
+        """Nazwa w linii fali — z „(wariant N)”, gdy ta sama nazwa ma kilka kart."""
+        return self.label.get(self.canon.get(uid, uid)) or self.name(uid)
+
+    def _add_occ(self, cid: int, rec: dict) -> None:
+        agg = self.file_occ.setdefault(cid, {"count": 0, "levels": set(), "support": False,
+                                             "encounters": set()})
+        agg["count"] += rec["count"]
+        agg["levels"] |= rec["levels"]
+        agg["support"] = agg["support"] or rec["support"]
+        agg["encounters"].add(self.encounter_no)
+
+    def occ_line(self, uid: int) -> str:
+        """Wystąpienia jednostki w całym pliku (wstawiane po zbudowaniu pliku)."""
+        rec = self.file_occ.get(uid) or {"count": 0, "levels": set(), "support": False, "encounters": set()}
+        levels = sorted(rec["levels"])
+        lvl_note = "poz. " + ", ".join(str(x) for x in levels) if levels else "poz. —"
+        n = len(rec["encounters"])
+        where = "w 1 spotkaniu" if n == 1 else f"w {n} spotkaniach"
+        tags = " · też jako wsparcie" if rec["support"] else ""
+        return f"*Wystąpienia w tej części: ×{rec['count']} {where} ({lvl_note}){tags}.*"
+
+    def resolve_occ(self, text: str) -> str:
+        return OCC_MARK_RE.sub(lambda m: self.occ_line(int(m.group(1))), text)
+
+    def card(self, out: list[str], uid: int, occ: dict | None, heading: str = "####") -> None:
+        """Karta jednostki: wystąpienia, statystyki, opis, umiejętności, pasywki.
+
+        ``occ=None`` — wystąpienia w całym pliku (znacznik rozwiązywany przez
+        ``resolve_occ`` po zbudowaniu pliku)."""
+        self.card_count += 1
         kind, row = self.uid2static.get(uid, ("", {}))
         name = self.name(uid)
-        counts = occ["count"]
-        levels = sorted(occ["levels"])
-        tags = ""
-        if occ.get("support"):
-            tags += " · też jako wsparcie"
-        lvl_note = "poz. " + ", ".join(str(x) for x in levels) if levels else "poz. —"
         out += [f"{heading} {name}", ""]
-        out += [f"*Wystąpienia: ×{counts} ({lvl_note}){tags}.*", ""]
+        if occ is None:
+            out += [OCC_MARK.format(uid), ""]
+        else:
+            levels = sorted(occ["levels"])
+            tags = " · też jako wsparcie" if occ.get("support") else ""
+            lvl_note = "poz. " + ", ".join(str(x) for x in levels) if levels else "poz. —"
+            out += [f"*Wystąpienia: ×{occ['count']} ({lvl_note}){tags}.*", ""]
         if not row:
             out += ["*Brak danych statystyk w StaticData.*", ""]
             return
@@ -1286,15 +1377,10 @@ def _stage_block(ctx: Context, out: list[str], sid: int) -> None:
         if title:
             heading += f" · {title}"
     out += [heading, ""]
-    for wi, wave in enumerate(rec["waves"], 1):
-        line = _wave_line(ctx.enemies_loc, ctx.unit2nameid, wave)
-        out += [f"- **Fala {wi}:** {line}"]
     if rec["waves"]:
-        out.append("")
+        ctx.encounter(out, rec["waves"])
     for dungeon in rec.get("dungeons") or []:
         _dungeon_lines(ctx, out, dungeon)
-    for uid, occ in _occurrences(ctx, _block_waves(rec)).items():
-        ctx.card(out, uid, occ)
 
 
 def _dungeon_waves(dungeon: dict) -> list[dict]:
@@ -1316,8 +1402,9 @@ def _block_waves(rec: dict) -> list[dict]:
 DUNGEON_INTRO = ("Walki i wydarzenia lochu wg mapy gry: piętra i sektory po"
                  " kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru"
                  " (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami;"
-                 " walki, które mogą z nich wyniknąć, z falami. Karty wszystkich"
-                 " przeciwników lochu — poniżej.")
+                 " walki, które mogą z nich wyniknąć, z falami. Pod każdą walką"
+                 " karty przeciwników, którzy pojawiają się w tej części po raz"
+                 " pierwszy.")
 
 
 def _place(step: dict) -> str:
@@ -1331,6 +1418,10 @@ def _place(step: dict) -> str:
 
 
 def _waves_lines(ctx: Context, out: list[str], waves: list[dict]) -> None:
+    """Fale spotkania, a pod nimi karty nowych przeciwników (E-105)."""
+    if hasattr(ctx, "encounter"):
+        ctx.encounter(out, waves)
+        return
     for wi, wave in enumerate(waves, 1):
         out += [f"- **Fala {wi}:** {_wave_line(ctx.enemies_loc, ctx.unit2nameid, wave)}"]
     out.append("")
@@ -1369,10 +1460,7 @@ def _loose_dungeon_block(ctx: Context, out: list[str], dungeon: dict) -> int:
     """Loch bez etapu-gospodarza (wydarzenia) → liczba kart."""
     out += [f"### {dungeon['name'] or 'Loch ' + str(dungeon['id'])}", ""]
     _dungeon_lines(ctx, out, dungeon)
-    occ = _occurrences(ctx, _dungeon_waves(dungeon))
-    for uid, rec in occ.items():
-        ctx.card(out, uid, rec)
-    return len(occ)
+    return len(_occurrences(ctx, _dungeon_waves(dungeon)))
 
 
 def _fam_section(ctx: Context, out: list[str], fam: str) -> tuple[int, int]:
@@ -1391,23 +1479,23 @@ def _fam_section(ctx: Context, out: list[str], fam: str) -> tuple[int, int]:
     out += [f"## Część: {_fam_label(fam)}", ""]
     for sid in sorted(wave_ids):
         _stage_block(ctx, out, sid)
-        cards += len(_occurrences(ctx, _block_waves(ctx.waves[sid])))
     for dungeon in loose:
-        cards += _loose_dungeon_block(ctx, out, dungeon)
+        _loose_dungeon_block(ctx, out, dungeon)
     # pula części: jednostki tej rodziny, które nie występują w żadnym etapie
     if pool:
         out += [f"## Pula {_fam_label(fam)} — jednostki bez przypisanego etapu", ""]
         for uid in sorted(pool):
             ctx.card(out, uid, {"count": 0, "levels": set(), "support": False})
-            cards += 1
     return len(wave_ids) + len(loose), cards
 
 
-INTRO = ("Dla każdego etapu: fale przeciwników, a pod nimi pełne karty"
+INTRO = ("Chronologicznie: każde spotkanie (etap, walka lochu, walka po"
+         " wydarzeniu) — fale przeciwników, a pod nimi pełne karty"
          " (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z"
-         " częściami). Dane celowo powtarzają się między etapami. „poz.” ="
-         " poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca;"
-         " „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy:"
+         " częściami i punktami wyboru) tylko tych jednostek, które w tej"
+         " części pojawiają się po raz pierwszy; przy kolejnych spotkaniach —"
+         " odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka"
+         " towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy:"
          " wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami,"
          " bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów"
          " → sekcja „Spotkania z Anomalią”.")
@@ -1427,13 +1515,7 @@ def _pool_section(ctx: Context, out: list[str], chapter: int,
     encounters = cards = 0
     for rec in records:
         out += [f"### Spotkanie {rec['ord']}", ""]
-        for wi, wave in enumerate(rec["waves"], 1):
-            line = _wave_line(ctx.enemies_loc, ctx.unit2nameid, wave)
-            out += [f"- **Fala {wi}:** {line}"]
-        out.append("")
-        for uid, occ in _occurrences(ctx, rec["waves"]).items():
-            ctx.card(out, uid, occ)
-            cards += 1
+        cards += ctx.encounter(out, rec["waves"])
         encounters += 1
     return encounters, cards
 
@@ -1458,12 +1540,15 @@ def build_deployments_series(texts: Texts, lang: str, out_dir: Path) -> list[dic
         ordinal += 1
         out_dir.mkdir(parents=True, exist_ok=True)
         name = _slug_numbered(ordinal, body_slug)
-        (out_dir / name).write_text(
-            align_markdown_tables("\n".join(out).rstrip() + "\n"), encoding="utf-8")
+        cards = ctx.card_count
+        text = ctx.resolve_occ("\n".join(out).rstrip() + "\n")
+        (out_dir / name).write_text(align_markdown_tables(text), encoding="utf-8")
         summary.append({"name": name, "title": title, "stages": stages, "cards": cards})
 
     for slug, title, fams in GROUPS:
         out = [f"# {GAME} — {title} — deploymenty misji", "", INTRO, ""]
+        ctx.begin_file()
+        ctx.card_count = 0
         stages = cards = 0
         any_content = False
         for fam in fams:
@@ -1485,6 +1570,8 @@ def build_deployments_series(texts: Texts, lang: str, out_dir: Path) -> list[dic
         write_file(slug, title, out, stages, cards)
     if misc_fams:
         out = [f"# {GAME} — {MISC_TITLE} — deploymenty misji", "", INTRO, ""]
+        ctx.begin_file()
+        ctx.card_count = 0
         stages = cards = 0
         for fam in misc_fams:
             s, c = _fam_section(ctx, out, fam)
@@ -1496,6 +1583,8 @@ def build_deployments_series(texts: Texts, lang: str, out_dir: Path) -> list[dic
             if int(row["id"]) not in ctx.used_uids]
     if pool:
         out = [f"# {GAME} — {COMMON_TITLE}", "", INTRO, ""]
+        ctx.begin_file()
+        ctx.card_count = 0
         out += ["## Pula: zestaw wspólny (`enemy.json`)", ""]
         for uid in sorted(pool):
             ctx.card(out, uid, {"count": 0, "levels": set(), "support": False})
@@ -1506,9 +1595,10 @@ def build_deployments_series(texts: Texts, lang: str, out_dir: Path) -> list[dic
 def build_deployments_index(summary: list[dict], lang: str) -> str:
     suffix = lang.upper()
     out = [f"# {GAME} — Deploymenty misji — spis serii", "",
-           "Dla każdego etapu: fale przeciwników i pełne karty jednostek"
-           " (statystyki, opis, umiejętności, pasywki). Kolejność jak seria"
-           " fabuły.", "",
+           "Chronologicznie: każde spotkanie z falami przeciwników, pod nim"
+           " pełne karty jednostek (statystyki, opis, umiejętności, pasywki)"
+           " przy ich pierwszym wystąpieniu w danej części; wydarzenia w"
+           " miejscu, w którym występują. Kolejność jak seria fabuły.", "",
            f"| Plik | Część | Etapy | Karty jednostek |", "|---|---|---:|---:|"]
     for rec in summary:
         out.append(f"| `{rec['name']}` | {rec['title']} | {rec['stages']} | {rec['cards']} |")

@@ -1,6 +1,6 @@
 # Limbus Company — Intervallo V: Nocne zamiatanie — deploymenty misji
 
-Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `night-cleanup-re`
 
@@ -10,7 +10,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Podstępny Fikser Biura Trzech Toporów
 
-*Wystąpienia: ×2 (poz. 55).*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 55).*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -55,7 +55,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Niezgrabny Fikser Biura Trzech Toporów
 
-*Wystąpienia: ×3 (poz. 55).*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 55).*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -104,7 +104,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Twardo Wyglądający Nieznajomy
 
-*Wystąpienia: ×6 (poz. 53) · też jako wsparcie.*
+*Wystąpienia w tej części: ×10 w 2 spotkaniach (poz. 53) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                            |
 | ----------------- | ------------------------------------------------------------------ |
@@ -147,7 +147,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Nieznajomy o Ostrym Spojrzeniu
 
-*Wystąpienia: ×4 (poz. 53) · też jako wsparcie.*
+*Wystąpienia w tej części: ×10 w 2 spotkaniach (poz. 53) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                            |
 | ----------------- | ------------------------------------------------------------------ |
@@ -192,91 +192,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53); Twardo Wyglądający Nieznajomy ×1 (poz. 53); Twardo Wyglądający Nieznajomy ×1 (poz. 53); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53) (wsparcie); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53) (wsparcie); Nieznajomy o Ostrym Spojrzeniu ×1 (poz. 53) (wsparcie); Twardo Wyglądający Nieznajomy ×1 (poz. 53) (wsparcie); Twardo Wyglądający Nieznajomy ×1 (poz. 53) (wsparcie)
 
-#### Nieznajomy o Ostrym Spojrzeniu
-
-*Wystąpienia: ×6 (poz. 53) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                            |
-| ----------------- | ------------------------------------------------------------------ |
-| Poziom            | 1                                                                  |
-| HP                | 76 (+2,62 za poziom)                                               |
-| Szybkość          | 1–3                                                                |
-| Progi przełamania | 50% / 10%                                                          |
-| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -20                     |
-| Typ paniki        | Wzburzenie                                                         |
-| Odporności        | Cięcie ×2; Obuch ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozcięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Ranienie Mięśnia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          5 |         +3 |      2 |    1 |
-
-##### Umiejętność: Szybkie Uderzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +6 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          5 |         +3 |      1 |    1 |
-
-#### Twardo Wyglądający Nieznajomy
-
-*Wystąpienia: ×4 (poz. 53) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                            |
-| ----------------- | ------------------------------------------------------------------ |
-| Poziom            | 1                                                                  |
-| HP                | 76 (+2,62 za poziom)                                               |
-| Szybkość          | 1–3                                                                |
-| Progi przełamania | 50% / 10%                                                          |
-| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -20                     |
-| Typ paniki        | Wzburzenie                                                         |
-| Odporności        | Cięcie ×2; Obuch ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Rozcięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
-
-##### Umiejętność: Ranienie Nogi
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Atak na Oślep
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         +5 |      2 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: kontra |          5 |         +3 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Nieznajomy o Ostrym Spojrzeniu, Twardo Wyglądający Nieznajomy.*
 
 ### Etap 8
 
@@ -284,7 +200,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Wataha Heishou - Mao: Lekki Cios
 
-*Wystąpienia: ×3 (poz. 60).*
+*Wystąpienia w tej części: ×5 w 2 spotkaniach (poz. 60).*
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
@@ -329,7 +245,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Wataha Heishou - Mao: Mroczny Cios
 
-*Wystąpienia: ×2 (poz. 60).*
+*Wystąpienia w tej części: ×5 w 2 spotkaniach (poz. 60).*
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
@@ -376,95 +292,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Wataha Heishou - Mao: Lekki Cios ×2 (poz. 60); Wataha Heishou - Mao: Mroczny Cios ×3 (poz. 60)
 
-#### Wataha Heishou - Mao: Lekki Cios
-
-*Wystąpienia: ×2 (poz. 60).*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 1                                                                      |
-| HP                | 75 (+2,59 za poziom)                                                   |
-| Szybkość          | 3–5                                                                    |
-| Progi przełamania | 70% / 25%                                                              |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Podstęp                                                                |
-| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
-**Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Niespodziewane Uderzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Powstrzymanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          3 |         +5 |      2 |    1 |
-
-##### Umiejętność: Strzał Piór
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Zamachnięcie
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | obrona: kontra |          3 |         +8 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
-
-#### Wataha Heishou - Mao: Mroczny Cios
-
-*Wystąpienia: ×3 (poz. 60).*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 1                                                                      |
-| HP                | 75 (+2,59 za poziom)                                                   |
-| Szybkość          | 3–5                                                                    |
-| Progi przełamania | 70% / 25%                                                              |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Podstęp                                                                |
-| Odporności        | Cięcie ×1,25; Obuch ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
-**Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Pościg
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Przytłoczenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          3 |         +5 |      2 |    1 |
-
-##### Umiejętność: Cios z Cienia
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Zamachnięcie
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | obrona: kontra |          3 |         +8 |      1 |    1 |
-
-**Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
+*Opis przy wcześniejszym spotkaniu: Wataha Heishou - Mao: Lekki Cios, Wataha Heishou - Mao: Mroczny Cios.*
 
 ### Etap 10
 
@@ -474,7 +302,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Zilu
 
-*Wystąpienia: ×1 (poz. 75).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 75).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -541,7 +369,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Surowy Młodszy Brat Środkowego Palca
 
-*Wystąpienia: ×4 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -609,7 +437,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Krzepki Młodszy Brat Środkowego Palca
 
-*Wystąpienia: ×3 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -676,7 +504,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Ricardo
 
-*Wystąpienia: ×1 (poz. 60).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -776,7 +604,7 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 #### Młodszy Brat Werner
 
-*Wystąpienia: ×1 (poz. 55).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -839,13 +667,13 @@ otrzymuje o 20% mniej obrażeń od [Podpalenie], [Krwawienie], [Wstrząs], [Rozd
 
 ### Etap 11
 
-- **Fala 1:** Sprzątacz Miasta A ×2 (poz. 60); Sprzątacz Miasta B ×2 (poz. 60); Sprzątacz Miasta C ×1 (poz. 60); Sprzątacz Miasta D ×2 (poz. 60); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta C ×1 (poz. 60) (wsparcie); Sprzątacz Miasta D ×1 (poz. 60) (wsparcie); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta C ×1 (poz. 60) (wsparcie); Sprzątacz Miasta D ×1 (poz. 60) (wsparcie)
-- **Fala 2:** Sprzątacz Miasta A ×2 (poz. 60); Sprzątacz Miasta B ×2 (poz. 60); Sprzątacz Miasta C ×2 (poz. 60); Sprzątacz Miasta D ×1 (poz. 60); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta C ×1 (poz. 60) (wsparcie); Sprzątacz Miasta D ×1 (poz. 60) (wsparcie); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta C ×1 (poz. 60) (wsparcie); Sprzątacz Miasta D ×1 (poz. 60) (wsparcie)
-- **Fala 3:** Sprzątacz Miasta A ×2 (poz. 60); Sprzątacz Miasta B ×1 (poz. 60); Sprzątacz Miasta C ×2 (poz. 60); Sprzątacz Miasta D ×1 (poz. 60); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta C ×1 (poz. 60) (wsparcie); Sprzątacz Miasta D ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta D ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Sprzątacz Miasta A ×2 (poz. 60); Sprzątacz Miasta B ×2 (poz. 60); Sprzątacz Miasta B ×1 (poz. 60); Sprzątacz Miasta A ×2 (poz. 60); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie)
+- **Fala 2:** Sprzątacz Miasta A ×2 (poz. 60); Sprzątacz Miasta B ×2 (poz. 60); Sprzątacz Miasta B ×2 (poz. 60); Sprzątacz Miasta A ×1 (poz. 60); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie)
+- **Fala 3:** Sprzątacz Miasta A ×2 (poz. 60); Sprzątacz Miasta B ×1 (poz. 60); Sprzątacz Miasta B ×2 (poz. 60); Sprzątacz Miasta A ×1 (poz. 60); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie); Sprzątacz Miasta B ×1 (poz. 60) (wsparcie); Sprzątacz Miasta A ×1 (poz. 60) (wsparcie)
 
 #### Sprzątacz Miasta A
 
-*Wystąpienia: ×10 (poz. 60) · też jako wsparcie.*
+*Wystąpienia w tej części: ×20 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
@@ -894,7 +722,7 @@ wszystkie jednostki biorące udział w tej walce nie mogą się wycofać
 
 #### Sprzątacz Miasta B
 
-*Wystąpienia: ×10 (poz. 60) · też jako wsparcie.*
+*Wystąpienia w tej części: ×20 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
@@ -941,110 +769,6 @@ wszystkie jednostki biorące udział w tej walce nie mogą się wycofać
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          8 |         +4 |      2 |    1 |
-
-**Pasywki:**
-
-- **Noc w Zaułkach** — jeżeli wchodzi po Drugiej Fali, wchodzi z 30 SP
-wszystkie jednostki biorące udział w tej walce nie mogą się wycofać
-
-#### Sprzątacz Miasta C
-
-*Wystąpienia: ×10 (poz. 60) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 1                                                                      |
-| HP                | 100 (+0,21 za poziom)                                                  |
-| Szybkość          | 2–6                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 25%                                                                    |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Noc w Zaułkach                                                         |
-| Odporności        | Kłucie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Leczenia HP] i 1 [Wrażliwość]
-**Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku], 2 [Wzrost Leczenia HP] i 1 [Wrażliwość]
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Wydobycie Paliwa (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zamiatanie Zaułków (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: 333..1973
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Dla rodziny
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: blok |         10 |         +5 |      1 |    1 |
-
-##### Umiejętność: Noc w Zaułkach
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          8 |         +4 |      2 |    1 |
-
-**Pasywki:**
-
-- **Noc w Zaułkach** — jeżeli wchodzi po Drugiej Fali, wchodzi z 30 SP
-wszystkie jednostki biorące udział w tej walce nie mogą się wycofać
-
-#### Sprzątacz Miasta D
-
-*Wystąpienia: ×10 (poz. 60) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 1                                                                      |
-| HP                | 80 (+0,19 za poziom)                                                   |
-| Szybkość          | 2–6                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                 |
-| Progi przełamania | 25%                                                                    |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Noc w Zaułkach                                                         |
-| Odporności        | Kłucie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Leczenia HP] i 1 [Wrażliwość]
-**Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku], 2 [Wzrost Leczenia HP] i 1 [Wrażliwość]
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Wydobycie Paliwa (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zamiatanie Zaułków (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          5 |         +4 |      2 |    1 |
-
-##### Umiejętność: Wywóz Śmieci
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: 333..1973
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
 **Pasywki:**
 

@@ -1,6 +1,6 @@
 # Limbus Company — Intervallo VII: Pamięć doświadczeń — deploymenty misji
 
-Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-27`
 
@@ -10,7 +10,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Ch'unokkun - Obezwładnienie
 
-*Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×37 w 11 spotkaniach (poz. 50) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -76,7 +76,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Ch'unokkun - Pętanie
 
-*Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×37 w 11 spotkaniach (poz. 50) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -144,409 +144,19 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Ch'unokkun - Obezwładnienie ×2 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50); Ch'unokkun - Obezwładnienie ×1 (poz. 50) (wsparcie); Ch'unokkun - Pętanie ×1 (poz. 50) (wsparcie); Ch'unokkun - Obezwładnienie ×1 (poz. 50) (wsparcie); Ch'unokkun - Pętanie ×1 (poz. 50) (wsparcie); Ch'unokkun - Obezwładnienie ×1 (poz. 50) (wsparcie)
 
-#### Ch'unokkun - Obezwładnienie
-
-*Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 56 (+2,88 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                   |
-| Progi przełamania | 60% / 0%                                                                                                                              |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Naciąganie Wiązadeł Ohra (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Cięcie Ścięgna (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Rozdzierające Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Wypalanie Znaku
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Odcięcie Dróg Ucieczki
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
-
-#### Ch'unokkun - Pętanie
-
-*Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 56 (+2,88 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                   |
-| Progi przełamania | 40% / 0%                                                                                                                              |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Powstrzymanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Ucisk na Gardle (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zmiatanie Łowcy
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Wypalanie Znaku
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Odcięcie Dróg Odwrótu
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
+*Opis przy wcześniejszym spotkaniu: Ch'unokkun - Obezwładnienie, Ch'unokkun - Pętanie.*
 
 ### Etap 6 · Zdjęcia
 
 - **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
 
-#### Ch'unokkun - Obezwładnienie
-
-*Wystąpienia: ×3 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 56 (+2,88 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                   |
-| Progi przełamania | 60% / 0%                                                                                                                              |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Naciąganie Wiązadeł Ohra (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Cięcie Ścięgna (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Rozdzierające Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Wypalanie Znaku
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Odcięcie Dróg Ucieczki
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
-
-#### Ch'unokkun - Pętanie
-
-*Wystąpienia: ×3 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 56 (+2,88 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                   |
-| Progi przełamania | 40% / 0%                                                                                                                              |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Powstrzymanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Ucisk na Gardle (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zmiatanie Łowcy
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Wypalanie Znaku
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Odcięcie Dróg Odwrótu
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
+*Opis przy wcześniejszym spotkaniu: Ch'unokkun - Obezwładnienie, Ch'unokkun - Pętanie.*
 
 ### Etap 7 · Konserwy
 
 - **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
 
-#### Ch'unokkun - Obezwładnienie
-
-*Wystąpienia: ×3 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 56 (+2,88 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                   |
-| Progi przełamania | 60% / 0%                                                                                                                              |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Naciąganie Wiązadeł Ohra (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Cięcie Ścięgna (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Rozdzierające Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Wypalanie Znaku
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Odcięcie Dróg Ucieczki
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
-
-#### Ch'unokkun - Pętanie
-
-*Wystąpienia: ×3 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 56 (+2,88 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                   |
-| Progi przełamania | 40% / 0%                                                                                                                              |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Powstrzymanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Ucisk na Gardle (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zmiatanie Łowcy
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Wypalanie Znaku
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Odcięcie Dróg Odwrótu
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
+*Opis przy wcześniejszym spotkaniu: Ch'unokkun - Obezwładnienie, Ch'unokkun - Pętanie.*
 
 ### Etap 8 · Tabu
 
@@ -554,7 +164,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Lodowaty Pracownik 2. Klasy N Corp.
 
-*Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×11 w 2 spotkaniach (poz. 50) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -616,7 +226,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Małomówny Pracownik 2. Klasy N Corp.
 
-*Wystąpienia: ×5 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×11 w 2 spotkaniach (poz. 50) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -680,137 +290,15 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 - **Fala 1:** Lodowaty Pracownik 2. Klasy N Corp. ×3 (poz. 50); Małomówny Pracownik 2. Klasy N Corp. ×3 (poz. 50); Lodowaty Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Małomówny Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Lodowaty Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Małomówny Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Lodowaty Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Małomówny Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie)
 
-#### Lodowaty Pracownik 2. Klasy N Corp.
-
-*Wystąpienia: ×6 (poz. 50) · też jako wsparcie.*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 56 (+2,88 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Obsesja Wywiadowcza                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** - W Starciu z celami mającymi [Zbieranie Informacji]: Moc Bazowa +1 i zadawane obrażenia +10%
-- Początek Tury: zyskaj 1 [Wrażliwość]
-**Efekt Paniki:** - W Starciu z celami mającymi [Zbieranie Informacji]: Moc Bazowa +1 i zadawane obrażenia +20%
-- Początek Tury: zyskaj 2 [Wrażliwość]
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                   |
-| Progi przełamania | 60% / 0%                                                                                                                              |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Uderzenie Narożnikiem Walizki (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Uderzenie z Ciężarem (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Ujęcie Motywu
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Migawka
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | obrona: kontra |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
-
-#### Małomówny Pracownik 2. Klasy N Corp.
-
-*Wystąpienia: ×6 (poz. 50) · też jako wsparcie.*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 56 (+2,88 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Obsesja Wywiadowcza                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** - W Starciu z celami mającymi [Zbieranie Informacji]: Moc Bazowa +1 i zadawane obrażenia +10%
-- Początek Tury: zyskaj 1 [Wrażliwość]
-**Efekt Paniki:** - W Starciu z celami mającymi [Zbieranie Informacji]: Moc Bazowa +1 i zadawane obrażenia +20%
-- Początek Tury: zyskaj 2 [Wrażliwość]
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                   |
-| Progi przełamania | 40% / 0%                                                                                                                              |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Uderzenie Blachą (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Uderzenie w Łeb Gwoździa (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Korekta Ostrości
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Migawka
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | obrona: kontra |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
+*Opis przy wcześniejszym spotkaniu: Lodowaty Pracownik 2. Klasy N Corp., Małomówny Pracownik 2. Klasy N Corp..*
 
 ### Etap 10 · Pościg 2
 
-- **Fala 1:** Zjawisko Rozbłysku — Im Gyeong-eop ×1 (poz. 66); Ch'unokkun - Obezwładnienie ×2 (poz. 50); Ch'unokkun - Pętanie ×2 (poz. 50); jednostka 1460 ×1 (poz. 60) (wsparcie); Lodowaty Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie); Małomówny Pracownik 2. Klasy N Corp. ×1 (poz. 50) (wsparcie)
+- **Fala 1:** Zjawisko Rozbłysku — Im Gyeong-eop ×1 (poz. 66); Ch'unokkun - Obezwładnienie (wariant 2) ×2 (poz. 50); Ch'unokkun - Pętanie (wariant 2) ×2 (poz. 50); jednostka 1460 ×1 (poz. 60) (wsparcie); Lodowaty Pracownik 2. Klasy N Corp. (wariant 2) ×1 (poz. 50) (wsparcie); Małomówny Pracownik 2. Klasy N Corp. (wariant 2) ×1 (poz. 50) (wsparcie)
 
 #### Zjawisko Rozbłysku — Im Gyeong-eop
 
-*Wystąpienia: ×1 (poz. 66).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 66).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -940,9 +428,9 @@ przy spełnieniu poniższych warunków używa wzorca zawierającego Umiejętnoś
 jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niższa niż 5, na koniec Ataku nakłada 1 [Krwawienie] i +2 Licznika [Krwawienie] (1 raz na Umiejętność, 2 razy na turę, priorytet: główny cel)
 - **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie] (1 raz na turę)
 
-#### Ch'unokkun - Obezwładnienie
+#### Ch'unokkun - Obezwładnienie (wariant 2)
 
-*Wystąpienia: ×2 (poz. 50).*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -1007,9 +495,9 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 - **Rozwiewające się wspomnienia** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
 - **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
-#### Ch'unokkun - Pętanie
+#### Ch'unokkun - Pętanie (wariant 2)
 
-*Wystąpienia: ×2 (poz. 50).*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -1076,7 +564,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 #### jednostka 1460
 
-*Wystąpienia: ×1 (poz. 60) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
@@ -1105,9 +593,9 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 - **Od Wspomnienia do Zapisu** — Początek walki: jeżeli pole bitwy wróciło w tej turze z korporacji S do korporacji N, wszystkie Grzeszniki przywracają 15 SP
 
-#### Lodowaty Pracownik 2. Klasy N Corp.
+#### Lodowaty Pracownik 2. Klasy N Corp. (wariant 2)
 
-*Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -1168,9 +656,9 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 - **Rozwiewające się wspomnienia** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
 - **Wykonanie Rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
 
-#### Małomówny Pracownik 2. Klasy N Corp.
+#### Małomówny Pracownik 2. Klasy N Corp. (wariant 2)
 
-*Wystąpienia: ×1 (poz. 50) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -1235,143 +723,13 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 - **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
 
-#### Ch'unokkun - Obezwładnienie
-
-*Wystąpienia: ×3 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 56 (+2,88 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                   |
-| Progi przełamania | 60% / 0%                                                                                                                              |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Naciąganie Wiązadeł Ohra (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Cięcie Ścięgna (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Rozdzierające Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Wypalanie Znaku
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Odcięcie Dróg Ucieczki
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
-
-#### Ch'unokkun - Pętanie
-
-*Wystąpienia: ×3 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 56 (+2,88 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                   |
-| Progi przełamania | 40% / 0%                                                                                                                              |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Powstrzymanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Ucisk na Gardle (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zmiatanie Łowcy
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Wypalanie Znaku
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Odcięcie Dróg Odwrótu
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
+*Opis przy wcześniejszym spotkaniu: Ch'unokkun - Obezwładnienie, Ch'unokkun - Pętanie.*
 
 ### Rozdz. 9.5 — Loch Pamięci doświadczeń
 
 **Rozdz. 9.5 — Loch Pamięci doświadczeń — walki i wydarzenia**
 
-*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
 **Wydarzenie · Wydarzenie Wyboru na Start Lochu Fabularnego** (sektor 1) — *Głębia ???*
 
@@ -1428,11 +786,70 @@ Na nim leżał czerwony dodatek, taki, jaki zawiesza się na dole rękojeści.
 
 **Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia ???*
 
-- **Fala 1:** Pełen Nienawiści Salsu Rodu Ostrza ×4 (poz. 60); Urażony Salsu Rodu Ostrza ×3 (poz. 60); Urażony Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Urażony Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Pełen Nienawiści Salsu Rodu Ostrza ×4 (poz. 60); Pełen Nienawiści Salsu Rodu Ostrza ×3 (poz. 60); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie)
+
+#### Pełen Nienawiści Salsu Rodu Ostrza
+
+*Wystąpienia w tej części: ×56 w 5 spotkaniach (poz. 60) · też jako wsparcie.*
+
+| Parametr          | Wartość                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                     |
+| HP                | 90 (+2,41 za poziom)                                                                                                                  |
+| Szybkość          | 1–4                                                                                                                                   |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                |
+| Progi przełamania | 40% / 0%                                                                                                                              |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                        |
+| Typ paniki        | Zadrza                                                                                                                                |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
+**Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
+
+*Opis:* Główne Ciało
+
+##### Umiejętność: Postawa Uderzeniowa (×3)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Cięcie |          8 |         −4 |      1 |    1 |
+
+##### Umiejętność: Akupunktura (×2)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Cięcie |         12 |         −3 |      2 |    1 |
+
+##### Umiejętność: Seria Cięć
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Cięcie |         13 |         −3 |      3 |    1 |
+
+##### Umiejętność: Kontra
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | obrona: kontra |         16 |         −6 |      1 |    1 |
+
+**Pasywki:**
+
+- **Ostatni Oddech** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
+
+na Początku tury przy 20+ Siły [Oddech] wyposaża „Seria Cięć” w skrajnie lewy Slot
+- **Postawa Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
+
+Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)
+- **Oddech Wzięty Razem** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
+
+na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuje 1 [Wzrost Obrażeń Cięcia] i nakłada +2 Licznika [Krwawienie]
+- **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie]
 
 **Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Głębia ???*
 
-- **Fala 1:** Pełen Nienawiści Salsu Rodu Ostrza ×4 (poz. 60); Urażony Salsu Rodu Ostrza ×3 (poz. 60); Urażony Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Urażony Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Pełen Nienawiści Salsu Rodu Ostrza ×4 (poz. 60); Pełen Nienawiści Salsu Rodu Ostrza ×3 (poz. 60); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Pełen Nienawiści Salsu Rodu Ostrza.*
 
 **Wydarzenie · Przeszłość Kima w bambusowym kapeluszu 1** (sektor 3; ścieżka 1 z 2) — *Głębia ???*
 
@@ -1624,11 +1041,15 @@ Młodzieniec odrzucił dłonią w gestie poganiający, po czym osunął się z p
 
 **Spotkanie 3 · Walka** (sektor 4; ścieżka 1 z 2) — *Głębia ???*
 
-- **Fala 1:** Pełen Nienawiści Salsu Rodu Ostrza ×4 (poz. 60); Urażony Salsu Rodu Ostrza ×3 (poz. 60); Urażony Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Urażony Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Urażony Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Pełen Nienawiści Salsu Rodu Ostrza ×4 (poz. 60); Pełen Nienawiści Salsu Rodu Ostrza ×3 (poz. 60); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Pełen Nienawiści Salsu Rodu Ostrza.*
 
 **Spotkanie 4 · Walka** (sektor 4; ścieżka 2 z 2) — *Głębia ???*
 
-- **Fala 1:** Pełen Nienawiści Salsu Rodu Ostrza ×4 (poz. 60); Urażony Salsu Rodu Ostrza ×3 (poz. 60); Urażony Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Urażony Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Urażony Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Pełen Nienawiści Salsu Rodu Ostrza ×4 (poz. 60); Pełen Nienawiści Salsu Rodu Ostrza ×3 (poz. 60); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Pełen Nienawiści Salsu Rodu Ostrza.*
 
 **Wydarzenie · Przeszłość Kima w bambusowym kapeluszu 3** (sektor 5) — *Głębia ???*
 
@@ -1724,13 +1145,19 @@ Daliśmy nogi, gdy kobieta, nie dawszy nam nawet sekundy na tłumaczenie się, r
 
 - **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
 
+*Opis przy wcześniejszym spotkaniu: Ch'unokkun - Obezwładnienie, Ch'unokkun - Pętanie.*
+
 **Spotkanie 6 · Trudna walka z Anomalią** (sektor 6; ścieżka 2 z 3) — *Głębia ???*
 
 - **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
 
+*Opis przy wcześniejszym spotkaniu: Ch'unokkun - Obezwładnienie, Ch'unokkun - Pętanie.*
+
 **Spotkanie 7 · Trudna walka z Anomalią** (sektor 6; ścieżka 3 z 3) — *Głębia ???*
 
 - **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
+
+*Opis przy wcześniejszym spotkaniu: Ch'unokkun - Obezwładnienie, Ch'unokkun - Pętanie.*
 
 **Wydarzenie · Przeszłość Kima w bambusowym kapeluszu 4** (sektor 7; ścieżka 1 z 2) — *Głębia ???*
 
@@ -1810,6 +1237,8 @@ Ch'unokkuny wyciągnęły ciemnoczerwone liny przewiązane w poprzek piersi, po 
 *Walka po porażce:*
 
 - **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
+
+*Opis przy wcześniejszym spotkaniu: Ch'unokkun - Obezwładnienie, Ch'unokkun - Pętanie.*
 
 **Wydarzenie · Ród Ostrza** (sektor 7; ścieżka 2 z 2) — *Głębia ???*
 
@@ -1909,269 +1338,29 @@ Kim w bambusowym kapeluszu dobył miecza jednym płynnym ruchem i wymierzył w n
 
 *Walka po porażce:*
 
-- **Fala 1:** Pełen Nienawiści Salsu Rodu Ostrza ×4 (poz. 60); Urażony Salsu Rodu Ostrza ×3 (poz. 60); Urażony Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Urażony Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Urażony Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie)
+- **Fala 1:** Pełen Nienawiści Salsu Rodu Ostrza ×4 (poz. 60); Pełen Nienawiści Salsu Rodu Ostrza ×3 (poz. 60); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie); Pełen Nienawiści Salsu Rodu Ostrza ×1 (poz. 60) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Pełen Nienawiści Salsu Rodu Ostrza.*
 
 **Spotkanie 8 · Trudna walka z Anomalią** (sektor 8; ścieżka 1 z 2) — *Głębia ???*
 
 - **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
 
+*Opis przy wcześniejszym spotkaniu: Ch'unokkun - Obezwładnienie, Ch'unokkun - Pętanie.*
+
 **Spotkanie 9 · Trudna walka z Anomalią** (sektor 8; ścieżka 2 z 2) — *Głębia ???*
 
 - **Fala 1:** Ch'unokkun - Obezwładnienie ×3 (poz. 50); Ch'unokkun - Pętanie ×3 (poz. 50)
+
+*Opis przy wcześniejszym spotkaniu: Ch'unokkun - Obezwładnienie, Ch'unokkun - Pętanie.*
 
 **Spotkanie 10 · Walka z bossem** (sektor 9) — *Głębia ???*
 
 - **Fala 1:** Wyobrażony Im Gyeong-eop ×1 (poz. 66)
 
-#### Pełen Nienawiści Salsu Rodu Ostrza
-
-*Wystąpienia: ×28 (poz. 60) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 90 (+2,41 za poziom)                                                                                                                  |
-| Szybkość          | 1–4                                                                                                                                   |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                |
-| Progi przełamania | 40% / 0%                                                                                                                              |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                        |
-| Typ paniki        | Zadrza                                                                                                                                |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Postawa Uderzeniowa (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          8 |         −4 |      1 |    1 |
-
-##### Umiejętność: Akupunktura (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |         12 |         −3 |      2 |    1 |
-
-##### Umiejętność: Seria Cięć
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |         13 |         −3 |      3 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | obrona: kontra |         16 |         −6 |      1 |    1 |
-
-**Pasywki:**
-
-- **Ostatni Oddech** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
-
-na Początku tury przy 20+ Siły [Oddech] wyposaża „Seria Cięć” w skrajnie lewy Slot
-- **Postawa Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
-
-Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)
-- **Oddech Wzięty Razem** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
-
-na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuje 1 [Wzrost Obrażeń Cięcia] i nakłada +2 Licznika [Krwawienie]
-- **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie]
-
-#### Urażony Salsu Rodu Ostrza
-
-*Wystąpienia: ×28 (poz. 60) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 90 (+2,41 za poziom)                                                                                                                  |
-| Szybkość          | 1–4                                                                                                                                   |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                |
-| Progi przełamania | 40% / 0%                                                                                                                              |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                        |
-| Typ paniki        | Zadrza                                                                                                                                |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
-
-*Opis:* Główne Ciało
-
-##### Umiejętność: Postawa Uderzeniowa (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          8 |         −4 |      1 |    1 |
-
-##### Umiejętność: Akupunktura (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |         12 |         −3 |      2 |    1 |
-
-##### Umiejętność: Seria Cięć
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |         13 |         −3 |      3 |    1 |
-
-##### Umiejętność: Kontra
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | obrona: kontra |         16 |         −6 |      1 |    1 |
-
-**Pasywki:**
-
-- **Ostatni Oddech** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
-
-na Początku tury przy 20+ Siły [Oddech] wyposaża „Seria Cięć” w skrajnie lewy Slot
-- **Postawa Salsu** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
-
-Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)
-- **Oddech Wzięty Razem** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
-
-na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuje 1 [Wzrost Obrażeń Cięcia] i nakłada +2 Licznika [Krwawienie]
-- **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie]
-
-#### Ch'unokkun - Obezwładnienie
-
-*Wystąpienia: ×18 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 56 (+2,88 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                   |
-| Progi przełamania | 60% / 0%                                                                                                                              |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Naciąganie Wiązadeł Ohra (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Cięcie Ścięgna (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Rozdzierające Cięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Wypalanie Znaku
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Odcięcie Dróg Ucieczki
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
-
-#### Ch'unokkun - Pętanie
-
-*Wystąpienia: ×18 (poz. 50).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 56 (+2,88 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                   |
-| Progi przełamania | 40% / 0%                                                                                                                              |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Powstrzymanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Ucisk na Gardle (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zmiatanie Łowcy
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Wypalanie Znaku
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Odcięcie Dróg Odwrótu
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wykonanie Rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
-
 #### Wyobrażony Im Gyeong-eop
 
-*Wystąpienia: ×1 (poz. 66).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 66).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |

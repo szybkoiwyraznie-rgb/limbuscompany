@@ -1,6 +1,6 @@
 # Limbus Company — Canto III: Unikający — deploymenty misji
 
-Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Canto III (`1-3`)
 
@@ -11,7 +11,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Chuligan Liczący Liczby
 
-*Wystąpienia: ×3 (poz. 16).*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 16).*
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
@@ -37,7 +37,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Ostry Chuligan
 
-*Wystąpienia: ×2 (poz. 16).*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 16).*
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
@@ -63,7 +63,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Chuligan z Wielkim Łbem
 
-*Wystąpienia: ×2 (poz. 16).*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 16).*
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
@@ -101,7 +101,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Wygłodniały Chuligan
 
-*Wystąpienia: ×1 (poz. 16).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 16).*
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
@@ -131,7 +131,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Spokojny Strażnik Punktu Kontrolnego K Corp.
 
-*Wystąpienia: ×4 (poz. 20) · też jako wsparcie.*
+*Wystąpienia w tej części: ×10 w 3 spotkaniach (poz. 18, 19, 20) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -180,7 +180,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Cichy Strażnik Punktu Kontrolnego K Corp.
 
-*Wystąpienia: ×4 (poz. 20) · też jako wsparcie.*
+*Wystąpienia w tej części: ×10 w 3 spotkaniach (poz. 18, 19, 20) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -231,107 +231,11 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Fala 1:** Spokojny Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 18); Cichy Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 18); Spokojny Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 18) (wsparcie); Cichy Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 18) (wsparcie); Prostolinijny Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 18) (wsparcie); Solidny Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 18) (wsparcie)
 
-#### Spokojny Strażnik Punktu Kontrolnego K Corp.
-
-*Wystąpienia: ×3 (poz. 18) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 3                                                                   |
-| HP                | 52 (+1,79 za poziom)                                                |
-| Szybkość          | 2–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Szturm (×3)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +2 |      3 |    1 |
-
-##### Umiejętność: Stłumienie
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +8 |      1 |    1 |
-
-##### Umiejętność: Aktywacja Pocisków HP
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |        +10 |      1 |    1 |
-
-##### Umiejętność: Unieszkodliwienie Celu
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +2 |      3 |    1 |
-
-**Pasywki:**
-
-- **Pociski HP** — na początku tury przywraca 15 HP
-przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-
-#### Cichy Strażnik Punktu Kontrolnego K Corp.
-
-*Wystąpienia: ×3 (poz. 18) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 3                                                                   |
-| HP                | 52 (+1,79 za poziom)                                                |
-| Szybkość          | 2–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Stłumienie (×3)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +8 |      1 |    1 |
-
-##### Umiejętność: Szturm
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +2 |      3 |    1 |
-
-##### Umiejętność: Aktywacja Pocisków HP
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |        +10 |      1 |    1 |
-
-##### Umiejętność: Unieszkodliwienie Celu
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +2 |      3 |    1 |
-
-**Pasywki:**
-
-- **Pociski HP** — na początku tury przywraca 15 HP
-przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
+*Opis przy wcześniejszym spotkaniu: Spokojny Strażnik Punktu Kontrolnego K Corp., Cichy Strażnik Punktu Kontrolnego K Corp..*
 
 #### Prostolinijny Strażnik Punktu Kontrolnego K Corp.
 
-*Wystąpienia: ×1 (poz. 18) · też jako wsparcie.*
+*Wystąpienia w tej części: ×3 w 2 spotkaniach (poz. 18, 19) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -374,7 +278,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Solidny Strażnik Punktu Kontrolnego K Corp.
 
-*Wystąpienia: ×1 (poz. 18) · też jako wsparcie.*
+*Wystąpienia w tej części: ×3 w 2 spotkaniach (poz. 18, 19) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -419,189 +323,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Fala 1:** Spokojny Strażnik Punktu Kontrolnego K Corp. ×2 (poz. 19); Cichy Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 19); Prostolinijny Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 19); Solidny Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 19); Spokojny Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 19) (wsparcie); Cichy Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 19) (wsparcie); Cichy Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 19) (wsparcie); Prostolinijny Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 19) (wsparcie); Solidny Strażnik Punktu Kontrolnego K Corp. ×1 (poz. 19) (wsparcie)
 
-#### Spokojny Strażnik Punktu Kontrolnego K Corp.
-
-*Wystąpienia: ×3 (poz. 19) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 3                                                                   |
-| HP                | 52 (+1,79 za poziom)                                                |
-| Szybkość          | 2–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Szturm (×3)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +2 |      3 |    1 |
-
-##### Umiejętność: Stłumienie
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +8 |      1 |    1 |
-
-##### Umiejętność: Aktywacja Pocisków HP
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |        +10 |      1 |    1 |
-
-##### Umiejętność: Unieszkodliwienie Celu
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +2 |      3 |    1 |
-
-**Pasywki:**
-
-- **Pociski HP** — na początku tury przywraca 15 HP
-przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-
-#### Cichy Strażnik Punktu Kontrolnego K Corp.
-
-*Wystąpienia: ×3 (poz. 19) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 3                                                                   |
-| HP                | 52 (+1,79 za poziom)                                                |
-| Szybkość          | 2–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Stłumienie (×3)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +8 |      1 |    1 |
-
-##### Umiejętność: Szturm
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +2 |      3 |    1 |
-
-##### Umiejętność: Aktywacja Pocisków HP
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |        +10 |      1 |    1 |
-
-##### Umiejętność: Unieszkodliwienie Celu
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +2 |      3 |    1 |
-
-**Pasywki:**
-
-- **Pociski HP** — na początku tury przywraca 15 HP
-przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-
-#### Prostolinijny Strażnik Punktu Kontrolnego K Corp.
-
-*Wystąpienia: ×2 (poz. 19) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 3                                                                   |
-| HP                | 70 (+2,41 za poziom)                                                |
-| Szybkość          | 1–2                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Aktywacja Pocisków HP (×3)
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |        +10 |      1 |    1 |
-
-##### Umiejętność: Defend
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +4 |      1 |    1 |
-
-##### Umiejętność: Osłona
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Pociski HP** — na początku tury przywraca 15 HP
-przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-
-#### Solidny Strażnik Punktu Kontrolnego K Corp.
-
-*Wystąpienia: ×2 (poz. 19) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 3                                                                   |
-| HP                | 70 (+2,41 za poziom)                                                |
-| Szybkość          | 1–2                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Kłucie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Aktywacja Pocisków HP (×2)
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         10 |        +10 |      1 |    1 |
-
-##### Umiejętność: Powstrzymanie (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          6 |         +2 |      2 |    1 |
-
-##### Umiejętność: Unieszkodliwienie Celu
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +2 |      3 |    1 |
-
-**Pasywki:**
-
-- **Pociski HP** — na początku tury przywraca 15 HP
-przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
+*Opis przy wcześniejszym spotkaniu: Spokojny Strażnik Punktu Kontrolnego K Corp., Cichy Strażnik Punktu Kontrolnego K Corp., Prostolinijny Strażnik Punktu Kontrolnego K Corp., Solidny Strażnik Punktu Kontrolnego K Corp..*
 
 ### Etap 3-10 · Inkwizytorzy
 
@@ -609,7 +331,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Hołdujący Inkwizytor N Corp.
 
-*Wystąpienia: ×6 (poz. 22) · też jako wsparcie.*
+*Wystąpienia w tej części: ×36 w 16 spotkaniach (poz. 20, 21, 22, 23, 24, 25, 26, 27) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -654,51 +376,11 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Fala 1:** Hołdujący Inkwizytor N Corp. ×3 (poz. 20)
 - **Fala 2:** Hołdujący Inkwizytor N Corp. ×2 (poz. 20); Uległy Inkwizytor N Corp. ×2 (poz. 20)
 
-#### Hołdujący Inkwizytor N Corp.
-
-*Wystąpienia: ×5 (poz. 20).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 4                                                                   |
-| HP                | 44 (+1,52 za poziom)                                                |
-| Szybkość          | 3–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Wbicie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +3 |      3 |    1 |
-
-##### Umiejętność: Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp..*
 
 #### Uległy Inkwizytor N Corp.
 
-*Wystąpienia: ×2 (poz. 20).*
+*Wystąpienia w tej części: ×28 w 16 spotkaniach (poz. 20, 21, 22, 23, 24, 25, 26, 27) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -742,93 +424,11 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Fala 1:** Hołdujący Inkwizytor N Corp. ×2 (poz. 21); Uległy Inkwizytor N Corp. ×2 (poz. 21); Hołdujący Inkwizytor N Corp. ×1 (poz. 21) (wsparcie); Uległy Inkwizytor N Corp. ×1 (poz. 21) (wsparcie); Służący Inkwizytor N Corp. ×1 (poz. 21) (wsparcie); Hołdujący Inkwizytor N Corp. ×1 (poz. 21) (wsparcie); Uległy Inkwizytor N Corp. ×1 (poz. 21) (wsparcie)
 
-#### Hołdujący Inkwizytor N Corp.
-
-*Wystąpienia: ×4 (poz. 21) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 4                                                                   |
-| HP                | 44 (+1,52 za poziom)                                                |
-| Szybkość          | 3–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Wbicie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +3 |      3 |    1 |
-
-##### Umiejętność: Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-
-#### Uległy Inkwizytor N Corp.
-
-*Wystąpienia: ×4 (poz. 21) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 4                                                                   |
-| HP                | 44 (+1,52 za poziom)                                                |
-| Szybkość          | 3–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 40% / 20%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Stukanie (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +2 |      2 |    1 |
-
-##### Umiejętność: Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp..*
 
 #### Służący Inkwizytor N Corp.
 
-*Wystąpienia: ×1 (poz. 21) · też jako wsparcie.*
+*Wystąpienia w tej części: ×47 w 21 spotkaniach (poz. 21, 23, 24, 25, 26, 27, 28) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -872,93 +472,11 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Fala 1:** Hołdujący Inkwizytor N Corp. ×2 (poz. 22); Uległy Inkwizytor N Corp. ×2 (poz. 22); Hołdujący Inkwizytor N Corp. ×1 (poz. 22) (wsparcie); Uległy Inkwizytor N Corp. ×1 (poz. 22) (wsparcie); Torturujący Inkwizytor N Corp. ×1 (poz. 22) (wsparcie); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 22) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 22) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 22) (wsparcie); Guido Wytrwały ×1 (poz. 22) (wsparcie)
 
-#### Hołdujący Inkwizytor N Corp.
-
-*Wystąpienia: ×3 (poz. 22) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 4                                                                   |
-| HP                | 44 (+1,52 za poziom)                                                |
-| Szybkość          | 3–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Wbicie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +3 |      3 |    1 |
-
-##### Umiejętność: Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-
-#### Uległy Inkwizytor N Corp.
-
-*Wystąpienia: ×3 (poz. 22) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 4                                                                   |
-| HP                | 44 (+1,52 za poziom)                                                |
-| Szybkość          | 3–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 40% / 20%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Stukanie (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +2 |      2 |    1 |
-
-##### Umiejętność: Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp..*
 
 #### Torturujący Inkwizytor N Corp.
 
-*Wystąpienia: ×1 (poz. 22) · też jako wsparcie.*
+*Wystąpienia w tej części: ×15 w 13 spotkaniach (poz. 22, 24, 25, 26, 27, 28) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -1007,7 +525,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Przesłuchujący Inkwizytor N Corp.
 
-*Wystąpienia: ×1 (poz. 22) · też jako wsparcie.*
+*Wystąpienia w tej części: ×15 w 12 spotkaniach (poz. 22, 24, 25, 26, 27, 28) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -1056,7 +574,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Obsesyjny Inkwizytor N Corp.
 
-*Wystąpienia: ×1 (poz. 22) · też jako wsparcie.*
+*Wystąpienia w tej części: ×20 w 13 spotkaniach (poz. 22, 24, 25, 26, 27, 28) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -1105,7 +623,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Najwyższej Radości Inkwizytor N Corp.
 
-*Wystąpienia: ×1 (poz. 22) · też jako wsparcie.*
+*Wystąpienia w tej części: ×21 w 14 spotkaniach (poz. 22, 24, 25, 26, 27, 28) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -1154,7 +672,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Guido Wytrwały
 
-*Wystąpienia: ×1 (poz. 22) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 22) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                            |
 | ----------------- | ------------------------------------------------------------------ |
@@ -1214,423 +732,23 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 - **Fala 1:** Hołdujący Inkwizytor N Corp. ×2 (poz. 25); Uległy Inkwizytor N Corp. ×2 (poz. 25); Hołdujący Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Uległy Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Torturujący Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 25) (wsparcie)
 
-#### Hołdujący Inkwizytor N Corp.
-
-*Wystąpienia: ×3 (poz. 25) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 4                                                                   |
-| HP                | 44 (+1,52 za poziom)                                                |
-| Szybkość          | 3–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Wbicie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +3 |      3 |    1 |
-
-##### Umiejętność: Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-
-#### Uległy Inkwizytor N Corp.
-
-*Wystąpienia: ×3 (poz. 25) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 4                                                                   |
-| HP                | 44 (+1,52 za poziom)                                                |
-| Szybkość          | 3–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 40% / 20%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Stukanie (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +2 |      2 |    1 |
-
-##### Umiejętność: Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-
-#### Torturujący Inkwizytor N Corp.
-
-*Wystąpienia: ×1 (poz. 25) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 5                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. —                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Surowe Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Ośmielasz Się! (×2)
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Agresywne Kazanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Bezwzględna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Przesłuchujący Inkwizytor N Corp.
-
-*Wystąpienia: ×1 (poz. 25) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 5                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Zamaszyste Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +5 |      2 |    1 |
-
-##### Umiejętność: Ośmielasz Się! (×2)
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Przytłaczające Kazanie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Bezwzględna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Torturujący Inkwizytor N Corp., Przesłuchujący Inkwizytor N Corp..*
 
 ### Etap 3-15 · Oczyszczenie
 
 - **Fala 1:** Hołdujący Inkwizytor N Corp. ×2 (poz. 23); Uległy Inkwizytor N Corp. ×2 (poz. 23)
 
-#### Hołdujący Inkwizytor N Corp.
-
-*Wystąpienia: ×2 (poz. 23).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 4                                                                   |
-| HP                | 44 (+1,52 za poziom)                                                |
-| Szybkość          | 3–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Wbicie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +3 |      3 |    1 |
-
-##### Umiejętność: Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-
-#### Uległy Inkwizytor N Corp.
-
-*Wystąpienia: ×2 (poz. 23).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 4                                                                   |
-| HP                | 44 (+1,52 za poziom)                                                |
-| Szybkość          | 3–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 40% / 20%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Stukanie (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +2 |      2 |    1 |
-
-##### Umiejętność: Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp..*
 
 ### Etap 3-16 · Odwaga
 
 - **Fala 1:** Służący Inkwizytor N Corp. ×2 (poz. 24); Torturujący Inkwizytor N Corp. ×1 (poz. 24); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 24); Torturujący Inkwizytor N Corp. ×1 (poz. 24) (wsparcie); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 24) (wsparcie); Sadystyczny Inkwizytor N Corp. ×1 (poz. 24) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 24) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 24) (wsparcie)
 
-#### Służący Inkwizytor N Corp.
-
-*Wystąpienia: ×2 (poz. 24).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 4                                                                   |
-| HP                | 44 (+1,52 za poziom)                                                |
-| Szybkość          | 3–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 50% / 25%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-
-#### Torturujący Inkwizytor N Corp.
-
-*Wystąpienia: ×2 (poz. 24) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 5                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. —                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Surowe Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Ośmielasz Się! (×2)
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Agresywne Kazanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Bezwzględna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Przesłuchujący Inkwizytor N Corp.
-
-*Wystąpienia: ×2 (poz. 24) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 5                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Zamaszyste Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +5 |      2 |    1 |
-
-##### Umiejętność: Ośmielasz Się! (×2)
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Przytłaczające Kazanie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Bezwzględna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+*Opis przy wcześniejszym spotkaniu: Służący Inkwizytor N Corp., Torturujący Inkwizytor N Corp., Przesłuchujący Inkwizytor N Corp., Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp..*
 
 #### Sadystyczny Inkwizytor N Corp.
 
-*Wystąpienia: ×1 (poz. 24) · też jako wsparcie.*
+*Wystąpienia w tej części: ×37 w 19 spotkaniach (poz. 24, 25, 26, 27, 28) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -1671,104 +789,6 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 | Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Obsesyjny Inkwizytor N Corp.
-
-*Wystąpienia: ×1 (poz. 24) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 6                                                                   |
-| HP                | 77 (+2,66 za poziom)                                                |
-| Szybkość          | 2–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Przebijający Gwóźdź (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Twarda Wiara (×2)
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Zbiórka
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Masywna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          7 |         −2 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Najwyższej Radości Inkwizytor N Corp.
-
-*Wystąpienia: ×1 (poz. 24) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 6                                                                   |
-| HP                | 77 (+2,66 za poziom)                                                |
-| Szybkość          | 2–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Panujący Młot (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Twarda Wiara (×2)
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Jedność
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Masywna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          7 |         −2 |      3 |    1 |
 
 **Pasywki:**
 
@@ -1779,296 +799,11 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 - **Fala 1:** Służący Inkwizytor N Corp. ×2 (poz. 25); Torturujący Inkwizytor N Corp. ×1 (poz. 25); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 25); Służący Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Torturujący Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Sadystyczny Inkwizytor N Corp. ×2 (poz. 25) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Nieustraszony Inkwizytor N Corp. ×1 (poz. 25) (wsparcie)
 
-#### Służący Inkwizytor N Corp.
-
-*Wystąpienia: ×3 (poz. 25) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 4                                                                   |
-| HP                | 44 (+1,52 za poziom)                                                |
-| Szybkość          | 3–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 50% / 25%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-
-#### Torturujący Inkwizytor N Corp.
-
-*Wystąpienia: ×2 (poz. 25) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 5                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. —                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Surowe Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Ośmielasz Się! (×2)
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Agresywne Kazanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Bezwzględna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Przesłuchujący Inkwizytor N Corp.
-
-*Wystąpienia: ×2 (poz. 25) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 5                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Zamaszyste Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +5 |      2 |    1 |
-
-##### Umiejętność: Ośmielasz Się! (×2)
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Przytłaczające Kazanie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Bezwzględna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Obsesyjny Inkwizytor N Corp.
-
-*Wystąpienia: ×2 (poz. 25) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 6                                                                   |
-| HP                | 77 (+2,66 za poziom)                                                |
-| Szybkość          | 2–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Przebijający Gwóźdź (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Twarda Wiara (×2)
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Zbiórka
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Masywna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          7 |         −2 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Najwyższej Radości Inkwizytor N Corp.
-
-*Wystąpienia: ×2 (poz. 25) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 6                                                                   |
-| HP                | 77 (+2,66 za poziom)                                                |
-| Szybkość          | 2–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Panujący Młot (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Twarda Wiara (×2)
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Jedność
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Masywna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          7 |         −2 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Sadystyczny Inkwizytor N Corp.
-
-*Wystąpienia: ×2 (poz. 25) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 5                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Surowe Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Zamaszyste Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +5 |      2 |    1 |
-
-##### Umiejętność: Przytłaczające Kazanie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Bezwzględna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+*Opis przy wcześniejszym spotkaniu: Służący Inkwizytor N Corp., Torturujący Inkwizytor N Corp., Przesłuchujący Inkwizytor N Corp., Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp..*
 
 #### Nieustraszony Inkwizytor N Corp.
 
-*Wystąpienia: ×1 (poz. 25) · też jako wsparcie.*
+*Wystąpienia w tej części: ×13 w 8 spotkaniach (poz. 25, 27) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -2117,340 +852,13 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 ### Etap 3-18 · Pożoga 2
 
-- **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 27); Uległy Inkwizytor N Corp. ×1 (poz. 27); Torturujący Inkwizytor N Corp. ×1 (poz. 27); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 27); Sadystyczny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Guido Wytrwały ×1 (poz. 27) (wsparcie)
+- **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 27); Uległy Inkwizytor N Corp. ×1 (poz. 27); Torturujący Inkwizytor N Corp. ×1 (poz. 27); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 27); Sadystyczny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Guido Wytrwały (wariant 2) ×1 (poz. 27) (wsparcie)
 
-#### Hołdujący Inkwizytor N Corp.
+*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Torturujący Inkwizytor N Corp., Przesłuchujący Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp., Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp..*
 
-*Wystąpienia: ×1 (poz. 27).*
+#### Guido Wytrwały (wariant 2)
 
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 4                                                                   |
-| HP                | 44 (+1,52 za poziom)                                                |
-| Szybkość          | 3–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Wbicie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +3 |      3 |    1 |
-
-##### Umiejętność: Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-
-#### Uległy Inkwizytor N Corp.
-
-*Wystąpienia: ×1 (poz. 27).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 4                                                                   |
-| HP                | 44 (+1,52 za poziom)                                                |
-| Szybkość          | 3–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 40% / 20%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Stukanie (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +2 |      2 |    1 |
-
-##### Umiejętność: Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-
-#### Torturujący Inkwizytor N Corp.
-
-*Wystąpienia: ×1 (poz. 27).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 5                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. —                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Surowe Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Ośmielasz Się! (×2)
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Agresywne Kazanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Bezwzględna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Przesłuchujący Inkwizytor N Corp.
-
-*Wystąpienia: ×2 (poz. 27) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 5                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Zamaszyste Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +5 |      2 |    1 |
-
-##### Umiejętność: Ośmielasz Się! (×2)
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Przytłaczające Kazanie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Bezwzględna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Sadystyczny Inkwizytor N Corp.
-
-*Wystąpienia: ×1 (poz. 27) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 5                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Surowe Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Zamaszyste Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +5 |      2 |    1 |
-
-##### Umiejętność: Przytłaczające Kazanie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Bezwzględna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Obsesyjny Inkwizytor N Corp.
-
-*Wystąpienia: ×2 (poz. 27) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 6                                                                   |
-| HP                | 77 (+2,66 za poziom)                                                |
-| Szybkość          | 2–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Przebijający Gwóźdź (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Twarda Wiara (×2)
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Zbiórka
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Masywna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          7 |         −2 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Najwyższej Radości Inkwizytor N Corp.
-
-*Wystąpienia: ×2 (poz. 27) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 6                                                                   |
-| HP                | 77 (+2,66 za poziom)                                                |
-| Szybkość          | 2–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Panujący Młot (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Twarda Wiara (×2)
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Jedność
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Masywna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          7 |         −2 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Guido Wytrwały
-
-*Wystąpienia: ×1 (poz. 27) · też jako wsparcie.*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 27) · też jako wsparcie.*
 
 | Parametr          | Wartość                                                            |
 | ----------------- | ------------------------------------------------------------------ |
@@ -2529,705 +937,160 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 - **Fala 1:** Służący Inkwizytor N Corp. ×3 (poz. 25); Sadystyczny Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Sadystyczny Inkwizytor N Corp. ×1 (poz. 25) (wsparcie); Sadystyczny Inkwizytor N Corp. ×1 (poz. 25) (wsparcie)
 
-#### Służący Inkwizytor N Corp.
-
-*Wystąpienia: ×3 (poz. 25).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 4                                                                   |
-| HP                | 44 (+1,52 za poziom)                                                |
-| Szybkość          | 3–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 50% / 25%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-
-#### Sadystyczny Inkwizytor N Corp.
-
-*Wystąpienia: ×3 (poz. 25) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 5                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Surowe Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Zamaszyste Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +5 |      2 |    1 |
-
-##### Umiejętność: Przytłaczające Kazanie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Bezwzględna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+*Opis przy wcześniejszym spotkaniu: Służący Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp..*
 
 ### Etap 3-20 · Podziemny korytarz
 
 - **Fala 1:** Służący Inkwizytor N Corp. ×2 (poz. 26); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 26); Torturujący Inkwizytor N Corp. ×1 (poz. 26)
 - **Fala 2:** Sadystyczny Inkwizytor N Corp. ×2 (poz. 26); Obsesyjny Inkwizytor N Corp. ×1 (poz. 26); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 26)
 
-#### Służący Inkwizytor N Corp.
-
-*Wystąpienia: ×2 (poz. 26).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 4                                                                   |
-| HP                | 44 (+1,52 za poziom)                                                |
-| Szybkość          | 3–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 50% / 25%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-
-#### Przesłuchujący Inkwizytor N Corp.
-
-*Wystąpienia: ×1 (poz. 26).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 5                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Zamaszyste Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +5 |      2 |    1 |
-
-##### Umiejętność: Ośmielasz Się! (×2)
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Przytłaczające Kazanie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Bezwzględna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Torturujący Inkwizytor N Corp.
-
-*Wystąpienia: ×1 (poz. 26).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 5                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. —                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Surowe Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Ośmielasz Się! (×2)
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Agresywne Kazanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Bezwzględna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Sadystyczny Inkwizytor N Corp.
-
-*Wystąpienia: ×2 (poz. 26).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 5                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Surowe Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Zamaszyste Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +5 |      2 |    1 |
-
-##### Umiejętność: Przytłaczające Kazanie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Bezwzględna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Obsesyjny Inkwizytor N Corp.
-
-*Wystąpienia: ×1 (poz. 26).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 6                                                                   |
-| HP                | 77 (+2,66 za poziom)                                                |
-| Szybkość          | 2–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Przebijający Gwóźdź (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Twarda Wiara (×2)
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Zbiórka
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Masywna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          7 |         −2 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Najwyższej Radości Inkwizytor N Corp.
-
-*Wystąpienia: ×1 (poz. 26).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 6                                                                   |
-| HP                | 77 (+2,66 za poziom)                                                |
-| Szybkość          | 2–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Panujący Młot (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Twarda Wiara (×2)
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Jedność
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Masywna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          7 |         −2 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+*Opis przy wcześniejszym spotkaniu: Służący Inkwizytor N Corp., Przesłuchujący Inkwizytor N Corp., Torturujący Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp., Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp..*
 
 ### Etap 3-21 · Podziemny korytarz 2
 
 - **Fala 1:** Przesłuchujący Inkwizytor N Corp. ×1 (poz. 25); Torturujący Inkwizytor N Corp. ×1 (poz. 27); Sadystyczny Inkwizytor N Corp. ×3 (poz. 27)
 - **Fala 2:** Obsesyjny Inkwizytor N Corp. ×2 (poz. 27); Najwyższej Radości Inkwizytor N Corp. ×2 (poz. 27); Nieustraszony Inkwizytor N Corp. ×1 (poz. 27)
 
-#### Przesłuchujący Inkwizytor N Corp.
-
-*Wystąpienia: ×1 (poz. 25).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 5                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Zamaszyste Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +5 |      2 |    1 |
-
-##### Umiejętność: Ośmielasz Się! (×2)
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Przytłaczające Kazanie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Bezwzględna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Torturujący Inkwizytor N Corp.
-
-*Wystąpienia: ×1 (poz. 27).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 5                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. —                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Surowe Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Ośmielasz Się! (×2)
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Agresywne Kazanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Bezwzględna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Sadystyczny Inkwizytor N Corp.
-
-*Wystąpienia: ×3 (poz. 27).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 5                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Surowe Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Zamaszyste Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +5 |      2 |    1 |
-
-##### Umiejętność: Przytłaczające Kazanie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Bezwzględna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Obsesyjny Inkwizytor N Corp.
-
-*Wystąpienia: ×2 (poz. 27).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 6                                                                   |
-| HP                | 77 (+2,66 za poziom)                                                |
-| Szybkość          | 2–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Przebijający Gwóźdź (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Twarda Wiara (×2)
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Zbiórka
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Masywna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          7 |         −2 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Najwyższej Radości Inkwizytor N Corp.
-
-*Wystąpienia: ×2 (poz. 27).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 6                                                                   |
-| HP                | 77 (+2,66 za poziom)                                                |
-| Szybkość          | 2–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Panujący Młot (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Twarda Wiara (×2)
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Jedność
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Masywna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          7 |         −2 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Nieustraszony Inkwizytor N Corp.
-
-*Wystąpienia: ×1 (poz. 27).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 6                                                                   |
-| HP                | 77 (+2,66 za poziom)                                                |
-| Szybkość          | 2–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Przebijający Gwóźdź (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Panujący Młot (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Zbiórka
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Masywna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          7 |         −2 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+*Opis przy wcześniejszym spotkaniu: Przesłuchujący Inkwizytor N Corp., Torturujący Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp., Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp., Nieustraszony Inkwizytor N Corp..*
 
 ### Etap 3-22 · Filia K-02
 
 **Loch — walki i wydarzenia**
 
-*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Karty wszystkich przeciwników lochu — poniżej.*
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
 **Spotkanie 1 · Walka z Anomalią** (piętro 1, sektor 1) — *Wejście do piwnicy*
 
 - **Fala 1:** Peccatulum Gniewu ×2 (poz. 23); Peccatulum Pychy ×1 (poz. 23)
 
+#### Peccatulum Gniewu
+
+*Wystąpienia w tej części: ×13 w 8 spotkaniach (poz. 23, 24, 25, 26, 28).*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Poziom      | 5                     |
+| HP          | 33 (+0,79 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
+| Szybkość          | 2–5                                                                                                                                                      |
+| Progi przełamania | 60%                                                                                                                                                      |
+| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Wypalanie (×3)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
+
+##### Umiejętność: Wybuchowy Gniew
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
+
+#### Peccatulum Pychy
+
+*Wystąpienia w tej części: ×13 w 9 spotkaniach (poz. 23, 24, 25, 26, 28) · też jako wsparcie.*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Poziom      | 10                    |
+| HP          | 33 (+0,67 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                          |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                |
+| HP                | 33 (+0,67 za poziom)                                                                                                                             |
+| Szybkość          | 3–5                                                                                                                                              |
+| Progi przełamania | 40%                                                                                                                                              |
+| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Grinding
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Cięcie |          3 |         +4 |      1 |    1 |
+
+##### Umiejętność: Dumne Miażdżenie
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Cięcie |          3 |         +2 |      2 |    1 |
+
 **Spotkanie 2 · Walka z Anomalią** (piętro 1, sektor 1) — *Wejście do piwnicy*
 
 - **Fala 1:** Peccatulum Gniewu ×1 (poz. 23); Peccatulum Żądzy ×1 (poz. 23); Peccatulum Pychy ×1 (poz. 23)
 
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Pychy.*
+
+#### Peccatulum Żądzy
+
+*Wystąpienia w tej części: ×19 w 12 spotkaniach (poz. 23, 24, 25, 26, 28, 29) · też jako wsparcie.*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Poziom      | 10                    |
+| HP          | 33 (+0,67 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                            |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                  |
+| HP                | 33 (+0,67 za poziom)                                                                                                                               |
+| Szybkość          | 1–3                                                                                                                                                |
+| Progi przełamania | 50%                                                                                                                                                |
+| Odporności        | Cięcie ×2; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Ściągnięcie
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Obuch |          1 |         +8 |      1 |    1 |
+
+##### Umiejętność: Przebijające Pożądanie
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
+
 **Spotkanie 3 · Walka** (piętro 1, sektor 1) — *Wejście do piwnicy*
 
 - **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 23); Uległy Inkwizytor N Corp. ×1 (poz. 23); Służący Inkwizytor N Corp. ×1 (poz. 23)
+
+*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Służący Inkwizytor N Corp..*
 
 **Wydarzenie · Stary Pokój z Mechanizmem Zegarowym** (piętro 1, sektor 2; ścieżka 1 z 3) — *Maszynownia*
 
@@ -3290,13 +1153,19 @@ Grzesznicy i ja prędko ewakuowaliśmy pokój, lecz nie bez szkód.
 
 - **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 24); Uległy Inkwizytor N Corp. ×1 (poz. 24); Służący Inkwizytor N Corp. ×2 (poz. 24)
 
+*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Służący Inkwizytor N Corp..*
+
 **Spotkanie 5 · Walka z Anomalią** (piętro 1, sektor 2; ścieżka 3 z 3) — *Maszynownia*
 
 - **Fala 1:** Peccatulum Gniewu ×2 (poz. 23); Peccatulum Żądzy ×1 (poz. 23)
 
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Żądzy.*
+
 **Spotkanie 6 · Walka z Anomalią** (piętro 1, sektor 3) — *Strefa izolacji*
 
 - **Fala 1:** Peccatulum Żądzy ×2 (poz. 24); Peccatulum Pychy ×1 (poz. 24)
+
+*Opis przy wcześniejszym spotkaniu: Peccatulum Żądzy, Peccatulum Pychy.*
 
 **Wydarzenie · Pierwsza Brama** (piętro 1, sektor 3) — *Brama 1*
 
@@ -3327,6 +1196,8 @@ Rozbijamy ich na wprost.
 - **Fala 2:** Przesłuchujący Inkwizytor N Corp. ×1 (poz. 25); Torturujący Inkwizytor N Corp. ×1 (poz. 25); Hołdujący Inkwizytor N Corp. ×1 (poz. 25); Uległy Inkwizytor N Corp. ×1 (poz. 25)
 - **Fala 3:** Nieustraszony Inkwizytor N Corp. ×2 (poz. 25); Sadystyczny Inkwizytor N Corp. ×2 (poz. 25)
 
+*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Służący Inkwizytor N Corp., Przesłuchujący Inkwizytor N Corp., Torturujący Inkwizytor N Corp., Nieustraszony Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp..*
+
 **Pierwsza Brama — ciąg dalszy** *(po wyborze „Uderzamy od tyłu.”)*
 
 Las jest dość gęsty, lecz nie pozbawiony szczelin.
@@ -3349,6 +1220,8 @@ Gdy pokonamy nadchodzących, będzie można przejść.
 - **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 25); Uległy Inkwizytor N Corp. ×1 (poz. 25); Torturujący Inkwizytor N Corp. ×1 (poz. 25); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 25)
 - **Fala 2:** Nieustraszony Inkwizytor N Corp. ×2 (poz. 25); Sadystyczny Inkwizytor N Corp. ×2 (poz. 25)
 
+*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Torturujący Inkwizytor N Corp., Przesłuchujący Inkwizytor N Corp., Nieustraszony Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp..*
+
 *Porażka:* Grzesznik powoli wszedł w las.  
 Niebawem przy bramie wybuchło zamieszanie.
 
@@ -3365,6 +1238,8 @@ Niebawem przy bramie wybuchło zamieszanie.
 - **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 25); Uległy Inkwizytor N Corp. ×1 (poz. 25); Służący Inkwizytor N Corp. ×1 (poz. 25)
 - **Fala 2:** Przesłuchujący Inkwizytor N Corp. ×1 (poz. 25); Torturujący Inkwizytor N Corp. ×1 (poz. 25); Hołdujący Inkwizytor N Corp. ×1 (poz. 25); Uległy Inkwizytor N Corp. ×1 (poz. 25)
 - **Fala 3:** Nieustraszony Inkwizytor N Corp. ×2 (poz. 25); Sadystyczny Inkwizytor N Corp. ×2 (poz. 25)
+
+*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Służący Inkwizytor N Corp., Przesłuchujący Inkwizytor N Corp., Torturujący Inkwizytor N Corp., Nieustraszony Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp..*
 
 **Pierwsza Brama — ciąg dalszy** *(po wyborze „Zwracamy ich uwagę.”)*
 
@@ -3397,6 +1272,8 @@ Gdy ogarniemy pozostałych Inkwizytorów, będzie można przejść.
 
 - **Fala 1:** Nieustraszony Inkwizytor N Corp. ×2 (poz. 25); Sadystyczny Inkwizytor N Corp. ×2 (poz. 25)
 
+*Opis przy wcześniejszym spotkaniu: Nieustraszony Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp..*
+
 *Porażka:* Grzesznik przystąpił do wykonania planu.
 
 "…! Heretyk! Rzucać gwoździe!"
@@ -3411,6 +1288,8 @@ Nie ma wyjścia. Trzeba przebić się wprost.
 - **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 25); Uległy Inkwizytor N Corp. ×1 (poz. 25); Służący Inkwizytor N Corp. ×1 (poz. 25)
 - **Fala 2:** Przesłuchujący Inkwizytor N Corp. ×1 (poz. 25); Torturujący Inkwizytor N Corp. ×1 (poz. 25); Hołdujący Inkwizytor N Corp. ×1 (poz. 25); Uległy Inkwizytor N Corp. ×1 (poz. 25)
 - **Fala 3:** Nieustraszony Inkwizytor N Corp. ×2 (poz. 25); Sadystyczny Inkwizytor N Corp. ×2 (poz. 25)
+
+*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Służący Inkwizytor N Corp., Przesłuchujący Inkwizytor N Corp., Torturujący Inkwizytor N Corp., Nieustraszony Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp..*
 
 **Wydarzenie · Przed Zapieczętowanymi Drzwiami** (piętro 1, sektor 3) — *Zamknięte drzwi*
 
@@ -3506,21 +1385,196 @@ Z żalem nie pozostało nic innego, jak opuścić pokój.
 
 - **Fala 1:** Inkwizytor Idący Naprzód ×1 (poz. 24); Inkwizytor Mający Wszystko ×1 (poz. 24)
 
+#### Inkwizytor Idący Naprzód
+
+*Wystąpienia w tej części: ×6 w 4 spotkaniach (poz. 24, 26).*
+
+| Parametr   | Wartość               |
+| ---------- | --------------------- |
+| Poziom     | 10                    |
+| HP         | 141 (+3,9 za poziom)  |
+| Odporności | wszystkie ×1 (Zwykła) |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Prawe Ramię
+
+| Parametr          | Wartość                                                                                                                                                          |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                |
+| HP                | 99 (+2,73 za poziom)                                                                                                                                             |
+| Szybkość          | 1–4                                                                                                                                                              |
+| Progi przełamania | 50%                                                                                                                                                              |
+| Odporności        | Cięcie ×0,5; Kłucie ×0,75; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Dziwne Oczy
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          4 |         −1 |      2 |    1 |
+
+##### Umiejętność: Niedoskonała Imitacja
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | obrona: kontra |          4 |         +6 |      1 |    1 |
+
+##### Umiejętność: Poprawa Skorupy
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Kłucie |          3 |        +10 |      1 |    1 |
+
+##### Umiejętność: Wybuch Kości
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Kłucie |          4 |         +2 |      2 |    1 |
+
+**Pasywki:**
+
+- **Pulsujące Ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
+- **Uszkodzone Ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
+- **Regenerująca się Skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
+- **Obłąkane Oczy** — zachowanie zależy od Licznika Instynktów.
+przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — defensywnych.
+
+#### Inkwizytor Mający Wszystko
+
+*Wystąpienia w tej części: ×6 w 5 spotkaniach (poz. 24, 25, 26, 29).*
+
+| Parametr   | Wartość               |
+| ---------- | --------------------- |
+| Poziom     | 10                    |
+| HP         | 167 (+5,19 za poziom) |
+| Odporności | wszystkie ×1 (Zwykła) |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                                          |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                |
+| HP                | 117 (+3,63 za poziom)                                                                                                                                            |
+| Szybkość          | 1–4                                                                                                                                                              |
+| Progi przełamania | 50%                                                                                                                                                              |
+| Odporności        | Cięcie ×0,5; Kłucie ×0,75; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Dziwne Oczy
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          4 |         −1 |      2 |    1 |
+
+##### Umiejętność: Niedoskonała Imitacja
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | obrona: kontra |          4 |         +6 |      1 |    1 |
+
+##### Umiejętność: Poprawa Skorupy
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Kłucie |          3 |        +10 |      1 |    1 |
+
+##### Umiejętność: Wybuch Kości
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Kłucie |          4 |         +2 |      2 |    1 |
+
+**Pasywki:**
+
+- **Pulsujące Ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
+- **Uszkodzone Ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
+- **Regenerująca się Skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
+- **Obłąkane Oczy** — zachowanie zależy od Licznika Instynktów.
+przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — defensywnych.
+
 **Spotkanie 8 · Walka z Anomalią** (piętro 1, sektor 4) — *Strefa więzienna*
 
 - **Fala 1:** Peccatulum Żądzy ×1 (poz. 24); Peccatulum Pychy ×2 (poz. 24)
+
+*Opis przy wcześniejszym spotkaniu: Peccatulum Żądzy, Peccatulum Pychy.*
 
 **Spotkanie 9 · Walka z Anomalią** (piętro 1, sektor 5) — *Izolatki dla skorodowanych*
 
 - **Fala 1:** Pełzający Inkwizytor ×1 (poz. 24); Peccatulum Gniewu ×2 (poz. 24)
 
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu.*
+
+#### Pełzający Inkwizytor
+
+*Wystąpienia w tej części: ×9 w 6 spotkaniach (poz. 24, 25, 26, 27, 28).*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Poziom      | 10                    |
+| HP          | 131 (+3,16 za poziom) |
+| Sloty akcji | start: 3 · maks. 3    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                       |
+| HP                | 131 (+3,16 za poziom)                                                                                                                                                   |
+| Szybkość          | 2–5                                                                                                                                                                     |
+| Progi przełamania | 25%                                                                                                                                                                     |
+| Odporności        | Cięcie ×2; Kłucie ×0,75; Gniew ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Clawing
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          6 |         −3 |      1 |    1 |
+
+##### Umiejętność: Wypatrywanie
+
+| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Neutral | obrona: unik |          1 |         +8 |      1 |    1 |
+
+##### Umiejętność: Ślepy Szturm
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Kłucie |          2 |         +3 |      2 |    1 |
+
+**Pasywki:**
+
+- **Spotęgowana Agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
+jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
+- **Szał** — w stanie Szału jednostka zyskuje 3 Wzrost Mocy Ataku i 3 Wrażliwości, zmienia wzór zachowania i nie zyskuje Instynktów przy trafieniach.
+
 **Spotkanie 10 · Trudna walka** (piętro 1, sektor 5) — *Ośrodek szkolenia elity*
 
 - **Fala 1:** Torturujący Inkwizytor N Corp. ×1 (poz. 24); Uległy Inkwizytor N Corp. ×1 (poz. 24); Służący Inkwizytor N Corp. ×1 (poz. 24)
 
+*Opis przy wcześniejszym spotkaniu: Torturujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Służący Inkwizytor N Corp..*
+
 **Spotkanie 11 · Walka** (piętro 1, sektor 5) — *Strefa więzienna*
 
 - **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 24); Uległy Inkwizytor N Corp. ×1 (poz. 24); Służący Inkwizytor N Corp. ×2 (poz. 24)
+
+*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Służący Inkwizytor N Corp..*
 
 **Wydarzenie · Pokój Pełen Skrzyń** (piętro 1, sektor 5) — *Stary magazyn*
 
@@ -3687,6 +1741,8 @@ Jeśli teraz przejmiemy inicjatywę, walka pójdzie o wiele łatwiej.
 
 - **Fala 1:** Obsesyjny Inkwizytor N Corp. ×2 (poz. 25); Najwyższej Radości Inkwizytor N Corp. ×2 (poz. 25)
 
+*Opis przy wcześniejszym spotkaniu: Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp..*
+
 *Porażka:* Poprosiłem Grzesznika, lecz…  
 Wygląda na to, że machnięcie olbrzymiego młota przerastało jego możliwości.
 
@@ -3697,17 +1753,87 @@ Nastawienie jest niekorzystne, ale walkę trzeba kontynuować.
 
 - **Fala 1:** Obsesyjny Inkwizytor N Corp. ×2 (poz. 25); Najwyższej Radości Inkwizytor N Corp. ×2 (poz. 25)
 
+*Opis przy wcześniejszym spotkaniu: Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp..*
+
 **Spotkanie 12 · Walka z bossem** (piętro 1, sektor 6) — *Strefa zamknięta*
 
 - **Fala 1:** Czteronoga Bestia ×2 (poz. 25)
+
+#### Czteronoga Bestia
+
+*Wystąpienia w tej części: ×5 w 4 spotkaniach (poz. 25, 27, 28).*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Poziom      | 10                    |
+| HP          | 203 (+6,3 za poziom)  |
+| Sloty akcji | start: 3 · maks. 4    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                       |
+| HP                | 203 (+6,3 za poziom)                                                                                                                                                    |
+| Szybkość          | 2–5                                                                                                                                                                     |
+| Progi przełamania | 25%                                                                                                                                                                     |
+| Odporności        | Cięcie ×2; Kłucie ×0,75; Gniew ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Gwałtowne Drapanie
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |          3 |         +1 |      3 |    1 |
+
+##### Umiejętność: Wściekły Taran
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Kłucie |          2 |         +4 |      2 |    1 |
+
+##### Umiejętność: Poszarpanie
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Kłucie |          3 |         +1 |      4 |    1 |
+
+##### Umiejętność: Wściekły Pościg
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Cięcie |         13 |        −10 |      1 |    1 |
+
+##### Umiejętność: Ostra Czujność
+
+| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Neutral | obrona: unik |          2 |         +8 |      1 |    1 |
+
+**Pasywki:**
+
+- **Spotęgowana Agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
+jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
+- **Szał** — w stanie Szału jednostka zyskuje 3 Wzrost Mocy Ataku i 3 Wrażliwości, zmienia wzór zachowania i nie zyskuje Instynktów przy trafieniach.
+- **Migoczący Gniew** — przy mniej niż 50% HP wchodzi w stan Szału co turę.
 
 **Spotkanie 13 · Walka z Anomalią** (piętro 2, sektor 0) — *Korytarz podziemnego kościoła*
 
 - **Fala 1:** Peccatulum Gniewu ×2 (poz. 25); Peccatulum Żądzy ×1 (poz. 25)
 
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Żądzy.*
+
 **Spotkanie 14 · Walka** (piętro 2, sektor 0) — *Korytarz podziemnego kościoła*
 
 - **Fala 1:** Służący Inkwizytor N Corp. ×3 (poz. 26)
+
+*Opis przy wcześniejszym spotkaniu: Służący Inkwizytor N Corp..*
 
 **Wydarzenie · Pamiątka Gnijącego Trupa** (piętro 2, sektor 1) — *Zamknięta modlitewnia*
 
@@ -3772,9 +1898,13 @@ Straciliśmy, a nic nie zyskaliśmy.
 
 - **Fala 1:** Peccatulum Żądzy ×1 (poz. 25); Peccatulum Pychy ×2 (poz. 25)
 
+*Opis przy wcześniejszym spotkaniu: Peccatulum Żądzy, Peccatulum Pychy.*
+
 **Spotkanie 16 · Walka** (piętro 2, sektor 2) — *Zamknięta modlitewnia*
 
 - **Fala 1:** Hołdujący Inkwizytor N Corp. ×1 (poz. 26); Uległy Inkwizytor N Corp. ×1 (poz. 26); Sadystyczny Inkwizytor N Corp. ×1 (poz. 26)
+
+*Opis przy wcześniejszym spotkaniu: Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp..*
 
 **Wydarzenie · [Po. Mó. Ż. Mi. Po. Mó. Ż.]** (piętro 2, sektor 2) — *Komnata krzyków*
 
@@ -3825,6 +1955,8 @@ Uspokoiwszy nastroje, opuściliśmy pokój.
 *Walka po tym wyborze:*
 
 - **Fala 1:** Inkwizytor Mający Wszystko ×1 (poz. 26); Inkwizytor Idący Naprzód ×1 (poz. 26)
+
+*Opis przy wcześniejszym spotkaniu: Inkwizytor Mający Wszystko, Inkwizytor Idący Naprzód.*
 
 **Wybór 2:** Zostawiamy człowieka z protezami.
 
@@ -3889,6 +2021,8 @@ Na szczęście zdołaliśmy przejść, niezauważeni.
 
 - **Fala 1:** Służący Inkwizytor N Corp. ×3 (poz. 27); Sadystyczny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Służący Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Służący Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 27) (wsparcie)
 
+*Opis przy wcześniejszym spotkaniu: Służący Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp., Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp..*
+
 **Rytuał Zgnilizny — ciąg dalszy** *(po wyborze „Wchodzimy na rozżarzoną drogę.”)*
 
 "...Nie wychodzi. Inkwizytorzy zbyt licznie strzegą innej drogi."
@@ -3924,13 +2058,76 @@ Musimy wrócić drugą, gdzie czekają tłumy Inkwizytorów.
 
 - **Fala 1:** Służący Inkwizytor N Corp. ×3 (poz. 27); Sadystyczny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Służący Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Służący Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 27) (wsparcie)
 
+*Opis przy wcześniejszym spotkaniu: Służący Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp., Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp..*
+
 **Spotkanie 17 · Walka** (piętro 2, sektor 5) — *Wnętrze kościoła*
 
 - **Fala 1:** Sadystyczny Inkwizytor N Corp. ×1 (poz. 27); Służący Inkwizytor N Corp. ×2 (poz. 27)
 
+*Opis przy wcześniejszym spotkaniu: Sadystyczny Inkwizytor N Corp., Służący Inkwizytor N Corp..*
+
 **Spotkanie 18 · Walka z Anomalią** (piętro 2, sektor 5) — *Wejście do kościoła*
 
 - **Fala 1:** Wijąca Się Bestia ×2 (poz. 24); Inkwizytor Idący Naprzód ×2 (poz. 24)
+
+*Opis przy wcześniejszym spotkaniu: Inkwizytor Idący Naprzód.*
+
+#### Wijąca Się Bestia
+
+*Wystąpienia w tej części: ×5 w 2 spotkaniach (poz. 24, 29).*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Poziom      | 10                    |
+| HP          | 218 (+6,77 za poziom) |
+| Sloty akcji | start: 1 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+*Opis:* Główne Ciało
+
+**Części (anatomia):**
+
+##### Prawe Ramię
+
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 54 (+1,69 za poziom)                                                                                                                                                   |
+| Szybkość          | 1–2                                                                                                                                                                    |
+| Progi przełamania | 40%                                                                                                                                                                    |
+| Odporności        | Kłucie ×2; Obuch ×0,75; Gniew ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Owijające Ramiona (×2)
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Kłucie |          2 |         +7 |      1 |    1 |
+
+##### Umiejętność: Garda (×4)
+
+| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Neutral | obrona: blok |          6 |         +2 |      1 |    1 |
+
+##### Umiejętność: Zamach
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Obuch |          3 |         +2 |      2 |    1 |
+
+##### Umiejętność: Walicie
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Obuch |          3 |        +12 |      1 |    1 |
+
+##### Umiejętność: Wyplucie Jady
+
+| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Obuch |          7 |         −2 |      2 |    1 |
 
 **Wydarzenie · Naczynie Gorliwości** (piętro 2, sektor 5) — *Most kontemplacji*
 
@@ -4010,13 +2207,19 @@ Opuściliśmy pokój, pomagając Grzesznikowi, zalanemu żalem, wstać.
 
 - **Fala 1:** Inkwizytor Mający Wszystko ×2 (poz. 26); Inkwizytor Idący Naprzód ×2 (poz. 26)
 
+*Opis przy wcześniejszym spotkaniu: Inkwizytor Mający Wszystko, Inkwizytor Idący Naprzód.*
+
 **Spotkanie 20 · Trudna walka** (piętro 2, sektor 6) — *Strefa centralna*
 
 - **Fala 1:** Sadystyczny Inkwizytor N Corp. ×1 (poz. 27); Służący Inkwizytor N Corp. ×2 (poz. 27); Sadystyczny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Służący Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Sadystyczny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Służący Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Sadystyczny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie); Sadystyczny Inkwizytor N Corp. ×1 (poz. 27) (wsparcie)
 
+*Opis przy wcześniejszym spotkaniu: Sadystyczny Inkwizytor N Corp., Służący Inkwizytor N Corp., Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp..*
+
 **Spotkanie 21 · Trudna walka** (piętro 2, sektor 6) — *Droga do ołtarza*
 
 - **Fala 1:** Obsesyjny Inkwizytor N Corp. ×2 (poz. 27); Najwyższej Radości Inkwizytor N Corp. ×2 (poz. 27); Nieustraszony Inkwizytor N Corp. ×1 (poz. 27)
+
+*Opis przy wcześniejszym spotkaniu: Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp., Nieustraszony Inkwizytor N Corp..*
 
 **Wydarzenie · Rytuał Pokuty** (piętro 2, sektor 6) — *Ołtarz pokuty*
 
@@ -4111,6 +2314,8 @@ Opuściliśmy pojemniki.
 
 - **Fala 1:** Sadystyczny Inkwizytor N Corp. ×3 (poz. 27)
 
+*Opis przy wcześniejszym spotkaniu: Sadystyczny Inkwizytor N Corp..*
+
 **Wydarzenie · Rytuał Końcowy** (piętro 2, sektor 8) — *Brama 3*
 
 Ohydnie zmutowani Inkwizytorzy N Corp. strzegli bramy.  
@@ -4156,6 +2361,8 @@ Sinclair zaciągnął chwyt na broni, determinacja cicho płonąca w jego oczach
 
 - **Fala 1:** Czteronoga Bestia ×1 (poz. 27); Pełzający Inkwizytor ×2 (poz. 27)
 
+*Opis przy wcześniejszym spotkaniu: Czteronoga Bestia, Pełzający Inkwizytor.*
+
 **Rytuał Końcowy — ciąg dalszy** *(po wyborze „Rozstrzygamy słowami.”)*
 
 Nie widać innej drogi; pozostaje nam tylko rozmowa.
@@ -4184,829 +2391,21 @@ W końcu Grzesznik musiał zrezygnować z rozmowy i wrócić do nas.
 
 - **Fala 1:** Czteronoga Bestia ×1 (poz. 27); Pełzający Inkwizytor ×2 (poz. 27)
 
+*Opis przy wcześniejszym spotkaniu: Czteronoga Bestia, Pełzający Inkwizytor.*
+
 **Spotkanie 23 · Walka** (piętro 2, sektor 8) — *Wnętrze kościoła*
 
 - **Fala 1:** Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 27); Hołdujący Inkwizytor N Corp. ×1 (poz. 27); Uległy Inkwizytor N Corp. ×1 (poz. 27)
+
+*Opis przy wcześniejszym spotkaniu: Najwyższej Radości Inkwizytor N Corp., Hołdujący Inkwizytor N Corp., Uległy Inkwizytor N Corp..*
 
 **Spotkanie 24 · Walka z bossem** (piętro 2, sektor 10) — *Droga do sanktuarium*
 
 - **Fala 1:** Wijący Się Inkwizytor ×1 (poz. 26)
 
-**Spotkanie 25 · Walka** (piętro 3, sektor 1) — *Plac obrzędów*
-
-- **Fala 1:** Służący Inkwizytor N Corp. ×3 (poz. 28)
-
-**Spotkanie 26 · Walka** (piętro 3, sektor 2) — *Plac obrzędów*
-
-- **Fala 1:** Sadystyczny Inkwizytor N Corp. ×1 (poz. 28); Służący Inkwizytor N Corp. ×2 (poz. 28)
-
-**Spotkanie 27 · Walka z Anomalią** (piętro 3, sektor 3) — *Plac obrzędów*
-
-- **Fala 1:** Peccatulum Żądzy ×1 (poz. 28); Peccatulum Gniewu ×2 (poz. 28); Peccatulum Żądzy ×1 (poz. 28) (wsparcie); Peccatulum Pychy ×1 (poz. 28) (wsparcie); Peccatulum Pychy ×1 (poz. 28) (wsparcie)
-
-**Spotkanie 28 · Walka** (piętro 3, sektor 4) — *Plac obrzędów*
-
-- **Fala 1:** Służący Inkwizytor N Corp. ×2 (poz. 28); Sadystyczny Inkwizytor N Corp. ×2 (poz. 28)
-
-**Spotkanie 29 · Walka z Anomalią** (piętro 3, sektor 5) — *Plac obrzędów*
-
-- **Fala 1:** Czteronoga Bestia ×1 (poz. 28); Pełzający Inkwizytor ×1 (poz. 28)
-
-**Spotkanie 30 · Trudna walka** (piętro 3, sektor 6) — *Plac obrzędów*
-
-- **Fala 1:** Torturujący Inkwizytor N Corp. ×1 (poz. 28); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 28); Służący Inkwizytor N Corp. ×1 (poz. 28); Obsesyjny Inkwizytor N Corp. ×1 (poz. 28) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 28) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 28) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 28) (wsparcie)
-
-**Spotkanie 31 · Walka z Anomalią** (piętro 3, sektor 7) — *Plac obrzędów*
-
-- **Fala 1:** Inkwizytor Mający Wszystko ×1 (poz. 29); Peccatulum Żądzy ×3 (poz. 29)
-
-**Spotkanie 32 · Walka z Anomalią** (piętro 3, sektor 8) — *Plac obrzędów*
-
-- **Fala 1:** Wijąca Się Bestia ×3 (poz. 29)
-
-**Spotkanie 33 · Walka z bossem** (piętro 3, sektor 10) — *Wzgórze Trupów*
-
-- **Fala 1:** Kromer ×1 (poz. 30)
-
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×11 (poz. 23, 24, 25, 28).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Peccatulum Pychy
-
-*Wystąpienia: ×9 (poz. 23, 24, 25, 28) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                |
-| HP                | 33 (+0,67 za poziom)                                                                                                                             |
-| Szybkość          | 3–5                                                                                                                                              |
-| Progi przełamania | 40%                                                                                                                                              |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Grinding
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         +4 |      1 |    1 |
-
-##### Umiejętność: Dumne Miażdżenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         +2 |      2 |    1 |
-
-#### Peccatulum Żądzy
-
-*Wystąpienia: ×12 (poz. 23, 24, 25, 28, 29) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 33 (+0,67 za poziom)                                                                                                                               |
-| Szybkość          | 1–3                                                                                                                                                |
-| Progi przełamania | 50%                                                                                                                                                |
-| Odporności        | Cięcie ×2; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Ściągnięcie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          1 |         +8 |      1 |    1 |
-
-##### Umiejętność: Przebijające Pożądanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
-
-#### Hołdujący Inkwizytor N Corp.
-
-*Wystąpienia: ×8 (poz. 23, 24, 25, 26, 27).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 4                                                                   |
-| HP                | 44 (+1,52 za poziom)                                                |
-| Szybkość          | 3–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Wbicie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +3 |      3 |    1 |
-
-##### Umiejętność: Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-
-#### Uległy Inkwizytor N Corp.
-
-*Wystąpienia: ×9 (poz. 23, 24, 25, 26, 27).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 4                                                                   |
-| HP                | 44 (+1,52 za poziom)                                                |
-| Szybkość          | 3–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 40% / 20%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Stukanie (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +2 |      2 |    1 |
-
-##### Umiejętność: Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-
-#### Służący Inkwizytor N Corp.
-
-*Wystąpienia: ×29 (poz. 23, 24, 25, 26, 27, 28) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 4                                                                   |
-| HP                | 44 (+1,52 za poziom)                                                |
-| Szybkość          | 3–5                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 50% / 25%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Przytłoczenie                                                       |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          8 |         −3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-
-#### Inkwizytor Idący Naprzód
-
-*Wystąpienia: ×6 (poz. 24, 26).*
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | 10                    |
-| HP         | 141 (+3,9 za poziom)  |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Prawe Ramię
-
-| Parametr          | Wartość                                                                                                                                                          |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                |
-| HP                | 99 (+2,73 za poziom)                                                                                                                                             |
-| Szybkość          | 1–4                                                                                                                                                              |
-| Progi przełamania | 50%                                                                                                                                                              |
-| Odporności        | Cięcie ×0,5; Kłucie ×0,75; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziwne Oczy
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         −1 |      2 |    1 |
-
-##### Umiejętność: Niedoskonała Imitacja
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Poprawa Skorupy
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |        +10 |      1 |    1 |
-
-##### Umiejętność: Wybuch Kości
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +2 |      2 |    1 |
-
-**Pasywki:**
-
-- **Pulsujące Ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
-- **Uszkodzone Ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
-- **Regenerująca się Skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
-- **Obłąkane Oczy** — zachowanie zależy od Licznika Instynktów.
-przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — defensywnych.
-
-#### Inkwizytor Mający Wszystko
-
-*Wystąpienia: ×5 (poz. 24, 26, 29).*
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | 10                    |
-| HP         | 167 (+5,19 za poziom) |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                          |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                |
-| HP                | 117 (+3,63 za poziom)                                                                                                                                            |
-| Szybkość          | 1–4                                                                                                                                                              |
-| Progi przełamania | 50%                                                                                                                                                              |
-| Odporności        | Cięcie ×0,5; Kłucie ×0,75; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziwne Oczy
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         −1 |      2 |    1 |
-
-##### Umiejętność: Niedoskonała Imitacja
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Poprawa Skorupy
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |        +10 |      1 |    1 |
-
-##### Umiejętność: Wybuch Kości
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +2 |      2 |    1 |
-
-**Pasywki:**
-
-- **Pulsujące Ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
-- **Uszkodzone Ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
-- **Regenerująca się Skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
-- **Obłąkane Oczy** — zachowanie zależy od Licznika Instynktów.
-przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — defensywnych.
-
-#### Pełzający Inkwizytor
-
-*Wystąpienia: ×4 (poz. 24, 27, 28).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 131 (+3,16 za poziom) |
-| Sloty akcji | start: 3 · maks. 3    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                       |
-| HP                | 131 (+3,16 za poziom)                                                                                                                                                   |
-| Szybkość          | 2–5                                                                                                                                                                     |
-| Progi przełamania | 25%                                                                                                                                                                     |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Gniew ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Clawing
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          6 |         −3 |      1 |    1 |
-
-##### Umiejętność: Wypatrywanie
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          1 |         +8 |      1 |    1 |
-
-##### Umiejętność: Ślepy Szturm
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Spotęgowana Agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
-jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
-- **Szał** — w stanie Szału jednostka zyskuje 3 Wzrost Mocy Ataku i 3 Wrażliwości, zmienia wzór zachowania i nie zyskuje Instynktów przy trafieniach.
-
-#### Torturujący Inkwizytor N Corp.
-
-*Wystąpienia: ×4 (poz. 24, 25, 28).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 5                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. —                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Surowe Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Ośmielasz Się! (×2)
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Agresywne Kazanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +3 |      2 |    1 |
-
-##### Umiejętność: Bezwzględna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Czteronoga Bestia
-
-*Wystąpienia: ×4 (poz. 25, 27, 28).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 203 (+6,3 za poziom)  |
-| Sloty akcji | start: 3 · maks. 4    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                       |
-| HP                | 203 (+6,3 za poziom)                                                                                                                                                    |
-| Szybkość          | 2–5                                                                                                                                                                     |
-| Progi przełamania | 25%                                                                                                                                                                     |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Gniew ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Gwałtowne Drapanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +1 |      3 |    1 |
-
-##### Umiejętność: Wściekły Taran
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +4 |      2 |    1 |
-
-##### Umiejętność: Poszarpanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +1 |      4 |    1 |
-
-##### Umiejętność: Wściekły Pościg
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |         13 |        −10 |      1 |    1 |
-
-##### Umiejętność: Ostra Czujność
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          2 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Spotęgowana Agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
-jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
-- **Szał** — w stanie Szału jednostka zyskuje 3 Wzrost Mocy Ataku i 3 Wrażliwości, zmienia wzór zachowania i nie zyskuje Instynktów przy trafieniach.
-- **Migoczący Gniew** — przy mniej niż 50% HP wchodzi w stan Szału co turę.
-
-#### Sadystyczny Inkwizytor N Corp.
-
-*Wystąpienia: ×20 (poz. 25, 26, 27, 28) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 5                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Surowe Gwoździowanie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +3 |      3 |    1 |
-
-##### Umiejętność: Zamaszyste Młotowanie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +5 |      2 |    1 |
-
-##### Umiejętność: Przytłaczające Kazanie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +9 |      1 |    1 |
-
-##### Umiejętność: Bezwzględna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Wijąca Się Bestia
-
-*Wystąpienia: ×5 (poz. 24, 29).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 218 (+6,77 za poziom) |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Prawe Ramię
-
-| Parametr          | Wartość                                                                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                      |
-| HP                | 54 (+1,69 za poziom)                                                                                                                                                   |
-| Szybkość          | 1–2                                                                                                                                                                    |
-| Progi przełamania | 40%                                                                                                                                                                    |
-| Odporności        | Kłucie ×2; Obuch ×0,75; Gniew ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Owijające Ramiona (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +7 |      1 |    1 |
-
-##### Umiejętność: Garda (×4)
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         +2 |      1 |    1 |
-
-##### Umiejętność: Zamach
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: Walicie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |        +12 |      1 |    1 |
-
-##### Umiejętność: Wyplucie Jady
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          7 |         −2 |      2 |    1 |
-
-#### Obsesyjny Inkwizytor N Corp.
-
-*Wystąpienia: ×8 (poz. 25, 27, 28) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 6                                                                   |
-| HP                | 77 (+2,66 za poziom)                                                |
-| Szybkość          | 2–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Przebijający Gwóźdź (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Twarda Wiara (×2)
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Zbiórka
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Masywna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          7 |         −2 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Najwyższej Radości Inkwizytor N Corp.
-
-*Wystąpienia: ×9 (poz. 25, 27, 28) · też jako wsparcie.*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 6                                                                   |
-| HP                | 77 (+2,66 za poziom)                                                |
-| Szybkość          | 2–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Panujący Młot (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Twarda Wiara (×2)
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Jedność
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Masywna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          7 |         −2 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
-#### Nieustraszony Inkwizytor N Corp.
-
-*Wystąpienia: ×7 (poz. 25, 27).*
-
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 6                                                                   |
-| HP                | 77 (+2,66 za poziom)                                                |
-| Szybkość          | 2–3                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Przebijający Gwóźdź (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +8 |      1 |    1 |
-
-##### Umiejętność: Panujący Młot (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Zbiórka
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Masywna Inkwizycja
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          7 |         −2 |      3 |    1 |
-
-**Pasywki:**
-
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-
 #### Wijący Się Inkwizytor
 
-*Wystąpienia: ×1 (poz. 26).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 26).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
@@ -5090,58 +2489,61 @@ jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 - **Wijące się Instynkty** — zachowanie zależy od Licznika Instynktów.
 przy 4+ Instynktach używa umiejętności agresywnych, a przy 0 — defensywnych.
 
-#### Przesłuchujący Inkwizytor N Corp.
+**Spotkanie 25 · Walka** (piętro 3, sektor 1) — *Plac obrzędów*
 
-*Wystąpienia: ×3 (poz. 25, 28).*
+- **Fala 1:** Służący Inkwizytor N Corp. ×3 (poz. 28)
 
-| Parametr          | Wartość                                                             |
-| ----------------- | ------------------------------------------------------------------- |
-| Poziom            | 5                                                                   |
-| HP                | 53 (+1,83 za poziom)                                                |
-| Szybkość          | 1–4                                                                 |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                              |
-| Progi przełamania | 60% / 30%                                                           |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                      |
-| Typ paniki        | Skurczenie                                                          |
-| Odporności        | Cięcie ×0,75; Obuch ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+*Opis przy wcześniejszym spotkaniu: Służący Inkwizytor N Corp..*
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Spotkanie 26 · Walka** (piętro 3, sektor 2) — *Plac obrzędów*
 
-*Opis:* Zwykły Wróg
+- **Fala 1:** Sadystyczny Inkwizytor N Corp. ×1 (poz. 28); Służący Inkwizytor N Corp. ×2 (poz. 28)
 
-##### Umiejętność: Zamaszyste Młotowanie (×2)
+*Opis przy wcześniejszym spotkaniu: Sadystyczny Inkwizytor N Corp., Służący Inkwizytor N Corp..*
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +5 |      2 |    1 |
+**Spotkanie 27 · Walka z Anomalią** (piętro 3, sektor 3) — *Plac obrzędów*
 
-##### Umiejętność: Ośmielasz Się! (×2)
+- **Fala 1:** Peccatulum Żądzy ×1 (poz. 28); Peccatulum Gniewu ×2 (poz. 28); Peccatulum Żądzy ×1 (poz. 28) (wsparcie); Peccatulum Pychy ×1 (poz. 28) (wsparcie); Peccatulum Pychy ×1 (poz. 28) (wsparcie)
 
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Żądzy, Peccatulum Gniewu, Peccatulum Pychy.*
 
-##### Umiejętność: Przytłaczające Kazanie
+**Spotkanie 28 · Walka** (piętro 3, sektor 4) — *Plac obrzędów*
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          5 |         +9 |      1 |    1 |
+- **Fala 1:** Służący Inkwizytor N Corp. ×2 (poz. 28); Sadystyczny Inkwizytor N Corp. ×2 (poz. 28)
 
-##### Umiejętność: Bezwzględna Inkwizycja
+*Opis przy wcześniejszym spotkaniu: Służący Inkwizytor N Corp., Sadystyczny Inkwizytor N Corp..*
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          6 |         −1 |      3 |    1 |
+**Spotkanie 29 · Walka z Anomalią** (piętro 3, sektor 5) — *Plac obrzędów*
 
-**Pasywki:**
+- **Fala 1:** Czteronoga Bestia ×1 (poz. 28); Pełzający Inkwizytor ×1 (poz. 28)
 
-- **Szlachetna Jest Twa Ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość Egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+*Opis przy wcześniejszym spotkaniu: Czteronoga Bestia, Pełzający Inkwizytor.*
+
+**Spotkanie 30 · Trudna walka** (piętro 3, sektor 6) — *Plac obrzędów*
+
+- **Fala 1:** Torturujący Inkwizytor N Corp. ×1 (poz. 28); Przesłuchujący Inkwizytor N Corp. ×1 (poz. 28); Służący Inkwizytor N Corp. ×1 (poz. 28); Obsesyjny Inkwizytor N Corp. ×1 (poz. 28) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 28) (wsparcie); Obsesyjny Inkwizytor N Corp. ×1 (poz. 28) (wsparcie); Najwyższej Radości Inkwizytor N Corp. ×1 (poz. 28) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Torturujący Inkwizytor N Corp., Przesłuchujący Inkwizytor N Corp., Służący Inkwizytor N Corp., Obsesyjny Inkwizytor N Corp., Najwyższej Radości Inkwizytor N Corp..*
+
+**Spotkanie 31 · Walka z Anomalią** (piętro 3, sektor 7) — *Plac obrzędów*
+
+- **Fala 1:** Inkwizytor Mający Wszystko ×1 (poz. 29); Peccatulum Żądzy ×3 (poz. 29)
+
+*Opis przy wcześniejszym spotkaniu: Inkwizytor Mający Wszystko, Peccatulum Żądzy.*
+
+**Spotkanie 32 · Walka z Anomalią** (piętro 3, sektor 8) — *Plac obrzędów*
+
+- **Fala 1:** Wijąca Się Bestia ×3 (poz. 29)
+
+*Opis przy wcześniejszym spotkaniu: Wijąca Się Bestia.*
+
+**Spotkanie 33 · Walka z bossem** (piętro 3, sektor 10) — *Wzgórze Trupów*
+
+- **Fala 1:** Kromer ×1 (poz. 30)
 
 #### Kromer
 
-*Wystąpienia: ×1 (poz. 30).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 30).*
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
@@ -5260,529 +2662,28 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 - **Fala 1:** Pełzający Inkwizytor ×2 (poz. 25)
 
-#### Pełzający Inkwizytor
-
-*Wystąpienia: ×2 (poz. 25).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 131 (+3,16 za poziom) |
-| Sloty akcji | start: 3 · maks. 3    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                       |
-| HP                | 131 (+3,16 za poziom)                                                                                                                                                   |
-| Szybkość          | 2–5                                                                                                                                                                     |
-| Progi przełamania | 25%                                                                                                                                                                     |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Gniew ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Clawing
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          6 |         −3 |      1 |    1 |
-
-##### Umiejętność: Wypatrywanie
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          1 |         +8 |      1 |    1 |
-
-##### Umiejętność: Ślepy Szturm
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Spotęgowana Agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
-jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
-- **Szał** — w stanie Szału jednostka zyskuje 3 Wzrost Mocy Ataku i 3 Wrażliwości, zmienia wzór zachowania i nie zyskuje Instynktów przy trafieniach.
+*Opis przy wcześniejszym spotkaniu: Pełzający Inkwizytor.*
 
 ### Spotkanie 23
 
 - **Fala 1:** Peccatulum Gniewu ×1 (poz. 25); Peccatulum Żądzy ×2 (poz. 25); Peccatulum Pychy ×1 (poz. 25)
 
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×1 (poz. 25).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Peccatulum Żądzy
-
-*Wystąpienia: ×2 (poz. 25).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 33 (+0,67 za poziom)                                                                                                                               |
-| Szybkość          | 1–3                                                                                                                                                |
-| Progi przełamania | 50%                                                                                                                                                |
-| Odporności        | Cięcie ×2; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Ściągnięcie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          1 |         +8 |      1 |    1 |
-
-##### Umiejętność: Przebijające Pożądanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
-
-#### Peccatulum Pychy
-
-*Wystąpienia: ×1 (poz. 25).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                |
-| HP                | 33 (+0,67 za poziom)                                                                                                                             |
-| Szybkość          | 3–5                                                                                                                                              |
-| Progi przełamania | 40%                                                                                                                                              |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Grinding
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         +4 |      1 |    1 |
-
-##### Umiejętność: Dumne Miażdżenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         +2 |      2 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Żądzy, Peccatulum Pychy.*
 
 ### Spotkanie 25
 
 - **Fala 1:** Inkwizytor Mający Wszystko ×1 (poz. 25); Peccatulum Żądzy ×3 (poz. 25)
 
-#### Inkwizytor Mający Wszystko
-
-*Wystąpienia: ×1 (poz. 25).*
-
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | 10                    |
-| HP         | 167 (+5,19 za poziom) |
-| Odporności | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                          |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                |
-| HP                | 117 (+3,63 za poziom)                                                                                                                                            |
-| Szybkość          | 1–4                                                                                                                                                              |
-| Progi przełamania | 50%                                                                                                                                                              |
-| Odporności        | Cięcie ×0,5; Kłucie ×0,75; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziwne Oczy
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          4 |         −1 |      2 |    1 |
-
-##### Umiejętność: Niedoskonała Imitacja
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          4 |         +6 |      1 |    1 |
-
-##### Umiejętność: Poprawa Skorupy
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |        +10 |      1 |    1 |
-
-##### Umiejętność: Wybuch Kości
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          4 |         +2 |      2 |    1 |
-
-**Pasywki:**
-
-- **Pulsujące Ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
-- **Uszkodzone Ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
-- **Regenerująca się Skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
-- **Obłąkane Oczy** — zachowanie zależy od Licznika Instynktów.
-przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — defensywnych.
-
-#### Peccatulum Żądzy
-
-*Wystąpienia: ×3 (poz. 25).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 33 (+0,67 za poziom)                                                                                                                               |
-| Szybkość          | 1–3                                                                                                                                                |
-| Progi przełamania | 50%                                                                                                                                                |
-| Odporności        | Cięcie ×2; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Ściągnięcie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          1 |         +8 |      1 |    1 |
-
-##### Umiejętność: Przebijające Pożądanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
+*Opis przy wcześniejszym spotkaniu: Inkwizytor Mający Wszystko, Peccatulum Żądzy.*
 
 ### Spotkanie 28
 
 - **Fala 1:** Pełzający Inkwizytor ×1 (poz. 26); Peccatulum Pychy ×2 (poz. 26); Peccatulum Żądzy ×1 (poz. 26)
 
-#### Pełzający Inkwizytor
-
-*Wystąpienia: ×1 (poz. 26).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 131 (+3,16 za poziom) |
-| Sloty akcji | start: 3 · maks. 3    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                       |
-| HP                | 131 (+3,16 za poziom)                                                                                                                                                   |
-| Szybkość          | 2–5                                                                                                                                                                     |
-| Progi przełamania | 25%                                                                                                                                                                     |
-| Odporności        | Cięcie ×2; Kłucie ×0,75; Gniew ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Clawing
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          6 |         −3 |      1 |    1 |
-
-##### Umiejętność: Wypatrywanie
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          1 |         +8 |      1 |    1 |
-
-##### Umiejętność: Ślepy Szturm
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Spotęgowana Agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
-jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
-- **Szał** — w stanie Szału jednostka zyskuje 3 Wzrost Mocy Ataku i 3 Wrażliwości, zmienia wzór zachowania i nie zyskuje Instynktów przy trafieniach.
-
-#### Peccatulum Pychy
-
-*Wystąpienia: ×2 (poz. 26).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                |
-| HP                | 33 (+0,67 za poziom)                                                                                                                             |
-| Szybkość          | 3–5                                                                                                                                              |
-| Progi przełamania | 40%                                                                                                                                              |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Grinding
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         +4 |      1 |    1 |
-
-##### Umiejętność: Dumne Miażdżenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         +2 |      2 |    1 |
-
-#### Peccatulum Żądzy
-
-*Wystąpienia: ×1 (poz. 26).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 33 (+0,67 za poziom)                                                                                                                               |
-| Szybkość          | 1–3                                                                                                                                                |
-| Progi przełamania | 50%                                                                                                                                                |
-| Odporności        | Cięcie ×2; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Ściągnięcie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          1 |         +8 |      1 |    1 |
-
-##### Umiejętność: Przebijające Pożądanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
+*Opis przy wcześniejszym spotkaniu: Pełzający Inkwizytor, Peccatulum Pychy, Peccatulum Żądzy.*
 
 ### Spotkanie 32
 
 - **Fala 1:** Peccatulum Gniewu ×1 (poz. 26); Peccatulum Żądzy ×1 (poz. 26); Peccatulum Pychy ×1 (poz. 26)
 
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×1 (poz. 26).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                     |
-| Szybkość          | 2–5                                                                                                                                                      |
-| Progi przełamania | 60%                                                                                                                                                      |
-| Odporności        | Obuch ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Peccatulum Żądzy
-
-*Wystąpienia: ×1 (poz. 26).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 33 (+0,67 za poziom)                                                                                                                               |
-| Szybkość          | 1–3                                                                                                                                                |
-| Progi przełamania | 50%                                                                                                                                                |
-| Odporności        | Cięcie ×2; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Ściągnięcie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          1 |         +8 |      1 |    1 |
-
-##### Umiejętność: Przebijające Pożądanie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
-
-#### Peccatulum Pychy
-
-*Wystąpienia: ×1 (poz. 26).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr          | Wartość                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                |
-| HP                | 33 (+0,67 za poziom)                                                                                                                             |
-| Szybkość          | 3–5                                                                                                                                              |
-| Progi przełamania | 40%                                                                                                                                              |
-| Odporności        | Obuch ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
-
-*Opis:* Część
-
-##### Umiejętność: Grinding
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         +4 |      1 |    1 |
-
-##### Umiejętność: Dumne Miażdżenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         +2 |      2 |    1 |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Gniewu, Peccatulum Żądzy, Peccatulum Pychy.*
